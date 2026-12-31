@@ -26,22 +26,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-neural-26/17.jpg",
+      "src": "files/slides/fa-neural-26/17.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 17
      },
      {
-      "src": "files/slides/fa-neural-26/37.jpg",
+      "src": "files/slides/fa-neural-26/37.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 37
      },
      {
-      "src": "files/slides/fa-neural-26/40.jpg",
+      "src": "files/slides/fa-neural-26/40.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 40
      },
      {
-      "src": "files/slides/fa-neural-26/42.jpg",
+      "src": "files/slides/fa-neural-26/42.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 42
      }
@@ -83,22 +83,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-neural-26/29.jpg",
+      "src": "files/slides/fa-neural-26/29.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 29
      },
      {
-      "src": "files/slides/fa-neural-26/30.jpg",
+      "src": "files/slides/fa-neural-26/30.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 30
      },
      {
-      "src": "files/slides/fa-neural-26/31.jpg",
+      "src": "files/slides/fa-neural-26/31.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 31
      },
      {
-      "src": "files/slides/fa-neural-26/33.jpg",
+      "src": "files/slides/fa-neural-26/33.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 33
      }
@@ -140,27 +140,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-neural-26/27.jpg",
+      "src": "files/slides/fa-neural-26/27.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 27
      },
      {
-      "src": "files/slides/fa-neural-26/37.jpg",
+      "src": "files/slides/fa-neural-26/37.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 37
      },
      {
-      "src": "files/slides/fa-neural-26/20.jpg",
+      "src": "files/slides/fa-neural-26/20.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 20
      },
      {
-      "src": "files/slides/fa-neural-26/21.jpg",
+      "src": "files/slides/fa-neural-26/21.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 21
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/23.jpg",
+      "src": "files/slides/fa-cardiovascular-26/23.webp",
       "lec": "Cardiovascular function: shock",
       "n": 23
      }
@@ -202,27 +202,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-neural-26/28.jpg",
+      "src": "files/slides/fa-neural-26/28.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 28
      },
      {
-      "src": "files/slides/fa-neural-26/29.jpg",
+      "src": "files/slides/fa-neural-26/29.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 29
      },
      {
-      "src": "files/slides/fa-neural-26/30.jpg",
+      "src": "files/slides/fa-neural-26/30.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 30
      },
      {
-      "src": "files/slides/fa-neural-26/31.jpg",
+      "src": "files/slides/fa-neural-26/31.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 31
      },
      {
-      "src": "files/slides/fa-neural-26/33.jpg",
+      "src": "files/slides/fa-neural-26/33.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 33
      }
@@ -264,22 +264,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-neural-26/19.jpg",
+      "src": "files/slides/fa-neural-26/19.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 19
      },
      {
-      "src": "files/slides/fa-neural-26/20.jpg",
+      "src": "files/slides/fa-neural-26/20.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 20
      },
      {
-      "src": "files/slides/fa-neural-26/21.jpg",
+      "src": "files/slides/fa-neural-26/21.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 21
      },
      {
-      "src": "files/slides/fa-neural-26/49.jpg",
+      "src": "files/slides/fa-neural-26/49.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 49
      }
@@ -321,32 +321,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-neural-26/17.jpg",
+      "src": "files/slides/fa-neural-26/17.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 17
      },
      {
-      "src": "files/slides/fa-neural-26/32.jpg",
+      "src": "files/slides/fa-neural-26/32.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 32
      },
      {
-      "src": "files/slides/fa-neural-26/38.jpg",
+      "src": "files/slides/fa-neural-26/38.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 38
      },
      {
-      "src": "files/slides/fa-neural-26/40.jpg",
+      "src": "files/slides/fa-neural-26/40.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 40
      },
      {
-      "src": "files/slides/fa-neural-26/44.jpg",
+      "src": "files/slides/fa-neural-26/44.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 44
      },
      {
-      "src": "files/slides/fa-neural-26/47.jpg",
+      "src": "files/slides/fa-neural-26/47.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 47
      }
@@ -388,22 +388,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-cardiovascular-26/15.jpg",
+      "src": "files/slides/fa-cardiovascular-26/15.webp",
       "lec": "Cardiovascular function: shock",
       "n": 15
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/21.jpg",
+      "src": "files/slides/fa-cardiovascular-26/21.webp",
       "lec": "Cardiovascular function: shock",
       "n": 21
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/23.jpg",
+      "src": "files/slides/fa-cardiovascular-26/23.webp",
       "lec": "Cardiovascular function: shock",
       "n": 23
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/33.jpg",
+      "src": "files/slides/fa-cardiovascular-26/33.webp",
       "lec": "Cardiovascular function: shock",
       "n": 33
      }
@@ -445,27 +445,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-cardiovascular-26/34.jpg",
+      "src": "files/slides/fa-cardiovascular-26/34.webp",
       "lec": "Cardiovascular function: shock",
       "n": 34
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/40.jpg",
+      "src": "files/slides/fa-cardiovascular-26/40.webp",
       "lec": "Cardiovascular function: shock",
       "n": 40
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/41.jpg",
+      "src": "files/slides/fa-cardiovascular-26/41.webp",
       "lec": "Cardiovascular function: shock",
       "n": 41
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/13.jpg",
+      "src": "files/slides/fa-cardiovascular-26/13.webp",
       "lec": "Cardiovascular function: shock",
       "n": 13
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/32.jpg",
+      "src": "files/slides/fa-cardiovascular-26/32.webp",
       "lec": "Cardiovascular function: shock",
       "n": 32
      }
@@ -507,17 +507,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-cardiovascular-26/31.jpg",
+      "src": "files/slides/fa-cardiovascular-26/31.webp",
       "lec": "Cardiovascular function: shock",
       "n": 31
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/32.jpg",
+      "src": "files/slides/fa-cardiovascular-26/32.webp",
       "lec": "Cardiovascular function: shock",
       "n": 32
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/38.jpg",
+      "src": "files/slides/fa-cardiovascular-26/38.webp",
       "lec": "Cardiovascular function: shock",
       "n": 38
      }
@@ -559,27 +559,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-cardiovascular-26/19.jpg",
+      "src": "files/slides/fa-cardiovascular-26/19.webp",
       "lec": "Cardiovascular function: shock",
       "n": 19
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/32.jpg",
+      "src": "files/slides/fa-cardiovascular-26/32.webp",
       "lec": "Cardiovascular function: shock",
       "n": 32
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/36.jpg",
+      "src": "files/slides/fa-cardiovascular-26/36.webp",
       "lec": "Cardiovascular function: shock",
       "n": 36
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/39.jpg",
+      "src": "files/slides/fa-cardiovascular-26/39.webp",
       "lec": "Cardiovascular function: shock",
       "n": 39
      },
      {
-      "src": "files/slides/fa-respiratory/42.jpg",
+      "src": "files/slides/fa-respiratory/42.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 42
      }
@@ -615,22 +615,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-cardiovascular-26/15.jpg",
+      "src": "files/slides/fa-cardiovascular-26/15.webp",
       "lec": "Cardiovascular function: shock",
       "n": 15
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/31.jpg",
+      "src": "files/slides/fa-cardiovascular-26/31.webp",
       "lec": "Cardiovascular function: shock",
       "n": 31
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/32.jpg",
+      "src": "files/slides/fa-cardiovascular-26/32.webp",
       "lec": "Cardiovascular function: shock",
       "n": 32
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/36.jpg",
+      "src": "files/slides/fa-cardiovascular-26/36.webp",
       "lec": "Cardiovascular function: shock",
       "n": 36
      }
@@ -672,22 +672,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-cardiovascular-26/09.jpg",
+      "src": "files/slides/fa-cardiovascular-26/09.webp",
       "lec": "Cardiovascular function: shock",
       "n": 9
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/10.jpg",
+      "src": "files/slides/fa-cardiovascular-26/10.webp",
       "lec": "Cardiovascular function: shock",
       "n": 10
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/34.jpg",
+      "src": "files/slides/fa-cardiovascular-26/34.webp",
       "lec": "Cardiovascular function: shock",
       "n": 34
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/41.jpg",
+      "src": "files/slides/fa-cardiovascular-26/41.webp",
       "lec": "Cardiovascular function: shock",
       "n": 41
      }
@@ -729,37 +729,37 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-cardiovascular-26/07.jpg",
+      "src": "files/slides/fa-cardiovascular-26/07.webp",
       "lec": "Cardiovascular function: shock",
       "n": 7
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/20.jpg",
+      "src": "files/slides/fa-cardiovascular-26/20.webp",
       "lec": "Cardiovascular function: shock",
       "n": 20
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/22.jpg",
+      "src": "files/slides/fa-cardiovascular-26/22.webp",
       "lec": "Cardiovascular function: shock",
       "n": 22
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/23.jpg",
+      "src": "files/slides/fa-cardiovascular-26/23.webp",
       "lec": "Cardiovascular function: shock",
       "n": 23
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/19.jpg",
+      "src": "files/slides/fa-cardiovascular-26/19.webp",
       "lec": "Cardiovascular function: shock",
       "n": 19
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/36.jpg",
+      "src": "files/slides/fa-cardiovascular-26/36.webp",
       "lec": "Cardiovascular function: shock",
       "n": 36
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/39.jpg",
+      "src": "files/slides/fa-cardiovascular-26/39.webp",
       "lec": "Cardiovascular function: shock",
       "n": 39
      }
@@ -801,22 +801,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-respiratory/03.jpg",
+      "src": "files/slides/fa-respiratory/03.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 3
      },
      {
-      "src": "files/slides/fa-respiratory/44.jpg",
+      "src": "files/slides/fa-respiratory/44.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 44
      },
      {
-      "src": "files/slides/fa-respiratory/59.jpg",
+      "src": "files/slides/fa-respiratory/59.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 59
      },
      {
-      "src": "files/slides/fa-respiratory/66.jpg",
+      "src": "files/slides/fa-respiratory/66.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 66
      }
@@ -858,22 +858,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-respiratory/44.jpg",
+      "src": "files/slides/fa-respiratory/44.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 44
      },
      {
-      "src": "files/slides/fa-respiratory/52.jpg",
+      "src": "files/slides/fa-respiratory/52.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 52
      },
      {
-      "src": "files/slides/fa-respiratory/64.jpg",
+      "src": "files/slides/fa-respiratory/64.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 64
      },
      {
-      "src": "files/slides/fa-respiratory/67.jpg",
+      "src": "files/slides/fa-respiratory/67.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 67
      }
@@ -915,22 +915,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-respiratory/25.jpg",
+      "src": "files/slides/fa-respiratory/25.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 25
      },
      {
-      "src": "files/slides/fa-respiratory/30.jpg",
+      "src": "files/slides/fa-respiratory/30.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 30
      },
      {
-      "src": "files/slides/fa-respiratory/41.jpg",
+      "src": "files/slides/fa-respiratory/41.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 41
      },
      {
-      "src": "files/slides/fa-respiratory/59.jpg",
+      "src": "files/slides/fa-respiratory/59.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 59
      }
@@ -966,27 +966,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-respiratory/11.jpg",
+      "src": "files/slides/fa-respiratory/11.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 11
      },
      {
-      "src": "files/slides/fa-respiratory/38.jpg",
+      "src": "files/slides/fa-respiratory/38.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 38
      },
      {
-      "src": "files/slides/fa-respiratory/52.jpg",
+      "src": "files/slides/fa-respiratory/52.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 52
      },
      {
-      "src": "files/slides/fa-respiratory/59.jpg",
+      "src": "files/slides/fa-respiratory/59.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 59
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/38.jpg",
+      "src": "files/slides/fa-cardiovascular-26/38.webp",
       "lec": "Cardiovascular function: shock",
       "n": 38
      }
@@ -1028,22 +1028,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-respiratory/39.jpg",
+      "src": "files/slides/fa-respiratory/39.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 39
      },
      {
-      "src": "files/slides/fa-respiratory/42.jpg",
+      "src": "files/slides/fa-respiratory/42.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 42
      },
      {
-      "src": "files/slides/fa-respiratory/52.jpg",
+      "src": "files/slides/fa-respiratory/52.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 52
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/19.jpg",
+      "src": "files/slides/fa-cardiovascular-26/19.webp",
       "lec": "Cardiovascular function: shock",
       "n": 19
      }
@@ -1085,27 +1085,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-respiratory/14.jpg",
+      "src": "files/slides/fa-respiratory/14.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 14
      },
      {
-      "src": "files/slides/fa-respiratory/18.jpg",
+      "src": "files/slides/fa-respiratory/18.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 18
      },
      {
-      "src": "files/slides/fa-respiratory/19.jpg",
+      "src": "files/slides/fa-respiratory/19.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 19
      },
      {
-      "src": "files/slides/fa-respiratory/24.jpg",
+      "src": "files/slides/fa-respiratory/24.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 24
      },
      {
-      "src": "files/slides/fa-respiratory/32.jpg",
+      "src": "files/slides/fa-respiratory/32.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 32
      }
@@ -1147,17 +1147,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-respiratory/60.jpg",
+      "src": "files/slides/fa-respiratory/60.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 60
      },
      {
-      "src": "files/slides/fa-respiratory/62.jpg",
+      "src": "files/slides/fa-respiratory/62.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 62
      },
      {
-      "src": "files/slides/fa-respiratory/67.jpg",
+      "src": "files/slides/fa-respiratory/67.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 67
      }
@@ -1193,22 +1193,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-renal/29.jpg",
+      "src": "files/slides/fa-renal/29.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 29
      },
      {
-      "src": "files/slides/fa-renal/30.jpg",
+      "src": "files/slides/fa-renal/30.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 30
      },
      {
-      "src": "files/slides/fa-renal/36.jpg",
+      "src": "files/slides/fa-renal/36.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 36
      },
      {
-      "src": "files/slides/fa-renal/38.jpg",
+      "src": "files/slides/fa-renal/38.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 38
      }
@@ -1250,17 +1250,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-renal/28.jpg",
+      "src": "files/slides/fa-renal/28.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 28
      },
      {
-      "src": "files/slides/fa-renal/53.jpg",
+      "src": "files/slides/fa-renal/53.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 53
      },
      {
-      "src": "files/slides/fa-renal/54.jpg",
+      "src": "files/slides/fa-renal/54.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 54
      }
@@ -1302,27 +1302,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-renal/27.jpg",
+      "src": "files/slides/fa-renal/27.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 27
      },
      {
-      "src": "files/slides/fa-renal/31.jpg",
+      "src": "files/slides/fa-renal/31.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 31
      },
      {
-      "src": "files/slides/fa-renal/32.jpg",
+      "src": "files/slides/fa-renal/32.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 32
      },
      {
-      "src": "files/slides/fa-renal/41.jpg",
+      "src": "files/slides/fa-renal/41.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 41
      },
      {
-      "src": "files/slides/fa-renal/52.jpg",
+      "src": "files/slides/fa-renal/52.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 52
      }
@@ -1364,22 +1364,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-renal/28.jpg",
+      "src": "files/slides/fa-renal/28.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 28
      },
      {
-      "src": "files/slides/fa-renal/30.jpg",
+      "src": "files/slides/fa-renal/30.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 30
      },
      {
-      "src": "files/slides/fa-renal/34.jpg",
+      "src": "files/slides/fa-renal/34.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 34
      },
      {
-      "src": "files/slides/fa-renal/57.jpg",
+      "src": "files/slides/fa-renal/57.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 57
      }
@@ -1421,22 +1421,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-renal/15.jpg",
+      "src": "files/slides/fa-renal/15.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 15
      },
      {
-      "src": "files/slides/fa-renal/17.jpg",
+      "src": "files/slides/fa-renal/17.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 17
      },
      {
-      "src": "files/slides/fa-renal/25.jpg",
+      "src": "files/slides/fa-renal/25.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 25
      },
      {
-      "src": "files/slides/fa-renal/33.jpg",
+      "src": "files/slides/fa-renal/33.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 33
      }
@@ -1472,22 +1472,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-renal/38.jpg",
+      "src": "files/slides/fa-renal/38.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 38
      },
      {
-      "src": "files/slides/fa-renal/39.jpg",
+      "src": "files/slides/fa-renal/39.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 39
      },
      {
-      "src": "files/slides/fa-renal/40.jpg",
+      "src": "files/slides/fa-renal/40.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 40
      },
      {
-      "src": "files/slides/fa-renal/52.jpg",
+      "src": "files/slides/fa-renal/52.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 52
      }

@@ -26,32 +26,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-pain/39.jpg",
+      "src": "files/slides/physio-pain/39.webp",
       "lec": "Physiology of pain",
       "n": 39
      },
      {
-      "src": "files/slides/physio-pain/40.jpg",
+      "src": "files/slides/physio-pain/40.webp",
       "lec": "Physiology of pain",
       "n": 40
      },
      {
-      "src": "files/slides/physio-pain/41.jpg",
+      "src": "files/slides/physio-pain/41.webp",
       "lec": "Physiology of pain",
       "n": 41
      },
      {
-      "src": "files/slides/physio-pain/44.jpg",
+      "src": "files/slides/physio-pain/44.webp",
       "lec": "Physiology of pain",
       "n": 44
      },
      {
-      "src": "files/slides/physio-pain/49.jpg",
+      "src": "files/slides/physio-pain/49.webp",
       "lec": "Physiology of pain",
       "n": 49
      },
      {
-      "src": "files/slides/physio-pain/34.jpg",
+      "src": "files/slides/physio-pain/34.webp",
       "lec": "Physiology of pain",
       "n": 34
      }
@@ -93,42 +93,42 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-pain/06.jpg",
+      "src": "files/slides/physio-pain/06.webp",
       "lec": "Physiology of pain",
       "n": 6
      },
      {
-      "src": "files/slides/physio-pain/16.jpg",
+      "src": "files/slides/physio-pain/16.webp",
       "lec": "Physiology of pain",
       "n": 16
      },
      {
-      "src": "files/slides/physio-pain/17.jpg",
+      "src": "files/slides/physio-pain/17.webp",
       "lec": "Physiology of pain",
       "n": 17
      },
      {
-      "src": "files/slides/physio-pain/23.jpg",
+      "src": "files/slides/physio-pain/23.webp",
       "lec": "Physiology of pain",
       "n": 23
      },
      {
-      "src": "files/slides/physio-pain/26.jpg",
+      "src": "files/slides/physio-pain/26.webp",
       "lec": "Physiology of pain",
       "n": 26
      },
      {
-      "src": "files/slides/physio-pain/51.jpg",
+      "src": "files/slides/physio-pain/51.webp",
       "lec": "Physiology of pain",
       "n": 51
      },
      {
-      "src": "files/slides/physio-pain/57.jpg",
+      "src": "files/slides/physio-pain/57.webp",
       "lec": "Physiology of pain",
       "n": 57
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/09.jpg",
+      "src": "files/slides/anat3-ascending-tracts/09.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 9
      }
@@ -170,22 +170,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-pain/11.jpg",
+      "src": "files/slides/physio-pain/11.webp",
       "lec": "Physiology of pain",
       "n": 11
      },
      {
-      "src": "files/slides/physio-pain/17.jpg",
+      "src": "files/slides/physio-pain/17.webp",
       "lec": "Physiology of pain",
       "n": 17
      },
      {
-      "src": "files/slides/physio-pain/55.jpg",
+      "src": "files/slides/physio-pain/55.webp",
       "lec": "Physiology of pain",
       "n": 55
      },
      {
-      "src": "files/slides/physio-pain/16.jpg",
+      "src": "files/slides/physio-pain/16.webp",
       "lec": "Physiology of pain",
       "n": 16
      }
@@ -227,22 +227,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-pain/19.jpg",
+      "src": "files/slides/physio-pain/19.webp",
       "lec": "Physiology of pain",
       "n": 19
      },
      {
-      "src": "files/slides/physio-pain/18.jpg",
+      "src": "files/slides/physio-pain/18.webp",
       "lec": "Physiology of pain",
       "n": 18
      },
      {
-      "src": "files/slides/physio-pain/10.jpg",
+      "src": "files/slides/physio-pain/10.webp",
       "lec": "Physiology of pain",
       "n": 10
      },
      {
-      "src": "files/slides/physio-pain/51.jpg",
+      "src": "files/slides/physio-pain/51.webp",
       "lec": "Physiology of pain",
       "n": 51
      }
@@ -284,32 +284,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-pain/41.jpg",
+      "src": "files/slides/physio-pain/41.webp",
       "lec": "Physiology of pain",
       "n": 41
      },
      {
-      "src": "files/slides/physio-pain/42.jpg",
+      "src": "files/slides/physio-pain/42.webp",
       "lec": "Physiology of pain",
       "n": 42
      },
      {
-      "src": "files/slides/physio-pain/17.jpg",
+      "src": "files/slides/physio-pain/17.webp",
       "lec": "Physiology of pain",
       "n": 17
      },
      {
-      "src": "files/slides/physio-pain/34.jpg",
+      "src": "files/slides/physio-pain/34.webp",
       "lec": "Physiology of pain",
       "n": 34
      },
      {
-      "src": "files/slides/physio-pain/44.jpg",
+      "src": "files/slides/physio-pain/44.webp",
       "lec": "Physiology of pain",
       "n": 44
      },
      {
-      "src": "files/slides/physio-pain/27.jpg",
+      "src": "files/slides/physio-pain/27.webp",
       "lec": "Physiology of pain",
       "n": 27
      }
@@ -351,22 +351,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-pain/38.jpg",
+      "src": "files/slides/physio-pain/38.webp",
       "lec": "Physiology of pain",
       "n": 38
      },
      {
-      "src": "files/slides/physio-pain/51.jpg",
+      "src": "files/slides/physio-pain/51.webp",
       "lec": "Physiology of pain",
       "n": 51
      },
      {
-      "src": "files/slides/physio-pain/18.jpg",
+      "src": "files/slides/physio-pain/18.webp",
       "lec": "Physiology of pain",
       "n": 18
      },
      {
-      "src": "files/slides/physio-pain/32.jpg",
+      "src": "files/slides/physio-pain/32.webp",
       "lec": "Physiology of pain",
       "n": 32
      }
@@ -402,17 +402,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-stress/09.jpg",
+      "src": "files/slides/physio-stress/09.webp",
       "lec": "Physiology of stress, 2025-2026 slides",
       "n": 9
      },
      {
-      "src": "files/slides/physio-stress/13.jpg",
+      "src": "files/slides/physio-stress/13.webp",
       "lec": "Physiology of stress, 2025-2026 slides",
       "n": 13
      },
      {
-      "src": "files/slides/physio-stress/15.jpg",
+      "src": "files/slides/physio-stress/15.webp",
       "lec": "Physiology of stress, 2025-2026 slides",
       "n": 15
      }
@@ -454,22 +454,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-stress/16.jpg",
+      "src": "files/slides/physio-stress/16.webp",
       "lec": "Physiology of stress, 2025-2026 slides",
       "n": 16
      },
      {
-      "src": "files/slides/physio-stress/17.jpg",
+      "src": "files/slides/physio-stress/17.webp",
       "lec": "Physiology of stress, 2025-2026 slides",
       "n": 17
      },
      {
-      "src": "files/slides/physio-stress/15.jpg",
+      "src": "files/slides/physio-stress/15.webp",
       "lec": "Physiology of stress, 2025-2026 slides",
       "n": 15
      },
      {
-      "src": "files/slides/physio-stress/20.jpg",
+      "src": "files/slides/physio-stress/20.webp",
       "lec": "Physiology of stress, 2025-2026 slides",
       "n": 20
      }
@@ -511,22 +511,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-stress/18.jpg",
+      "src": "files/slides/physio-stress/18.webp",
       "lec": "Physiology of stress, 2025-2026 slides",
       "n": 18
      },
      {
-      "src": "files/slides/physio-stress/20.jpg",
+      "src": "files/slides/physio-stress/20.webp",
       "lec": "Physiology of stress, 2025-2026 slides",
       "n": 20
      },
      {
-      "src": "files/slides/physio-stress/17.jpg",
+      "src": "files/slides/physio-stress/17.webp",
       "lec": "Physiology of stress, 2025-2026 slides",
       "n": 17
      },
      {
-      "src": "files/slides/physio-stress/23.jpg",
+      "src": "files/slides/physio-stress/23.webp",
       "lec": "Physiology of stress, 2025-2026 slides",
       "n": 23
      }
@@ -568,27 +568,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-stress/26.jpg",
+      "src": "files/slides/physio-stress/26.webp",
       "lec": "Physiology of stress, 2025-2026 slides",
       "n": 26
      },
      {
-      "src": "files/slides/physio-stress/23.jpg",
+      "src": "files/slides/physio-stress/23.webp",
       "lec": "Physiology of stress, 2025-2026 slides",
       "n": 23
      },
      {
-      "src": "files/slides/physio-stress/20.jpg",
+      "src": "files/slides/physio-stress/20.webp",
       "lec": "Physiology of stress, 2025-2026 slides",
       "n": 20
      },
      {
-      "src": "files/slides/physio-stress/18.jpg",
+      "src": "files/slides/physio-stress/18.webp",
       "lec": "Physiology of stress, 2025-2026 slides",
       "n": 18
      },
      {
-      "src": "files/slides/physio-stress/21.jpg",
+      "src": "files/slides/physio-stress/21.webp",
       "lec": "Physiology of stress, 2025-2026 slides",
       "n": 21
      }
@@ -630,17 +630,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-vision/13.jpg",
+      "src": "files/slides/physio-vision/13.webp",
       "lec": "Physiology of vision",
       "n": 13
      },
      {
-      "src": "files/slides/physio-vision/14.jpg",
+      "src": "files/slides/physio-vision/14.webp",
       "lec": "Physiology of vision",
       "n": 14
      },
      {
-      "src": "files/slides/physio-vision/11.jpg",
+      "src": "files/slides/physio-vision/11.webp",
       "lec": "Physiology of vision",
       "n": 11
      }
@@ -682,22 +682,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-vision/23.jpg",
+      "src": "files/slides/physio-vision/23.webp",
       "lec": "Physiology of vision",
       "n": 23
      },
      {
-      "src": "files/slides/physio-vision/24.jpg",
+      "src": "files/slides/physio-vision/24.webp",
       "lec": "Physiology of vision",
       "n": 24
      },
      {
-      "src": "files/slides/physio-vision/25.jpg",
+      "src": "files/slides/physio-vision/25.webp",
       "lec": "Physiology of vision",
       "n": 25
      },
      {
-      "src": "files/slides/physio-vision/27.jpg",
+      "src": "files/slides/physio-vision/27.webp",
       "lec": "Physiology of vision",
       "n": 27
      }
@@ -739,12 +739,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-vision/18.jpg",
+      "src": "files/slides/physio-vision/18.webp",
       "lec": "Physiology of vision",
       "n": 18
      },
      {
-      "src": "files/slides/physio-vision/20.jpg",
+      "src": "files/slides/physio-vision/20.webp",
       "lec": "Physiology of vision",
       "n": 20
      }
@@ -786,17 +786,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-vision/30.jpg",
+      "src": "files/slides/physio-vision/30.webp",
       "lec": "Physiology of vision",
       "n": 30
      },
      {
-      "src": "files/slides/physio-vision/34.jpg",
+      "src": "files/slides/physio-vision/34.webp",
       "lec": "Physiology of vision",
       "n": 34
      },
      {
-      "src": "files/slides/physio-vision/31.jpg",
+      "src": "files/slides/physio-vision/31.webp",
       "lec": "Physiology of vision",
       "n": 31
      }
@@ -838,17 +838,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-vision/14.jpg",
+      "src": "files/slides/physio-vision/14.webp",
       "lec": "Physiology of vision",
       "n": 14
      },
      {
-      "src": "files/slides/physio-vision/15.jpg",
+      "src": "files/slides/physio-vision/15.webp",
       "lec": "Physiology of vision",
       "n": 15
      },
      {
-      "src": "files/slides/physio-vision/13.jpg",
+      "src": "files/slides/physio-vision/13.webp",
       "lec": "Physiology of vision",
       "n": 13
      }
@@ -890,27 +890,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-vision/25.jpg",
+      "src": "files/slides/physio-vision/25.webp",
       "lec": "Physiology of vision",
       "n": 25
      },
      {
-      "src": "files/slides/physio-vision/26.jpg",
+      "src": "files/slides/physio-vision/26.webp",
       "lec": "Physiology of vision",
       "n": 26
      },
      {
-      "src": "files/slides/physio-vision/23.jpg",
+      "src": "files/slides/physio-vision/23.webp",
       "lec": "Physiology of vision",
       "n": 23
      },
      {
-      "src": "files/slides/physio-vision/24.jpg",
+      "src": "files/slides/physio-vision/24.webp",
       "lec": "Physiology of vision",
       "n": 24
      },
      {
-      "src": "files/slides/physio-vision/27.jpg",
+      "src": "files/slides/physio-vision/27.webp",
       "lec": "Physiology of vision",
       "n": 27
      }
@@ -946,22 +946,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-vestibular/15.jpg",
+      "src": "files/slides/physio-vestibular/15.webp",
       "lec": "The vestibular system",
       "n": 15
      },
      {
-      "src": "files/slides/physio-vestibular/16.jpg",
+      "src": "files/slides/physio-vestibular/16.webp",
       "lec": "The vestibular system",
       "n": 16
      },
      {
-      "src": "files/slides/physio-vestibular/13.jpg",
+      "src": "files/slides/physio-vestibular/13.webp",
       "lec": "The vestibular system",
       "n": 13
      },
      {
-      "src": "files/slides/physio-vestibular/09.jpg",
+      "src": "files/slides/physio-vestibular/09.webp",
       "lec": "The vestibular system",
       "n": 9
      }
@@ -1003,22 +1003,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-vestibular/09.jpg",
+      "src": "files/slides/physio-vestibular/09.webp",
       "lec": "The vestibular system",
       "n": 9
      },
      {
-      "src": "files/slides/physio-vestibular/17.jpg",
+      "src": "files/slides/physio-vestibular/17.webp",
       "lec": "The vestibular system",
       "n": 17
      },
      {
-      "src": "files/slides/physio-vestibular/15.jpg",
+      "src": "files/slides/physio-vestibular/15.webp",
       "lec": "The vestibular system",
       "n": 15
      },
      {
-      "src": "files/slides/physio-vestibular/11.jpg",
+      "src": "files/slides/physio-vestibular/11.webp",
       "lec": "The vestibular system",
       "n": 11
      }
@@ -1060,22 +1060,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-vestibular/25.jpg",
+      "src": "files/slides/physio-vestibular/25.webp",
       "lec": "The vestibular system",
       "n": 25
      },
      {
-      "src": "files/slides/physio-vestibular/23.jpg",
+      "src": "files/slides/physio-vestibular/23.webp",
       "lec": "The vestibular system",
       "n": 23
      },
      {
-      "src": "files/slides/physio-vestibular/24.jpg",
+      "src": "files/slides/physio-vestibular/24.webp",
       "lec": "The vestibular system",
       "n": 24
      },
      {
-      "src": "files/slides/physio-vestibular/09.jpg",
+      "src": "files/slides/physio-vestibular/09.webp",
       "lec": "The vestibular system",
       "n": 9
      }
@@ -1117,17 +1117,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-vestibular/11.jpg",
+      "src": "files/slides/physio-vestibular/11.webp",
       "lec": "The vestibular system",
       "n": 11
      },
      {
-      "src": "files/slides/physio-vestibular/14.jpg",
+      "src": "files/slides/physio-vestibular/14.webp",
       "lec": "The vestibular system",
       "n": 14
      },
      {
-      "src": "files/slides/physio-vestibular/15.jpg",
+      "src": "files/slides/physio-vestibular/15.webp",
       "lec": "The vestibular system",
       "n": 15
      }
@@ -1163,22 +1163,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-hearing/05.jpg",
+      "src": "files/slides/physio-hearing/05.webp",
       "lec": "Physiology of hearing",
       "n": 5
      },
      {
-      "src": "files/slides/physio-hearing/06.jpg",
+      "src": "files/slides/physio-hearing/06.webp",
       "lec": "Physiology of hearing",
       "n": 6
      },
      {
-      "src": "files/slides/physio-hearing/07.jpg",
+      "src": "files/slides/physio-hearing/07.webp",
       "lec": "Physiology of hearing",
       "n": 7
      },
      {
-      "src": "files/slides/physio-hearing/10.jpg",
+      "src": "files/slides/physio-hearing/10.webp",
       "lec": "Physiology of hearing",
       "n": 10
      }
@@ -1220,17 +1220,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-hearing/12.jpg",
+      "src": "files/slides/physio-hearing/12.webp",
       "lec": "Physiology of hearing",
       "n": 12
      },
      {
-      "src": "files/slides/physio-hearing/13.jpg",
+      "src": "files/slides/physio-hearing/13.webp",
       "lec": "Physiology of hearing",
       "n": 13
      },
      {
-      "src": "files/slides/physio-hearing/14.jpg",
+      "src": "files/slides/physio-hearing/14.webp",
       "lec": "Physiology of hearing",
       "n": 14
      }
@@ -1272,12 +1272,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-hearing/07.jpg",
+      "src": "files/slides/physio-hearing/07.webp",
       "lec": "Physiology of hearing",
       "n": 7
      },
      {
-      "src": "files/slides/physio-hearing/10.jpg",
+      "src": "files/slides/physio-hearing/10.webp",
       "lec": "Physiology of hearing",
       "n": 10
      }
@@ -1313,27 +1313,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-taste-smell/12.jpg",
+      "src": "files/slides/physio-taste-smell/12.webp",
       "lec": "Taste and olfaction",
       "n": 12
      },
      {
-      "src": "files/slides/physio-taste-smell/10.jpg",
+      "src": "files/slides/physio-taste-smell/10.webp",
       "lec": "Taste and olfaction",
       "n": 10
      },
      {
-      "src": "files/slides/physio-taste-smell/11.jpg",
+      "src": "files/slides/physio-taste-smell/11.webp",
       "lec": "Taste and olfaction",
       "n": 11
      },
      {
-      "src": "files/slides/physio-taste-smell/16.jpg",
+      "src": "files/slides/physio-taste-smell/16.webp",
       "lec": "Taste and olfaction",
       "n": 16
      },
      {
-      "src": "files/slides/physio-taste-smell/21.jpg",
+      "src": "files/slides/physio-taste-smell/21.webp",
       "lec": "Taste and olfaction",
       "n": 21
      }
@@ -1375,12 +1375,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-taste-smell/15.jpg",
+      "src": "files/slides/physio-taste-smell/15.webp",
       "lec": "Taste and olfaction",
       "n": 15
      },
      {
-      "src": "files/slides/physio-taste-smell/16.jpg",
+      "src": "files/slides/physio-taste-smell/16.webp",
       "lec": "Taste and olfaction",
       "n": 16
      }
@@ -1422,22 +1422,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-taste-smell/22.jpg",
+      "src": "files/slides/physio-taste-smell/22.webp",
       "lec": "Taste and olfaction",
       "n": 22
      },
      {
-      "src": "files/slides/physio-taste-smell/19.jpg",
+      "src": "files/slides/physio-taste-smell/19.webp",
       "lec": "Taste and olfaction",
       "n": 19
      },
      {
-      "src": "files/slides/physio-taste-smell/25.jpg",
+      "src": "files/slides/physio-taste-smell/25.webp",
       "lec": "Taste and olfaction",
       "n": 25
      },
      {
-      "src": "files/slides/physio-taste-smell/17.jpg",
+      "src": "files/slides/physio-taste-smell/17.webp",
       "lec": "Taste and olfaction",
       "n": 17
      }
@@ -1479,22 +1479,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-taste-smell/24.jpg",
+      "src": "files/slides/physio-taste-smell/24.webp",
       "lec": "Taste and olfaction",
       "n": 24
      },
      {
-      "src": "files/slides/physio-taste-smell/25.jpg",
+      "src": "files/slides/physio-taste-smell/25.webp",
       "lec": "Taste and olfaction",
       "n": 25
      },
      {
-      "src": "files/slides/physio-taste-smell/14.jpg",
+      "src": "files/slides/physio-taste-smell/14.webp",
       "lec": "Taste and olfaction",
       "n": 14
      },
      {
-      "src": "files/slides/physio-taste-smell/06.jpg",
+      "src": "files/slides/physio-taste-smell/06.webp",
       "lec": "Taste and olfaction",
       "n": 6
      }

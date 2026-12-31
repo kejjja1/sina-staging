@@ -27,22 +27,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-thyroid/20.jpg",
+      "src": "files/slides/semio-endo-thyroid/20.webp",
       "lec": "Thyroid semiology",
       "n": 20
      },
      {
-      "src": "files/slides/semio-endo-thyroid/25.jpg",
+      "src": "files/slides/semio-endo-thyroid/25.webp",
       "lec": "Thyroid semiology",
       "n": 25
      },
      {
-      "src": "files/slides/biochem-thyroid/30.jpg",
+      "src": "files/slides/biochem-thyroid/30.webp",
       "lec": "Thyroid hormones",
       "n": 30
      },
      {
-      "src": "files/slides/biochem-thyroid/32.jpg",
+      "src": "files/slides/biochem-thyroid/32.webp",
       "lec": "Thyroid hormones",
       "n": 32
      }
@@ -85,37 +85,37 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-pituitary/04.jpg",
+      "src": "files/slides/semio-endo-pituitary/04.webp",
       "lec": "Pituitary semiology",
       "n": 4
      },
      {
-      "src": "files/slides/semio-endo-pituitary/22.jpg",
+      "src": "files/slides/semio-endo-pituitary/22.webp",
       "lec": "Pituitary semiology",
       "n": 22
      },
      {
-      "src": "files/slides/semio-endo-pituitary/24.jpg",
+      "src": "files/slides/semio-endo-pituitary/24.webp",
       "lec": "Pituitary semiology",
       "n": 24
      },
      {
-      "src": "files/slides/semio-endo-pituitary/35.jpg",
+      "src": "files/slides/semio-endo-pituitary/35.webp",
       "lec": "Pituitary semiology",
       "n": 35
      },
      {
-      "src": "files/slides/biochem-water/17.jpg",
+      "src": "files/slides/biochem-water/17.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-water/21.jpg",
+      "src": "files/slides/biochem-water/21.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 21
      },
      {
-      "src": "files/slides/biochem-water/29.jpg",
+      "src": "files/slides/biochem-water/29.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 29
      }
@@ -158,32 +158,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-diarrhoea/04.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/04.webp",
       "lec": "Diarrhoea",
       "n": 4
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/18.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/18.webp",
       "lec": "Diarrhoea",
       "n": 18
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/19.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/19.webp",
       "lec": "Diarrhoea",
       "n": 19
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/20.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/20.webp",
       "lec": "Diarrhoea",
       "n": 20
      },
      {
-      "src": "files/slides/biochem-water/23.jpg",
+      "src": "files/slides/biochem-water/23.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 23
      },
      {
-      "src": "files/slides/biochem-water/24.jpg",
+      "src": "files/slides/biochem-water/24.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 24
      }
@@ -226,22 +226,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-arrhythmia/11.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/11.webp",
       "lec": "Arrhythmias",
       "n": 11
      },
      {
-      "src": "files/slides/semio-cv-arrhythmia/12.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/12.webp",
       "lec": "Arrhythmias",
       "n": 12
      },
      {
-      "src": "files/slides/biochem-water/22.jpg",
+      "src": "files/slides/biochem-water/22.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 22
      },
      {
-      "src": "files/slides/biochem-water/24.jpg",
+      "src": "files/slides/biochem-water/24.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 24
      }
@@ -284,27 +284,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-lhf/02.jpg",
+      "src": "files/slides/semio-cv-lhf/02.webp",
       "lec": "Left heart failure",
       "n": 2
      },
      {
-      "src": "files/slides/semio-cv-lhf/22.jpg",
+      "src": "files/slides/semio-cv-lhf/22.webp",
       "lec": "Left heart failure",
       "n": 22
      },
      {
-      "src": "files/slides/semio-cv-lhf/23.jpg",
+      "src": "files/slides/semio-cv-lhf/23.webp",
       "lec": "Left heart failure",
       "n": 23
      },
      {
-      "src": "files/slides/biochem-cardiac/04.jpg",
+      "src": "files/slides/biochem-cardiac/04.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 4
      },
      {
-      "src": "files/slides/biochem-cardiac/09.jpg",
+      "src": "files/slides/biochem-cardiac/09.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 9
      }
@@ -347,37 +347,37 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-angina/05.jpg",
+      "src": "files/slides/semio-cv-angina/05.webp",
       "lec": "Angina pectoris",
       "n": 5
      },
      {
-      "src": "files/slides/semio-cv-angina/13.jpg",
+      "src": "files/slides/semio-cv-angina/13.webp",
       "lec": "Angina pectoris",
       "n": 13
      },
      {
-      "src": "files/slides/semio-cv-angina/15.jpg",
+      "src": "files/slides/semio-cv-angina/15.webp",
       "lec": "Angina pectoris",
       "n": 15
      },
      {
-      "src": "files/slides/semio-cv-angina/20.jpg",
+      "src": "files/slides/semio-cv-angina/20.webp",
       "lec": "Angina pectoris",
       "n": 20
      },
      {
-      "src": "files/slides/semio-cv-angina/23.jpg",
+      "src": "files/slides/semio-cv-angina/23.webp",
       "lec": "Angina pectoris",
       "n": 23
      },
      {
-      "src": "files/slides/biochem-cardiac/06.jpg",
+      "src": "files/slides/biochem-cardiac/06.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-cardiac/08.jpg",
+      "src": "files/slides/biochem-cardiac/08.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 8
      }
@@ -420,22 +420,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-adrenal/71.jpg",
+      "src": "files/slides/semio-endo-adrenal/71.webp",
       "lec": "Adrenal semiology",
       "n": 71
      },
      {
-      "src": "files/slides/semio-endo-adrenal/73.jpg",
+      "src": "files/slides/semio-endo-adrenal/73.webp",
       "lec": "Adrenal semiology",
       "n": 73
      },
      {
-      "src": "files/slides/semio-endo-adrenal/75.jpg",
+      "src": "files/slides/semio-endo-adrenal/75.webp",
       "lec": "Adrenal semiology",
       "n": 75
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/08.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/08.webp",
       "lec": "Adrenal medulla hormones",
       "n": 8
      }
@@ -478,22 +478,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-ascites/24.jpg",
+      "src": "files/slides/semio-gi-ascites/24.webp",
       "lec": "Ascites",
       "n": 24
      },
      {
-      "src": "files/slides/semio-gi-ascites/32.jpg",
+      "src": "files/slides/semio-gi-ascites/32.webp",
       "lec": "Ascites",
       "n": 32
      },
      {
-      "src": "files/slides/semio-gi-ascites/33.jpg",
+      "src": "files/slides/semio-gi-ascites/33.webp",
       "lec": "Ascites",
       "n": 33
      },
      {
-      "src": "files/slides/biochem-hepatic/46.jpg",
+      "src": "files/slides/biochem-hepatic/46.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 46
      }

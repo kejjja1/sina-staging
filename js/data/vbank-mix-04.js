@@ -27,32 +27,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/56.jpg",
+      "src": "files/slides/anat3-ear-1/56.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 56
      },
      {
-      "src": "files/slides/anat3-ear-1/39.jpg",
+      "src": "files/slides/anat3-ear-1/39.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 39
      },
      {
-      "src": "files/slides/anat3-oral-cavity/15.jpg",
+      "src": "files/slides/anat3-oral-cavity/15.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 15
      },
      {
-      "src": "files/slides/physio-pain/39.jpg",
+      "src": "files/slides/physio-pain/39.webp",
       "lec": "Physiology of pain",
       "n": 39
      },
      {
-      "src": "files/slides/physio-pain/40.jpg",
+      "src": "files/slides/physio-pain/40.webp",
       "lec": "Physiology of pain",
       "n": 40
      },
      {
-      "src": "files/slides/physio-pain/34.jpg",
+      "src": "files/slides/physio-pain/34.webp",
       "lec": "Physiology of pain",
       "n": 34
      }
@@ -95,27 +95,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-2/21.jpg",
+      "src": "files/slides/anat3-ear-2/21.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 21
      },
      {
-      "src": "files/slides/anat3-ear-2/34.jpg",
+      "src": "files/slides/anat3-ear-2/34.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 34
      },
      {
-      "src": "files/slides/physio-vestibular/09.jpg",
+      "src": "files/slides/physio-vestibular/09.webp",
       "lec": "The vestibular system",
       "n": 9
      },
      {
-      "src": "files/slides/physio-vestibular/19.jpg",
+      "src": "files/slides/physio-vestibular/19.webp",
       "lec": "The vestibular system",
       "n": 19
      },
      {
-      "src": "files/slides/physio-vestibular/23.jpg",
+      "src": "files/slides/physio-vestibular/23.webp",
       "lec": "The vestibular system",
       "n": 23
      }
@@ -158,22 +158,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-orbit/17.jpg",
+      "src": "files/slides/anat3-orbit/17.webp",
       "lec": "The orbit: osteology and myology",
       "n": 17
      },
      {
-      "src": "files/slides/anat3-orbit/25.jpg",
+      "src": "files/slides/anat3-orbit/25.webp",
       "lec": "The orbit: osteology and myology",
       "n": 25
      },
      {
-      "src": "files/slides/physio-vision/14.jpg",
+      "src": "files/slides/physio-vision/14.webp",
       "lec": "Physiology of vision",
       "n": 14
      },
      {
-      "src": "files/slides/physio-vision/15.jpg",
+      "src": "files/slides/physio-vision/15.webp",
       "lec": "Physiology of vision",
       "n": 15
      }
@@ -216,17 +216,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-facial-muscles/05.jpg",
+      "src": "files/slides/anat3-facial-muscles/05.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 5
      },
      {
-      "src": "files/slides/anat3-facial-muscles/16.jpg",
+      "src": "files/slides/anat3-facial-muscles/16.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 16
      },
      {
-      "src": "files/slides/physio-vision/09.jpg",
+      "src": "files/slides/physio-vision/09.webp",
       "lec": "Physiology of vision",
       "n": 9
      }
@@ -269,17 +269,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/34.jpg",
+      "src": "files/slides/anat3-thyroid/34.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 34
      },
      {
-      "src": "files/slides/anat3-thyroid/28.jpg",
+      "src": "files/slides/anat3-thyroid/28.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 28
      },
      {
-      "src": "files/slides/physio-muscle-2/15.jpg",
+      "src": "files/slides/physio-muscle-2/15.webp",
       "lec": "Muscle physiology, part II",
       "n": 15
      }
@@ -322,22 +322,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-descending-tracts/28.jpg",
+      "src": "files/slides/anat3-descending-tracts/28.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 28
      },
      {
-      "src": "files/slides/anat3-descending-tracts/29.jpg",
+      "src": "files/slides/anat3-descending-tracts/29.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 29
      },
      {
-      "src": "files/slides/physio-pain/08.jpg",
+      "src": "files/slides/physio-pain/08.webp",
       "lec": "Physiology of pain",
       "n": 8
      },
      {
-      "src": "files/slides/physio-pain/27.jpg",
+      "src": "files/slides/physio-pain/27.webp",
       "lec": "Physiology of pain",
       "n": 27
      }
@@ -380,22 +380,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/10.jpg",
+      "src": "files/slides/anat3-diencephalon/10.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-diencephalon/14.jpg",
+      "src": "files/slides/anat3-diencephalon/14.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-diencephalon/16.jpg",
+      "src": "files/slides/anat3-diencephalon/16.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 16
      },
      {
-      "src": "files/slides/physio-pain/46.jpg",
+      "src": "files/slides/physio-pain/46.webp",
       "lec": "Physiology of pain",
       "n": 46
      }
@@ -438,22 +438,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply-cns/23.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/23.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/24.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/24.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 24
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/40.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/40.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 40
      },
      {
-      "src": "files/slides/physio-pain/27.jpg",
+      "src": "files/slides/physio-pain/27.webp",
       "lec": "Physiology of pain",
       "n": 27
      }
@@ -496,22 +496,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebellum/29.jpg",
+      "src": "files/slides/anat3-cerebellum/29.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 29
      },
      {
-      "src": "files/slides/anat3-cerebellum/30.jpg",
+      "src": "files/slides/anat3-cerebellum/30.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 30
      },
      {
-      "src": "files/slides/physio-vestibular/09.jpg",
+      "src": "files/slides/physio-vestibular/09.webp",
       "lec": "The vestibular system",
       "n": 9
      },
      {
-      "src": "files/slides/physio-vestibular/25.jpg",
+      "src": "files/slides/physio-vestibular/25.webp",
       "lec": "The vestibular system",
       "n": 25
      }
@@ -554,17 +554,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-orbital-appendages/25.jpg",
+      "src": "files/slides/anat3-orbital-appendages/25.webp",
       "lec": "Anatomy of the orbital appendages",
       "n": 25
      },
      {
-      "src": "files/slides/physio-taste-smell/10.jpg",
+      "src": "files/slides/physio-taste-smell/10.webp",
       "lec": "Taste and olfaction",
       "n": 10
      },
      {
-      "src": "files/slides/physio-taste-smell/17.jpg",
+      "src": "files/slides/physio-taste-smell/17.webp",
       "lec": "Taste and olfaction",
       "n": 17
      }
@@ -607,27 +607,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-skull-tutorial/12.jpg",
+      "src": "files/slides/anat3-skull-tutorial/12.webp",
       "lec": "Neuroanatomy tutorial: osteology of the skull",
       "n": 12
      },
      {
-      "src": "files/slides/physio-pain/08.jpg",
+      "src": "files/slides/physio-pain/08.webp",
       "lec": "Physiology of pain",
       "n": 8
      },
      {
-      "src": "files/slides/physio-pain/09.jpg",
+      "src": "files/slides/physio-pain/09.webp",
       "lec": "Physiology of pain",
       "n": 9
      },
      {
-      "src": "files/slides/physio-pain/16.jpg",
+      "src": "files/slides/physio-pain/16.webp",
       "lec": "Physiology of pain",
       "n": 16
      },
      {
-      "src": "files/slides/physio-pain/23.jpg",
+      "src": "files/slides/physio-pain/23.webp",
       "lec": "Physiology of pain",
       "n": 23
      }

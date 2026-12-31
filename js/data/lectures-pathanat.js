@@ -203,12 +203,12 @@ SINA.lectures["pathanat-intro"] = {
    "why": "Pathology is defined as the study of structural and functional changes caused by disease.",
    "slides": [
     {
-     "src": "files/slides/pathanat-intro/13.jpg",
+     "src": "files/slides/pathanat-intro/13.webp",
      "lec": "Introduction to pathology",
      "n": 13
     },
     {
-     "src": "files/slides/pathanat-intro/44.jpg",
+     "src": "files/slides/pathanat-intro/44.webp",
      "lec": "Introduction to pathology",
      "n": 44
     }
@@ -226,7 +226,7 @@ SINA.lectures["pathanat-intro"] = {
    "why": "Virchow founded cellular pathology; Morgagni had earlier linked disease to organ-level changes.",
    "slides": [
     {
-     "src": "files/slides/pathanat-intro/10.jpg",
+     "src": "files/slides/pathanat-intro/10.webp",
      "lec": "Introduction to pathology",
      "n": 10
     }
@@ -244,7 +244,7 @@ SINA.lectures["pathanat-intro"] = {
    "why": "A known cause is 'primary'; an unknown cause is 'idiopathic'.",
    "slides": [
     {
-     "src": "files/slides/pathanat-intro/39.jpg",
+     "src": "files/slides/pathanat-intro/39.webp",
      "lec": "Introduction to pathology",
      "n": 39
     }
@@ -262,12 +262,12 @@ SINA.lectures["pathanat-intro"] = {
    "why": "Pathogenesis (pathos + genesis) is the mechanism/development of the disease process.",
    "slides": [
     {
-     "src": "files/slides/pathanat-intro/41.jpg",
+     "src": "files/slides/pathanat-intro/41.webp",
      "lec": "Introduction to pathology",
      "n": 41
     },
     {
-     "src": "files/slides/pathanat-intro/42.jpg",
+     "src": "files/slides/pathanat-intro/42.webp",
      "lec": "Introduction to pathology",
      "n": 42
     }
@@ -285,7 +285,7 @@ SINA.lectures["pathanat-intro"] = {
    "why": "An elementary lesion is damage to one structure; several combined form a lesional complex.",
    "slides": [
     {
-     "src": "files/slides/pathanat-intro/46.jpg",
+     "src": "files/slides/pathanat-intro/46.webp",
      "lec": "Introduction to pathology",
      "n": 46
     }
@@ -303,7 +303,7 @@ SINA.lectures["pathanat-intro"] = {
    "why": "Naked-eye/magnifying-glass examination is macroscopic pathology; microscope on tissue is histology, on cells is cytology.",
    "slides": [
     {
-     "src": "files/slides/pathanat-intro/18.jpg",
+     "src": "files/slides/pathanat-intro/18.webp",
      "lec": "Introduction to pathology",
      "n": 18
     }
@@ -321,12 +321,12 @@ SINA.lectures["pathanat-intro"] = {
    "why": "General pathology explores basic mechanisms; systematic pathology applies them organ by organ.",
    "slides": [
     {
-     "src": "files/slides/pathanat-intro/28.jpg",
+     "src": "files/slides/pathanat-intro/28.webp",
      "lec": "Introduction to pathology",
      "n": 28
     },
     {
-     "src": "files/slides/pathanat-intro/29.jpg",
+     "src": "files/slides/pathanat-intro/29.webp",
      "lec": "Introduction to pathology",
      "n": 29
     }
@@ -344,7 +344,7 @@ SINA.lectures["pathanat-intro"] = {
    "why": "Vesalius's Renaissance work corrected Galenic anatomy through direct dissection.",
    "slides": [
     {
-     "src": "files/slides/pathanat-intro/09.jpg",
+     "src": "files/slides/pathanat-intro/09.webp",
      "lec": "Introduction to pathology",
      "n": 9
     }
@@ -362,12 +362,12 @@ SINA.lectures["pathanat-intro"] = {
    "why": "Diagnosis requires correlating morphological findings with the clinical picture.",
    "slides": [
     {
-     "src": "files/slides/pathanat-intro/53.jpg",
+     "src": "files/slides/pathanat-intro/53.webp",
      "lec": "Introduction to pathology",
      "n": 53
     },
     {
-     "src": "files/slides/pathanat-intro/54.jpg",
+     "src": "files/slides/pathanat-intro/54.webp",
      "lec": "Introduction to pathology",
      "n": 54
     }
@@ -385,7 +385,7 @@ SINA.lectures["pathanat-intro"] = {
    "why": "Acquired causes include infectious, nutritional, chemical and physical factors, as opposed to genetic causes.",
    "slides": [
     {
-     "src": "files/slides/pathanat-intro/40.jpg",
+     "src": "files/slides/pathanat-intro/40.webp",
      "lec": "Introduction to pathology",
      "n": 40
     }
@@ -403,7 +403,7 @@ SINA.lectures["pathanat-intro"] = {
    "why": "Pasteur and Koch established that microorganisms cause many diseases (germ theory).",
    "slides": [
     {
-     "src": "files/slides/pathanat-intro/10.jpg",
+     "src": "files/slides/pathanat-intro/10.webp",
      "lec": "Introduction to pathology",
      "n": 10
     }
@@ -421,7 +421,7 @@ SINA.lectures["pathanat-intro"] = {
    "why": "Van Leeuwenhoek's microscopy opened cellular-level observation central to pathology.",
    "slides": [
     {
-     "src": "files/slides/pathanat-intro/10.jpg",
+     "src": "files/slides/pathanat-intro/10.webp",
      "lec": "Introduction to pathology",
      "n": 10
     }
@@ -439,7 +439,7 @@ SINA.lectures["pathanat-intro"] = {
    "why": "Unlike general medical analyses (open to biologist physicians or pharmacists), anatomical pathology is a pathologist-physician's role.",
    "slides": [
     {
-     "src": "files/slides/pathanat-intro/14.jpg",
+     "src": "files/slides/pathanat-intro/14.webp",
      "lec": "Introduction to pathology",
      "n": 14
     }
@@ -457,7 +457,7 @@ SINA.lectures["pathanat-intro"] = {
    "why": "These are additional techniques that complement the core morphological/microscopic analysis.",
    "slides": [
     {
-     "src": "files/slides/pathanat-intro/56.jpg",
+     "src": "files/slides/pathanat-intro/56.webp",
      "lec": "Introduction to pathology",
      "n": 56
     }
@@ -475,7 +475,7 @@ SINA.lectures["pathanat-intro"] = {
    "why": "Autopsia means 'to see for oneself'; scientific autopsies date from about 300 BC.",
    "slides": [
     {
-     "src": "files/slides/pathanat-intro/07.jpg",
+     "src": "files/slides/pathanat-intro/07.webp",
      "lec": "Introduction to pathology",
      "n": 7
     }
@@ -493,7 +493,7 @@ SINA.lectures["pathanat-intro"] = {
    "why": "Through the religious practice of mummification.",
    "slides": [
     {
-     "src": "files/slides/pathanat-intro/08.jpg",
+     "src": "files/slides/pathanat-intro/08.webp",
      "lec": "Introduction to pathology",
      "n": 8
     }
@@ -511,7 +511,7 @@ SINA.lectures["pathanat-intro"] = {
    "why": "Human dissection was rare for religious and cultural reasons.",
    "slides": [
     {
-     "src": "files/slides/pathanat-intro/09.jpg",
+     "src": "files/slides/pathanat-intro/09.webp",
      "lec": "Introduction to pathology",
      "n": 9
     }
@@ -529,7 +529,7 @@ SINA.lectures["pathanat-intro"] = {
    "why": "The lecture also cites digital pathology, single-cell sequencing and spatial transcriptomics as future directions.",
    "slides": [
     {
-     "src": "files/slides/pathanat-intro/11.jpg",
+     "src": "files/slides/pathanat-intro/11.webp",
      "lec": "Introduction to pathology",
      "n": 11
     }
@@ -547,7 +547,7 @@ SINA.lectures["pathanat-intro"] = {
    "why": "The nodular liver is a gross lesion; trichrome staining shows the fibrous bands microscopically.",
    "slides": [
     {
-     "src": "files/slides/pathanat-intro/20.jpg",
+     "src": "files/slides/pathanat-intro/20.webp",
      "lec": "Introduction to pathology",
      "n": 20
     }
@@ -565,7 +565,7 @@ SINA.lectures["pathanat-intro"] = {
    "why": "Granuloma is the microscopic lesion of TB; multifocal granulomas are the gross lesion.",
    "slides": [
     {
-     "src": "files/slides/pathanat-intro/23.jpg",
+     "src": "files/slides/pathanat-intro/23.webp",
      "lec": "Introduction to pathology",
      "n": 23
     }
@@ -583,7 +583,7 @@ SINA.lectures["pathanat-intro"] = {
    "why": "Systematic pathology applies general mechanisms to organ systems.",
    "slides": [
     {
-     "src": "files/slides/pathanat-intro/29.jpg",
+     "src": "files/slides/pathanat-intro/29.webp",
      "lec": "Introduction to pathology",
      "n": 29
     }
@@ -601,7 +601,7 @@ SINA.lectures["pathanat-intro"] = {
    "why": "It is one of the subfields of human pathology, with histopathology, cytopathology and molecular pathology.",
    "slides": [
     {
-     "src": "files/slides/pathanat-intro/31.jpg",
+     "src": "files/slides/pathanat-intro/31.webp",
      "lec": "Introduction to pathology",
      "n": 31
     }
@@ -619,7 +619,7 @@ SINA.lectures["pathanat-intro"] = {
    "why": "Acquired causes include metabolic, infective, inflammatory, drug-induced, vascular, degenerative and growth disorders.",
    "slides": [
     {
-     "src": "files/slides/pathanat-intro/35.jpg",
+     "src": "files/slides/pathanat-intro/35.webp",
      "lec": "Introduction to pathology",
      "n": 35
     }
@@ -637,7 +637,7 @@ SINA.lectures["pathanat-intro"] = {
    "why": "It belongs to pathogenesis — how the disease develops.",
    "slides": [
     {
-     "src": "files/slides/pathanat-intro/42.jpg",
+     "src": "files/slides/pathanat-intro/42.webp",
      "lec": "Introduction to pathology",
      "n": 42
     }
@@ -655,7 +655,7 @@ SINA.lectures["pathanat-intro"] = {
    "why": "The semiology of cellular and tissue alterations is the equivalent of the physical examination.",
    "slides": [
     {
-     "src": "files/slides/pathanat-intro/54.jpg",
+     "src": "files/slides/pathanat-intro/54.webp",
      "lec": "Introduction to pathology",
      "n": 54
     }
@@ -673,7 +673,7 @@ SINA.lectures["pathanat-intro"] = {
    "why": "PSA positivity pointed to prostatic origin, confirmed as a solitary lung metastasis.",
    "slides": [
     {
-     "src": "files/slides/pathanat-intro/64.jpg",
+     "src": "files/slides/pathanat-intro/64.webp",
      "lec": "Introduction to pathology",
      "n": 64
     }
@@ -691,7 +691,7 @@ SINA.lectures["pathanat-intro"] = {
    "why": "The four roles: diagnostic, prognostic, therapeutic response, research.",
    "slides": [
     {
-     "src": "files/slides/pathanat-intro/32.jpg",
+     "src": "files/slides/pathanat-intro/32.webp",
      "lec": "Introduction to pathology",
      "n": 32
     }
@@ -709,7 +709,7 @@ SINA.lectures["pathanat-intro"] = {
    "why": "Macroscopy and optical microscopy are the core, complemented by IHC and molecular biology.",
    "slides": [
     {
-     "src": "files/slides/pathanat-intro/56.jpg",
+     "src": "files/slides/pathanat-intro/56.webp",
      "lec": "Introduction to pathology",
      "n": 56
     }
@@ -727,7 +727,7 @@ SINA.lectures["pathanat-intro"] = {
    "why": "Normality spans anatomy, histology, genetics, physiology and biochemistry.",
    "slides": [
     {
-     "src": "files/slides/pathanat-intro/34.jpg",
+     "src": "files/slides/pathanat-intro/34.webp",
      "lec": "Introduction to pathology",
      "n": 34
     }
@@ -758,7 +758,7 @@ SINA.lectures["pathanat-intro"] = {
    "why": "The arrow points to: Pathogenesis. The mechanism by which the cause produces structural and functional abnormalities.",
    "slides": [
     {
-     "src": "files/slides/pathanat-intro/42.jpg",
+     "src": "files/slides/pathanat-intro/42.webp",
      "lec": "Introduction to pathology",
      "n": 42
     }
@@ -801,7 +801,7 @@ SINA.lectures["pathanat-intro"] = {
    "why": "The arrow points to: Anatomo-clinical diagnosis. Correlating the lesion with clinical, biological and imaging data.",
    "slides": [
     {
-     "src": "files/slides/pathanat-intro/53.jpg",
+     "src": "files/slides/pathanat-intro/53.webp",
      "lec": "Introduction to pathology",
      "n": 53
     }
@@ -820,7 +820,7 @@ SINA.lectures["pathanat-intro"] = {
    "why": "The arrow points to: Prognosis and treatment. Pathology's roles: diagnosis, prognostic evaluation, response to therapy, research.",
    "slides": [
     {
-     "src": "files/slides/pathanat-intro/32.jpg",
+     "src": "files/slides/pathanat-intro/32.webp",
      "lec": "Introduction to pathology",
      "n": 32
     }
@@ -1301,7 +1301,7 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "Formalin at 10% is cheap, penetrates rapidly and does not over-harden tissue; it must be handled carefully as it is toxic and carcinogenic.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/38.jpg",
+     "src": "files/slides/pathanat-techniques/38.webp",
      "lec": "Techniques in pathology",
      "n": 38
     }
@@ -1319,7 +1319,7 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "The microtome cuts thin sections, 3 to 5 microns, which are floated onto slides.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/65.jpg",
+     "src": "files/slides/pathanat-techniques/65.webp",
      "lec": "Techniques in pathology",
      "n": 65
     }
@@ -1337,12 +1337,12 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "Haematoxylin stains acidic structures (nucleic acids in the nucleus) blue; eosin stains basic structures (cytoplasm) pink.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/69.jpg",
+     "src": "files/slides/pathanat-techniques/69.webp",
      "lec": "Techniques in pathology",
      "n": 69
     },
     {
-     "src": "files/slides/pathanat-techniques/70.jpg",
+     "src": "files/slides/pathanat-techniques/70.webp",
      "lec": "Techniques in pathology",
      "n": 70
     }
@@ -1360,7 +1360,7 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "Congo red-stained amyloid shows apple-green birefringence under polarised light.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/93.jpg",
+     "src": "files/slides/pathanat-techniques/93.webp",
      "lec": "Techniques in pathology",
      "n": 93
     }
@@ -1378,7 +1378,7 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "Perls' Prussian blue reaction detects haemosiderin/iron.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/92.jpg",
+     "src": "files/slides/pathanat-techniques/92.webp",
      "lec": "Techniques in pathology",
      "n": 92
     }
@@ -1396,7 +1396,7 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "Frozen sections are fast but the morphology is inferior to paraffin, so the diagnosis must be confirmed after formal fixation and embedding.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/107.jpg",
+     "src": "files/slides/pathanat-techniques/107.webp",
      "lec": "Techniques in pathology",
      "n": 107
     }
@@ -1414,7 +1414,7 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "Frozen section is reserved for results with an immediate impact on the operation, not for routine, non-urgent diagnosis.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/109.jpg",
+     "src": "files/slides/pathanat-techniques/109.webp",
      "lec": "Techniques in pathology",
      "n": 109
     }
@@ -1432,7 +1432,7 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "IHC uses an antibody linked to an enzyme or fluorochrome to reveal a specific antigen as a coloured reaction.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/95.jpg",
+     "src": "files/slides/pathanat-techniques/95.webp",
      "lec": "Techniques in pathology",
      "n": 95
     }
@@ -1450,12 +1450,12 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "FNA/FNAC collects isolated cells, making it a cytological specimen, unlike a biopsy which contains cells and tissue architecture.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/08.jpg",
+     "src": "files/slides/pathanat-techniques/08.webp",
      "lec": "Techniques in pathology",
      "n": 8
     },
     {
-     "src": "files/slides/pathanat-techniques/09.jpg",
+     "src": "files/slides/pathanat-techniques/09.webp",
      "lec": "Techniques in pathology",
      "n": 9
     }
@@ -1473,7 +1473,7 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "Storage is at least 10 years, allowing second opinions and further IHC or genetic testing, and is lifelong for paediatric pathology.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/128.jpg",
+     "src": "files/slides/pathanat-techniques/128.webp",
      "lec": "Techniques in pathology",
      "n": 128
     }
@@ -1491,7 +1491,7 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "Residual specimens are preserved in formalin in ventilated cabinets for about a month after the report, then destroyed by incineration.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/126.jpg",
+     "src": "files/slides/pathanat-techniques/126.webp",
      "lec": "Techniques in pathology",
      "n": 126
     }
@@ -1509,7 +1509,7 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "Forensic autopsy addresses a possible criminal cause of death; clinical/academic autopsy addresses uncertain medical cause of death, education, and research.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/28.jpg",
+     "src": "files/slides/pathanat-techniques/28.webp",
      "lec": "Techniques in pathology",
      "n": 28
     }
@@ -1527,7 +1527,7 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "Dehydration passes the tissue through increasing alcohol concentrations to remove water/fixative before clearing and wax infiltration.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/55.jpg",
+     "src": "files/slides/pathanat-techniques/55.webp",
      "lec": "Techniques in pathology",
      "n": 55
     }
@@ -1545,7 +1545,7 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "Wax fills the spaces left by water removal, hardening the tissue so the microtome can cut very thin, intact sections.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/56.jpg",
+     "src": "files/slides/pathanat-techniques/56.webp",
      "lec": "Techniques in pathology",
      "n": 56
     }
@@ -1563,7 +1563,7 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "Cytopathology gives partial, sometimes uncertain information and should be confirmed histologically before chemotherapy, radiotherapy or surgery.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/89.jpg",
+     "src": "files/slides/pathanat-techniques/89.webp",
      "lec": "Techniques in pathology",
      "n": 89
     }
@@ -1581,7 +1581,7 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "Sample quality determines the quality of the study; transport by pneumatic tube, dumbwaiter or staff.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/36.jpg",
+     "src": "files/slides/pathanat-techniques/36.webp",
      "lec": "Techniques in pathology",
      "n": 36
     }
@@ -1599,7 +1599,7 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "Formaldehyde is a gas soluble in water; the 10% solution is the usual fixative.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/38.jpg",
+     "src": "files/slides/pathanat-techniques/38.webp",
      "lec": "Techniques in pathology",
      "n": 38
     }
@@ -1617,7 +1617,7 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "Hence careful handling; it is cheap and penetrates rapidly.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/38.jpg",
+     "src": "files/slides/pathanat-techniques/38.webp",
      "lec": "Techniques in pathology",
      "n": 38
     }
@@ -1635,7 +1635,7 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "Manual marker or laser engraving prevents specimen mix-ups.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/44.jpg",
+     "src": "files/slides/pathanat-techniques/44.webp",
      "lec": "Techniques in pathology",
      "n": 44
     }
@@ -1653,7 +1653,7 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "Biopsies are counted and measured; specimens are oriented, measured, weighed and the margins inked.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/48.jpg",
+     "src": "files/slides/pathanat-techniques/48.webp",
      "lec": "Techniques in pathology",
      "n": 48
     }
@@ -1671,7 +1671,7 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "Ink marks the surgical edge so that margin status can be assessed.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/48.jpg",
+     "src": "files/slides/pathanat-techniques/48.webp",
      "lec": "Techniques in pathology",
      "n": 48
     }
@@ -1689,12 +1689,12 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "Then the slides are stained and mounted with a cover slip.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/67.jpg",
+     "src": "files/slides/pathanat-techniques/67.webp",
      "lec": "Techniques in pathology",
      "n": 67
     },
     {
-     "src": "files/slides/pathanat-techniques/75.jpg",
+     "src": "files/slides/pathanat-techniques/75.webp",
      "lec": "Techniques in pathology",
      "n": 75
     }
@@ -1712,7 +1712,7 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "Fontana: melanin; PAS: glycogen/mucin; Congo red: amyloid.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/92.jpg",
+     "src": "files/slides/pathanat-techniques/92.webp",
      "lec": "Techniques in pathology",
      "n": 92
     }
@@ -1730,7 +1730,7 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "It highlights collagen in fibrous tissue.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/91.jpg",
+     "src": "files/slides/pathanat-techniques/91.webp",
      "lec": "Techniques in pathology",
      "n": 91
     }
@@ -1748,7 +1748,7 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "It gives a rapid overview of cellular details.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/80.jpg",
+     "src": "files/slides/pathanat-techniques/80.webp",
      "lec": "Techniques in pathology",
      "n": 80
     }
@@ -1766,7 +1766,7 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "Fixation, centrifugation and staining must be prompt to avoid autolysis.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/82.jpg",
+     "src": "files/slides/pathanat-techniques/82.webp",
      "lec": "Techniques in pathology",
      "n": 82
     }
@@ -1784,7 +1784,7 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "Air-drying is used for May-Grünwald-Giemsa staining.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/83.jpg",
+     "src": "files/slides/pathanat-techniques/83.webp",
      "lec": "Techniques in pathology",
      "n": 83
     }
@@ -1802,7 +1802,7 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "Other uses: EBV detection, lymphoma diagnosis, N-Myc prognosis in neuroblastoma.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/100.jpg",
+     "src": "files/slides/pathanat-techniques/100.webp",
      "lec": "Techniques in pathology",
      "n": 100
     }
@@ -1820,7 +1820,7 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "Both tumour and non-tumour tissue for potential molecular studies.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/131.jpg",
+     "src": "files/slides/pathanat-techniques/131.webp",
      "lec": "Techniques in pathology",
      "n": 131
     }
@@ -1838,7 +1838,7 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "They ensure confidentiality and support follow-up, research and quality assurance.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/129.jpg",
+     "src": "files/slides/pathanat-techniques/129.webp",
      "lec": "Techniques in pathology",
      "n": 129
     }
@@ -1856,7 +1856,7 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "Stable temperature and dryness preserve them for second opinions and further tests.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/127.jpg",
+     "src": "files/slides/pathanat-techniques/127.webp",
      "lec": "Techniques in pathology",
      "n": 127
     }
@@ -1874,7 +1874,7 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "The biopsy showed a moderately differentiated adenocarcinoma, leading to left colectomy.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/142.jpg",
+     "src": "files/slides/pathanat-techniques/142.webp",
      "lec": "Techniques in pathology",
      "n": 142
     }
@@ -1941,7 +1941,7 @@ SINA.lectures["pathanat-techniques"] = {
    "why": "The arrow points to: Section cutting. Microtome sections of 3 to 5 microns floated on a warm water bath.",
    "slides": [
     {
-     "src": "files/slides/pathanat-techniques/67.jpg",
+     "src": "files/slides/pathanat-techniques/67.webp",
      "lec": "Techniques in pathology",
      "n": 67
     }
@@ -2490,7 +2490,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "Cardiac myocytes are terminally differentiated and cannot divide, so they adapt by pure hypertrophy (increased cell size).",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/49.jpg",
+     "src": "files/slides/pathanat-adaptation/49.webp",
      "lec": "Cellular adaptation",
      "n": 49
     }
@@ -2508,7 +2508,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "Hyperplasia is defined by increased cell number, possible only in cells still capable of mitosis.",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/pg62.jpg",
+     "src": "files/slides/pathanat-adaptation/pg62.webp",
      "lec": "Cellular adaptation",
      "n": 62
     }
@@ -2537,7 +2537,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "Thymic involution is a genetically programmed, non-pathological process; the others are pathological causes of atrophy.",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/29.jpg",
+     "src": "files/slides/pathanat-adaptation/29.webp",
      "lec": "Cellular adaptation",
      "n": 29
     }
@@ -2566,7 +2566,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "Dysplasia shows abnormal variation in cell size/shape and loss of normal architectural orientation, and carries malignant potential.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/87.jpg",
+     "src": "files/slides/pathanat-onco-intro/87.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 87
     }
@@ -2584,7 +2584,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "Aplasia/agenesis means the organ failed to form, unlike hypoplasia which is underdevelopment of an organ that did form.",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/pg44.jpg",
+     "src": "files/slides/pathanat-adaptation/pg44.webp",
      "lec": "Cellular adaptation",
      "n": 44
     }
@@ -2602,7 +2602,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "Signals from cytokines, growth factors and the extracellular matrix reprogram stem cells toward a different differentiation pathway.",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/98.jpg",
+     "src": "files/slides/pathanat-adaptation/98.webp",
      "lec": "Cellular adaptation",
      "n": 98
     }
@@ -2620,7 +2620,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "These are terminally differentiated cells with no capacity to divide, so they can only hypertrophy, not hyperplase.",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/pg49.jpg",
+     "src": "files/slides/pathanat-adaptation/pg49.webp",
      "lec": "Cellular adaptation",
      "n": 49
     }
@@ -2638,7 +2638,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "Mitotic activity in remaining hepatocytes can begin as early as 12 hours post-resection, eventually restoring liver mass.",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/pg80.jpg",
+     "src": "files/slides/pathanat-adaptation/pg80.webp",
      "lec": "Cellular adaptation",
      "n": 80
     }
@@ -2656,7 +2656,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "Normal ciliated columnar bronchial epithelium is replaced by more resistant stratified squamous epithelium — losing mucociliary clearance and predisposing to squamous cell carcinoma if persistent.",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/101.jpg",
+     "src": "files/slides/pathanat-adaptation/101.webp",
      "lec": "Cellular adaptation",
      "n": 101
     }
@@ -2685,7 +2685,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "Hyperplasia is a regulated proliferative response, contrasted with the uncontrolled growth of neoplasia, though chronic hyperplasia can be a risk factor for it.",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/pg63.jpg",
+     "src": "files/slides/pathanat-adaptation/pg63.webp",
      "lec": "Cellular adaptation",
      "n": 63
     }
@@ -2703,7 +2703,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "Also because the nomenclature is used daily in clinical work.",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/pg03.jpg",
+     "src": "files/slides/pathanat-adaptation/pg03.webp",
      "lec": "Cellular adaptation",
      "n": 3
     }
@@ -2721,7 +2721,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "e.g. breast enlargement; pathological adaptations are ways to escape injury.",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/pg13.jpg",
+     "src": "files/slides/pathanat-adaptation/pg13.webp",
      "lec": "Cellular adaptation",
      "n": 13
     }
@@ -2739,7 +2739,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "When enough cells are involved the whole organ shrinks in volume and weight.",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/pg20.jpg",
+     "src": "files/slides/pathanat-adaptation/pg20.webp",
      "lec": "Cellular adaptation",
      "n": 20
     }
@@ -2768,7 +2768,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "Brain volume also falls about 5% per decade after 40.",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/pg24.jpg",
+     "src": "files/slides/pathanat-adaptation/pg24.webp",
      "lec": "Cellular adaptation",
      "n": 24
     }
@@ -2786,7 +2786,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "Lymphoid tissue is replaced by fat; T-cell production falls; genetically programmed.",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/pg29.jpg",
+     "src": "files/slides/pathanat-adaptation/pg29.webp",
      "lec": "Cellular adaptation",
      "n": 29
     }
@@ -2804,7 +2804,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "Fasciculations, emaciated limbs, loss of mobility (ALS, neuropathies).",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/pg32.jpg",
+     "src": "files/slides/pathanat-adaptation/pg32.webp",
      "lec": "Cellular adaptation",
      "n": 32
     }
@@ -2822,7 +2822,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "Apoptosis followed by non-functional fibrosis; irreversible without revascularisation.",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/34.jpg",
+     "src": "files/slides/pathanat-adaptation/34.webp",
      "lec": "Cellular adaptation",
      "n": 34
     }
@@ -2840,7 +2840,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "Pressure atrophy also occurs with a spinal-canal tumour compressing the cord and vertebrae.",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/35.jpg",
+     "src": "files/slides/pathanat-adaptation/35.webp",
      "lec": "Cellular adaptation",
      "n": 35
     }
@@ -2858,7 +2858,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "Immune reaction to gluten destroys villi; lamina propria cellularity increases.",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/pg39.jpg",
+     "src": "files/slides/pathanat-adaptation/pg39.webp",
      "lec": "Cellular adaptation",
      "n": 39
     }
@@ -2876,7 +2876,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "Congenital underdevelopment; technically not the opposite of hyperplasia.",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/pg41.jpg",
+     "src": "files/slides/pathanat-adaptation/pg41.webp",
      "lec": "Cellular adaptation",
      "n": 41
     }
@@ -2894,7 +2894,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "Aplasia is also called agenesis.",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/pg44.jpg",
+     "src": "files/slides/pathanat-adaptation/pg44.webp",
      "lec": "Cellular adaptation",
      "n": 44
     }
@@ -2923,7 +2923,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "Microscopic examination is needed.",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/pg54.jpg",
+     "src": "files/slides/pathanat-adaptation/pg54.webp",
      "lec": "Cellular adaptation",
      "n": 54
     }
@@ -2941,7 +2941,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "G1 growth → S replication → G2 preparation → M mitosis; checkpoints regulate.",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/pg64.jpg",
+     "src": "files/slides/pathanat-adaptation/pg64.webp",
      "lec": "Cellular adaptation",
      "n": 64
     }
@@ -2959,7 +2959,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "EGF: epithelial division; PDGF: wound healing; TGF-β: fibroblasts.",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/pg65.jpg",
+     "src": "files/slides/pathanat-adaptation/pg65.webp",
      "lec": "Cellular adaptation",
      "n": 65
     }
@@ -2977,7 +2977,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "Stem cells drive compensatory hyperplasia in marrow, skin, liver, intestine, endocrine glands.",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/67.jpg",
+     "src": "files/slides/pathanat-adaptation/67.webp",
      "lec": "Cellular adaptation",
      "n": 67
     }
@@ -2995,7 +2995,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "Other causes: hormones, growth factors, persistent injury, inflammation (chronic gastritis).",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/pg70.jpg",
+     "src": "files/slides/pathanat-adaptation/pg70.webp",
      "lec": "Cellular adaptation",
      "n": 70
     }
@@ -3013,7 +3013,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "A modifiable risk factor; age and genetics (BRCA1) are non-modifiable.",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/pg71.jpg",
+     "src": "files/slides/pathanat-adaptation/pg71.webp",
      "lec": "Cellular adaptation",
      "n": 71
     }
@@ -3031,7 +3031,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "Follow-up with ultrasound and thyroid function tests; FNA of suspicious nodules.",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/pg90.jpg",
+     "src": "files/slides/pathanat-adaptation/pg90.webp",
      "lec": "Cellular adaptation",
      "n": 90
     }
@@ -3049,7 +3049,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "Mesenchymal metaplasia is less common: bone or cartilage in connective tissue.",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/pg99.jpg",
+     "src": "files/slides/pathanat-adaptation/pg99.webp",
      "lec": "Cellular adaptation",
      "n": 99
     }
@@ -3067,7 +3067,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "A nutritional cause of metaplasia.",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/pg96.jpg",
+     "src": "files/slides/pathanat-adaptation/pg96.webp",
      "lec": "Cellular adaptation",
      "n": 96
     }
@@ -3085,7 +3085,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "It can mimic HSIL but lacks nuclear abnormalities and is immunohistochemically negative for p16.",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/pg104.jpg",
+     "src": "files/slides/pathanat-adaptation/pg104.webp",
      "lec": "Cellular adaptation",
      "n": 104
     }
@@ -3103,7 +3103,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "With or without Paneth and absorptive cells; a high-risk lesion for gastric carcinoma.",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/pg108.jpg",
+     "src": "files/slides/pathanat-adaptation/pg108.webp",
      "lec": "Cellular adaptation",
      "n": 108
     }
@@ -3121,7 +3121,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "Short Barrett's is under 30 mm; the metaplastic mucosa looks pink versus whitish squamous mucosa.",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/pg115.jpg",
+     "src": "files/slides/pathanat-adaptation/pg115.webp",
      "lec": "Cellular adaptation",
      "n": 115
     }
@@ -3139,7 +3139,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "Hence close surveillance programmes.",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/pg117.jpg",
+     "src": "files/slides/pathanat-adaptation/pg117.webp",
      "lec": "Cellular adaptation",
      "n": 117
     }
@@ -3157,7 +3157,7 @@ SINA.lectures["pathanat-adaptation"] = {
    "why": "The tougher epithelium survives smoke but loses protective functions.",
    "slides": [
     {
-     "src": "files/slides/pathanat-adaptation/pg101.jpg",
+     "src": "files/slides/pathanat-adaptation/pg101.webp",
      "lec": "Cellular adaptation",
      "n": 101
     }
@@ -3788,7 +3788,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "Ischaemia and hypoxia are the most common causes and can produce reversible or irreversible injury.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/32.jpg",
+     "src": "files/slides/pathanat-cell-injury/32.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 32
     }
@@ -3806,12 +3806,12 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "Without ATP the membrane pumps fail and calcium accumulates in the cytoplasm.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/34.jpg",
+     "src": "files/slides/pathanat-cell-injury/34.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 34
     },
     {
-     "src": "files/slides/pathanat-cell-injury/38.jpg",
+     "src": "files/slides/pathanat-cell-injury/38.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 38
     }
@@ -3829,7 +3829,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "These three effects are the classic consequences of calcium overload.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/39.jpg",
+     "src": "files/slides/pathanat-cell-injury/39.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 39
     }
@@ -3847,7 +3847,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "Cardiac muscle is highly susceptible; skeletal muscle withstands hypoxia much longer.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/31.jpg",
+     "src": "files/slides/pathanat-cell-injury/31.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 31
     }
@@ -3865,7 +3865,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "Blebs, swollen ER/mitochondria and myelin figures are reversible; nuclear changes mark irreversibility.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/41.jpg",
+     "src": "files/slides/pathanat-cell-injury/41.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 41
     }
@@ -3883,7 +3883,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "Hydropic change (cloudy swelling) is water accumulation in the cytoplasm.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/51.jpg",
+     "src": "files/slides/pathanat-cell-injury/51.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 51
     }
@@ -3901,7 +3901,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "Mallory's hyaline is seen in hepatocytes in alcoholic liver cell injury.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/60.jpg",
+     "src": "files/slides/pathanat-cell-injury/60.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 60
     }
@@ -3919,7 +3919,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "Russell bodies are intracellular hyaline in plasma cells.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/61.jpg",
+     "src": "files/slides/pathanat-cell-injury/61.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 61
     }
@@ -3937,7 +3937,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "It is a hyaline degeneration of muscle seen in typhoid fever.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/59.jpg",
+     "src": "files/slides/pathanat-cell-injury/59.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 59
     }
@@ -3955,7 +3955,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "Epithelial mucin is PAS-positive; connective-tissue mucin is PAS-negative but colloidal-iron positive; both are Alcian blue positive.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/67.jpg",
+     "src": "files/slides/pathanat-cell-injury/67.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 67
     }
@@ -3973,7 +3973,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "Intracellular neutral fat accumulation is particularly common in the liver, but can affect heart, muscle and kidney.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/74.jpg",
+     "src": "files/slides/pathanat-cell-injury/74.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 74
     }
@@ -3991,7 +3991,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "It is a classic extracellular hyaline change.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/64.jpg",
+     "src": "files/slides/pathanat-cell-injury/64.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 64
     }
@@ -4009,7 +4009,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "Autolysis is distinct from both necrosis and apoptosis.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/78.jpg",
+     "src": "files/slides/pathanat-cell-injury/78.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 78
     }
@@ -4027,7 +4027,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "Hypersensitivity, anaphylaxis and autoimmune disease are immunologic causes.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/23.jpg",
+     "src": "files/slides/pathanat-cell-injury/23.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 23
     }
@@ -4045,7 +4045,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "The cell is the smallest living thing in the human organism.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/05.jpg",
+     "src": "files/slides/pathanat-cell-injury/05.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 5
     }
@@ -4063,7 +4063,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "Rough ER makes proteins; Golgi packages them; lysosomes digest waste.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/07.jpg",
+     "src": "files/slides/pathanat-cell-injury/07.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 7
     }
@@ -4081,7 +4081,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "With mechanical trauma, heat/cold, electricity and radiation.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/16.jpg",
+     "src": "files/slides/pathanat-cell-injury/16.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 16
     }
@@ -4099,7 +4099,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "With cyanide, arsenic, mercury, acids, pollutants, pesticides, hypertonic solutions, alcohol and drugs.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/18.jpg",
+     "src": "files/slides/pathanat-cell-injury/18.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 18
     }
@@ -4117,7 +4117,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "But addiction, alcoholism and smoking cause organic disease.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/22.jpg",
+     "src": "files/slides/pathanat-cell-injury/22.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 22
     }
@@ -4135,7 +4135,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "Anaphylaxis and autoimmune diseases are examples.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/23.jpg",
+     "src": "files/slides/pathanat-cell-injury/23.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 23
     }
@@ -4153,7 +4153,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "Culminating in death of the individual.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/24.jpg",
+     "src": "files/slides/pathanat-cell-injury/24.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 24
     }
@@ -4171,7 +4171,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "Plus intracellular events and morphological consequences.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/28.jpg",
+     "src": "files/slides/pathanat-cell-injury/28.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 28
     }
@@ -4189,7 +4189,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "Myelin figures are phospholipids from damaged membranes.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/41.jpg",
+     "src": "files/slides/pathanat-cell-injury/41.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 41
     }
@@ -4207,7 +4207,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "Water accumulates giving cytoplasmic vacuoles.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/51.jpg",
+     "src": "files/slides/pathanat-cell-injury/51.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 51
     }
@@ -4225,7 +4225,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "Kidney, liver, pancreas or heart muscle swell.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/52.jpg",
+     "src": "files/slides/pathanat-cell-injury/52.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 52
     }
@@ -4243,7 +4243,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "An intracellular hyaline change.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/57.jpg",
+     "src": "files/slides/pathanat-cell-injury/57.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 57
     }
@@ -4261,7 +4261,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "Also old scars and hyaline arteriolosclerosis.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/64.jpg",
+     "src": "files/slides/pathanat-cell-injury/64.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 64
     }
@@ -4279,12 +4279,12 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "Produced by connective-tissue cells; PAS negative, colloidal iron positive.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/67.jpg",
+     "src": "files/slides/pathanat-cell-injury/67.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 67
     },
     {
-     "src": "files/slides/pathanat-cell-injury/73.jpg",
+     "src": "files/slides/pathanat-cell-injury/73.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 73
     }
@@ -4302,7 +4302,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "With catarrhal inflammation and mucin-secreting tumours.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/70.jpg",
+     "src": "files/slides/pathanat-cell-injury/70.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 70
     }
@@ -4320,7 +4320,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "Also myxoid change in fibroadenoma.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/73.jpg",
+     "src": "files/slides/pathanat-cell-injury/73.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 73
     }
@@ -4338,7 +4338,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "Fatty change is commonest in the liver but occurs in heart, skeletal muscle and kidney.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/74.jpg",
+     "src": "files/slides/pathanat-cell-injury/74.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 74
     }
@@ -4356,7 +4356,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "Local processes: autolysis, necrosis, apoptosis; changes following: gangrene, calcification.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/77.jpg",
+     "src": "files/slides/pathanat-cell-injury/77.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 77
     }
@@ -4423,7 +4423,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "The arrow points to: Calcium damage. Poisons mitochondria, damages proteins and DNA, activates enzymes that destroy membranes.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/39.jpg",
+     "src": "files/slides/pathanat-cell-injury/39.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 39
     }
@@ -4466,7 +4466,7 @@ SINA.lectures["pathanat-cell-injury"] = {
    "why": "The arrow points to: Reversible injury. Membrane blebs, swollen ER and mitochondria, myelin figures.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-injury/41.jpg",
+     "src": "files/slides/pathanat-cell-injury/41.webp",
      "lec": "Cell injury: causes and pathogenesis",
      "n": 41
     }
@@ -4968,12 +4968,12 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "Necrosis leaks cellular contents and elicits inflammation; apoptosis does not.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/30.jpg",
+     "src": "files/slides/pathanat-cell-death/30.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 30
     },
     {
-     "src": "files/slides/pathanat-cell-death/32.jpg",
+     "src": "files/slides/pathanat-cell-death/32.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 32
     }
@@ -4991,12 +4991,12 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "Pyknosis is shrinkage; karyorrhexis is fragmentation; karyolysis is dissolution.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/12.jpg",
+     "src": "files/slides/pathanat-cell-death/12.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 12
     },
     {
-     "src": "files/slides/pathanat-cell-death/13.jpg",
+     "src": "files/slides/pathanat-cell-death/13.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 13
     }
@@ -5014,7 +5014,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "Brain infarcts undergo liquefactive necrosis.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/18.jpg",
+     "src": "files/slides/pathanat-cell-death/18.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 18
     }
@@ -5032,7 +5032,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "Friable yellow-white necrosis with a granulomatous border is the hallmark of TB.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/22.jpg",
+     "src": "files/slides/pathanat-cell-death/22.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 22
     }
@@ -5050,7 +5050,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "Acute pancreatitis releases lipases that destroy peripancreatic fat — an emergency.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/26.jpg",
+     "src": "files/slides/pathanat-cell-death/26.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 26
     }
@@ -5068,7 +5068,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "It is seen in immune-mediated vasculitis such as polyarteritis nodosa.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/27.jpg",
+     "src": "files/slides/pathanat-cell-death/27.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 27
     }
@@ -5086,7 +5086,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "Involution of hormone-dependent tissue after hormone withdrawal is physiological apoptosis.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/33.jpg",
+     "src": "files/slides/pathanat-cell-death/33.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 33
     }
@@ -5104,7 +5104,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "Activator caspases 2, 8, 9, 10 switch on executioner caspases 3, 6, 7.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/39.jpg",
+     "src": "files/slides/pathanat-cell-death/39.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 39
     }
@@ -5122,7 +5122,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "Intrinsic → caspase 9; extrinsic (death receptor) → caspase 8.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/38.jpg",
+     "src": "files/slides/pathanat-cell-death/38.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 38
     }
@@ -5140,7 +5140,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "FasL on activated T cells engages Fas death receptors to trigger the extrinsic pathway.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/41.jpg",
+     "src": "files/slides/pathanat-cell-death/41.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 41
     }
@@ -5158,7 +5158,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "BCL-2 is anti-apoptotic; its overexpression prevents Bax/Bak release and cell death.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/43.jpg",
+     "src": "files/slides/pathanat-cell-death/43.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 43
     }
@@ -5176,7 +5176,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "Slide 43: p53 regulates the cycle at the G1/S checkpoint, allowing time for DNA repair, and activates Bax if repair fails.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/43.jpg",
+     "src": "files/slides/pathanat-cell-death/43.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 43
     }
@@ -5200,7 +5200,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "Denatured proteins bind eosin; lost RNA removes basophilia; lost glycogen gives a glassy look.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/10.jpg",
+     "src": "files/slides/pathanat-cell-death/10.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 10
     }
@@ -5218,7 +5218,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "Gangrene = coagulative necrosis of multiple layers from lost blood supply, often with anaerobic germs.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/25.jpg",
+     "src": "files/slides/pathanat-cell-death/25.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 25
     }
@@ -5236,7 +5236,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "Cells may be nonfunctional yet viable early; morphology lags behind death.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/05.jpg",
+     "src": "files/slides/pathanat-cell-death/05.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 5
     }
@@ -5254,7 +5254,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "Nekrosis = death.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/08.jpg",
+     "src": "files/slides/pathanat-cell-death/08.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 8
     }
@@ -5272,7 +5272,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "Eosin binds denatured proteins; glycogen loss adds a glassy look.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/10.jpg",
+     "src": "files/slides/pathanat-cell-death/10.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 10
     }
@@ -5290,12 +5290,12 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "Through pyknosis, karyorrhexis and karyolysis.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/12.jpg",
+     "src": "files/slides/pathanat-cell-death/12.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 12
     },
     {
-     "src": "files/slides/pathanat-cell-death/13.jpg",
+     "src": "files/slides/pathanat-cell-death/13.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 13
     }
@@ -5313,7 +5313,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "Tissue necrosis = a group of cells dying under the same stress.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/14.jpg",
+     "src": "files/slides/pathanat-cell-death/14.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 14
     }
@@ -5331,7 +5331,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "Proteolysis is blocked so architecture is preserved until leukocytes digest the debris.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/18.jpg",
+     "src": "files/slides/pathanat-cell-death/18.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 18
     }
@@ -5349,7 +5349,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "Leukocyte enzymes digest the tissue, typically in bacterial or fungal infection.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/21.jpg",
+     "src": "files/slides/pathanat-cell-death/21.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 21
     }
@@ -5367,7 +5367,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "Friable yellow-white debris with obliterated architecture, characteristic of tuberculosis.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/22.jpg",
+     "src": "files/slides/pathanat-cell-death/22.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 22
     }
@@ -5385,7 +5385,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "Fat necrosis in the breast mimics a tumour.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/26.jpg",
+     "src": "files/slides/pathanat-cell-death/26.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 26
     }
@@ -5403,7 +5403,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "Usually the lower limb after loss of blood supply.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/25.jpg",
+     "src": "files/slides/pathanat-cell-death/25.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 25
     }
@@ -5421,7 +5421,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "Immune complexes plus fibrin in vessel walls in autoimmune disease.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/27.jpg",
+     "src": "files/slides/pathanat-cell-death/27.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 27
     }
@@ -5439,7 +5439,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "Some pathological stimuli induce apoptosis that then becomes necrosis.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/29.jpg",
+     "src": "files/slides/pathanat-cell-death/29.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 29
     }
@@ -5457,7 +5457,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "Rapid clearance prevents inflammation.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/30.jpg",
+     "src": "files/slides/pathanat-cell-death/30.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 30
     }
@@ -5475,7 +5475,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "Involution of hormone-dependent tissue is physiological.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/33.jpg",
+     "src": "files/slides/pathanat-cell-death/33.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 33
     }
@@ -5493,7 +5493,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "For example in HBV and HPV infections.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/33.jpg",
+     "src": "files/slides/pathanat-cell-death/33.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 33
     }
@@ -5511,7 +5511,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "Also DNA damage and some viral infections (adenovirus, HIV).",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/34.jpg",
+     "src": "files/slides/pathanat-cell-death/34.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 34
     }
@@ -5529,7 +5529,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "Activated depending on the balance of pro- and anti-apoptotic proteins.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/38.jpg",
+     "src": "files/slides/pathanat-cell-death/38.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 38
     }
@@ -5547,7 +5547,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "They counter anti-apoptotic BCL-2 family members.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/38.jpg",
+     "src": "files/slides/pathanat-cell-death/38.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 38
     }
@@ -5565,7 +5565,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "Radiation and cytotoxic drugs push damaged cells into p53-dependent apoptosis.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/43.jpg",
+     "src": "files/slides/pathanat-cell-death/43.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 43
     }
@@ -5583,7 +5583,7 @@ SINA.lectures["pathanat-cell-death"] = {
    "why": "Elimination of lymphocytes at the end of an immune response.",
    "slides": [
     {
-     "src": "files/slides/pathanat-cell-death/33.jpg",
+     "src": "files/slides/pathanat-cell-death/33.webp",
      "lec": "Cell death: necrosis and apoptosis",
      "n": 33
     }
@@ -6185,7 +6185,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Histamine from mast cells and basophils acts within 1 minute for about 10 minutes.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/26.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/26.webp",
      "lec": "Acute inflammation and repair",
      "n": 26
     }
@@ -6203,7 +6203,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Neutrophils are the most numerous, respond fastest and adhere firmly to selectins; monocytes replace them at 24–48 h.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/50.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/50.webp",
      "lec": "Acute inflammation and repair",
      "n": 50
     }
@@ -6221,7 +6221,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "IL-4, IL-10 and IL-13 are anti-inflammatory; IL-1, TNF-α and IL-6 are pro-inflammatory.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/28.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/28.webp",
      "lec": "Acute inflammation and repair",
      "n": 28
     }
@@ -6239,7 +6239,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Flow slows, neutrophils marginate, roll and adhere, cross the wall between endothelial cells, then migrate along a chemotactic gradient.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/42.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/42.webp",
      "lec": "Acute inflammation and repair",
      "n": 42
     }
@@ -6257,7 +6257,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Opsonins (complement, antibodies) promote recognition and phagocytosis.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/53.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/53.webp",
      "lec": "Acute inflammation and repair",
      "n": 53
     }
@@ -6275,7 +6275,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Cytokines TNF and IL-1 induce prostaglandin production in the hypothalamus.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/63.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/63.webp",
      "lec": "Acute inflammation and repair",
      "n": 63
     }
@@ -6293,7 +6293,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Acute-phase proteins (CRP, fibrinogen, SAA) are made by the liver under IL-6.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/63.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/63.webp",
      "lec": "Acute inflammation and repair",
      "n": 63
     }
@@ -6311,7 +6311,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Granulation tissue is transitional connective tissue appearing early to fill the defect.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/70.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/70.webp",
      "lec": "Acute inflammation and repair",
      "n": 70
     }
@@ -6329,7 +6329,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Myocardial cells and CNS neurons cannot regenerate; liver is stable, skin and marrow are labile.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/65.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/65.webp",
      "lec": "Acute inflammation and repair",
      "n": 65
     }
@@ -6347,7 +6347,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Brain repair produces gliosis rather than fibrous scar.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/77.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/77.webp",
      "lec": "Acute inflammation and repair",
      "n": 77
     }
@@ -6365,7 +6365,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Hyaluronidase dissolves hyaluronic acid, letting altered neutrophils disseminate without collection.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/93.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/93.webp",
      "lec": "Acute inflammation and repair",
      "n": 93
     }
@@ -6383,12 +6383,12 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Abscess: cavity in a solid organ; pustule: in/under epidermis; empyema: natural cavity.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/92.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/92.webp",
      "lec": "Acute inflammation and repair",
      "n": 92
     },
     {
-     "src": "files/slides/pathanat-inflammation-acute/94.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/94.webp",
      "lec": "Acute inflammation and repair",
      "n": 94
     }
@@ -6406,7 +6406,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Endothelial fragility and erythrodiapedesis cause adrenal haemorrhage.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/86.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/86.webp",
      "lec": "Acute inflammation and repair",
      "n": 86
     }
@@ -6424,7 +6424,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Persistence of the agent leads to mononuclear infiltrate, fibrosis and no tendency to spontaneous recovery.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/97.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/97.webp",
      "lec": "Acute inflammation and repair",
      "n": 97
     }
@@ -6442,12 +6442,12 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Young granulation tissue is rich in type III collagen, hyaluronic acid and fibronectin; remodelling enriches type I.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/75.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/75.webp",
      "lec": "Acute inflammation and repair",
      "n": 75
     },
     {
-     "src": "files/slides/pathanat-inflammation-acute/76.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/76.webp",
      "lec": "Acute inflammation and repair",
      "n": 76
     }
@@ -6465,7 +6465,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Endogenous: vascular abnormalities, dysregulated immunity, physiological.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/13.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/13.webp",
      "lec": "Acute inflammation and repair",
      "n": 13
     }
@@ -6483,7 +6483,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Bone marrow monoblast → blood monocyte → tissue histiocyte.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/16.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/16.webp",
      "lec": "Acute inflammation and repair",
      "n": 16
     }
@@ -6501,7 +6501,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Basophil granules mask the nucleus.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/20.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/20.webp",
      "lec": "Acute inflammation and repair",
      "n": 20
     }
@@ -6519,7 +6519,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Lymphocytes may arrive first in viral infection.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/50.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/50.webp",
      "lec": "Acute inflammation and repair",
      "n": 50
     }
@@ -6537,7 +6537,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "T cells are CD3+; NK cells give direct cytotoxicity.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/22.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/22.webp",
      "lec": "Acute inflammation and repair",
      "n": 22
     }
@@ -6555,7 +6555,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Bacterial lysis and opsonisation.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/25.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/25.webp",
      "lec": "Acute inflammation and repair",
      "n": 25
     }
@@ -6573,7 +6573,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Kinins stimulate nociceptors.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/25.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/25.webp",
      "lec": "Acute inflammation and repair",
      "n": 25
     }
@@ -6591,7 +6591,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "It increases capillary permeability.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/26.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/26.webp",
      "lec": "Acute inflammation and repair",
      "n": 26
     }
@@ -6609,12 +6609,12 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "It relaxes smooth muscle.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/27.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/27.webp",
      "lec": "Acute inflammation and repair",
      "n": 27
     },
     {
-     "src": "files/slides/pathanat-inflammation-acute/29.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/29.webp",
      "lec": "Acute inflammation and repair",
      "n": 29
     }
@@ -6632,7 +6632,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Cytokines also stimulate haematopoiesis.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/28.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/28.webp",
      "lec": "Acute inflammation and repair",
      "n": 28
     }
@@ -6650,7 +6650,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Others: endothelial necrosis, vesicle channels, leaky new vessels.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/38.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/38.webp",
      "lec": "Acute inflammation and repair",
      "n": 38
     }
@@ -6668,12 +6668,12 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Leukocytes move to the periphery.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/41.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/41.webp",
      "lec": "Acute inflammation and repair",
      "n": 41
     },
     {
-     "src": "files/slides/pathanat-inflammation-acute/42.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/42.webp",
      "lec": "Acute inflammation and repair",
      "n": 42
     }
@@ -6691,12 +6691,12 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Using various enzymes.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/44.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/44.webp",
      "lec": "Acute inflammation and repair",
      "n": 44
     },
     {
-     "src": "files/slides/pathanat-inflammation-acute/45.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/45.webp",
      "lec": "Acute inflammation and repair",
      "n": 45
     }
@@ -6714,7 +6714,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "P- and E-selectins are rapidly induced on endothelium.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/50.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/50.webp",
      "lec": "Acute inflammation and repair",
      "n": 50
     }
@@ -6732,7 +6732,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Part of innate immunity.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/53.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/53.webp",
      "lec": "Acute inflammation and repair",
      "n": 53
     }
@@ -6750,7 +6750,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Fusion of phagosome with lysosome.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/55.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/55.webp",
      "lec": "Acute inflammation and repair",
      "n": 55
     }
@@ -6768,7 +6768,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Acquired or inherited.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/57.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/57.webp",
      "lec": "Acute inflammation and repair",
      "n": 57
     }
@@ -6786,7 +6786,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Artificial external debridement is surgical incision.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/60.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/60.webp",
      "lec": "Acute inflammation and repair",
      "n": 60
     }
@@ -6804,7 +6804,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "A systemic effect of severe infection.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/63.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/63.webp",
      "lec": "Acute inflammation and repair",
      "n": 63
     }
@@ -6822,7 +6822,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "They regain proliferation in pathological conditions.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/65.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/65.webp",
      "lec": "Acute inflammation and repair",
      "n": 65
     }
@@ -6840,7 +6840,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "One of the resolution mechanisms.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/67.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/67.webp",
      "lec": "Acute inflammation and repair",
      "n": 67
     }
@@ -6858,7 +6858,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Resolvins and protectins promote neutrophil apoptosis and phagocytosis.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/67.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/67.webp",
      "lec": "Acute inflammation and repair",
      "n": 67
     }
@@ -6876,7 +6876,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Then migration, proliferation as buds, maturation, periendothelial recruitment.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/72.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/72.webp",
      "lec": "Acute inflammation and repair",
      "n": 72
     }
@@ -6894,7 +6894,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "VEGF and angiopoietin drive vessels.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/73.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/73.webp",
      "lec": "Acute inflammation and repair",
      "n": 73
     }
@@ -6912,12 +6912,12 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Remodelling enriches type I collagen and reduces volume.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/75.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/75.webp",
      "lec": "Acute inflammation and repair",
      "n": 75
     },
     {
-     "src": "files/slides/pathanat-inflammation-acute/76.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/76.webp",
      "lec": "Acute inflammation and repair",
      "n": 76
     }
@@ -6935,7 +6935,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Then basement-membrane components are synthesised.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/78.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/78.webp",
      "lec": "Acute inflammation and repair",
      "n": 78
     }
@@ -6953,12 +6953,12 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Polypoid red nodule with a large central vessel surrounded by small ones.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/81.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/81.webp",
      "lec": "Acute inflammation and repair",
      "n": 81
     },
     {
-     "src": "files/slides/pathanat-inflammation-acute/82.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/82.webp",
      "lec": "Acute inflammation and repair",
      "n": 82
     }
@@ -6976,7 +6976,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Smooth, hard pinkish protrusion.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/83.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/83.webp",
      "lec": "Acute inflammation and repair",
      "n": 83
     }
@@ -6994,7 +6994,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Persistent vasodilatation with minimal oedema, no sequelae.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/84.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/84.webp",
      "lec": "Acute inflammation and repair",
      "n": 84
     }
@@ -7012,7 +7012,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Abundant exudate fills the alveoli.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/85.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/85.webp",
      "lec": "Acute inflammation and repair",
      "n": 85
     }
@@ -7030,12 +7030,12 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Persistence of vascular phenomena.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/84.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/84.webp",
      "lec": "Acute inflammation and repair",
      "n": 84
     },
     {
-     "src": "files/slides/pathanat-inflammation-acute/97.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/97.webp",
      "lec": "Acute inflammation and repair",
      "n": 97
     }
@@ -7053,12 +7053,12 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "The main constituent of pus.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/50.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/50.webp",
      "lec": "Acute inflammation and repair",
      "n": 50
     },
     {
-     "src": "files/slides/pathanat-inflammation-acute/68.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/68.webp",
      "lec": "Acute inflammation and repair",
      "n": 68
     }
@@ -7076,7 +7076,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "A localised suppurative inflammation in a solid organ.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/92.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/92.webp",
      "lec": "Acute inflammation and repair",
      "n": 92
     }
@@ -7094,7 +7094,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "Necrosis from anaerobes (Clostridium perfringens) or ischaemia.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/95.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/95.webp",
      "lec": "Acute inflammation and repair",
      "n": 95
     }
@@ -7209,7 +7209,7 @@ SINA.lectures["pathanat-inflammation-acute"] = {
    "why": "The arrow points to: Chronic inflammation. If the agent persists: mononuclear cells and fibrosis, months to years.",
    "slides": [
     {
-     "src": "files/slides/pathanat-inflammation-acute/97.jpg",
+     "src": "files/slides/pathanat-inflammation-acute/97.webp",
      "lec": "Acute inflammation and repair",
      "n": 97
     }
@@ -8728,7 +8728,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Benign tumours cannot metastasise; a metastatic tumour must be malignant.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg59.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg59.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 59
     }
@@ -8746,7 +8746,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "The stroma is the supporting connective-vascular tissue of the tumour cells.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/17.jpg",
+     "src": "files/slides/pathanat-onco-intro/17.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 17
     }
@@ -8764,7 +8764,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Adenoma = benign glandular; papilloma = benign squamous; adenocarcinoma = malignant glandular.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg200.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg200.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 200
     }
@@ -8782,7 +8782,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Melanoma, lymphoma and glioma are exceptions to the benign '-oma' rule.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/137.jpg",
+     "src": "files/slides/pathanat-onco-intro/137.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 137
     }
@@ -8800,7 +8800,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Striated muscle: rhabdomyoma (benign) / rhabdomyosarcoma (malignant); smooth muscle: leiomyoma / leiomyosarcoma.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/200.jpg",
+     "src": "files/slides/pathanat-onco-intro/200.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 200
     }
@@ -8851,7 +8851,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Tis = in situ; TX = cannot be assessed; T0 = no evidence; T1–4 = increasing size.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg119.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg119.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 119
     }
@@ -8869,7 +8869,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Tubules, pleomorphism and mitoses are each scored 1–3: 3–5 low, 6–7 intermediate, 8–9 high grade.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/115.jpg",
+     "src": "files/slides/pathanat-onco-intro/115.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 115
     }
@@ -8887,7 +8887,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Desmoid tumours illustrate the continuum between benign and malignant behaviour.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg63.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg63.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 63
     }
@@ -8905,7 +8905,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "They contain fully developed tissues (hair, bone, muscle); 95% are mature/benign, mostly ovarian.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg184.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg184.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 184
     }
@@ -8923,7 +8923,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Blastomas are malignant childhood tumours, except chondroblastoma and osteoblastoma.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg192.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg192.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 192
     }
@@ -8941,7 +8941,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Heterotopia is the presence of cells not normally found in that tissue — a non-tumoral lesion.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/132.jpg",
+     "src": "files/slides/pathanat-onco-intro/132.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 132
     }
@@ -8959,7 +8959,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "High GF tumours respond to chemo/radiation; low GF tumours (breast, colon) are treated by debulking.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg104.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg104.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 104
     }
@@ -8977,7 +8977,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "GF is high early (subclinical) and lower once clinically detectable.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg104.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg104.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 104
     }
@@ -8995,7 +8995,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "About 1.5 million new cases and over 500,000 deaths per year in the cited figures.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/04.jpg",
+     "src": "files/slides/pathanat-onco-intro/04.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 4
     }
@@ -9013,7 +9013,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Different cancers have very different curability.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg05.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg05.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 5
     }
@@ -9031,7 +9031,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Increasingly targeted therapies depend on biomarker profiling.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg06.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg06.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 6
     }
@@ -9049,7 +9049,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Because it adheres obstinately to any part it seizes.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg10.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg10.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 10
     }
@@ -9067,7 +9067,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Excessive autonomous growth caused by genetic mutations.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/11.jpg",
+     "src": "files/slides/pathanat-onco-intro/11.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 11
     }
@@ -9085,7 +9085,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Pap smear, HPV/HBV testing, BRCA screening.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg21.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg21.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 21
     }
@@ -9103,7 +9103,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Avoiding tobacco and alcohol also reduces risk.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg22.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg22.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 22
     }
@@ -9121,7 +9121,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Benzene: leukaemia; UV: skin; radon and arsenic: lung.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg28.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg28.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 28
     }
@@ -9139,7 +9139,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Obese people have over 50% higher cancer death rates.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg28.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg28.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 28
     }
@@ -9157,7 +9157,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Genetic predisposition can be screened.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/29.jpg",
+     "src": "files/slides/pathanat-onco-intro/29.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 29
     }
@@ -9175,7 +9175,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Under homeostatic control at all stages.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/31.jpg",
+     "src": "files/slides/pathanat-onco-intro/31.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 31
     }
@@ -9193,7 +9193,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Clonality is one of the tumour characteristics.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg36.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg36.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 36
     }
@@ -9211,7 +9211,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Moderately, poorly and undifferentiated tumours are malignant.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/40.jpg",
+     "src": "files/slides/pathanat-onco-intro/40.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 40
     }
@@ -9251,7 +9251,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Malignant morphology but rarely metastasises.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/64.jpg",
+     "src": "files/slides/pathanat-onco-intro/64.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 64
     }
@@ -9269,7 +9269,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Benign versus malignant tumours of the same origin.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg200.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg200.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 200
     }
@@ -9287,7 +9287,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Following the WHO international classification.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg67.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg67.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 67
     }
@@ -9305,7 +9305,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "It correlates with aggressiveness, prognosis and treatment.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg71.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg71.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 71
     }
@@ -9345,7 +9345,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Architectural and cytological changes without invasion.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg82.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg82.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 82
     }
@@ -9363,7 +9363,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Severe involves upper layers; carcinoma in situ fills the whole epithelium.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg90.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg90.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 90
     }
@@ -9381,7 +9381,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Moderate to severe: excision or laser.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg100.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg100.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 100
     }
@@ -9399,7 +9399,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Early subclinical tumours also have high GF.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg104.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg104.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 104
     }
@@ -9417,7 +9417,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Speed and site of metastasis depend on tumour type, size and differentiation.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/111.jpg",
+     "src": "files/slides/pathanat-onco-intro/111.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 111
     }
@@ -9435,7 +9435,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Tubules, pleomorphism and mitoses each score 1 to 3.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/115.jpg",
+     "src": "files/slides/pathanat-onco-intro/115.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 115
     }
@@ -9470,7 +9470,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "It is designed for solid tumours.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg119.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg119.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 119
     }
@@ -9488,7 +9488,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "It mimics a neoplasm clinically and radiologically.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg123.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg123.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 123
     }
@@ -9506,7 +9506,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Hyperplasia, hypertrophy or dystrophy increase organ volume.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg128.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg128.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 128
     }
@@ -9524,7 +9524,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "A developmental pseudotumour.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg132.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg132.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 132
     }
@@ -9542,7 +9542,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Usually small, solitary, encapsulated.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg140.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg140.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 140
     }
@@ -9560,7 +9560,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Polyp = macroscopic projection above a mucosa.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg149.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg149.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 149
     }
@@ -9578,7 +9578,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Meningiothelial cells arranged in whorls.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg154.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg154.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 154
     }
@@ -9596,7 +9596,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Benign nerve-sheath tumours.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg153.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg153.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 153
     }
@@ -9614,7 +9614,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Mucin shown by mucicarmine stain.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg166.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg166.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 166
     }
@@ -9643,7 +9643,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Middle-aged to older adults; large bizarre lipoblasts.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg174.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg174.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 174
     }
@@ -9661,7 +9661,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Arising in the bone cortex and extending outward.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg173.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg173.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 173
     }
@@ -9679,7 +9679,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Adenosquamous carcinoma combines adenocarcinoma and squamous carcinoma (endometrium).",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg181.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg181.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 181
     }
@@ -9697,7 +9697,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Fibroadenoma: glands plus fibrous tissue.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg182.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg182.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 182
     }
@@ -9715,7 +9715,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Ovaries and testes are the commonest sites.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg187.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg187.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 187
     }
@@ -9733,7 +9733,7 @@ SINA.lectures["pathanat-onco-intro"] = {
    "why": "Malignant tumours of organ blastema.",
    "slides": [
     {
-     "src": "files/slides/pathanat-onco-intro/pg192.jpg",
+     "src": "files/slides/pathanat-onco-intro/pg192.webp",
      "lec": "Neoplasia: introduction to tumours",
      "n": 192
     }
@@ -10404,7 +10404,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Oncogenes are gain-of-function versions of proto-oncogenes; one mutated allele suffices.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/34.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/34.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 34
     }
@@ -10422,7 +10422,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "As a 'guardian' tumour suppressor it controls the damage response; its loss accelerates other mutations.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/38.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/38.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 38
     }
@@ -10440,7 +10440,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Alkylating and acylating agents damage DNA directly; aromatic hydrocarbons and amines need cytochrome P-450 activation.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/20.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/20.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 20
     }
@@ -10458,7 +10458,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "E6 neutralises p53, E7 neutralises RB.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/24.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/24.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 24
     }
@@ -10476,7 +10476,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "BCR-ABL drives chronic myeloid leukaemia.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/49.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/49.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 49
     }
@@ -10494,7 +10494,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "The tumour grows by evading cell death rather than by rapid division.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/59.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/59.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 59
     }
@@ -10512,7 +10512,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Trastuzumab and pertuzumab are anti-HER2 therapies; bevacizumab is anti-VEGF, rituximab anti-CD20.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/44.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/44.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 44
     }
@@ -10530,7 +10530,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Amplified in 25–30% of neuroblastomas and linked to poor prognosis.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/44.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/44.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 44
     }
@@ -10548,7 +10548,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Epigenetic changes alter expression without mutating the DNA sequence.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/50.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/50.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 50
     }
@@ -10566,7 +10566,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Telomerase extends telomeres, preventing checkpoint-driven senescence.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/60.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/60.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 60
     }
@@ -10584,7 +10584,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "HIF-1α is an oxygen-sensitive transcription factor inducing VEGF; anti-VEGF bevacizumab blocks this.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/62.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/62.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 62
     }
@@ -10602,7 +10602,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Loss of intercellular binding precedes proteolysis, altered attachment and migration.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/66.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/66.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 66
     }
@@ -10620,12 +10620,12 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Cell-mediated immunity dominates, especially against virus-associated tumours; NK cells are the first line.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/71.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/71.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 71
     },
     {
-     "src": "files/slides/pathanat-carcinogenesis/73.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/73.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 73
     }
@@ -10643,7 +10643,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Sarcomas prefer the blood; renal cell and follicular thyroid carcinoma are exceptions among carcinomas.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/91.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/91.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 91
     }
@@ -10661,7 +10661,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Genetic conditions like FAP and xeroderma pigmentosum surely predispose; acquired lesions like colonic adenoma or cirrhosis may predispose.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/79.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/79.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 79
     }
@@ -10679,12 +10679,12 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Stages: local (in situ), locoregional (invasive), generalisation (emboli), metastasis.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/87.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/87.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 87
     },
     {
-     "src": "files/slides/pathanat-carcinogenesis/88.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/88.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 88
     }
@@ -10702,7 +10702,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Chronic inflammation, proliferation, ROS and CagA drive gastric malignancies.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/30.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/30.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 30
     }
@@ -10720,7 +10720,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Lethal damage would kill the cell; non-lethal damage lets it proliferate.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/05.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/05.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 5
     }
@@ -10738,7 +10738,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Genetic alterations give growth and survival advantages over normal cells.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/06.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/06.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 6
     }
@@ -10756,7 +10756,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "G1/S checks DNA integrity and nutrients; metaphase/anaphase checks chromosome attachment.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/10.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/10.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 10
     }
@@ -10774,7 +10774,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Cyclins and CDKs drive the cycle; inhibiting them is a therapeutic strategy.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/14.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/14.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 14
     }
@@ -10792,7 +10792,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Apoptosis is often disabled too.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/13.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/13.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 13
     }
@@ -10810,7 +10810,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "The lecture classes alkylating anticancer drugs (cyclophosphamide, nitrosoureas) as direct-acting initiators; indirect-acting ones are hydrocarbons, aromatic amines/azo dyes and aflatoxin.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/19.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/19.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 19
     }
@@ -10834,7 +10834,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "With griseofulvin, cycasin and safrole.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/21.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/21.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 21
     }
@@ -10852,7 +10852,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Initiation → promotion → progression.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/18.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/18.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 18
     }
@@ -10870,7 +10870,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "All sources of ionising or UV radiation.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/23.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/23.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 23
     }
@@ -10888,7 +10888,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Leading to Burkitt lymphoma.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/26.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/26.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 26
     }
@@ -10906,7 +10906,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "T-cell leukaemia/lymphoma; an RNA virus.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/29.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/29.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 29
     }
@@ -10924,7 +10924,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "It stimulates growth-factor pathways in gastric cells.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/30.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/30.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 30
     }
@@ -10942,7 +10942,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "'Guardians' like TP53 control the damage response.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/38.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/38.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 38
     }
@@ -10960,7 +10960,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "It removes the damage-control response.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/38.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/38.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 38
     }
@@ -10978,7 +10978,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Deletion of 17p is associated with loss of p53.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/42.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/42.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 42
     }
@@ -10996,7 +10996,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "EGFR L858R/L861Q are seen in lung cancer.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/41.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/41.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 41
     }
@@ -11014,7 +11014,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Seen in breast, melanoma and bladder cancer.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/43.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/43.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 43
     }
@@ -11032,7 +11032,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Poor prognosis but targetable with trastuzumab and pertuzumab.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/44.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/44.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 44
     }
@@ -11050,7 +11050,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Gene fusions such as ALK, RET, NTRK and FGFR are therapeutic targets.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/45.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/45.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 45
     }
@@ -11068,12 +11068,12 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "A translocation removing the gene from its normal control.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/47.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/47.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 47
     },
     {
-     "src": "files/slides/pathanat-carcinogenesis/48.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/48.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 48
     }
@@ -11091,7 +11091,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "A fusion gene encoding a chimeric transcription factor.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/49.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/49.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 49
     }
@@ -11109,7 +11109,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Histone modification and DNA methylation.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/50.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/50.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 50
     }
@@ -11127,7 +11127,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "p16/INK4a is silenced in a wide variety of cancers.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/50.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/50.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 50
     }
@@ -11145,7 +11145,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Then hypomethylation, RAS (12p), 18q suppressor loss, p53 (17p).",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/53.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/53.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 53
     }
@@ -11163,7 +11163,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Self-sufficiency in growth signals.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/56.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/56.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 56
     }
@@ -11181,7 +11181,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Arresting cells in G1; loss of RB removes this brake.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/58.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/58.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 58
     }
@@ -11199,7 +11199,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Telomere shortening triggers senescence via p53 and RB; tumours reactivate telomerase.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/60.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/60.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 60
     }
@@ -11217,7 +11217,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Angiogenesis (neoangiogenesis and vasculogenesis) is needed for growth and metastasis.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/61.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/61.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 61
     }
@@ -11235,7 +11235,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "An approved anti-angiogenic antibody.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/63.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/63.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 63
     }
@@ -11253,7 +11253,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "A multistep process.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/64.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/64.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 64
     }
@@ -11271,7 +11271,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "With matrix metalloproteinases.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/67.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/67.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 67
     }
@@ -11289,7 +11289,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Tumour cells change this attachment.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/68.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/68.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 68
     }
@@ -11307,7 +11307,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Better survival against host effector cells.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/69.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/69.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 69
     }
@@ -11325,7 +11325,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Chemokines CXCL12 and CCL21 mark the target organs.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/70.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/70.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 70
     }
@@ -11343,12 +11343,12 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Cell-mediated immunity is the dominant antitumour mechanism.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/71.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/71.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 71
     },
     {
-     "src": "files/slides/pathanat-carcinogenesis/73.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/73.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 73
     }
@@ -11366,7 +11366,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "CEA and AFP are oncofetal antigens.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/72.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/72.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 72
     }
@@ -11384,7 +11384,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "They kill via reactive oxygen metabolites and TNF.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/75.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/75.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 75
     }
@@ -11402,7 +11402,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Used in some non-Hodgkin lymphomas.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/76.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/76.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 76
     }
@@ -11420,7 +11420,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "A genetic DNA-repair defect.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/79.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/79.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 79
     }
@@ -11438,7 +11438,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Unlike most carcinomas, which spread by lymphatics.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/90.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/90.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 90
     }
@@ -11456,7 +11456,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "Across the peritoneal cavity.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/92.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/92.webp",
      "lec": "Carcinogenesis and the hallmarks of",
      "n": 92
     }
@@ -11511,7 +11511,7 @@ SINA.lectures["pathanat-carcinogenesis"] = {
    "why": "The arrow points to: Clonal expansion. Tumours are monoclonal: one damaged progenitor with a growth advantage.",
    "slides": [
     {
-     "src": "files/slides/pathanat-carcinogenesis/06.jpg",
+     "src": "files/slides/pathanat-carcinogenesis/06.webp",
      "lec": "Carcinogenesis and the hallmarks of cancer",
      "n": 6
     }

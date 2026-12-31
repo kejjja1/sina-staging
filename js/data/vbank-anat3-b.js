@@ -26,17 +26,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-muscles/09.jpg",
+      "src": "files/slides/anat3-ocular-muscles/09.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 9
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/12.jpg",
+      "src": "files/slides/anat3-ocular-muscles/12.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/19.jpg",
+      "src": "files/slides/anat3-ocular-muscles/19.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 19
      }
@@ -80,27 +80,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-muscles/21.jpg",
+      "src": "files/slides/anat3-ocular-muscles/21.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 21
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/22.jpg",
+      "src": "files/slides/anat3-ocular-muscles/22.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 22
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/23.jpg",
+      "src": "files/slides/anat3-ocular-muscles/23.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-eye-innervation/06.jpg",
+      "src": "files/slides/anat3-eye-innervation/06.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 6
      },
      {
-      "src": "files/slides/anat3-ocular-clinical/30.jpg",
+      "src": "files/slides/anat3-ocular-clinical/30.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 30
      }
@@ -142,27 +142,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-muscles/27.jpg",
+      "src": "files/slides/anat3-ocular-muscles/27.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 27
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/28.jpg",
+      "src": "files/slides/anat3-ocular-muscles/28.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 28
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/29.jpg",
+      "src": "files/slides/anat3-ocular-muscles/29.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 29
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/32.jpg",
+      "src": "files/slides/anat3-ocular-muscles/32.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 32
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/33.jpg",
+      "src": "files/slides/anat3-ocular-muscles/33.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 33
      }
@@ -205,32 +205,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-muscles/09.jpg",
+      "src": "files/slides/anat3-ocular-muscles/09.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 9
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/12.jpg",
+      "src": "files/slides/anat3-ocular-muscles/12.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/14.jpg",
+      "src": "files/slides/anat3-ocular-muscles/14.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-eye-innervation/10.jpg",
+      "src": "files/slides/anat3-eye-innervation/10.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-eye-innervation/11.jpg",
+      "src": "files/slides/anat3-eye-innervation/11.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-eye-innervation/31.jpg",
+      "src": "files/slides/anat3-eye-innervation/31.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 31
      }
@@ -273,32 +273,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-muscles/21.jpg",
+      "src": "files/slides/anat3-ocular-muscles/21.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 21
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/23.jpg",
+      "src": "files/slides/anat3-ocular-muscles/23.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/25.jpg",
+      "src": "files/slides/anat3-ocular-muscles/25.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 25
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/26.jpg",
+      "src": "files/slides/anat3-ocular-muscles/26.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 26
      },
      {
-      "src": "files/slides/anat3-eye-innervation/03.jpg",
+      "src": "files/slides/anat3-eye-innervation/03.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 3
      },
      {
-      "src": "files/slides/anat3-eye-innervation/05.jpg",
+      "src": "files/slides/anat3-eye-innervation/05.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 5
      }
@@ -340,27 +340,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-muscles/03.jpg",
+      "src": "files/slides/anat3-ocular-muscles/03.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 3
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/09.jpg",
+      "src": "files/slides/anat3-ocular-muscles/09.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 9
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/12.jpg",
+      "src": "files/slides/anat3-ocular-muscles/12.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/13.jpg",
+      "src": "files/slides/anat3-ocular-muscles/13.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 13
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/15.jpg",
+      "src": "files/slides/anat3-ocular-muscles/15.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 15
      }
@@ -397,27 +397,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/26.jpg",
+      "src": "files/slides/anat3-eye-innervation/26.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 26
      },
      {
-      "src": "files/slides/anat3-eye-innervation/29.jpg",
+      "src": "files/slides/anat3-eye-innervation/29.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 29
      },
      {
-      "src": "files/slides/anat3-eye-innervation/33.jpg",
+      "src": "files/slides/anat3-eye-innervation/33.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 33
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/32.jpg",
+      "src": "files/slides/anat3-ocular-muscles/32.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 32
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/33.jpg",
+      "src": "files/slides/anat3-ocular-muscles/33.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 33
      }
@@ -460,32 +460,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/10.jpg",
+      "src": "files/slides/anat3-eye-innervation/10.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-eye-innervation/14.jpg",
+      "src": "files/slides/anat3-eye-innervation/14.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-eye-innervation/16.jpg",
+      "src": "files/slides/anat3-eye-innervation/16.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 16
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/09.jpg",
+      "src": "files/slides/anat3-ocular-muscles/09.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 9
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/12.jpg",
+      "src": "files/slides/anat3-ocular-muscles/12.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/14.jpg",
+      "src": "files/slides/anat3-ocular-muscles/14.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 14
      }
@@ -527,17 +527,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/14.jpg",
+      "src": "files/slides/anat3-eye-innervation/14.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-eye-innervation/15.jpg",
+      "src": "files/slides/anat3-eye-innervation/15.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-eye-innervation/23.jpg",
+      "src": "files/slides/anat3-eye-innervation/23.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 23
      }
@@ -579,22 +579,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/14.jpg",
+      "src": "files/slides/anat3-eye-innervation/14.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-eye-innervation/15.jpg",
+      "src": "files/slides/anat3-eye-innervation/15.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-eye-innervation/23.jpg",
+      "src": "files/slides/anat3-eye-innervation/23.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-eye-innervation/16.jpg",
+      "src": "files/slides/anat3-eye-innervation/16.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 16
      }
@@ -636,27 +636,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/11.jpg",
+      "src": "files/slides/anat3-eye-innervation/11.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-eye-innervation/25.jpg",
+      "src": "files/slides/anat3-eye-innervation/25.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 25
      },
      {
-      "src": "files/slides/anat3-eye-innervation/27.jpg",
+      "src": "files/slides/anat3-eye-innervation/27.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 27
      },
      {
-      "src": "files/slides/anat3-eye-innervation/29.jpg",
+      "src": "files/slides/anat3-eye-innervation/29.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 29
      },
      {
-      "src": "files/slides/anat3-eye-innervation/33.jpg",
+      "src": "files/slides/anat3-eye-innervation/33.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 33
      }
@@ -698,12 +698,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/34.jpg",
+      "src": "files/slides/anat3-eye-innervation/34.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 34
      },
      {
-      "src": "files/slides/anat3-eye-innervation/35.jpg",
+      "src": "files/slides/anat3-eye-innervation/35.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 35
      }
@@ -745,22 +745,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/08.jpg",
+      "src": "files/slides/anat3-eye-innervation/08.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 8
      },
      {
-      "src": "files/slides/anat3-eye-innervation/10.jpg",
+      "src": "files/slides/anat3-eye-innervation/10.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-eye-innervation/26.jpg",
+      "src": "files/slides/anat3-eye-innervation/26.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 26
      },
      {
-      "src": "files/slides/anat3-eye-innervation/33.jpg",
+      "src": "files/slides/anat3-eye-innervation/33.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 33
      }
@@ -803,22 +803,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/26.jpg",
+      "src": "files/slides/anat3-eye-innervation/26.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 26
      },
      {
-      "src": "files/slides/anat3-eye-innervation/31.jpg",
+      "src": "files/slides/anat3-eye-innervation/31.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 31
      },
      {
-      "src": "files/slides/anat3-eye-innervation/37.jpg",
+      "src": "files/slides/anat3-eye-innervation/37.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 37
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/09.jpg",
+      "src": "files/slides/anat3-ocular-muscles/09.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 9
      }
@@ -861,12 +861,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/19.jpg",
+      "src": "files/slides/anat3-eye-innervation/19.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 19
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/23.jpg",
+      "src": "files/slides/anat3-ocular-muscles/23.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 23
      }
@@ -909,22 +909,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/03.jpg",
+      "src": "files/slides/anat3-eye-innervation/03.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 3
      },
      {
-      "src": "files/slides/anat3-eye-innervation/29.jpg",
+      "src": "files/slides/anat3-eye-innervation/29.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 29
      },
      {
-      "src": "files/slides/anat3-eye-innervation/33.jpg",
+      "src": "files/slides/anat3-eye-innervation/33.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 33
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/31.jpg",
+      "src": "files/slides/anat3-ocular-muscles/31.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 31
      }
@@ -966,22 +966,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/20.jpg",
+      "src": "files/slides/anat3-eye-innervation/20.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 20
      },
      {
-      "src": "files/slides/anat3-eye-innervation/22.jpg",
+      "src": "files/slides/anat3-eye-innervation/22.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 22
      },
      {
-      "src": "files/slides/anat3-eye-innervation/24.jpg",
+      "src": "files/slides/anat3-eye-innervation/24.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 24
      },
      {
-      "src": "files/slides/anat3-eye-innervation/25.jpg",
+      "src": "files/slides/anat3-eye-innervation/25.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 25
      }
@@ -1017,12 +1017,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/34.jpg",
+      "src": "files/slides/anat3-eye-innervation/34.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 34
      },
      {
-      "src": "files/slides/anat3-eye-innervation/35.jpg",
+      "src": "files/slides/anat3-eye-innervation/35.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 35
      }

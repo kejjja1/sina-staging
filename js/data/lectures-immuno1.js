@@ -201,7 +201,7 @@ SINA.lectures["immuno1-lymphoid"] = {
    "why": "T cells mature in the thymus.",
    "slides": [
     {
-     "src": "files/slides/immuno1-lymphoid/05.jpg",
+     "src": "files/slides/immuno1-lymphoid/05.webp",
      "lec": "Lymphoid organs and lymphocyte selection",
      "n": 5
     }
@@ -219,12 +219,12 @@ SINA.lectures["immuno1-lymphoid"] = {
    "why": "Also lymph nodes and MALT.",
    "slides": [
     {
-     "src": "files/slides/immuno1-lymphoid/05.jpg",
+     "src": "files/slides/immuno1-lymphoid/05.webp",
      "lec": "Lymphoid organs and lymphocyte selection",
      "n": 5
     },
     {
-     "src": "files/slides/immuno1-lymphoid/30.jpg",
+     "src": "files/slides/immuno1-lymphoid/30.webp",
      "lec": "Lymphoid organs and lymphocyte selection",
      "n": 30
     }
@@ -242,7 +242,7 @@ SINA.lectures["immuno1-lymphoid"] = {
    "why": "Daughter cells inherit it.",
    "slides": [
     {
-     "src": "files/slides/immuno1-lymphoid/16.jpg",
+     "src": "files/slides/immuno1-lymphoid/16.webp",
      "lec": "Lymphoid organs and lymphocyte selection",
      "n": 16
     }
@@ -260,7 +260,7 @@ SINA.lectures["immuno1-lymphoid"] = {
    "why": "Then apoptosis if still self-reactive.",
    "slides": [
     {
-     "src": "files/slides/immuno1-lymphoid/17.jpg",
+     "src": "files/slides/immuno1-lymphoid/17.webp",
      "lec": "Lymphoid organs and lymphocyte selection",
      "n": 17
     }
@@ -278,7 +278,7 @@ SINA.lectures["immuno1-lymphoid"] = {
    "why": "Negative selection.",
    "slides": [
     {
-     "src": "files/slides/immuno1-lymphoid/17.jpg",
+     "src": "files/slides/immuno1-lymphoid/17.webp",
      "lec": "Lymphoid organs and lymphocyte selection",
      "n": 17
     }
@@ -296,7 +296,7 @@ SINA.lectures["immuno1-lymphoid"] = {
    "why": "Base on the pericardium.",
    "slides": [
     {
-     "src": "files/slides/immuno1-lymphoid/18.jpg",
+     "src": "files/slides/immuno1-lymphoid/18.webp",
      "lec": "Lymphoid organs and lymphocyte selection",
      "n": 18
     }
@@ -314,7 +314,7 @@ SINA.lectures["immuno1-lymphoid"] = {
    "why": "Occurs in the cortex.",
    "slides": [
     {
-     "src": "files/slides/immuno1-lymphoid/25.jpg",
+     "src": "files/slides/immuno1-lymphoid/25.webp",
      "lec": "Lymphoid organs and lymphocyte selection",
      "n": 25
     }
@@ -332,7 +332,7 @@ SINA.lectures["immuno1-lymphoid"] = {
    "why": "Occurs in the medulla.",
    "slides": [
     {
-     "src": "files/slides/immuno1-lymphoid/25.jpg",
+     "src": "files/slides/immuno1-lymphoid/25.webp",
      "lec": "Lymphoid organs and lymphocyte selection",
      "n": 25
     }
@@ -350,7 +350,7 @@ SINA.lectures["immuno1-lymphoid"] = {
    "why": "Then decline with involution.",
    "slides": [
     {
-     "src": "files/slides/immuno1-lymphoid/19.jpg",
+     "src": "files/slides/immuno1-lymphoid/19.webp",
      "lec": "Lymphoid organs and lymphocyte selection",
      "n": 19
     }
@@ -368,7 +368,7 @@ SINA.lectures["immuno1-lymphoid"] = {
    "why": "B cells 5-15%.",
    "slides": [
     {
-     "src": "files/slides/immuno1-lymphoid/28.jpg",
+     "src": "files/slides/immuno1-lymphoid/28.webp",
      "lec": "Lymphoid organs and lymphocyte selection",
      "n": 28
     }
@@ -386,7 +386,7 @@ SINA.lectures["immuno1-lymphoid"] = {
    "why": "MALT.",
    "slides": [
     {
-     "src": "files/slides/immuno1-lymphoid/30.jpg",
+     "src": "files/slides/immuno1-lymphoid/30.webp",
      "lec": "Lymphoid organs and lymphocyte selection",
      "n": 30
     }
@@ -404,7 +404,7 @@ SINA.lectures["immuno1-lymphoid"] = {
    "why": "Thymus-dependent zone.",
    "slides": [
     {
-     "src": "files/slides/immuno1-lymphoid/32.jpg",
+     "src": "files/slides/immuno1-lymphoid/32.webp",
      "lec": "Lymphoid organs and lymphocyte selection",
      "n": 32
     }
@@ -422,7 +422,7 @@ SINA.lectures["immuno1-lymphoid"] = {
    "why": "With germinal centres.",
    "slides": [
     {
-     "src": "files/slides/immuno1-lymphoid/32.jpg",
+     "src": "files/slides/immuno1-lymphoid/32.webp",
      "lec": "Lymphoid organs and lymphocyte selection",
      "n": 32
     }
@@ -440,7 +440,7 @@ SINA.lectures["immuno1-lymphoid"] = {
    "why": "Gut-associated lymphoid tissue.",
    "slides": [
     {
-     "src": "files/slides/immuno1-lymphoid/40.jpg",
+     "src": "files/slides/immuno1-lymphoid/40.webp",
      "lec": "Lymphoid organs and lymphocyte selection",
      "n": 40
     },
@@ -512,7 +512,7 @@ SINA.lectures["immuno1-lymphoid"] = {
    "why": "The arrow points to: Spleen. Filters blood; protects the vascular compartment; IgG and IgM responses.",
    "slides": [
     {
-     "src": "files/slides/immuno1-lymphoid/30.jpg",
+     "src": "files/slides/immuno1-lymphoid/30.webp",
      "lec": "Lymphoid organs and lymphocyte selection",
      "n": 30
     }
@@ -875,7 +875,7 @@ SINA.lectures["immuno1-cells"] = {
    "why": "Continuous renewal.",
    "slides": [
     {
-     "src": "files/slides/immuno1-cells/07.jpg",
+     "src": "files/slides/immuno1-cells/07.webp",
      "lec": "Hematopoiesis and cells of the immune",
      "n": 7
     }
@@ -893,7 +893,7 @@ SINA.lectures["immuno1-cells"] = {
    "why": "Gives two progenitors.",
    "slides": [
     {
-     "src": "files/slides/immuno1-cells/05.jpg",
+     "src": "files/slides/immuno1-cells/05.webp",
      "lec": "Hematopoiesis and cells of the immune",
      "n": 5
     }
@@ -911,12 +911,12 @@ SINA.lectures["immuno1-cells"] = {
    "why": "Innate immunity.",
    "slides": [
     {
-     "src": "files/slides/immuno1-cells/04.jpg",
+     "src": "files/slides/immuno1-cells/04.webp",
      "lec": "Hematopoiesis and cells of the immune",
      "n": 4
     },
     {
-     "src": "files/slides/immuno1-cells/19.jpg",
+     "src": "files/slides/immuno1-cells/19.webp",
      "lec": "Hematopoiesis and cells of the immune",
      "n": 19
     }
@@ -934,7 +934,7 @@ SINA.lectures["immuno1-cells"] = {
    "why": "Lifespan ~36 h.",
    "slides": [
     {
-     "src": "files/slides/immuno1-cells/15.jpg",
+     "src": "files/slides/immuno1-cells/15.webp",
      "lec": "Hematopoiesis and cells of the immune",
      "n": 15
     }
@@ -952,7 +952,7 @@ SINA.lectures["immuno1-cells"] = {
    "why": "2-5% of WBC.",
    "slides": [
     {
-     "src": "files/slides/immuno1-cells/15.jpg",
+     "src": "files/slides/immuno1-cells/15.webp",
      "lec": "Hematopoiesis and cells of the immune",
      "n": 15
     }
@@ -970,7 +970,7 @@ SINA.lectures["immuno1-cells"] = {
    "why": "Histamine, heparin.",
    "slides": [
     {
-     "src": "files/slides/immuno1-cells/15.jpg",
+     "src": "files/slides/immuno1-cells/15.webp",
      "lec": "Hematopoiesis and cells of the immune",
      "n": 15
     }
@@ -999,7 +999,7 @@ SINA.lectures["immuno1-cells"] = {
    "why": "Also induces acute-phase proteins.",
    "slides": [
     {
-     "src": "files/slides/immuno1-cells/13.jpg",
+     "src": "files/slides/immuno1-cells/13.webp",
      "lec": "Hematopoiesis and cells of the immune",
      "n": 13
     }
@@ -1017,12 +1017,12 @@ SINA.lectures["immuno1-cells"] = {
    "why": "They are not T or B cells.",
    "slides": [
     {
-     "src": "files/slides/immuno1-cells/19.jpg",
+     "src": "files/slides/immuno1-cells/19.webp",
      "lec": "Hematopoiesis and cells of the immune",
      "n": 19
     },
     {
-     "src": "files/slides/immuno1-cells/37.jpg",
+     "src": "files/slides/immuno1-cells/37.webp",
      "lec": "Hematopoiesis and cells of the immune",
      "n": 37
     }
@@ -1040,7 +1040,7 @@ SINA.lectures["immuno1-cells"] = {
    "why": "Via the Fc receptor.",
    "slides": [
     {
-     "src": "files/slides/immuno1-cells/22.jpg",
+     "src": "files/slides/immuno1-cells/22.webp",
      "lec": "Hematopoiesis and cells of the immune",
      "n": 22
     }
@@ -1058,7 +1058,7 @@ SINA.lectures["immuno1-cells"] = {
    "why": "~30% of T cells there.",
    "slides": [
     {
-     "src": "files/slides/immuno1-cells/24.jpg",
+     "src": "files/slides/immuno1-cells/24.webp",
      "lec": "Hematopoiesis and cells of the immune",
      "n": 24
     }
@@ -1076,7 +1076,7 @@ SINA.lectures["immuno1-cells"] = {
    "why": "Not restricted to classical MHC.",
    "slides": [
     {
-     "src": "files/slides/immuno1-cells/26.jpg",
+     "src": "files/slides/immuno1-cells/26.webp",
      "lec": "Hematopoiesis and cells of the immune",
      "n": 26
     }
@@ -1094,12 +1094,12 @@ SINA.lectures["immuno1-cells"] = {
    "why": "Cytotoxic.",
    "slides": [
     {
-     "src": "files/slides/immuno1-cells/26.jpg",
+     "src": "files/slides/immuno1-cells/26.webp",
      "lec": "Hematopoiesis and cells of the immune",
      "n": 26
     },
     {
-     "src": "files/slides/immuno1-cells/27.jpg",
+     "src": "files/slides/immuno1-cells/27.webp",
      "lec": "Hematopoiesis and cells of the immune",
      "n": 27
     }
@@ -1117,7 +1117,7 @@ SINA.lectures["immuno1-cells"] = {
    "why": "Then double positive.",
    "slides": [
     {
-     "src": "files/slides/immuno1-cells/28.jpg",
+     "src": "files/slides/immuno1-cells/28.webp",
      "lec": "Hematopoiesis and cells of the immune",
      "n": 28
     }
@@ -1136,7 +1136,7 @@ SINA.lectures["immuno1-cells"] = {
    "why": "The arrow points to: Hematopoietic stem cell. Pluripotent, self-renewing; gives lymphoid and myeloid progenitors; 10¹¹-10¹² blood cells a day.",
    "slides": [
     {
-     "src": "files/slides/immuno1-cells/05.jpg",
+     "src": "files/slides/immuno1-cells/05.webp",
      "lec": "Hematopoiesis and cells of the immune system",
      "n": 5
     }
@@ -1179,7 +1179,7 @@ SINA.lectures["immuno1-cells"] = {
    "why": "The arrow points to: Granulocytes. Neutrophils (60% of WBC, 36 h, phagocytosis), eosinophils (2-5%, allergy and parasites), basophils (< 1%, histamine, heparin; mast cells in tissues).",
    "slides": [
     {
-     "src": "files/slides/immuno1-cells/15.jpg",
+     "src": "files/slides/immuno1-cells/15.webp",
      "lec": "Hematopoiesis and cells of the immune system",
      "n": 15
     }
@@ -1554,7 +1554,7 @@ SINA.lectures["immuno1-antigens"] = {
    "why": "Innate or adaptive.",
    "slides": [
     {
-     "src": "files/slides/immuno1-antigens/03.jpg",
+     "src": "files/slides/immuno1-antigens/03.webp",
      "lec": "Antigens",
      "n": 3
     }
@@ -1572,7 +1572,7 @@ SINA.lectures["immuno1-antigens"] = {
    "why": "Antigenicity = recognition.",
    "slides": [
     {
-     "src": "files/slides/immuno1-antigens/05.jpg",
+     "src": "files/slides/immuno1-antigens/05.webp",
      "lec": "Antigens",
      "n": 5
     }
@@ -1590,7 +1590,7 @@ SINA.lectures["immuno1-antigens"] = {
    "why": "Not all antigens are immunogens.",
    "slides": [
     {
-     "src": "files/slides/immuno1-antigens/05.jpg",
+     "src": "files/slides/immuno1-antigens/05.webp",
      "lec": "Antigens",
      "n": 5
     }
@@ -1608,7 +1608,7 @@ SINA.lectures["immuno1-antigens"] = {
    "why": "Larger molecules are more immunogenic.",
    "slides": [
     {
-     "src": "files/slides/immuno1-antigens/08.jpg",
+     "src": "files/slides/immuno1-antigens/08.webp",
      "lec": "Antigens",
      "n": 8
     }
@@ -1626,7 +1626,7 @@ SINA.lectures["immuno1-antigens"] = {
    "why": "Proteins are the most immunogenic.",
    "slides": [
     {
-     "src": "files/slides/immuno1-antigens/35.jpg",
+     "src": "files/slides/immuno1-antigens/35.webp",
      "lec": "Antigens",
      "n": 35
     }
@@ -1644,7 +1644,7 @@ SINA.lectures["immuno1-antigens"] = {
    "why": "Very high doses cause paralysis.",
    "slides": [
     {
-     "src": "files/slides/immuno1-antigens/11.jpg",
+     "src": "files/slides/immuno1-antigens/11.webp",
      "lec": "Antigens",
      "n": 11
     }
@@ -1662,7 +1662,7 @@ SINA.lectures["immuno1-antigens"] = {
    "why": "Complementary site.",
    "slides": [
     {
-     "src": "files/slides/immuno1-antigens/12.jpg",
+     "src": "files/slides/immuno1-antigens/12.webp",
      "lec": "Antigens",
      "n": 12
     }
@@ -1680,12 +1680,12 @@ SINA.lectures["immuno1-antigens"] = {
    "why": "Lost when the protein is denatured.",
    "slides": [
     {
-     "src": "files/slides/immuno1-antigens/20.jpg",
+     "src": "files/slides/immuno1-antigens/20.webp",
      "lec": "Antigens",
      "n": 20
     },
     {
-     "src": "files/slides/immuno1-antigens/21.jpg",
+     "src": "files/slides/immuno1-antigens/21.webp",
      "lec": "Antigens",
      "n": 21
     }
@@ -1703,7 +1703,7 @@ SINA.lectures["immuno1-antigens"] = {
    "why": "B cells see native antigen.",
    "slides": [
     {
-     "src": "files/slides/immuno1-antigens/18.jpg",
+     "src": "files/slides/immuno1-antigens/18.webp",
      "lec": "Antigens",
      "n": 18
     }
@@ -1721,12 +1721,12 @@ SINA.lectures["immuno1-antigens"] = {
    "why": "Needs a carrier.",
    "slides": [
     {
-     "src": "files/slides/immuno1-antigens/02.jpg",
+     "src": "files/slides/immuno1-antigens/02.webp",
      "lec": "Antigens",
      "n": 2
     },
     {
-     "src": "files/slides/immuno1-antigens/15.jpg",
+     "src": "files/slides/immuno1-antigens/15.webp",
      "lec": "Antigens",
      "n": 15
     }
@@ -1744,7 +1744,7 @@ SINA.lectures["immuno1-antigens"] = {
    "why": "Polyclonal T activation.",
    "slides": [
     {
-     "src": "files/slides/immuno1-antigens/28.jpg",
+     "src": "files/slides/immuno1-antigens/28.webp",
      "lec": "Antigens",
      "n": 28
     }
@@ -1762,7 +1762,7 @@ SINA.lectures["immuno1-antigens"] = {
    "why": "Differences within a species.",
    "slides": [
     {
-     "src": "files/slides/immuno1-antigens/32.jpg",
+     "src": "files/slides/immuno1-antigens/32.webp",
      "lec": "Antigens",
      "n": 32
     }
@@ -1780,7 +1780,7 @@ SINA.lectures["immuno1-antigens"] = {
    "why": "They have anti-H antibodies.",
    "slides": [
     {
-     "src": "files/slides/immuno1-antigens/34.jpg",
+     "src": "files/slides/immuno1-antigens/34.webp",
      "lec": "Antigens",
      "n": 34
     }
@@ -2205,7 +2205,7 @@ SINA.lectures["immuno1-immunoglobulins"] = {
    "why": "Linked by disulfide bridges.",
    "slides": [
     {
-     "src": "files/slides/immuno1-immunoglobulins/05.jpg",
+     "src": "files/slides/immuno1-immunoglobulins/05.webp",
      "lec": "Immunoglobulins and antibody functions",
      "n": 5
     }
@@ -2223,7 +2223,7 @@ SINA.lectures["immuno1-immunoglobulins"] = {
    "why": "μ, γ, α, δ, ε.",
    "slides": [
     {
-     "src": "files/slides/immuno1-immunoglobulins/04.jpg",
+     "src": "files/slides/immuno1-immunoglobulins/04.webp",
      "lec": "Immunoglobulins and antibody functions",
      "n": 4
     }
@@ -2241,7 +2241,7 @@ SINA.lectures["immuno1-immunoglobulins"] = {
    "why": "Cut at the hinge.",
    "slides": [
     {
-     "src": "files/slides/immuno1-immunoglobulins/23.jpg",
+     "src": "files/slides/immuno1-immunoglobulins/23.webp",
      "lec": "Immunoglobulins and antibody functions",
      "n": 23
     }
@@ -2259,12 +2259,12 @@ SINA.lectures["immuno1-immunoglobulins"] = {
    "why": "CDRs.",
    "slides": [
     {
-     "src": "files/slides/immuno1-immunoglobulins/36.jpg",
+     "src": "files/slides/immuno1-immunoglobulins/36.webp",
      "lec": "Immunoglobulins and antibody functions",
      "n": 36
     },
     {
-     "src": "files/slides/immuno1-immunoglobulins/39.jpg",
+     "src": "files/slides/immuno1-immunoglobulins/39.webp",
      "lec": "Immunoglobulins and antibody functions",
      "n": 39
     }
@@ -2282,7 +2282,7 @@ SINA.lectures["immuno1-immunoglobulins"] = {
    "why": "On a framework.",
    "slides": [
     {
-     "src": "files/slides/immuno1-immunoglobulins/11.jpg",
+     "src": "files/slides/immuno1-immunoglobulins/11.webp",
      "lec": "Immunoglobulins and antibody functions",
      "n": 11
     }
@@ -2300,7 +2300,7 @@ SINA.lectures["immuno1-immunoglobulins"] = {
    "why": "Electrostatic, H-bonds, Van der Waals, hydrophobic.",
    "slides": [
     {
-     "src": "files/slides/immuno1-immunoglobulins/14.jpg",
+     "src": "files/slides/immuno1-immunoglobulins/14.webp",
      "lec": "Immunoglobulins and antibody functions",
      "n": 14
     }
@@ -2318,7 +2318,7 @@ SINA.lectures["immuno1-immunoglobulins"] = {
    "why": "With a J chain.",
    "slides": [
     {
-     "src": "files/slides/immuno1-immunoglobulins/16.jpg",
+     "src": "files/slides/immuno1-immunoglobulins/16.webp",
      "lec": "Immunoglobulins and antibody functions",
      "n": 16
     }
@@ -2336,7 +2336,7 @@ SINA.lectures["immuno1-immunoglobulins"] = {
    "why": "Naive B cells.",
    "slides": [
     {
-     "src": "files/slides/immuno1-immunoglobulins/17.jpg",
+     "src": "files/slides/immuno1-immunoglobulins/17.webp",
      "lec": "Immunoglobulins and antibody functions",
      "n": 17
     }
@@ -2354,7 +2354,7 @@ SINA.lectures["immuno1-immunoglobulins"] = {
    "why": "Pentameric.",
    "slides": [
     {
-     "src": "files/slides/immuno1-immunoglobulins/20.jpg",
+     "src": "files/slides/immuno1-immunoglobulins/20.webp",
      "lec": "Immunoglobulins and antibody functions",
      "n": 20
     }
@@ -2372,7 +2372,7 @@ SINA.lectures["immuno1-immunoglobulins"] = {
    "why": "Protects the newborn.",
    "slides": [
     {
-     "src": "files/slides/immuno1-immunoglobulins/21.jpg",
+     "src": "files/slides/immuno1-immunoglobulins/21.webp",
      "lec": "Immunoglobulins and antibody functions",
      "n": 21
     }
@@ -2390,7 +2390,7 @@ SINA.lectures["immuno1-immunoglobulins"] = {
    "why": "IgG3 is shorter.",
    "slides": [
     {
-     "src": "files/slides/immuno1-immunoglobulins/25.jpg",
+     "src": "files/slides/immuno1-immunoglobulins/25.webp",
      "lec": "Immunoglobulins and antibody functions",
      "n": 25
     }
@@ -2408,7 +2408,7 @@ SINA.lectures["immuno1-immunoglobulins"] = {
    "why": "Dimer transported by transcytosis.",
    "slides": [
     {
-     "src": "files/slides/immuno1-immunoglobulins/28.jpg",
+     "src": "files/slides/immuno1-immunoglobulins/28.webp",
      "lec": "Immunoglobulins and antibody functions",
      "n": 28
     }
@@ -2426,7 +2426,7 @@ SINA.lectures["immuno1-immunoglobulins"] = {
    "why": "Mucosal immunity.",
    "slides": [
     {
-     "src": "files/slides/immuno1-immunoglobulins/27.jpg",
+     "src": "files/slides/immuno1-immunoglobulins/27.webp",
      "lec": "Immunoglobulins and antibody functions",
      "n": 27
     }
@@ -2444,7 +2444,7 @@ SINA.lectures["immuno1-immunoglobulins"] = {
    "why": "Binds mast cells.",
    "slides": [
     {
-     "src": "files/slides/immuno1-immunoglobulins/34.jpg",
+     "src": "files/slides/immuno1-immunoglobulins/34.webp",
      "lec": "Immunoglobulins and antibody functions",
      "n": 34
     }
@@ -2463,7 +2463,7 @@ SINA.lectures["immuno1-immunoglobulins"] = {
    "why": "The arrow points to: Fab fragments. Variable domains (VH, VL); hypervariable loops (CDR1-3) on a framework contact the epitope.",
    "slides": [
     {
-     "src": "files/slides/immuno1-immunoglobulins/36.jpg",
+     "src": "files/slides/immuno1-immunoglobulins/36.webp",
      "lec": "Immunoglobulins and antibody functions",
      "n": 36
     }
@@ -2894,7 +2894,7 @@ SINA.lectures["immuno1-complement"] = {
    "why": "12 directly effector.",
    "slides": [
     {
-     "src": "files/slides/immuno1-complement/08.jpg",
+     "src": "files/slides/immuno1-complement/08.webp",
      "lec": "The complement system",
      "n": 8
     }
@@ -2912,7 +2912,7 @@ SINA.lectures["immuno1-complement"] = {
    "why": "About 95%.",
    "slides": [
     {
-     "src": "files/slides/immuno1-complement/10.jpg",
+     "src": "files/slides/immuno1-complement/10.webp",
      "lec": "The complement system",
      "n": 10
     }
@@ -2930,7 +2930,7 @@ SINA.lectures["immuno1-complement"] = {
    "why": "Higher than adults from 2-14 years.",
    "slides": [
     {
-     "src": "files/slides/immuno1-complement/09.jpg",
+     "src": "files/slides/immuno1-complement/09.webp",
      "lec": "The complement system",
      "n": 9
     }
@@ -2948,7 +2948,7 @@ SINA.lectures["immuno1-complement"] = {
    "why": "Chromosome 6.",
    "slides": [
     {
-     "src": "files/slides/immuno1-complement/11.jpg",
+     "src": "files/slides/immuno1-complement/11.webp",
      "lec": "The complement system",
      "n": 11
     }
@@ -2966,7 +2966,7 @@ SINA.lectures["immuno1-complement"] = {
    "why": "Antibody-dependent.",
    "slides": [
     {
-     "src": "files/slides/immuno1-complement/16.jpg",
+     "src": "files/slides/immuno1-complement/16.webp",
      "lec": "The complement system",
      "n": 16
     }
@@ -2984,7 +2984,7 @@ SINA.lectures["immuno1-complement"] = {
    "why": "Recognises carbohydrates.",
    "slides": [
     {
-     "src": "files/slides/immuno1-complement/18.jpg",
+     "src": "files/slides/immuno1-complement/18.webp",
      "lec": "The complement system",
      "n": 18
     }
@@ -3002,7 +3002,7 @@ SINA.lectures["immuno1-complement"] = {
    "why": "Amplification loop.",
    "slides": [
     {
-     "src": "files/slides/immuno1-complement/19.jpg",
+     "src": "files/slides/immuno1-complement/19.webp",
      "lec": "The complement system",
      "n": 19
     }
@@ -3020,12 +3020,12 @@ SINA.lectures["immuno1-complement"] = {
    "why": "Formed after C1s cleaves C4 and C2.",
    "slides": [
     {
-     "src": "files/slides/immuno1-complement/16.jpg",
+     "src": "files/slides/immuno1-complement/16.webp",
      "lec": "The complement system",
      "n": 16
     },
     {
-     "src": "files/slides/immuno1-complement/18.jpg",
+     "src": "files/slides/immuno1-complement/18.webp",
      "lec": "The complement system",
      "n": 18
     }
@@ -3054,7 +3054,7 @@ SINA.lectures["immuno1-complement"] = {
    "why": "Forms a pore.",
    "slides": [
     {
-     "src": "files/slides/immuno1-complement/17.jpg",
+     "src": "files/slides/immuno1-complement/17.webp",
      "lec": "The complement system",
      "n": 17
     }
@@ -3072,7 +3072,7 @@ SINA.lectures["immuno1-complement"] = {
    "why": "Also chemotactic.",
    "slides": [
     {
-     "src": "files/slides/immuno1-complement/22.jpg",
+     "src": "files/slides/immuno1-complement/22.webp",
      "lec": "The complement system",
      "n": 22
     }
@@ -3090,12 +3090,12 @@ SINA.lectures["immuno1-complement"] = {
    "why": "Promotes phagocytosis.",
    "slides": [
     {
-     "src": "files/slides/immuno1-complement/23.jpg",
+     "src": "files/slides/immuno1-complement/23.webp",
      "lec": "The complement system",
      "n": 23
     },
     {
-     "src": "files/slides/immuno1-complement/26.jpg",
+     "src": "files/slides/immuno1-complement/26.webp",
      "lec": "The complement system",
      "n": 26
     }
@@ -3113,7 +3113,7 @@ SINA.lectures["immuno1-complement"] = {
    "why": "'b' is the large fragment.",
    "slides": [
     {
-     "src": "files/slides/immuno1-complement/13.jpg",
+     "src": "files/slides/immuno1-complement/13.webp",
      "lec": "The complement system",
      "n": 13
     }
@@ -3192,7 +3192,7 @@ SINA.lectures["immuno1-complement"] = {
    "why": "The arrow points to: Membrane attack complex. C5b recruits C6, C7, C8 and polymerised C9, forming a pore that lyses the pathogen.",
    "slides": [
     {
-     "src": "files/slides/immuno1-complement/13.jpg",
+     "src": "files/slides/immuno1-complement/13.webp",
      "lec": "The complement system",
      "n": 13
     }
@@ -3525,12 +3525,12 @@ SINA.lectures["immuno1-dynamics"] = {
    "why": "Selects matching lymphocytes.",
    "slides": [
     {
-     "src": "files/slides/immuno1-dynamics/05.jpg",
+     "src": "files/slides/immuno1-dynamics/05.webp",
      "lec": "Dynamics of the immune response",
      "n": 5
     },
     {
-     "src": "files/slides/immuno1-dynamics/23.jpg",
+     "src": "files/slides/immuno1-dynamics/23.webp",
      "lec": "Dynamics of the immune response",
      "n": 23
     }
@@ -3548,7 +3548,7 @@ SINA.lectures["immuno1-dynamics"] = {
    "why": "APC-T cooperation.",
    "slides": [
     {
-     "src": "files/slides/immuno1-dynamics/10.jpg",
+     "src": "files/slides/immuno1-dynamics/10.webp",
      "lec": "Dynamics of the immune response",
      "n": 10
     }
@@ -3566,12 +3566,12 @@ SINA.lectures["immuno1-dynamics"] = {
    "why": "CD8 with MHC class I.",
    "slides": [
     {
-     "src": "files/slides/immuno1-dynamics/08.jpg",
+     "src": "files/slides/immuno1-dynamics/08.webp",
      "lec": "Dynamics of the immune response",
      "n": 8
     },
     {
-     "src": "files/slides/immuno1-dynamics/27.jpg",
+     "src": "files/slides/immuno1-dynamics/27.webp",
      "lec": "Dynamics of the immune response",
      "n": 27
     }
@@ -3589,7 +3589,7 @@ SINA.lectures["immuno1-dynamics"] = {
    "why": "Signal 3 = cytokines.",
    "slides": [
     {
-     "src": "files/slides/immuno1-dynamics/09.jpg",
+     "src": "files/slides/immuno1-dynamics/09.webp",
      "lec": "Dynamics of the immune response",
      "n": 9
     }
@@ -3607,7 +3607,7 @@ SINA.lectures["immuno1-dynamics"] = {
    "why": "Gene transcription.",
    "slides": [
     {
-     "src": "files/slides/immuno1-dynamics/12.jpg",
+     "src": "files/slides/immuno1-dynamics/12.webp",
      "lec": "Dynamics of the immune response",
      "n": 12
     }
@@ -3625,12 +3625,12 @@ SINA.lectures["immuno1-dynamics"] = {
    "why": "Secretes IL-2, IFN-γ.",
    "slides": [
     {
-     "src": "files/slides/immuno1-dynamics/14.jpg",
+     "src": "files/slides/immuno1-dynamics/14.webp",
      "lec": "Dynamics of the immune response",
      "n": 14
     },
     {
-     "src": "files/slides/immuno1-dynamics/27.jpg",
+     "src": "files/slides/immuno1-dynamics/27.webp",
      "lec": "Dynamics of the immune response",
      "n": 27
     }
@@ -3648,7 +3648,7 @@ SINA.lectures["immuno1-dynamics"] = {
    "why": "Humoral immunity.",
    "slides": [
     {
-     "src": "files/slides/immuno1-dynamics/14.jpg",
+     "src": "files/slides/immuno1-dynamics/14.webp",
      "lec": "Dynamics of the immune response",
      "n": 14
     }
@@ -3666,7 +3666,7 @@ SINA.lectures["immuno1-dynamics"] = {
    "why": "Viruses, intracellular bacteria.",
    "slides": [
     {
-     "src": "files/slides/immuno1-dynamics/14.jpg",
+     "src": "files/slides/immuno1-dynamics/14.webp",
      "lec": "Dynamics of the immune response",
      "n": 14
     }
@@ -3684,7 +3684,7 @@ SINA.lectures["immuno1-dynamics"] = {
    "why": "Repeated epitopes.",
    "slides": [
     {
-     "src": "files/slides/immuno1-dynamics/18.jpg",
+     "src": "files/slides/immuno1-dynamics/18.webp",
      "lec": "Dynamics of the immune response",
      "n": 18
     }
@@ -3702,7 +3702,7 @@ SINA.lectures["immuno1-dynamics"] = {
    "why": "No class switching.",
    "slides": [
     {
-     "src": "files/slides/immuno1-dynamics/18.jpg",
+     "src": "files/slides/immuno1-dynamics/18.webp",
      "lec": "Dynamics of the immune response",
      "n": 18
     }
@@ -3720,7 +3720,7 @@ SINA.lectures["immuno1-dynamics"] = {
    "why": "Th provides help.",
    "slides": [
     {
-     "src": "files/slides/immuno1-dynamics/21.jpg",
+     "src": "files/slides/immuno1-dynamics/21.webp",
      "lec": "Dynamics of the immune response",
      "n": 21
     }
@@ -3738,7 +3738,7 @@ SINA.lectures["immuno1-dynamics"] = {
    "why": "Heavy-chain constant gene rearrangement.",
    "slides": [
     {
-     "src": "files/slides/immuno1-dynamics/19.jpg",
+     "src": "files/slides/immuno1-dynamics/19.webp",
      "lec": "Dynamics of the immune response",
      "n": 19
     }
@@ -3793,7 +3793,7 @@ SINA.lectures["immuno1-dynamics"] = {
    "why": "The arrow points to: Th1. Induced by IL-12; secretes IL-2 and IFN-γ; cellular immunity against intracellular pathogens.",
    "slides": [
     {
-     "src": "files/slides/immuno1-dynamics/14.jpg",
+     "src": "files/slides/immuno1-dynamics/14.webp",
      "lec": "Dynamics of the immune response",
      "n": 14
     }
@@ -3812,7 +3812,7 @@ SINA.lectures["immuno1-dynamics"] = {
    "why": "The arrow points to: Th2. Secretes IL-4, IL-5, IL-10, IL-13; humoral immunity against extracellular pathogens.",
    "slides": [
     {
-     "src": "files/slides/immuno1-dynamics/14.jpg",
+     "src": "files/slides/immuno1-dynamics/14.webp",
      "lec": "Dynamics of the immune response",
      "n": 14
     }
@@ -4187,7 +4187,7 @@ SINA.lectures["immuno1-anti-infectious"] = {
    "why": "Skin and mucosae.",
    "slides": [
     {
-     "src": "files/slides/immuno1-anti-infectious/07.jpg",
+     "src": "files/slides/immuno1-anti-infectious/07.webp",
      "lec": "Anti-infectious immunity",
      "n": 7
     }
@@ -4205,7 +4205,7 @@ SINA.lectures["immuno1-anti-infectious"] = {
    "why": "Transcription factor T-bet.",
    "slides": [
     {
-     "src": "files/slides/immuno1-anti-infectious/10.jpg",
+     "src": "files/slides/immuno1-anti-infectious/10.webp",
      "lec": "Anti-infectious immunity",
      "n": 10
     }
@@ -4223,7 +4223,7 @@ SINA.lectures["immuno1-anti-infectious"] = {
    "why": "IL-17 recruits neutrophils.",
    "slides": [
     {
-     "src": "files/slides/immuno1-anti-infectious/10.jpg",
+     "src": "files/slides/immuno1-anti-infectious/10.webp",
      "lec": "Anti-infectious immunity",
      "n": 10
     }
@@ -4241,7 +4241,7 @@ SINA.lectures["immuno1-anti-infectious"] = {
    "why": "Immunosuppression.",
    "slides": [
     {
-     "src": "files/slides/immuno1-anti-infectious/10.jpg",
+     "src": "files/slides/immuno1-anti-infectious/10.webp",
      "lec": "Anti-infectious immunity",
      "n": 10
     }
@@ -4259,7 +4259,7 @@ SINA.lectures["immuno1-anti-infectious"] = {
    "why": "Antiviral state.",
    "slides": [
     {
-     "src": "files/slides/immuno1-anti-infectious/20.jpg",
+     "src": "files/slides/immuno1-anti-infectious/20.webp",
      "lec": "Anti-infectious immunity",
      "n": 20
     }
@@ -4277,7 +4277,7 @@ SINA.lectures["immuno1-anti-infectious"] = {
    "why": "Also OAS and Mx.",
    "slides": [
     {
-     "src": "files/slides/immuno1-anti-infectious/20.jpg",
+     "src": "files/slides/immuno1-anti-infectious/20.webp",
      "lec": "Anti-infectious immunity",
      "n": 20
     }
@@ -4295,12 +4295,12 @@ SINA.lectures["immuno1-anti-infectious"] = {
    "why": "Cytotoxicity.",
    "slides": [
     {
-     "src": "files/slides/immuno1-anti-infectious/13.jpg",
+     "src": "files/slides/immuno1-anti-infectious/13.webp",
      "lec": "Anti-infectious immunity",
      "n": 13
     },
     {
-     "src": "files/slides/immuno1-anti-infectious/21.jpg",
+     "src": "files/slides/immuno1-anti-infectious/21.webp",
      "lec": "Anti-infectious immunity",
      "n": 21
     }
@@ -4318,7 +4318,7 @@ SINA.lectures["immuno1-anti-infectious"] = {
    "why": "Humoral response.",
    "slides": [
     {
-     "src": "files/slides/immuno1-anti-infectious/21.jpg",
+     "src": "files/slides/immuno1-anti-infectious/21.webp",
      "lec": "Anti-infectious immunity",
      "n": 21
     }
@@ -4336,7 +4336,7 @@ SINA.lectures["immuno1-anti-infectious"] = {
    "why": "Highly bactericidal.",
    "slides": [
     {
-     "src": "files/slides/immuno1-anti-infectious/24.jpg",
+     "src": "files/slides/immuno1-anti-infectious/24.webp",
      "lec": "Anti-infectious immunity",
      "n": 24
     }
@@ -4354,7 +4354,7 @@ SINA.lectures["immuno1-anti-infectious"] = {
    "why": "IFN-γ, TNF.",
    "slides": [
     {
-     "src": "files/slides/immuno1-anti-infectious/24.jpg",
+     "src": "files/slides/immuno1-anti-infectious/24.webp",
      "lec": "Anti-infectious immunity",
      "n": 24
     }
@@ -4372,7 +4372,7 @@ SINA.lectures["immuno1-anti-infectious"] = {
    "why": "Listeria lyses the phagosome.",
    "slides": [
     {
-     "src": "files/slides/immuno1-anti-infectious/25.jpg",
+     "src": "files/slides/immuno1-anti-infectious/25.webp",
      "lec": "Anti-infectious immunity",
      "n": 25
     }
@@ -4390,7 +4390,7 @@ SINA.lectures["immuno1-anti-infectious"] = {
    "why": "Hypereosinophilia.",
    "slides": [
     {
-     "src": "files/slides/immuno1-anti-infectious/26.jpg",
+     "src": "files/slides/immuno1-anti-infectious/26.webp",
      "lec": "Anti-infectious immunity",
      "n": 26
     }
@@ -4408,7 +4408,7 @@ SINA.lectures["immuno1-anti-infectious"] = {
    "why": "Also immunosuppression.",
    "slides": [
     {
-     "src": "files/slides/immuno1-anti-infectious/30.jpg",
+     "src": "files/slides/immuno1-anti-infectious/30.webp",
      "lec": "Anti-infectious immunity",
      "n": 30
     }
@@ -4426,7 +4426,7 @@ SINA.lectures["immuno1-anti-infectious"] = {
    "why": "Glycans, zymosan.",
    "slides": [
     {
-     "src": "files/slides/immuno1-anti-infectious/31.jpg",
+     "src": "files/slides/immuno1-anti-infectious/31.webp",
      "lec": "Anti-infectious immunity",
      "n": 31
     }
@@ -4444,12 +4444,12 @@ SINA.lectures["immuno1-anti-infectious"] = {
    "why": "Antibodies, complement, phagocytes.",
    "slides": [
     {
-     "src": "files/slides/immuno1-anti-infectious/24.jpg",
+     "src": "files/slides/immuno1-anti-infectious/24.webp",
      "lec": "Anti-infectious immunity",
      "n": 24
     },
     {
-     "src": "files/slides/immuno1-anti-infectious/33.jpg",
+     "src": "files/slides/immuno1-anti-infectious/33.webp",
      "lec": "Anti-infectious immunity",
      "n": 33
     }
@@ -4492,7 +4492,7 @@ SINA.lectures["immuno1-anti-infectious"] = {
    "why": "The arrow points to: Intracellular bacteria. Th1 cells secrete IFN-γ and TNF to activate macrophages; cytotoxic lysis of infected cells.",
    "slides": [
     {
-     "src": "files/slides/immuno1-anti-infectious/24.jpg",
+     "src": "files/slides/immuno1-anti-infectious/24.webp",
      "lec": "Anti-infectious immunity",
      "n": 24
     }
@@ -4860,7 +4860,7 @@ SINA.lectures["immuno1-innate"] = {
    "why": "Widespread in living organisms.",
    "slides": [
     {
-     "src": "files/slides/immuno1-innate/03.jpg",
+     "src": "files/slides/immuno1-innate/03.webp",
      "lec": "Innate immunity",
      "n": 3
     }
@@ -4878,7 +4878,7 @@ SINA.lectures["immuno1-innate"] = {
    "why": "Hours, constant recognition.",
    "slides": [
     {
-     "src": "files/slides/immuno1-innate/05.jpg",
+     "src": "files/slides/immuno1-innate/05.webp",
      "lec": "Innate immunity",
      "n": 5
     }
@@ -4896,7 +4896,7 @@ SINA.lectures["immuno1-innate"] = {
    "why": "Inhibits microbial growth.",
    "slides": [
     {
-     "src": "files/slides/immuno1-innate/09.jpg",
+     "src": "files/slides/immuno1-innate/09.webp",
      "lec": "Innate immunity",
      "n": 9
     }
@@ -4914,7 +4914,7 @@ SINA.lectures["immuno1-innate"] = {
    "why": "CFTR defect.",
    "slides": [
     {
-     "src": "files/slides/immuno1-innate/11.jpg",
+     "src": "files/slides/immuno1-innate/11.webp",
      "lec": "Innate immunity",
      "n": 11
     }
@@ -4932,12 +4932,12 @@ SINA.lectures["immuno1-innate"] = {
    "why": "Gram+ and Gram− bacteria.",
    "slides": [
     {
-     "src": "files/slides/immuno1-innate/12.jpg",
+     "src": "files/slides/immuno1-innate/12.webp",
      "lec": "Innate immunity",
      "n": 12
     },
     {
-     "src": "files/slides/immuno1-innate/16.jpg",
+     "src": "files/slides/immuno1-innate/16.webp",
      "lec": "Innate immunity",
      "n": 16
     }
@@ -4955,7 +4955,7 @@ SINA.lectures["immuno1-innate"] = {
    "why": "Iron is needed for growth.",
    "slides": [
     {
-     "src": "files/slides/immuno1-innate/15.jpg",
+     "src": "files/slides/immuno1-innate/15.webp",
      "lec": "Innate immunity",
      "n": 15
     }
@@ -4973,7 +4973,7 @@ SINA.lectures["immuno1-innate"] = {
    "why": "They bind negative microbial membranes.",
    "slides": [
     {
-     "src": "files/slides/immuno1-innate/16.jpg",
+     "src": "files/slides/immuno1-innate/16.webp",
      "lec": "Innate immunity",
      "n": 16
     }
@@ -4991,7 +4991,7 @@ SINA.lectures["immuno1-innate"] = {
    "why": "β-defensins: epithelia.",
    "slides": [
     {
-     "src": "files/slides/immuno1-innate/17.jpg",
+     "src": "files/slides/immuno1-innate/17.webp",
      "lec": "Innate immunity",
      "n": 17
     }
@@ -5009,7 +5009,7 @@ SINA.lectures["immuno1-innate"] = {
    "why": "Surfactant.",
    "slides": [
     {
-     "src": "files/slides/immuno1-innate/15.jpg",
+     "src": "files/slides/immuno1-innate/15.webp",
      "lec": "Innate immunity",
      "n": 15
     }
@@ -5027,12 +5027,12 @@ SINA.lectures["immuno1-innate"] = {
    "why": "Antibodies come from B cells.",
    "slides": [
     {
-     "src": "files/slides/immuno1-innate/25.jpg",
+     "src": "files/slides/immuno1-innate/25.webp",
      "lec": "Innate immunity",
      "n": 25
     },
     {
-     "src": "files/slides/immuno1-innate/29.jpg",
+     "src": "files/slides/immuno1-innate/29.webp",
      "lec": "Innate immunity",
      "n": 29
     }
@@ -5050,12 +5050,12 @@ SINA.lectures["immuno1-innate"] = {
    "why": "Missing self triggers killing.",
    "slides": [
     {
-     "src": "files/slides/immuno1-innate/24.jpg",
+     "src": "files/slides/immuno1-innate/24.webp",
      "lec": "Innate immunity",
      "n": 24
     },
     {
-     "src": "files/slides/immuno1-innate/23.jpg",
+     "src": "files/slides/immuno1-innate/23.webp",
      "lec": "Innate immunity",
      "n": 23
     }
@@ -5073,12 +5073,12 @@ SINA.lectures["immuno1-innate"] = {
    "why": "PAMP recognition.",
    "slides": [
     {
-     "src": "files/slides/immuno1-innate/29.jpg",
+     "src": "files/slides/immuno1-innate/29.webp",
      "lec": "Innate immunity",
      "n": 29
     },
     {
-     "src": "files/slides/immuno1-innate/31.jpg",
+     "src": "files/slides/immuno1-innate/31.webp",
      "lec": "Innate immunity",
      "n": 31
     }
@@ -5097,7 +5097,7 @@ SINA.lectures["immuno1-innate"] = {
    "why": "The arrow points to: Mechanical barriers. Skin delays entry and its acidity inhibits growth; mucus traps microbes and cilia sweep them out.",
    "slides": [
     {
-     "src": "files/slides/immuno1-innate/09.jpg",
+     "src": "files/slides/immuno1-innate/09.webp",
      "lec": "Innate immunity",
      "n": 9
     }
@@ -5116,7 +5116,7 @@ SINA.lectures["immuno1-innate"] = {
    "why": "The arrow points to: Physiological barriers. Body temperature and gastric acidity kill or restrain microbes.",
    "slides": [
     {
-     "src": "files/slides/immuno1-innate/12.jpg",
+     "src": "files/slides/immuno1-innate/12.webp",
      "lec": "Innate immunity",
      "n": 12
     }
@@ -5135,7 +5135,7 @@ SINA.lectures["immuno1-innate"] = {
    "why": "The arrow points to: Antimicrobial molecules. Lysozyme breaks bacterial walls; lactoferrin chelates iron; cationic defensins and cathelicidins form pores; surfactant proteins act as opsonins.",
    "slides": [
     {
-     "src": "files/slides/immuno1-innate/15.jpg",
+     "src": "files/slides/immuno1-innate/15.webp",
      "lec": "Innate immunity",
      "n": 15
     }
@@ -5479,7 +5479,7 @@ SINA.lectures["immuno1-inflammation"] = {
    "why": "Heal injured tissue.",
    "slides": [
     {
-     "src": "files/slides/immuno1-inflammation/03.jpg",
+     "src": "files/slides/immuno1-inflammation/03.webp",
      "lec": "The inflammatory response",
      "n": 3
     }
@@ -5497,7 +5497,7 @@ SINA.lectures["immuno1-inflammation"] = {
    "why": "Physical, chemical, infectious, immune, necrosis.",
    "slides": [
     {
-     "src": "files/slides/immuno1-inflammation/05.jpg",
+     "src": "files/slides/immuno1-inflammation/05.webp",
      "lec": "The inflammatory response",
      "n": 5
     }
@@ -5515,7 +5515,7 @@ SINA.lectures["immuno1-inflammation"] = {
    "why": "Also macrophages, endothelial cells.",
    "slides": [
     {
-     "src": "files/slides/immuno1-inflammation/15.jpg",
+     "src": "files/slides/immuno1-inflammation/15.webp",
      "lec": "The inflammatory response",
      "n": 15
     }
@@ -5533,7 +5533,7 @@ SINA.lectures["immuno1-inflammation"] = {
    "why": "Intercellular messengers.",
    "slides": [
     {
-     "src": "files/slides/immuno1-inflammation/08.jpg",
+     "src": "files/slides/immuno1-inflammation/08.webp",
      "lec": "The inflammatory response",
      "n": 8
     }
@@ -5551,7 +5551,7 @@ SINA.lectures["immuno1-inflammation"] = {
    "why": "Paracrine: neighbours.",
    "slides": [
     {
-     "src": "files/slides/immuno1-inflammation/09.jpg",
+     "src": "files/slides/immuno1-inflammation/09.webp",
      "lec": "The inflammatory response",
      "n": 9
     }
@@ -5569,12 +5569,12 @@ SINA.lectures["immuno1-inflammation"] = {
    "why": "Vascular phase.",
    "slides": [
     {
-     "src": "files/slides/immuno1-inflammation/15.jpg",
+     "src": "files/slides/immuno1-inflammation/15.webp",
      "lec": "The inflammatory response",
      "n": 15
     },
     {
-     "src": "files/slides/immuno1-inflammation/25.jpg",
+     "src": "files/slides/immuno1-inflammation/25.webp",
      "lec": "The inflammatory response",
      "n": 25
     }
@@ -5592,7 +5592,7 @@ SINA.lectures["immuno1-inflammation"] = {
    "why": "Adhesion uses integrins.",
    "slides": [
     {
-     "src": "files/slides/immuno1-inflammation/16.jpg",
+     "src": "files/slides/immuno1-inflammation/16.webp",
      "lec": "The inflammatory response",
      "n": 16
     }
@@ -5610,7 +5610,7 @@ SINA.lectures["immuno1-inflammation"] = {
    "why": "Four steps.",
    "slides": [
     {
-     "src": "files/slides/immuno1-inflammation/17.jpg",
+     "src": "files/slides/immuno1-inflammation/17.webp",
      "lec": "The inflammatory response",
      "n": 17
     }
@@ -5628,12 +5628,12 @@ SINA.lectures["immuno1-inflammation"] = {
    "why": "MCP-1 attracts monocytes.",
    "slides": [
     {
-     "src": "files/slides/immuno1-inflammation/15.jpg",
+     "src": "files/slides/immuno1-inflammation/15.webp",
      "lec": "The inflammatory response",
      "n": 15
     },
     {
-     "src": "files/slides/immuno1-inflammation/16.jpg",
+     "src": "files/slides/immuno1-inflammation/16.webp",
      "lec": "The inflammatory response",
      "n": 16
     }
@@ -5651,7 +5651,7 @@ SINA.lectures["immuno1-inflammation"] = {
    "why": "Allergy.",
    "slides": [
     {
-     "src": "files/slides/immuno1-inflammation/16.jpg",
+     "src": "files/slides/immuno1-inflammation/16.webp",
      "lec": "The inflammatory response",
      "n": 16
     }
@@ -5669,7 +5669,7 @@ SINA.lectures["immuno1-inflammation"] = {
    "why": "Swelling from exudation.",
    "slides": [
     {
-     "src": "files/slides/immuno1-inflammation/24.jpg",
+     "src": "files/slides/immuno1-inflammation/24.webp",
      "lec": "The inflammatory response",
      "n": 24
     }
@@ -5687,7 +5687,7 @@ SINA.lectures["immuno1-inflammation"] = {
    "why": "Added to the classic four.",
    "slides": [
     {
-     "src": "files/slides/immuno1-inflammation/24.jpg",
+     "src": "files/slides/immuno1-inflammation/24.webp",
      "lec": "The inflammatory response",
      "n": 24
     }
@@ -5705,7 +5705,7 @@ SINA.lectures["immuno1-inflammation"] = {
    "why": "Then monocytes/macrophages.",
    "slides": [
     {
-     "src": "files/slides/immuno1-inflammation/15.jpg",
+     "src": "files/slides/immuno1-inflammation/15.webp",
      "lec": "The inflammatory response",
      "n": 15
     }
@@ -6095,7 +6095,7 @@ SINA.lectures["immuno1-phagocytosis"] = {
    "why": "Pathogens, debris, dead cells.",
    "slides": [
     {
-     "src": "files/slides/immuno1-phagocytosis/04.jpg",
+     "src": "files/slides/immuno1-phagocytosis/04.webp",
      "lec": "Phagocytosis and microbicidal processes",
      "n": 4
     }
@@ -6113,7 +6113,7 @@ SINA.lectures["immuno1-phagocytosis"] = {
    "why": "Bind Fcγ receptors.",
    "slides": [
     {
-     "src": "files/slides/immuno1-phagocytosis/29.jpg",
+     "src": "files/slides/immuno1-phagocytosis/29.webp",
      "lec": "Phagocytosis and microbicidal processes",
      "n": 29
     }
@@ -6131,7 +6131,7 @@ SINA.lectures["immuno1-phagocytosis"] = {
    "why": "E.g. C3b, IgG.",
    "slides": [
     {
-     "src": "files/slides/immuno1-phagocytosis/29.jpg",
+     "src": "files/slides/immuno1-phagocytosis/29.webp",
      "lec": "Phagocytosis and microbicidal processes",
      "n": 29
     }
@@ -6149,7 +6149,7 @@ SINA.lectures["immuno1-phagocytosis"] = {
    "why": "First line of defence.",
    "slides": [
     {
-     "src": "files/slides/immuno1-phagocytosis/08.jpg",
+     "src": "files/slides/immuno1-phagocytosis/08.webp",
      "lec": "Phagocytosis and microbicidal processes",
      "n": 8
     }
@@ -6167,7 +6167,7 @@ SINA.lectures["immuno1-phagocytosis"] = {
    "why": "Then become macrophages.",
    "slides": [
     {
-     "src": "files/slides/immuno1-phagocytosis/09.jpg",
+     "src": "files/slides/immuno1-phagocytosis/09.webp",
      "lec": "Phagocytosis and microbicidal processes",
      "n": 9
     }
@@ -6185,12 +6185,12 @@ SINA.lectures["immuno1-phagocytosis"] = {
    "why": "Antibodies come from plasma cells.",
    "slides": [
     {
-     "src": "files/slides/immuno1-phagocytosis/04.jpg",
+     "src": "files/slides/immuno1-phagocytosis/04.webp",
      "lec": "Phagocytosis and microbicidal processes",
      "n": 4
     },
     {
-     "src": "files/slides/immuno1-phagocytosis/09.jpg",
+     "src": "files/slides/immuno1-phagocytosis/09.webp",
      "lec": "Phagocytosis and microbicidal processes",
      "n": 9
     }
@@ -6208,7 +6208,7 @@ SINA.lectures["immuno1-phagocytosis"] = {
    "why": "Also PAF, LTB4, C5a.",
    "slides": [
     {
-     "src": "files/slides/immuno1-phagocytosis/12.jpg",
+     "src": "files/slides/immuno1-phagocytosis/12.webp",
      "lec": "Phagocytosis and microbicidal processes",
      "n": 12
     }
@@ -6226,7 +6226,7 @@ SINA.lectures["immuno1-phagocytosis"] = {
    "why": "Forms the phagosome.",
    "slides": [
     {
-     "src": "files/slides/immuno1-phagocytosis/18.jpg",
+     "src": "files/slides/immuno1-phagocytosis/18.webp",
      "lec": "Phagocytosis and microbicidal processes",
      "n": 18
     }
@@ -6244,7 +6244,7 @@ SINA.lectures["immuno1-phagocytosis"] = {
    "why": "Produces superoxide.",
    "slides": [
     {
-     "src": "files/slides/immuno1-phagocytosis/22.jpg",
+     "src": "files/slides/immuno1-phagocytosis/22.webp",
      "lec": "Phagocytosis and microbicidal processes",
      "n": 22
     }
@@ -6262,7 +6262,7 @@ SINA.lectures["immuno1-phagocytosis"] = {
    "why": "Also catalase, glutathione peroxidase.",
    "slides": [
     {
-     "src": "files/slides/immuno1-phagocytosis/25.jpg",
+     "src": "files/slides/immuno1-phagocytosis/25.webp",
      "lec": "Phagocytosis and microbicidal processes",
      "n": 25
     }
@@ -6280,12 +6280,12 @@ SINA.lectures["immuno1-phagocytosis"] = {
    "why": "Made by NO synthase.",
    "slides": [
     {
-     "src": "files/slides/immuno1-phagocytosis/25.jpg",
+     "src": "files/slides/immuno1-phagocytosis/25.webp",
      "lec": "Phagocytosis and microbicidal processes",
      "n": 25
     },
     {
-     "src": "files/slides/immuno1-phagocytosis/29.jpg",
+     "src": "files/slides/immuno1-phagocytosis/29.webp",
      "lec": "Phagocytosis and microbicidal processes",
      "n": 29
     }
@@ -6303,7 +6303,7 @@ SINA.lectures["immuno1-phagocytosis"] = {
    "why": "Released by neutrophils.",
    "slides": [
     {
-     "src": "files/slides/immuno1-phagocytosis/27.jpg",
+     "src": "files/slides/immuno1-phagocytosis/27.webp",
      "lec": "Phagocytosis and microbicidal processes",
      "n": 27
     }
@@ -6321,7 +6321,7 @@ SINA.lectures["immuno1-phagocytosis"] = {
    "why": "'Post-mortem' defence.",
    "slides": [
     {
-     "src": "files/slides/immuno1-phagocytosis/27.jpg",
+     "src": "files/slides/immuno1-phagocytosis/27.webp",
      "lec": "Phagocytosis and microbicidal processes",
      "n": 27
     }
@@ -6340,7 +6340,7 @@ SINA.lectures["immuno1-phagocytosis"] = {
    "why": "The arrow points to: Chemotaxis. Phagocytes follow gradients of bacterial N-formyl peptides, PAF, leukotriene B4, anaphylatoxins (C3a, C5a) and chemokines.",
    "slides": [
     {
-     "src": "files/slides/immuno1-phagocytosis/12.jpg",
+     "src": "files/slides/immuno1-phagocytosis/12.webp",
      "lec": "Phagocytosis and microbicidal processes",
      "n": 12
     }
@@ -6737,7 +6737,7 @@ SINA.lectures["immuno1-mhc"] = {
    "why": "Human leukocyte antigen.",
    "slides": [
     {
-     "src": "files/slides/immuno1-mhc/04.jpg",
+     "src": "files/slides/immuno1-mhc/04.webp",
      "lec": "MHC and antigen-presenting cells",
      "n": 4
     }
@@ -6755,7 +6755,7 @@ SINA.lectures["immuno1-mhc"] = {
    "why": "Nobel Prize 1980.",
    "slides": [
     {
-     "src": "files/slides/immuno1-mhc/04.jpg",
+     "src": "files/slides/immuno1-mhc/04.webp",
      "lec": "MHC and antigen-presenting cells",
      "n": 4
     }
@@ -6773,12 +6773,12 @@ SINA.lectures["immuno1-mhc"] = {
    "why": "Presents to CD8.",
    "slides": [
     {
-     "src": "files/slides/immuno1-mhc/07.jpg",
+     "src": "files/slides/immuno1-mhc/07.webp",
      "lec": "MHC and antigen-presenting cells",
      "n": 7
     },
     {
-     "src": "files/slides/immuno1-mhc/35.jpg",
+     "src": "files/slides/immuno1-mhc/35.webp",
      "lec": "MHC and antigen-presenting cells",
      "n": 35
     }
@@ -6796,7 +6796,7 @@ SINA.lectures["immuno1-mhc"] = {
    "why": "Mainly on APCs.",
    "slides": [
     {
-     "src": "files/slides/immuno1-mhc/07.jpg",
+     "src": "files/slides/immuno1-mhc/07.webp",
      "lec": "MHC and antigen-presenting cells",
      "n": 7
     }
@@ -6814,7 +6814,7 @@ SINA.lectures["immuno1-mhc"] = {
    "why": "With a heavy α chain.",
    "slides": [
     {
-     "src": "files/slides/immuno1-mhc/08.jpg",
+     "src": "files/slides/immuno1-mhc/08.webp",
      "lec": "MHC and antigen-presenting cells",
      "n": 8
     }
@@ -6832,7 +6832,7 @@ SINA.lectures["immuno1-mhc"] = {
    "why": "Closed groove.",
    "slides": [
     {
-     "src": "files/slides/immuno1-mhc/09.jpg",
+     "src": "files/slides/immuno1-mhc/09.webp",
      "lec": "MHC and antigen-presenting cells",
      "n": 9
     }
@@ -6850,12 +6850,12 @@ SINA.lectures["immuno1-mhc"] = {
    "why": "Also DP, DQ.",
    "slides": [
     {
-     "src": "files/slides/immuno1-mhc/06.jpg",
+     "src": "files/slides/immuno1-mhc/06.webp",
      "lec": "MHC and antigen-presenting cells",
      "n": 6
     },
     {
-     "src": "files/slides/immuno1-mhc/10.jpg",
+     "src": "files/slides/immuno1-mhc/10.webp",
      "lec": "MHC and antigen-presenting cells",
      "n": 10
     }
@@ -6873,7 +6873,7 @@ SINA.lectures["immuno1-mhc"] = {
    "why": "Not antigen-presenting.",
    "slides": [
     {
-     "src": "files/slides/immuno1-mhc/07.jpg",
+     "src": "files/slides/immuno1-mhc/07.webp",
      "lec": "MHC and antigen-presenting cells",
      "n": 7
     }
@@ -6891,7 +6891,7 @@ SINA.lectures["immuno1-mhc"] = {
    "why": "Inherited as haplotypes.",
    "slides": [
     {
-     "src": "files/slides/immuno1-mhc/10.jpg",
+     "src": "files/slides/immuno1-mhc/10.webp",
      "lec": "MHC and antigen-presenting cells",
      "n": 10
     }
@@ -6909,7 +6909,7 @@ SINA.lectures["immuno1-mhc"] = {
    "why": "Sentinels.",
    "slides": [
     {
-     "src": "files/slides/immuno1-mhc/20.jpg",
+     "src": "files/slides/immuno1-mhc/20.webp",
      "lec": "MHC and antigen-presenting cells",
      "n": 20
     }
@@ -6927,7 +6927,7 @@ SINA.lectures["immuno1-mhc"] = {
    "why": "Loaded onto MHC I.",
    "slides": [
     {
-     "src": "files/slides/immuno1-mhc/27.jpg",
+     "src": "files/slides/immuno1-mhc/27.webp",
      "lec": "MHC and antigen-presenting cells",
      "n": 27
     }
@@ -6945,12 +6945,12 @@ SINA.lectures["immuno1-mhc"] = {
    "why": "Signal 2.",
    "slides": [
     {
-     "src": "files/slides/immuno1-mhc/29.jpg",
+     "src": "files/slides/immuno1-mhc/29.webp",
      "lec": "MHC and antigen-presenting cells",
      "n": 29
     },
     {
-     "src": "files/slides/immuno1-mhc/30.jpg",
+     "src": "files/slides/immuno1-mhc/30.webp",
      "lec": "MHC and antigen-presenting cells",
      "n": 30
     }
@@ -6968,7 +6968,7 @@ SINA.lectures["immuno1-mhc"] = {
    "why": "Inactivation.",
    "slides": [
     {
-     "src": "files/slides/immuno1-mhc/29.jpg",
+     "src": "files/slides/immuno1-mhc/29.webp",
      "lec": "MHC and antigen-presenting cells",
      "n": 29
     }
@@ -7355,7 +7355,7 @@ SINA.lectures["immuno1-testing"] = {
    "why": "Ionic, hydrogen, hydrophobic, Van der Waals.",
    "slides": [
     {
-     "src": "files/slides/immuno1-testing/03.jpg",
+     "src": "files/slides/immuno1-testing/03.webp",
      "lec": "Immunological testing: diagnostic",
      "n": 3
     }
@@ -7373,7 +7373,7 @@ SINA.lectures["immuno1-testing"] = {
    "why": "Particulate antigens agglutinate.",
    "slides": [
     {
-     "src": "files/slides/immuno1-testing/05.jpg",
+     "src": "files/slides/immuno1-testing/05.webp",
      "lec": "Immunological testing: diagnostic",
      "n": 5
     }
@@ -7391,7 +7391,7 @@ SINA.lectures["immuno1-testing"] = {
    "why": "Largest complexes.",
    "slides": [
     {
-     "src": "files/slides/immuno1-testing/06.jpg",
+     "src": "files/slides/immuno1-testing/06.webp",
      "lec": "Immunological testing: diagnostic",
      "n": 6
     }
@@ -7409,7 +7409,7 @@ SINA.lectures["immuno1-testing"] = {
    "why": "Compared with standards.",
    "slides": [
     {
-     "src": "files/slides/immuno1-testing/08.jpg",
+     "src": "files/slides/immuno1-testing/08.webp",
      "lec": "Immunological testing: diagnostic",
      "n": 8
     }
@@ -7427,7 +7427,7 @@ SINA.lectures["immuno1-testing"] = {
    "why": "Antigen and antibody diffuse toward each other.",
    "slides": [
     {
-     "src": "files/slides/immuno1-testing/09.jpg",
+     "src": "files/slides/immuno1-testing/09.webp",
      "lec": "Immunological testing: diagnostic",
      "n": 9
     }
@@ -7445,7 +7445,7 @@ SINA.lectures["immuno1-testing"] = {
    "why": "Anti-A and anti-B sera.",
    "slides": [
     {
-     "src": "files/slides/immuno1-testing/13.jpg",
+     "src": "files/slides/immuno1-testing/13.webp",
      "lec": "Immunological testing: diagnostic",
      "n": 13
     }
@@ -7463,7 +7463,7 @@ SINA.lectures["immuno1-testing"] = {
    "why": "Anti-globulin test.",
    "slides": [
     {
-     "src": "files/slides/immuno1-testing/15.jpg",
+     "src": "files/slides/immuno1-testing/15.webp",
      "lec": "Immunological testing: diagnostic",
      "n": 15
     }
@@ -7481,7 +7481,7 @@ SINA.lectures["immuno1-testing"] = {
    "why": "Fluorescence, enzymes, isotopes.",
    "slides": [
     {
-     "src": "files/slides/immuno1-testing/18.jpg",
+     "src": "files/slides/immuno1-testing/18.webp",
      "lec": "Immunological testing: diagnostic",
      "n": 18
     }
@@ -7499,7 +7499,7 @@ SINA.lectures["immuno1-testing"] = {
    "why": "Under 3 hours.",
    "slides": [
     {
-     "src": "files/slides/immuno1-testing/18.jpg",
+     "src": "files/slides/immuno1-testing/18.webp",
      "lec": "Immunological testing: diagnostic",
      "n": 18
     }
@@ -7517,7 +7517,7 @@ SINA.lectures["immuno1-testing"] = {
    "why": "Read as optical density.",
    "slides": [
     {
-     "src": "files/slides/immuno1-testing/18.jpg",
+     "src": "files/slides/immuno1-testing/18.webp",
      "lec": "Immunological testing: diagnostic",
      "n": 18
     }
@@ -7535,7 +7535,7 @@ SINA.lectures["immuno1-testing"] = {
    "why": "Direct ELISA detects antigen.",
    "slides": [
     {
-     "src": "files/slides/immuno1-testing/20.jpg",
+     "src": "files/slides/immuno1-testing/20.webp",
      "lec": "Immunological testing: diagnostic",
      "n": 20
     }
@@ -7553,7 +7553,7 @@ SINA.lectures["immuno1-testing"] = {
    "why": "After gel electrophoresis.",
    "slides": [
     {
-     "src": "files/slides/immuno1-testing/24.jpg",
+     "src": "files/slides/immuno1-testing/24.webp",
      "lec": "Immunological testing: diagnostic",
      "n": 24
     }
@@ -7571,7 +7571,7 @@ SINA.lectures["immuno1-testing"] = {
    "why": "Confirmation test.",
    "slides": [
     {
-     "src": "files/slides/immuno1-testing/23.jpg",
+     "src": "files/slides/immuno1-testing/23.webp",
      "lec": "Immunological testing: diagnostic",
      "n": 23
     }
@@ -7614,7 +7614,7 @@ SINA.lectures["immuno1-testing"] = {
    "why": "The arrow points to: Immunofluorescence. Fluorochrome-labelled antibody; read under a fluorescence microscope or by flow cytometry; under 3 hours.",
    "slides": [
     {
-     "src": "files/slides/immuno1-testing/18.jpg",
+     "src": "files/slides/immuno1-testing/18.webp",
      "lec": "Immunological testing: diagnostic techniques",
      "n": 18
     }
@@ -7633,7 +7633,7 @@ SINA.lectures["immuno1-testing"] = {
    "why": "The arrow points to: Immunoenzymology. Enzyme converts a colourless substrate into a coloured product read as optical density; includes ELISA and Western blot.",
    "slides": [
     {
-     "src": "files/slides/immuno1-testing/18.jpg",
+     "src": "files/slides/immuno1-testing/18.webp",
      "lec": "Immunological testing: diagnostic techniques",
      "n": 18
     }
@@ -7652,7 +7652,7 @@ SINA.lectures["immuno1-testing"] = {
    "why": "The arrow points to: Radioimmunoassay. Radioactive isotope label; rarely used today.",
    "slides": [
     {
-     "src": "files/slides/immuno1-testing/18.jpg",
+     "src": "files/slides/immuno1-testing/18.webp",
      "lec": "Immunological testing: diagnostic techniques",
      "n": 18
     }

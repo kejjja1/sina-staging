@@ -26,17 +26,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-clinical/03.jpg",
+      "src": "files/slides/anat3-ocular-clinical/03.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 3
      },
      {
-      "src": "files/slides/anat3-ocular-clinical/05.jpg",
+      "src": "files/slides/anat3-ocular-clinical/05.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 5
      },
      {
-      "src": "files/slides/anat3-ocular-clinical/08.jpg",
+      "src": "files/slides/anat3-ocular-clinical/08.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 8
      }
@@ -78,22 +78,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-clinical/17.jpg",
+      "src": "files/slides/anat3-ocular-clinical/17.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 17
      },
      {
-      "src": "files/slides/anat3-ocular-clinical/18.jpg",
+      "src": "files/slides/anat3-ocular-clinical/18.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 18
      },
      {
-      "src": "files/slides/anat3-ocular-clinical/19.jpg",
+      "src": "files/slides/anat3-ocular-clinical/19.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 19
      },
      {
-      "src": "files/slides/anat3-orbit/29.jpg",
+      "src": "files/slides/anat3-orbit/29.webp",
       "lec": "The orbit: osteology and myology",
       "n": 29
      }
@@ -135,27 +135,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-clinical/17.jpg",
+      "src": "files/slides/anat3-ocular-clinical/17.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 17
      },
      {
-      "src": "files/slides/anat3-ocular-clinical/18.jpg",
+      "src": "files/slides/anat3-ocular-clinical/18.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 18
      },
      {
-      "src": "files/slides/anat3-ocular-clinical/19.jpg",
+      "src": "files/slides/anat3-ocular-clinical/19.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 19
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/12.jpg",
+      "src": "files/slides/anat3-ocular-muscles/12.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-orbit/29.jpg",
+      "src": "files/slides/anat3-orbit/29.webp",
       "lec": "The orbit: osteology and myology",
       "n": 29
      }
@@ -198,17 +198,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-clinical/09.jpg",
+      "src": "files/slides/anat3-ocular-clinical/09.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 9
      },
      {
-      "src": "files/slides/anat3-orbit/17.jpg",
+      "src": "files/slides/anat3-orbit/17.webp",
       "lec": "The orbit: osteology and myology",
       "n": 17
      },
      {
-      "src": "files/slides/anat3-orbit/24.jpg",
+      "src": "files/slides/anat3-orbit/24.webp",
       "lec": "The orbit: osteology and myology",
       "n": 24
      }
@@ -250,22 +250,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-clinical/47.jpg",
+      "src": "files/slides/anat3-ocular-clinical/47.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 47
      },
      {
-      "src": "files/slides/anat3-orbit/29.jpg",
+      "src": "files/slides/anat3-orbit/29.webp",
       "lec": "The orbit: osteology and myology",
       "n": 29
      },
      {
-      "src": "files/slides/anat3-orbit/30.jpg",
+      "src": "files/slides/anat3-orbit/30.webp",
       "lec": "The orbit: osteology and myology",
       "n": 30
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/12.jpg",
+      "src": "files/slides/anat3-ocular-muscles/12.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 12
      }
@@ -307,17 +307,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-clinical/35.jpg",
+      "src": "files/slides/anat3-ocular-clinical/35.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 35
      },
      {
-      "src": "files/slides/anat3-ocular-clinical/46.jpg",
+      "src": "files/slides/anat3-ocular-clinical/46.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 46
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/34.jpg",
+      "src": "files/slides/anat3-ocular-muscles/34.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 34
      }
@@ -359,32 +359,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-clinical/30.jpg",
+      "src": "files/slides/anat3-ocular-clinical/30.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 30
      },
      {
-      "src": "files/slides/anat3-pns/13.jpg",
+      "src": "files/slides/anat3-pns/13.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 13
      },
      {
-      "src": "files/slides/anat3-ventricles/39.jpg",
+      "src": "files/slides/anat3-ventricles/39.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 39
      },
      {
-      "src": "files/slides/anat3-skull-tutorial/12.jpg",
+      "src": "files/slides/anat3-skull-tutorial/12.webp",
       "lec": "Neuroanatomy tutorial: osteology of the skull",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-eyeball-1/04.jpg",
+      "src": "files/slides/anat3-eyeball-1/04.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 4
      },
      {
-      "src": "files/slides/anat3-eyeball-1/24.jpg",
+      "src": "files/slides/anat3-eyeball-1/24.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 24
      }
@@ -426,12 +426,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-clinical/40.jpg",
+      "src": "files/slides/anat3-ocular-clinical/40.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 40
      },
      {
-      "src": "files/slides/anat3-ocular-clinical/44.jpg",
+      "src": "files/slides/anat3-ocular-clinical/44.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 44
      }
@@ -473,17 +473,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-clinical/14.jpg",
+      "src": "files/slides/anat3-ocular-clinical/14.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-ocular-clinical/15.jpg",
+      "src": "files/slides/anat3-ocular-clinical/15.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-ocular-clinical/16.jpg",
+      "src": "files/slides/anat3-ocular-clinical/16.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 16
      }
@@ -526,27 +526,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-clinical/21.jpg",
+      "src": "files/slides/anat3-ocular-clinical/21.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 21
      },
      {
-      "src": "files/slides/anat3-ocular-clinical/22.jpg",
+      "src": "files/slides/anat3-ocular-clinical/22.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 22
      },
      {
-      "src": "files/slides/anat3-facial-muscles/03.jpg",
+      "src": "files/slides/anat3-facial-muscles/03.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 3
      },
      {
-      "src": "files/slides/anat3-facial-muscles/16.jpg",
+      "src": "files/slides/anat3-facial-muscles/16.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 16
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/14.jpg",
+      "src": "files/slides/anat3-ocular-muscles/14.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 14
      }
@@ -589,22 +589,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-clinical/29.jpg",
+      "src": "files/slides/anat3-ocular-clinical/29.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 29
      },
      {
-      "src": "files/slides/anat3-eyeball-1/13.jpg",
+      "src": "files/slides/anat3-eyeball-1/13.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 13
      },
      {
-      "src": "files/slides/anat3-eyeball-1/32.jpg",
+      "src": "files/slides/anat3-eyeball-1/32.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 32
      },
      {
-      "src": "files/slides/anat3-eyeball-1/36.jpg",
+      "src": "files/slides/anat3-eyeball-1/36.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 36
      }
@@ -647,27 +647,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-clinical/23.jpg",
+      "src": "files/slides/anat3-ocular-clinical/23.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-ocular-clinical/24.jpg",
+      "src": "files/slides/anat3-ocular-clinical/24.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 24
      },
      {
-      "src": "files/slides/anat3-orbital-appendages/16.jpg",
+      "src": "files/slides/anat3-orbital-appendages/16.webp",
       "lec": "Anatomy of the orbital appendages",
       "n": 16
      },
      {
-      "src": "files/slides/anat3-orbital-appendages/20.jpg",
+      "src": "files/slides/anat3-orbital-appendages/20.webp",
       "lec": "Anatomy of the orbital appendages",
       "n": 20
      },
      {
-      "src": "files/slides/anat3-orbital-appendages/23.jpg",
+      "src": "files/slides/anat3-orbital-appendages/23.webp",
       "lec": "Anatomy of the orbital appendages",
       "n": 23
      }
@@ -703,22 +703,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eyeball-1/19.jpg",
+      "src": "files/slides/anat3-eyeball-1/19.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 19
      },
      {
-      "src": "files/slides/anat3-eyeball-1/21.jpg",
+      "src": "files/slides/anat3-eyeball-1/21.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 21
      },
      {
-      "src": "files/slides/anat3-eyeball-1/23.jpg",
+      "src": "files/slides/anat3-eyeball-1/23.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-eyeball-1/24.jpg",
+      "src": "files/slides/anat3-eyeball-1/24.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 24
      }
@@ -760,22 +760,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eyeball-1/04.jpg",
+      "src": "files/slides/anat3-eyeball-1/04.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 4
      },
      {
-      "src": "files/slides/anat3-eyeball-1/08.jpg",
+      "src": "files/slides/anat3-eyeball-1/08.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 8
      },
      {
-      "src": "files/slides/anat3-eyeball-1/11.jpg",
+      "src": "files/slides/anat3-eyeball-1/11.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-eyeball-1/13.jpg",
+      "src": "files/slides/anat3-eyeball-1/13.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 13
      }
@@ -817,22 +817,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-orbit/17.jpg",
+      "src": "files/slides/anat3-orbit/17.webp",
       "lec": "The orbit: osteology and myology",
       "n": 17
      },
      {
-      "src": "files/slides/anat3-orbit/24.jpg",
+      "src": "files/slides/anat3-orbit/24.webp",
       "lec": "The orbit: osteology and myology",
       "n": 24
      },
      {
-      "src": "files/slides/anat3-orbit/25.jpg",
+      "src": "files/slides/anat3-orbit/25.webp",
       "lec": "The orbit: osteology and myology",
       "n": 25
      },
      {
-      "src": "files/slides/anat3-orbit/26.jpg",
+      "src": "files/slides/anat3-orbit/26.webp",
       "lec": "The orbit: osteology and myology",
       "n": 26
      }
@@ -874,22 +874,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-orbit/17.jpg",
+      "src": "files/slides/anat3-orbit/17.webp",
       "lec": "The orbit: osteology and myology",
       "n": 17
      },
      {
-      "src": "files/slides/anat3-orbit/23.jpg",
+      "src": "files/slides/anat3-orbit/23.webp",
       "lec": "The orbit: osteology and myology",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-orbit/24.jpg",
+      "src": "files/slides/anat3-orbit/24.webp",
       "lec": "The orbit: osteology and myology",
       "n": 24
      },
      {
-      "src": "files/slides/anat3-orbit/27.jpg",
+      "src": "files/slides/anat3-orbit/27.webp",
       "lec": "The orbit: osteology and myology",
       "n": 27
      }
@@ -931,22 +931,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-orbital-appendages/17.jpg",
+      "src": "files/slides/anat3-orbital-appendages/17.webp",
       "lec": "Anatomy of the orbital appendages",
       "n": 17
      },
      {
-      "src": "files/slides/anat3-orbital-appendages/18.jpg",
+      "src": "files/slides/anat3-orbital-appendages/18.webp",
       "lec": "Anatomy of the orbital appendages",
       "n": 18
      },
      {
-      "src": "files/slides/anat3-orbital-appendages/20.jpg",
+      "src": "files/slides/anat3-orbital-appendages/20.webp",
       "lec": "Anatomy of the orbital appendages",
       "n": 20
      },
      {
-      "src": "files/slides/anat3-orbital-appendages/21.jpg",
+      "src": "files/slides/anat3-orbital-appendages/21.webp",
       "lec": "Anatomy of the orbital appendages",
       "n": 21
      }
@@ -988,17 +988,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-orbital-appendages/25.jpg",
+      "src": "files/slides/anat3-orbital-appendages/25.webp",
       "lec": "Anatomy of the orbital appendages",
       "n": 25
      },
      {
-      "src": "files/slides/anat3-orbital-appendages/26.jpg",
+      "src": "files/slides/anat3-orbital-appendages/26.webp",
       "lec": "Anatomy of the orbital appendages",
       "n": 26
      },
      {
-      "src": "files/slides/anat3-orbital-appendages/29.jpg",
+      "src": "files/slides/anat3-orbital-appendages/29.webp",
       "lec": "Anatomy of the orbital appendages",
       "n": 29
      }

@@ -265,7 +265,7 @@ SINA.lectures["parasito-intro"] = {
    "why": "Viruses are akaryotic, bacteria prokaryotic.",
    "slides": [
     {
-     "src": "files/slides/parasito-intro/02.jpg",
+     "src": "files/slides/parasito-intro/02.webp",
      "lec": "Introduction to parasitology",
      "n": 2
     }
@@ -283,7 +283,7 @@ SINA.lectures["parasito-intro"] = {
    "why": "Genus capitalised, species lower case, in italics.",
    "slides": [
     {
-     "src": "files/slides/parasito-intro/03.jpg",
+     "src": "files/slides/parasito-intro/03.webp",
      "lec": "Introduction to parasitology",
      "n": 3
     }
@@ -301,7 +301,7 @@ SINA.lectures["parasito-intro"] = {
    "why": "With arthropods.",
    "slides": [
     {
-     "src": "files/slides/parasito-intro/05.jpg",
+     "src": "files/slides/parasito-intro/05.webp",
      "lec": "Introduction to parasitology",
      "n": 5
     }
@@ -319,7 +319,7 @@ SINA.lectures["parasito-intro"] = {
    "why": "Beneficial to one, neutral for the other.",
    "slides": [
     {
-     "src": "files/slides/parasito-intro/10.jpg",
+     "src": "files/slides/parasito-intro/10.webp",
      "lec": "Introduction to parasitology",
      "n": 10
     }
@@ -337,7 +337,7 @@ SINA.lectures["parasito-intro"] = {
    "why": "The dog is the definitive host.",
    "slides": [
     {
-     "src": "files/slides/parasito-intro/09.jpg",
+     "src": "files/slides/parasito-intro/09.webp",
      "lec": "Introduction to parasitology",
      "n": 9
     }
@@ -355,7 +355,7 @@ SINA.lectures["parasito-intro"] = {
    "why": "The larva never reaches adulthood.",
    "slides": [
     {
-     "src": "files/slides/parasito-intro/09.jpg",
+     "src": "files/slides/parasito-intro/09.webp",
      "lec": "Introduction to parasitology",
      "n": 9
     }
@@ -373,7 +373,7 @@ SINA.lectures["parasito-intro"] = {
    "why": "E.g. trichinosis, hydatid cyst.",
    "slides": [
     {
-     "src": "files/slides/parasito-intro/11.jpg",
+     "src": "files/slides/parasito-intro/11.webp",
      "lec": "Introduction to parasitology",
      "n": 11
     }
@@ -391,7 +391,7 @@ SINA.lectures["parasito-intro"] = {
    "why": "Trans-cutaneous route.",
    "slides": [
     {
-     "src": "files/slides/parasito-intro/16.jpg",
+     "src": "files/slides/parasito-intro/16.webp",
      "lec": "Introduction to parasitology",
      "n": 16
     }
@@ -409,7 +409,7 @@ SINA.lectures["parasito-intro"] = {
    "why": "Causing abortion or malformations.",
    "slides": [
     {
-     "src": "files/slides/parasito-intro/16.jpg",
+     "src": "files/slides/parasito-intro/16.webp",
      "lec": "Introduction to parasitology",
      "n": 16
     }
@@ -427,12 +427,12 @@ SINA.lectures["parasito-intro"] = {
    "why": "The intermediate host carries larval or asexual forms.",
    "slides": [
     {
-     "src": "files/slides/parasito-intro/21.jpg",
+     "src": "files/slides/parasito-intro/21.webp",
      "lec": "Introduction to parasitology",
      "n": 21
     },
     {
-     "src": "files/slides/parasito-intro/20.jpg",
+     "src": "files/slides/parasito-intro/20.webp",
      "lec": "Introduction to parasitology",
      "n": 20
     }
@@ -450,7 +450,7 @@ SINA.lectures["parasito-intro"] = {
    "why": "Sexual reproduction occurs in the mosquito.",
    "slides": [
     {
-     "src": "files/slides/parasito-intro/20.jpg",
+     "src": "files/slides/parasito-intro/20.webp",
      "lec": "Introduction to parasitology",
      "n": 20
     }
@@ -468,7 +468,7 @@ SINA.lectures["parasito-intro"] = {
    "why": "Single host, but eggs mature outside.",
    "slides": [
     {
-     "src": "files/slides/parasito-intro/32.jpg",
+     "src": "files/slides/parasito-intro/32.webp",
      "lec": "Introduction to parasitology",
      "n": 32
     }
@@ -486,7 +486,7 @@ SINA.lectures["parasito-intro"] = {
    "why": "It is heteroxenous.",
    "slides": [
     {
-     "src": "files/slides/parasito-intro/33.jpg",
+     "src": "files/slides/parasito-intro/33.webp",
      "lec": "Introduction to parasitology",
      "n": 33
     }
@@ -504,7 +504,7 @@ SINA.lectures["parasito-intro"] = {
    "why": "Diagnosed by the Graham scotch-tape test.",
    "slides": [
     {
-     "src": "files/slides/parasito-intro/29.jpg",
+     "src": "files/slides/parasito-intro/29.webp",
      "lec": "Introduction to parasitology",
      "n": 29
     }
@@ -522,7 +522,7 @@ SINA.lectures["parasito-intro"] = {
    "why": "Treat contacts, hand hygiene, wash bedding.",
    "slides": [
     {
-     "src": "files/slides/parasito-intro/30.jpg",
+     "src": "files/slides/parasito-intro/30.webp",
      "lec": "Introduction to parasitology",
      "n": 30
     }
@@ -540,7 +540,7 @@ SINA.lectures["parasito-intro"] = {
    "why": "Eating habits explain prevalence differences.",
    "slides": [
     {
-     "src": "files/slides/parasito-intro/43.jpg",
+     "src": "files/slides/parasito-intro/43.webp",
      "lec": "Introduction to parasitology",
      "n": 43
     }
@@ -571,7 +571,7 @@ SINA.lectures["parasito-intro"] = {
    "why": "The arrow points to: Long direct cycle. Monoxenous but eggs or larvae must mature in the environment: Ancylostoma.",
    "slides": [
     {
-     "src": "files/slides/parasito-intro/32.jpg",
+     "src": "files/slides/parasito-intro/32.webp",
      "lec": "Introduction to parasitology",
      "n": 32
     }
@@ -602,7 +602,7 @@ SINA.lectures["parasito-intro"] = {
    "why": "The arrow points to: Parasitic dead end. The parasite reaches an unusual host where it cannot complete its cycle.",
    "slides": [
     {
-     "src": "files/slides/parasito-intro/09.jpg",
+     "src": "files/slides/parasito-intro/09.webp",
      "lec": "Introduction to parasitology",
      "n": 9
     }
@@ -633,7 +633,7 @@ SINA.lectures["parasito-intro"] = {
    "why": "The arrow points to: Intermediate host. Carries larval or asexual forms that become infective for the definitive host.",
    "slides": [
     {
-     "src": "files/slides/parasito-intro/21.jpg",
+     "src": "files/slides/parasito-intro/21.webp",
      "lec": "Introduction to parasitology",
      "n": 21
     }
@@ -981,12 +981,12 @@ SINA.lectures["parasito-diagnosis"] = {
    "why": "Shedding is intermittent and sensitivity low.",
    "slides": [
     {
-     "src": "files/slides/parasito-diagnosis/06.jpg",
+     "src": "files/slides/parasito-diagnosis/06.webp",
      "lec": "Diagnosis in parasitology",
      "n": 6
     },
     {
-     "src": "files/slides/parasito-diagnosis/23.jpg",
+     "src": "files/slides/parasito-diagnosis/23.webp",
      "lec": "Diagnosis in parasitology",
      "n": 23
     }
@@ -1004,7 +1004,7 @@ SINA.lectures["parasito-diagnosis"] = {
    "why": "Pasta, rice, eggs, dairy.",
    "slides": [
     {
-     "src": "files/slides/parasito-diagnosis/08.jpg",
+     "src": "files/slides/parasito-diagnosis/08.webp",
      "lec": "Diagnosis in parasitology",
      "n": 8
     }
@@ -1022,12 +1022,12 @@ SINA.lectures["parasito-diagnosis"] = {
    "why": "To see motile vegetative forms.",
    "slides": [
     {
-     "src": "files/slides/parasito-diagnosis/04.jpg",
+     "src": "files/slides/parasito-diagnosis/04.webp",
      "lec": "Diagnosis in parasitology",
      "n": 4
     },
     {
-     "src": "files/slides/parasito-diagnosis/09.jpg",
+     "src": "files/slides/parasito-diagnosis/09.webp",
      "lec": "Diagnosis in parasitology",
      "n": 9
     }
@@ -1045,7 +1045,7 @@ SINA.lectures["parasito-diagnosis"] = {
    "why": "The standard slide stain.",
    "slides": [
     {
-     "src": "files/slides/parasito-diagnosis/12.jpg",
+     "src": "files/slides/parasito-diagnosis/12.webp",
      "lec": "Diagnosis in parasitology",
      "n": 12
     }
@@ -1063,7 +1063,7 @@ SINA.lectures["parasito-diagnosis"] = {
    "why": "Not applicable to protozoa.",
    "slides": [
     {
-     "src": "files/slides/parasito-diagnosis/15.jpg",
+     "src": "files/slides/parasito-diagnosis/15.webp",
      "lec": "Diagnosis in parasitology",
      "n": 15
     }
@@ -1081,7 +1081,7 @@ SINA.lectures["parasito-diagnosis"] = {
    "why": "It concentrates eggs and cysts.",
    "slides": [
     {
-     "src": "files/slides/parasito-diagnosis/16.jpg",
+     "src": "files/slides/parasito-diagnosis/16.webp",
      "lec": "Diagnosis in parasitology",
      "n": 16
     }
@@ -1099,7 +1099,7 @@ SINA.lectures["parasito-diagnosis"] = {
    "why": "Acid-fast red oocysts on a green background.",
    "slides": [
     {
-     "src": "files/slides/parasito-diagnosis/18.jpg",
+     "src": "files/slides/parasito-diagnosis/18.webp",
      "lec": "Diagnosis in parasitology",
      "n": 18
     }
@@ -1117,7 +1117,7 @@ SINA.lectures["parasito-diagnosis"] = {
    "why": "Using larval thermo- and hygrotropism.",
    "slides": [
     {
-     "src": "files/slides/parasito-diagnosis/20.jpg",
+     "src": "files/slides/parasito-diagnosis/20.webp",
      "lec": "Diagnosis in parasitology",
      "n": 20
     }
@@ -1135,7 +1135,7 @@ SINA.lectures["parasito-diagnosis"] = {
    "why": "Eggs are laid at the anal margin.",
    "slides": [
     {
-     "src": "files/slides/parasito-diagnosis/21.jpg",
+     "src": "files/slides/parasito-diagnosis/21.webp",
      "lec": "Diagnosis in parasitology",
      "n": 21
     }
@@ -1153,7 +1153,7 @@ SINA.lectures["parasito-diagnosis"] = {
    "why": "The thin smear identifies the species.",
    "slides": [
     {
-     "src": "files/slides/parasito-diagnosis/41.jpg",
+     "src": "files/slides/parasito-diagnosis/41.webp",
      "lec": "Diagnosis in parasitology",
      "n": 41
     }
@@ -1171,7 +1171,7 @@ SINA.lectures["parasito-diagnosis"] = {
    "why": "Microfilariae follow their own periodicity.",
    "slides": [
     {
-     "src": "files/slides/parasito-diagnosis/36.jpg",
+     "src": "files/slides/parasito-diagnosis/36.webp",
      "lec": "Diagnosis in parasitology",
      "n": 36
     }
@@ -1189,7 +1189,7 @@ SINA.lectures["parasito-diagnosis"] = {
    "why": "Parasites appear in the pellet.",
    "slides": [
     {
-     "src": "files/slides/parasito-diagnosis/44.jpg",
+     "src": "files/slides/parasito-diagnosis/44.webp",
      "lec": "Diagnosis in parasitology",
      "n": 44
     }
@@ -1207,7 +1207,7 @@ SINA.lectures["parasito-diagnosis"] = {
    "why": "Also dead ends and larval migration.",
    "slides": [
     {
-     "src": "files/slides/parasito-diagnosis/51.jpg",
+     "src": "files/slides/parasito-diagnosis/51.webp",
      "lec": "Diagnosis in parasitology",
      "n": 51
     }
@@ -1225,7 +1225,7 @@ SINA.lectures["parasito-diagnosis"] = {
    "why": "IgM appears first and does not cross.",
    "slides": [
     {
-     "src": "files/slides/parasito-diagnosis/50.jpg",
+     "src": "files/slides/parasito-diagnosis/50.webp",
      "lec": "Diagnosis in parasitology",
      "n": 50
     }
@@ -1243,7 +1243,7 @@ SINA.lectures["parasito-diagnosis"] = {
    "why": "Screening then confirmation.",
    "slides": [
     {
-     "src": "files/slides/parasito-diagnosis/53.jpg",
+     "src": "files/slides/parasito-diagnosis/53.webp",
      "lec": "Diagnosis in parasitology",
      "n": 53
     }
@@ -1262,7 +1262,7 @@ SINA.lectures["parasito-diagnosis"] = {
    "why": "The arrow points to: Parasitological stool exam. Gold standard for intestinal parasites: macroscopy, fresh exam, Lugol/MIF staining, two concentration methods; repeat 3 times.",
    "slides": [
     {
-     "src": "files/slides/parasito-diagnosis/23.jpg",
+     "src": "files/slides/parasito-diagnosis/23.webp",
      "lec": "Diagnosis in parasitology",
      "n": 23
     }
@@ -1317,7 +1317,7 @@ SINA.lectures["parasito-diagnosis"] = {
    "why": "The arrow points to: Thick drop. Concentration technique; WHO reference for malaria; also trypanosomes and microfilariae.",
    "slides": [
     {
-     "src": "files/slides/parasito-diagnosis/41.jpg",
+     "src": "files/slides/parasito-diagnosis/41.webp",
      "lec": "Diagnosis in parasitology",
      "n": 41
     }
@@ -1681,7 +1681,7 @@ SINA.lectures["parasito-amoebiasis"] = {
    "why": "The only invasive one among 9 species.",
    "slides": [
     {
-     "src": "files/slides/parasito-amoebiasis/02.jpg",
+     "src": "files/slides/parasito-amoebiasis/02.webp",
      "lec": "Amoebiasis",
      "n": 2
     }
@@ -1699,12 +1699,12 @@ SINA.lectures["parasito-amoebiasis"] = {
    "why": "Amoebiasis-infection.",
    "slides": [
     {
-     "src": "files/slides/parasito-amoebiasis/05.jpg",
+     "src": "files/slides/parasito-amoebiasis/05.webp",
      "lec": "Amoebiasis",
      "n": 5
     },
     {
-     "src": "files/slides/parasito-amoebiasis/17.jpg",
+     "src": "files/slides/parasito-amoebiasis/17.webp",
      "lec": "Amoebiasis",
      "n": 17
     }
@@ -1722,7 +1722,7 @@ SINA.lectures["parasito-amoebiasis"] = {
    "why": "20-40 µm, ingests red cells.",
    "slides": [
     {
-     "src": "files/slides/parasito-amoebiasis/07.jpg",
+     "src": "files/slides/parasito-amoebiasis/07.webp",
      "lec": "Amoebiasis",
      "n": 7
     }
@@ -1740,7 +1740,7 @@ SINA.lectures["parasito-amoebiasis"] = {
    "why": "Resistant in water and food.",
    "slides": [
     {
-     "src": "files/slides/parasito-amoebiasis/10.jpg",
+     "src": "files/slides/parasito-amoebiasis/10.webp",
      "lec": "Amoebiasis",
      "n": 10
     }
@@ -1758,7 +1758,7 @@ SINA.lectures["parasito-amoebiasis"] = {
    "why": "Hence filtration or boiling of water.",
    "slides": [
     {
-     "src": "files/slides/parasito-amoebiasis/35.jpg",
+     "src": "files/slides/parasito-amoebiasis/35.webp",
      "lec": "Amoebiasis",
      "n": 35
     }
@@ -1776,7 +1776,7 @@ SINA.lectures["parasito-amoebiasis"] = {
    "why": "Besides faecal-oral contamination.",
    "slides": [
     {
-     "src": "files/slides/parasito-amoebiasis/12.jpg",
+     "src": "files/slides/parasito-amoebiasis/12.webp",
      "lec": "Amoebiasis",
      "n": 12
     }
@@ -1794,7 +1794,7 @@ SINA.lectures["parasito-amoebiasis"] = {
    "why": "No maturation outside is needed.",
    "slides": [
     {
-     "src": "files/slides/parasito-amoebiasis/14.jpg",
+     "src": "files/slides/parasito-amoebiasis/14.webp",
      "lec": "Amoebiasis",
      "n": 14
     }
@@ -1812,7 +1812,7 @@ SINA.lectures["parasito-amoebiasis"] = {
    "why": "'Rectal sputum', with tenesmus.",
    "slides": [
     {
-     "src": "files/slides/parasito-amoebiasis/18.jpg",
+     "src": "files/slides/parasito-amoebiasis/18.webp",
      "lec": "Amoebiasis",
      "n": 18
     }
@@ -1830,7 +1830,7 @@ SINA.lectures["parasito-amoebiasis"] = {
    "why": "Via the portal system.",
    "slides": [
     {
-     "src": "files/slides/parasito-amoebiasis/19.jpg",
+     "src": "files/slides/parasito-amoebiasis/19.webp",
      "lec": "Amoebiasis",
      "n": 19
     }
@@ -1848,7 +1848,7 @@ SINA.lectures["parasito-amoebiasis"] = {
    "why": "The amoebic liver abscess picture.",
    "slides": [
     {
-     "src": "files/slides/parasito-amoebiasis/21.jpg",
+     "src": "files/slides/parasito-amoebiasis/21.webp",
      "lec": "Amoebiasis",
      "n": 21
     }
@@ -1866,7 +1866,7 @@ SINA.lectures["parasito-amoebiasis"] = {
    "why": "Necrotic material with trophozoites.",
    "slides": [
     {
-     "src": "files/slides/parasito-amoebiasis/21.jpg",
+     "src": "files/slides/parasito-amoebiasis/21.webp",
      "lec": "Amoebiasis",
      "n": 21
     }
@@ -1884,7 +1884,7 @@ SINA.lectures["parasito-amoebiasis"] = {
    "why": "Visceral amoebiasis → serology.",
    "slides": [
     {
-     "src": "files/slides/parasito-amoebiasis/30.jpg",
+     "src": "files/slides/parasito-amoebiasis/30.webp",
      "lec": "Amoebiasis",
      "n": 30
     }
@@ -1913,7 +1913,7 @@ SINA.lectures["parasito-amoebiasis"] = {
    "why": "It is a contact amoebicide, not absorbed.",
    "slides": [
     {
-     "src": "files/slides/parasito-amoebiasis/33.jpg",
+     "src": "files/slides/parasito-amoebiasis/33.webp",
      "lec": "Amoebiasis",
      "n": 33
     }
@@ -1931,7 +1931,7 @@ SINA.lectures["parasito-amoebiasis"] = {
    "why": "Hepatobronchial fistula.",
    "slides": [
     {
-     "src": "files/slides/parasito-amoebiasis/22.jpg",
+     "src": "files/slides/parasito-amoebiasis/22.webp",
      "lec": "Amoebiasis",
      "n": 22
     }
@@ -1986,7 +1986,7 @@ SINA.lectures["parasito-amoebiasis"] = {
    "why": "The arrow points to: Amoebic dysentery. 10-15 mucous, bloody stools a day with colic (épreinte) and tenesmus; incubation 1-4 weeks.",
    "slides": [
     {
-     "src": "files/slides/parasito-amoebiasis/18.jpg",
+     "src": "files/slides/parasito-amoebiasis/18.webp",
      "lec": "Amoebiasis",
      "n": 18
     }
@@ -2005,7 +2005,7 @@ SINA.lectures["parasito-amoebiasis"] = {
    "why": "The arrow points to: Hepatic amoebiasis. Via the portal vein, within 5 months of dysentery in 95%: fever 39-40 °C, painful hepatomegaly, right upper pain.",
    "slides": [
     {
-     "src": "files/slides/parasito-amoebiasis/19.jpg",
+     "src": "files/slides/parasito-amoebiasis/19.webp",
      "lec": "Amoebiasis",
      "n": 19
     }
@@ -2024,7 +2024,7 @@ SINA.lectures["parasito-amoebiasis"] = {
    "why": "The arrow points to: Pulmonary amoebiasis. Spread through the diaphragm from a liver abscess; vomica of chocolate-brown material.",
    "slides": [
     {
-     "src": "files/slides/parasito-amoebiasis/22.jpg",
+     "src": "files/slides/parasito-amoebiasis/22.webp",
      "lec": "Amoebiasis",
      "n": 22
     }
@@ -2360,7 +2360,7 @@ SINA.lectures["parasito-flagellates"] = {
    "why": "The others are well tolerated.",
    "slides": [
     {
-     "src": "files/slides/parasito-flagellates/02.jpg",
+     "src": "files/slides/parasito-flagellates/02.webp",
      "lec": "Intestinal and urogenital flagellates",
      "n": 2
     }
@@ -2378,12 +2378,12 @@ SINA.lectures["parasito-flagellates"] = {
    "why": "Attached to the enterocytes.",
    "slides": [
     {
-     "src": "files/slides/parasito-flagellates/07.jpg",
+     "src": "files/slides/parasito-flagellates/07.webp",
      "lec": "Intestinal and urogenital flagellates",
      "n": 7
     },
     {
-     "src": "files/slides/parasito-flagellates/03.jpg",
+     "src": "files/slides/parasito-flagellates/03.webp",
      "lec": "Intestinal and urogenital flagellates",
      "n": 3
     }
@@ -2401,7 +2401,7 @@ SINA.lectures["parasito-flagellates"] = {
    "why": "Especially in young children.",
    "slides": [
     {
-     "src": "files/slides/parasito-flagellates/03.jpg",
+     "src": "files/slides/parasito-flagellates/03.webp",
      "lec": "Intestinal and urogenital flagellates",
      "n": 3
     }
@@ -2419,7 +2419,7 @@ SINA.lectures["parasito-flagellates"] = {
    "why": "Pear-shaped, bilaterally symmetrical.",
    "slides": [
     {
-     "src": "files/slides/parasito-flagellates/04.jpg",
+     "src": "files/slides/parasito-flagellates/04.webp",
      "lec": "Intestinal and urogenital flagellates",
      "n": 4
     }
@@ -2437,7 +2437,7 @@ SINA.lectures["parasito-flagellates"] = {
    "why": "It is the infective, resistant form.",
    "slides": [
     {
-     "src": "files/slides/parasito-flagellates/05.jpg",
+     "src": "files/slides/parasito-flagellates/05.webp",
      "lec": "Intestinal and urogenital flagellates",
      "n": 5
     }
@@ -2455,7 +2455,7 @@ SINA.lectures["parasito-flagellates"] = {
    "why": "Fats, fat-soluble vitamins, B12.",
    "slides": [
     {
-     "src": "files/slides/parasito-flagellates/07.jpg",
+     "src": "files/slides/parasito-flagellates/07.webp",
      "lec": "Intestinal and urogenital flagellates",
      "n": 7
     }
@@ -2473,7 +2473,7 @@ SINA.lectures["parasito-flagellates"] = {
    "why": "Steatorrhoea and failure to thrive.",
    "slides": [
     {
-     "src": "files/slides/parasito-flagellates/08.jpg",
+     "src": "files/slides/parasito-flagellates/08.webp",
      "lec": "Intestinal and urogenital flagellates",
      "n": 8
     }
@@ -2491,7 +2491,7 @@ SINA.lectures["parasito-flagellates"] = {
    "why": "Trophozoites live in the duodenum.",
    "slides": [
     {
-     "src": "files/slides/parasito-flagellates/09.jpg",
+     "src": "files/slides/parasito-flagellates/09.webp",
      "lec": "Intestinal and urogenital flagellates",
      "n": 9
     }
@@ -2509,7 +2509,7 @@ SINA.lectures["parasito-flagellates"] = {
    "why": "Or single-dose tinidazole/secnidazole.",
    "slides": [
     {
-     "src": "files/slides/parasito-flagellates/10.jpg",
+     "src": "files/slides/parasito-flagellates/10.webp",
      "lec": "Intestinal and urogenital flagellates",
      "n": 10
     }
@@ -2527,7 +2527,7 @@ SINA.lectures["parasito-flagellates"] = {
    "why": "Transmitted sexually as the trophozoite.",
    "slides": [
     {
-     "src": "files/slides/parasito-flagellates/13.jpg",
+     "src": "files/slides/parasito-flagellates/13.webp",
      "lec": "Intestinal and urogenital flagellates",
      "n": 13
     }
@@ -2545,7 +2545,7 @@ SINA.lectures["parasito-flagellates"] = {
    "why": "With pruritus, dysuria, dyspareunia.",
    "slides": [
     {
-     "src": "files/slides/parasito-flagellates/14.jpg",
+     "src": "files/slides/parasito-flagellates/14.webp",
      "lec": "Intestinal and urogenital flagellates",
      "n": 14
     }
@@ -2563,7 +2563,7 @@ SINA.lectures["parasito-flagellates"] = {
    "why": "Thanks to flagella and undulating membrane.",
    "slides": [
     {
-     "src": "files/slides/parasito-flagellates/13.jpg",
+     "src": "files/slides/parasito-flagellates/13.webp",
      "lec": "Intestinal and urogenital flagellates",
      "n": 13
     }
@@ -2581,7 +2581,7 @@ SINA.lectures["parasito-flagellates"] = {
    "why": "Lubricant can impair motility.",
    "slides": [
     {
-     "src": "files/slides/parasito-flagellates/15.jpg",
+     "src": "files/slides/parasito-flagellates/15.webp",
      "lec": "Intestinal and urogenital flagellates",
      "n": 15
     }
@@ -2599,7 +2599,7 @@ SINA.lectures["parasito-flagellates"] = {
    "why": "To avoid reinfection.",
    "slides": [
     {
-     "src": "files/slides/parasito-flagellates/16.jpg",
+     "src": "files/slides/parasito-flagellates/16.webp",
      "lec": "Intestinal and urogenital flagellates",
      "n": 16
     }
@@ -2630,7 +2630,7 @@ SINA.lectures["parasito-flagellates"] = {
    "why": "The arrow points to: Giardia cyst. Oval, thick-walled, 4 nuclei; resists bleach; the infective form.",
    "slides": [
     {
-     "src": "files/slides/parasito-flagellates/05.jpg",
+     "src": "files/slides/parasito-flagellates/05.webp",
      "lec": "Intestinal and urogenital flagellates",
      "n": 5
     }
@@ -2661,7 +2661,7 @@ SINA.lectures["parasito-flagellates"] = {
    "why": "The arrow points to: Trichomonas vaginalis. Pear-shaped, 4 anterior flagella and an undulating membrane; no cyst; sexually transmitted.",
    "slides": [
     {
-     "src": "files/slides/parasito-flagellates/13.jpg",
+     "src": "files/slides/parasito-flagellates/13.webp",
      "lec": "Intestinal and urogenital flagellates",
      "n": 13
     }
@@ -2680,7 +2680,7 @@ SINA.lectures["parasito-flagellates"] = {
    "why": "The arrow points to: Trichomoniasis. Women: vaginitis with frothy greenish foul discharge, pruritus, dysuria, dyspareunia; men often asymptomatic urethritis.",
    "slides": [
     {
-     "src": "files/slides/parasito-flagellates/14.jpg",
+     "src": "files/slides/parasito-flagellates/14.webp",
      "lec": "Intestinal and urogenital flagellates",
      "n": 14
     }
@@ -3033,12 +3033,12 @@ SINA.lectures["parasito-coccidiosis"] = {
    "why": "Cryptosporidium, Cyclospora, Isospora.",
    "slides": [
     {
-     "src": "files/slides/parasito-coccidiosis/02.jpg",
+     "src": "files/slides/parasito-coccidiosis/02.webp",
      "lec": "Intestinal coccidioses and",
      "n": 2
     },
     {
-     "src": "files/slides/parasito-coccidiosis/05.jpg",
+     "src": "files/slides/parasito-coccidiosis/05.webp",
      "lec": "Intestinal coccidioses and",
      "n": 5
     }
@@ -3056,7 +3056,7 @@ SINA.lectures["parasito-coccidiosis"] = {
    "why": "The pathogenic form is the intracellular trophozoite.",
    "slides": [
     {
-     "src": "files/slides/parasito-coccidiosis/04.jpg",
+     "src": "files/slides/parasito-coccidiosis/04.webp",
      "lec": "Intestinal coccidioses and",
      "n": 4
     }
@@ -3074,7 +3074,7 @@ SINA.lectures["parasito-coccidiosis"] = {
    "why": "More than 50 epidemics described.",
    "slides": [
     {
-     "src": "files/slides/parasito-coccidiosis/05.jpg",
+     "src": "files/slides/parasito-coccidiosis/05.webp",
      "lec": "Intestinal coccidioses and",
      "n": 5
     }
@@ -3092,7 +3092,7 @@ SINA.lectures["parasito-coccidiosis"] = {
    "why": "C. hominis is human-specific.",
    "slides": [
     {
-     "src": "files/slides/parasito-coccidiosis/05.jpg",
+     "src": "files/slides/parasito-coccidiosis/05.webp",
      "lec": "Intestinal coccidioses and",
      "n": 5
     }
@@ -3110,7 +3110,7 @@ SINA.lectures["parasito-coccidiosis"] = {
    "why": "Also in transplant recipients.",
    "slides": [
     {
-     "src": "files/slides/parasito-coccidiosis/07.jpg",
+     "src": "files/slides/parasito-coccidiosis/07.webp",
      "lec": "Intestinal coccidioses and",
      "n": 7
     }
@@ -3128,7 +3128,7 @@ SINA.lectures["parasito-coccidiosis"] = {
    "why": "Watery gastroenteritis.",
    "slides": [
     {
-     "src": "files/slides/parasito-coccidiosis/09.jpg",
+     "src": "files/slides/parasito-coccidiosis/09.webp",
      "lec": "Intestinal coccidioses and",
      "n": 9
     }
@@ -3146,12 +3146,12 @@ SINA.lectures["parasito-coccidiosis"] = {
    "why": "Acid-fast pink-red oocysts.",
    "slides": [
     {
-     "src": "files/slides/parasito-coccidiosis/12.jpg",
+     "src": "files/slides/parasito-coccidiosis/12.webp",
      "lec": "Intestinal coccidioses and",
      "n": 12
     },
     {
-     "src": "files/slides/parasito-coccidiosis/18.jpg",
+     "src": "files/slides/parasito-coccidiosis/18.webp",
      "lec": "Intestinal coccidioses and",
      "n": 18
     }
@@ -3169,7 +3169,7 @@ SINA.lectures["parasito-coccidiosis"] = {
    "why": "With nitazoxanide, paromomycin or azithromycin.",
    "slides": [
     {
-     "src": "files/slides/parasito-coccidiosis/14.jpg",
+     "src": "files/slides/parasito-coccidiosis/14.webp",
      "lec": "Intestinal coccidioses and",
      "n": 14
     }
@@ -3187,7 +3187,7 @@ SINA.lectures["parasito-coccidiosis"] = {
    "why": "Contaminated fresh produce.",
    "slides": [
     {
-     "src": "files/slides/parasito-coccidiosis/15.jpg",
+     "src": "files/slides/parasito-coccidiosis/15.webp",
      "lec": "Intestinal coccidioses and",
      "n": 15
     }
@@ -3205,7 +3205,7 @@ SINA.lectures["parasito-coccidiosis"] = {
    "why": "Ciprofloxacin if intolerant.",
    "slides": [
     {
-     "src": "files/slides/parasito-coccidiosis/23.jpg",
+     "src": "files/slides/parasito-coccidiosis/23.webp",
      "lec": "Intestinal coccidioses and",
      "n": 23
     }
@@ -3223,7 +3223,7 @@ SINA.lectures["parasito-coccidiosis"] = {
    "why": "An opportunistic tropical infection.",
    "slides": [
     {
-     "src": "files/slides/parasito-coccidiosis/20.jpg",
+     "src": "files/slides/parasito-coccidiosis/20.webp",
      "lec": "Intestinal coccidioses and",
      "n": 20
     }
@@ -3241,7 +3241,7 @@ SINA.lectures["parasito-coccidiosis"] = {
    "why": "Symptoms correlate with numbers.",
    "slides": [
     {
-     "src": "files/slides/parasito-coccidiosis/25.jpg",
+     "src": "files/slides/parasito-coccidiosis/25.webp",
      "lec": "Intestinal coccidioses and",
      "n": 25
     }
@@ -3259,7 +3259,7 @@ SINA.lectures["parasito-coccidiosis"] = {
    "why": "Cotrimoxazole if it fails.",
    "slides": [
     {
-     "src": "files/slides/parasito-coccidiosis/25.jpg",
+     "src": "files/slides/parasito-coccidiosis/25.webp",
      "lec": "Intestinal coccidioses and",
      "n": 25
     }
@@ -3290,7 +3290,7 @@ SINA.lectures["parasito-coccidiosis"] = {
    "why": "The arrow points to: Cryptosporidium. C. hominis and C. parvum; oocysts infective at once, resist chlorination; waterborne epidemics; chronic in AIDS (CD4 < 100).",
    "slides": [
     {
-     "src": "files/slides/parasito-coccidiosis/05.jpg",
+     "src": "files/slides/parasito-coccidiosis/05.webp",
      "lec": "Intestinal coccidioses and blastocystosis",
      "n": 5
     }
@@ -3309,7 +3309,7 @@ SINA.lectures["parasito-coccidiosis"] = {
    "why": "The arrow points to: Cyclospora cayetanensis. Tropical; oocysts must mature outside; raspberries, strawberries, basil; watery traveller's diarrhoea; cotrimoxazole.",
    "slides": [
     {
-     "src": "files/slides/parasito-coccidiosis/15.jpg",
+     "src": "files/slides/parasito-coccidiosis/15.webp",
      "lec": "Intestinal coccidioses and blastocystosis",
      "n": 15
     }
@@ -3752,7 +3752,7 @@ SINA.lectures["parasito-malaria"] = {
    "why": "Biting at night.",
    "slides": [
     {
-     "src": "files/slides/parasito-malaria/03.jpg",
+     "src": "files/slides/parasito-malaria/03.webp",
      "lec": "Malaria",
      "n": 3
     }
@@ -3770,7 +3770,7 @@ SINA.lectures["parasito-malaria"] = {
    "why": "Built up over about 5 years.",
    "slides": [
     {
-     "src": "files/slides/parasito-malaria/03.jpg",
+     "src": "files/slides/parasito-malaria/03.webp",
      "lec": "Malaria",
      "n": 3
     }
@@ -3788,7 +3788,7 @@ SINA.lectures["parasito-malaria"] = {
    "why": "90% of deaths in Africa.",
    "slides": [
     {
-     "src": "files/slides/parasito-malaria/04.jpg",
+     "src": "files/slides/parasito-malaria/04.webp",
      "lec": "Malaria",
      "n": 4
     }
@@ -3806,7 +3806,7 @@ SINA.lectures["parasito-malaria"] = {
    "why": "Current cases are imported.",
    "slides": [
     {
-     "src": "files/slides/parasito-malaria/05.jpg",
+     "src": "files/slides/parasito-malaria/05.webp",
      "lec": "Malaria",
      "n": 5
     }
@@ -3824,12 +3824,12 @@ SINA.lectures["parasito-malaria"] = {
    "why": "Through sequestration of infected red cells.",
    "slides": [
     {
-     "src": "files/slides/parasito-malaria/24.jpg",
+     "src": "files/slides/parasito-malaria/24.webp",
      "lec": "Malaria",
      "n": 24
     },
     {
-     "src": "files/slides/parasito-malaria/07.jpg",
+     "src": "files/slides/parasito-malaria/07.webp",
      "lec": "Malaria",
      "n": 7
     }
@@ -3847,7 +3847,7 @@ SINA.lectures["parasito-malaria"] = {
    "why": "Dormant liver forms.",
    "slides": [
     {
-     "src": "files/slides/parasito-malaria/13.jpg",
+     "src": "files/slides/parasito-malaria/13.webp",
      "lec": "Malaria",
      "n": 13
     }
@@ -3865,7 +3865,7 @@ SINA.lectures["parasito-malaria"] = {
    "why": "Benign quartan fever.",
    "slides": [
     {
-     "src": "files/slides/parasito-malaria/07.jpg",
+     "src": "files/slides/parasito-malaria/07.webp",
      "lec": "Malaria",
      "n": 7
     }
@@ -3883,7 +3883,7 @@ SINA.lectures["parasito-malaria"] = {
    "why": "24-hour fever, possible severe forms.",
    "slides": [
     {
-     "src": "files/slides/parasito-malaria/08.jpg",
+     "src": "files/slides/parasito-malaria/08.webp",
      "lec": "Malaria",
      "n": 8
     }
@@ -3901,7 +3901,7 @@ SINA.lectures["parasito-malaria"] = {
    "why": "Fever, chills, sweats.",
    "slides": [
     {
-     "src": "files/slides/parasito-malaria/19.jpg",
+     "src": "files/slides/parasito-malaria/19.webp",
      "lec": "Malaria",
      "n": 19
     }
@@ -3919,7 +3919,7 @@ SINA.lectures["parasito-malaria"] = {
    "why": "With haemolytic anaemia.",
    "slides": [
     {
-     "src": "files/slides/parasito-malaria/17.jpg",
+     "src": "files/slides/parasito-malaria/17.webp",
      "lec": "Malaria",
      "n": 17
     }
@@ -3937,7 +3937,7 @@ SINA.lectures["parasito-malaria"] = {
    "why": "Also seizures, Hb < 7, acidosis, renal failure.",
    "slides": [
     {
-     "src": "files/slides/parasito-malaria/26.jpg",
+     "src": "files/slides/parasito-malaria/26.webp",
      "lec": "Malaria",
      "n": 26
     }
@@ -3955,7 +3955,7 @@ SINA.lectures["parasito-malaria"] = {
    "why": "It is a biological emergency.",
    "slides": [
     {
-     "src": "files/slides/parasito-malaria/27.jpg",
+     "src": "files/slides/parasito-malaria/27.webp",
      "lec": "Malaria",
      "n": 27
     }
@@ -3973,7 +3973,7 @@ SINA.lectures["parasito-malaria"] = {
    "why": "The thick drop is more sensitive.",
    "slides": [
     {
-     "src": "files/slides/parasito-malaria/49.jpg",
+     "src": "files/slides/parasito-malaria/49.webp",
      "lec": "Malaria",
      "n": 49
     }
@@ -3991,7 +3991,7 @@ SINA.lectures["parasito-malaria"] = {
    "why": "Always combined with thick/thin films.",
    "slides": [
     {
-     "src": "files/slides/parasito-malaria/45.jpg",
+     "src": "files/slides/parasito-malaria/45.webp",
      "lec": "Malaria",
      "n": 45
     }
@@ -4009,7 +4009,7 @@ SINA.lectures["parasito-malaria"] = {
    "why": "Plus single-dose primaquine.",
    "slides": [
     {
-     "src": "files/slides/parasito-malaria/53.jpg",
+     "src": "files/slides/parasito-malaria/53.webp",
      "lec": "Malaria",
      "n": 53
     }
@@ -4027,7 +4027,7 @@ SINA.lectures["parasito-malaria"] = {
    "why": "Check G6PD first.",
    "slides": [
     {
-     "src": "files/slides/parasito-malaria/53.jpg",
+     "src": "files/slides/parasito-malaria/53.webp",
      "lec": "Malaria",
      "n": 53
     }
@@ -4045,7 +4045,7 @@ SINA.lectures["parasito-malaria"] = {
    "why": "Or IV quinine, in intensive care.",
    "slides": [
     {
-     "src": "files/slides/parasito-malaria/54.jpg",
+     "src": "files/slides/parasito-malaria/54.webp",
      "lec": "Malaria",
      "n": 54
     }
@@ -4063,7 +4063,7 @@ SINA.lectures["parasito-malaria"] = {
    "why": "It stays positive for years.",
    "slides": [
     {
-     "src": "files/slides/parasito-malaria/51.jpg",
+     "src": "files/slides/parasito-malaria/51.webp",
      "lec": "Malaria",
      "n": 51
     }
@@ -4106,7 +4106,7 @@ SINA.lectures["parasito-malaria"] = {
    "why": "The arrow points to: Erythrocytic cycle. Merozoites invade red cells, feed on haemoglobin and multiply; P. falciparum infects red cells of all ages.",
    "slides": [
     {
-     "src": "files/slides/parasito-malaria/13.jpg",
+     "src": "files/slides/parasito-malaria/13.webp",
      "lec": "Malaria",
      "n": 13
     }
@@ -4556,7 +4556,7 @@ SINA.lectures["parasito-toxoplasmosis"] = {
    "why": "The sexual cycle occurs only in felines.",
    "slides": [
     {
-     "src": "files/slides/parasito-toxoplasmosis/08.jpg",
+     "src": "files/slides/parasito-toxoplasmosis/08.webp",
      "lec": "Toxoplasmosis",
      "n": 8
     }
@@ -4574,7 +4574,7 @@ SINA.lectures["parasito-toxoplasmosis"] = {
    "why": "Only the asexual cycle occurs.",
    "slides": [
     {
-     "src": "files/slides/parasito-toxoplasmosis/08.jpg",
+     "src": "files/slides/parasito-toxoplasmosis/08.webp",
      "lec": "Toxoplasmosis",
      "n": 8
     }
@@ -4592,7 +4592,7 @@ SINA.lectures["parasito-toxoplasmosis"] = {
    "why": "Active multiplying form of the acute phase.",
    "slides": [
     {
-     "src": "files/slides/parasito-toxoplasmosis/05.jpg",
+     "src": "files/slides/parasito-toxoplasmosis/05.webp",
      "lec": "Toxoplasmosis",
      "n": 5
     }
@@ -4610,7 +4610,7 @@ SINA.lectures["parasito-toxoplasmosis"] = {
    "why": "Slowly multiplying, out of reach of antibodies and drugs.",
    "slides": [
     {
-     "src": "files/slides/parasito-toxoplasmosis/06.jpg",
+     "src": "files/slides/parasito-toxoplasmosis/06.webp",
      "lec": "Toxoplasmosis",
      "n": 6
     }
@@ -4628,7 +4628,7 @@ SINA.lectures["parasito-toxoplasmosis"] = {
    "why": "Cook meat well or freeze it first.",
    "slides": [
     {
-     "src": "files/slides/parasito-toxoplasmosis/06.jpg",
+     "src": "files/slides/parasito-toxoplasmosis/06.webp",
      "lec": "Toxoplasmosis",
      "n": 6
     }
@@ -4646,7 +4646,7 @@ SINA.lectures["parasito-toxoplasmosis"] = {
    "why": "They then survive about a year.",
    "slides": [
     {
-     "src": "files/slides/parasito-toxoplasmosis/07.jpg",
+     "src": "files/slides/parasito-toxoplasmosis/07.webp",
      "lec": "Toxoplasmosis",
      "n": 7
     }
@@ -4664,12 +4664,12 @@ SINA.lectures["parasito-toxoplasmosis"] = {
    "why": "First-trimester infection is rarer but more severe.",
    "slides": [
     {
-     "src": "files/slides/parasito-toxoplasmosis/11.jpg",
+     "src": "files/slides/parasito-toxoplasmosis/11.webp",
      "lec": "Toxoplasmosis",
      "n": 11
     },
     {
-     "src": "files/slides/parasito-toxoplasmosis/28.jpg",
+     "src": "files/slides/parasito-toxoplasmosis/28.webp",
      "lec": "Toxoplasmosis",
      "n": 28
     }
@@ -4687,7 +4687,7 @@ SINA.lectures["parasito-toxoplasmosis"] = {
    "why": "Otherwise benign cervical lymphadenopathy.",
    "slides": [
     {
-     "src": "files/slides/parasito-toxoplasmosis/15.jpg",
+     "src": "files/slides/parasito-toxoplasmosis/15.webp",
      "lec": "Toxoplasmosis",
      "n": 15
     }
@@ -4705,7 +4705,7 @@ SINA.lectures["parasito-toxoplasmosis"] = {
    "why": "Plus seizures and mental retardation.",
    "slides": [
     {
-     "src": "files/slides/parasito-toxoplasmosis/29.jpg",
+     "src": "files/slides/parasito-toxoplasmosis/29.webp",
      "lec": "Toxoplasmosis",
      "n": 29
     }
@@ -4723,12 +4723,12 @@ SINA.lectures["parasito-toxoplasmosis"] = {
    "why": "No follow-up needed for toxoplasmosis.",
    "slides": [
     {
-     "src": "files/slides/parasito-toxoplasmosis/24.jpg",
+     "src": "files/slides/parasito-toxoplasmosis/24.webp",
      "lec": "Toxoplasmosis",
      "n": 24
     },
     {
-     "src": "files/slides/parasito-toxoplasmosis/26.jpg",
+     "src": "files/slides/parasito-toxoplasmosis/26.webp",
      "lec": "Toxoplasmosis",
      "n": 26
     }
@@ -4746,7 +4746,7 @@ SINA.lectures["parasito-toxoplasmosis"] = {
    "why": "She is non-immune.",
    "slides": [
     {
-     "src": "files/slides/parasito-toxoplasmosis/26.jpg",
+     "src": "files/slides/parasito-toxoplasmosis/26.webp",
      "lec": "Toxoplasmosis",
      "n": 26
     }
@@ -4764,7 +4764,7 @@ SINA.lectures["parasito-toxoplasmosis"] = {
    "why": "Low avidity suggests recent infection.",
    "slides": [
     {
-     "src": "files/slides/parasito-toxoplasmosis/22.jpg",
+     "src": "files/slides/parasito-toxoplasmosis/22.webp",
      "lec": "Toxoplasmosis",
      "n": 22
     }
@@ -4782,7 +4782,7 @@ SINA.lectures["parasito-toxoplasmosis"] = {
    "why": "Amniocentesis from 14-20 weeks.",
    "slides": [
     {
-     "src": "files/slides/parasito-toxoplasmosis/31.jpg",
+     "src": "files/slides/parasito-toxoplasmosis/31.webp",
      "lec": "Toxoplasmosis",
      "n": 31
     }
@@ -4800,7 +4800,7 @@ SINA.lectures["parasito-toxoplasmosis"] = {
    "why": "IgM does not cross the placenta.",
    "slides": [
     {
-     "src": "files/slides/parasito-toxoplasmosis/32.jpg",
+     "src": "files/slides/parasito-toxoplasmosis/32.webp",
      "lec": "Toxoplasmosis",
      "n": 32
     }
@@ -4818,7 +4818,7 @@ SINA.lectures["parasito-toxoplasmosis"] = {
    "why": "Pyrimethamine-sulfadiazine if the fetus is infected.",
    "slides": [
     {
-     "src": "files/slides/parasito-toxoplasmosis/35.jpg",
+     "src": "files/slides/parasito-toxoplasmosis/35.webp",
      "lec": "Toxoplasmosis",
      "n": 35
     }
@@ -4836,7 +4836,7 @@ SINA.lectures["parasito-toxoplasmosis"] = {
    "why": "With cotrimoxazole.",
    "slides": [
     {
-     "src": "files/slides/parasito-toxoplasmosis/36.jpg",
+     "src": "files/slides/parasito-toxoplasmosis/36.webp",
      "lec": "Toxoplasmosis",
      "n": 36
     }
@@ -4854,12 +4854,12 @@ SINA.lectures["parasito-toxoplasmosis"] = {
    "why": "Reactivation of brain cysts.",
    "slides": [
     {
-     "src": "files/slides/parasito-toxoplasmosis/06.jpg",
+     "src": "files/slides/parasito-toxoplasmosis/06.webp",
      "lec": "Toxoplasmosis",
      "n": 6
     },
     {
-     "src": "files/slides/parasito-toxoplasmosis/33.jpg",
+     "src": "files/slides/parasito-toxoplasmosis/33.webp",
      "lec": "Toxoplasmosis",
      "n": 33
     }
@@ -4890,7 +4890,7 @@ SINA.lectures["parasito-toxoplasmosis"] = {
    "why": "The arrow points to: Oocyst. Sporulates in soil (2 sporocysts × 4 sporozoites) and stays infective for about a year.",
    "slides": [
     {
-     "src": "files/slides/parasito-toxoplasmosis/07.jpg",
+     "src": "files/slides/parasito-toxoplasmosis/07.webp",
      "lec": "Toxoplasmosis",
      "n": 7
     }
@@ -4909,7 +4909,7 @@ SINA.lectures["parasito-toxoplasmosis"] = {
    "why": "The arrow points to: Tissue cyst. Bradyzoites in brain, muscle and eye; destroyed by 50 °C for 30 min or freezing at −20 °C for 24 h.",
    "slides": [
     {
-     "src": "files/slides/parasito-toxoplasmosis/06.jpg",
+     "src": "files/slides/parasito-toxoplasmosis/06.webp",
      "lec": "Toxoplasmosis",
      "n": 6
     }
@@ -4928,7 +4928,7 @@ SINA.lectures["parasito-toxoplasmosis"] = {
    "why": "The arrow points to: Intermediate host. Only the asexual cycle; humans are a parasitic dead end.",
    "slides": [
     {
-     "src": "files/slides/parasito-toxoplasmosis/08.jpg",
+     "src": "files/slides/parasito-toxoplasmosis/08.webp",
      "lec": "Toxoplasmosis",
      "n": 8
     }
@@ -5356,7 +5356,7 @@ SINA.lectures["parasito-leishmaniasis"] = {
    "why": "Female sandflies take blood meals.",
    "slides": [
     {
-     "src": "files/slides/parasito-leishmaniasis/12.jpg",
+     "src": "files/slides/parasito-leishmaniasis/12.webp",
      "lec": "Leishmaniasis",
      "n": 12
     }
@@ -5374,7 +5374,7 @@ SINA.lectures["parasito-leishmaniasis"] = {
    "why": "Aflagellate, 2-6 µm.",
    "slides": [
     {
-     "src": "files/slides/parasito-leishmaniasis/07.jpg",
+     "src": "files/slides/parasito-leishmaniasis/07.webp",
      "lec": "Leishmaniasis",
      "n": 7
     }
@@ -5392,7 +5392,7 @@ SINA.lectures["parasito-leishmaniasis"] = {
    "why": "Zoonotic visceral leishmaniasis.",
    "slides": [
     {
-     "src": "files/slides/parasito-leishmaniasis/42.jpg",
+     "src": "files/slides/parasito-leishmaniasis/42.webp",
      "lec": "Leishmaniasis",
      "n": 42
     }
@@ -5410,12 +5410,12 @@ SINA.lectures["parasito-leishmaniasis"] = {
    "why": "Rural zoonotic cutaneous leishmaniasis.",
    "slides": [
     {
-     "src": "files/slides/parasito-leishmaniasis/42.jpg",
+     "src": "files/slides/parasito-leishmaniasis/42.webp",
      "lec": "Leishmaniasis",
      "n": 42
     },
     {
-     "src": "files/slides/parasito-leishmaniasis/49.jpg",
+     "src": "files/slides/parasito-leishmaniasis/49.webp",
      "lec": "Leishmaniasis",
      "n": 49
     }
@@ -5433,7 +5433,7 @@ SINA.lectures["parasito-leishmaniasis"] = {
    "why": "A public health problem with social stigma.",
    "slides": [
     {
-     "src": "files/slides/parasito-leishmaniasis/02.jpg",
+     "src": "files/slides/parasito-leishmaniasis/02.webp",
      "lec": "Leishmaniasis",
      "n": 2
     }
@@ -5451,7 +5451,7 @@ SINA.lectures["parasito-leishmaniasis"] = {
    "why": "With hepatomegaly and pancytopenia.",
    "slides": [
     {
-     "src": "files/slides/parasito-leishmaniasis/51.jpg",
+     "src": "files/slides/parasito-leishmaniasis/51.webp",
      "lec": "Leishmaniasis",
      "n": 51
     }
@@ -5469,7 +5469,7 @@ SINA.lectures["parasito-leishmaniasis"] = {
    "why": "With hypoalbuminaemia.",
    "slides": [
     {
-     "src": "files/slides/parasito-leishmaniasis/17.jpg",
+     "src": "files/slides/parasito-leishmaniasis/17.webp",
      "lec": "Leishmaniasis",
      "n": 17
     }
@@ -5487,7 +5487,7 @@ SINA.lectures["parasito-leishmaniasis"] = {
    "why": "Iliac crest or spinous process in children.",
    "slides": [
     {
-     "src": "files/slides/parasito-leishmaniasis/18.jpg",
+     "src": "files/slides/parasito-leishmaniasis/18.webp",
      "lec": "Leishmaniasis",
      "n": 18
     }
@@ -5505,7 +5505,7 @@ SINA.lectures["parasito-leishmaniasis"] = {
    "why": "Sensitivity > 90% in 15 minutes.",
    "slides": [
     {
-     "src": "files/slides/parasito-leishmaniasis/19.jpg",
+     "src": "files/slides/parasito-leishmaniasis/19.webp",
      "lec": "Leishmaniasis",
      "n": 19
     }
@@ -5523,7 +5523,7 @@ SINA.lectures["parasito-leishmaniasis"] = {
    "why": "Single, slow lesion; human reservoir.",
    "slides": [
     {
-     "src": "files/slides/parasito-leishmaniasis/46.jpg",
+     "src": "files/slides/parasito-leishmaniasis/46.webp",
      "lec": "Leishmaniasis",
      "n": 46
     }
@@ -5541,7 +5541,7 @@ SINA.lectures["parasito-leishmaniasis"] = {
    "why": "Short incubation 10-45 days.",
    "slides": [
     {
-     "src": "files/slides/parasito-leishmaniasis/24.jpg",
+     "src": "files/slides/parasito-leishmaniasis/24.webp",
      "lec": "Leishmaniasis",
      "n": 24
     }
@@ -5559,12 +5559,12 @@ SINA.lectures["parasito-leishmaniasis"] = {
    "why": "On exposed areas.",
    "slides": [
     {
-     "src": "files/slides/parasito-leishmaniasis/23.jpg",
+     "src": "files/slides/parasito-leishmaniasis/23.webp",
      "lec": "Leishmaniasis",
      "n": 23
     },
     {
-     "src": "files/slides/parasito-leishmaniasis/31.jpg",
+     "src": "files/slides/parasito-leishmaniasis/31.webp",
      "lec": "Leishmaniasis",
      "n": 31
     }
@@ -5582,12 +5582,12 @@ SINA.lectures["parasito-leishmaniasis"] = {
    "why": "New World; destroys nose and palate.",
    "slides": [
     {
-     "src": "files/slides/parasito-leishmaniasis/14.jpg",
+     "src": "files/slides/parasito-leishmaniasis/14.webp",
      "lec": "Leishmaniasis",
      "n": 14
     },
     {
-     "src": "files/slides/parasito-leishmaniasis/30.jpg",
+     "src": "files/slides/parasito-leishmaniasis/30.webp",
      "lec": "Leishmaniasis",
      "n": 30
     }
@@ -5605,7 +5605,7 @@ SINA.lectures["parasito-leishmaniasis"] = {
    "why": "MGG smear, NNN culture, biopsy.",
    "slides": [
     {
-     "src": "files/slides/parasito-leishmaniasis/32.jpg",
+     "src": "files/slides/parasito-leishmaniasis/32.webp",
      "lec": "Leishmaniasis",
      "n": 32
     }
@@ -5623,12 +5623,12 @@ SINA.lectures["parasito-leishmaniasis"] = {
    "why": "IM for > 5 lesions or > 4 cm.",
    "slides": [
     {
-     "src": "files/slides/parasito-leishmaniasis/32.jpg",
+     "src": "files/slides/parasito-leishmaniasis/32.webp",
      "lec": "Leishmaniasis",
      "n": 32
     },
     {
-     "src": "files/slides/parasito-leishmaniasis/34.jpg",
+     "src": "files/slides/parasito-leishmaniasis/34.webp",
      "lec": "Leishmaniasis",
      "n": 34
     }
@@ -5646,7 +5646,7 @@ SINA.lectures["parasito-leishmaniasis"] = {
    "why": "Also age > 50, severe renal, hepatic, cardiac failure.",
    "slides": [
     {
-     "src": "files/slides/parasito-leishmaniasis/37.jpg",
+     "src": "files/slides/parasito-leishmaniasis/37.webp",
      "lec": "Leishmaniasis",
      "n": 37
     }
@@ -5664,7 +5664,7 @@ SINA.lectures["parasito-leishmaniasis"] = {
    "why": "Plus blood count, liver, pancreas, kidney.",
    "slides": [
     {
-     "src": "files/slides/parasito-leishmaniasis/39.jpg",
+     "src": "files/slides/parasito-leishmaniasis/39.webp",
      "lec": "Leishmaniasis",
      "n": 39
     }
@@ -5682,7 +5682,7 @@ SINA.lectures["parasito-leishmaniasis"] = {
    "why": "Allows higher doses with less toxicity.",
    "slides": [
     {
-     "src": "files/slides/parasito-leishmaniasis/38.jpg",
+     "src": "files/slides/parasito-leishmaniasis/38.webp",
      "lec": "Leishmaniasis",
      "n": 38
     }
@@ -5725,7 +5725,7 @@ SINA.lectures["parasito-leishmaniasis"] = {
    "why": "The arrow points to: Reservoirs. Dogs (L. infantum), rodents (L. major), humans (L. tropica, L. donovani).",
    "slides": [
     {
-     "src": "files/slides/parasito-leishmaniasis/42.jpg",
+     "src": "files/slides/parasito-leishmaniasis/42.webp",
      "lec": "Leishmaniasis",
      "n": 42
     }
@@ -5744,7 +5744,7 @@ SINA.lectures["parasito-leishmaniasis"] = {
    "why": "The arrow points to: Visceral leishmaniasis. L. infantum in children around the Mediterranean: fever, pallor, splenomegaly, pancytopenia; fatal without treatment.",
    "slides": [
     {
-     "src": "files/slides/parasito-leishmaniasis/51.jpg",
+     "src": "files/slides/parasito-leishmaniasis/51.webp",
      "lec": "Leishmaniasis",
      "n": 51
     }
@@ -6120,7 +6120,7 @@ SINA.lectures["parasito-nematodes"] = {
    "why": "So autoinfestation is possible.",
    "slides": [
     {
-     "src": "files/slides/parasito-nematodes/04.jpg",
+     "src": "files/slides/parasito-nematodes/04.webp",
      "lec": "Intestinal nematodes: pinworm,",
      "n": 4
     }
@@ -6138,7 +6138,7 @@ SINA.lectures["parasito-nematodes"] = {
    "why": "Causing evening anal itching.",
    "slides": [
     {
-     "src": "files/slides/parasito-nematodes/04.jpg",
+     "src": "files/slides/parasito-nematodes/04.webp",
      "lec": "Intestinal nematodes: pinworm,",
      "n": 4
     }
@@ -6156,7 +6156,7 @@ SINA.lectures["parasito-nematodes"] = {
    "why": "Eggs are on the perianal skin.",
    "slides": [
     {
-     "src": "files/slides/parasito-nematodes/11.jpg",
+     "src": "files/slides/parasito-nematodes/11.webp",
      "lec": "Intestinal nematodes: pinworm,",
      "n": 11
     }
@@ -6174,7 +6174,7 @@ SINA.lectures["parasito-nematodes"] = {
    "why": "Plus household measures.",
    "slides": [
     {
-     "src": "files/slides/parasito-nematodes/12.jpg",
+     "src": "files/slides/parasito-nematodes/12.webp",
      "lec": "Intestinal nematodes: pinworm,",
      "n": 12
     }
@@ -6192,7 +6192,7 @@ SINA.lectures["parasito-nematodes"] = {
    "why": "They are large and very mobile.",
    "slides": [
     {
-     "src": "files/slides/parasito-nematodes/14.jpg",
+     "src": "files/slides/parasito-nematodes/14.webp",
      "lec": "Intestinal nematodes: pinworm,",
      "n": 14
     }
@@ -6210,7 +6210,7 @@ SINA.lectures["parasito-nematodes"] = {
    "why": "Outer mamillated shell.",
    "slides": [
     {
-     "src": "files/slides/parasito-nematodes/16.jpg",
+     "src": "files/slides/parasito-nematodes/16.webp",
      "lec": "Intestinal nematodes: pinworm,",
      "n": 16
     }
@@ -6228,7 +6228,7 @@ SINA.lectures["parasito-nematodes"] = {
    "why": "Cough, fever, transient infiltrate, eosinophilia.",
    "slides": [
     {
-     "src": "files/slides/parasito-nematodes/20.jpg",
+     "src": "files/slides/parasito-nematodes/20.webp",
      "lec": "Intestinal nematodes: pinworm,",
      "n": 20
     }
@@ -6246,12 +6246,12 @@ SINA.lectures["parasito-nematodes"] = {
    "why": "Longevity about 12 months.",
    "slides": [
     {
-     "src": "files/slides/parasito-nematodes/17.jpg",
+     "src": "files/slides/parasito-nematodes/17.webp",
      "lec": "Intestinal nematodes: pinworm,",
      "n": 17
     },
     {
-     "src": "files/slides/parasito-nematodes/19.jpg",
+     "src": "files/slides/parasito-nematodes/19.webp",
      "lec": "Intestinal nematodes: pinworm,",
      "n": 19
     }
@@ -6269,7 +6269,7 @@ SINA.lectures["parasito-nematodes"] = {
    "why": "It is a faecal-hazard disease.",
    "slides": [
     {
-     "src": "files/slides/parasito-nematodes/25.jpg",
+     "src": "files/slides/parasito-nematodes/25.webp",
      "lec": "Intestinal nematodes: pinworm,",
      "n": 25
     }
@@ -6286,7 +6286,7 @@ SINA.lectures["parasito-nematodes"] = {
    "why": "Slide 20: exceptional surgical complications related to the worm's size and mobility: occlusion and peritonitis.",
    "slides": [
     {
-     "src": "files/slides/parasito-nematodes/20.jpg",
+     "src": "files/slides/parasito-nematodes/20.webp",
      "lec": "Intestinal nematodes: pinworm,",
      "n": 20
     }
@@ -6314,7 +6314,7 @@ SINA.lectures["parasito-nematodes"] = {
    "why": "Double shell, not embryonated.",
    "slides": [
     {
-     "src": "files/slides/parasito-nematodes/27.jpg",
+     "src": "files/slides/parasito-nematodes/27.webp",
      "lec": "Intestinal nematodes: pinworm,",
      "n": 27
     }
@@ -6332,7 +6332,7 @@ SINA.lectures["parasito-nematodes"] = {
    "why": "Plus dysentery and tenesmus.",
    "slides": [
     {
-     "src": "files/slides/parasito-nematodes/29.jpg",
+     "src": "files/slides/parasito-nematodes/29.webp",
      "lec": "Intestinal nematodes: pinworm,",
      "n": 29
     }
@@ -6350,7 +6350,7 @@ SINA.lectures["parasito-nematodes"] = {
    "why": "Plus faecal-hazard control.",
    "slides": [
     {
-     "src": "files/slides/parasito-nematodes/23.jpg",
+     "src": "files/slides/parasito-nematodes/23.webp",
      "lec": "Intestinal nematodes: pinworm,",
      "n": 23
     }
@@ -6381,7 +6381,7 @@ SINA.lectures["parasito-nematodes"] = {
    "why": "The arrow points to: Ascaris lumbricoides. Large worm (15-35 cm) of the small intestine; eggs mature in soil; larvae migrate through the lungs.",
    "slides": [
     {
-     "src": "files/slides/parasito-nematodes/14.jpg",
+     "src": "files/slides/parasito-nematodes/14.webp",
      "lec": "Intestinal nematodes: pinworm, Ascaris, whipworm",
      "n": 14
     }
@@ -6764,7 +6764,7 @@ SINA.lectures["parasito-hookworm-strongyloides"] = {
    "why": "Barefoot contact with contaminated mud.",
    "slides": [
     {
-     "src": "files/slides/parasito-hookworm-strongyloides/08.jpg",
+     "src": "files/slides/parasito-hookworm-strongyloides/08.webp",
      "lec": "Hookworms and strongyloidiasis",
      "n": 8
     }
@@ -6782,7 +6782,7 @@ SINA.lectures["parasito-hookworm-strongyloides"] = {
    "why": "Necator americanus has cutting plates.",
    "slides": [
     {
-     "src": "files/slides/parasito-hookworm-strongyloides/06.jpg",
+     "src": "files/slides/parasito-hookworm-strongyloides/06.webp",
      "lec": "Hookworms and strongyloidiasis",
      "n": 6
     }
@@ -6800,7 +6800,7 @@ SINA.lectures["parasito-hookworm-strongyloides"] = {
    "why": "Warm, damp, faeces-enriched soil.",
    "slides": [
     {
-     "src": "files/slides/parasito-hookworm-strongyloides/08.jpg",
+     "src": "files/slides/parasito-hookworm-strongyloides/08.webp",
      "lec": "Hookworms and strongyloidiasis",
      "n": 8
     }
@@ -6818,7 +6818,7 @@ SINA.lectures["parasito-hookworm-strongyloides"] = {
    "why": "Adults suck blood in the duodenum.",
    "slides": [
     {
-     "src": "files/slides/parasito-hookworm-strongyloides/10.jpg",
+     "src": "files/slides/parasito-hookworm-strongyloides/10.webp",
      "lec": "Hookworms and strongyloidiasis",
      "n": 10
     }
@@ -6836,12 +6836,12 @@ SINA.lectures["parasito-hookworm-strongyloides"] = {
    "why": "Dry cough and high eosinophilia.",
    "slides": [
     {
-     "src": "files/slides/parasito-hookworm-strongyloides/10.jpg",
+     "src": "files/slides/parasito-hookworm-strongyloides/10.webp",
      "lec": "Hookworms and strongyloidiasis",
      "n": 10
     },
     {
-     "src": "files/slides/parasito-hookworm-strongyloides/24.jpg",
+     "src": "files/slides/parasito-hookworm-strongyloides/24.webp",
      "lec": "Hookworms and strongyloidiasis",
      "n": 24
     }
@@ -6859,7 +6859,7 @@ SINA.lectures["parasito-hookworm-strongyloides"] = {
    "why": "Plus folic acid.",
    "slides": [
     {
-     "src": "files/slides/parasito-hookworm-strongyloides/13.jpg",
+     "src": "files/slides/parasito-hookworm-strongyloides/13.webp",
      "lec": "Hookworms and strongyloidiasis",
      "n": 13
     }
@@ -6877,7 +6877,7 @@ SINA.lectures["parasito-hookworm-strongyloides"] = {
    "why": "It reproduces without a male.",
    "slides": [
     {
-     "src": "files/slides/parasito-hookworm-strongyloides/18.jpg",
+     "src": "files/slides/parasito-hookworm-strongyloides/18.webp",
      "lec": "Hookworms and strongyloidiasis",
      "n": 18
     }
@@ -6895,7 +6895,7 @@ SINA.lectures["parasito-hookworm-strongyloides"] = {
    "why": "L1 larvae become infective inside the host.",
    "slides": [
     {
-     "src": "files/slides/parasito-hookworm-strongyloides/23.jpg",
+     "src": "files/slides/parasito-hookworm-strongyloides/23.webp",
      "lec": "Hookworms and strongyloidiasis",
      "n": 23
     }
@@ -6913,7 +6913,7 @@ SINA.lectures["parasito-hookworm-strongyloides"] = {
    "why": "Seen during autoinfection around the waist.",
    "slides": [
     {
-     "src": "files/slides/parasito-hookworm-strongyloides/25.jpg",
+     "src": "files/slides/parasito-hookworm-strongyloides/25.webp",
      "lec": "Hookworms and strongyloidiasis",
      "n": 25
     }
@@ -6931,7 +6931,7 @@ SINA.lectures["parasito-hookworm-strongyloides"] = {
    "why": "Also lymphomas and transplants.",
    "slides": [
     {
-     "src": "files/slides/parasito-hookworm-strongyloides/26.jpg",
+     "src": "files/slides/parasito-hookworm-strongyloides/26.webp",
      "lec": "Hookworms and strongyloidiasis",
      "n": 26
     }
@@ -6949,7 +6949,7 @@ SINA.lectures["parasito-hookworm-strongyloides"] = {
    "why": "From repeated autoinfection.",
    "slides": [
     {
-     "src": "files/slides/parasito-hookworm-strongyloides/27.jpg",
+     "src": "files/slides/parasito-hookworm-strongyloides/27.webp",
      "lec": "Hookworms and strongyloidiasis",
      "n": 27
     }
@@ -6967,7 +6967,7 @@ SINA.lectures["parasito-hookworm-strongyloides"] = {
    "why": "Using larval thermo- and hygrotropism.",
    "slides": [
     {
-     "src": "files/slides/parasito-hookworm-strongyloides/28.jpg",
+     "src": "files/slides/parasito-hookworm-strongyloides/28.webp",
      "lec": "Hookworms and strongyloidiasis",
      "n": 28
     }
@@ -6985,12 +6985,12 @@ SINA.lectures["parasito-hookworm-strongyloides"] = {
    "why": "Hookworm usually shows eggs instead.",
    "slides": [
     {
-     "src": "files/slides/parasito-hookworm-strongyloides/12.jpg",
+     "src": "files/slides/parasito-hookworm-strongyloides/12.webp",
      "lec": "Hookworms and strongyloidiasis",
      "n": 12
     },
     {
-     "src": "files/slides/parasito-hookworm-strongyloides/21.jpg",
+     "src": "files/slides/parasito-hookworm-strongyloides/21.webp",
      "lec": "Hookworms and strongyloidiasis",
      "n": 21
     }
@@ -7008,7 +7008,7 @@ SINA.lectures["parasito-hookworm-strongyloides"] = {
    "why": "Albendazole needs 3 days.",
    "slides": [
     {
-     "src": "files/slides/parasito-hookworm-strongyloides/29.jpg",
+     "src": "files/slides/parasito-hookworm-strongyloides/29.webp",
      "lec": "Hookworms and strongyloidiasis",
      "n": 29
     }
@@ -7421,12 +7421,12 @@ SINA.lectures["parasito-distomatosis"] = {
    "why": "Unsegmented, leaf-shaped platyhelminths.",
    "slides": [
     {
-     "src": "files/slides/parasito-distomatosis/02.jpg",
+     "src": "files/slides/parasito-distomatosis/02.webp",
      "lec": "Distomatoses (flukes)",
      "n": 2
     },
     {
-     "src": "files/slides/parasito-distomatosis/06.jpg",
+     "src": "files/slides/parasito-distomatosis/06.webp",
      "lec": "Distomatoses (flukes)",
      "n": 6
     }
@@ -7444,7 +7444,7 @@ SINA.lectures["parasito-distomatosis"] = {
    "why": "They have oral and ventral suckers.",
    "slides": [
     {
-     "src": "files/slides/parasito-distomatosis/05.jpg",
+     "src": "files/slides/parasito-distomatosis/05.webp",
      "lec": "Distomatoses (flukes)",
      "n": 5
     }
@@ -7462,7 +7462,7 @@ SINA.lectures["parasito-distomatosis"] = {
    "why": "Found near cattle pastures.",
    "slides": [
     {
-     "src": "files/slides/parasito-distomatosis/02.jpg",
+     "src": "files/slides/parasito-distomatosis/02.webp",
      "lec": "Distomatoses (flukes)",
      "n": 2
     }
@@ -7480,7 +7480,7 @@ SINA.lectures["parasito-distomatosis"] = {
    "why": "Carrying encysted metacercariae.",
    "slides": [
     {
-     "src": "files/slides/parasito-distomatosis/03.jpg",
+     "src": "files/slides/parasito-distomatosis/03.webp",
      "lec": "Distomatoses (flukes)",
      "n": 3
     }
@@ -7498,7 +7498,7 @@ SINA.lectures["parasito-distomatosis"] = {
    "why": "Humans are accidental hosts.",
    "slides": [
     {
-     "src": "files/slides/parasito-distomatosis/06.jpg",
+     "src": "files/slides/parasito-distomatosis/06.webp",
      "lec": "Distomatoses (flukes)",
      "n": 6
     }
@@ -7516,7 +7516,7 @@ SINA.lectures["parasito-distomatosis"] = {
    "why": "Attached by suckers to the epithelium.",
    "slides": [
     {
-     "src": "files/slides/parasito-distomatosis/06.jpg",
+     "src": "files/slides/parasito-distomatosis/06.webp",
      "lec": "Distomatoses (flukes)",
      "n": 6
     }
@@ -7534,7 +7534,7 @@ SINA.lectures["parasito-distomatosis"] = {
    "why": "In the first weeks.",
    "slides": [
     {
-     "src": "files/slides/parasito-distomatosis/08.jpg",
+     "src": "files/slides/parasito-distomatosis/08.webp",
      "lec": "Distomatoses (flukes)",
      "n": 8
     }
@@ -7552,12 +7552,12 @@ SINA.lectures["parasito-distomatosis"] = {
    "why": "Only in the state phase.",
    "slides": [
     {
-     "src": "files/slides/parasito-distomatosis/08.jpg",
+     "src": "files/slides/parasito-distomatosis/08.webp",
      "lec": "Distomatoses (flukes)",
      "n": 8
     },
     {
-     "src": "files/slides/parasito-distomatosis/11.jpg",
+     "src": "files/slides/parasito-distomatosis/11.webp",
      "lec": "Distomatoses (flukes)",
      "n": 11
     }
@@ -7575,7 +7575,7 @@ SINA.lectures["parasito-distomatosis"] = {
    "why": "Positive from about 3 weeks.",
    "slides": [
     {
-     "src": "files/slides/parasito-distomatosis/12.jpg",
+     "src": "files/slides/parasito-distomatosis/12.webp",
      "lec": "Distomatoses (flukes)",
      "n": 12
     }
@@ -7593,7 +7593,7 @@ SINA.lectures["parasito-distomatosis"] = {
    "why": "Due to antigen release from dying worms.",
    "slides": [
     {
-     "src": "files/slides/parasito-distomatosis/12.jpg",
+     "src": "files/slides/parasito-distomatosis/12.webp",
      "lec": "Distomatoses (flukes)",
      "n": 12
     }
@@ -7611,7 +7611,7 @@ SINA.lectures["parasito-distomatosis"] = {
    "why": "Large and thin-shelled.",
    "slides": [
     {
-     "src": "files/slides/parasito-distomatosis/11.jpg",
+     "src": "files/slides/parasito-distomatosis/11.webp",
      "lec": "Distomatoses (flukes)",
      "n": 11
     }
@@ -7629,7 +7629,7 @@ SINA.lectures["parasito-distomatosis"] = {
    "why": "Eggs are found in sputum.",
    "slides": [
     {
-     "src": "files/slides/parasito-distomatosis/09.jpg",
+     "src": "files/slides/parasito-distomatosis/09.webp",
      "lec": "Distomatoses (flukes)",
      "n": 9
     }
@@ -7647,7 +7647,7 @@ SINA.lectures["parasito-distomatosis"] = {
    "why": "A 'false' infection.",
    "slides": [
     {
-     "src": "files/slides/parasito-distomatosis/09.jpg",
+     "src": "files/slides/parasito-distomatosis/09.webp",
      "lec": "Distomatoses (flukes)",
      "n": 9
     }
@@ -7666,7 +7666,7 @@ SINA.lectures["parasito-distomatosis"] = {
    "why": "The arrow points to: Adult fluke. Leaf-shaped hermaphrodite with oral and ventral suckers, attached in the bile ducts.",
    "slides": [
     {
-     "src": "files/slides/parasito-distomatosis/06.jpg",
+     "src": "files/slides/parasito-distomatosis/06.webp",
      "lec": "Distomatoses (flukes)",
      "n": 6
     }
@@ -7697,7 +7697,7 @@ SINA.lectures["parasito-distomatosis"] = {
    "why": "The arrow points to: Intermediate host. The freshwater snail Lymnaea truncatula, where larval stages multiply.",
    "slides": [
     {
-     "src": "files/slides/parasito-distomatosis/02.jpg",
+     "src": "files/slides/parasito-distomatosis/02.webp",
      "lec": "Distomatoses (flukes)",
      "n": 2
     }
@@ -8128,7 +8128,7 @@ SINA.lectures["parasito-bilharzia"] = {
    "why": "They are blood flukes.",
    "slides": [
     {
-     "src": "files/slides/parasito-bilharzia/02.jpg",
+     "src": "files/slides/parasito-bilharzia/02.webp",
      "lec": "Schistosomiasis (bilharzia)",
      "n": 2
     }
@@ -8146,12 +8146,12 @@ SINA.lectures["parasito-bilharzia"] = {
    "why": "The 'bare feet' disease.",
    "slides": [
     {
-     "src": "files/slides/parasito-bilharzia/02.jpg",
+     "src": "files/slides/parasito-bilharzia/02.webp",
      "lec": "Schistosomiasis (bilharzia)",
      "n": 2
     },
     {
-     "src": "files/slides/parasito-bilharzia/12.jpg",
+     "src": "files/slides/parasito-bilharzia/12.webp",
      "lec": "Schistosomiasis (bilharzia)",
      "n": 12
     }
@@ -8169,7 +8169,7 @@ SINA.lectures["parasito-bilharzia"] = {
    "why": "Urogenital schistosomiasis only.",
    "slides": [
     {
-     "src": "files/slides/parasito-bilharzia/02.jpg",
+     "src": "files/slides/parasito-bilharzia/02.webp",
      "lec": "Schistosomiasis (bilharzia)",
      "n": 2
     }
@@ -8187,7 +8187,7 @@ SINA.lectures["parasito-bilharzia"] = {
    "why": "Biomphalaria hosts S. mansoni.",
    "slides": [
     {
-     "src": "files/slides/parasito-bilharzia/03.jpg",
+     "src": "files/slides/parasito-bilharzia/03.webp",
      "lec": "Schistosomiasis (bilharzia)",
      "n": 3
     }
@@ -8205,7 +8205,7 @@ SINA.lectures["parasito-bilharzia"] = {
    "why": "S. mansoni has a large lateral spine.",
    "slides": [
     {
-     "src": "files/slides/parasito-bilharzia/07.jpg",
+     "src": "files/slides/parasito-bilharzia/07.webp",
      "lec": "Schistosomiasis (bilharzia)",
      "n": 7
     }
@@ -8223,12 +8223,12 @@ SINA.lectures["parasito-bilharzia"] = {
    "why": "Live adults cause no reaction.",
    "slides": [
     {
-     "src": "files/slides/parasito-bilharzia/13.jpg",
+     "src": "files/slides/parasito-bilharzia/13.webp",
      "lec": "Schistosomiasis (bilharzia)",
      "n": 13
     },
     {
-     "src": "files/slides/parasito-bilharzia/15.jpg",
+     "src": "files/slides/parasito-bilharzia/15.webp",
      "lec": "Schistosomiasis (bilharzia)",
      "n": 15
     }
@@ -8246,7 +8246,7 @@ SINA.lectures["parasito-bilharzia"] = {
    "why": "Parasitological exams are still negative.",
    "slides": [
     {
-     "src": "files/slides/parasito-bilharzia/18.jpg",
+     "src": "files/slides/parasito-bilharzia/18.webp",
      "lec": "Schistosomiasis (bilharzia)",
      "n": 18
     }
@@ -8264,7 +8264,7 @@ SINA.lectures["parasito-bilharzia"] = {
    "why": "With cystitis signs; risk of bladder cancer.",
    "slides": [
     {
-     "src": "files/slides/parasito-bilharzia/19.jpg",
+     "src": "files/slides/parasito-bilharzia/19.webp",
      "lec": "Schistosomiasis (bilharzia)",
      "n": 19
     }
@@ -8282,12 +8282,12 @@ SINA.lectures["parasito-bilharzia"] = {
    "why": "Through egg granulomas in the liver.",
    "slides": [
     {
-     "src": "files/slides/parasito-bilharzia/12.jpg",
+     "src": "files/slides/parasito-bilharzia/12.webp",
      "lec": "Schistosomiasis (bilharzia)",
      "n": 12
     },
     {
-     "src": "files/slides/parasito-bilharzia/19.jpg",
+     "src": "files/slides/parasito-bilharzia/19.webp",
      "lec": "Schistosomiasis (bilharzia)",
      "n": 19
     }
@@ -8305,7 +8305,7 @@ SINA.lectures["parasito-bilharzia"] = {
    "why": "Maturation and migration take time.",
    "slides": [
     {
-     "src": "files/slides/parasito-bilharzia/22.jpg",
+     "src": "files/slides/parasito-bilharzia/22.webp",
      "lec": "Schistosomiasis (bilharzia)",
      "n": 22
     }
@@ -8323,7 +8323,7 @@ SINA.lectures["parasito-bilharzia"] = {
    "why": "Egg excretion peaks at midday.",
    "slides": [
     {
-     "src": "files/slides/parasito-bilharzia/23.jpg",
+     "src": "files/slides/parasito-bilharzia/23.webp",
      "lec": "Schistosomiasis (bilharzia)",
      "n": 23
     }
@@ -8341,7 +8341,7 @@ SINA.lectures["parasito-bilharzia"] = {
    "why": "Dead or calcified eggs indicate old infection.",
    "slides": [
     {
-     "src": "files/slides/parasito-bilharzia/23.jpg",
+     "src": "files/slides/parasito-bilharzia/23.webp",
      "lec": "Schistosomiasis (bilharzia)",
      "n": 23
     }
@@ -8359,7 +8359,7 @@ SINA.lectures["parasito-bilharzia"] = {
    "why": "Antibodies appear 15-30 days after infection.",
    "slides": [
     {
-     "src": "files/slides/parasito-bilharzia/27.jpg",
+     "src": "files/slides/parasito-bilharzia/27.webp",
      "lec": "Schistosomiasis (bilharzia)",
      "n": 27
     }
@@ -8377,7 +8377,7 @@ SINA.lectures["parasito-bilharzia"] = {
    "why": "40 mg/kg (60 mg/kg for S. japonicum).",
    "slides": [
     {
-     "src": "files/slides/parasito-bilharzia/28.jpg",
+     "src": "files/slides/parasito-bilharzia/28.webp",
      "lec": "Schistosomiasis (bilharzia)",
      "n": 28
     }
@@ -8396,7 +8396,7 @@ SINA.lectures["parasito-bilharzia"] = {
    "why": "The arrow points to: Egg. Embryonated, spined: terminal spine (S. haematobium), lateral spine (S. mansoni).",
    "slides": [
     {
-     "src": "files/slides/parasito-bilharzia/07.jpg",
+     "src": "files/slides/parasito-bilharzia/07.webp",
      "lec": "Schistosomiasis (bilharzia)",
      "n": 7
     }
@@ -8415,7 +8415,7 @@ SINA.lectures["parasito-bilharzia"] = {
    "why": "The arrow points to: Miracidium. Ciliated embryo hatching in warm, lit fresh water to find its snail.",
    "slides": [
     {
-     "src": "files/slides/parasito-bilharzia/07.jpg",
+     "src": "files/slides/parasito-bilharzia/07.webp",
      "lec": "Schistosomiasis (bilharzia)",
      "n": 7
     }
@@ -8883,12 +8883,12 @@ SINA.lectures["parasito-hydatidosis"] = {
    "why": "The adult tapeworm lives in its intestine.",
    "slides": [
     {
-     "src": "files/slides/parasito-hydatidosis/07.jpg",
+     "src": "files/slides/parasito-hydatidosis/07.webp",
      "lec": "Hydatidosis (hydatid cyst)",
      "n": 7
     },
     {
-     "src": "files/slides/parasito-hydatidosis/08.jpg",
+     "src": "files/slides/parasito-hydatidosis/08.webp",
      "lec": "Hydatidosis (hydatid cyst)",
      "n": 8
     }
@@ -8906,7 +8906,7 @@ SINA.lectures["parasito-hydatidosis"] = {
    "why": "The cycle stops in humans.",
    "slides": [
     {
-     "src": "files/slides/parasito-hydatidosis/07.jpg",
+     "src": "files/slides/parasito-hydatidosis/07.webp",
      "lec": "Hydatidosis (hydatid cyst)",
      "n": 7
     }
@@ -8924,7 +8924,7 @@ SINA.lectures["parasito-hydatidosis"] = {
    "why": "Direct dog contact or indirect via food and water.",
    "slides": [
     {
-     "src": "files/slides/parasito-hydatidosis/07.jpg",
+     "src": "files/slides/parasito-hydatidosis/07.webp",
      "lec": "Hydatidosis (hydatid cyst)",
      "n": 7
     }
@@ -8942,12 +8942,12 @@ SINA.lectures["parasito-hydatidosis"] = {
    "why": "Adults develop in 6 weeks.",
    "slides": [
     {
-     "src": "files/slides/parasito-hydatidosis/08.jpg",
+     "src": "files/slides/parasito-hydatidosis/08.webp",
      "lec": "Hydatidosis (hydatid cyst)",
      "n": 8
     },
     {
-     "src": "files/slides/parasito-hydatidosis/44.jpg",
+     "src": "files/slides/parasito-hydatidosis/44.webp",
      "lec": "Hydatidosis (hydatid cyst)",
      "n": 44
     }
@@ -8965,7 +8965,7 @@ SINA.lectures["parasito-hydatidosis"] = {
    "why": "It is compressed host organ tissue.",
    "slides": [
     {
-     "src": "files/slides/parasito-hydatidosis/22.jpg",
+     "src": "files/slides/parasito-hydatidosis/22.webp",
      "lec": "Hydatidosis (hydatid cyst)",
      "n": 22
     }
@@ -8983,7 +8983,7 @@ SINA.lectures["parasito-hydatidosis"] = {
    "why": "The fertile membrane.",
    "slides": [
     {
-     "src": "files/slides/parasito-hydatidosis/22.jpg",
+     "src": "files/slides/parasito-hydatidosis/22.webp",
      "lec": "Hydatidosis (hydatid cyst)",
      "n": 22
     }
@@ -9001,7 +9001,7 @@ SINA.lectures["parasito-hydatidosis"] = {
    "why": "50-60% of cases.",
    "slides": [
     {
-     "src": "files/slides/parasito-hydatidosis/27.jpg",
+     "src": "files/slides/parasito-hydatidosis/27.webp",
      "lec": "Hydatidosis (hydatid cyst)",
      "n": 27
     }
@@ -9019,7 +9019,7 @@ SINA.lectures["parasito-hydatidosis"] = {
    "why": "Plus later secondary echinococcosis.",
    "slides": [
     {
-     "src": "files/slides/parasito-hydatidosis/26.jpg",
+     "src": "files/slides/parasito-hydatidosis/26.webp",
      "lec": "Hydatidosis (hydatid cyst)",
      "n": 26
     }
@@ -9037,7 +9037,7 @@ SINA.lectures["parasito-hydatidosis"] = {
    "why": "With the 'water-lily' sign on imaging.",
    "slides": [
     {
-     "src": "files/slides/parasito-hydatidosis/28.jpg",
+     "src": "files/slides/parasito-hydatidosis/28.webp",
      "lec": "Hydatidosis (hydatid cyst)",
      "n": 28
     }
@@ -9055,12 +9055,12 @@ SINA.lectures["parasito-hydatidosis"] = {
    "why": "CE1 to CE5 stages.",
    "slides": [
     {
-     "src": "files/slides/parasito-hydatidosis/34.jpg",
+     "src": "files/slides/parasito-hydatidosis/34.webp",
      "lec": "Hydatidosis (hydatid cyst)",
      "n": 34
     },
     {
-     "src": "files/slides/parasito-hydatidosis/42.jpg",
+     "src": "files/slides/parasito-hydatidosis/42.webp",
      "lec": "Hydatidosis (hydatid cyst)",
      "n": 42
     }
@@ -9078,12 +9078,12 @@ SINA.lectures["parasito-hydatidosis"] = {
    "why": "Managed by watch and wait.",
    "slides": [
     {
-     "src": "files/slides/parasito-hydatidosis/41.jpg",
+     "src": "files/slides/parasito-hydatidosis/41.webp",
      "lec": "Hydatidosis (hydatid cyst)",
      "n": 41
     },
     {
-     "src": "files/slides/parasito-hydatidosis/42.jpg",
+     "src": "files/slides/parasito-hydatidosis/42.webp",
      "lec": "Hydatidosis (hydatid cyst)",
      "n": 42
     }
@@ -9101,7 +9101,7 @@ SINA.lectures["parasito-hydatidosis"] = {
    "why": "16 and 18 kDa are specific to E. multilocularis.",
    "slides": [
     {
-     "src": "files/slides/parasito-hydatidosis/36.jpg",
+     "src": "files/slides/parasito-hydatidosis/36.webp",
      "lec": "Hydatidosis (hydatid cyst)",
      "n": 36
     }
@@ -9119,7 +9119,7 @@ SINA.lectures["parasito-hydatidosis"] = {
    "why": "Sensitivity is not 100%.",
    "slides": [
     {
-     "src": "files/slides/parasito-hydatidosis/35.jpg",
+     "src": "files/slides/parasito-hydatidosis/35.webp",
      "lec": "Hydatidosis (hydatid cyst)",
      "n": 35
     }
@@ -9137,12 +9137,12 @@ SINA.lectures["parasito-hydatidosis"] = {
    "why": "With a scolicide such as 95% alcohol.",
    "slides": [
     {
-     "src": "files/slides/parasito-hydatidosis/40.jpg",
+     "src": "files/slides/parasito-hydatidosis/40.webp",
      "lec": "Hydatidosis (hydatid cyst)",
      "n": 40
     },
     {
-     "src": "files/slides/parasito-hydatidosis/43.jpg",
+     "src": "files/slides/parasito-hydatidosis/43.webp",
      "lec": "Hydatidosis (hydatid cyst)",
      "n": 43
     }
@@ -9160,7 +9160,7 @@ SINA.lectures["parasito-hydatidosis"] = {
    "why": "Side effects: neutropenia, transaminases, alopecia.",
    "slides": [
     {
-     "src": "files/slides/parasito-hydatidosis/41.jpg",
+     "src": "files/slides/parasito-hydatidosis/41.webp",
      "lec": "Hydatidosis (hydatid cyst)",
      "n": 41
     }
@@ -9178,7 +9178,7 @@ SINA.lectures["parasito-hydatidosis"] = {
    "why": "Plus hand washing and washing vegetables.",
    "slides": [
     {
-     "src": "files/slides/parasito-hydatidosis/44.jpg",
+     "src": "files/slides/parasito-hydatidosis/44.webp",
      "lec": "Hydatidosis (hydatid cyst)",
      "n": 44
     }
@@ -9245,7 +9245,7 @@ SINA.lectures["parasito-hydatidosis"] = {
    "why": "The arrow points to: Hydatid cyst. Pericyst (host tissue), ectocyst (cuticle), germinal endocyst making brood capsules and protoscolices; hydatid fluid and sand.",
    "slides": [
     {
-     "src": "files/slides/parasito-hydatidosis/22.jpg",
+     "src": "files/slides/parasito-hydatidosis/22.webp",
      "lec": "Hydatidosis (hydatid cyst)",
      "n": 22
     }
@@ -9677,7 +9677,7 @@ SINA.lectures["parasito-candidiasis"] = {
    "why": "It becomes pathogenic when defences fail.",
    "slides": [
     {
-     "src": "files/slides/parasito-candidiasis/03.jpg",
+     "src": "files/slides/parasito-candidiasis/03.webp",
      "lec": "Candidiasis",
      "n": 3
     }
@@ -9695,7 +9695,7 @@ SINA.lectures["parasito-candidiasis"] = {
    "why": "Cryptococcus is the capsulated yeast.",
    "slides": [
     {
-     "src": "files/slides/parasito-candidiasis/03.jpg",
+     "src": "files/slides/parasito-candidiasis/03.webp",
      "lec": "Candidiasis",
      "n": 3
     }
@@ -9713,7 +9713,7 @@ SINA.lectures["parasito-candidiasis"] = {
    "why": "Also steroids, catheters, parenteral nutrition.",
    "slides": [
     {
-     "src": "files/slides/parasito-candidiasis/05.jpg",
+     "src": "files/slides/parasito-candidiasis/05.webp",
      "lec": "Candidiasis",
      "n": 5
     }
@@ -9731,7 +9731,7 @@ SINA.lectures["parasito-candidiasis"] = {
    "why": "Oral candidiasis below about 300.",
    "slides": [
     {
-     "src": "files/slides/parasito-candidiasis/09.jpg",
+     "src": "files/slides/parasito-candidiasis/09.webp",
      "lec": "Candidiasis",
      "n": 9
     }
@@ -9749,7 +9749,7 @@ SINA.lectures["parasito-candidiasis"] = {
    "why": "C. albicans 80%, C. glabrata 10%.",
    "slides": [
     {
-     "src": "files/slides/parasito-candidiasis/13.jpg",
+     "src": "files/slides/parasito-candidiasis/13.webp",
      "lec": "Candidiasis",
      "n": 13
     }
@@ -9767,7 +9767,7 @@ SINA.lectures["parasito-candidiasis"] = {
    "why": "With itching and burning.",
    "slides": [
     {
-     "src": "files/slides/parasito-candidiasis/13.jpg",
+     "src": "files/slides/parasito-candidiasis/13.webp",
      "lec": "Candidiasis",
      "n": 13
     }
@@ -9785,7 +9785,7 @@ SINA.lectures["parasito-candidiasis"] = {
    "why": "Starting at the bottom of the fold.",
    "slides": [
     {
-     "src": "files/slides/parasito-candidiasis/15.jpg",
+     "src": "files/slides/parasito-candidiasis/15.webp",
      "lec": "Candidiasis",
      "n": 15
     }
@@ -9803,7 +9803,7 @@ SINA.lectures["parasito-candidiasis"] = {
    "why": "Mostly fingernails of the dominant hand.",
    "slides": [
     {
-     "src": "files/slides/parasito-candidiasis/19.jpg",
+     "src": "files/slides/parasito-candidiasis/19.webp",
      "lec": "Candidiasis",
      "n": 19
     }
@@ -9821,7 +9821,7 @@ SINA.lectures["parasito-candidiasis"] = {
    "why": "In a high-risk patient.",
    "slides": [
     {
-     "src": "files/slides/parasito-candidiasis/24.jpg",
+     "src": "files/slides/parasito-candidiasis/24.webp",
      "lec": "Candidiasis",
      "n": 24
     }
@@ -9839,12 +9839,12 @@ SINA.lectures["parasito-candidiasis"] = {
    "why": "To distinguish infection from commensalism.",
    "slides": [
     {
-     "src": "files/slides/parasito-candidiasis/22.jpg",
+     "src": "files/slides/parasito-candidiasis/22.webp",
      "lec": "Candidiasis",
      "n": 22
     },
     {
-     "src": "files/slides/parasito-candidiasis/31.jpg",
+     "src": "files/slides/parasito-candidiasis/31.webp",
      "lec": "Candidiasis",
      "n": 31
     }
@@ -9862,7 +9862,7 @@ SINA.lectures["parasito-candidiasis"] = {
    "why": "Chromogenic media give rapid identification.",
    "slides": [
     {
-     "src": "files/slides/parasito-candidiasis/32.jpg",
+     "src": "files/slides/parasito-candidiasis/32.webp",
      "lec": "Candidiasis",
      "n": 32
     }
@@ -9880,7 +9880,7 @@ SINA.lectures["parasito-candidiasis"] = {
    "why": "3 hours at 37 °C.",
    "slides": [
     {
-     "src": "files/slides/parasito-candidiasis/36.jpg",
+     "src": "files/slides/parasito-candidiasis/36.webp",
      "lec": "Candidiasis",
      "n": 36
     }
@@ -9898,7 +9898,7 @@ SINA.lectures["parasito-candidiasis"] = {
    "why": "Combined with antibodies; also β-glucan.",
    "slides": [
     {
-     "src": "files/slides/parasito-candidiasis/44.jpg",
+     "src": "files/slides/parasito-candidiasis/44.webp",
      "lec": "Candidiasis",
      "n": 44
     }
@@ -9916,7 +9916,7 @@ SINA.lectures["parasito-candidiasis"] = {
    "why": "Fluconazole if recurrent.",
    "slides": [
     {
-     "src": "files/slides/parasito-candidiasis/46.jpg",
+     "src": "files/slides/parasito-candidiasis/46.webp",
      "lec": "Candidiasis",
      "n": 46
     }
@@ -9934,7 +9934,7 @@ SINA.lectures["parasito-candidiasis"] = {
    "why": "Plus voriconazole.",
    "slides": [
     {
-     "src": "files/slides/parasito-candidiasis/50.jpg",
+     "src": "files/slides/parasito-candidiasis/50.webp",
      "lec": "Candidiasis",
      "n": 50
     }
@@ -10351,7 +10351,7 @@ SINA.lectures["parasito-malassezioses"] = {
    "why": "They need fatty acids from sebum.",
    "slides": [
     {
-     "src": "files/slides/parasito-malassezioses/04.jpg",
+     "src": "files/slides/parasito-malassezioses/04.webp",
      "lec": "Malassezioses (pityriasis versicolor)",
      "n": 4
     }
@@ -10369,7 +10369,7 @@ SINA.lectures["parasito-malassezioses"] = {
    "why": "It peaks between 18 and 40.",
    "slides": [
     {
-     "src": "files/slides/parasito-malassezioses/04.jpg",
+     "src": "files/slides/parasito-malassezioses/04.webp",
      "lec": "Malassezioses (pityriasis versicolor)",
      "n": 4
     }
@@ -10387,12 +10387,12 @@ SINA.lectures["parasito-malassezioses"] = {
    "why": "Also oils and fatty cosmetics.",
    "slides": [
     {
-     "src": "files/slides/parasito-malassezioses/05.jpg",
+     "src": "files/slides/parasito-malassezioses/05.webp",
      "lec": "Malassezioses (pityriasis versicolor)",
      "n": 5
     },
     {
-     "src": "files/slides/parasito-malassezioses/06.jpg",
+     "src": "files/slides/parasito-malassezioses/06.webp",
      "lec": "Malassezioses (pityriasis versicolor)",
      "n": 6
     }
@@ -10410,7 +10410,7 @@ SINA.lectures["parasito-malassezioses"] = {
    "why": "Also pregnancy and contraceptives.",
    "slides": [
     {
-     "src": "files/slides/parasito-malassezioses/07.jpg",
+     "src": "files/slides/parasito-malassezioses/07.webp",
      "lec": "Malassezioses (pityriasis versicolor)",
      "n": 7
     }
@@ -10428,7 +10428,7 @@ SINA.lectures["parasito-malassezioses"] = {
    "why": "Typical of active pityriasis versicolor.",
    "slides": [
     {
-     "src": "files/slides/parasito-malassezioses/14.jpg",
+     "src": "files/slides/parasito-malassezioses/14.webp",
      "lec": "Malassezioses (pityriasis versicolor)",
      "n": 14
     }
@@ -10446,7 +10446,7 @@ SINA.lectures["parasito-malassezioses"] = {
    "why": "Faster with sun exposure.",
    "slides": [
     {
-     "src": "files/slides/parasito-malassezioses/21.jpg",
+     "src": "files/slides/parasito-malassezioses/21.webp",
      "lec": "Malassezioses (pityriasis versicolor)",
      "n": 21
     }
@@ -10464,7 +10464,7 @@ SINA.lectures["parasito-malassezioses"] = {
    "why": "Due to porphyrin production.",
    "slides": [
     {
-     "src": "files/slides/parasito-malassezioses/17.jpg",
+     "src": "files/slides/parasito-malassezioses/17.webp",
      "lec": "Malassezioses (pityriasis versicolor)",
      "n": 17
     }
@@ -10482,7 +10482,7 @@ SINA.lectures["parasito-malassezioses"] = {
    "why": "On scotch tape with methylene blue.",
    "slides": [
     {
-     "src": "files/slides/parasito-malassezioses/17.jpg",
+     "src": "files/slides/parasito-malassezioses/17.webp",
      "lec": "Malassezioses (pityriasis versicolor)",
      "n": 17
     }
@@ -10500,7 +10500,7 @@ SINA.lectures["parasito-malassezioses"] = {
    "why": "The direct exam suffices.",
    "slides": [
     {
-     "src": "files/slides/parasito-malassezioses/20.jpg",
+     "src": "files/slides/parasito-malassezioses/20.webp",
      "lec": "Malassezioses (pityriasis versicolor)",
      "n": 20
     }
@@ -10518,7 +10518,7 @@ SINA.lectures["parasito-malassezioses"] = {
    "why": "Areas rich in sebaceous glands.",
    "slides": [
     {
-     "src": "files/slides/parasito-malassezioses/09.jpg",
+     "src": "files/slides/parasito-malassezioses/09.webp",
      "lec": "Malassezioses (pityriasis versicolor)",
      "n": 9
     }
@@ -10536,12 +10536,12 @@ SINA.lectures["parasito-malassezioses"] = {
    "why": "Patient information is part of treatment.",
    "slides": [
     {
-     "src": "files/slides/parasito-malassezioses/20.jpg",
+     "src": "files/slides/parasito-malassezioses/20.webp",
      "lec": "Malassezioses (pityriasis versicolor)",
      "n": 20
     },
     {
-     "src": "files/slides/parasito-malassezioses/21.jpg",
+     "src": "files/slides/parasito-malassezioses/21.webp",
      "lec": "Malassezioses (pityriasis versicolor)",
      "n": 21
     }
@@ -10559,7 +10559,7 @@ SINA.lectures["parasito-malassezioses"] = {
    "why": "Other azoles twice daily for 2-3 weeks.",
    "slides": [
     {
-     "src": "files/slides/parasito-malassezioses/22.jpg",
+     "src": "files/slides/parasito-malassezioses/22.webp",
      "lec": "Malassezioses (pityriasis versicolor)",
      "n": 22
     }
@@ -10971,7 +10971,7 @@ SINA.lectures["parasito-cryptococcosis"] = {
    "why": "The main virulence factor.",
    "slides": [
     {
-     "src": "files/slides/parasito-cryptococcosis/25.jpg",
+     "src": "files/slides/parasito-cryptococcosis/25.webp",
      "lec": "Cryptococcosis",
      "n": 25
     }
@@ -10989,7 +10989,7 @@ SINA.lectures["parasito-cryptococcosis"] = {
    "why": "Also bat guano and soil.",
    "slides": [
     {
-     "src": "files/slides/parasito-cryptococcosis/05.jpg",
+     "src": "files/slides/parasito-cryptococcosis/05.webp",
      "lec": "Cryptococcosis",
      "n": 5
     }
@@ -11007,7 +11007,7 @@ SINA.lectures["parasito-cryptococcosis"] = {
    "why": "No human-to-human transmission except grafts.",
    "slides": [
     {
-     "src": "files/slides/parasito-cryptococcosis/05.jpg",
+     "src": "files/slides/parasito-cryptococcosis/05.webp",
      "lec": "Cryptococcosis",
      "n": 5
     }
@@ -11025,7 +11025,7 @@ SINA.lectures["parasito-cryptococcosis"] = {
    "why": "It is AIDS-defining.",
    "slides": [
     {
-     "src": "files/slides/parasito-cryptococcosis/07.jpg",
+     "src": "files/slides/parasito-cryptococcosis/07.webp",
      "lec": "Cryptococcosis",
      "n": 7
     }
@@ -11043,7 +11043,7 @@ SINA.lectures["parasito-cryptococcosis"] = {
    "why": "After lung entry and blood spread.",
    "slides": [
     {
-     "src": "files/slides/parasito-cryptococcosis/08.jpg",
+     "src": "files/slides/parasito-cryptococcosis/08.webp",
      "lec": "Cryptococcosis",
      "n": 8
     }
@@ -11061,7 +11061,7 @@ SINA.lectures["parasito-cryptococcosis"] = {
    "why": "Cranial nerve palsies are common.",
    "slides": [
     {
-     "src": "files/slides/parasito-cryptococcosis/09.jpg",
+     "src": "files/slides/parasito-cryptococcosis/09.webp",
      "lec": "Cryptococcosis",
      "n": 9
     }
@@ -11079,7 +11079,7 @@ SINA.lectures["parasito-cryptococcosis"] = {
    "why": "A poor prognostic sign.",
    "slides": [
     {
-     "src": "files/slides/parasito-cryptococcosis/11.jpg",
+     "src": "files/slides/parasito-cryptococcosis/11.webp",
      "lec": "Cryptococcosis",
      "n": 11
     }
@@ -11097,12 +11097,12 @@ SINA.lectures["parasito-cryptococcosis"] = {
    "why": "Plus cryptococcal antigen.",
    "slides": [
     {
-     "src": "files/slides/parasito-cryptococcosis/16.jpg",
+     "src": "files/slides/parasito-cryptococcosis/16.webp",
      "lec": "Cryptococcosis",
      "n": 16
     },
     {
-     "src": "files/slides/parasito-cryptococcosis/21.jpg",
+     "src": "files/slides/parasito-cryptococcosis/21.webp",
      "lec": "Cryptococcosis",
      "n": 21
     }
@@ -11120,7 +11120,7 @@ SINA.lectures["parasito-cryptococcosis"] = {
    "why": "It may be normal in AIDS.",
    "slides": [
     {
-     "src": "files/slides/parasito-cryptococcosis/20.jpg",
+     "src": "files/slides/parasito-cryptococcosis/20.webp",
      "lec": "Cryptococcosis",
      "n": 20
     }
@@ -11138,12 +11138,12 @@ SINA.lectures["parasito-cryptococcosis"] = {
    "why": "Antibodies have no diagnostic value.",
    "slides": [
     {
-     "src": "files/slides/parasito-cryptococcosis/24.jpg",
+     "src": "files/slides/parasito-cryptococcosis/24.webp",
      "lec": "Cryptococcosis",
      "n": 24
     },
     {
-     "src": "files/slides/parasito-cryptococcosis/25.jpg",
+     "src": "files/slides/parasito-cryptococcosis/25.webp",
      "lec": "Cryptococcosis",
      "n": 25
     }
@@ -11161,7 +11161,7 @@ SINA.lectures["parasito-cryptococcosis"] = {
    "why": "Mucoid beige colonies in 3-5 days.",
    "slides": [
     {
-     "src": "files/slides/parasito-cryptococcosis/22.jpg",
+     "src": "files/slides/parasito-cryptococcosis/22.webp",
      "lec": "Cryptococcosis",
      "n": 22
     }
@@ -11179,7 +11179,7 @@ SINA.lectures["parasito-cryptococcosis"] = {
    "why": "Positive within 4 hours at 37 °C.",
    "slides": [
     {
-     "src": "files/slides/parasito-cryptococcosis/23.jpg",
+     "src": "files/slides/parasito-cryptococcosis/23.webp",
      "lec": "Cryptococcosis",
      "n": 23
     }
@@ -11197,7 +11197,7 @@ SINA.lectures["parasito-cryptococcosis"] = {
    "why": "Then fluconazole consolidation and maintenance.",
    "slides": [
     {
-     "src": "files/slides/parasito-cryptococcosis/26.jpg",
+     "src": "files/slides/parasito-cryptococcosis/26.webp",
      "lec": "Cryptococcosis",
      "n": 26
     }
@@ -11215,7 +11215,7 @@ SINA.lectures["parasito-cryptococcosis"] = {
    "why": "Meningitis may be latent.",
    "slides": [
     {
-     "src": "files/slides/parasito-cryptococcosis/10.jpg",
+     "src": "files/slides/parasito-cryptococcosis/10.webp",
      "lec": "Cryptococcosis",
      "n": 10
     }
@@ -11679,7 +11679,7 @@ SINA.lectures["parasito-aspergillosis"] = {
    "why": "About 90% of cases.",
    "slides": [
     {
-     "src": "files/slides/parasito-aspergillosis/04.jpg",
+     "src": "files/slides/parasito-aspergillosis/04.webp",
      "lec": "Aspergillosis",
      "n": 4
     }
@@ -11697,7 +11697,7 @@ SINA.lectures["parasito-aspergillosis"] = {
    "why": "Hyalohyphomycetes.",
    "slides": [
     {
-     "src": "files/slides/parasito-aspergillosis/04.jpg",
+     "src": "files/slides/parasito-aspergillosis/04.webp",
      "lec": "Aspergillosis",
      "n": 4
     }
@@ -11715,7 +11715,7 @@ SINA.lectures["parasito-aspergillosis"] = {
    "why": "Also via wounds and burns.",
    "slides": [
     {
-     "src": "files/slides/parasito-aspergillosis/08.jpg",
+     "src": "files/slides/parasito-aspergillosis/08.webp",
      "lec": "Aspergillosis",
      "n": 8
     }
@@ -11733,7 +11733,7 @@ SINA.lectures["parasito-aspergillosis"] = {
    "why": "Protection with HEPA filters and laminar flow.",
    "slides": [
     {
-     "src": "files/slides/parasito-aspergillosis/10.jpg",
+     "src": "files/slides/parasito-aspergillosis/10.webp",
      "lec": "Aspergillosis",
      "n": 10
     }
@@ -11751,7 +11751,7 @@ SINA.lectures["parasito-aspergillosis"] = {
    "why": "Also long-term corticosteroids.",
    "slides": [
     {
-     "src": "files/slides/parasito-aspergillosis/21.jpg",
+     "src": "files/slides/parasito-aspergillosis/21.webp",
      "lec": "Aspergillosis",
      "n": 21
     }
@@ -11769,7 +11769,7 @@ SINA.lectures["parasito-aspergillosis"] = {
    "why": "A fungus ball with an air crescent.",
    "slides": [
     {
-     "src": "files/slides/parasito-aspergillosis/19.jpg",
+     "src": "files/slides/parasito-aspergillosis/19.webp",
      "lec": "Aspergillosis",
      "n": 19
     }
@@ -11787,7 +11787,7 @@ SINA.lectures["parasito-aspergillosis"] = {
    "why": "Local amphotericin if surgery is impossible.",
    "slides": [
     {
-     "src": "files/slides/parasito-aspergillosis/48.jpg",
+     "src": "files/slides/parasito-aspergillosis/48.webp",
      "lec": "Aspergillosis",
      "n": 48
     }
@@ -11805,12 +11805,12 @@ SINA.lectures["parasito-aspergillosis"] = {
    "why": "Type III/IV hypersensitivity.",
    "slides": [
     {
-     "src": "files/slides/parasito-aspergillosis/15.jpg",
+     "src": "files/slides/parasito-aspergillosis/15.webp",
      "lec": "Aspergillosis",
      "n": 15
     },
     {
-     "src": "files/slides/parasito-aspergillosis/16.jpg",
+     "src": "files/slides/parasito-aspergillosis/16.webp",
      "lec": "Aspergillosis",
      "n": 16
     }
@@ -11828,7 +11828,7 @@ SINA.lectures["parasito-aspergillosis"] = {
    "why": "In asthma or cystic fibrosis.",
    "slides": [
     {
-     "src": "files/slides/parasito-aspergillosis/18.jpg",
+     "src": "files/slides/parasito-aspergillosis/18.webp",
      "lec": "Aspergillosis",
      "n": 18
     }
@@ -11846,7 +11846,7 @@ SINA.lectures["parasito-aspergillosis"] = {
    "why": "Often with pleuritic pain.",
    "slides": [
     {
-     "src": "files/slides/parasito-aspergillosis/23.jpg",
+     "src": "files/slides/parasito-aspergillosis/23.webp",
      "lec": "Aspergillosis",
      "n": 23
     }
@@ -11864,7 +11864,7 @@ SINA.lectures["parasito-aspergillosis"] = {
    "why": "Perinodular haemorrhage; air crescent later.",
    "slides": [
     {
-     "src": "files/slides/parasito-aspergillosis/24.jpg",
+     "src": "files/slides/parasito-aspergillosis/24.webp",
      "lec": "Aspergillosis",
      "n": 24
     }
@@ -11882,7 +11882,7 @@ SINA.lectures["parasito-aspergillosis"] = {
    "why": "Screen twice weekly; confirm on a 2nd sample.",
    "slides": [
     {
-     "src": "files/slides/parasito-aspergillosis/37.jpg",
+     "src": "files/slides/parasito-aspergillosis/37.webp",
      "lec": "Aspergillosis",
      "n": 37
     }
@@ -11900,7 +11900,7 @@ SINA.lectures["parasito-aspergillosis"] = {
    "why": "Also amoxicillin-clavulanate and some foods.",
    "slides": [
     {
-     "src": "files/slides/parasito-aspergillosis/37.jpg",
+     "src": "files/slides/parasito-aspergillosis/37.webp",
      "lec": "Aspergillosis",
      "n": 37
     }
@@ -11918,12 +11918,12 @@ SINA.lectures["parasito-aspergillosis"] = {
    "why": "Fluconazole and 5-FC are inactive on Aspergillus.",
    "slides": [
     {
-     "src": "files/slides/parasito-aspergillosis/46.jpg",
+     "src": "files/slides/parasito-aspergillosis/46.webp",
      "lec": "Aspergillosis",
      "n": 46
     },
     {
-     "src": "files/slides/parasito-aspergillosis/47.jpg",
+     "src": "files/slides/parasito-aspergillosis/47.webp",
      "lec": "Aspergillosis",
      "n": 47
     }
@@ -11941,7 +11941,7 @@ SINA.lectures["parasito-aspergillosis"] = {
    "why": "An emerging species.",
    "slides": [
     {
-     "src": "files/slides/parasito-aspergillosis/04.jpg",
+     "src": "files/slides/parasito-aspergillosis/04.webp",
      "lec": "Aspergillosis",
      "n": 4
     }
@@ -11972,7 +11972,7 @@ SINA.lectures["parasito-aspergillosis"] = {
    "why": "The arrow points to: Immunoallergic forms. Aspergillary asthma (IgE), ABPA in asthma or cystic fibrosis, extrinsic allergic alveolitis (precipitins).",
    "slides": [
     {
-     "src": "files/slides/parasito-aspergillosis/18.jpg",
+     "src": "files/slides/parasito-aspergillosis/18.webp",
      "lec": "Aspergillosis",
      "n": 18
     }
@@ -12352,7 +12352,7 @@ SINA.lectures["parasito-pneumocystosis"] = {
    "why": "An opportunistic fungus.",
    "slides": [
     {
-     "src": "files/slides/parasito-pneumocystosis/02.jpg",
+     "src": "files/slides/parasito-pneumocystosis/02.webp",
      "lec": "Pneumocystosis",
      "n": 2
     }
@@ -12370,7 +12370,7 @@ SINA.lectures["parasito-pneumocystosis"] = {
    "why": "It was the first AIDS complication before ART.",
    "slides": [
     {
-     "src": "files/slides/parasito-pneumocystosis/02.jpg",
+     "src": "files/slides/parasito-pneumocystosis/02.webp",
      "lec": "Pneumocystosis",
      "n": 2
     }
@@ -12388,7 +12388,7 @@ SINA.lectures["parasito-pneumocystosis"] = {
    "why": "Humans are the reservoir.",
    "slides": [
     {
-     "src": "files/slides/parasito-pneumocystosis/02.jpg",
+     "src": "files/slides/parasito-pneumocystosis/02.webp",
      "lec": "Pneumocystosis",
      "n": 2
     }
@@ -12406,7 +12406,7 @@ SINA.lectures["parasito-pneumocystosis"] = {
    "why": "Also chemotherapy, transplants, haemopathies.",
    "slides": [
     {
-     "src": "files/slides/parasito-pneumocystosis/02.jpg",
+     "src": "files/slides/parasito-pneumocystosis/02.webp",
      "lec": "Pneumocystosis",
      "n": 2
     }
@@ -12424,7 +12424,7 @@ SINA.lectures["parasito-pneumocystosis"] = {
    "why": "Insidious in HIV.",
    "slides": [
     {
-     "src": "files/slides/parasito-pneumocystosis/03.jpg",
+     "src": "files/slides/parasito-pneumocystosis/03.webp",
      "lec": "Pneumocystosis",
      "n": 3
     }
@@ -12442,7 +12442,7 @@ SINA.lectures["parasito-pneumocystosis"] = {
    "why": "Contrasting with marked hypoxaemia.",
    "slides": [
     {
-     "src": "files/slides/parasito-pneumocystosis/03.jpg",
+     "src": "files/slides/parasito-pneumocystosis/03.webp",
      "lec": "Pneumocystosis",
      "n": 3
     }
@@ -12460,7 +12460,7 @@ SINA.lectures["parasito-pneumocystosis"] = {
    "why": "Alveolar-interstitial syndrome.",
    "slides": [
     {
-     "src": "files/slides/parasito-pneumocystosis/03.jpg",
+     "src": "files/slides/parasito-pneumocystosis/03.webp",
      "lec": "Pneumocystosis",
      "n": 3
     }
@@ -12478,7 +12478,7 @@ SINA.lectures["parasito-pneumocystosis"] = {
    "why": "With hypoxaemia and low lymphocytes.",
    "slides": [
     {
-     "src": "files/slides/parasito-pneumocystosis/04.jpg",
+     "src": "files/slides/parasito-pneumocystosis/04.webp",
      "lec": "Pneumocystosis",
      "n": 4
     }
@@ -12496,7 +12496,7 @@ SINA.lectures["parasito-pneumocystosis"] = {
    "why": "It cannot be cultured.",
    "slides": [
     {
-     "src": "files/slides/parasito-pneumocystosis/04.jpg",
+     "src": "files/slides/parasito-pneumocystosis/04.webp",
      "lec": "Pneumocystosis",
      "n": 4
     }
@@ -12514,12 +12514,12 @@ SINA.lectures["parasito-pneumocystosis"] = {
    "why": "IV or oral.",
    "slides": [
     {
-     "src": "files/slides/parasito-pneumocystosis/07.jpg",
+     "src": "files/slides/parasito-pneumocystosis/07.webp",
      "lec": "Pneumocystosis",
      "n": 7
     },
     {
-     "src": "files/slides/parasito-pneumocystosis/08.jpg",
+     "src": "files/slides/parasito-pneumocystosis/08.webp",
      "lec": "Pneumocystosis",
      "n": 8
     }
@@ -12537,12 +12537,12 @@ SINA.lectures["parasito-pneumocystosis"] = {
    "why": "They reduce mortality and ventilation.",
    "slides": [
     {
-     "src": "files/slides/parasito-pneumocystosis/07.jpg",
+     "src": "files/slides/parasito-pneumocystosis/07.webp",
      "lec": "Pneumocystosis",
      "n": 7
     },
     {
-     "src": "files/slides/parasito-pneumocystosis/08.jpg",
+     "src": "files/slides/parasito-pneumocystosis/08.webp",
      "lec": "Pneumocystosis",
      "n": 8
     }
@@ -12560,7 +12560,7 @@ SINA.lectures["parasito-pneumocystosis"] = {
    "why": "Stopped when CD4 > 200 for 3 months on ART.",
    "slides": [
     {
-     "src": "files/slides/parasito-pneumocystosis/09.jpg",
+     "src": "files/slides/parasito-pneumocystosis/09.webp",
      "lec": "Pneumocystosis",
      "n": 9
     }
@@ -12591,7 +12591,7 @@ SINA.lectures["parasito-pneumocystosis"] = {
    "why": "The arrow points to: Risk factors. HIV with CD4 < 200, cancers, haemopathies, malnutrition, prematurity, T-cell deficiency, steroids, chemotherapy, immunosuppressants.",
    "slides": [
     {
-     "src": "files/slides/parasito-pneumocystosis/02.jpg",
+     "src": "files/slides/parasito-pneumocystosis/02.webp",
      "lec": "Pneumocystosis",
      "n": 2
     }

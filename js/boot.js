@@ -2,7 +2,7 @@
 "use strict";
 (() => {
   // <define:__APP__>
-  var define_APP_default = ["js/min/fsrs.js?v=334178b6", "js/min/wardle.js?v=3498d01a", "js/min/stats.js?v=01e76e8a", "js/min/smart-beta.js?v=863d895c", "js/min/reason.js?v=83eff3c9", "js/min/tour.js?v=21ea8d80", "js/min/community.js?v=5dcce0e5", "js/min/vbank.js?v=599295d8", "js/min/friends.js?v=da581dc9", "js/min/labs.js?v=9128e241", "js/min/app.js?v=cf7b7812", "js/min/define.js?v=69ab2570", "js/vendor/gsap.min.js?v=3d1bea37", "js/vendor/lenis.min.js?v=cf441c9c", "js/min/motion.js?v=7924f024"];
+  var define_APP_default = ["js/min/fsrs.js?v=334178b6", "js/min/wardle.js?v=3498d01a", "js/min/stats.js?v=01e76e8a", "js/min/smart-beta.js?v=417b1e37", "js/min/reason.js?v=83eff3c9", "js/min/tour.js?v=21ea8d80", "js/min/community.js?v=5dcce0e5", "js/min/vbank.js?v=599295d8", "js/min/friends.js?v=da581dc9", "js/min/labs.js?v=9128e241", "js/min/app.js?v=cf7b7812", "js/min/define.js?v=69ab2570", "js/vendor/gsap.min.js?v=3d1bea37", "js/vendor/lenis.min.js?v=cf441c9c", "js/min/motion.js?v=7924f024"];
 
   // src/boot.ts
   var S = window.SINA = window.SINA || {};
@@ -81,6 +81,12 @@
       } else T[k] = v;
     });
   }
+  function linkPaperQs() {
+    S.paperQs = S.paperQs || {};
+    (S.papers || []).forEach((p) => {
+      if (p._qs && p.questions && !S.paperQs[p.id]) S.paperQs[p.id] = p.questions;
+    });
+  }
   function runScripts(list) {
     return list.reduce((p, src) => p.then(() => new Promise((ok) => {
       const s = document.createElement("script");
@@ -94,13 +100,14 @@
       document.body.appendChild(s);
     })), Promise.resolve());
   }
-  var HEAVY = /^#\/(midterm|prep|mocks|progress|mistakes|saved|weak|review|find|practice\/?$|practice$|smart|planner|labs|resume|reminders)(\/|$)/;
+  var HEAVY = /^#\/(midterm|prep|mocks|progress|mistakes|saved|weak|review|find|practice\/?$|practice$|smart|planner|labs|resume|reminders|papers|paper|pastmix|casebank)(\/|$)/;
   var heavy = (h) => HEAVY.test(h) && !/^#\/practice\/[^/]+/.test(h);
   function needFor(M, h) {
     let m;
     if ((m = /^#\/lecture\/([^/?]+)/.exec(h)) && M.lec[m[1]]) return M.lec[m[1]][0];
     if ((m = /^#\/find\/[qc]\/([^/?]+)/.exec(h)) && M.lec[m[1]]) return M.lec[m[1]][0];
     if ((m = /^#\/(?:subject|practice)\/([^/?]+)/.exec(h)) && M.packs[m[1]]) return m[1];
+    if ((m = /^#\/paper\/([^/?]+)/.exec(h)) && M.paper && M.paper[m[1]] && M.packs[M.paper[m[1]]]) return M.paper[m[1]];
     return null;
   }
   function extra() {
@@ -147,6 +154,7 @@
         S.loadedSubjects[s] = 1;
         merge(d);
       });
+      linkPaperQs();
       S.yearReady = true;
       try {
         if (window.SinaBeta && window.SinaBeta.reindex) window.SinaBeta.reindex();
@@ -168,6 +176,7 @@
         S.loadedSubjects[s] = 1;
         merge(d);
       });
+      linkPaperQs();
       try {
         if (window.SinaBeta && window.SinaBeta.reindex) window.SinaBeta.reindex();
       } catch (e) {
@@ -246,10 +255,7 @@
     return Promise.all(files.map((f) => getJSON(f.f))).then((all) => {
       all.forEach(merge);
       stubs(M);
-      S.paperQs = S.paperQs || {};
-      (S.papers || []).forEach((p) => {
-        if (p._qs && p.questions) S.paperQs[p.id] = p.questions;
-      });
+      linkPaperQs();
       if (window.caches) caches.open("sina-data").then((c) => {
         const keep = {};
         files.concat(Object.keys(M.packs).map((s) => M.packs[s])).forEach((f) => {

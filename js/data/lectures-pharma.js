@@ -236,12 +236,12 @@ SINA.lectures["pharma-dynamics"] = {
    "why": "Pharmacokinetics is the reverse.",
    "slides": [
     {
-     "src": "files/slides/pharma-dynamics/05.jpg",
+     "src": "files/slides/pharma-dynamics/05.webp",
      "lec": "Pharmacodynamics",
      "n": 5
     },
     {
-     "src": "files/slides/pharma-dynamics/07.jpg",
+     "src": "files/slides/pharma-dynamics/07.webp",
      "lec": "Pharmacodynamics",
      "n": 7
     }
@@ -259,7 +259,7 @@ SINA.lectures["pharma-dynamics"] = {
    "why": "Most drug binding is reversible.",
    "slides": [
     {
-     "src": "files/slides/pharma-dynamics/13.jpg",
+     "src": "files/slides/pharma-dynamics/13.webp",
      "lec": "Pharmacodynamics",
      "n": 13
     }
@@ -277,7 +277,7 @@ SINA.lectures["pharma-dynamics"] = {
    "why": "Most drugs are 100 to 1,000 Da.",
    "slides": [
     {
-     "src": "files/slides/pharma-dynamics/10.jpg",
+     "src": "files/slides/pharma-dynamics/10.webp",
      "lec": "Pharmacodynamics",
      "n": 10
     }
@@ -295,7 +295,7 @@ SINA.lectures["pharma-dynamics"] = {
    "why": "The (R) isomer is about 100-fold weaker at β.",
    "slides": [
     {
-     "src": "files/slides/pharma-dynamics/11.jpg",
+     "src": "files/slides/pharma-dynamics/11.webp",
      "lec": "Pharmacodynamics",
      "n": 11
     }
@@ -313,7 +313,7 @@ SINA.lectures["pharma-dynamics"] = {
    "why": "Kd is the concentration occupying 50% of receptors.",
    "slides": [
     {
-     "src": "files/slides/pharma-dynamics/30.jpg",
+     "src": "files/slides/pharma-dynamics/30.webp",
      "lec": "Pharmacodynamics",
      "n": 30
     }
@@ -331,7 +331,7 @@ SINA.lectures["pharma-dynamics"] = {
    "why": "EC₅₀ or ED₅₀.",
    "slides": [
     {
-     "src": "files/slides/pharma-dynamics/54.jpg",
+     "src": "files/slides/pharma-dynamics/54.webp",
      "lec": "Pharmacodynamics",
      "n": 54
     }
@@ -349,12 +349,12 @@ SINA.lectures["pharma-dynamics"] = {
    "why": "Emax.",
    "slides": [
     {
-     "src": "files/slides/pharma-dynamics/33.jpg",
+     "src": "files/slides/pharma-dynamics/33.webp",
      "lec": "Pharmacodynamics",
      "n": 33
     },
     {
-     "src": "files/slides/pharma-dynamics/54.jpg",
+     "src": "files/slides/pharma-dynamics/54.webp",
      "lec": "Pharmacodynamics",
      "n": 54
     }
@@ -372,7 +372,7 @@ SINA.lectures["pharma-dynamics"] = {
    "why": "Safer than morphine because of less respiratory depression.",
    "slides": [
     {
-     "src": "files/slides/pharma-dynamics/46.jpg",
+     "src": "files/slides/pharma-dynamics/46.webp",
      "lec": "Pharmacodynamics",
      "n": 46
     }
@@ -390,7 +390,7 @@ SINA.lectures["pharma-dynamics"] = {
    "why": "Example given: nalmefene.",
    "slides": [
     {
-     "src": "files/slides/pharma-dynamics/23.jpg",
+     "src": "files/slides/pharma-dynamics/23.webp",
      "lec": "Pharmacodynamics",
      "n": 23
     }
@@ -408,7 +408,7 @@ SINA.lectures["pharma-dynamics"] = {
    "why": "It can be overcome by more agonist.",
    "slides": [
     {
-     "src": "files/slides/pharma-dynamics/40.jpg",
+     "src": "files/slides/pharma-dynamics/40.webp",
      "lec": "Pharmacodynamics",
      "n": 40
     }
@@ -426,12 +426,12 @@ SINA.lectures["pharma-dynamics"] = {
    "why": "Used in phaeochromocytoma.",
    "slides": [
     {
-     "src": "files/slides/pharma-dynamics/42.jpg",
+     "src": "files/slides/pharma-dynamics/42.webp",
      "lec": "Pharmacodynamics",
      "n": 42
     },
     {
-     "src": "files/slides/pharma-dynamics/44.jpg",
+     "src": "files/slides/pharma-dynamics/44.webp",
      "lec": "Pharmacodynamics",
      "n": 44
     }
@@ -449,7 +449,7 @@ SINA.lectures["pharma-dynamics"] = {
    "why": "Competitive block depends on agonist concentration.",
    "slides": [
     {
-     "src": "files/slides/pharma-dynamics/43.jpg",
+     "src": "files/slides/pharma-dynamics/43.webp",
      "lec": "Pharmacodynamics",
      "n": 43
     }
@@ -467,7 +467,7 @@ SINA.lectures["pharma-dynamics"] = {
    "why": "They bind a separate site.",
    "slides": [
     {
-     "src": "files/slides/pharma-dynamics/45.jpg",
+     "src": "files/slides/pharma-dynamics/45.webp",
      "lec": "Pharmacodynamics",
      "n": 45
     }
@@ -485,7 +485,7 @@ SINA.lectures["pharma-dynamics"] = {
    "why": "Opposite pathways, different receptors.",
    "slides": [
     {
-     "src": "files/slides/pharma-dynamics/47.jpg",
+     "src": "files/slides/pharma-dynamics/47.webp",
      "lec": "Pharmacodynamics",
      "n": 47
     }
@@ -503,7 +503,7 @@ SINA.lectures["pharma-dynamics"] = {
    "why": "Also PDGF, ANP, TGF-β.",
    "slides": [
     {
-     "src": "files/slides/pharma-dynamics/49.jpg",
+     "src": "files/slides/pharma-dynamics/49.webp",
      "lec": "Pharmacodynamics",
      "n": 49
     }
@@ -521,7 +521,7 @@ SINA.lectures["pharma-dynamics"] = {
    "why": "They regulate gene transcription.",
    "slides": [
     {
-     "src": "files/slides/pharma-dynamics/48.jpg",
+     "src": "files/slides/pharma-dynamics/48.webp",
      "lec": "Pharmacodynamics",
      "n": 48
     }
@@ -539,7 +539,7 @@ SINA.lectures["pharma-dynamics"] = {
    "why": "Larger = wider therapeutic window.",
    "slides": [
     {
-     "src": "files/slides/pharma-dynamics/57.jpg",
+     "src": "files/slides/pharma-dynamics/57.webp",
      "lec": "Pharmacodynamics",
      "n": 57
     }
@@ -557,12 +557,12 @@ SINA.lectures["pharma-dynamics"] = {
    "why": "200 / 20 = 10.",
    "slides": [
     {
-     "src": "files/slides/pharma-dynamics/66.jpg",
+     "src": "files/slides/pharma-dynamics/66.webp",
      "lec": "Pharmacodynamics",
      "n": 66
     },
     {
-     "src": "files/slides/pharma-dynamics/67.jpg",
+     "src": "files/slides/pharma-dynamics/67.webp",
      "lec": "Pharmacodynamics",
      "n": 67
     }
@@ -580,7 +580,7 @@ SINA.lectures["pharma-dynamics"] = {
    "why": "Also digoxin, phenytoin, theophylline.",
    "slides": [
     {
-     "src": "files/slides/pharma-dynamics/60.jpg",
+     "src": "files/slides/pharma-dynamics/60.webp",
      "lec": "Pharmacodynamics",
      "n": 60
     }
@@ -598,7 +598,7 @@ SINA.lectures["pharma-dynamics"] = {
    "why": "Tolerance develops more slowly.",
    "slides": [
     {
-     "src": "files/slides/pharma-dynamics/61.jpg",
+     "src": "files/slides/pharma-dynamics/61.webp",
      "lec": "Pharmacodynamics",
      "n": 61
     }
@@ -616,12 +616,12 @@ SINA.lectures["pharma-dynamics"] = {
    "why": "Same effect at a lower dose = potency.",
    "slides": [
     {
-     "src": "files/slides/pharma-dynamics/34.jpg",
+     "src": "files/slides/pharma-dynamics/34.webp",
      "lec": "Pharmacodynamics",
      "n": 34
     },
     {
-     "src": "files/slides/pharma-dynamics/42.jpg",
+     "src": "files/slides/pharma-dynamics/42.webp",
      "lec": "Pharmacodynamics",
      "n": 42
     }
@@ -639,12 +639,12 @@ SINA.lectures["pharma-dynamics"] = {
    "why": "It is a ligand-gated chloride channel.",
    "slides": [
     {
-     "src": "files/slides/pharma-dynamics/50.jpg",
+     "src": "files/slides/pharma-dynamics/50.webp",
      "lec": "Pharmacodynamics",
      "n": 50
     },
     {
-     "src": "files/slides/pharma-dynamics/77.jpg",
+     "src": "files/slides/pharma-dynamics/77.webp",
      "lec": "Pharmacodynamics",
      "n": 77
     }
@@ -663,7 +663,7 @@ SINA.lectures["pharma-dynamics"] = {
    "why": "The arrow points to: Drug-receptor binding. Usually reversible via hydrogen, ionic and van der Waals bonds; occasionally covalent and irreversible.",
    "slides": [
     {
-     "src": "files/slides/pharma-dynamics/13.jpg",
+     "src": "files/slides/pharma-dynamics/13.webp",
      "lec": "Pharmacodynamics",
      "n": 13
     }
@@ -682,7 +682,7 @@ SINA.lectures["pharma-dynamics"] = {
    "why": "The arrow points to: Full agonist. Binds and activates the receptor to give the maximal response (e.g. morphine).",
    "slides": [
     {
-     "src": "files/slides/pharma-dynamics/46.jpg",
+     "src": "files/slides/pharma-dynamics/46.webp",
      "lec": "Pharmacodynamics",
      "n": 46
     }
@@ -701,7 +701,7 @@ SINA.lectures["pharma-dynamics"] = {
    "why": "The arrow points to: Partial agonist. Lower efficacy at full occupancy (e.g. pentazocine, buprenorphine).",
    "slides": [
     {
-     "src": "files/slides/pharma-dynamics/46.jpg",
+     "src": "files/slides/pharma-dynamics/46.webp",
      "lec": "Pharmacodynamics",
      "n": 46
     }
@@ -744,7 +744,7 @@ SINA.lectures["pharma-dynamics"] = {
    "why": "The arrow points to: Inverse agonist. Prefers the inactive state, reduces constitutive activity (nalmefene).",
    "slides": [
     {
-     "src": "files/slides/pharma-dynamics/23.jpg",
+     "src": "files/slides/pharma-dynamics/23.webp",
      "lec": "Pharmacodynamics",
      "n": 23
     }
@@ -1199,12 +1199,12 @@ SINA.lectures["pharma-biotransformation"] = {
    "why": "Toxification is rare; paracetamol is the classic example.",
    "slides": [
     {
-     "src": "files/slides/pharma-biotransformation/03.jpg",
+     "src": "files/slides/pharma-biotransformation/03.webp",
      "lec": "Biotransformation (drug metabolism)",
      "n": 3
     },
     {
-     "src": "files/slides/pharma-biotransformation/04.jpg",
+     "src": "files/slides/pharma-biotransformation/04.webp",
      "lec": "Biotransformation (drug metabolism)",
      "n": 4
     }
@@ -1222,12 +1222,12 @@ SINA.lectures["pharma-biotransformation"] = {
    "why": "The drug passes the gut wall and liver first.",
    "slides": [
     {
-     "src": "files/slides/pharma-biotransformation/07.jpg",
+     "src": "files/slides/pharma-biotransformation/07.webp",
      "lec": "Biotransformation (drug metabolism)",
      "n": 7
     },
     {
-     "src": "files/slides/pharma-biotransformation/15.jpg",
+     "src": "files/slides/pharma-biotransformation/15.webp",
      "lec": "Biotransformation (drug metabolism)",
      "n": 15
     }
@@ -1245,7 +1245,7 @@ SINA.lectures["pharma-biotransformation"] = {
    "why": "Some mitochondrial CYP exists in the adrenal.",
    "slides": [
     {
-     "src": "files/slides/pharma-biotransformation/11.jpg",
+     "src": "files/slides/pharma-biotransformation/11.webp",
      "lec": "Biotransformation (drug metabolism)",
      "n": 11
     }
@@ -1263,7 +1263,7 @@ SINA.lectures["pharma-biotransformation"] = {
    "why": "A haem iron performs the redox steps.",
    "slides": [
     {
-     "src": "files/slides/pharma-biotransformation/12.jpg",
+     "src": "files/slides/pharma-biotransformation/12.webp",
      "lec": "Biotransformation (drug metabolism)",
      "n": 12
     }
@@ -1281,7 +1281,7 @@ SINA.lectures["pharma-biotransformation"] = {
    "why": "It is also abundant in the gut wall.",
    "slides": [
     {
-     "src": "files/slides/pharma-biotransformation/15.jpg",
+     "src": "files/slides/pharma-biotransformation/15.webp",
      "lec": "Biotransformation (drug metabolism)",
      "n": 15
     }
@@ -1299,12 +1299,12 @@ SINA.lectures["pharma-biotransformation"] = {
    "why": "Especially calcium channel blockers and statins.",
    "slides": [
     {
-     "src": "files/slides/pharma-biotransformation/15.jpg",
+     "src": "files/slides/pharma-biotransformation/15.webp",
      "lec": "Biotransformation (drug metabolism)",
      "n": 15
     },
     {
-     "src": "files/slides/pharma-biotransformation/34.jpg",
+     "src": "files/slides/pharma-biotransformation/34.webp",
      "lec": "Biotransformation (drug metabolism)",
      "n": 34
     }
@@ -1322,12 +1322,12 @@ SINA.lectures["pharma-biotransformation"] = {
    "why": "CYP2C9 polymorphisms contribute to warfarin variability.",
    "slides": [
     {
-     "src": "files/slides/pharma-biotransformation/02.jpg",
+     "src": "files/slides/pharma-biotransformation/02.webp",
      "lec": "Biotransformation (drug metabolism)",
      "n": 2
     },
     {
-     "src": "files/slides/pharma-biotransformation/24.jpg",
+     "src": "files/slides/pharma-biotransformation/24.webp",
      "lec": "Biotransformation (drug metabolism)",
      "n": 24
     }
@@ -1345,7 +1345,7 @@ SINA.lectures["pharma-biotransformation"] = {
    "why": "Ethanol induces CYP2E1.",
    "slides": [
     {
-     "src": "files/slides/pharma-biotransformation/16.jpg",
+     "src": "files/slides/pharma-biotransformation/16.webp",
      "lec": "Biotransformation (drug metabolism)",
      "n": 16
     }
@@ -1363,7 +1363,7 @@ SINA.lectures["pharma-biotransformation"] = {
    "why": "Also phenytoin, carbamazepine, barbiturates, St John's wort.",
    "slides": [
     {
-     "src": "files/slides/pharma-biotransformation/16.jpg",
+     "src": "files/slides/pharma-biotransformation/16.webp",
      "lec": "Biotransformation (drug metabolism)",
      "n": 16
     }
@@ -1381,12 +1381,12 @@ SINA.lectures["pharma-biotransformation"] = {
    "why": "Codeine must be converted to morphine.",
    "slides": [
     {
-     "src": "files/slides/pharma-biotransformation/02.jpg",
+     "src": "files/slides/pharma-biotransformation/02.webp",
      "lec": "Biotransformation (drug metabolism)",
      "n": 2
     },
     {
-     "src": "files/slides/pharma-biotransformation/22.jpg",
+     "src": "files/slides/pharma-biotransformation/22.webp",
      "lec": "Biotransformation (drug metabolism)",
      "n": 22
     }
@@ -1404,7 +1404,7 @@ SINA.lectures["pharma-biotransformation"] = {
    "why": "Too much morphine is made too quickly.",
    "slides": [
     {
-     "src": "files/slides/pharma-biotransformation/23.jpg",
+     "src": "files/slides/pharma-biotransformation/23.webp",
      "lec": "Biotransformation (drug metabolism)",
      "n": 23
     }
@@ -1422,7 +1422,7 @@ SINA.lectures["pharma-biotransformation"] = {
    "why": "The patient may lose the benefit of tamoxifen.",
    "slides": [
     {
-     "src": "files/slides/pharma-biotransformation/26.jpg",
+     "src": "files/slides/pharma-biotransformation/26.webp",
      "lec": "Biotransformation (drug metabolism)",
      "n": 26
     }
@@ -1440,7 +1440,7 @@ SINA.lectures["pharma-biotransformation"] = {
    "why": "CYP2C9 also contributes.",
    "slides": [
     {
-     "src": "files/slides/pharma-biotransformation/24.jpg",
+     "src": "files/slides/pharma-biotransformation/24.webp",
      "lec": "Biotransformation (drug metabolism)",
      "n": 24
     }
@@ -1458,7 +1458,7 @@ SINA.lectures["pharma-biotransformation"] = {
    "why": "For H. pylori or reflux oesophagitis.",
    "slides": [
     {
-     "src": "files/slides/pharma-biotransformation/25.jpg",
+     "src": "files/slides/pharma-biotransformation/25.webp",
      "lec": "Biotransformation (drug metabolism)",
      "n": 25
     }
@@ -1476,7 +1476,7 @@ SINA.lectures["pharma-biotransformation"] = {
    "why": "A glucuronidation polymorphism.",
    "slides": [
     {
-     "src": "files/slides/pharma-biotransformation/31.jpg",
+     "src": "files/slides/pharma-biotransformation/31.webp",
      "lec": "Biotransformation (drug metabolism)",
      "n": 31
     }
@@ -1494,7 +1494,7 @@ SINA.lectures["pharma-biotransformation"] = {
    "why": "Slow acetylators reach higher levels.",
    "slides": [
     {
-     "src": "files/slides/pharma-biotransformation/30.jpg",
+     "src": "files/slides/pharma-biotransformation/30.webp",
      "lec": "Biotransformation (drug metabolism)",
      "n": 30
     }
@@ -1512,7 +1512,7 @@ SINA.lectures["pharma-biotransformation"] = {
    "why": "About 50% of Caucasians and 25% of Asians.",
    "slides": [
     {
-     "src": "files/slides/pharma-biotransformation/30.jpg",
+     "src": "files/slides/pharma-biotransformation/30.webp",
      "lec": "Biotransformation (drug metabolism)",
      "n": 30
     }
@@ -1530,7 +1530,7 @@ SINA.lectures["pharma-biotransformation"] = {
    "why": "Succinylcholine is normally hydrolysed quickly.",
    "slides": [
     {
-     "src": "files/slides/pharma-biotransformation/32.jpg",
+     "src": "files/slides/pharma-biotransformation/32.webp",
      "lec": "Biotransformation (drug metabolism)",
      "n": 32
     }
@@ -1548,7 +1548,7 @@ SINA.lectures["pharma-biotransformation"] = {
    "why": "CYP2E1 contributes at high concentrations.",
    "slides": [
     {
-     "src": "files/slides/pharma-biotransformation/27.jpg",
+     "src": "files/slides/pharma-biotransformation/27.webp",
      "lec": "Biotransformation (drug metabolism)",
      "n": 27
     }
@@ -1615,7 +1615,7 @@ SINA.lectures["pharma-biotransformation"] = {
    "why": "The arrow points to: CYP inducers. Speed metabolism: rifampin, phenytoin, carbamazepine, barbiturates, St John's wort, smoking (CYP1A), ethanol (CYP2E1).",
    "slides": [
     {
-     "src": "files/slides/pharma-biotransformation/16.jpg",
+     "src": "files/slides/pharma-biotransformation/16.webp",
      "lec": "Biotransformation (drug metabolism)",
      "n": 16
     }
@@ -2022,7 +2022,7 @@ SINA.lectures["pharma-trials"] = {
    "why": "Remember 'PEA'.",
    "slides": [
     {
-     "src": "files/slides/pharma-trials/06.jpg",
+     "src": "files/slides/pharma-trials/06.webp",
      "lec": "Clinical trials and new drug development",
      "n": 6
     }
@@ -2040,7 +2040,7 @@ SINA.lectures["pharma-trials"] = {
    "why": "Because the elimination system is saturated.",
    "slides": [
     {
-     "src": "files/slides/pharma-trials/06.jpg",
+     "src": "files/slides/pharma-trials/06.webp",
      "lec": "Clinical trials and new drug development",
      "n": 6
     }
@@ -2058,7 +2058,7 @@ SINA.lectures["pharma-trials"] = {
    "why": "t½ = 0.693 × Vd / CL.",
    "slides": [
     {
-     "src": "files/slides/pharma-trials/14.jpg",
+     "src": "files/slides/pharma-trials/14.webp",
      "lec": "Clinical trials and new drug development",
      "n": 14
     }
@@ -2076,7 +2076,7 @@ SINA.lectures["pharma-trials"] = {
    "why": "50, 75, 87.5, 93.75, 96.9%.",
    "slides": [
     {
-     "src": "files/slides/pharma-trials/14.jpg",
+     "src": "files/slides/pharma-trials/14.webp",
      "lec": "Clinical trials and new drug development",
      "n": 14
     }
@@ -2094,7 +2094,7 @@ SINA.lectures["pharma-trials"] = {
    "why": "10^(8-3) = 10^5 = 100,000:1 (the slide's arithmetic shows 10⁵).",
    "slides": [
     {
-     "src": "files/slides/pharma-trials/13.jpg",
+     "src": "files/slides/pharma-trials/13.webp",
      "lec": "Clinical trials and new drug development",
      "n": 13
     }
@@ -2112,7 +2112,7 @@ SINA.lectures["pharma-trials"] = {
    "why": "Weak acids trapped in alkaline urine.",
    "slides": [
     {
-     "src": "files/slides/pharma-trials/13.jpg",
+     "src": "files/slides/pharma-trials/13.webp",
      "lec": "Clinical trials and new drug development",
      "n": 13
     }
@@ -2130,7 +2130,7 @@ SINA.lectures["pharma-trials"] = {
    "why": "Part of cardiac safety screening.",
    "slides": [
     {
-     "src": "files/slides/pharma-trials/21.jpg",
+     "src": "files/slides/pharma-trials/21.webp",
      "lec": "Clinical trials and new drug development",
      "n": 21
     }
@@ -2148,12 +2148,12 @@ SINA.lectures["pharma-trials"] = {
    "why": "Hence blinded, placebo-controlled trials.",
    "slides": [
     {
-     "src": "files/slides/pharma-trials/40.jpg",
+     "src": "files/slides/pharma-trials/40.webp",
      "lec": "Clinical trials and new drug development",
      "n": 40
     },
     {
-     "src": "files/slides/pharma-trials/42.jpg",
+     "src": "files/slides/pharma-trials/42.webp",
      "lec": "Clinical trials and new drug development",
      "n": 42
     }
@@ -2171,7 +2171,7 @@ SINA.lectures["pharma-trials"] = {
    "why": "Except for AIDS or cancer drugs.",
    "slides": [
     {
-     "src": "files/slides/pharma-trials/42.jpg",
+     "src": "files/slides/pharma-trials/42.webp",
      "lec": "Clinical trials and new drug development",
      "n": 42
     }
@@ -2189,7 +2189,7 @@ SINA.lectures["pharma-trials"] = {
    "why": "PK is often measured too.",
    "slides": [
     {
-     "src": "files/slides/pharma-trials/42.jpg",
+     "src": "files/slides/pharma-trials/42.webp",
      "lec": "Clinical trials and new drug development",
      "n": 42
     }
@@ -2207,7 +2207,7 @@ SINA.lectures["pharma-trials"] = {
    "why": "Only about 25% move on to phase 3.",
    "slides": [
     {
-     "src": "files/slides/pharma-trials/43.jpg",
+     "src": "files/slides/pharma-trials/43.webp",
      "lec": "Clinical trials and new drug development",
      "n": 43
     }
@@ -2225,7 +2225,7 @@ SINA.lectures["pharma-trials"] = {
    "why": "In hundreds to thousands of patients.",
    "slides": [
     {
-     "src": "files/slides/pharma-trials/44.jpg",
+     "src": "files/slides/pharma-trials/44.webp",
      "lec": "Clinical trials and new drug development",
      "n": 44
     }
@@ -2243,7 +2243,7 @@ SINA.lectures["pharma-trials"] = {
    "why": "Several hundred thousand exposures may be needed.",
    "slides": [
     {
-     "src": "files/slides/pharma-trials/44.jpg",
+     "src": "files/slides/pharma-trials/44.webp",
      "lec": "Clinical trials and new drug development",
      "n": 44
     }
@@ -2261,7 +2261,7 @@ SINA.lectures["pharma-trials"] = {
    "why": "Useful when disease severity varies.",
    "slides": [
     {
-     "src": "files/slides/pharma-trials/38.jpg",
+     "src": "files/slides/pharma-trials/38.webp",
      "lec": "Clinical trials and new drug development",
      "n": 38
     }
@@ -2279,7 +2279,7 @@ SINA.lectures["pharma-trials"] = {
    "why": "Renal clearance rises.",
    "slides": [
     {
-     "src": "files/slides/pharma-trials/48.jpg",
+     "src": "files/slides/pharma-trials/48.webp",
      "lec": "Clinical trials and new drug development",
      "n": 48
     }
@@ -2297,7 +2297,7 @@ SINA.lectures["pharma-trials"] = {
    "why": "Drugs under 400-500 Da cross best.",
    "slides": [
     {
-     "src": "files/slides/pharma-trials/49.jpg",
+     "src": "files/slides/pharma-trials/49.webp",
      "lec": "Clinical trials and new drug development",
      "n": 49
     }
@@ -2315,7 +2315,7 @@ SINA.lectures["pharma-trials"] = {
    "why": "Prednisone is inactive.",
    "slides": [
     {
-     "src": "files/slides/pharma-trials/49.jpg",
+     "src": "files/slides/pharma-trials/49.webp",
      "lec": "Clinical trials and new drug development",
      "n": 49
     }
@@ -2333,7 +2333,7 @@ SINA.lectures["pharma-trials"] = {
    "why": "20-30% of exposed children developed limb defects.",
    "slides": [
     {
-     "src": "files/slides/pharma-trials/50.jpg",
+     "src": "files/slides/pharma-trials/50.webp",
      "lec": "Clinical trials and new drug development",
      "n": 50
     }
@@ -2376,7 +2376,7 @@ SINA.lectures["pharma-trials"] = {
    "why": "The arrow points to: Phase 1. 20-100 usually healthy volunteers; safety, dose-finding and pharmacokinetics; months to a year.",
    "slides": [
     {
-     "src": "files/slides/pharma-trials/42.jpg",
+     "src": "files/slides/pharma-trials/42.webp",
      "lec": "Clinical trials and new drug development",
      "n": 42
     }
@@ -2407,7 +2407,7 @@ SINA.lectures["pharma-trials"] = {
    "why": "The arrow points to: Phase 3. Hundreds to thousands of patients, multicentre, usually double-blind against the standard treatment.",
    "slides": [
     {
-     "src": "files/slides/pharma-trials/44.jpg",
+     "src": "files/slides/pharma-trials/44.webp",
      "lec": "Clinical trials and new drug development",
      "n": 44
     }
@@ -2761,7 +2761,7 @@ SINA.lectures["pharma-vigilance"] = {
    "why": "Detection, assessment, understanding and prevention of adverse effects.",
    "slides": [
     {
-     "src": "files/slides/pharma-vigilance/03.jpg",
+     "src": "files/slides/pharma-vigilance/03.webp",
      "lec": "Pharmacovigilance",
      "n": 3
     }
@@ -2779,7 +2779,7 @@ SINA.lectures["pharma-vigilance"] = {
    "why": "Hence continuous monitoring.",
    "slides": [
     {
-     "src": "files/slides/pharma-vigilance/05.jpg",
+     "src": "files/slides/pharma-vigilance/05.webp",
      "lec": "Pharmacovigilance",
      "n": 5
     }
@@ -2797,7 +2797,7 @@ SINA.lectures["pharma-vigilance"] = {
    "why": "Also too simple, too median-aged, too narrow, too brief.",
    "slides": [
     {
-     "src": "files/slides/pharma-vigilance/07.jpg",
+     "src": "files/slides/pharma-vigilance/07.webp",
      "lec": "Pharmacovigilance",
      "n": 7
     }
@@ -2815,7 +2815,7 @@ SINA.lectures["pharma-vigilance"] = {
    "why": "Only about 0.1% of AEs may be detected before marketing.",
    "slides": [
     {
-     "src": "files/slides/pharma-vigilance/07.jpg",
+     "src": "files/slides/pharma-vigilance/07.webp",
      "lec": "Pharmacovigilance",
      "n": 7
     }
@@ -2833,7 +2833,7 @@ SINA.lectures["pharma-vigilance"] = {
    "why": "And requiring treatment, dose change or caution.",
    "slides": [
     {
-     "src": "files/slides/pharma-vigilance/08.jpg",
+     "src": "files/slides/pharma-vigilance/08.webp",
      "lec": "Pharmacovigilance",
      "n": 8
     }
@@ -2851,7 +2851,7 @@ SINA.lectures["pharma-vigilance"] = {
    "why": "Also death, life-threat, disability, congenital anomaly.",
    "slides": [
     {
-     "src": "files/slides/pharma-vigilance/12.jpg",
+     "src": "files/slides/pharma-vigilance/12.webp",
      "lec": "Pharmacovigilance",
      "n": 12
     }
@@ -2869,7 +2869,7 @@ SINA.lectures["pharma-vigilance"] = {
    "why": "Expedited reporting: serious unexpected ADRs within 15 days; those that are fatal or life-threatening within 7 calendar days.",
    "slides": [
     {
-     "src": "files/slides/pharma-vigilance/12.jpg",
+     "src": "files/slides/pharma-vigilance/12.webp",
      "lec": "Pharmacovigilance",
      "n": 12
     }
@@ -2893,7 +2893,7 @@ SINA.lectures["pharma-vigilance"] = {
    "why": "They are not expedited.",
    "slides": [
     {
-     "src": "files/slides/pharma-vigilance/12.jpg",
+     "src": "files/slides/pharma-vigilance/12.webp",
      "lec": "Pharmacovigilance",
      "n": 12
     }
@@ -2911,7 +2911,7 @@ SINA.lectures["pharma-vigilance"] = {
    "why": "107 people died.",
    "slides": [
     {
-     "src": "files/slides/pharma-vigilance/11.jpg",
+     "src": "files/slides/pharma-vigilance/11.webp",
      "lec": "Pharmacovigilance",
      "n": 11
     }
@@ -2929,7 +2929,7 @@ SINA.lectures["pharma-vigilance"] = {
    "why": "It increased the FDA's authority.",
    "slides": [
     {
-     "src": "files/slides/pharma-vigilance/11.jpg",
+     "src": "files/slides/pharma-vigilance/11.webp",
      "lec": "Pharmacovigilance",
      "n": 11
     }
@@ -2947,7 +2947,7 @@ SINA.lectures["pharma-vigilance"] = {
    "why": "Then review and respond.",
    "slides": [
     {
-     "src": "files/slides/pharma-vigilance/09.jpg",
+     "src": "files/slides/pharma-vigilance/09.webp",
      "lec": "Pharmacovigilance",
      "n": 9
     }
@@ -2978,7 +2978,7 @@ SINA.lectures["pharma-vigilance"] = {
    "why": "The arrow points to: Review. The regulator analyses data and identifies new, unexpected effects.",
    "slides": [
     {
-     "src": "files/slides/pharma-vigilance/09.jpg",
+     "src": "files/slides/pharma-vigilance/09.webp",
      "lec": "Pharmacovigilance",
      "n": 9
     }
@@ -2997,7 +2997,7 @@ SINA.lectures["pharma-vigilance"] = {
    "why": "The arrow points to: Respond. New warnings, label changes, safety announcements or withdrawal.",
    "slides": [
     {
-     "src": "files/slides/pharma-vigilance/09.jpg",
+     "src": "files/slides/pharma-vigilance/09.webp",
      "lec": "Pharmacovigilance",
      "n": 9
     }
@@ -3016,7 +3016,7 @@ SINA.lectures["pharma-vigilance"] = {
    "why": "The arrow points to: Expedited reporting. Serious unexpected ADRs within 15 days; fatal or life-threatening ones within 7 calendar days.",
    "slides": [
     {
-     "src": "files/slides/pharma-vigilance/12.jpg",
+     "src": "files/slides/pharma-vigilance/12.webp",
      "lec": "Pharmacovigilance",
      "n": 12
     }
@@ -3035,7 +3035,7 @@ SINA.lectures["pharma-vigilance"] = {
    "why": "The arrow points to: Periodic reporting. Non-serious ADRs such as headache go into periodic safety reports.",
    "slides": [
     {
-     "src": "files/slides/pharma-vigilance/12.jpg",
+     "src": "files/slides/pharma-vigilance/12.webp",
      "lec": "Pharmacovigilance",
      "n": 12
     }
@@ -3432,7 +3432,7 @@ SINA.lectures["pharma-interactions"] = {
    "why": "Pharmacodynamic interactions act at the target.",
    "slides": [
     {
-     "src": "files/slides/pharma-interactions/04.jpg",
+     "src": "files/slides/pharma-interactions/04.webp",
      "lec": "Drug interactions",
      "n": 4
     }
@@ -3450,7 +3450,7 @@ SINA.lectures["pharma-interactions"] = {
    "why": "The effects sum.",
    "slides": [
     {
-     "src": "files/slides/pharma-interactions/05.jpg",
+     "src": "files/slides/pharma-interactions/05.webp",
      "lec": "Drug interactions",
      "n": 5
     }
@@ -3468,7 +3468,7 @@ SINA.lectures["pharma-interactions"] = {
    "why": "The combined depression exceeds the sum.",
    "slides": [
     {
-     "src": "files/slides/pharma-interactions/05.jpg",
+     "src": "files/slides/pharma-interactions/05.webp",
      "lec": "Drug interactions",
      "n": 5
     }
@@ -3486,7 +3486,7 @@ SINA.lectures["pharma-interactions"] = {
    "why": "It blocks opioid receptors.",
    "slides": [
     {
-     "src": "files/slides/pharma-interactions/05.jpg",
+     "src": "files/slides/pharma-interactions/05.webp",
      "lec": "Drug interactions",
      "n": 5
     }
@@ -3504,7 +3504,7 @@ SINA.lectures["pharma-interactions"] = {
    "why": "Atazanavir needs an acid pH to dissolve.",
    "slides": [
     {
-     "src": "files/slides/pharma-interactions/07.jpg",
+     "src": "files/slides/pharma-interactions/07.webp",
      "lec": "Drug interactions",
      "n": 7
     }
@@ -3522,7 +3522,7 @@ SINA.lectures["pharma-interactions"] = {
    "why": "Separate the doses.",
    "slides": [
     {
-     "src": "files/slides/pharma-interactions/09.jpg",
+     "src": "files/slides/pharma-interactions/09.webp",
      "lec": "Drug interactions",
      "n": 9
     }
@@ -3540,7 +3540,7 @@ SINA.lectures["pharma-interactions"] = {
    "why": "By about 2.5-fold.",
    "slides": [
     {
-     "src": "files/slides/pharma-interactions/15.jpg",
+     "src": "files/slides/pharma-interactions/15.webp",
      "lec": "Drug interactions",
      "n": 15
     }
@@ -3558,7 +3558,7 @@ SINA.lectures["pharma-interactions"] = {
    "why": "New CYP protein must be made.",
    "slides": [
     {
-     "src": "files/slides/pharma-interactions/22.jpg",
+     "src": "files/slides/pharma-interactions/22.webp",
      "lec": "Drug interactions",
      "n": 22
     }
@@ -3576,7 +3576,7 @@ SINA.lectures["pharma-interactions"] = {
    "why": "They increase CYP gene transcription.",
    "slides": [
     {
-     "src": "files/slides/pharma-interactions/22.jpg",
+     "src": "files/slides/pharma-interactions/22.webp",
      "lec": "Drug interactions",
      "n": 22
     }
@@ -3594,7 +3594,7 @@ SINA.lectures["pharma-interactions"] = {
    "why": "The effect lasts until new enzyme is made.",
    "slides": [
     {
-     "src": "files/slides/pharma-interactions/20.jpg",
+     "src": "files/slides/pharma-interactions/20.webp",
      "lec": "Drug interactions",
      "n": 20
     }
@@ -3612,7 +3612,7 @@ SINA.lectures["pharma-interactions"] = {
    "why": "Induction increases contraceptive metabolism.",
    "slides": [
     {
-     "src": "files/slides/pharma-interactions/17.jpg",
+     "src": "files/slides/pharma-interactions/17.webp",
      "lec": "Drug interactions",
      "n": 17
     }
@@ -3630,12 +3630,12 @@ SINA.lectures["pharma-interactions"] = {
    "why": "More toxic metabolite is formed.",
    "slides": [
     {
-     "src": "files/slides/pharma-interactions/12.jpg",
+     "src": "files/slides/pharma-interactions/12.webp",
      "lec": "Drug interactions",
      "n": 12
     },
     {
-     "src": "files/slides/pharma-interactions/22.jpg",
+     "src": "files/slides/pharma-interactions/22.webp",
      "lec": "Drug interactions",
      "n": 22
     }
@@ -3653,7 +3653,7 @@ SINA.lectures["pharma-interactions"] = {
    "why": "Also with triptans and dextromethorphan.",
    "slides": [
     {
-     "src": "files/slides/pharma-interactions/17.jpg",
+     "src": "files/slides/pharma-interactions/17.webp",
      "lec": "Drug interactions",
      "n": 17
     }
@@ -3671,7 +3671,7 @@ SINA.lectures["pharma-interactions"] = {
    "why": "Drugs with several routes are less sensitive.",
    "slides": [
     {
-     "src": "files/slides/pharma-interactions/20.jpg",
+     "src": "files/slides/pharma-interactions/20.webp",
      "lec": "Drug interactions",
      "n": 20
     }
@@ -3689,12 +3689,12 @@ SINA.lectures["pharma-interactions"] = {
    "why": "Reducing tubular secretion.",
    "slides": [
     {
-     "src": "files/slides/pharma-interactions/06.jpg",
+     "src": "files/slides/pharma-interactions/06.webp",
      "lec": "Drug interactions",
      "n": 6
     },
     {
-     "src": "files/slides/pharma-interactions/15.jpg",
+     "src": "files/slides/pharma-interactions/15.webp",
      "lec": "Drug interactions",
      "n": 15
     }
@@ -3712,7 +3712,7 @@ SINA.lectures["pharma-interactions"] = {
    "why": "By 88% in the cited study.",
    "slides": [
     {
-     "src": "files/slides/pharma-interactions/15.jpg",
+     "src": "files/slides/pharma-interactions/15.webp",
      "lec": "Drug interactions",
      "n": 15
     }
@@ -3730,7 +3730,7 @@ SINA.lectures["pharma-interactions"] = {
    "why": "The same rise in a narrow-TI drug could be dangerous.",
    "slides": [
     {
-     "src": "files/slides/pharma-interactions/26.jpg",
+     "src": "files/slides/pharma-interactions/26.webp",
      "lec": "Drug interactions",
      "n": 26
     }
@@ -3748,7 +3748,7 @@ SINA.lectures["pharma-interactions"] = {
    "why": "Their effects add up.",
    "slides": [
     {
-     "src": "files/slides/pharma-interactions/28.jpg",
+     "src": "files/slides/pharma-interactions/28.webp",
      "lec": "Drug interactions",
      "n": 28
     }
@@ -3803,7 +3803,7 @@ SINA.lectures["pharma-interactions"] = {
    "why": "The arrow points to: Distribution interactions. Displacement from plasma proteins; transporters at the blood-brain and other barriers.",
    "slides": [
     {
-     "src": "files/slides/pharma-interactions/15.jpg",
+     "src": "files/slides/pharma-interactions/15.webp",
      "lec": "Drug interactions",
      "n": 15
     }
@@ -3834,7 +3834,7 @@ SINA.lectures["pharma-interactions"] = {
    "why": "The arrow points to: Elimination interactions. Probenecid blocks OAT (longer penicillin half-life); gemfibrozil blocks OATP (more rosuvastatin).",
    "slides": [
     {
-     "src": "files/slides/pharma-interactions/15.jpg",
+     "src": "files/slides/pharma-interactions/15.webp",
      "lec": "Drug interactions",
      "n": 15
     }
@@ -4230,7 +4230,7 @@ SINA.lectures["pharma-asthma"] = {
    "why": "It is the commonest chronic disease.",
    "slides": [
     {
-     "src": "files/slides/pharma-asthma/03.jpg",
+     "src": "files/slides/pharma-asthma/03.webp",
      "lec": "Drugs for asthma and COPD",
      "n": 3
     }
@@ -4248,7 +4248,7 @@ SINA.lectures["pharma-asthma"] = {
    "why": "It responds well to corticosteroids.",
    "slides": [
     {
-     "src": "files/slides/pharma-asthma/18.jpg",
+     "src": "files/slides/pharma-asthma/18.webp",
      "lec": "Drugs for asthma and COPD",
      "n": 18
     }
@@ -4266,12 +4266,12 @@ SINA.lectures["pharma-asthma"] = {
    "why": "A short-acting β₂ agonist.",
    "slides": [
     {
-     "src": "files/slides/pharma-asthma/31.jpg",
+     "src": "files/slides/pharma-asthma/31.webp",
      "lec": "Drugs for asthma and COPD",
      "n": 31
     },
     {
-     "src": "files/slides/pharma-asthma/32.jpg",
+     "src": "files/slides/pharma-asthma/32.webp",
      "lec": "Drugs for asthma and COPD",
      "n": 32
     }
@@ -4289,7 +4289,7 @@ SINA.lectures["pharma-asthma"] = {
    "why": "Leading to bronchodilation.",
    "slides": [
     {
-     "src": "files/slides/pharma-asthma/28.jpg",
+     "src": "files/slides/pharma-asthma/28.webp",
      "lec": "Drugs for asthma and COPD",
      "n": 28
     }
@@ -4307,7 +4307,7 @@ SINA.lectures["pharma-asthma"] = {
    "why": "Also salmeterol.",
    "slides": [
     {
-     "src": "files/slides/pharma-asthma/60.jpg",
+     "src": "files/slides/pharma-asthma/60.webp",
      "lec": "Drugs for asthma and COPD",
      "n": 60
     }
@@ -4325,7 +4325,7 @@ SINA.lectures["pharma-asthma"] = {
    "why": "Brand Spiriva.",
    "slides": [
     {
-     "src": "files/slides/pharma-asthma/37.jpg",
+     "src": "files/slides/pharma-asthma/37.webp",
      "lec": "Drugs for asthma and COPD",
      "n": 37
     }
@@ -4343,7 +4343,7 @@ SINA.lectures["pharma-asthma"] = {
    "why": "Also bladder outflow obstruction and glaucoma.",
    "slides": [
     {
-     "src": "files/slides/pharma-asthma/39.jpg",
+     "src": "files/slides/pharma-asthma/39.webp",
      "lec": "Drugs for asthma and COPD",
      "n": 39
     }
@@ -4361,12 +4361,12 @@ SINA.lectures["pharma-asthma"] = {
    "why": "ICS reduce airway inflammation.",
    "slides": [
     {
-     "src": "files/slides/pharma-asthma/42.jpg",
+     "src": "files/slides/pharma-asthma/42.webp",
      "lec": "Drugs for asthma and COPD",
      "n": 42
     },
     {
-     "src": "files/slides/pharma-asthma/44.jpg",
+     "src": "files/slides/pharma-asthma/44.webp",
      "lec": "Drugs for asthma and COPD",
      "n": 44
     }
@@ -4384,7 +4384,7 @@ SINA.lectures["pharma-asthma"] = {
    "why": "Prevented by rinsing the mouth.",
    "slides": [
     {
-     "src": "files/slides/pharma-asthma/44.jpg",
+     "src": "files/slides/pharma-asthma/44.webp",
      "lec": "Drugs for asthma and COPD",
      "n": 44
     }
@@ -4402,7 +4402,7 @@ SINA.lectures["pharma-asthma"] = {
    "why": "Used for prophylaxis and exercise-induced bronchospasm.",
    "slides": [
     {
-     "src": "files/slides/pharma-asthma/48.jpg",
+     "src": "files/slides/pharma-asthma/48.webp",
      "lec": "Drugs for asthma and COPD",
      "n": 48
     }
@@ -4420,7 +4420,7 @@ SINA.lectures["pharma-asthma"] = {
    "why": "With many interactions and variable clearance.",
    "slides": [
     {
-     "src": "files/slides/pharma-asthma/54.jpg",
+     "src": "files/slides/pharma-asthma/54.webp",
      "lec": "Drugs for asthma and COPD",
      "n": 54
     }
@@ -4438,7 +4438,7 @@ SINA.lectures["pharma-asthma"] = {
    "why": "Smoking induces its metabolism.",
    "slides": [
     {
-     "src": "files/slides/pharma-asthma/54.jpg",
+     "src": "files/slides/pharma-asthma/54.webp",
      "lec": "Drugs for asthma and COPD",
      "n": 54
     }
@@ -4456,7 +4456,7 @@ SINA.lectures["pharma-asthma"] = {
    "why": "Approved in COPD.",
    "slides": [
     {
-     "src": "files/slides/pharma-asthma/50.jpg",
+     "src": "files/slides/pharma-asthma/50.webp",
      "lec": "Drugs for asthma and COPD",
      "n": 50
     }
@@ -4474,7 +4474,7 @@ SINA.lectures["pharma-asthma"] = {
    "why": "E.g. budesonide/formoterol.",
    "slides": [
     {
-     "src": "files/slides/pharma-asthma/60.jpg",
+     "src": "files/slides/pharma-asthma/60.webp",
      "lec": "Drugs for asthma and COPD",
      "n": 60
     }
@@ -4492,7 +4492,7 @@ SINA.lectures["pharma-asthma"] = {
    "why": "So it can serve as a reliever.",
    "slides": [
     {
-     "src": "files/slides/pharma-asthma/59.jpg",
+     "src": "files/slides/pharma-asthma/59.webp",
      "lec": "Drugs for asthma and COPD",
      "n": 59
     }
@@ -4510,7 +4510,7 @@ SINA.lectures["pharma-asthma"] = {
    "why": "It stops IgE binding to mast cells and basophils.",
    "slides": [
     {
-     "src": "files/slides/pharma-asthma/65.jpg",
+     "src": "files/slides/pharma-asthma/65.webp",
      "lec": "Drugs for asthma and COPD",
      "n": 65
     }
@@ -4528,7 +4528,7 @@ SINA.lectures["pharma-asthma"] = {
    "why": "Mepolizumab and benralizumab act on the IL-5 pathway.",
    "slides": [
     {
-     "src": "files/slides/pharma-asthma/64.jpg",
+     "src": "files/slides/pharma-asthma/64.webp",
      "lec": "Drugs for asthma and COPD",
      "n": 64
     }
@@ -4546,7 +4546,7 @@ SINA.lectures["pharma-asthma"] = {
    "why": "Valved holding chambers reduce coordination problems.",
    "slides": [
     {
-     "src": "files/slides/pharma-asthma/72.jpg",
+     "src": "files/slides/pharma-asthma/72.webp",
      "lec": "Drugs for asthma and COPD",
      "n": 72
     }
@@ -4613,7 +4613,7 @@ SINA.lectures["pharma-asthma"] = {
    "why": "The arrow points to: Leukotriene modifiers. Montelukast blocks cysteinyl leukotriene receptors: prophylaxis, exercise-induced bronchospasm.",
    "slides": [
     {
-     "src": "files/slides/pharma-asthma/48.jpg",
+     "src": "files/slides/pharma-asthma/48.webp",
      "lec": "Drugs for asthma and COPD",
      "n": 48
     }
@@ -4632,7 +4632,7 @@ SINA.lectures["pharma-asthma"] = {
    "why": "The arrow points to: PDE inhibitors. Theophylline (narrow window, TDM) and roflumilast (PDE4, COPD).",
    "slides": [
     {
-     "src": "files/slides/pharma-asthma/50.jpg",
+     "src": "files/slides/pharma-asthma/50.webp",
      "lec": "Drugs for asthma and COPD",
      "n": 50
     }

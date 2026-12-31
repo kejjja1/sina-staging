@@ -27,22 +27,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-onsite/21.jpg",
+      "src": "files/slides/semio-cv-onsite/21.webp",
       "lec": "Cardiovascular on site revision",
       "n": 21
      },
      {
-      "src": "files/slides/semio-cv-onsite/22.jpg",
+      "src": "files/slides/semio-cv-onsite/22.webp",
       "lec": "Cardiovascular on site revision",
       "n": 22
      },
      {
-      "src": "files/slides/anat3-thyroid/32.jpg",
+      "src": "files/slides/anat3-thyroid/32.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 32
      },
      {
-      "src": "files/slides/anat3-thyroid/31.jpg",
+      "src": "files/slides/anat3-thyroid/31.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 31
      }
@@ -85,17 +85,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-thyroid/57.jpg",
+      "src": "files/slides/semio-endo-thyroid/57.webp",
       "lec": "Thyroid semiology",
       "n": 57
      },
      {
-      "src": "files/slides/anat3-thyroid/45.jpg",
+      "src": "files/slides/anat3-thyroid/45.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 45
      },
      {
-      "src": "files/slides/anat3-thyroid/44.jpg",
+      "src": "files/slides/anat3-thyroid/44.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 44
      }
@@ -138,17 +138,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-symptoms/75.jpg",
+      "src": "files/slides/semio-resp-symptoms/75.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 75
      },
      {
-      "src": "files/slides/anat3-larynx/25.jpg",
+      "src": "files/slides/anat3-larynx/25.webp",
       "lec": "Anatomy of the larynx",
       "n": 25
      },
      {
-      "src": "files/slides/anat3-larynx/26.jpg",
+      "src": "files/slides/anat3-larynx/26.webp",
       "lec": "Anatomy of the larynx",
       "n": 26
      }
@@ -191,17 +191,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-gerd/10.jpg",
+      "src": "files/slides/semio-gi-gerd/10.webp",
       "lec": "Gastro-oesophageal reflux disease",
       "n": 10
      },
      {
-      "src": "files/slides/semio-gi-gerd/12.jpg",
+      "src": "files/slides/semio-gi-gerd/12.webp",
       "lec": "Gastro-oesophageal reflux disease",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-larynx/22.jpg",
+      "src": "files/slides/anat3-larynx/22.webp",
       "lec": "Anatomy of the larynx",
       "n": 22
      }
@@ -244,17 +244,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-pituitary/04.jpg",
+      "src": "files/slides/semio-endo-pituitary/04.webp",
       "lec": "Pituitary semiology",
       "n": 4
      },
      {
-      "src": "files/slides/semio-endo-pituitary/24.jpg",
+      "src": "files/slides/semio-endo-pituitary/24.webp",
       "lec": "Pituitary semiology",
       "n": 24
      },
      {
-      "src": "files/slides/anat3-eye-innervation/33.jpg",
+      "src": "files/slides/anat3-eye-innervation/33.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 33
      }
@@ -297,27 +297,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-thyroid/32.jpg",
+      "src": "files/slides/semio-endo-thyroid/32.webp",
       "lec": "Thyroid semiology",
       "n": 32
      },
      {
-      "src": "files/slides/semio-endo-thyroid/29.jpg",
+      "src": "files/slides/semio-endo-thyroid/29.webp",
       "lec": "Thyroid semiology",
       "n": 29
      },
      {
-      "src": "files/slides/semio-endo-thyroid/45.jpg",
+      "src": "files/slides/semio-endo-thyroid/45.webp",
       "lec": "Thyroid semiology",
       "n": 45
      },
      {
-      "src": "files/slides/anat3-orbit/07.jpg",
+      "src": "files/slides/anat3-orbit/07.webp",
       "lec": "The orbit: osteology and myology",
       "n": 7
      },
      {
-      "src": "files/slides/anat3-orbit/05.jpg",
+      "src": "files/slides/anat3-orbit/05.webp",
       "lec": "The orbit: osteology and myology",
       "n": 5
      }
@@ -360,27 +360,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-syndromes/71.jpg",
+      "src": "files/slides/semio-resp-syndromes/71.webp",
       "lec": "Thoracic syndromes",
       "n": 71
      },
      {
-      "src": "files/slides/semio-resp-syndromes/72.jpg",
+      "src": "files/slides/semio-resp-syndromes/72.webp",
       "lec": "Thoracic syndromes",
       "n": 72
      },
      {
-      "src": "files/slides/anat3-pns/42.jpg",
+      "src": "files/slides/anat3-pns/42.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 42
      },
      {
-      "src": "files/slides/anat3-pns/44.jpg",
+      "src": "files/slides/anat3-pns/44.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 44
      },
      {
-      "src": "files/slides/anat3-pns/48.jpg",
+      "src": "files/slides/anat3-pns/48.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 48
      }
@@ -423,22 +423,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-intro/10.jpg",
+      "src": "files/slides/semio-cv-intro/10.webp",
       "lec": "Cardiovascular semiology: introduction",
       "n": 10
      },
      {
-      "src": "files/slides/semio-cv-intro/15.jpg",
+      "src": "files/slides/semio-cv-intro/15.webp",
       "lec": "Cardiovascular semiology: introduction",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-cerebrum/54.jpg",
+      "src": "files/slides/anat3-cerebrum/54.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 54
      },
      {
-      "src": "files/slides/anat3-cerebrum/52.jpg",
+      "src": "files/slides/anat3-cerebrum/52.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 52
      }
@@ -481,17 +481,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-arrhythmia/20.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/20.webp",
       "lec": "Arrhythmias",
       "n": 20
      },
      {
-      "src": "files/slides/semio-cv-arrhythmia/23.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/23.webp",
       "lec": "Arrhythmias",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/40.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/40.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 40
      }
@@ -534,22 +534,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-pituitary/35.jpg",
+      "src": "files/slides/semio-endo-pituitary/35.webp",
       "lec": "Pituitary semiology",
       "n": 35
      },
      {
-      "src": "files/slides/semio-endo-pituitary/34.jpg",
+      "src": "files/slides/semio-endo-pituitary/34.webp",
       "lec": "Pituitary semiology",
       "n": 34
      },
      {
-      "src": "files/slides/anat3-diencephalon/16.jpg",
+      "src": "files/slides/anat3-diencephalon/16.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 16
      },
      {
-      "src": "files/slides/anat3-diencephalon/18.jpg",
+      "src": "files/slides/anat3-diencephalon/18.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 18
      }
@@ -592,27 +592,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/25.jpg",
+      "src": "files/slides/anat3-oral-cavity/25.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 25
      },
      {
-      "src": "files/slides/anat3-oral-cavity/26.jpg",
+      "src": "files/slides/anat3-oral-cavity/26.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 26
      },
      {
-      "src": "files/slides/anat3-oral-cavity/31.jpg",
+      "src": "files/slides/anat3-oral-cavity/31.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 31
      },
      {
-      "src": "files/slides/semio-gi-vomiting/29.jpg",
+      "src": "files/slides/semio-gi-vomiting/29.webp",
       "lec": "Nausea and vomiting",
       "n": 29
      },
      {
-      "src": "files/slides/semio-gi-vomiting/26.jpg",
+      "src": "files/slides/semio-gi-vomiting/26.webp",
       "lec": "Nausea and vomiting",
       "n": 26
      }
@@ -655,12 +655,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-dysphagia/20.jpg",
+      "src": "files/slides/semio-gi-dysphagia/20.webp",
       "lec": "Dysphagia",
       "n": 20
      },
      {
-      "src": "files/slides/anat3-pharynx/10.jpg",
+      "src": "files/slides/anat3-pharynx/10.webp",
       "lec": "Anatomy of the pharynx",
       "n": 10
      }

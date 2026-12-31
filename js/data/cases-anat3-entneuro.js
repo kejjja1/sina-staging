@@ -35,22 +35,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-nasal-cavity/36.jpg",
+      "src": "files/slides/anat3-nasal-cavity/36.webp",
       "lec": "Anatomy of the nasal cavity",
       "n": 36
      },
      {
-      "src": "files/slides/anat3-nasal-cavity/37.jpg",
+      "src": "files/slides/anat3-nasal-cavity/37.webp",
       "lec": "Anatomy of the nasal cavity",
       "n": 37
      },
      {
-      "src": "files/slides/anat3-ocular-clinical/03.jpg",
+      "src": "files/slides/anat3-ocular-clinical/03.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 3
      },
      {
-      "src": "files/slides/anat3-blood-supply/16.jpg",
+      "src": "files/slides/anat3-blood-supply/16.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 16
      }
@@ -74,12 +74,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-nasal-cavity/36.jpg",
+      "src": "files/slides/anat3-nasal-cavity/36.webp",
       "lec": "Anatomy of the nasal cavity",
       "n": 36
      },
      {
-      "src": "files/slides/anat3-nasal-cavity/37.jpg",
+      "src": "files/slides/anat3-nasal-cavity/37.webp",
       "lec": "Anatomy of the nasal cavity",
       "n": 37
      }
@@ -108,17 +108,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply/10.jpg",
+      "src": "files/slides/anat3-blood-supply/10.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-blood-supply/16.jpg",
+      "src": "files/slides/anat3-blood-supply/16.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 16
      },
      {
-      "src": "files/slides/anat3-nasal-cavity/36.jpg",
+      "src": "files/slides/anat3-nasal-cavity/36.webp",
       "lec": "Anatomy of the nasal cavity",
       "n": 36
      }
@@ -147,12 +147,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-nasal-cavity/56.jpg",
+      "src": "files/slides/anat3-nasal-cavity/56.webp",
       "lec": "Anatomy of the nasal cavity",
       "n": 56
      },
      {
-      "src": "files/slides/anat3-nasal-cavity/36.jpg",
+      "src": "files/slides/anat3-nasal-cavity/36.webp",
       "lec": "Anatomy of the nasal cavity",
       "n": 36
      }
@@ -194,22 +194,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/41.jpg",
+      "src": "files/slides/anat3-ear-1/41.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 41
      },
      {
-      "src": "files/slides/anat3-ear-1/39.jpg",
+      "src": "files/slides/anat3-ear-1/39.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 39
      },
      {
-      "src": "files/slides/anat3-ear-1/42.jpg",
+      "src": "files/slides/anat3-ear-1/42.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 42
      },
      {
-      "src": "files/slides/anat3-ear-1/40.jpg",
+      "src": "files/slides/anat3-ear-1/40.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 40
      }
@@ -233,7 +233,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/54.jpg",
+      "src": "files/slides/anat3-ear-1/54.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 54
      }
@@ -262,12 +262,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/36.jpg",
+      "src": "files/slides/anat3-ear-1/36.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 36
      },
      {
-      "src": "files/slides/anat3-ear-1/38.jpg",
+      "src": "files/slides/anat3-ear-1/38.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 38
      }
@@ -296,22 +296,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/43.jpg",
+      "src": "files/slides/anat3-ear-1/43.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 43
      },
      {
-      "src": "files/slides/anat3-ear-1/52.jpg",
+      "src": "files/slides/anat3-ear-1/52.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 52
      },
      {
-      "src": "files/slides/anat3-ear-1/42.jpg",
+      "src": "files/slides/anat3-ear-1/42.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 42
      },
      {
-      "src": "files/slides/anat3-ear-1/40.jpg",
+      "src": "files/slides/anat3-ear-1/40.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 40
      }
@@ -353,7 +353,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-2/35.jpg",
+      "src": "files/slides/anat3-ear-2/35.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 35
      }
@@ -377,12 +377,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-2/33.jpg",
+      "src": "files/slides/anat3-ear-2/33.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 33
      },
      {
-      "src": "files/slides/anat3-ear-2/22.jpg",
+      "src": "files/slides/anat3-ear-2/22.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 22
      }
@@ -406,7 +406,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-2/34.jpg",
+      "src": "files/slides/anat3-ear-2/34.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 34
      }
@@ -430,17 +430,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-2/09.jpg",
+      "src": "files/slides/anat3-ear-2/09.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 9
      },
      {
-      "src": "files/slides/anat3-ear-2/11.jpg",
+      "src": "files/slides/anat3-ear-2/11.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-ear-1/40.jpg",
+      "src": "files/slides/anat3-ear-1/40.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 40
      }
@@ -488,17 +488,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/32.jpg",
+      "src": "files/slides/anat3-thyroid/32.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 32
      },
      {
-      "src": "files/slides/anat3-thyroid/31.jpg",
+      "src": "files/slides/anat3-thyroid/31.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 31
      },
      {
-      "src": "files/slides/anat3-larynx/55.jpg",
+      "src": "files/slides/anat3-larynx/55.webp",
       "lec": "Anatomy of the larynx",
       "n": 55
      }
@@ -522,7 +522,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/37.jpg",
+      "src": "files/slides/anat3-larynx/37.webp",
       "lec": "Anatomy of the larynx",
       "n": 37
      }
@@ -546,12 +546,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/55.jpg",
+      "src": "files/slides/anat3-larynx/55.webp",
       "lec": "Anatomy of the larynx",
       "n": 55
      },
      {
-      "src": "files/slides/anat3-larynx/37.jpg",
+      "src": "files/slides/anat3-larynx/37.webp",
       "lec": "Anatomy of the larynx",
       "n": 37
      }
@@ -580,17 +580,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/25.jpg",
+      "src": "files/slides/anat3-larynx/25.webp",
       "lec": "Anatomy of the larynx",
       "n": 25
      },
      {
-      "src": "files/slides/anat3-larynx/26.jpg",
+      "src": "files/slides/anat3-larynx/26.webp",
       "lec": "Anatomy of the larynx",
       "n": 26
      },
      {
-      "src": "files/slides/anat3-larynx/22.jpg",
+      "src": "files/slides/anat3-larynx/22.webp",
       "lec": "Anatomy of the larynx",
       "n": 22
      }
@@ -633,12 +633,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pharynx/10.jpg",
+      "src": "files/slides/anat3-pharynx/10.webp",
       "lec": "Anatomy of the pharynx",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-pharynx/12.jpg",
+      "src": "files/slides/anat3-pharynx/12.webp",
       "lec": "Anatomy of the pharynx",
       "n": 12
      }
@@ -662,17 +662,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pharynx/20.jpg",
+      "src": "files/slides/anat3-pharynx/20.webp",
       "lec": "Anatomy of the pharynx",
       "n": 20
      },
      {
-      "src": "files/slides/anat3-pharynx/21.jpg",
+      "src": "files/slides/anat3-pharynx/21.webp",
       "lec": "Anatomy of the pharynx",
       "n": 21
      },
      {
-      "src": "files/slides/anat3-pharynx/33.jpg",
+      "src": "files/slides/anat3-pharynx/33.webp",
       "lec": "Anatomy of the pharynx",
       "n": 34
      }
@@ -701,7 +701,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pharynx/38.jpg",
+      "src": "files/slides/anat3-pharynx/38.webp",
       "lec": "Anatomy of the pharynx",
       "n": 40
      }
@@ -725,12 +725,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neck-triangles/01.jpg",
+      "src": "files/slides/anat3-neck-triangles/01.webp",
       "lec": "The forgotten triangles of the neck",
       "n": 1
      },
      {
-      "src": "files/slides/anat3-neck-triangles/02.jpg",
+      "src": "files/slides/anat3-neck-triangles/02.webp",
       "lec": "The forgotten triangles of the neck",
       "n": 2
      }
@@ -754,7 +754,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pharynx/10.jpg",
+      "src": "files/slides/anat3-pharynx/10.webp",
       "lec": "Anatomy of the pharynx",
       "n": 10
      }
@@ -796,17 +796,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/31.jpg",
+      "src": "files/slides/anat3-thyroid/31.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 31
      },
      {
-      "src": "files/slides/anat3-larynx/55.jpg",
+      "src": "files/slides/anat3-larynx/55.webp",
       "lec": "Anatomy of the larynx",
       "n": 55
      },
      {
-      "src": "files/slides/anat3-thyroid/38.jpg",
+      "src": "files/slides/anat3-thyroid/38.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 38
      }
@@ -830,12 +830,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/32.jpg",
+      "src": "files/slides/anat3-thyroid/32.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 32
      },
      {
-      "src": "files/slides/anat3-thyroid/31.jpg",
+      "src": "files/slides/anat3-thyroid/31.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 31
      }
@@ -864,17 +864,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/34.jpg",
+      "src": "files/slides/anat3-thyroid/34.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 34
      },
      {
-      "src": "files/slides/anat3-thyroid/36.jpg",
+      "src": "files/slides/anat3-thyroid/36.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 36
      },
      {
-      "src": "files/slides/anat3-thyroid/46.jpg",
+      "src": "files/slides/anat3-thyroid/46.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 46
      }
@@ -898,17 +898,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/36.jpg",
+      "src": "files/slides/anat3-thyroid/36.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 36
      },
      {
-      "src": "files/slides/anat3-thyroid/37.jpg",
+      "src": "files/slides/anat3-thyroid/37.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 37
      },
      {
-      "src": "files/slides/anat3-thyroid/38.jpg",
+      "src": "files/slides/anat3-thyroid/38.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 38
      }
@@ -950,12 +950,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neck-triangles/01.jpg",
+      "src": "files/slides/anat3-neck-triangles/01.webp",
       "lec": "The forgotten triangles of the neck",
       "n": 1
      },
      {
-      "src": "files/slides/anat3-neck-triangles/02.jpg",
+      "src": "files/slides/anat3-neck-triangles/02.webp",
       "lec": "The forgotten triangles of the neck",
       "n": 2
      }
@@ -979,12 +979,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neck-triangles/02.jpg",
+      "src": "files/slides/anat3-neck-triangles/02.webp",
       "lec": "The forgotten triangles of the neck",
       "n": 2
      },
      {
-      "src": "files/slides/anat3-neck-triangles/01.jpg",
+      "src": "files/slides/anat3-neck-triangles/01.webp",
       "lec": "The forgotten triangles of the neck",
       "n": 1
      }
@@ -1008,7 +1008,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neck-triangles/02.jpg",
+      "src": "files/slides/anat3-neck-triangles/02.webp",
       "lec": "The forgotten triangles of the neck",
       "n": 2
      }
@@ -1032,17 +1032,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply/10.jpg",
+      "src": "files/slides/anat3-blood-supply/10.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-blood-supply/13.jpg",
+      "src": "files/slides/anat3-blood-supply/13.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 13
      },
      {
-      "src": "files/slides/anat3-blood-supply/15.jpg",
+      "src": "files/slides/anat3-blood-supply/15.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 15
      }
@@ -1084,12 +1084,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neuro-intro/24.jpg",
+      "src": "files/slides/anat3-neuro-intro/24.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 24
      },
      {
-      "src": "files/slides/anat3-neuro-intro/23.jpg",
+      "src": "files/slides/anat3-neuro-intro/23.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 23
      }
@@ -1113,12 +1113,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neuro-intro/23.jpg",
+      "src": "files/slides/anat3-neuro-intro/23.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-neuro-intro/29.jpg",
+      "src": "files/slides/anat3-neuro-intro/29.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 29
      }
@@ -1142,22 +1142,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neuro-intro/14.jpg",
+      "src": "files/slides/anat3-neuro-intro/14.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-neuro-intro/15.jpg",
+      "src": "files/slides/anat3-neuro-intro/15.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-neuro-intro/19.jpg",
+      "src": "files/slides/anat3-neuro-intro/19.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 19
      },
      {
-      "src": "files/slides/anat3-ear-2/04.jpg",
+      "src": "files/slides/anat3-ear-2/04.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 4
      }
@@ -1181,12 +1181,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neuro-intro/26.jpg",
+      "src": "files/slides/anat3-neuro-intro/26.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 26
      },
      {
-      "src": "files/slides/anat3-neuro-intro/23.jpg",
+      "src": "files/slides/anat3-neuro-intro/23.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 23
      }
@@ -1228,12 +1228,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/54.jpg",
+      "src": "files/slides/anat3-cerebrum/54.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 54
      },
      {
-      "src": "files/slides/anat3-cerebrum/58.jpg",
+      "src": "files/slides/anat3-cerebrum/58.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 58
      }
@@ -1257,7 +1257,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/52.jpg",
+      "src": "files/slides/anat3-cerebrum/52.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 52
      }
@@ -1281,7 +1281,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/54.jpg",
+      "src": "files/slides/anat3-cerebrum/54.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 54
      }
@@ -1305,37 +1305,37 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/55.jpg",
+      "src": "files/slides/anat3-cerebrum/55.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 55
      },
      {
-      "src": "files/slides/anat3-descending-tracts/25.jpg",
+      "src": "files/slides/anat3-descending-tracts/25.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 27
      },
      {
-      "src": "files/slides/anat3-cerebrum/23.jpg",
+      "src": "files/slides/anat3-cerebrum/23.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-cerebrum/18.jpg",
+      "src": "files/slides/anat3-cerebrum/18.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 18
      },
      {
-      "src": "files/slides/anat3-cerebrum/54.jpg",
+      "src": "files/slides/anat3-cerebrum/54.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 54
      },
      {
-      "src": "files/slides/anat3-cerebrum/51.jpg",
+      "src": "files/slides/anat3-cerebrum/51.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 51
      },
      {
-      "src": "files/slides/anat3-cerebrum/49.jpg",
+      "src": "files/slides/anat3-cerebrum/49.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 49
      }
@@ -1378,27 +1378,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/26.jpg",
+      "src": "files/slides/anat3-diencephalon/26.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 26
      },
      {
-      "src": "files/slides/anat3-diencephalon/27.jpg",
+      "src": "files/slides/anat3-diencephalon/27.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 27
      },
      {
-      "src": "files/slides/anat3-diencephalon/11.jpg",
+      "src": "files/slides/anat3-diencephalon/11.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-diencephalon/21.jpg",
+      "src": "files/slides/anat3-diencephalon/21.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 21
      },
      {
-      "src": "files/slides/anat3-cerebrum/46.jpg",
+      "src": "files/slides/anat3-cerebrum/46.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 46
      }
@@ -1422,12 +1422,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/28.jpg",
+      "src": "files/slides/anat3-diencephalon/28.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 28
      },
      {
-      "src": "files/slides/anat3-diencephalon/27.jpg",
+      "src": "files/slides/anat3-diencephalon/27.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 27
      }
@@ -1451,17 +1451,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/49.jpg",
+      "src": "files/slides/anat3-cerebrum/49.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 49
      },
      {
-      "src": "files/slides/anat3-cerebrum/51.jpg",
+      "src": "files/slides/anat3-cerebrum/51.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 51
      },
      {
-      "src": "files/slides/anat3-cerebrum/55.jpg",
+      "src": "files/slides/anat3-cerebrum/55.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 55
      }
@@ -1485,22 +1485,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/28.jpg",
+      "src": "files/slides/anat3-diencephalon/28.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 28
      },
      {
-      "src": "files/slides/anat3-diencephalon/04.jpg",
+      "src": "files/slides/anat3-diencephalon/04.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 4
      },
      {
-      "src": "files/slides/anat3-cerebrum/41.jpg",
+      "src": "files/slides/anat3-cerebrum/41.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 41
      },
      {
-      "src": "files/slides/anat3-cerebrum/46.jpg",
+      "src": "files/slides/anat3-cerebrum/46.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 46
      }
@@ -1549,22 +1549,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/12.jpg",
+      "src": "files/slides/anat3-brainstem/12.webp",
       "lec": "Anatomy of the brainstem",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-brainstem/21.jpg",
+      "src": "files/slides/anat3-brainstem/21.webp",
       "lec": "Anatomy of the brainstem",
       "n": 21
      },
      {
-      "src": "files/slides/anat3-eye-innervation/16.jpg",
+      "src": "files/slides/anat3-eye-innervation/16.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 16
      },
      {
-      "src": "files/slides/anat3-pns/18.jpg",
+      "src": "files/slides/anat3-pns/18.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 18
      }
@@ -1588,17 +1588,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/16.jpg",
+      "src": "files/slides/anat3-brainstem/16.webp",
       "lec": "Anatomy of the brainstem",
       "n": 16
      },
      {
-      "src": "files/slides/anat3-cerebrum/55.jpg",
+      "src": "files/slides/anat3-cerebrum/55.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 55
      },
      {
-      "src": "files/slides/anat3-pns/18.jpg",
+      "src": "files/slides/anat3-pns/18.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 18
      }
@@ -1622,12 +1622,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/36.jpg",
+      "src": "files/slides/anat3-brainstem/36.webp",
       "lec": "Anatomy of the brainstem",
       "n": 36
      },
      {
-      "src": "files/slides/anat3-brainstem/21.jpg",
+      "src": "files/slides/anat3-brainstem/21.webp",
       "lec": "Anatomy of the brainstem",
       "n": 21
      }
@@ -1651,7 +1651,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/34.jpg",
+      "src": "files/slides/anat3-brainstem/34.webp",
       "lec": "Anatomy of the brainstem",
       "n": 34
      }

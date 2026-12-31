@@ -57,12 +57,12 @@ SINA.lectures["learn1-neuroscience"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/learn1-neuroscience/07.jpg",
+     "src": "files/slides/learn1-neuroscience/07.webp",
      "lec": "Learning methodologies",
      "n": 7
     },
     {
-     "src": "files/slides/learn1-neuroscience/27.jpg",
+     "src": "files/slides/learn1-neuroscience/27.webp",
      "lec": "Learning methodologies",
      "n": 27
     }
@@ -92,17 +92,17 @@ SINA.lectures["learn1-neuroscience"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/learn1-neuroscience/04.jpg",
+     "src": "files/slides/learn1-neuroscience/04.webp",
      "lec": "Learning methodologies",
      "n": 4
     },
     {
-     "src": "files/slides/learn1-neuroscience/05.jpg",
+     "src": "files/slides/learn1-neuroscience/05.webp",
      "lec": "Learning methodologies",
      "n": 5
     },
     {
-     "src": "files/slides/learn1-neuroscience/27.jpg",
+     "src": "files/slides/learn1-neuroscience/27.webp",
      "lec": "Learning methodologies",
      "n": 27
     }
@@ -132,7 +132,7 @@ SINA.lectures["learn1-neuroscience"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/learn1-neuroscience/07.jpg",
+     "src": "files/slides/learn1-neuroscience/07.webp",
      "lec": "Learning methodologies",
      "n": 7
     }
@@ -162,12 +162,12 @@ SINA.lectures["learn1-neuroscience"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/learn1-neuroscience/05.jpg",
+     "src": "files/slides/learn1-neuroscience/05.webp",
      "lec": "Learning methodologies",
      "n": 5
     },
     {
-     "src": "files/slides/learn1-neuroscience/06.jpg",
+     "src": "files/slides/learn1-neuroscience/06.webp",
      "lec": "Learning methodologies",
      "n": 6
     }
@@ -197,12 +197,12 @@ SINA.lectures["learn1-neuroscience"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/learn1-neuroscience/09.jpg",
+     "src": "files/slides/learn1-neuroscience/09.webp",
      "lec": "Learning methodologies",
      "n": 9
     },
     {
-     "src": "files/slides/learn1-neuroscience/27.jpg",
+     "src": "files/slides/learn1-neuroscience/27.webp",
      "lec": "Learning methodologies",
      "n": 27
     }
@@ -232,12 +232,12 @@ SINA.lectures["learn1-neuroscience"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/learn1-neuroscience/09.jpg",
+     "src": "files/slides/learn1-neuroscience/09.webp",
      "lec": "Learning methodologies",
      "n": 9
     },
     {
-     "src": "files/slides/learn1-neuroscience/27.jpg",
+     "src": "files/slides/learn1-neuroscience/27.webp",
      "lec": "Learning methodologies",
      "n": 27
     }
@@ -267,17 +267,17 @@ SINA.lectures["learn1-neuroscience"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/learn1-neuroscience/10.jpg",
+     "src": "files/slides/learn1-neuroscience/10.webp",
      "lec": "Learning methodologies",
      "n": 10
     },
     {
-     "src": "files/slides/learn1-neuroscience/13.jpg",
+     "src": "files/slides/learn1-neuroscience/13.webp",
      "lec": "Learning methodologies",
      "n": 13
     },
     {
-     "src": "files/slides/learn1-neuroscience/28.jpg",
+     "src": "files/slides/learn1-neuroscience/28.webp",
      "lec": "Learning methodologies",
      "n": 28
     }
@@ -307,7 +307,7 @@ SINA.lectures["learn1-neuroscience"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/learn1-neuroscience/10.jpg",
+     "src": "files/slides/learn1-neuroscience/10.webp",
      "lec": "Learning methodologies",
      "n": 10
     }
@@ -337,7 +337,7 @@ SINA.lectures["learn1-neuroscience"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/learn1-neuroscience/11.jpg",
+     "src": "files/slides/learn1-neuroscience/11.webp",
      "lec": "Learning methodologies",
      "n": 11
     }
@@ -367,12 +367,12 @@ SINA.lectures["learn1-neuroscience"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/learn1-neuroscience/12.jpg",
+     "src": "files/slides/learn1-neuroscience/12.webp",
      "lec": "Learning methodologies",
      "n": 12
     },
     {
-     "src": "files/slides/learn1-neuroscience/13.jpg",
+     "src": "files/slides/learn1-neuroscience/13.webp",
      "lec": "Learning methodologies",
      "n": 13
     }
@@ -402,17 +402,17 @@ SINA.lectures["learn1-neuroscience"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/learn1-neuroscience/14.jpg",
+     "src": "files/slides/learn1-neuroscience/14.webp",
      "lec": "Learning methodologies",
      "n": 14
     },
     {
-     "src": "files/slides/learn1-neuroscience/15.jpg",
+     "src": "files/slides/learn1-neuroscience/15.webp",
      "lec": "Learning methodologies",
      "n": 15
     },
     {
-     "src": "files/slides/learn1-neuroscience/28.jpg",
+     "src": "files/slides/learn1-neuroscience/28.webp",
      "lec": "Learning methodologies",
      "n": 28
     }
@@ -442,17 +442,17 @@ SINA.lectures["learn1-neuroscience"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/learn1-neuroscience/17.jpg",
+     "src": "files/slides/learn1-neuroscience/17.webp",
      "lec": "Learning methodologies",
      "n": 17
     },
     {
-     "src": "files/slides/learn1-neuroscience/18.jpg",
+     "src": "files/slides/learn1-neuroscience/18.webp",
      "lec": "Learning methodologies",
      "n": 18
     },
     {
-     "src": "files/slides/learn1-neuroscience/28.jpg",
+     "src": "files/slides/learn1-neuroscience/28.webp",
      "lec": "Learning methodologies",
      "n": 28
     }
@@ -482,12 +482,12 @@ SINA.lectures["learn1-neuroscience"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/learn1-neuroscience/18.jpg",
+     "src": "files/slides/learn1-neuroscience/18.webp",
      "lec": "Learning methodologies",
      "n": 18
     },
     {
-     "src": "files/slides/learn1-neuroscience/28.jpg",
+     "src": "files/slides/learn1-neuroscience/28.webp",
      "lec": "Learning methodologies",
      "n": 28
     }
@@ -517,17 +517,17 @@ SINA.lectures["learn1-neuroscience"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/learn1-neuroscience/18.jpg",
+     "src": "files/slides/learn1-neuroscience/18.webp",
      "lec": "Learning methodologies",
      "n": 18
     },
     {
-     "src": "files/slides/learn1-neuroscience/21.jpg",
+     "src": "files/slides/learn1-neuroscience/21.webp",
      "lec": "Learning methodologies",
      "n": 21
     },
     {
-     "src": "files/slides/learn1-neuroscience/29.jpg",
+     "src": "files/slides/learn1-neuroscience/29.webp",
      "lec": "Learning methodologies",
      "n": 29
     }
@@ -557,12 +557,12 @@ SINA.lectures["learn1-neuroscience"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/learn1-neuroscience/21.jpg",
+     "src": "files/slides/learn1-neuroscience/21.webp",
      "lec": "Learning methodologies",
      "n": 21
     },
     {
-     "src": "files/slides/learn1-neuroscience/29.jpg",
+     "src": "files/slides/learn1-neuroscience/29.webp",
      "lec": "Learning methodologies",
      "n": 29
     }
@@ -592,12 +592,12 @@ SINA.lectures["learn1-neuroscience"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/learn1-neuroscience/13.jpg",
+     "src": "files/slides/learn1-neuroscience/13.webp",
      "lec": "Learning methodologies",
      "n": 13
     },
     {
-     "src": "files/slides/learn1-neuroscience/15.jpg",
+     "src": "files/slides/learn1-neuroscience/15.webp",
      "lec": "Learning methodologies",
      "n": 15
     }
@@ -627,7 +627,7 @@ SINA.lectures["learn1-neuroscience"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/learn1-neuroscience/22.jpg",
+     "src": "files/slides/learn1-neuroscience/22.webp",
      "lec": "Learning methodologies",
      "n": 22
     }
@@ -657,7 +657,7 @@ SINA.lectures["learn1-neuroscience"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/learn1-neuroscience/24.jpg",
+     "src": "files/slides/learn1-neuroscience/24.webp",
      "lec": "Learning methodologies",
      "n": 24
     }
@@ -687,12 +687,12 @@ SINA.lectures["learn1-neuroscience"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/learn1-neuroscience/25.jpg",
+     "src": "files/slides/learn1-neuroscience/25.webp",
      "lec": "Learning methodologies",
      "n": 25
     },
     {
-     "src": "files/slides/learn1-neuroscience/26.jpg",
+     "src": "files/slides/learn1-neuroscience/26.webp",
      "lec": "Learning methodologies",
      "n": 26
     }

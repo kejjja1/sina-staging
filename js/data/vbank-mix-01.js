@@ -27,22 +27,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/07.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/07.webp",
       "lec": "Adrenal medulla hormones",
       "n": 7
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/09.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/09.webp",
       "lec": "Adrenal medulla hormones",
       "n": 9
      },
      {
-      "src": "files/slides/physio-stress/20.jpg",
+      "src": "files/slides/physio-stress/20.webp",
       "lec": "Physiology of stress, 2025-2026 slides",
       "n": 20
      },
      {
-      "src": "files/slides/physio-stress/18.jpg",
+      "src": "files/slides/physio-stress/18.webp",
       "lec": "Physiology of stress, 2025-2026 slides",
       "n": 18
      }
@@ -85,27 +85,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-acid-base/13.jpg",
+      "src": "files/slides/biochem-acid-base/13.webp",
       "lec": "Acid-base balance",
       "n": 13
      },
      {
-      "src": "files/slides/biochem-acid-base/24.jpg",
+      "src": "files/slides/biochem-acid-base/24.webp",
       "lec": "Acid-base balance",
       "n": 24
      },
      {
-      "src": "files/slides/biochem-acid-base/25.jpg",
+      "src": "files/slides/biochem-acid-base/25.webp",
       "lec": "Acid-base balance",
       "n": 25
      },
      {
-      "src": "files/slides/physio-stress/15.jpg",
+      "src": "files/slides/physio-stress/15.webp",
       "lec": "Physiology of stress, 2025-2026 slides",
       "n": 15
      },
      {
-      "src": "files/slides/physio-stress/16.jpg",
+      "src": "files/slides/physio-stress/16.webp",
       "lec": "Physiology of stress, 2025-2026 slides",
       "n": 16
      }
@@ -148,12 +148,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-stress/20.jpg",
+      "src": "files/slides/physio-stress/20.webp",
       "lec": "Physiology of stress, 2025-2026 slides",
       "n": 20
      },
      {
-      "src": "files/slides/biochem-calcium/19.jpg",
+      "src": "files/slides/biochem-calcium/19.webp",
       "lec": "Calcium-phosphate balance",
       "n": 19
      }
@@ -196,17 +196,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-intro-neuro/40.jpg",
+      "src": "files/slides/physio-intro-neuro/40.webp",
       "lec": "Introduction to neurophysiology",
       "n": 40
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/17.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/17.webp",
       "lec": "Adrenal medulla hormones",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/19.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/19.webp",
       "lec": "Adrenal medulla hormones",
       "n": 19
      }
@@ -249,27 +249,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-pain/39.jpg",
+      "src": "files/slides/physio-pain/39.webp",
       "lec": "Physiology of pain",
       "n": 39
      },
      {
-      "src": "files/slides/physio-pain/40.jpg",
+      "src": "files/slides/physio-pain/40.webp",
       "lec": "Physiology of pain",
       "n": 40
      },
      {
-      "src": "files/slides/physio-pain/42.jpg",
+      "src": "files/slides/physio-pain/42.webp",
       "lec": "Physiology of pain",
       "n": 42
      },
      {
-      "src": "files/slides/biochem-cardiac/05.jpg",
+      "src": "files/slides/biochem-cardiac/05.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 5
      },
      {
-      "src": "files/slides/biochem-cardiac/07.jpg",
+      "src": "files/slides/biochem-cardiac/07.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 7
      }
@@ -312,17 +312,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-muscle-1/12.jpg",
+      "src": "files/slides/physio-muscle-1/12.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 12
      },
      {
-      "src": "files/slides/biochem-cardiac/05.jpg",
+      "src": "files/slides/biochem-cardiac/05.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 5
      },
      {
-      "src": "files/slides/biochem-cardiac/07.jpg",
+      "src": "files/slides/biochem-cardiac/07.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 7
      }
@@ -365,27 +365,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/44.jpg",
+      "src": "files/slides/biochem-steroids/44.webp",
       "lec": "Steroid hormones",
       "n": 44
      },
      {
-      "src": "files/slides/biochem-steroids/61.jpg",
+      "src": "files/slides/biochem-steroids/61.webp",
       "lec": "Steroid hormones",
       "n": 61
      },
      {
-      "src": "files/slides/physio-renal-acidbase/20.jpg",
+      "src": "files/slides/physio-renal-acidbase/20.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 20
      },
      {
-      "src": "files/slides/physio-renal-acidbase/21.jpg",
+      "src": "files/slides/physio-renal-acidbase/21.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 21
      },
      {
-      "src": "files/slides/physio-renal-acidbase/23.jpg",
+      "src": "files/slides/physio-renal-acidbase/23.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 23
      }
@@ -428,32 +428,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/44.jpg",
+      "src": "files/slides/biochem-steroids/44.webp",
       "lec": "Steroid hormones",
       "n": 44
      },
      {
-      "src": "files/slides/biochem-steroids/52.jpg",
+      "src": "files/slides/biochem-steroids/52.webp",
       "lec": "Steroid hormones",
       "n": 52
      },
      {
-      "src": "files/slides/biochem-steroids/58.jpg",
+      "src": "files/slides/biochem-steroids/58.webp",
       "lec": "Steroid hormones",
       "n": 58
      },
      {
-      "src": "files/slides/physio-renal-onsite/05.jpg",
+      "src": "files/slides/physio-renal-onsite/05.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 5
      },
      {
-      "src": "files/slides/physio-renal-onsite/07.jpg",
+      "src": "files/slides/physio-renal-onsite/07.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 7
      },
      {
-      "src": "files/slides/physio-renal-onsite/09.jpg",
+      "src": "files/slides/physio-renal-onsite/09.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 9
      }
@@ -496,17 +496,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-reabs/15.jpg",
+      "src": "files/slides/physio-renal-reabs/15.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 15
      },
      {
-      "src": "files/slides/physio-renal-reabs/16.jpg",
+      "src": "files/slides/physio-renal-reabs/16.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 16
      },
      {
-      "src": "files/slides/biochem-water/29.jpg",
+      "src": "files/slides/biochem-water/29.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 29
      }
@@ -549,17 +549,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-gfr/08.jpg",
+      "src": "files/slides/physio-renal-gfr/08.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 8
      },
      {
-      "src": "files/slides/physio-renal-gfr/10.jpg",
+      "src": "files/slides/physio-renal-gfr/10.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 10
      },
      {
-      "src": "files/slides/biochem-renal/05.jpg",
+      "src": "files/slides/biochem-renal/05.webp",
       "lec": "Renal biochemical exploration",
       "n": 5
      }
@@ -602,22 +602,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-atp/19.jpg",
+      "src": "files/slides/physio-bioen-atp/19.webp",
       "lec": "Bioenergetics 4: ATP as energy source",
       "n": 19
      },
      {
-      "src": "files/slides/biochem-preanalytical/54.jpg",
+      "src": "files/slides/biochem-preanalytical/54.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 54
      },
      {
-      "src": "files/slides/biochem-preanalytical/58.jpg",
+      "src": "files/slides/biochem-preanalytical/58.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 58
      },
      {
-      "src": "files/slides/biochem-preanalytical/59.jpg",
+      "src": "files/slides/biochem-preanalytical/59.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 59
      }
@@ -660,27 +660,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-balance/03.jpg",
+      "src": "files/slides/physio-bioen-balance/03.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 3
      },
      {
-      "src": "files/slides/physio-bioen-balance/04.jpg",
+      "src": "files/slides/physio-bioen-balance/04.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 4
      },
      {
-      "src": "files/slides/physio-bioen-balance/05.jpg",
+      "src": "files/slides/physio-bioen-balance/05.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 5
      },
      {
-      "src": "files/slides/biochem-acid-base/13.jpg",
+      "src": "files/slides/biochem-acid-base/13.webp",
       "lec": "Acid-base balance",
       "n": 13
      },
      {
-      "src": "files/slides/biochem-acid-base/24.jpg",
+      "src": "files/slides/biochem-acid-base/24.webp",
       "lec": "Acid-base balance",
       "n": 24
      }
@@ -723,22 +723,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-lipids/02.jpg",
+      "src": "files/slides/physio-bioen-lipids/02.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 2
      },
      {
-      "src": "files/slides/physio-bioen-lipids/03.jpg",
+      "src": "files/slides/physio-bioen-lipids/03.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-insulin/06.jpg",
+      "src": "files/slides/biochem-insulin/06.webp",
       "lec": "Insulin",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-insulin/07.jpg",
+      "src": "files/slides/biochem-insulin/07.webp",
       "lec": "Insulin",
       "n": 7
      }
@@ -781,22 +781,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-regulation/36.jpg",
+      "src": "files/slides/physio-bioen-regulation/36.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 36
      },
      {
-      "src": "files/slides/physio-bioen-regulation/40.jpg",
+      "src": "files/slides/physio-bioen-regulation/40.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 40
      },
      {
-      "src": "files/slides/biochem-insulin/10.jpg",
+      "src": "files/slides/biochem-insulin/10.webp",
       "lec": "Insulin",
       "n": 10
      },
      {
-      "src": "files/slides/biochem-insulin/13.jpg",
+      "src": "files/slides/biochem-insulin/13.webp",
       "lec": "Insulin",
       "n": 13
      }
@@ -839,17 +839,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-regulation/40.jpg",
+      "src": "files/slides/physio-bioen-regulation/40.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 40
      },
      {
-      "src": "files/slides/physio-bioen-regulation/37.jpg",
+      "src": "files/slides/physio-bioen-regulation/37.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 37
      },
      {
-      "src": "files/slides/biochem-lipids/26.jpg",
+      "src": "files/slides/biochem-lipids/26.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 26
      }
@@ -892,17 +892,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-revision/20.jpg",
+      "src": "files/slides/physio-bioen-revision/20.webp",
       "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
       "n": 20
      },
      {
-      "src": "files/slides/biochem-lipids/26.jpg",
+      "src": "files/slides/biochem-lipids/26.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 26
      },
      {
-      "src": "files/slides/biochem-lipids/29.jpg",
+      "src": "files/slides/biochem-lipids/29.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 29
      }

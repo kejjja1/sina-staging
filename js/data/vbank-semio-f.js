@@ -26,17 +26,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-diarrhoea/18.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/18.webp",
       "lec": "Diarrhoea",
       "n": 18
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/19.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/19.webp",
       "lec": "Diarrhoea",
       "n": 19
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/20.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/20.webp",
       "lec": "Diarrhoea",
       "n": 20
      }
@@ -78,17 +78,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-diarrhoea/16.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/16.webp",
       "lec": "Diarrhoea",
       "n": 16
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/17.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/17.webp",
       "lec": "Diarrhoea",
       "n": 17
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/19.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/19.webp",
       "lec": "Diarrhoea",
       "n": 19
      }
@@ -131,27 +131,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-diarrhoea/16.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/16.webp",
       "lec": "Diarrhoea",
       "n": 16
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/17.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/17.webp",
       "lec": "Diarrhoea",
       "n": 17
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/19.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/19.webp",
       "lec": "Diarrhoea",
       "n": 19
      },
      {
-      "src": "files/slides/semio-gi-ascites/09.jpg",
+      "src": "files/slides/semio-gi-ascites/09.webp",
       "lec": "Ascites",
       "n": 9
      },
      {
-      "src": "files/slides/semio-gi-ascites/35.jpg",
+      "src": "files/slides/semio-gi-ascites/35.webp",
       "lec": "Ascites",
       "n": 35
      }
@@ -193,17 +193,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-diarrhoea/17.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/17.webp",
       "lec": "Diarrhoea",
       "n": 17
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/18.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/18.webp",
       "lec": "Diarrhoea",
       "n": 18
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/19.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/19.webp",
       "lec": "Diarrhoea",
       "n": 19
      }
@@ -240,27 +240,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-dysentery/04.jpg",
+      "src": "files/slides/semio-gi-dysentery/04.webp",
       "lec": "Dysentery",
       "n": 4
      },
      {
-      "src": "files/slides/semio-gi-dysentery/14.jpg",
+      "src": "files/slides/semio-gi-dysentery/14.webp",
       "lec": "Dysentery",
       "n": 14
      },
      {
-      "src": "files/slides/semio-gi-dysentery/16.jpg",
+      "src": "files/slides/semio-gi-dysentery/16.webp",
       "lec": "Dysentery",
       "n": 16
      },
      {
-      "src": "files/slides/semio-gi-dysentery/17.jpg",
+      "src": "files/slides/semio-gi-dysentery/17.webp",
       "lec": "Dysentery",
       "n": 17
      },
      {
-      "src": "files/slides/semio-gi-dysentery/20.jpg",
+      "src": "files/slides/semio-gi-dysentery/20.webp",
       "lec": "Dysentery",
       "n": 20
      }
@@ -302,22 +302,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-dysentery/14.jpg",
+      "src": "files/slides/semio-gi-dysentery/14.webp",
       "lec": "Dysentery",
       "n": 14
      },
      {
-      "src": "files/slides/semio-gi-dysentery/15.jpg",
+      "src": "files/slides/semio-gi-dysentery/15.webp",
       "lec": "Dysentery",
       "n": 15
      },
      {
-      "src": "files/slides/semio-gi-dysentery/18.jpg",
+      "src": "files/slides/semio-gi-dysentery/18.webp",
       "lec": "Dysentery",
       "n": 18
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/19.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/19.webp",
       "lec": "Diarrhoea",
       "n": 19
      }
@@ -360,32 +360,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-bleeding/08.jpg",
+      "src": "files/slides/semio-gi-bleeding/08.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 8
      },
      {
-      "src": "files/slides/semio-gi-bleeding/10.jpg",
+      "src": "files/slides/semio-gi-bleeding/10.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 10
      },
      {
-      "src": "files/slides/semio-gi-bleeding/14.jpg",
+      "src": "files/slides/semio-gi-bleeding/14.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 14
      },
      {
-      "src": "files/slides/semio-gi-bleeding/15.jpg",
+      "src": "files/slides/semio-gi-bleeding/15.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 15
      },
      {
-      "src": "files/slides/semio-gi-dysentery/16.jpg",
+      "src": "files/slides/semio-gi-dysentery/16.webp",
       "lec": "Dysentery",
       "n": 16
      },
      {
-      "src": "files/slides/semio-gi-dysentery/17.jpg",
+      "src": "files/slides/semio-gi-dysentery/17.webp",
       "lec": "Dysentery",
       "n": 17
      }
@@ -427,27 +427,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-dysentery/04.jpg",
+      "src": "files/slides/semio-gi-dysentery/04.webp",
       "lec": "Dysentery",
       "n": 4
      },
      {
-      "src": "files/slides/semio-gi-dysentery/07.jpg",
+      "src": "files/slides/semio-gi-dysentery/07.webp",
       "lec": "Dysentery",
       "n": 7
      },
      {
-      "src": "files/slides/semio-gi-dysentery/08.jpg",
+      "src": "files/slides/semio-gi-dysentery/08.webp",
       "lec": "Dysentery",
       "n": 8
      },
      {
-      "src": "files/slides/semio-gi-dysentery/20.jpg",
+      "src": "files/slides/semio-gi-dysentery/20.webp",
       "lec": "Dysentery",
       "n": 20
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/20.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/20.webp",
       "lec": "Diarrhoea",
       "n": 20
      }
@@ -483,17 +483,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-ascites/25.jpg",
+      "src": "files/slides/semio-gi-ascites/25.webp",
       "lec": "Ascites",
       "n": 25
      },
      {
-      "src": "files/slides/semio-gi-ascites/36.jpg",
+      "src": "files/slides/semio-gi-ascites/36.webp",
       "lec": "Ascites",
       "n": 36
      },
      {
-      "src": "files/slides/semio-gi-ascites/37.jpg",
+      "src": "files/slides/semio-gi-ascites/37.webp",
       "lec": "Ascites",
       "n": 37
      }
@@ -535,17 +535,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-ascites/24.jpg",
+      "src": "files/slides/semio-gi-ascites/24.webp",
       "lec": "Ascites",
       "n": 24
      },
      {
-      "src": "files/slides/semio-gi-ascites/25.jpg",
+      "src": "files/slides/semio-gi-ascites/25.webp",
       "lec": "Ascites",
       "n": 25
      },
      {
-      "src": "files/slides/semio-gi-ascites/31.jpg",
+      "src": "files/slides/semio-gi-ascites/31.webp",
       "lec": "Ascites",
       "n": 31
      }
@@ -587,22 +587,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-ascites/24.jpg",
+      "src": "files/slides/semio-gi-ascites/24.webp",
       "lec": "Ascites",
       "n": 24
      },
      {
-      "src": "files/slides/semio-gi-ascites/25.jpg",
+      "src": "files/slides/semio-gi-ascites/25.webp",
       "lec": "Ascites",
       "n": 25
      },
      {
-      "src": "files/slides/semio-gi-ascites/36.jpg",
+      "src": "files/slides/semio-gi-ascites/36.webp",
       "lec": "Ascites",
       "n": 36
      },
      {
-      "src": "files/slides/semio-gi-ascites/38.jpg",
+      "src": "files/slides/semio-gi-ascites/38.webp",
       "lec": "Ascites",
       "n": 38
      }
@@ -644,22 +644,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-ascites/24.jpg",
+      "src": "files/slides/semio-gi-ascites/24.webp",
       "lec": "Ascites",
       "n": 24
      },
      {
-      "src": "files/slides/semio-gi-ascites/32.jpg",
+      "src": "files/slides/semio-gi-ascites/32.webp",
       "lec": "Ascites",
       "n": 32
      },
      {
-      "src": "files/slides/semio-gi-ascites/33.jpg",
+      "src": "files/slides/semio-gi-ascites/33.webp",
       "lec": "Ascites",
       "n": 33
      },
      {
-      "src": "files/slides/semio-gi-ascites/38.jpg",
+      "src": "files/slides/semio-gi-ascites/38.webp",
       "lec": "Ascites",
       "n": 38
      }
@@ -701,27 +701,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-ascites/24.jpg",
+      "src": "files/slides/semio-gi-ascites/24.webp",
       "lec": "Ascites",
       "n": 24
      },
      {
-      "src": "files/slides/semio-gi-ascites/25.jpg",
+      "src": "files/slides/semio-gi-ascites/25.webp",
       "lec": "Ascites",
       "n": 25
      },
      {
-      "src": "files/slides/semio-gi-ascites/32.jpg",
+      "src": "files/slides/semio-gi-ascites/32.webp",
       "lec": "Ascites",
       "n": 32
      },
      {
-      "src": "files/slides/semio-gi-ascites/36.jpg",
+      "src": "files/slides/semio-gi-ascites/36.webp",
       "lec": "Ascites",
       "n": 36
      },
      {
-      "src": "files/slides/semio-gi-ascites/37.jpg",
+      "src": "files/slides/semio-gi-ascites/37.webp",
       "lec": "Ascites",
       "n": 37
      }
@@ -763,17 +763,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-ascites/13.jpg",
+      "src": "files/slides/semio-gi-ascites/13.webp",
       "lec": "Ascites",
       "n": 13
      },
      {
-      "src": "files/slides/semio-gi-ascites/18.jpg",
+      "src": "files/slides/semio-gi-ascites/18.webp",
       "lec": "Ascites",
       "n": 18
      },
      {
-      "src": "files/slides/semio-gi-ascites/27.jpg",
+      "src": "files/slides/semio-gi-ascites/27.webp",
       "lec": "Ascites",
       "n": 27
      }
@@ -809,7 +809,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-hepatomegaly/23.jpg",
+      "src": "files/slides/semio-gi-hepatomegaly/23.webp",
       "lec": "Hepatomegaly",
       "n": 23
      }
@@ -851,17 +851,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-hepatomegaly/23.jpg",
+      "src": "files/slides/semio-gi-hepatomegaly/23.webp",
       "lec": "Hepatomegaly",
       "n": 23
      },
      {
-      "src": "files/slides/semio-gi-hepatomegaly/25.jpg",
+      "src": "files/slides/semio-gi-hepatomegaly/25.webp",
       "lec": "Hepatomegaly",
       "n": 25
      },
      {
-      "src": "files/slides/semio-gi-ascites/29.jpg",
+      "src": "files/slides/semio-gi-ascites/29.webp",
       "lec": "Ascites",
       "n": 29
      }
@@ -904,37 +904,37 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-hepatomegaly/24.jpg",
+      "src": "files/slides/semio-gi-hepatomegaly/24.webp",
       "lec": "Hepatomegaly",
       "n": 24
      },
      {
-      "src": "files/slides/semio-gi-hepatomegaly/25.jpg",
+      "src": "files/slides/semio-gi-hepatomegaly/25.webp",
       "lec": "Hepatomegaly",
       "n": 25
      },
      {
-      "src": "files/slides/semio-gi-ascites/29.jpg",
+      "src": "files/slides/semio-gi-ascites/29.webp",
       "lec": "Ascites",
       "n": 29
      },
      {
-      "src": "files/slides/semio-gi-ascites/33.jpg",
+      "src": "files/slides/semio-gi-ascites/33.webp",
       "lec": "Ascites",
       "n": 33
      },
      {
-      "src": "files/slides/semio-gi-ascites/34.jpg",
+      "src": "files/slides/semio-gi-ascites/34.webp",
       "lec": "Ascites",
       "n": 34
      },
      {
-      "src": "files/slides/semio-gi-ascites/35.jpg",
+      "src": "files/slides/semio-gi-ascites/35.webp",
       "lec": "Ascites",
       "n": 35
      },
      {
-      "src": "files/slides/semio-gi-ascites/37.jpg",
+      "src": "files/slides/semio-gi-ascites/37.webp",
       "lec": "Ascites",
       "n": 37
      }
@@ -976,17 +976,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-hepatomegaly/23.jpg",
+      "src": "files/slides/semio-gi-hepatomegaly/23.webp",
       "lec": "Hepatomegaly",
       "n": 23
      },
      {
-      "src": "files/slides/semio-gi-hepatomegaly/24.jpg",
+      "src": "files/slides/semio-gi-hepatomegaly/24.webp",
       "lec": "Hepatomegaly",
       "n": 24
      },
      {
-      "src": "files/slides/semio-gi-hepatomegaly/28.jpg",
+      "src": "files/slides/semio-gi-hepatomegaly/28.webp",
       "lec": "Hepatomegaly",
       "n": 28
      }
@@ -1028,22 +1028,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-hepatomegaly/16.jpg",
+      "src": "files/slides/semio-gi-hepatomegaly/16.webp",
       "lec": "Hepatomegaly",
       "n": 16
      },
      {
-      "src": "files/slides/semio-gi-hepatomegaly/19.jpg",
+      "src": "files/slides/semio-gi-hepatomegaly/19.webp",
       "lec": "Hepatomegaly",
       "n": 19
      },
      {
-      "src": "files/slides/semio-gi-hepatomegaly/21.jpg",
+      "src": "files/slides/semio-gi-hepatomegaly/21.webp",
       "lec": "Hepatomegaly",
       "n": 21
      },
      {
-      "src": "files/slides/semio-gi-hepatomegaly/28.jpg",
+      "src": "files/slides/semio-gi-hepatomegaly/28.webp",
       "lec": "Hepatomegaly",
       "n": 28
      }
@@ -1079,22 +1079,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-jaundice/11.jpg",
+      "src": "files/slides/semio-gi-jaundice/11.webp",
       "lec": "Jaundice",
       "n": 11
      },
      {
-      "src": "files/slides/semio-gi-jaundice/14.jpg",
+      "src": "files/slides/semio-gi-jaundice/14.webp",
       "lec": "Jaundice",
       "n": 14
      },
      {
-      "src": "files/slides/semio-gi-jaundice/16.jpg",
+      "src": "files/slides/semio-gi-jaundice/16.webp",
       "lec": "Jaundice",
       "n": 16
      },
      {
-      "src": "files/slides/semio-gi-jaundice/22.jpg",
+      "src": "files/slides/semio-gi-jaundice/22.webp",
       "lec": "Jaundice",
       "n": 22
      }
@@ -1136,17 +1136,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-jaundice/20.jpg",
+      "src": "files/slides/semio-gi-jaundice/20.webp",
       "lec": "Jaundice",
       "n": 20
      },
      {
-      "src": "files/slides/semio-gi-jaundice/22.jpg",
+      "src": "files/slides/semio-gi-jaundice/22.webp",
       "lec": "Jaundice",
       "n": 22
      },
      {
-      "src": "files/slides/semio-gi-jaundice/23.jpg",
+      "src": "files/slides/semio-gi-jaundice/23.webp",
       "lec": "Jaundice",
       "n": 23
      }
@@ -1188,22 +1188,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-jaundice/11.jpg",
+      "src": "files/slides/semio-gi-jaundice/11.webp",
       "lec": "Jaundice",
       "n": 11
      },
      {
-      "src": "files/slides/semio-gi-jaundice/20.jpg",
+      "src": "files/slides/semio-gi-jaundice/20.webp",
       "lec": "Jaundice",
       "n": 20
      },
      {
-      "src": "files/slides/semio-gi-jaundice/22.jpg",
+      "src": "files/slides/semio-gi-jaundice/22.webp",
       "lec": "Jaundice",
       "n": 22
      },
      {
-      "src": "files/slides/semio-gi-jaundice/23.jpg",
+      "src": "files/slides/semio-gi-jaundice/23.webp",
       "lec": "Jaundice",
       "n": 23
      }
@@ -1245,17 +1245,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-jaundice/18.jpg",
+      "src": "files/slides/semio-gi-jaundice/18.webp",
       "lec": "Jaundice",
       "n": 18
      },
      {
-      "src": "files/slides/semio-gi-jaundice/22.jpg",
+      "src": "files/slides/semio-gi-jaundice/22.webp",
       "lec": "Jaundice",
       "n": 22
      },
      {
-      "src": "files/slides/semio-gi-jaundice/23.jpg",
+      "src": "files/slides/semio-gi-jaundice/23.webp",
       "lec": "Jaundice",
       "n": 23
      }
@@ -1297,22 +1297,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-jaundice/10.jpg",
+      "src": "files/slides/semio-gi-jaundice/10.webp",
       "lec": "Jaundice",
       "n": 10
      },
      {
-      "src": "files/slides/semio-gi-jaundice/16.jpg",
+      "src": "files/slides/semio-gi-jaundice/16.webp",
       "lec": "Jaundice",
       "n": 16
      },
      {
-      "src": "files/slides/semio-gi-jaundice/22.jpg",
+      "src": "files/slides/semio-gi-jaundice/22.webp",
       "lec": "Jaundice",
       "n": 22
      },
      {
-      "src": "files/slides/semio-gi-jaundice/23.jpg",
+      "src": "files/slides/semio-gi-jaundice/23.webp",
       "lec": "Jaundice",
       "n": 23
      }
@@ -1354,17 +1354,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-jaundice/14.jpg",
+      "src": "files/slides/semio-gi-jaundice/14.webp",
       "lec": "Jaundice",
       "n": 14
      },
      {
-      "src": "files/slides/semio-gi-jaundice/15.jpg",
+      "src": "files/slides/semio-gi-jaundice/15.webp",
       "lec": "Jaundice",
       "n": 15
      },
      {
-      "src": "files/slides/semio-gi-jaundice/16.jpg",
+      "src": "files/slides/semio-gi-jaundice/16.webp",
       "lec": "Jaundice",
       "n": 16
      }

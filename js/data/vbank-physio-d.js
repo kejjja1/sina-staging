@@ -26,42 +26,42 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-intro/09.jpg",
+      "src": "files/slides/physio-renal-intro/09.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 9
      },
      {
-      "src": "files/slides/physio-renal-intro/10.jpg",
+      "src": "files/slides/physio-renal-intro/10.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 10
      },
      {
-      "src": "files/slides/physio-renal-intro/15.jpg",
+      "src": "files/slides/physio-renal-intro/15.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 15
      },
      {
-      "src": "files/slides/physio-renal-intro/16.jpg",
+      "src": "files/slides/physio-renal-intro/16.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 16
      },
      {
-      "src": "files/slides/physio-renal-intro/17.jpg",
+      "src": "files/slides/physio-renal-intro/17.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 17
      },
      {
-      "src": "files/slides/physio-renal-intro/20.jpg",
+      "src": "files/slides/physio-renal-intro/20.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 20
      },
      {
-      "src": "files/slides/physio-renal-intro/21.jpg",
+      "src": "files/slides/physio-renal-intro/21.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 21
      },
      {
-      "src": "files/slides/physio-renal-intro/22.jpg",
+      "src": "files/slides/physio-renal-intro/22.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 22
      }
@@ -103,27 +103,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-intro/09.jpg",
+      "src": "files/slides/physio-renal-intro/09.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 9
      },
      {
-      "src": "files/slides/physio-renal-intro/17.jpg",
+      "src": "files/slides/physio-renal-intro/17.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 17
      },
      {
-      "src": "files/slides/physio-renal-intro/18.jpg",
+      "src": "files/slides/physio-renal-intro/18.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 18
      },
      {
-      "src": "files/slides/physio-renal-intro/19.jpg",
+      "src": "files/slides/physio-renal-intro/19.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 19
      },
      {
-      "src": "files/slides/physio-renal-intro/22.jpg",
+      "src": "files/slides/physio-renal-intro/22.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 22
      }
@@ -165,22 +165,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-intro/05.jpg",
+      "src": "files/slides/physio-renal-intro/05.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 5
      },
      {
-      "src": "files/slides/physio-renal-intro/06.jpg",
+      "src": "files/slides/physio-renal-intro/06.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 6
      },
      {
-      "src": "files/slides/physio-renal-intro/09.jpg",
+      "src": "files/slides/physio-renal-intro/09.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 9
      },
      {
-      "src": "files/slides/physio-renal-intro/22.jpg",
+      "src": "files/slides/physio-renal-intro/22.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 22
      }
@@ -222,42 +222,42 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-nephron/17.jpg",
+      "src": "files/slides/physio-renal-nephron/17.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 17
      },
      {
-      "src": "files/slides/physio-renal-nephron/18.jpg",
+      "src": "files/slides/physio-renal-nephron/18.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 18
      },
      {
-      "src": "files/slides/physio-renal-nephron/19.jpg",
+      "src": "files/slides/physio-renal-nephron/19.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 19
      },
      {
-      "src": "files/slides/physio-renal-nephron/20.jpg",
+      "src": "files/slides/physio-renal-nephron/20.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 20
      },
      {
-      "src": "files/slides/physio-renal-nephron/05.jpg",
+      "src": "files/slides/physio-renal-nephron/05.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 5
      },
      {
-      "src": "files/slides/physio-renal-nephron/15.jpg",
+      "src": "files/slides/physio-renal-nephron/15.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 15
      },
      {
-      "src": "files/slides/physio-renal-nephron/23.jpg",
+      "src": "files/slides/physio-renal-nephron/23.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 23
      },
      {
-      "src": "files/slides/physio-renal-reabs/16.jpg",
+      "src": "files/slides/physio-renal-reabs/16.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 16
      }
@@ -299,37 +299,37 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-nephron/15.jpg",
+      "src": "files/slides/physio-renal-nephron/15.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 15
      },
      {
-      "src": "files/slides/physio-renal-nephron/16.jpg",
+      "src": "files/slides/physio-renal-nephron/16.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 16
      },
      {
-      "src": "files/slides/physio-renal-nephron/21.jpg",
+      "src": "files/slides/physio-renal-nephron/21.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 21
      },
      {
-      "src": "files/slides/physio-renal-nephron/22.jpg",
+      "src": "files/slides/physio-renal-nephron/22.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 22
      },
      {
-      "src": "files/slides/physio-renal-nephron/23.jpg",
+      "src": "files/slides/physio-renal-nephron/23.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 23
      },
      {
-      "src": "files/slides/physio-renal-onsite/15.jpg",
+      "src": "files/slides/physio-renal-onsite/15.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 15
      },
      {
-      "src": "files/slides/physio-renal-reabs/39.jpg",
+      "src": "files/slides/physio-renal-reabs/39.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 39
      }
@@ -371,37 +371,37 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-nephron/02.jpg",
+      "src": "files/slides/physio-renal-nephron/02.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 2
      },
      {
-      "src": "files/slides/physio-renal-nephron/04.jpg",
+      "src": "files/slides/physio-renal-nephron/04.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 4
      },
      {
-      "src": "files/slides/physio-renal-gfr/16.jpg",
+      "src": "files/slides/physio-renal-gfr/16.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 16
      },
      {
-      "src": "files/slides/physio-renal-gfr/17.jpg",
+      "src": "files/slides/physio-renal-gfr/17.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 17
      },
      {
-      "src": "files/slides/physio-renal-gfr/18.jpg",
+      "src": "files/slides/physio-renal-gfr/18.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 18
      },
      {
-      "src": "files/slides/physio-renal-gfr/19.jpg",
+      "src": "files/slides/physio-renal-gfr/19.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 19
      },
      {
-      "src": "files/slides/physio-renal-gfr/20.jpg",
+      "src": "files/slides/physio-renal-gfr/20.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 20
      }
@@ -437,32 +437,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-nephron/09.jpg",
+      "src": "files/slides/physio-renal-nephron/09.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 9
      },
      {
-      "src": "files/slides/physio-renal-nephron/10.jpg",
+      "src": "files/slides/physio-renal-nephron/10.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 10
      },
      {
-      "src": "files/slides/physio-renal-nephron/11.jpg",
+      "src": "files/slides/physio-renal-nephron/11.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 11
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/13.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/13.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 13
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/14.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/14.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 14
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/18.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/18.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 18
      }
@@ -504,32 +504,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-gfr/07.jpg",
+      "src": "files/slides/physio-renal-gfr/07.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 7
      },
      {
-      "src": "files/slides/physio-renal-gfr/08.jpg",
+      "src": "files/slides/physio-renal-gfr/08.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 8
      },
      {
-      "src": "files/slides/physio-renal-gfr/09.jpg",
+      "src": "files/slides/physio-renal-gfr/09.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 9
      },
      {
-      "src": "files/slides/physio-renal-gfr/10.jpg",
+      "src": "files/slides/physio-renal-gfr/10.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 10
      },
      {
-      "src": "files/slides/physio-renal-gfr/13.jpg",
+      "src": "files/slides/physio-renal-gfr/13.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 13
      },
      {
-      "src": "files/slides/physio-renal-nephron/09.jpg",
+      "src": "files/slides/physio-renal-nephron/09.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 9
      }
@@ -571,32 +571,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-gfr/14.jpg",
+      "src": "files/slides/physio-renal-gfr/14.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 14
      },
      {
-      "src": "files/slides/physio-renal-gfr/15.jpg",
+      "src": "files/slides/physio-renal-gfr/15.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 15
      },
      {
-      "src": "files/slides/physio-renal-gfr/16.jpg",
+      "src": "files/slides/physio-renal-gfr/16.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 16
      },
      {
-      "src": "files/slides/physio-renal-gfr/13.jpg",
+      "src": "files/slides/physio-renal-gfr/13.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 13
      },
      {
-      "src": "files/slides/physio-renal-gfr/22.jpg",
+      "src": "files/slides/physio-renal-gfr/22.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 22
      },
      {
-      "src": "files/slides/physio-renal-gfr/23.jpg",
+      "src": "files/slides/physio-renal-gfr/23.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 23
      }
@@ -638,27 +638,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-gfr/15.jpg",
+      "src": "files/slides/physio-renal-gfr/15.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 15
      },
      {
-      "src": "files/slides/physio-renal-gfr/14.jpg",
+      "src": "files/slides/physio-renal-gfr/14.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 14
      },
      {
-      "src": "files/slides/physio-renal-gfr/21.jpg",
+      "src": "files/slides/physio-renal-gfr/21.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 21
      },
      {
-      "src": "files/slides/physio-renal-gfr/13.jpg",
+      "src": "files/slides/physio-renal-gfr/13.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 13
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/06.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/06.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 6
      }
@@ -700,27 +700,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-gfr/11.jpg",
+      "src": "files/slides/physio-renal-gfr/11.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 11
      },
      {
-      "src": "files/slides/physio-renal-gfr/12.jpg",
+      "src": "files/slides/physio-renal-gfr/12.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 12
      },
      {
-      "src": "files/slides/physio-renal-gfr/09.jpg",
+      "src": "files/slides/physio-renal-gfr/09.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 9
      },
      {
-      "src": "files/slides/physio-renal-gfr/08.jpg",
+      "src": "files/slides/physio-renal-gfr/08.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 8
      },
      {
-      "src": "files/slides/physio-renal-gfr/13.jpg",
+      "src": "files/slides/physio-renal-gfr/13.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 13
      }
@@ -762,37 +762,37 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-gfr-reg/04.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/04.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 4
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/05.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/05.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 5
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/06.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/06.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 6
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/07.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/07.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 7
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/08.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/08.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 8
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/09.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/09.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 9
      },
      {
-      "src": "files/slides/physio-renal-gfr/18.jpg",
+      "src": "files/slides/physio-renal-gfr/18.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 18
      }
@@ -828,37 +828,37 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-gfr-reg/13.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/13.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 13
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/14.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/14.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 14
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/15.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/15.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 15
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/16.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/16.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 16
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/17.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/17.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 17
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/25.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/25.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 25
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/27.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/27.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 27
      }
@@ -894,37 +894,37 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-gfr-reg/20.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/20.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 20
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/22.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/22.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 22
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/29.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/29.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 29
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/18.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/18.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 18
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/24.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/24.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 24
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/27.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/27.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 27
      },
      {
-      "src": "files/slides/physio-renal-onsite/15.jpg",
+      "src": "files/slides/physio-renal-onsite/15.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 15
      }
@@ -966,27 +966,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-gfr-reg/25.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/25.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 25
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/20.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/20.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 20
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/21.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/21.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 21
      },
      {
-      "src": "files/slides/physio-renal-onsite/14.jpg",
+      "src": "files/slides/physio-renal-onsite/14.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 14
      },
      {
-      "src": "files/slides/physio-renal-onsite/16.jpg",
+      "src": "files/slides/physio-renal-onsite/16.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 16
      }
@@ -1028,32 +1028,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-reabs/13.jpg",
+      "src": "files/slides/physio-renal-reabs/13.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 13
      },
      {
-      "src": "files/slides/physio-renal-reabs/14.jpg",
+      "src": "files/slides/physio-renal-reabs/14.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 14
      },
      {
-      "src": "files/slides/physio-renal-reabs/15.jpg",
+      "src": "files/slides/physio-renal-reabs/15.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 15
      },
      {
-      "src": "files/slides/physio-renal-reabs/11.jpg",
+      "src": "files/slides/physio-renal-reabs/11.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 11
      },
      {
-      "src": "files/slides/physio-renal-acidbase/18.jpg",
+      "src": "files/slides/physio-renal-acidbase/18.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 18
      },
      {
-      "src": "files/slides/physio-renal-acidbase/19.jpg",
+      "src": "files/slides/physio-renal-acidbase/19.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 19
      }
@@ -1095,32 +1095,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-reabs/15.jpg",
+      "src": "files/slides/physio-renal-reabs/15.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 15
      },
      {
-      "src": "files/slides/physio-renal-reabs/16.jpg",
+      "src": "files/slides/physio-renal-reabs/16.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 16
      },
      {
-      "src": "files/slides/physio-renal-reabs/14.jpg",
+      "src": "files/slides/physio-renal-reabs/14.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 14
      },
      {
-      "src": "files/slides/physio-renal-nephron/05.jpg",
+      "src": "files/slides/physio-renal-nephron/05.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 5
      },
      {
-      "src": "files/slides/physio-renal-reabs/37.jpg",
+      "src": "files/slides/physio-renal-reabs/37.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 37
      },
      {
-      "src": "files/slides/physio-renal-reabs/39.jpg",
+      "src": "files/slides/physio-renal-reabs/39.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 39
      }
@@ -1162,37 +1162,37 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-reabs/17.jpg",
+      "src": "files/slides/physio-renal-reabs/17.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 17
      },
      {
-      "src": "files/slides/physio-renal-reabs/37.jpg",
+      "src": "files/slides/physio-renal-reabs/37.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 37
      },
      {
-      "src": "files/slides/physio-renal-reabs/39.jpg",
+      "src": "files/slides/physio-renal-reabs/39.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 39
      },
      {
-      "src": "files/slides/physio-renal-reabs/26.jpg",
+      "src": "files/slides/physio-renal-reabs/26.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 26
      },
      {
-      "src": "files/slides/physio-renal-reabs/36.jpg",
+      "src": "files/slides/physio-renal-reabs/36.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 36
      },
      {
-      "src": "files/slides/physio-renal-nephron/20.jpg",
+      "src": "files/slides/physio-renal-nephron/20.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 20
      },
      {
-      "src": "files/slides/physio-renal-gfr/21.jpg",
+      "src": "files/slides/physio-renal-gfr/21.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 21
      }
@@ -1234,32 +1234,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-reabs/37.jpg",
+      "src": "files/slides/physio-renal-reabs/37.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 37
      },
      {
-      "src": "files/slides/physio-renal-reabs/18.jpg",
+      "src": "files/slides/physio-renal-reabs/18.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 18
      },
      {
-      "src": "files/slides/physio-renal-reabs/39.jpg",
+      "src": "files/slides/physio-renal-reabs/39.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 39
      },
      {
-      "src": "files/slides/physio-renal-reabs/16.jpg",
+      "src": "files/slides/physio-renal-reabs/16.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 16
      },
      {
-      "src": "files/slides/physio-renal-reabs/40.jpg",
+      "src": "files/slides/physio-renal-reabs/40.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 40
      },
      {
-      "src": "files/slides/physio-renal-nephron/20.jpg",
+      "src": "files/slides/physio-renal-nephron/20.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 20
      }
@@ -1295,32 +1295,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-reabs/16.jpg",
+      "src": "files/slides/physio-renal-reabs/16.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 16
      },
      {
-      "src": "files/slides/physio-renal-reabs/15.jpg",
+      "src": "files/slides/physio-renal-reabs/15.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 15
      },
      {
-      "src": "files/slides/physio-renal-reabs/03.jpg",
+      "src": "files/slides/physio-renal-reabs/03.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 3
      },
      {
-      "src": "files/slides/physio-renal-reabs/37.jpg",
+      "src": "files/slides/physio-renal-reabs/37.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 37
      },
      {
-      "src": "files/slides/physio-renal-nephron/20.jpg",
+      "src": "files/slides/physio-renal-nephron/20.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 20
      },
      {
-      "src": "files/slides/physio-renal-nephron/23.jpg",
+      "src": "files/slides/physio-renal-nephron/23.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 23
      }
@@ -1362,22 +1362,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-acidbase/06.jpg",
+      "src": "files/slides/physio-renal-acidbase/06.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 6
      },
      {
-      "src": "files/slides/physio-renal-acidbase/02.jpg",
+      "src": "files/slides/physio-renal-acidbase/02.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 2
      },
      {
-      "src": "files/slides/physio-renal-acidbase/07.jpg",
+      "src": "files/slides/physio-renal-acidbase/07.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 7
      },
      {
-      "src": "files/slides/physio-renal-acidbase/12.jpg",
+      "src": "files/slides/physio-renal-acidbase/12.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 12
      }
@@ -1419,32 +1419,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-acidbase/14.jpg",
+      "src": "files/slides/physio-renal-acidbase/14.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 14
      },
      {
-      "src": "files/slides/physio-renal-acidbase/12.jpg",
+      "src": "files/slides/physio-renal-acidbase/12.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 12
      },
      {
-      "src": "files/slides/physio-renal-acidbase/13.jpg",
+      "src": "files/slides/physio-renal-acidbase/13.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 13
      },
      {
-      "src": "files/slides/physio-renal-acidbase/08.jpg",
+      "src": "files/slides/physio-renal-acidbase/08.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 8
      },
      {
-      "src": "files/slides/physio-renal-acidbase/25.jpg",
+      "src": "files/slides/physio-renal-acidbase/25.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 25
      },
      {
-      "src": "files/slides/physio-renal-acidbase/07.jpg",
+      "src": "files/slides/physio-renal-acidbase/07.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 7
      }
@@ -1486,32 +1486,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-acidbase/21.jpg",
+      "src": "files/slides/physio-renal-acidbase/21.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 21
      },
      {
-      "src": "files/slides/physio-renal-acidbase/11.jpg",
+      "src": "files/slides/physio-renal-acidbase/11.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 11
      },
      {
-      "src": "files/slides/physio-renal-acidbase/17.jpg",
+      "src": "files/slides/physio-renal-acidbase/17.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 17
      },
      {
-      "src": "files/slides/physio-renal-acidbase/20.jpg",
+      "src": "files/slides/physio-renal-acidbase/20.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 20
      },
      {
-      "src": "files/slides/physio-renal-acidbase/24.jpg",
+      "src": "files/slides/physio-renal-acidbase/24.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 24
      },
      {
-      "src": "files/slides/physio-renal-acidbase/19.jpg",
+      "src": "files/slides/physio-renal-acidbase/19.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 19
      }
@@ -1553,32 +1553,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-acidbase/12.jpg",
+      "src": "files/slides/physio-renal-acidbase/12.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 12
      },
      {
-      "src": "files/slides/physio-renal-acidbase/13.jpg",
+      "src": "files/slides/physio-renal-acidbase/13.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 13
      },
      {
-      "src": "files/slides/physio-renal-acidbase/15.jpg",
+      "src": "files/slides/physio-renal-acidbase/15.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 15
      },
      {
-      "src": "files/slides/physio-renal-acidbase/20.jpg",
+      "src": "files/slides/physio-renal-acidbase/20.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 20
      },
      {
-      "src": "files/slides/physio-renal-acidbase/25.jpg",
+      "src": "files/slides/physio-renal-acidbase/25.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 25
      },
      {
-      "src": "files/slides/physio-renal-acidbase/09.jpg",
+      "src": "files/slides/physio-renal-acidbase/09.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 9
      }
@@ -1620,32 +1620,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-acidbase/24.jpg",
+      "src": "files/slides/physio-renal-acidbase/24.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 24
      },
      {
-      "src": "files/slides/physio-renal-acidbase/17.jpg",
+      "src": "files/slides/physio-renal-acidbase/17.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 17
      },
      {
-      "src": "files/slides/physio-renal-acidbase/15.jpg",
+      "src": "files/slides/physio-renal-acidbase/15.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 15
      },
      {
-      "src": "files/slides/physio-renal-acidbase/21.jpg",
+      "src": "files/slides/physio-renal-acidbase/21.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 21
      },
      {
-      "src": "files/slides/physio-renal-acidbase/04.jpg",
+      "src": "files/slides/physio-renal-acidbase/04.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 4
      },
      {
-      "src": "files/slides/physio-renal-gfr/08.jpg",
+      "src": "files/slides/physio-renal-gfr/08.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 8
      }
@@ -1682,32 +1682,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-onsite/12.jpg",
+      "src": "files/slides/physio-renal-onsite/12.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 12
      },
      {
-      "src": "files/slides/physio-renal-onsite/13.jpg",
+      "src": "files/slides/physio-renal-onsite/13.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 13
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/23.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/23.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 23
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/24.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/24.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 24
      },
      {
-      "src": "files/slides/physio-renal-gfr/18.jpg",
+      "src": "files/slides/physio-renal-gfr/18.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 18
      },
      {
-      "src": "files/slides/physio-renal-gfr/20.jpg",
+      "src": "files/slides/physio-renal-gfr/20.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 20
      }
@@ -1750,32 +1750,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-onsite/07.jpg",
+      "src": "files/slides/physio-renal-onsite/07.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 7
      },
      {
-      "src": "files/slides/physio-renal-onsite/09.jpg",
+      "src": "files/slides/physio-renal-onsite/09.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 9
      },
      {
-      "src": "files/slides/physio-renal-onsite/11.jpg",
+      "src": "files/slides/physio-renal-onsite/11.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 11
      },
      {
-      "src": "files/slides/physio-renal-onsite/13.jpg",
+      "src": "files/slides/physio-renal-onsite/13.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 13
      },
      {
-      "src": "files/slides/physio-renal-onsite/18.jpg",
+      "src": "files/slides/physio-renal-onsite/18.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 18
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/18.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/18.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 18
      }
@@ -1818,22 +1818,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-onsite/19.jpg",
+      "src": "files/slides/physio-renal-onsite/19.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 19
      },
      {
-      "src": "files/slides/physio-renal-onsite/20.jpg",
+      "src": "files/slides/physio-renal-onsite/20.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 20
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/28.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/28.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 28
      },
      {
-      "src": "files/slides/physio-renal-onsite/10.jpg",
+      "src": "files/slides/physio-renal-onsite/10.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 10
      }

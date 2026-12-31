@@ -33,12 +33,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-symptoms/39.jpg",
+      "src": "files/slides/semio-resp-symptoms/39.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 39
      },
      {
-      "src": "files/slides/semio-resp-symptoms/38.jpg",
+      "src": "files/slides/semio-resp-symptoms/38.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 38
      }
@@ -62,17 +62,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-symptoms/25.jpg",
+      "src": "files/slides/semio-resp-symptoms/25.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 25
      },
      {
-      "src": "files/slides/semio-resp-symptoms/26.jpg",
+      "src": "files/slides/semio-resp-symptoms/26.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 26
      },
      {
-      "src": "files/slides/semio-resp-symptoms/30.jpg",
+      "src": "files/slides/semio-resp-symptoms/30.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 30
      }
@@ -96,17 +96,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-symptoms/48.jpg",
+      "src": "files/slides/semio-resp-symptoms/48.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 48
      },
      {
-      "src": "files/slides/semio-resp-symptoms/49.jpg",
+      "src": "files/slides/semio-resp-symptoms/49.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 49
      },
      {
-      "src": "files/slides/semio-resp-symptoms/59.jpg",
+      "src": "files/slides/semio-resp-symptoms/59.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 59
      }
@@ -130,12 +130,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-symptoms/40.jpg",
+      "src": "files/slides/semio-resp-symptoms/40.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 40
      },
      {
-      "src": "files/slides/semio-resp-symptoms/44.jpg",
+      "src": "files/slides/semio-resp-symptoms/44.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 44
      }
@@ -159,22 +159,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-symptoms/30.jpg",
+      "src": "files/slides/semio-resp-symptoms/30.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 30
      },
      {
-      "src": "files/slides/semio-resp-symptoms/33.jpg",
+      "src": "files/slides/semio-resp-symptoms/33.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 33
      },
      {
-      "src": "files/slides/semio-resp-symptoms/25.jpg",
+      "src": "files/slides/semio-resp-symptoms/25.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 25
      },
      {
-      "src": "files/slides/semio-resp-symptoms/37.jpg",
+      "src": "files/slides/semio-resp-symptoms/37.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 37
      }
@@ -217,22 +217,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-exam/29.jpg",
+      "src": "files/slides/semio-resp-exam/29.webp",
       "lec": "Respiratory clinical examination",
       "n": 29
      },
      {
-      "src": "files/slides/semio-resp-syndromes/71.jpg",
+      "src": "files/slides/semio-resp-syndromes/71.webp",
       "lec": "Thoracic syndromes",
       "n": 71
      },
      {
-      "src": "files/slides/semio-resp-syndromes/66.jpg",
+      "src": "files/slides/semio-resp-syndromes/66.webp",
       "lec": "Thoracic syndromes",
       "n": 66
      },
      {
-      "src": "files/slides/semio-resp-syndromes/73.jpg",
+      "src": "files/slides/semio-resp-syndromes/73.webp",
       "lec": "Thoracic syndromes",
       "n": 73
      }
@@ -256,22 +256,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-syndromes/72.jpg",
+      "src": "files/slides/semio-resp-syndromes/72.webp",
       "lec": "Thoracic syndromes",
       "n": 72
      },
      {
-      "src": "files/slides/semio-resp-syndromes/67.jpg",
+      "src": "files/slides/semio-resp-syndromes/67.webp",
       "lec": "Thoracic syndromes",
       "n": 67
      },
      {
-      "src": "files/slides/semio-resp-exam/24.jpg",
+      "src": "files/slides/semio-resp-exam/24.webp",
       "lec": "Respiratory clinical examination",
       "n": 24
      },
      {
-      "src": "files/slides/semio-resp-syndromes/42.jpg",
+      "src": "files/slides/semio-resp-syndromes/42.webp",
       "lec": "Thoracic syndromes",
       "n": 42
      }
@@ -295,17 +295,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-syndromes/73.jpg",
+      "src": "files/slides/semio-resp-syndromes/73.webp",
       "lec": "Thoracic syndromes",
       "n": 73
      },
      {
-      "src": "files/slides/semio-resp-syndromes/74.jpg",
+      "src": "files/slides/semio-resp-syndromes/74.webp",
       "lec": "Thoracic syndromes",
       "n": 74
      },
      {
-      "src": "files/slides/semio-resp-syndromes/75.jpg",
+      "src": "files/slides/semio-resp-syndromes/75.webp",
       "lec": "Thoracic syndromes",
       "n": 75
      }
@@ -333,17 +333,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-exam/23.jpg",
+      "src": "files/slides/semio-resp-exam/23.webp",
       "lec": "Respiratory clinical examination",
       "n": 23
      },
      {
-      "src": "files/slides/semio-resp-exam/22.jpg",
+      "src": "files/slides/semio-resp-exam/22.webp",
       "lec": "Respiratory clinical examination",
       "n": 22
      },
      {
-      "src": "files/slides/semio-resp-exam/24.jpg",
+      "src": "files/slides/semio-resp-exam/24.webp",
       "lec": "Respiratory clinical examination",
       "n": 24
      }
@@ -372,22 +372,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-exam/24.jpg",
+      "src": "files/slides/semio-resp-exam/24.webp",
       "lec": "Respiratory clinical examination",
       "n": 24
      },
      {
-      "src": "files/slides/semio-resp-exam/25.jpg",
+      "src": "files/slides/semio-resp-exam/25.webp",
       "lec": "Respiratory clinical examination",
       "n": 25
      },
      {
-      "src": "files/slides/semio-resp-exam/23.jpg",
+      "src": "files/slides/semio-resp-exam/23.webp",
       "lec": "Respiratory clinical examination",
       "n": 23
      },
      {
-      "src": "files/slides/semio-resp-exam/27.jpg",
+      "src": "files/slides/semio-resp-exam/27.webp",
       "lec": "Respiratory clinical examination",
       "n": 27
      }
@@ -429,27 +429,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-syndromes/65.jpg",
+      "src": "files/slides/semio-resp-syndromes/65.webp",
       "lec": "Thoracic syndromes",
       "n": 65
      },
      {
-      "src": "files/slides/semio-resp-syndromes/66.jpg",
+      "src": "files/slides/semio-resp-syndromes/66.webp",
       "lec": "Thoracic syndromes",
       "n": 66
      },
      {
-      "src": "files/slides/semio-resp-syndromes/70.jpg",
+      "src": "files/slides/semio-resp-syndromes/70.webp",
       "lec": "Thoracic syndromes",
       "n": 70
      },
      {
-      "src": "files/slides/semio-resp-syndromes/71.jpg",
+      "src": "files/slides/semio-resp-syndromes/71.webp",
       "lec": "Thoracic syndromes",
       "n": 71
      },
      {
-      "src": "files/slides/semio-cv-rhf/17.jpg",
+      "src": "files/slides/semio-cv-rhf/17.webp",
       "lec": "Right heart failure",
       "n": 17
      }
@@ -473,12 +473,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-syndromes/66.jpg",
+      "src": "files/slides/semio-resp-syndromes/66.webp",
       "lec": "Thoracic syndromes",
       "n": 66
      },
      {
-      "src": "files/slides/semio-resp-syndromes/67.jpg",
+      "src": "files/slides/semio-resp-syndromes/67.webp",
       "lec": "Thoracic syndromes",
       "n": 67
      }
@@ -507,17 +507,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-syndromes/73.jpg",
+      "src": "files/slides/semio-resp-syndromes/73.webp",
       "lec": "Thoracic syndromes",
       "n": 73
      },
      {
-      "src": "files/slides/semio-resp-syndromes/75.jpg",
+      "src": "files/slides/semio-resp-syndromes/75.webp",
       "lec": "Thoracic syndromes",
       "n": 75
      },
      {
-      "src": "files/slides/semio-resp-syndromes/71.jpg",
+      "src": "files/slides/semio-resp-syndromes/71.webp",
       "lec": "Thoracic syndromes",
       "n": 71
      }
@@ -541,27 +541,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-syndromes/04.jpg",
+      "src": "files/slides/semio-resp-syndromes/04.webp",
       "lec": "Thoracic syndromes",
       "n": 4
      },
      {
-      "src": "files/slides/semio-resp-syndromes/37.jpg",
+      "src": "files/slides/semio-resp-syndromes/37.webp",
       "lec": "Thoracic syndromes",
       "n": 37
      },
      {
-      "src": "files/slides/semio-resp-exam/35.jpg",
+      "src": "files/slides/semio-resp-exam/35.webp",
       "lec": "Respiratory clinical examination",
       "n": 35
      },
      {
-      "src": "files/slides/semio-resp-syndromes/27.jpg",
+      "src": "files/slides/semio-resp-syndromes/27.webp",
       "lec": "Thoracic syndromes",
       "n": 27
      },
      {
-      "src": "files/slides/semio-resp-syndromes/46.jpg",
+      "src": "files/slides/semio-resp-syndromes/46.webp",
       "lec": "Thoracic syndromes",
       "n": 46
      }
@@ -585,17 +585,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-syndromes/13.jpg",
+      "src": "files/slides/semio-resp-syndromes/13.webp",
       "lec": "Thoracic syndromes",
       "n": 13
      },
      {
-      "src": "files/slides/semio-resp-syndromes/16.jpg",
+      "src": "files/slides/semio-resp-syndromes/16.webp",
       "lec": "Thoracic syndromes",
       "n": 16
      },
      {
-      "src": "files/slides/semio-resp-syndromes/17.jpg",
+      "src": "files/slides/semio-resp-syndromes/17.webp",
       "lec": "Thoracic syndromes",
       "n": 17
      }
@@ -643,27 +643,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-syndromes/26.jpg",
+      "src": "files/slides/semio-resp-syndromes/26.webp",
       "lec": "Thoracic syndromes",
       "n": 26
      },
      {
-      "src": "files/slides/semio-resp-syndromes/27.jpg",
+      "src": "files/slides/semio-resp-syndromes/27.webp",
       "lec": "Thoracic syndromes",
       "n": 27
      },
      {
-      "src": "files/slides/semio-resp-symptoms/49.jpg",
+      "src": "files/slides/semio-resp-symptoms/49.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 49
      },
      {
-      "src": "files/slides/semio-resp-exam/42.jpg",
+      "src": "files/slides/semio-resp-exam/42.webp",
       "lec": "Respiratory clinical examination",
       "n": 42
      },
      {
-      "src": "files/slides/semio-resp-syndromes/03.jpg",
+      "src": "files/slides/semio-resp-syndromes/03.webp",
       "lec": "Thoracic syndromes",
       "n": 3
      }
@@ -687,17 +687,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-syndromes/27.jpg",
+      "src": "files/slides/semio-resp-syndromes/27.webp",
       "lec": "Thoracic syndromes",
       "n": 27
      },
      {
-      "src": "files/slides/semio-resp-exam/31.jpg",
+      "src": "files/slides/semio-resp-exam/31.webp",
       "lec": "Respiratory clinical examination",
       "n": 31
      },
      {
-      "src": "files/slides/semio-resp-exam/35.jpg",
+      "src": "files/slides/semio-resp-exam/35.webp",
       "lec": "Respiratory clinical examination",
       "n": 35
      }
@@ -725,22 +725,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-syndromes/28.jpg",
+      "src": "files/slides/semio-resp-syndromes/28.webp",
       "lec": "Thoracic syndromes",
       "n": 28
      },
      {
-      "src": "files/slides/semio-resp-syndromes/29.jpg",
+      "src": "files/slides/semio-resp-syndromes/29.webp",
       "lec": "Thoracic syndromes",
       "n": 29
      },
      {
-      "src": "files/slides/semio-resp-syndromes/06.jpg",
+      "src": "files/slides/semio-resp-syndromes/06.webp",
       "lec": "Thoracic syndromes",
       "n": 6
      },
      {
-      "src": "files/slides/semio-resp-syndromes/38.jpg",
+      "src": "files/slides/semio-resp-syndromes/38.webp",
       "lec": "Thoracic syndromes",
       "n": 38
      }
@@ -768,12 +768,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-syndromes/23.jpg",
+      "src": "files/slides/semio-resp-syndromes/23.webp",
       "lec": "Thoracic syndromes",
       "n": 23
      },
      {
-      "src": "files/slides/semio-resp-syndromes/22.jpg",
+      "src": "files/slides/semio-resp-syndromes/22.webp",
       "lec": "Thoracic syndromes",
       "n": 22
      }
@@ -797,12 +797,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-syndromes/31.jpg",
+      "src": "files/slides/semio-resp-syndromes/31.webp",
       "lec": "Thoracic syndromes",
       "n": 31
      },
      {
-      "src": "files/slides/semio-resp-syndromes/42.jpg",
+      "src": "files/slides/semio-resp-syndromes/42.webp",
       "lec": "Thoracic syndromes",
       "n": 42
      }
@@ -850,22 +850,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-intro/14.jpg",
+      "src": "files/slides/semio-cv-intro/14.webp",
       "lec": "Cardiovascular semiology: introduction",
       "n": 14
      },
      {
-      "src": "files/slides/semio-cv-intro/15.jpg",
+      "src": "files/slides/semio-cv-intro/15.webp",
       "lec": "Cardiovascular semiology: introduction",
       "n": 15
      },
      {
-      "src": "files/slides/semio-cv-intro/16.jpg",
+      "src": "files/slides/semio-cv-intro/16.webp",
       "lec": "Cardiovascular semiology: introduction",
       "n": 16
      },
      {
-      "src": "files/slides/semio-cv-intro/09.jpg",
+      "src": "files/slides/semio-cv-intro/09.webp",
       "lec": "Cardiovascular semiology: introduction",
       "n": 9
      }
@@ -889,17 +889,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-intro/14.jpg",
+      "src": "files/slides/semio-cv-intro/14.webp",
       "lec": "Cardiovascular semiology: introduction",
       "n": 14
      },
      {
-      "src": "files/slides/semio-cv-intro/15.jpg",
+      "src": "files/slides/semio-cv-intro/15.webp",
       "lec": "Cardiovascular semiology: introduction",
       "n": 15
      },
      {
-      "src": "files/slides/semio-cv-intro/16.jpg",
+      "src": "files/slides/semio-cv-intro/16.webp",
       "lec": "Cardiovascular semiology: introduction",
       "n": 16
      }
@@ -923,12 +923,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-intro/10.jpg",
+      "src": "files/slides/semio-cv-intro/10.webp",
       "lec": "Cardiovascular semiology: introduction",
       "n": 10
      },
      {
-      "src": "files/slides/semio-cv-intro/14.jpg",
+      "src": "files/slides/semio-cv-intro/14.webp",
       "lec": "Cardiovascular semiology: introduction",
       "n": 14
      }
@@ -956,22 +956,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-onsite/13.jpg",
+      "src": "files/slides/semio-cv-onsite/13.webp",
       "lec": "Cardiovascular on site revision",
       "n": 13
      },
      {
-      "src": "files/slides/semio-cv-onsite/15.jpg",
+      "src": "files/slides/semio-cv-onsite/15.webp",
       "lec": "Cardiovascular on site revision",
       "n": 15
      },
      {
-      "src": "files/slides/semio-cv-onsite/20.jpg",
+      "src": "files/slides/semio-cv-onsite/20.webp",
       "lec": "Cardiovascular on site revision",
       "n": 20
      },
      {
-      "src": "files/slides/semio-cv-onsite/25.jpg",
+      "src": "files/slides/semio-cv-onsite/25.webp",
       "lec": "Cardiovascular on site revision",
       "n": 25
      }
@@ -1015,27 +1015,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-lhf/02.jpg",
+      "src": "files/slides/semio-cv-lhf/02.webp",
       "lec": "Left heart failure",
       "n": 2
      },
      {
-      "src": "files/slides/semio-cv-lhf/22.jpg",
+      "src": "files/slides/semio-cv-lhf/22.webp",
       "lec": "Left heart failure",
       "n": 22
      },
      {
-      "src": "files/slides/semio-resp-exam/42.jpg",
+      "src": "files/slides/semio-resp-exam/42.webp",
       "lec": "Respiratory clinical examination",
       "n": 42
      },
      {
-      "src": "files/slides/semio-resp-exam/40.jpg",
+      "src": "files/slides/semio-resp-exam/40.webp",
       "lec": "Respiratory clinical examination",
       "n": 40
      },
      {
-      "src": "files/slides/semio-cv-rhf/20.jpg",
+      "src": "files/slides/semio-cv-rhf/20.webp",
       "lec": "Right heart failure",
       "n": 20
      }
@@ -1059,12 +1059,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-lhf/06.jpg",
+      "src": "files/slides/semio-cv-lhf/06.webp",
       "lec": "Left heart failure",
       "n": 6
      },
      {
-      "src": "files/slides/semio-cv-lhf/07.jpg",
+      "src": "files/slides/semio-cv-lhf/07.webp",
       "lec": "Left heart failure",
       "n": 7
      }
@@ -1088,17 +1088,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-lhf/23.jpg",
+      "src": "files/slides/semio-cv-lhf/23.webp",
       "lec": "Left heart failure",
       "n": 23
      },
      {
-      "src": "files/slides/semio-cv-lhf/24.jpg",
+      "src": "files/slides/semio-cv-lhf/24.webp",
       "lec": "Left heart failure",
       "n": 24
      },
      {
-      "src": "files/slides/semio-resp-symptoms/57.jpg",
+      "src": "files/slides/semio-resp-symptoms/57.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 57
      }
@@ -1127,12 +1127,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-lhf/24.jpg",
+      "src": "files/slides/semio-cv-lhf/24.webp",
       "lec": "Left heart failure",
       "n": 24
      },
      {
-      "src": "files/slides/semio-cv-revision/13.jpg",
+      "src": "files/slides/semio-cv-revision/13.webp",
       "lec": "Cardiovascular revision",
       "n": 13
      }
@@ -1156,12 +1156,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-lhf/16.jpg",
+      "src": "files/slides/semio-cv-lhf/16.webp",
       "lec": "Left heart failure",
       "n": 16
      },
      {
-      "src": "files/slides/semio-cv-lhf/11.jpg",
+      "src": "files/slides/semio-cv-lhf/11.webp",
       "lec": "Left heart failure",
       "n": 11
      }
@@ -1205,22 +1205,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-rhf/17.jpg",
+      "src": "files/slides/semio-cv-rhf/17.webp",
       "lec": "Right heart failure",
       "n": 17
      },
      {
-      "src": "files/slides/semio-cv-rhf/20.jpg",
+      "src": "files/slides/semio-cv-rhf/20.webp",
       "lec": "Right heart failure",
       "n": 20
      },
      {
-      "src": "files/slides/semio-cv-intro/17.jpg",
+      "src": "files/slides/semio-cv-intro/17.webp",
       "lec": "Cardiovascular semiology: introduction",
       "n": 17
      },
      {
-      "src": "files/slides/semio-resp-syndromes/70.jpg",
+      "src": "files/slides/semio-resp-syndromes/70.webp",
       "lec": "Thoracic syndromes",
       "n": 70
      }
@@ -1244,7 +1244,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-rhf/05.jpg",
+      "src": "files/slides/semio-cv-rhf/05.webp",
       "lec": "Right heart failure",
       "n": 5
      }
@@ -1268,7 +1268,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-intro/12.jpg",
+      "src": "files/slides/semio-cv-intro/12.webp",
       "lec": "Cardiovascular semiology: introduction",
       "n": 12
      }
@@ -1292,12 +1292,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-intro/19.jpg",
+      "src": "files/slides/semio-cv-intro/19.webp",
       "lec": "Cardiovascular semiology: introduction",
       "n": 19
      },
      {
-      "src": "files/slides/semio-cv-intro/17.jpg",
+      "src": "files/slides/semio-cv-intro/17.webp",
       "lec": "Cardiovascular semiology: introduction",
       "n": 17
      }
@@ -1325,17 +1325,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-rhf/09.jpg",
+      "src": "files/slides/semio-cv-rhf/09.webp",
       "lec": "Right heart failure",
       "n": 9
      },
      {
-      "src": "files/slides/semio-cv-rhf/08.jpg",
+      "src": "files/slides/semio-cv-rhf/08.webp",
       "lec": "Right heart failure",
       "n": 8
      },
      {
-      "src": "files/slides/semio-cv-rhf/05.jpg",
+      "src": "files/slides/semio-cv-rhf/05.webp",
       "lec": "Right heart failure",
       "n": 5
      }
@@ -1379,32 +1379,32 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-angina/21.jpg",
+      "src": "files/slides/semio-cv-angina/21.webp",
       "lec": "Angina pectoris",
       "n": 21
      },
      {
-      "src": "files/slides/semio-cv-angina/24.jpg",
+      "src": "files/slides/semio-cv-angina/24.webp",
       "lec": "Angina pectoris",
       "n": 24
      },
      {
-      "src": "files/slides/semio-cv-revision/22.jpg",
+      "src": "files/slides/semio-cv-revision/22.webp",
       "lec": "Cardiovascular revision",
       "n": 22
      },
      {
-      "src": "files/slides/semio-cv-angina/18.jpg",
+      "src": "files/slides/semio-cv-angina/18.webp",
       "lec": "Angina pectoris",
       "n": 18
      },
      {
-      "src": "files/slides/semio-cv-angina/13.jpg",
+      "src": "files/slides/semio-cv-angina/13.webp",
       "lec": "Angina pectoris",
       "n": 13
      },
      {
-      "src": "files/slides/biochem-cardiac/04.jpg",
+      "src": "files/slides/biochem-cardiac/04.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 4
      }
@@ -1428,17 +1428,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-angina/24.jpg",
+      "src": "files/slides/semio-cv-angina/24.webp",
       "lec": "Angina pectoris",
       "n": 24
      },
      {
-      "src": "files/slides/semio-cv-angina/21.jpg",
+      "src": "files/slides/semio-cv-angina/21.webp",
       "lec": "Angina pectoris",
       "n": 21
      },
      {
-      "src": "files/slides/semio-cv-revision/22.jpg",
+      "src": "files/slides/semio-cv-revision/22.webp",
       "lec": "Cardiovascular revision",
       "n": 22
      }
@@ -1462,27 +1462,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-angina/21.jpg",
+      "src": "files/slides/semio-cv-angina/21.webp",
       "lec": "Angina pectoris",
       "n": 21
      },
      {
-      "src": "files/slides/semio-cv-revision/18.jpg",
+      "src": "files/slides/semio-cv-revision/18.webp",
       "lec": "Cardiovascular revision",
       "n": 18
      },
      {
-      "src": "files/slides/semio-cv-angina/18.jpg",
+      "src": "files/slides/semio-cv-angina/18.webp",
       "lec": "Angina pectoris",
       "n": 18
      },
      {
-      "src": "files/slides/semio-cv-angina/06.jpg",
+      "src": "files/slides/semio-cv-angina/06.webp",
       "lec": "Angina pectoris",
       "n": 6
      },
      {
-      "src": "files/slides/semio-cv-onsite/09.jpg",
+      "src": "files/slides/semio-cv-onsite/09.webp",
       "lec": "Cardiovascular on site revision",
       "n": 9
      }
@@ -1506,22 +1506,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-angina/25.jpg",
+      "src": "files/slides/semio-cv-angina/25.webp",
       "lec": "Angina pectoris",
       "n": 25
      },
      {
-      "src": "files/slides/semio-cv-onsite/09.jpg",
+      "src": "files/slides/semio-cv-onsite/09.webp",
       "lec": "Cardiovascular on site revision",
       "n": 9
      },
      {
-      "src": "files/slides/semio-cv-revision/28.jpg",
+      "src": "files/slides/semio-cv-revision/28.webp",
       "lec": "Cardiovascular revision",
       "n": 28
      },
      {
-      "src": "files/slides/semio-cv-angina/06.jpg",
+      "src": "files/slides/semio-cv-angina/06.webp",
       "lec": "Angina pectoris",
       "n": 6
      }
@@ -1545,12 +1545,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-angina/20.jpg",
+      "src": "files/slides/semio-cv-angina/20.webp",
       "lec": "Angina pectoris",
       "n": 20
      },
      {
-      "src": "files/slides/semio-cv-angina/13.jpg",
+      "src": "files/slides/semio-cv-angina/13.webp",
       "lec": "Angina pectoris",
       "n": 13
      }
@@ -1598,12 +1598,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-arrhythmia/27.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/27.webp",
       "lec": "Arrhythmias",
       "n": 27
      },
      {
-      "src": "files/slides/semio-cv-arrhythmia/16.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/16.webp",
       "lec": "Arrhythmias",
       "n": 16
      }
@@ -1627,12 +1627,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-arrhythmia/27.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/27.webp",
       "lec": "Arrhythmias",
       "n": 27
      },
      {
-      "src": "files/slides/semio-cv-arrhythmia/19.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/19.webp",
       "lec": "Arrhythmias",
       "n": 19
      }
@@ -1660,27 +1660,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-onsite/16.jpg",
+      "src": "files/slides/semio-cv-onsite/16.webp",
       "lec": "Cardiovascular on site revision",
       "n": 16
      },
      {
-      "src": "files/slides/semio-cv-onsite/19.jpg",
+      "src": "files/slides/semio-cv-onsite/19.webp",
       "lec": "Cardiovascular on site revision",
       "n": 19
      },
      {
-      "src": "files/slides/semio-cv-onsite/21.jpg",
+      "src": "files/slides/semio-cv-onsite/21.webp",
       "lec": "Cardiovascular on site revision",
       "n": 21
      },
      {
-      "src": "files/slides/semio-cv-onsite/25.jpg",
+      "src": "files/slides/semio-cv-onsite/25.webp",
       "lec": "Cardiovascular on site revision",
       "n": 25
      },
      {
-      "src": "files/slides/semio-cv-onsite/13.jpg",
+      "src": "files/slides/semio-cv-onsite/13.webp",
       "lec": "Cardiovascular on site revision",
       "n": 13
      }
@@ -1704,12 +1704,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-arrhythmia/20.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/20.webp",
       "lec": "Arrhythmias",
       "n": 20
      },
      {
-      "src": "files/slides/semio-cv-arrhythmia/24.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/24.webp",
       "lec": "Arrhythmias",
       "n": 24
      }
@@ -1733,17 +1733,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-arrhythmia/20.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/20.webp",
       "lec": "Arrhythmias",
       "n": 20
      },
      {
-      "src": "files/slides/semio-cv-arrhythmia/19.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/19.webp",
       "lec": "Arrhythmias",
       "n": 19
      },
      {
-      "src": "files/slides/semio-cv-arrhythmia/28.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/28.webp",
       "lec": "Arrhythmias",
       "n": 28
      }
@@ -1787,22 +1787,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-angina/14.jpg",
+      "src": "files/slides/semio-cv-angina/14.webp",
       "lec": "Angina pectoris",
       "n": 14
      },
      {
-      "src": "files/slides/semio-cv-revision/25.jpg",
+      "src": "files/slides/semio-cv-revision/25.webp",
       "lec": "Cardiovascular revision",
       "n": 25
      },
      {
-      "src": "files/slides/semio-cv-angina/13.jpg",
+      "src": "files/slides/semio-cv-angina/13.webp",
       "lec": "Angina pectoris",
       "n": 13
      },
      {
-      "src": "files/slides/semio-cv-revision/26.jpg",
+      "src": "files/slides/semio-cv-revision/26.webp",
       "lec": "Cardiovascular revision",
       "n": 26
      }
@@ -1826,22 +1826,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-revision/24.jpg",
+      "src": "files/slides/semio-cv-revision/24.webp",
       "lec": "Cardiovascular revision",
       "n": 24
      },
      {
-      "src": "files/slides/semio-cv-revision/25.jpg",
+      "src": "files/slides/semio-cv-revision/25.webp",
       "lec": "Cardiovascular revision",
       "n": 25
      },
      {
-      "src": "files/slides/semio-cv-angina/14.jpg",
+      "src": "files/slides/semio-cv-angina/14.webp",
       "lec": "Angina pectoris",
       "n": 14
      },
      {
-      "src": "files/slides/semio-cv-angina/21.jpg",
+      "src": "files/slides/semio-cv-angina/21.webp",
       "lec": "Angina pectoris",
       "n": 21
      }
@@ -1865,17 +1865,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-revision/17.jpg",
+      "src": "files/slides/semio-cv-revision/17.webp",
       "lec": "Cardiovascular revision",
       "n": 17
      },
      {
-      "src": "files/slides/semio-cv-arrhythmia/22.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/22.webp",
       "lec": "Arrhythmias",
       "n": 22
      },
      {
-      "src": "files/slides/semio-cv-revision/19.jpg",
+      "src": "files/slides/semio-cv-revision/19.webp",
       "lec": "Cardiovascular revision",
       "n": 19
      }
@@ -1904,17 +1904,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-angina/06.jpg",
+      "src": "files/slides/semio-cv-angina/06.webp",
       "lec": "Angina pectoris",
       "n": 6
      },
      {
-      "src": "files/slides/semio-cv-angina/13.jpg",
+      "src": "files/slides/semio-cv-angina/13.webp",
       "lec": "Angina pectoris",
       "n": 13
      },
      {
-      "src": "files/slides/semio-cv-angina/21.jpg",
+      "src": "files/slides/semio-cv-angina/21.webp",
       "lec": "Angina pectoris",
       "n": 21
      }
@@ -1938,7 +1938,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-revision/27.jpg",
+      "src": "files/slides/semio-cv-revision/27.webp",
       "lec": "Cardiovascular revision",
       "n": 27
      }
@@ -1982,22 +1982,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-onsite/25.jpg",
+      "src": "files/slides/semio-cv-onsite/25.webp",
       "lec": "Cardiovascular on site revision",
       "n": 25
      },
      {
-      "src": "files/slides/semio-cv-onsite/23.jpg",
+      "src": "files/slides/semio-cv-onsite/23.webp",
       "lec": "Cardiovascular on site revision",
       "n": 23
      },
      {
-      "src": "files/slides/semio-cv-onsite/24.jpg",
+      "src": "files/slides/semio-cv-onsite/24.webp",
       "lec": "Cardiovascular on site revision",
       "n": 24
      },
      {
-      "src": "files/slides/semio-cv-onsite/16.jpg",
+      "src": "files/slides/semio-cv-onsite/16.webp",
       "lec": "Cardiovascular on site revision",
       "n": 16
      }
@@ -2021,7 +2021,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-onsite/19.jpg",
+      "src": "files/slides/semio-cv-onsite/19.webp",
       "lec": "Cardiovascular on site revision",
       "n": 19
      }
@@ -2045,17 +2045,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-onsite/05.jpg",
+      "src": "files/slides/semio-cv-onsite/05.webp",
       "lec": "Cardiovascular on site revision",
       "n": 5
      },
      {
-      "src": "files/slides/semio-cv-onsite/06.jpg",
+      "src": "files/slides/semio-cv-onsite/06.webp",
       "lec": "Cardiovascular on site revision",
       "n": 6
      },
      {
-      "src": "files/slides/semio-cv-onsite/07.jpg",
+      "src": "files/slides/semio-cv-onsite/07.webp",
       "lec": "Cardiovascular on site revision",
       "n": 7
      }
@@ -2079,17 +2079,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-lhf/06.jpg",
+      "src": "files/slides/semio-cv-lhf/06.webp",
       "lec": "Left heart failure",
       "n": 6
      },
      {
-      "src": "files/slides/semio-cv-lhf/15.jpg",
+      "src": "files/slides/semio-cv-lhf/15.webp",
       "lec": "Left heart failure",
       "n": 15
      },
      {
-      "src": "files/slides/semio-cv-angina/07.jpg",
+      "src": "files/slides/semio-cv-angina/07.webp",
       "lec": "Angina pectoris",
       "n": 7
      }
@@ -2113,7 +2113,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-onsite/24.jpg",
+      "src": "files/slides/semio-cv-onsite/24.webp",
       "lec": "Cardiovascular on site revision",
       "n": 24
      }

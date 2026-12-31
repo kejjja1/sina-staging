@@ -39,7 +39,7 @@
 
   /* ---------- public beta week (edit these three values only) ----------
      from/until: ISO dates with time zone. collect: the collector web-app URL (empty = nothing is ever sent). */
-  var BETA = { from: "2026-11-21T00:00:00Z", until: "2026-11-28T23:59:59Z", collect: "https://script.google.com/macros/s/AKfycbw0doYk8YLCITfSVKlMJz5bHaHiRkxQCkJvK8ysFUNPcWa72EcZQDmo30vY4Z40ypzIxw/exec" };
+  var BETA = { from: "2026-11-21T00:00:00Z", until: "2026-11-28T23:59:59Z", collect: "" };   /* the beta week is over: nothing more is sent */
   var SEND_GRACE = 3 * 86400000;
   function UNTILms() { return Date.parse(BETA.until); }
   function closed(now) { return (now || Date.now()) > UNTILms(); }

@@ -27,22 +27,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/32.jpg",
+      "src": "files/slides/biochem-thyroid/32.webp",
       "lec": "Thyroid hormones",
       "n": 32
      },
      {
-      "src": "files/slides/biochem-thyroid/30.jpg",
+      "src": "files/slides/biochem-thyroid/30.webp",
       "lec": "Thyroid hormones",
       "n": 30
      },
      {
-      "src": "files/slides/fa-endocrine/42.jpg",
+      "src": "files/slides/fa-endocrine/42.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 42
      },
      {
-      "src": "files/slides/fa-endocrine/41.jpg",
+      "src": "files/slides/fa-endocrine/41.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 41
      }
@@ -85,22 +85,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-endocrine/24.jpg",
+      "src": "files/slides/fa-endocrine/24.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 24
      },
      {
-      "src": "files/slides/fa-endocrine/18.jpg",
+      "src": "files/slides/fa-endocrine/18.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 18
      },
      {
-      "src": "files/slides/biochem-water/30.jpg",
+      "src": "files/slides/biochem-water/30.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 30
      },
      {
-      "src": "files/slides/biochem-water/29.jpg",
+      "src": "files/slides/biochem-water/29.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 29
      }
@@ -143,22 +143,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-lipids/11.jpg",
+      "src": "files/slides/biochem-lipids/11.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-lipids/16.jpg",
+      "src": "files/slides/biochem-lipids/16.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 16
      },
      {
-      "src": "files/slides/fa-digestive/22.jpg",
+      "src": "files/slides/fa-digestive/22.webp",
       "lec": "Digestive and nutrition function",
       "n": 22
      },
      {
-      "src": "files/slides/fa-digestive/41.jpg",
+      "src": "files/slides/fa-digestive/41.webp",
       "lec": "Digestive and nutrition function",
       "n": 41
      }
@@ -201,27 +201,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/20.jpg",
+      "src": "files/slides/biochem-hepatic/20.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 20
      },
      {
-      "src": "files/slides/biochem-hepatic/22.jpg",
+      "src": "files/slides/biochem-hepatic/22.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 22
      },
      {
-      "src": "files/slides/fa-renal/36.jpg",
+      "src": "files/slides/fa-renal/36.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 36
      },
      {
-      "src": "files/slides/fa-renal/39.jpg",
+      "src": "files/slides/fa-renal/39.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 39
      },
      {
-      "src": "files/slides/fa-renal/58.jpg",
+      "src": "files/slides/fa-renal/58.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 58
      }
@@ -264,22 +264,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-bleeding/10.jpg",
+      "src": "files/slides/semio-gi-bleeding/10.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 10
      },
      {
-      "src": "files/slides/semio-gi-bleeding/07.jpg",
+      "src": "files/slides/semio-gi-bleeding/07.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 7
      },
      {
-      "src": "files/slides/fa-case-gi-bleeding/09.jpg",
+      "src": "files/slides/fa-case-gi-bleeding/09.webp",
       "lec": "Case study: massive upper GI bleeding",
       "n": 9
      },
      {
-      "src": "files/slides/fa-case-gi-bleeding/11.jpg",
+      "src": "files/slides/fa-case-gi-bleeding/11.webp",
       "lec": "Case study: massive upper GI bleeding",
       "n": 11
      }

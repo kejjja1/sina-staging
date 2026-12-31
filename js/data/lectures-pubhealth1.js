@@ -223,7 +223,7 @@ SINA.lectures["pubhealth1-intro"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/10.jpg",
+     "src": "files/slides/pubhealth1-intro/10.webp",
      "lec": "Introduction to public health",
      "n": 10
     }
@@ -258,12 +258,12 @@ SINA.lectures["pubhealth1-intro"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/10.jpg",
+     "src": "files/slides/pubhealth1-intro/10.webp",
      "lec": "Introduction to public health",
      "n": 10
     },
     {
-     "src": "files/slides/pubhealth1-intro/13.jpg",
+     "src": "files/slides/pubhealth1-intro/13.webp",
      "lec": "Introduction to public health",
      "n": 13
     }
@@ -300,7 +300,7 @@ SINA.lectures["pubhealth1-intro"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/12.jpg",
+     "src": "files/slides/pubhealth1-intro/12.webp",
      "lec": "Introduction to public health",
      "n": 12
     }
@@ -332,7 +332,7 @@ SINA.lectures["pubhealth1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/16.jpg",
+     "src": "files/slides/pubhealth1-intro/16.webp",
      "lec": "Introduction to public health",
      "n": 16
     }
@@ -371,7 +371,7 @@ SINA.lectures["pubhealth1-intro"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/09.jpg",
+     "src": "files/slides/pubhealth1-intro/09.webp",
      "lec": "Introduction to public health",
      "n": 9
     }
@@ -407,7 +407,7 @@ SINA.lectures["pubhealth1-intro"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/09.jpg",
+     "src": "files/slides/pubhealth1-intro/09.webp",
      "lec": "Introduction to public health",
      "n": 9
     }
@@ -449,7 +449,7 @@ SINA.lectures["pubhealth1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/17.jpg",
+     "src": "files/slides/pubhealth1-intro/17.webp",
      "lec": "Introduction to public health",
      "n": 17
     }
@@ -487,7 +487,7 @@ SINA.lectures["pubhealth1-intro"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/16.jpg",
+     "src": "files/slides/pubhealth1-intro/16.webp",
      "lec": "Introduction to public health",
      "n": 16
     }
@@ -532,7 +532,7 @@ SINA.lectures["pubhealth1-intro"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/16.jpg",
+     "src": "files/slides/pubhealth1-intro/16.webp",
      "lec": "Introduction to public health",
      "n": 16
     }
@@ -568,7 +568,7 @@ SINA.lectures["pubhealth1-intro"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/16.jpg",
+     "src": "files/slides/pubhealth1-intro/16.webp",
      "lec": "Introduction to public health",
      "n": 16
     }
@@ -600,7 +600,7 @@ SINA.lectures["pubhealth1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/16.jpg",
+     "src": "files/slides/pubhealth1-intro/16.webp",
      "lec": "Introduction to public health",
      "n": 16
     }
@@ -635,7 +635,7 @@ SINA.lectures["pubhealth1-intro"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/21.jpg",
+     "src": "files/slides/pubhealth1-intro/21.webp",
      "lec": "Introduction to public health",
      "n": 21
     }
@@ -671,7 +671,7 @@ SINA.lectures["pubhealth1-intro"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/22.jpg",
+     "src": "files/slides/pubhealth1-intro/22.webp",
      "lec": "Introduction to public health",
      "n": 22
     }
@@ -741,7 +741,7 @@ SINA.lectures["pubhealth1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/19.jpg",
+     "src": "files/slides/pubhealth1-intro/19.webp",
      "lec": "Introduction to public health",
      "n": 19
     }
@@ -804,7 +804,7 @@ SINA.lectures["pubhealth1-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/26.jpg",
+     "src": "files/slides/pubhealth1-intro/26.webp",
      "lec": "Introduction to public health",
      "n": 26
     }
@@ -845,7 +845,7 @@ SINA.lectures["pubhealth1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/27.jpg",
+     "src": "files/slides/pubhealth1-intro/27.webp",
      "lec": "Introduction to public health",
      "n": 27
     }
@@ -885,12 +885,12 @@ SINA.lectures["pubhealth1-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/28.jpg",
+     "src": "files/slides/pubhealth1-intro/28.webp",
      "lec": "Introduction to public health",
      "n": 28
     },
     {
-     "src": "files/slides/pubhealth1-intro/29.jpg",
+     "src": "files/slides/pubhealth1-intro/29.webp",
      "lec": "Introduction to public health",
      "n": 29
     }
@@ -926,12 +926,12 @@ SINA.lectures["pubhealth1-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/28.jpg",
+     "src": "files/slides/pubhealth1-intro/28.webp",
      "lec": "Introduction to public health",
      "n": 28
     },
     {
-     "src": "files/slides/pubhealth1-intro/29.jpg",
+     "src": "files/slides/pubhealth1-intro/29.webp",
      "lec": "Introduction to public health",
      "n": 29
     }
@@ -967,7 +967,7 @@ SINA.lectures["pubhealth1-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/28.jpg",
+     "src": "files/slides/pubhealth1-intro/28.webp",
      "lec": "Introduction to public health",
      "n": 28
     }
@@ -1007,7 +1007,7 @@ SINA.lectures["pubhealth1-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/28.jpg",
+     "src": "files/slides/pubhealth1-intro/28.webp",
      "lec": "Introduction to public health",
      "n": 28
     }
@@ -1039,7 +1039,7 @@ SINA.lectures["pubhealth1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/21.jpg",
+     "src": "files/slides/pubhealth1-intro/21.webp",
      "lec": "Introduction to public health",
      "n": 21
     }
@@ -1074,7 +1074,7 @@ SINA.lectures["pubhealth1-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/28.jpg",
+     "src": "files/slides/pubhealth1-intro/28.webp",
      "lec": "Introduction to public health",
      "n": 28
     }
@@ -1115,7 +1115,7 @@ SINA.lectures["pubhealth1-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/29.jpg",
+     "src": "files/slides/pubhealth1-intro/29.webp",
      "lec": "Introduction to public health",
      "n": 29
     }
@@ -1156,7 +1156,7 @@ SINA.lectures["pubhealth1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/30.jpg",
+     "src": "files/slides/pubhealth1-intro/30.webp",
      "lec": "Introduction to public health",
      "n": 30
     }
@@ -1192,7 +1192,7 @@ SINA.lectures["pubhealth1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/53.jpg",
+     "src": "files/slides/pubhealth1-intro/53.webp",
      "lec": "Introduction to public health",
      "n": 53
     }
@@ -1228,7 +1228,7 @@ SINA.lectures["pubhealth1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/47.jpg",
+     "src": "files/slides/pubhealth1-intro/47.webp",
      "lec": "Introduction to public health",
      "n": 47
     }
@@ -1264,7 +1264,7 @@ SINA.lectures["pubhealth1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/51.jpg",
+     "src": "files/slides/pubhealth1-intro/51.webp",
      "lec": "Introduction to public health",
      "n": 51
     }
@@ -1295,7 +1295,7 @@ SINA.lectures["pubhealth1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/22.jpg",
+     "src": "files/slides/pubhealth1-intro/22.webp",
      "lec": "Introduction to public health",
      "n": 22
     }
@@ -1334,7 +1334,7 @@ SINA.lectures["pubhealth1-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/31.jpg",
+     "src": "files/slides/pubhealth1-intro/31.webp",
      "lec": "Introduction to public health",
      "n": 31
     }
@@ -1370,12 +1370,12 @@ SINA.lectures["pubhealth1-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/31.jpg",
+     "src": "files/slides/pubhealth1-intro/31.webp",
      "lec": "Introduction to public health",
      "n": 31
     },
     {
-     "src": "files/slides/pubhealth1-intro/32.jpg",
+     "src": "files/slides/pubhealth1-intro/32.webp",
      "lec": "Introduction to public health",
      "n": 32
     }
@@ -1411,7 +1411,7 @@ SINA.lectures["pubhealth1-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/34.jpg",
+     "src": "files/slides/pubhealth1-intro/34.webp",
      "lec": "Introduction to public health",
      "n": 34
     }
@@ -1448,7 +1448,7 @@ SINA.lectures["pubhealth1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/35.jpg",
+     "src": "files/slides/pubhealth1-intro/35.webp",
      "lec": "Introduction to public health",
      "n": 35
     }
@@ -1484,7 +1484,7 @@ SINA.lectures["pubhealth1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/55.jpg",
+     "src": "files/slides/pubhealth1-intro/55.webp",
      "lec": "Introduction to public health",
      "n": 55
     }
@@ -1520,7 +1520,7 @@ SINA.lectures["pubhealth1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/58.jpg",
+     "src": "files/slides/pubhealth1-intro/58.webp",
      "lec": "Introduction to public health",
      "n": 58
     }
@@ -1580,7 +1580,7 @@ SINA.lectures["pubhealth1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-intro/62.jpg",
+     "src": "files/slides/pubhealth1-intro/62.webp",
      "lec": "Introduction to public health",
      "n": 62
     }
@@ -1982,12 +1982,12 @@ SINA.lectures["pubhealth1-determinants"] = {
    },
    "slides": [
     {
-     "src": "files/slides/pubhealth1-determinants/04.jpg",
+     "src": "files/slides/pubhealth1-determinants/04.webp",
      "lec": "Determinants of health",
      "n": 4
     },
     {
-     "src": "files/slides/pubhealth1-determinants/07.jpg",
+     "src": "files/slides/pubhealth1-determinants/07.webp",
      "lec": "Determinants of health",
      "n": 7
     }
@@ -2070,12 +2070,12 @@ SINA.lectures["pubhealth1-determinants"] = {
    },
    "slides": [
     {
-     "src": "files/slides/pubhealth1-determinants/07.jpg",
+     "src": "files/slides/pubhealth1-determinants/07.webp",
      "lec": "Determinants of health",
      "n": 7
     },
     {
-     "src": "files/slides/pubhealth1-determinants/08.jpg",
+     "src": "files/slides/pubhealth1-determinants/08.webp",
      "lec": "Determinants of health",
      "n": 8
     }
@@ -2119,7 +2119,7 @@ SINA.lectures["pubhealth1-determinants"] = {
    },
    "slides": [
     {
-     "src": "files/slides/pubhealth1-determinants/04.jpg",
+     "src": "files/slides/pubhealth1-determinants/04.webp",
      "lec": "Determinants of health",
      "n": 4
     }
@@ -2197,7 +2197,7 @@ SINA.lectures["pubhealth1-determinants"] = {
    },
    "slides": [
     {
-     "src": "files/slides/pubhealth1-determinants/07.jpg",
+     "src": "files/slides/pubhealth1-determinants/07.webp",
      "lec": "Determinants of health",
      "n": 7
     }
@@ -2247,7 +2247,7 @@ SINA.lectures["pubhealth1-determinants"] = {
    },
    "slides": [
     {
-     "src": "files/slides/pubhealth1-determinants/19.jpg",
+     "src": "files/slides/pubhealth1-determinants/19.webp",
      "lec": "Determinants of health",
      "n": 19
     }
@@ -2297,7 +2297,7 @@ SINA.lectures["pubhealth1-determinants"] = {
    },
    "slides": [
     {
-     "src": "files/slides/pubhealth1-determinants/33.jpg",
+     "src": "files/slides/pubhealth1-determinants/33.webp",
      "lec": "Determinants of health",
      "n": 33
     }
@@ -2375,7 +2375,7 @@ SINA.lectures["pubhealth1-determinants"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-determinants/04.jpg",
+     "src": "files/slides/pubhealth1-determinants/04.webp",
      "lec": "Determinants of health",
      "n": 4
     }
@@ -2411,7 +2411,7 @@ SINA.lectures["pubhealth1-determinants"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-determinants/07.jpg",
+     "src": "files/slides/pubhealth1-determinants/07.webp",
      "lec": "Determinants of health",
      "n": 7
     }
@@ -2447,7 +2447,7 @@ SINA.lectures["pubhealth1-determinants"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-determinants/08.jpg",
+     "src": "files/slides/pubhealth1-determinants/08.webp",
      "lec": "Determinants of health",
      "n": 8
     }
@@ -2517,7 +2517,7 @@ SINA.lectures["pubhealth1-determinants"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-determinants/09.jpg",
+     "src": "files/slides/pubhealth1-determinants/09.webp",
      "lec": "Determinants of health",
      "n": 9
     }
@@ -2553,7 +2553,7 @@ SINA.lectures["pubhealth1-determinants"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-determinants/12.jpg",
+     "src": "files/slides/pubhealth1-determinants/12.webp",
      "lec": "Determinants of health",
      "n": 12
     }
@@ -2589,7 +2589,7 @@ SINA.lectures["pubhealth1-determinants"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-determinants/12.jpg",
+     "src": "files/slides/pubhealth1-determinants/12.webp",
      "lec": "Determinants of health",
      "n": 12
     }
@@ -2625,7 +2625,7 @@ SINA.lectures["pubhealth1-determinants"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-determinants/22.jpg",
+     "src": "files/slides/pubhealth1-determinants/22.webp",
      "lec": "Determinants of health",
      "n": 22
     }
@@ -2661,7 +2661,7 @@ SINA.lectures["pubhealth1-determinants"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-determinants/33.jpg",
+     "src": "files/slides/pubhealth1-determinants/33.webp",
      "lec": "Determinants of health",
      "n": 33
     }
@@ -2701,12 +2701,12 @@ SINA.lectures["pubhealth1-determinants"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-determinants/08.jpg",
+     "src": "files/slides/pubhealth1-determinants/08.webp",
      "lec": "Determinants of health",
      "n": 8
     },
     {
-     "src": "files/slides/pubhealth1-determinants/09.jpg",
+     "src": "files/slides/pubhealth1-determinants/09.webp",
      "lec": "Determinants of health",
      "n": 9
     }
@@ -2747,7 +2747,7 @@ SINA.lectures["pubhealth1-determinants"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-determinants/10.jpg",
+     "src": "files/slides/pubhealth1-determinants/10.webp",
      "lec": "Determinants of health",
      "n": 10
     }
@@ -2817,7 +2817,7 @@ SINA.lectures["pubhealth1-determinants"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-determinants/16.jpg",
+     "src": "files/slides/pubhealth1-determinants/16.webp",
      "lec": "Determinants of health",
      "n": 16
     }
@@ -2852,7 +2852,7 @@ SINA.lectures["pubhealth1-determinants"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-determinants/19.jpg",
+     "src": "files/slides/pubhealth1-determinants/19.webp",
      "lec": "Determinants of health",
      "n": 19
     }
@@ -2889,7 +2889,7 @@ SINA.lectures["pubhealth1-determinants"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-determinants/20.jpg",
+     "src": "files/slides/pubhealth1-determinants/20.webp",
      "lec": "Determinants of health",
      "n": 20
     }
@@ -2925,7 +2925,7 @@ SINA.lectures["pubhealth1-determinants"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-determinants/20.jpg",
+     "src": "files/slides/pubhealth1-determinants/20.webp",
      "lec": "Determinants of health",
      "n": 20
     }
@@ -2990,7 +2990,7 @@ SINA.lectures["pubhealth1-determinants"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-determinants/28.jpg",
+     "src": "files/slides/pubhealth1-determinants/28.webp",
      "lec": "Determinants of health",
      "n": 28
     }
@@ -3025,7 +3025,7 @@ SINA.lectures["pubhealth1-determinants"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-determinants/31.jpg",
+     "src": "files/slides/pubhealth1-determinants/31.webp",
      "lec": "Determinants of health",
      "n": 31
     }
@@ -3096,7 +3096,7 @@ SINA.lectures["pubhealth1-determinants"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-determinants/31.jpg",
+     "src": "files/slides/pubhealth1-determinants/31.webp",
      "lec": "Determinants of health",
      "n": 31
     }
@@ -3132,7 +3132,7 @@ SINA.lectures["pubhealth1-determinants"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-determinants/31.jpg",
+     "src": "files/slides/pubhealth1-determinants/31.webp",
      "lec": "Determinants of health",
      "n": 31
     }
@@ -3173,7 +3173,7 @@ SINA.lectures["pubhealth1-determinants"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-determinants/32.jpg",
+     "src": "files/slides/pubhealth1-determinants/32.webp",
      "lec": "Determinants of health",
      "n": 32
     }
@@ -3239,7 +3239,7 @@ SINA.lectures["pubhealth1-determinants"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-determinants/38.jpg",
+     "src": "files/slides/pubhealth1-determinants/38.webp",
      "lec": "Determinants of health",
      "n": 38
     }
@@ -3280,7 +3280,7 @@ SINA.lectures["pubhealth1-determinants"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-determinants/39.jpg",
+     "src": "files/slides/pubhealth1-determinants/39.webp",
      "lec": "Determinants of health",
      "n": 39
     }
@@ -3893,7 +3893,7 @@ SINA.lectures["pubhealth1-approaches"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/18.jpg",
+     "src": "files/slides/pubhealth1-approaches/18.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 18
     }
@@ -3937,12 +3937,12 @@ SINA.lectures["pubhealth1-approaches"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/10.jpg",
+     "src": "files/slides/pubhealth1-approaches/10.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 10
     },
     {
-     "src": "files/slides/pubhealth1-approaches/11.jpg",
+     "src": "files/slides/pubhealth1-approaches/11.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 11
     }
@@ -3993,7 +3993,7 @@ SINA.lectures["pubhealth1-approaches"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/14.jpg",
+     "src": "files/slides/pubhealth1-approaches/14.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 14
     }
@@ -4049,7 +4049,7 @@ SINA.lectures["pubhealth1-approaches"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/34.jpg",
+     "src": "files/slides/pubhealth1-approaches/34.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 34
     }
@@ -4120,7 +4120,7 @@ SINA.lectures["pubhealth1-approaches"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/04.jpg",
+     "src": "files/slides/pubhealth1-approaches/04.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 4
     }
@@ -4166,7 +4166,7 @@ SINA.lectures["pubhealth1-approaches"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/34.jpg",
+     "src": "files/slides/pubhealth1-approaches/34.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 34
     }
@@ -4207,7 +4207,7 @@ SINA.lectures["pubhealth1-approaches"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/07.jpg",
+     "src": "files/slides/pubhealth1-approaches/07.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 7
     }
@@ -4242,7 +4242,7 @@ SINA.lectures["pubhealth1-approaches"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/09.jpg",
+     "src": "files/slides/pubhealth1-approaches/09.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 9
     }
@@ -4308,7 +4308,7 @@ SINA.lectures["pubhealth1-approaches"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/09.jpg",
+     "src": "files/slides/pubhealth1-approaches/09.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 9
     }
@@ -4344,7 +4344,7 @@ SINA.lectures["pubhealth1-approaches"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/11.jpg",
+     "src": "files/slides/pubhealth1-approaches/11.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 11
     }
@@ -4384,12 +4384,12 @@ SINA.lectures["pubhealth1-approaches"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/11.jpg",
+     "src": "files/slides/pubhealth1-approaches/11.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 11
     },
     {
-     "src": "files/slides/pubhealth1-approaches/14.jpg",
+     "src": "files/slides/pubhealth1-approaches/14.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 14
     }
@@ -4455,7 +4455,7 @@ SINA.lectures["pubhealth1-approaches"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/10.jpg",
+     "src": "files/slides/pubhealth1-approaches/10.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 10
     }
@@ -4499,7 +4499,7 @@ SINA.lectures["pubhealth1-approaches"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/11.jpg",
+     "src": "files/slides/pubhealth1-approaches/11.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 11
     }
@@ -4540,7 +4540,7 @@ SINA.lectures["pubhealth1-approaches"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/13.jpg",
+     "src": "files/slides/pubhealth1-approaches/13.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 13
     }
@@ -4576,7 +4576,7 @@ SINA.lectures["pubhealth1-approaches"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/14.jpg",
+     "src": "files/slides/pubhealth1-approaches/14.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 14
     }
@@ -4642,7 +4642,7 @@ SINA.lectures["pubhealth1-approaches"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/16.jpg",
+     "src": "files/slides/pubhealth1-approaches/16.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 16
     }
@@ -4678,7 +4678,7 @@ SINA.lectures["pubhealth1-approaches"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/16.jpg",
+     "src": "files/slides/pubhealth1-approaches/16.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 16
     }
@@ -4723,7 +4723,7 @@ SINA.lectures["pubhealth1-approaches"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/18.jpg",
+     "src": "files/slides/pubhealth1-approaches/18.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 18
     }
@@ -4761,7 +4761,7 @@ SINA.lectures["pubhealth1-approaches"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/11.jpg",
+     "src": "files/slides/pubhealth1-approaches/11.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 11
     }
@@ -4802,7 +4802,7 @@ SINA.lectures["pubhealth1-approaches"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/19.jpg",
+     "src": "files/slides/pubhealth1-approaches/19.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 19
     }
@@ -4837,7 +4837,7 @@ SINA.lectures["pubhealth1-approaches"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/20.jpg",
+     "src": "files/slides/pubhealth1-approaches/20.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 20
     }
@@ -4883,7 +4883,7 @@ SINA.lectures["pubhealth1-approaches"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/22.jpg",
+     "src": "files/slides/pubhealth1-approaches/22.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 22
     }
@@ -4920,7 +4920,7 @@ SINA.lectures["pubhealth1-approaches"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/10.jpg",
+     "src": "files/slides/pubhealth1-approaches/10.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 10
     }
@@ -4955,7 +4955,7 @@ SINA.lectures["pubhealth1-approaches"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/23.jpg",
+     "src": "files/slides/pubhealth1-approaches/23.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 23
     }
@@ -4991,7 +4991,7 @@ SINA.lectures["pubhealth1-approaches"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/23.jpg",
+     "src": "files/slides/pubhealth1-approaches/23.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 23
     }
@@ -5033,7 +5033,7 @@ SINA.lectures["pubhealth1-approaches"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/25.jpg",
+     "src": "files/slides/pubhealth1-approaches/25.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 25
     }
@@ -5068,7 +5068,7 @@ SINA.lectures["pubhealth1-approaches"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/28.jpg",
+     "src": "files/slides/pubhealth1-approaches/28.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 28
     }
@@ -5106,7 +5106,7 @@ SINA.lectures["pubhealth1-approaches"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/14.jpg",
+     "src": "files/slides/pubhealth1-approaches/14.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 14
     }
@@ -5141,7 +5141,7 @@ SINA.lectures["pubhealth1-approaches"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/28.jpg",
+     "src": "files/slides/pubhealth1-approaches/28.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 28
     }
@@ -5177,7 +5177,7 @@ SINA.lectures["pubhealth1-approaches"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/31.jpg",
+     "src": "files/slides/pubhealth1-approaches/31.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 31
     }
@@ -5214,7 +5214,7 @@ SINA.lectures["pubhealth1-approaches"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/33.jpg",
+     "src": "files/slides/pubhealth1-approaches/33.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 33
     }
@@ -5257,7 +5257,7 @@ SINA.lectures["pubhealth1-approaches"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/34.jpg",
+     "src": "files/slides/pubhealth1-approaches/34.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 34
     }
@@ -5294,7 +5294,7 @@ SINA.lectures["pubhealth1-approaches"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/35.jpg",
+     "src": "files/slides/pubhealth1-approaches/35.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 35
     }
@@ -5355,7 +5355,7 @@ SINA.lectures["pubhealth1-approaches"] = {
    },
    "slides": [
     {
-     "src": "files/slides/pubhealth1-approaches/13.jpg",
+     "src": "files/slides/pubhealth1-approaches/13.webp",
      "lec": "Public health approaches: prevention and health promotion",
      "n": 13
     }
@@ -5904,7 +5904,7 @@ SINA.lectures["pubhealth1-indicators"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/07.jpg",
+     "src": "files/slides/pubhealth1-indicators/07.webp",
      "lec": "Health indicators and measures of disease frequency",
      "n": 7
     }
@@ -5939,7 +5939,7 @@ SINA.lectures["pubhealth1-indicators"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/03.jpg",
+     "src": "files/slides/pubhealth1-indicators/03.webp",
      "lec": "Health indicators and measures of disease frequency",
      "n": 3
     }
@@ -5984,7 +5984,7 @@ SINA.lectures["pubhealth1-indicators"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/05.jpg",
+     "src": "files/slides/pubhealth1-indicators/05.webp",
      "lec": "Health indicators and measures of disease frequency",
      "n": 5
     }
@@ -6027,7 +6027,7 @@ SINA.lectures["pubhealth1-indicators"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/04.jpg",
+     "src": "files/slides/pubhealth1-indicators/04.webp",
      "lec": "Health indicators and measures of disease frequency",
      "n": 4
     }
@@ -6063,7 +6063,7 @@ SINA.lectures["pubhealth1-indicators"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/04.jpg",
+     "src": "files/slides/pubhealth1-indicators/04.webp",
      "lec": "Health indicators and measures of disease frequency",
      "n": 4
     }
@@ -6099,7 +6099,7 @@ SINA.lectures["pubhealth1-indicators"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/07.jpg",
+     "src": "files/slides/pubhealth1-indicators/07.webp",
      "lec": "Health indicators and measures of disease frequency",
      "n": 7
     }
@@ -6135,7 +6135,7 @@ SINA.lectures["pubhealth1-indicators"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/08.jpg",
+     "src": "files/slides/pubhealth1-indicators/08.webp",
      "lec": "Health indicators and measures of disease frequency",
      "n": 8
     }
@@ -6200,7 +6200,7 @@ SINA.lectures["pubhealth1-indicators"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/10.jpg",
+     "src": "files/slides/pubhealth1-indicators/10.webp",
      "lec": "Health indicators and measures of disease frequency",
      "n": 10
     }
@@ -6240,7 +6240,7 @@ SINA.lectures["pubhealth1-indicators"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/10.jpg",
+     "src": "files/slides/pubhealth1-indicators/10.webp",
      "lec": "Health indicators and measures of disease frequency",
      "n": 10
     }
@@ -6276,7 +6276,7 @@ SINA.lectures["pubhealth1-indicators"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/11.jpg",
+     "src": "files/slides/pubhealth1-indicators/11.webp",
      "lec": "Health indicators and measures of disease frequency",
      "n": 11
     }
@@ -6312,7 +6312,7 @@ SINA.lectures["pubhealth1-indicators"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/23.jpg",
+     "src": "files/slides/pubhealth1-indicators/23.webp",
      "lec": "Health indicators and measures of disease frequency",
      "n": 23
     }
@@ -6348,7 +6348,7 @@ SINA.lectures["pubhealth1-indicators"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/13.jpg",
+     "src": "files/slides/pubhealth1-indicators/13.webp",
      "lec": "Health indicators and measures of disease frequency",
      "n": 13
     }
@@ -6390,7 +6390,7 @@ SINA.lectures["pubhealth1-indicators"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/14.jpg",
+     "src": "files/slides/pubhealth1-indicators/14.webp",
      "lec": "Health indicators and measures of disease frequency",
      "n": 14
     }
@@ -6454,7 +6454,7 @@ SINA.lectures["pubhealth1-indicators"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/16.jpg",
+     "src": "files/slides/pubhealth1-indicators/16.webp",
      "lec": "Health indicators and measures of disease frequency",
      "n": 16
     }
@@ -6492,7 +6492,7 @@ SINA.lectures["pubhealth1-indicators"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/13.jpg",
+     "src": "files/slides/pubhealth1-indicators/13.webp",
      "lec": "Health indicators and measures of disease frequency",
      "n": 13
     }
@@ -6527,7 +6527,7 @@ SINA.lectures["pubhealth1-indicators"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/17.jpg",
+     "src": "files/slides/pubhealth1-indicators/17.webp",
      "lec": "Health indicators and measures of disease frequency",
      "n": 17
     }
@@ -6563,7 +6563,7 @@ SINA.lectures["pubhealth1-indicators"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/17.jpg",
+     "src": "files/slides/pubhealth1-indicators/17.webp",
      "lec": "Health indicators and measures of disease frequency",
      "n": 17
     }
@@ -6604,7 +6604,7 @@ SINA.lectures["pubhealth1-indicators"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/20.jpg",
+     "src": "files/slides/pubhealth1-indicators/20.webp",
      "lec": "Health indicators and measures of disease frequency",
      "n": 20
     }
@@ -6642,7 +6642,7 @@ SINA.lectures["pubhealth1-indicators"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/13.jpg",
+     "src": "files/slides/pubhealth1-indicators/13.webp",
      "lec": "Health indicators and measures of disease frequency",
      "n": 13
     }
@@ -6686,7 +6686,7 @@ SINA.lectures["pubhealth1-indicators"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/23.jpg",
+     "src": "files/slides/pubhealth1-indicators/23.webp",
      "lec": "Health indicators and measures of disease frequency",
      "n": 23
     }
@@ -6721,7 +6721,7 @@ SINA.lectures["pubhealth1-indicators"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/22.jpg",
+     "src": "files/slides/pubhealth1-indicators/22.webp",
      "lec": "Health indicators and measures of disease frequency",
      "n": 22
     }
@@ -6791,7 +6791,7 @@ SINA.lectures["pubhealth1-indicators"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/25.jpg",
+     "src": "files/slides/pubhealth1-indicators/25.webp",
      "lec": "Health indicators and measures of disease frequency",
      "n": 25
     }
@@ -6827,7 +6827,7 @@ SINA.lectures["pubhealth1-indicators"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/23.jpg",
+     "src": "files/slides/pubhealth1-indicators/23.webp",
      "lec": "Health indicators and measures of disease frequency",
      "n": 23
     }
@@ -6863,7 +6863,7 @@ SINA.lectures["pubhealth1-indicators"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/28.jpg",
+     "src": "files/slides/pubhealth1-indicators/28.webp",
      "lec": "Health indicators and measures of disease frequency",
      "n": 28
     }
@@ -6929,7 +6929,7 @@ SINA.lectures["pubhealth1-indicators"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/28.jpg",
+     "src": "files/slides/pubhealth1-indicators/28.webp",
      "lec": "Health indicators and measures of disease frequency",
      "n": 28
     }
@@ -6965,7 +6965,7 @@ SINA.lectures["pubhealth1-indicators"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/30.jpg",
+     "src": "files/slides/pubhealth1-indicators/30.webp",
      "lec": "Health indicators and measures of disease frequency",
      "n": 30
     }
@@ -7001,7 +7001,7 @@ SINA.lectures["pubhealth1-indicators"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/32.jpg",
+     "src": "files/slides/pubhealth1-indicators/32.webp",
      "lec": "Health indicators and measures of disease frequency",
      "n": 32
     }
@@ -7039,7 +7039,7 @@ SINA.lectures["pubhealth1-indicators"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/28.jpg",
+     "src": "files/slides/pubhealth1-indicators/28.webp",
      "lec": "Health indicators and measures of disease frequency",
      "n": 28
     }
@@ -7074,7 +7074,7 @@ SINA.lectures["pubhealth1-indicators"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/34.jpg",
+     "src": "files/slides/pubhealth1-indicators/34.webp",
      "lec": "Health indicators and measures of disease frequency",
      "n": 34
     }
@@ -7110,7 +7110,7 @@ SINA.lectures["pubhealth1-indicators"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/pubhealth1-indicators/34.jpg",
+     "src": "files/slides/pubhealth1-indicators/34.webp",
      "lec": "Health indicators and measures of disease frequency",
      "n": 34
     }
@@ -7732,7 +7732,7 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    },
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/20.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/20.webp",
      "lec": "Introduction to epidemiology",
      "n": 20
     }
@@ -7779,7 +7779,7 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    },
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/35.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/35.webp",
      "lec": "Introduction to epidemiology",
      "n": 35
     }
@@ -7987,7 +7987,7 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    },
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/34.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/34.webp",
      "lec": "Introduction to epidemiology",
      "n": 34
     }
@@ -8030,7 +8030,7 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/07.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/07.webp",
      "lec": "Introduction to epidemiology",
      "n": 7
     }
@@ -8065,7 +8065,7 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/08.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/08.webp",
      "lec": "Introduction to epidemiology",
      "n": 8
     }
@@ -8101,12 +8101,12 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/09.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/09.webp",
      "lec": "Introduction to epidemiology",
      "n": 9
     },
     {
-     "src": "files/slides/pubhealth1-epidemiology/10.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/10.webp",
      "lec": "Introduction to epidemiology",
      "n": 10
     }
@@ -8147,7 +8147,7 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/11.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/11.webp",
      "lec": "Introduction to epidemiology",
      "n": 11
     }
@@ -8213,7 +8213,7 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/13.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/13.webp",
      "lec": "Introduction to epidemiology",
      "n": 13
     }
@@ -8249,7 +8249,7 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/14.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/14.webp",
      "lec": "Introduction to epidemiology",
      "n": 14
     }
@@ -8316,7 +8316,7 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/03.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/03.webp",
      "lec": "Introduction to epidemiology",
      "n": 3
     }
@@ -8351,7 +8351,7 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/19.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/19.webp",
      "lec": "Introduction to epidemiology",
      "n": 19
     }
@@ -8392,7 +8392,7 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/20.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/20.webp",
      "lec": "Introduction to epidemiology",
      "n": 20
     }
@@ -8458,7 +8458,7 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/20.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/20.webp",
      "lec": "Introduction to epidemiology",
      "n": 20
     }
@@ -8494,7 +8494,7 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/21.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/21.webp",
      "lec": "Introduction to epidemiology",
      "n": 21
     }
@@ -8530,7 +8530,7 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/22.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/22.webp",
      "lec": "Introduction to epidemiology",
      "n": 22
     }
@@ -8571,7 +8571,7 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/23.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/23.webp",
      "lec": "Introduction to epidemiology",
      "n": 23
     }
@@ -8612,7 +8612,7 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/24.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/24.webp",
      "lec": "Introduction to epidemiology",
      "n": 24
     }
@@ -8648,7 +8648,7 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/25.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/25.webp",
      "lec": "Introduction to epidemiology",
      "n": 25
     }
@@ -8686,7 +8686,7 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/34.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/34.webp",
      "lec": "Introduction to epidemiology",
      "n": 34
     }
@@ -8722,7 +8722,7 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/26.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/26.webp",
      "lec": "Introduction to epidemiology",
      "n": 26
     }
@@ -8763,7 +8763,7 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/27.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/27.webp",
      "lec": "Introduction to epidemiology",
      "n": 27
     }
@@ -8803,7 +8803,7 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/29.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/29.webp",
      "lec": "Introduction to epidemiology",
      "n": 29
     }
@@ -8842,7 +8842,7 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/31.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/31.webp",
      "lec": "Introduction to epidemiology",
      "n": 31
     }
@@ -8879,7 +8879,7 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/33.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/33.webp",
      "lec": "Introduction to epidemiology",
      "n": 33
     }
@@ -8914,7 +8914,7 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/34.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/34.webp",
      "lec": "Introduction to epidemiology",
      "n": 34
     }
@@ -8986,7 +8986,7 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/35.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/35.webp",
      "lec": "Introduction to epidemiology",
      "n": 35
     }
@@ -9021,7 +9021,7 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/35.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/35.webp",
      "lec": "Introduction to epidemiology",
      "n": 35
     }
@@ -9061,7 +9061,7 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/36.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/36.webp",
      "lec": "Introduction to epidemiology",
      "n": 36
     }
@@ -9099,7 +9099,7 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/36.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/36.webp",
      "lec": "Introduction to epidemiology",
      "n": 36
     }
@@ -9168,7 +9168,7 @@ SINA.lectures["pubhealth1-epidemiology"] = {
    },
    "slides": [
     {
-     "src": "files/slides/pubhealth1-epidemiology/20.jpg",
+     "src": "files/slides/pubhealth1-epidemiology/20.webp",
      "lec": "Introduction to epidemiology",
      "n": 20
     }
@@ -9699,12 +9699,12 @@ SINA.lectures["pubhealth1-biostat"] = {
    },
    "slides": [
     {
-     "src": "files/slides/pubhealth1-biostat/10.jpg",
+     "src": "files/slides/pubhealth1-biostat/10.webp",
      "lec": "Introduction to biostatistics",
      "n": 10
     },
     {
-     "src": "files/slides/pubhealth1-biostat/18.jpg",
+     "src": "files/slides/pubhealth1-biostat/18.webp",
      "lec": "Introduction to biostatistics",
      "n": 18
     }
@@ -9750,7 +9750,7 @@ SINA.lectures["pubhealth1-biostat"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-biostat/31.jpg",
+     "src": "files/slides/pubhealth1-biostat/31.webp",
      "lec": "Introduction to biostatistics",
      "n": 31
     }
@@ -9795,7 +9795,7 @@ SINA.lectures["pubhealth1-biostat"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-biostat/05.jpg",
+     "src": "files/slides/pubhealth1-biostat/05.webp",
      "lec": "Introduction to biostatistics",
      "n": 5
     }
@@ -9871,7 +9871,7 @@ SINA.lectures["pubhealth1-biostat"] = {
   },
   {
    "q": "From this graph, we can conclude that:",
-   "img": "files/papers1/ph-mock-q24.jpg",
+   "img": "files/papers1/ph-mock-q24.webp",
    "options": [
     "Interquartile range is zero, showing no dispersion",
     "No strong visible asymmetry between quartiles exists",
@@ -9909,7 +9909,7 @@ SINA.lectures["pubhealth1-biostat"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-biostat/31.jpg",
+     "src": "files/slides/pubhealth1-biostat/31.webp",
      "lec": "Introduction to biostatistics",
      "n": 31
     }
@@ -9954,7 +9954,7 @@ SINA.lectures["pubhealth1-biostat"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-biostat/30.jpg",
+     "src": "files/slides/pubhealth1-biostat/30.webp",
      "lec": "Introduction to biostatistics",
      "n": 30
     }
@@ -10000,7 +10000,7 @@ SINA.lectures["pubhealth1-biostat"] = {
    },
    "slides": [
     {
-     "src": "files/slides/pubhealth1-biostat/03.jpg",
+     "src": "files/slides/pubhealth1-biostat/03.webp",
      "lec": "Introduction to biostatistics",
      "n": 3
     }
@@ -10049,7 +10049,7 @@ SINA.lectures["pubhealth1-biostat"] = {
    },
    "slides": [
     {
-     "src": "files/slides/pubhealth1-biostat/08.jpg",
+     "src": "files/slides/pubhealth1-biostat/08.webp",
      "lec": "Introduction to biostatistics",
      "n": 8
     }
@@ -10103,12 +10103,12 @@ SINA.lectures["pubhealth1-biostat"] = {
    },
    "slides": [
     {
-     "src": "files/slides/pubhealth1-biostat/08.jpg",
+     "src": "files/slides/pubhealth1-biostat/08.webp",
      "lec": "Introduction to biostatistics",
      "n": 8
     },
     {
-     "src": "files/slides/pubhealth1-biostat/09.jpg",
+     "src": "files/slides/pubhealth1-biostat/09.webp",
      "lec": "Introduction to biostatistics",
      "n": 9
     }
@@ -10261,7 +10261,7 @@ SINA.lectures["pubhealth1-biostat"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-biostat/02.jpg",
+     "src": "files/slides/pubhealth1-biostat/02.webp",
      "lec": "Introduction to biostatistics",
      "n": 2
     }
@@ -10296,7 +10296,7 @@ SINA.lectures["pubhealth1-biostat"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-biostat/03.jpg",
+     "src": "files/slides/pubhealth1-biostat/03.webp",
      "lec": "Introduction to biostatistics",
      "n": 3
     }
@@ -10336,12 +10336,12 @@ SINA.lectures["pubhealth1-biostat"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-biostat/03.jpg",
+     "src": "files/slides/pubhealth1-biostat/03.webp",
      "lec": "Introduction to biostatistics",
      "n": 3
     },
     {
-     "src": "files/slides/pubhealth1-biostat/34.jpg",
+     "src": "files/slides/pubhealth1-biostat/34.webp",
      "lec": "Introduction to biostatistics",
      "n": 34
     }
@@ -10411,7 +10411,7 @@ SINA.lectures["pubhealth1-biostat"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-biostat/34.jpg",
+     "src": "files/slides/pubhealth1-biostat/34.webp",
      "lec": "Introduction to biostatistics",
      "n": 34
     }
@@ -10451,7 +10451,7 @@ SINA.lectures["pubhealth1-biostat"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-biostat/04.jpg",
+     "src": "files/slides/pubhealth1-biostat/04.webp",
      "lec": "Introduction to biostatistics",
      "n": 4
     }
@@ -10487,7 +10487,7 @@ SINA.lectures["pubhealth1-biostat"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-biostat/16.jpg",
+     "src": "files/slides/pubhealth1-biostat/16.webp",
      "lec": "Introduction to biostatistics",
      "n": 16
     }
@@ -10526,12 +10526,12 @@ SINA.lectures["pubhealth1-biostat"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-biostat/09.jpg",
+     "src": "files/slides/pubhealth1-biostat/09.webp",
      "lec": "Introduction to biostatistics",
      "n": 9
     },
     {
-     "src": "files/slides/pubhealth1-biostat/10.jpg",
+     "src": "files/slides/pubhealth1-biostat/10.webp",
      "lec": "Introduction to biostatistics",
      "n": 10
     }
@@ -10567,7 +10567,7 @@ SINA.lectures["pubhealth1-biostat"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-biostat/09.jpg",
+     "src": "files/slides/pubhealth1-biostat/09.webp",
      "lec": "Introduction to biostatistics",
      "n": 9
     }
@@ -10696,7 +10696,7 @@ SINA.lectures["pubhealth1-biostat"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-biostat/18.jpg",
+     "src": "files/slides/pubhealth1-biostat/18.webp",
      "lec": "Introduction to biostatistics",
      "n": 18
     }
@@ -10732,7 +10732,7 @@ SINA.lectures["pubhealth1-biostat"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-biostat/18.jpg",
+     "src": "files/slides/pubhealth1-biostat/18.webp",
      "lec": "Introduction to biostatistics",
      "n": 18
     }
@@ -10803,7 +10803,7 @@ SINA.lectures["pubhealth1-biostat"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-biostat/05.jpg",
+     "src": "files/slides/pubhealth1-biostat/05.webp",
      "lec": "Introduction to biostatistics",
      "n": 5
     }
@@ -10873,7 +10873,7 @@ SINA.lectures["pubhealth1-biostat"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-biostat/16.jpg",
+     "src": "files/slides/pubhealth1-biostat/16.webp",
      "lec": "Introduction to biostatistics",
      "n": 16
     }
@@ -10913,7 +10913,7 @@ SINA.lectures["pubhealth1-biostat"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-biostat/18.jpg",
+     "src": "files/slides/pubhealth1-biostat/18.webp",
      "lec": "Introduction to biostatistics",
      "n": 18
     }
@@ -10950,7 +10950,7 @@ SINA.lectures["pubhealth1-biostat"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-biostat/11.jpg",
+     "src": "files/slides/pubhealth1-biostat/11.webp",
      "lec": "Introduction to biostatistics",
      "n": 11
     }
@@ -10989,7 +10989,7 @@ SINA.lectures["pubhealth1-biostat"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-biostat/05.jpg",
+     "src": "files/slides/pubhealth1-biostat/05.webp",
      "lec": "Introduction to biostatistics",
      "n": 5
     }
@@ -11056,7 +11056,7 @@ SINA.lectures["pubhealth1-biostat"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-biostat/13.jpg",
+     "src": "files/slides/pubhealth1-biostat/13.webp",
      "lec": "Introduction to biostatistics",
      "n": 13
     }
@@ -11092,7 +11092,7 @@ SINA.lectures["pubhealth1-biostat"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-biostat/13.jpg",
+     "src": "files/slides/pubhealth1-biostat/13.webp",
      "lec": "Introduction to biostatistics",
      "n": 13
     }
@@ -11161,7 +11161,7 @@ SINA.lectures["pubhealth1-biostat"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/pubhealth1-biostat/39.jpg",
+     "src": "files/slides/pubhealth1-biostat/39.webp",
      "lec": "Introduction to biostatistics",
      "n": 39
     }
@@ -11199,7 +11199,7 @@ SINA.lectures["pubhealth1-biostat"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-biostat/05.jpg",
+     "src": "files/slides/pubhealth1-biostat/05.webp",
      "lec": "Introduction to biostatistics",
      "n": 5
     }
@@ -11946,7 +11946,7 @@ SINA.lectures["pubhealth1-health-system"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-health-system/pg12.jpg",
+     "src": "files/slides/pubhealth1-health-system/pg12.webp",
      "lec": "The Moroccan health system and the WHO building blocks",
      "n": 12
     }
@@ -12024,7 +12024,7 @@ SINA.lectures["pubhealth1-health-system"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-health-system/pg12.jpg",
+     "src": "files/slides/pubhealth1-health-system/pg12.webp",
      "lec": "The Moroccan health system and the WHO building blocks",
      "n": 12
     }
@@ -12217,7 +12217,7 @@ SINA.lectures["pubhealth1-health-system"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-health-system/pg29.jpg",
+     "src": "files/slides/pubhealth1-health-system/pg29.webp",
      "lec": "The Moroccan health system and the WHO building blocks",
      "n": 29
     }
@@ -12485,7 +12485,7 @@ SINA.lectures["pubhealth1-health-system"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-health-system/pg04.jpg",
+     "src": "files/slides/pubhealth1-health-system/pg04.webp",
      "lec": "The Moroccan health system and the WHO building blocks",
      "n": 4
     }
@@ -12804,7 +12804,7 @@ SINA.lectures["pubhealth1-health-system"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-health-system/pg11.jpg",
+     "src": "files/slides/pubhealth1-health-system/pg11.webp",
      "lec": "The Moroccan health system and the WHO building blocks",
      "n": 11
     }
@@ -13046,7 +13046,7 @@ SINA.lectures["pubhealth1-health-system-performance"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-health-system-performance/pg29.jpg",
+     "src": "files/slides/pubhealth1-health-system-performance/pg29.webp",
      "lec": "Health system performance and typologies",
      "n": 29
     }
@@ -13605,7 +13605,7 @@ SINA.lectures["pubhealth1-health-system-performance"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-health-system-performance/pg33.jpg",
+     "src": "files/slides/pubhealth1-health-system-performance/pg33.webp",
      "lec": "Health system performance and typologies",
      "n": 33
     }
@@ -13641,7 +13641,7 @@ SINA.lectures["pubhealth1-health-system-performance"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/pubhealth1-health-system-performance/33.jpg",
+     "src": "files/slides/pubhealth1-health-system-performance/33.webp",
      "lec": "Health system performance and typologies",
      "n": 33
     }

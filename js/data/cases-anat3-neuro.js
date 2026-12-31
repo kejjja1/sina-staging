@@ -36,17 +36,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply-cns/41.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/41.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 41
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/38.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/38.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 38
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/37.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/37.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 37
      }
@@ -70,32 +70,32 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/21.jpg",
+      "src": "files/slides/anat3-spinal-cord/21.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 21
      },
      {
-      "src": "files/slides/anat3-spinal-cord/15.jpg",
+      "src": "files/slides/anat3-spinal-cord/15.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-spinal-cord/20.jpg",
+      "src": "files/slides/anat3-spinal-cord/20.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 20
      },
      {
-      "src": "files/slides/anat3-descending-tracts/48.jpg",
+      "src": "files/slides/anat3-descending-tracts/48.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 51
      },
      {
-      "src": "files/slides/anat3-descending-tracts/21.jpg",
+      "src": "files/slides/anat3-descending-tracts/21.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/41.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/41.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 41
      }
@@ -119,27 +119,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply-cns/23.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/23.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/22.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/22.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 22
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/09.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/09.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 9
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/38.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/38.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 38
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/39.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/39.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 39
      }
@@ -163,17 +163,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ascending-tracts/11.jpg",
+      "src": "files/slides/anat3-ascending-tracts/11.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/09.jpg",
+      "src": "files/slides/anat3-ascending-tracts/09.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/41.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/41.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 41
      }
@@ -197,17 +197,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply-cns/39.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/39.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 39
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/21.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/21.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 21
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/38.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/38.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 38
      }
@@ -250,12 +250,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply-cns/40.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/40.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 40
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/14.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/14.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 14
      }
@@ -279,22 +279,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply-cns/13.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/13.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 13
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/16.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/16.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 16
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/22.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/22.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 22
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/23.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/23.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 23
      }
@@ -318,22 +318,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-descending-tracts/27.jpg",
+      "src": "files/slides/anat3-descending-tracts/27.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 29
      },
      {
-      "src": "files/slides/anat3-descending-tracts/31.jpg",
+      "src": "files/slides/anat3-descending-tracts/31.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 33
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/32.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/32.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 32
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/19.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/19.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 19
      }
@@ -357,32 +357,32 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply-cns/29.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/29.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 29
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/28.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/28.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 28
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/15.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/15.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/13.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/13.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 13
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/27.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/27.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 27
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/16.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/16.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 16
      }
@@ -426,22 +426,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply-cns/19.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/19.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 19
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/32.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/32.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 32
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/14.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/14.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/17.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/17.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 17
      }
@@ -465,27 +465,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply-cns/18.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/18.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 18
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/11.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/11.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/24.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/24.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 24
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/25.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/25.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 25
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/17.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/17.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 17
      }
@@ -509,32 +509,32 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/15.jpg",
+      "src": "files/slides/anat3-pns/15.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-pns/17.jpg",
+      "src": "files/slides/anat3-pns/17.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 17
      },
      {
-      "src": "files/slides/anat3-pns/14.jpg",
+      "src": "files/slides/anat3-pns/14.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-pns/16.jpg",
+      "src": "files/slides/anat3-pns/16.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 16
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/19.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/19.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 19
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/40.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/40.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 40
      }
@@ -558,27 +558,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-descending-tracts/27.jpg",
+      "src": "files/slides/anat3-descending-tracts/27.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 29
      },
      {
-      "src": "files/slides/anat3-descending-tracts/28.jpg",
+      "src": "files/slides/anat3-descending-tracts/28.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 30
      },
      {
-      "src": "files/slides/anat3-descending-tracts/29.jpg",
+      "src": "files/slides/anat3-descending-tracts/29.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 31
      },
      {
-      "src": "files/slides/anat3-descending-tracts/44.jpg",
+      "src": "files/slides/anat3-descending-tracts/44.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 47
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/09.jpg",
+      "src": "files/slides/anat3-ascending-tracts/09.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 10
      }
@@ -602,17 +602,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/21.jpg",
+      "src": "files/slides/anat3-pns/21.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 21
      },
      {
-      "src": "files/slides/anat3-descending-tracts/32.jpg",
+      "src": "files/slides/anat3-descending-tracts/32.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 34
      },
      {
-      "src": "files/slides/anat3-descending-tracts/31.jpg",
+      "src": "files/slides/anat3-descending-tracts/31.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 33
      }
@@ -655,17 +655,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/10.jpg",
+      "src": "files/slides/anat3-pns/10.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-pns/18.jpg",
+      "src": "files/slides/anat3-pns/18.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 18
      },
      {
-      "src": "files/slides/anat3-pns/20.jpg",
+      "src": "files/slides/anat3-pns/20.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 20
      }
@@ -689,12 +689,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/18.jpg",
+      "src": "files/slides/anat3-pns/18.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 18
      },
      {
-      "src": "files/slides/anat3-pns/10.jpg",
+      "src": "files/slides/anat3-pns/10.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 10
      }
@@ -718,37 +718,37 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/11.jpg",
+      "src": "files/slides/anat3-pns/11.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-pns/43.jpg",
+      "src": "files/slides/anat3-pns/43.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 43
      },
      {
-      "src": "files/slides/anat3-pns/45.jpg",
+      "src": "files/slides/anat3-pns/45.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 45
      },
      {
-      "src": "files/slides/anat3-pns/17.jpg",
+      "src": "files/slides/anat3-pns/17.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 17
      },
      {
-      "src": "files/slides/anat3-pns/42.jpg",
+      "src": "files/slides/anat3-pns/42.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 42
      },
      {
-      "src": "files/slides/anat3-pns/18.jpg",
+      "src": "files/slides/anat3-pns/18.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 18
      },
      {
-      "src": "files/slides/anat3-pns/44.jpg",
+      "src": "files/slides/anat3-pns/44.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 44
      }
@@ -772,27 +772,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply-cns/27.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/27.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 27
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/25.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/25.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 25
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/15.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/15.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/24.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/24.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 24
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/17.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/17.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 17
      }
@@ -816,17 +816,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply-cns/29.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/29.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 29
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/45.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/45.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 45
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/28.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/28.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 28
      }
@@ -871,7 +871,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/10.jpg",
+      "src": "files/slides/anat3-pns/10.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 10
      }
@@ -895,27 +895,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-descending-tracts/28.jpg",
+      "src": "files/slides/anat3-descending-tracts/28.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 30
      },
      {
-      "src": "files/slides/anat3-descending-tracts/29.jpg",
+      "src": "files/slides/anat3-descending-tracts/29.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 31
      },
      {
-      "src": "files/slides/anat3-descending-tracts/27.jpg",
+      "src": "files/slides/anat3-descending-tracts/27.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 29
      },
      {
-      "src": "files/slides/anat3-descending-tracts/10.jpg",
+      "src": "files/slides/anat3-descending-tracts/10.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/11.jpg",
+      "src": "files/slides/anat3-ascending-tracts/11.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 12
      }
@@ -939,22 +939,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ascending-tracts/09.jpg",
+      "src": "files/slides/anat3-ascending-tracts/09.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/05.jpg",
+      "src": "files/slides/anat3-ascending-tracts/05.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 6
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/11.jpg",
+      "src": "files/slides/anat3-ascending-tracts/11.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/14.jpg",
+      "src": "files/slides/anat3-ascending-tracts/14.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 15
      }
@@ -978,12 +978,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply-cns/37.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/37.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 37
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/23.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/23.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 23
      }
@@ -1027,12 +1027,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/15.jpg",
+      "src": "files/slides/anat3-spinal-cord/15.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-spinal-cord/20.jpg",
+      "src": "files/slides/anat3-spinal-cord/20.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 20
      }
@@ -1056,17 +1056,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ascending-tracts/11.jpg",
+      "src": "files/slides/anat3-ascending-tracts/11.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/34.jpg",
+      "src": "files/slides/anat3-ascending-tracts/34.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 35
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/09.jpg",
+      "src": "files/slides/anat3-ascending-tracts/09.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 10
      }
@@ -1090,27 +1090,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ascending-tracts/09.jpg",
+      "src": "files/slides/anat3-ascending-tracts/09.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/33.jpg",
+      "src": "files/slides/anat3-ascending-tracts/33.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 34
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/10.jpg",
+      "src": "files/slides/anat3-ascending-tracts/10.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/11.jpg",
+      "src": "files/slides/anat3-ascending-tracts/11.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/16.jpg",
+      "src": "files/slides/anat3-ascending-tracts/16.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 17
      }
@@ -1134,17 +1134,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-descending-tracts/29.jpg",
+      "src": "files/slides/anat3-descending-tracts/29.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 31
      },
      {
-      "src": "files/slides/anat3-spinal-cord/23.jpg",
+      "src": "files/slides/anat3-spinal-cord/23.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/11.jpg",
+      "src": "files/slides/anat3-ascending-tracts/11.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 12
      }
@@ -1189,22 +1189,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ascending-tracts/34.jpg",
+      "src": "files/slides/anat3-ascending-tracts/34.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 35
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/11.jpg",
+      "src": "files/slides/anat3-ascending-tracts/11.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/09.jpg",
+      "src": "files/slides/anat3-ascending-tracts/09.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-descending-tracts/29.jpg",
+      "src": "files/slides/anat3-descending-tracts/29.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 31
      }
@@ -1228,17 +1228,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ascending-tracts/11.jpg",
+      "src": "files/slides/anat3-ascending-tracts/11.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/09.jpg",
+      "src": "files/slides/anat3-ascending-tracts/09.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-spinal-cord/23.jpg",
+      "src": "files/slides/anat3-spinal-cord/23.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 23
      }
@@ -1262,22 +1262,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/21.jpg",
+      "src": "files/slides/anat3-spinal-cord/21.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 21
      },
      {
-      "src": "files/slides/anat3-spinal-cord/20.jpg",
+      "src": "files/slides/anat3-spinal-cord/20.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 20
      },
      {
-      "src": "files/slides/anat3-descending-tracts/48.jpg",
+      "src": "files/slides/anat3-descending-tracts/48.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 51
      },
      {
-      "src": "files/slides/anat3-pns/37.jpg",
+      "src": "files/slides/anat3-pns/37.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 37
      }
@@ -1301,27 +1301,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebellum/12.jpg",
+      "src": "files/slides/anat3-cerebellum/12.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-cerebellum/13.jpg",
+      "src": "files/slides/anat3-cerebellum/13.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 13
      },
      {
-      "src": "files/slides/anat3-cerebellum/27.jpg",
+      "src": "files/slides/anat3-cerebellum/27.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 27
      },
      {
-      "src": "files/slides/anat3-cerebellum/11.jpg",
+      "src": "files/slides/anat3-cerebellum/11.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-cerebellum/14.jpg",
+      "src": "files/slides/anat3-cerebellum/14.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 14
      }
@@ -1364,17 +1364,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/48.jpg",
+      "src": "files/slides/anat3-pns/48.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 48
      },
      {
-      "src": "files/slides/anat3-pns/11.jpg",
+      "src": "files/slides/anat3-pns/11.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-pns/10.jpg",
+      "src": "files/slides/anat3-pns/10.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 10
      }
@@ -1398,27 +1398,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/43.jpg",
+      "src": "files/slides/anat3-pns/43.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 43
      },
      {
-      "src": "files/slides/anat3-pns/11.jpg",
+      "src": "files/slides/anat3-pns/11.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-pns/48.jpg",
+      "src": "files/slides/anat3-pns/48.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 48
      },
      {
-      "src": "files/slides/anat3-pns/17.jpg",
+      "src": "files/slides/anat3-pns/17.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 17
      },
      {
-      "src": "files/slides/anat3-pns/18.jpg",
+      "src": "files/slides/anat3-pns/18.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 18
      }
@@ -1442,27 +1442,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/42.jpg",
+      "src": "files/slides/anat3-pns/42.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 42
      },
      {
-      "src": "files/slides/anat3-pns/44.jpg",
+      "src": "files/slides/anat3-pns/44.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 44
      },
      {
-      "src": "files/slides/anat3-pns/25.jpg",
+      "src": "files/slides/anat3-pns/25.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 25
      },
      {
-      "src": "files/slides/anat3-pns/34.jpg",
+      "src": "files/slides/anat3-pns/34.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 34
      },
      {
-      "src": "files/slides/anat3-spinal-cord/20.jpg",
+      "src": "files/slides/anat3-spinal-cord/20.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 20
      }
@@ -1486,17 +1486,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/29.jpg",
+      "src": "files/slides/anat3-pns/29.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 29
      },
      {
-      "src": "files/slides/anat3-pns/28.jpg",
+      "src": "files/slides/anat3-pns/28.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 28
      },
      {
-      "src": "files/slides/anat3-pns/10.jpg",
+      "src": "files/slides/anat3-pns/10.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 10
      }
@@ -1520,22 +1520,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/40.jpg",
+      "src": "files/slides/anat3-pns/40.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 40
      },
      {
-      "src": "files/slides/anat3-pns/43.jpg",
+      "src": "files/slides/anat3-pns/43.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 43
      },
      {
-      "src": "files/slides/anat3-pns/11.jpg",
+      "src": "files/slides/anat3-pns/11.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-pns/34.jpg",
+      "src": "files/slides/anat3-pns/34.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 34
      }
@@ -1577,7 +1577,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/21.jpg",
+      "src": "files/slides/anat3-pns/21.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 21
      }
@@ -1601,22 +1601,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/22.jpg",
+      "src": "files/slides/anat3-pns/22.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 22
      },
      {
-      "src": "files/slides/anat3-pns/23.jpg",
+      "src": "files/slides/anat3-pns/23.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-pns/10.jpg",
+      "src": "files/slides/anat3-pns/10.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-pns/20.jpg",
+      "src": "files/slides/anat3-pns/20.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 20
      }
@@ -1640,22 +1640,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/22.jpg",
+      "src": "files/slides/anat3-pns/22.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 22
      },
      {
-      "src": "files/slides/physio-hearing/07.jpg",
+      "src": "files/slides/physio-hearing/07.webp",
       "lec": "Physiology of hearing",
       "n": 7
      },
      {
-      "src": "files/slides/anat3-pns/10.jpg",
+      "src": "files/slides/anat3-pns/10.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-pns/23.jpg",
+      "src": "files/slides/anat3-pns/23.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 23
      }
@@ -1679,27 +1679,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/44.jpg",
+      "src": "files/slides/anat3-pns/44.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 44
      },
      {
-      "src": "files/slides/anat3-pns/45.jpg",
+      "src": "files/slides/anat3-pns/45.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 45
      },
      {
-      "src": "files/slides/anat3-pns/11.jpg",
+      "src": "files/slides/anat3-pns/11.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-pns/42.jpg",
+      "src": "files/slides/anat3-pns/42.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 42
      },
      {
-      "src": "files/slides/anat3-pns/20.jpg",
+      "src": "files/slides/anat3-pns/20.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 20
      }
@@ -1723,17 +1723,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/22.jpg",
+      "src": "files/slides/anat3-pns/22.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 22
      },
      {
-      "src": "files/slides/anat3-pns/20.jpg",
+      "src": "files/slides/anat3-pns/20.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 20
      },
      {
-      "src": "files/slides/anat3-pns/23.jpg",
+      "src": "files/slides/anat3-pns/23.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 23
      }
@@ -1777,22 +1777,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebellum/40.jpg",
+      "src": "files/slides/anat3-cerebellum/40.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 40
      },
      {
-      "src": "files/slides/anat3-cerebellum/46.jpg",
+      "src": "files/slides/anat3-cerebellum/46.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 46
      },
      {
-      "src": "files/slides/anat3-cerebellum/38.jpg",
+      "src": "files/slides/anat3-cerebellum/38.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 38
      },
      {
-      "src": "files/slides/anat3-descending-tracts/29.jpg",
+      "src": "files/slides/anat3-descending-tracts/29.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 31
      }
@@ -1816,12 +1816,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebellum/28.jpg",
+      "src": "files/slides/anat3-cerebellum/28.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 28
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/36.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/36.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 36
      }
@@ -1845,7 +1845,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply-cns/37.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/37.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 37
      }
@@ -1869,32 +1869,32 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ascending-tracts/14.jpg",
+      "src": "files/slides/anat3-ascending-tracts/14.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/13.jpg",
+      "src": "files/slides/anat3-ascending-tracts/13.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/15.jpg",
+      "src": "files/slides/anat3-ascending-tracts/15.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 16
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/09.jpg",
+      "src": "files/slides/anat3-ascending-tracts/09.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-cerebellum/39.jpg",
+      "src": "files/slides/anat3-cerebellum/39.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 39
      },
      {
-      "src": "files/slides/anat3-cerebellum/38.jpg",
+      "src": "files/slides/anat3-cerebellum/38.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 38
      }
@@ -1918,27 +1918,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebellum/21.jpg",
+      "src": "files/slides/anat3-cerebellum/21.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 21
      },
      {
-      "src": "files/slides/anat3-cerebellum/25.jpg",
+      "src": "files/slides/anat3-cerebellum/25.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 25
      },
      {
-      "src": "files/slides/anat3-cerebellum/22.jpg",
+      "src": "files/slides/anat3-cerebellum/22.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 22
      },
      {
-      "src": "files/slides/anat3-cerebellum/37.jpg",
+      "src": "files/slides/anat3-cerebellum/37.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 37
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/19.jpg",
+      "src": "files/slides/anat3-ascending-tracts/19.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 20
      }
@@ -1982,17 +1982,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/09.jpg",
+      "src": "files/slides/anat3-spinal-cord/09.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 9
      },
      {
-      "src": "files/slides/anat3-spinal-cord/12.jpg",
+      "src": "files/slides/anat3-spinal-cord/12.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-spinal-cord/15.jpg",
+      "src": "files/slides/anat3-spinal-cord/15.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 15
      }
@@ -2016,27 +2016,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/20.jpg",
+      "src": "files/slides/anat3-spinal-cord/20.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 20
      },
      {
-      "src": "files/slides/anat3-pns/45.jpg",
+      "src": "files/slides/anat3-pns/45.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 45
      },
      {
-      "src": "files/slides/anat3-pns/44.jpg",
+      "src": "files/slides/anat3-pns/44.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 44
      },
      {
-      "src": "files/slides/anat3-pns/28.jpg",
+      "src": "files/slides/anat3-pns/28.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 28
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/09.jpg",
+      "src": "files/slides/anat3-ascending-tracts/09.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 10
      }
@@ -2060,17 +2060,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/08.jpg",
+      "src": "files/slides/anat3-spinal-cord/08.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 8
      },
      {
-      "src": "files/slides/anat3-spinal-cord/09.jpg",
+      "src": "files/slides/anat3-spinal-cord/09.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 9
      },
      {
-      "src": "files/slides/anat3-spinal-cord/34.jpg",
+      "src": "files/slides/anat3-spinal-cord/34.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 34
      }
@@ -2094,17 +2094,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/12.jpg",
+      "src": "files/slides/anat3-spinal-cord/12.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-spinal-cord/15.jpg",
+      "src": "files/slides/anat3-spinal-cord/15.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-ventricles/60.jpg",
+      "src": "files/slides/anat3-ventricles/60.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 60
      }
@@ -2146,12 +2146,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ventricles/48.jpg",
+      "src": "files/slides/anat3-ventricles/48.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 48
      },
      {
-      "src": "files/slides/anat3-ventricles/28.jpg",
+      "src": "files/slides/anat3-ventricles/28.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 28
      }
@@ -2175,27 +2175,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ventricles/36.jpg",
+      "src": "files/slides/anat3-ventricles/36.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 36
      },
      {
-      "src": "files/slides/anat3-ventricles/48.jpg",
+      "src": "files/slides/anat3-ventricles/48.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 48
      },
      {
-      "src": "files/slides/anat3-ventricles/49.jpg",
+      "src": "files/slides/anat3-ventricles/49.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 49
      },
      {
-      "src": "files/slides/anat3-ventricles/51.jpg",
+      "src": "files/slides/anat3-ventricles/51.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 51
      },
      {
-      "src": "files/slides/anat3-ventricles/28.jpg",
+      "src": "files/slides/anat3-ventricles/28.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 28
      }
@@ -2219,17 +2219,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ventricles/28.jpg",
+      "src": "files/slides/anat3-ventricles/28.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 28
      },
      {
-      "src": "files/slides/anat3-ventricles/24.jpg",
+      "src": "files/slides/anat3-ventricles/24.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 24
      },
      {
-      "src": "files/slides/anat3-ventricles/34.jpg",
+      "src": "files/slides/anat3-ventricles/34.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 34
      }
@@ -2253,27 +2253,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ventricles/26.jpg",
+      "src": "files/slides/anat3-ventricles/26.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 26
      },
      {
-      "src": "files/slides/anat3-ventricles/25.jpg",
+      "src": "files/slides/anat3-ventricles/25.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 25
      },
      {
-      "src": "files/slides/anat3-ventricles/30.jpg",
+      "src": "files/slides/anat3-ventricles/30.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 30
      },
      {
-      "src": "files/slides/anat3-ventricles/56.jpg",
+      "src": "files/slides/anat3-ventricles/56.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 56
      },
      {
-      "src": "files/slides/anat3-ventricles/57.jpg",
+      "src": "files/slides/anat3-ventricles/57.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 57
      }
@@ -2297,22 +2297,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ventricles/49.jpg",
+      "src": "files/slides/anat3-ventricles/49.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 49
      },
      {
-      "src": "files/slides/anat3-ventricles/48.jpg",
+      "src": "files/slides/anat3-ventricles/48.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 48
      },
      {
-      "src": "files/slides/anat3-ventricles/56.jpg",
+      "src": "files/slides/anat3-ventricles/56.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 56
      },
      {
-      "src": "files/slides/anat3-ventricles/34.jpg",
+      "src": "files/slides/anat3-ventricles/34.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 34
      }
@@ -2355,27 +2355,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-skull-tutorial/10.jpg",
+      "src": "files/slides/anat3-skull-tutorial/10.webp",
       "lec": "Neuroanatomy tutorial: osteology of the skull",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-skull-tutorial/22.jpg",
+      "src": "files/slides/anat3-skull-tutorial/22.webp",
       "lec": "Neuroanatomy tutorial: osteology of the skull",
       "n": 22
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/13.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/13.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 13
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/16.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/16.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 16
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/21.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/21.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 21
      }
@@ -2399,7 +2399,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-skull-tutorial/12.jpg",
+      "src": "files/slides/anat3-skull-tutorial/12.webp",
       "lec": "Neuroanatomy tutorial: osteology of the skull",
       "n": 12
      }
@@ -2423,12 +2423,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ventricles/39.jpg",
+      "src": "files/slides/anat3-ventricles/39.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 39
      },
      {
-      "src": "files/slides/anat3-skull-tutorial/22.jpg",
+      "src": "files/slides/anat3-skull-tutorial/22.webp",
       "lec": "Neuroanatomy tutorial: osteology of the skull",
       "n": 22
      }
@@ -2452,12 +2452,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-skull-tutorial/15.jpg",
+      "src": "files/slides/anat3-skull-tutorial/15.webp",
       "lec": "Neuroanatomy tutorial: osteology of the skull",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-skull-tutorial/22.jpg",
+      "src": "files/slides/anat3-skull-tutorial/22.webp",
       "lec": "Neuroanatomy tutorial: osteology of the skull",
       "n": 22
      }

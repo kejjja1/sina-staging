@@ -279,7 +279,7 @@ SINA.lectures["toxico-intro"] = {
    "why": "'The dose makes the poison.'",
    "slides": [
     {
-     "src": "files/slides/toxico-intro/04.jpg",
+     "src": "files/slides/toxico-intro/04.webp",
      "lec": "Introduction to toxicology",
      "n": 4
     }
@@ -297,7 +297,7 @@ SINA.lectures["toxico-intro"] = {
    "why": "Toxicants are synthetic, e.g. pesticides.",
    "slides": [
     {
-     "src": "files/slides/toxico-intro/06.jpg",
+     "src": "files/slides/toxico-intro/06.webp",
      "lec": "Introduction to toxicology",
      "n": 6
     }
@@ -315,7 +315,7 @@ SINA.lectures["toxico-intro"] = {
    "why": "Toxicodynamics studies target and effects.",
    "slides": [
     {
-     "src": "files/slides/toxico-intro/07.jpg",
+     "src": "files/slides/toxico-intro/07.webp",
      "lec": "Introduction to toxicology",
      "n": 7
     }
@@ -333,7 +333,7 @@ SINA.lectures["toxico-intro"] = {
    "why": "Named after Mithridates VI of Pontus.",
    "slides": [
     {
-     "src": "files/slides/toxico-intro/09.jpg",
+     "src": "files/slides/toxico-intro/09.webp",
      "lec": "Introduction to toxicology",
      "n": 9
     }
@@ -351,7 +351,7 @@ SINA.lectures["toxico-intro"] = {
    "why": "In 399 BC.",
    "slides": [
     {
-     "src": "files/slides/toxico-intro/11.jpg",
+     "src": "files/slides/toxico-intro/11.webp",
      "lec": "Introduction to toxicology",
      "n": 11
     }
@@ -369,7 +369,7 @@ SINA.lectures["toxico-intro"] = {
    "why": "E.g. morphine, atropine, barbiturates.",
    "slides": [
     {
-     "src": "files/slides/toxico-intro/22.jpg",
+     "src": "files/slides/toxico-intro/22.webp",
      "lec": "Introduction to toxicology",
      "n": 22
     }
@@ -387,7 +387,7 @@ SINA.lectures["toxico-intro"] = {
    "why": "With a delayed, silent initial phase.",
    "slides": [
     {
-     "src": "files/slides/toxico-intro/22.jpg",
+     "src": "files/slides/toxico-intro/22.webp",
      "lec": "Introduction to toxicology",
      "n": 22
     }
@@ -405,7 +405,7 @@ SINA.lectures["toxico-intro"] = {
    "why": "After a single acute paracetamol ingestion.",
    "slides": [
     {
-     "src": "files/slides/toxico-intro/28.jpg",
+     "src": "files/slides/toxico-intro/28.webp",
      "lec": "Introduction to toxicology",
      "n": 28
     }
@@ -423,7 +423,7 @@ SINA.lectures["toxico-intro"] = {
    "why": "A morphological toxicant with very high mortality.",
    "slides": [
     {
-     "src": "files/slides/toxico-intro/29.jpg",
+     "src": "files/slides/toxico-intro/29.webp",
      "lec": "Introduction to toxicology",
      "n": 29
     }
@@ -441,7 +441,7 @@ SINA.lectures["toxico-intro"] = {
    "why": "Acids form a protective eschar.",
    "slides": [
     {
-     "src": "files/slides/toxico-intro/30.jpg",
+     "src": "files/slides/toxico-intro/30.webp",
      "lec": "Introduction to toxicology",
      "n": 30
     }
@@ -459,7 +459,7 @@ SINA.lectures["toxico-intro"] = {
    "why": "Causing a cholinergic toxidrome.",
    "slides": [
     {
-     "src": "files/slides/toxico-intro/34.jpg",
+     "src": "files/slides/toxico-intro/34.webp",
      "lec": "Introduction to toxicology",
      "n": 34
     }
@@ -477,7 +477,7 @@ SINA.lectures["toxico-intro"] = {
    "why": "It removes the phosphoryl group.",
    "slides": [
     {
-     "src": "files/slides/toxico-intro/36.jpg",
+     "src": "files/slides/toxico-intro/36.webp",
      "lec": "Introduction to toxicology",
      "n": 36
     }
@@ -495,7 +495,7 @@ SINA.lectures["toxico-intro"] = {
    "why": "Forming carboxyhaemoglobin.",
    "slides": [
     {
-     "src": "files/slides/toxico-intro/38.jpg",
+     "src": "files/slides/toxico-intro/38.webp",
      "lec": "Introduction to toxicology",
      "n": 38
     }
@@ -513,7 +513,7 @@ SINA.lectures["toxico-intro"] = {
    "why": "Normal under 1.6%, smokers 3-5%.",
    "slides": [
     {
-     "src": "files/slides/toxico-intro/41.jpg",
+     "src": "files/slides/toxico-intro/41.webp",
      "lec": "Introduction to toxicology",
      "n": 41
     }
@@ -531,7 +531,7 @@ SINA.lectures["toxico-intro"] = {
    "why": "Hyperbaric oxygen is the antidote.",
    "slides": [
     {
-     "src": "files/slides/toxico-intro/42.jpg",
+     "src": "files/slides/toxico-intro/42.webp",
      "lec": "Introduction to toxicology",
      "n": 42
     }
@@ -549,7 +549,7 @@ SINA.lectures["toxico-intro"] = {
    "why": "Like barbiturates and ethanol.",
    "slides": [
     {
-     "src": "files/slides/toxico-intro/43.jpg",
+     "src": "files/slides/toxico-intro/43.webp",
      "lec": "Introduction to toxicology",
      "n": 43
     }
@@ -567,7 +567,7 @@ SINA.lectures["toxico-intro"] = {
    "why": "Takaout beldia is Tamarix aphylla.",
    "slides": [
     {
-     "src": "files/slides/toxico-intro/51.jpg",
+     "src": "files/slides/toxico-intro/51.webp",
      "lec": "Introduction to toxicology",
      "n": 51
     }
@@ -585,7 +585,7 @@ SINA.lectures["toxico-intro"] = {
    "why": "Also methaemoglobinaemia; 20-90% fatality.",
    "slides": [
     {
-     "src": "files/slides/toxico-intro/54.jpg",
+     "src": "files/slides/toxico-intro/54.webp",
      "lec": "Introduction to toxicology",
      "n": 54
     }
@@ -603,7 +603,7 @@ SINA.lectures["toxico-intro"] = {
    "why": "Antidotes oppose the toxicant.",
    "slides": [
     {
-     "src": "files/slides/toxico-intro/71.jpg",
+     "src": "files/slides/toxico-intro/71.webp",
      "lec": "Introduction to toxicology",
      "n": 71
     }
@@ -621,7 +621,7 @@ SINA.lectures["toxico-intro"] = {
    "why": "Also DDT, digitalis, Hg, Cd, As, F.",
    "slides": [
     {
-     "src": "files/slides/toxico-intro/73.jpg",
+     "src": "files/slides/toxico-intro/73.webp",
      "lec": "Introduction to toxicology",
      "n": 73
     }
@@ -676,7 +676,7 @@ SINA.lectures["toxico-intro"] = {
    "why": "The arrow points to: Organophosphates. Inhibit acetylcholinesterase: cholinergic toxidrome; pralidoxime reactivates the enzyme.",
    "slides": [
     {
-     "src": "files/slides/toxico-intro/34.jpg",
+     "src": "files/slides/toxico-intro/34.webp",
      "lec": "Introduction to toxicology",
      "n": 34
     }
@@ -695,7 +695,7 @@ SINA.lectures["toxico-intro"] = {
    "why": "The arrow points to: Carbon monoxide. Binds haemoglobin 210 times more than oxygen, forming carboxyhaemoglobin.",
    "slides": [
     {
-     "src": "files/slides/toxico-intro/38.jpg",
+     "src": "files/slides/toxico-intro/38.webp",
      "lec": "Introduction to toxicology",
      "n": 38
     }
@@ -714,7 +714,7 @@ SINA.lectures["toxico-intro"] = {
    "why": "The arrow points to: Benzodiazepines. Act on the GABA receptor, like barbiturates and ethanol.",
    "slides": [
     {
-     "src": "files/slides/toxico-intro/43.jpg",
+     "src": "files/slides/toxico-intro/43.webp",
      "lec": "Introduction to toxicology",
      "n": 43
     }
@@ -1137,7 +1137,7 @@ SINA.lectures["toxico-kinetics"] = {
    "why": "No carrier, no energy, down the concentration gradient.",
    "slides": [
     {
-     "src": "files/slides/toxico-kinetics/07.jpg",
+     "src": "files/slides/toxico-kinetics/07.webp",
      "lec": "Toxicokinetics",
      "n": 7
     }
@@ -1155,7 +1155,7 @@ SINA.lectures["toxico-kinetics"] = {
    "why": "Rate ∝ area × gradient / thickness.",
    "slides": [
     {
-     "src": "files/slides/toxico-kinetics/08.jpg",
+     "src": "files/slides/toxico-kinetics/08.webp",
      "lec": "Toxicokinetics",
      "n": 8
     }
@@ -1173,7 +1173,7 @@ SINA.lectures["toxico-kinetics"] = {
    "why": "It is selective and saturable.",
    "slides": [
     {
-     "src": "files/slides/toxico-kinetics/10.jpg",
+     "src": "files/slides/toxico-kinetics/10.webp",
      "lec": "Toxicokinetics",
      "n": 10
     }
@@ -1191,7 +1191,7 @@ SINA.lectures["toxico-kinetics"] = {
    "why": "It pumps toxicants out of cells.",
    "slides": [
     {
-     "src": "files/slides/toxico-kinetics/30.jpg",
+     "src": "files/slides/toxico-kinetics/30.webp",
      "lec": "Toxicokinetics",
      "n": 30
     }
@@ -1209,7 +1209,7 @@ SINA.lectures["toxico-kinetics"] = {
    "why": "IV bioavailability is 100% by definition.",
    "slides": [
     {
-     "src": "files/slides/toxico-kinetics/17.jpg",
+     "src": "files/slides/toxico-kinetics/17.webp",
      "lec": "Toxicokinetics",
      "n": 17
     }
@@ -1227,12 +1227,12 @@ SINA.lectures["toxico-kinetics"] = {
    "why": "Only the un-ionised form crosses membranes.",
    "slides": [
     {
-     "src": "files/slides/toxico-kinetics/19.jpg",
+     "src": "files/slides/toxico-kinetics/19.webp",
      "lec": "Toxicokinetics",
      "n": 19
     },
     {
-     "src": "files/slides/toxico-kinetics/27.jpg",
+     "src": "files/slides/toxico-kinetics/27.webp",
      "lec": "Toxicokinetics",
      "n": 27
     }
@@ -1250,7 +1250,7 @@ SINA.lectures["toxico-kinetics"] = {
    "why": "It also reduces filtration and metabolism.",
    "slides": [
     {
-     "src": "files/slides/toxico-kinetics/26.jpg",
+     "src": "files/slides/toxico-kinetics/26.webp",
      "lec": "Toxicokinetics",
      "n": 26
     }
@@ -1268,12 +1268,12 @@ SINA.lectures["toxico-kinetics"] = {
    "why": "Intracellular pH (6.9) is lower than plasma (7.4).",
    "slides": [
     {
-     "src": "files/slides/toxico-kinetics/27.jpg",
+     "src": "files/slides/toxico-kinetics/27.webp",
      "lec": "Toxicokinetics",
      "n": 27
     },
     {
-     "src": "files/slides/toxico-kinetics/28.jpg",
+     "src": "files/slides/toxico-kinetics/28.webp",
      "lec": "Toxicokinetics",
      "n": 28
     }
@@ -1291,7 +1291,7 @@ SINA.lectures["toxico-kinetics"] = {
    "why": "Heavy metals favour kidney and bone; digitalis the heart.",
    "slides": [
     {
-     "src": "files/slides/toxico-kinetics/29.jpg",
+     "src": "files/slides/toxico-kinetics/29.webp",
      "lec": "Toxicokinetics",
      "n": 29
     }
@@ -1309,12 +1309,12 @@ SINA.lectures["toxico-kinetics"] = {
    "why": "Vd = amount in body / plasma concentration.",
    "slides": [
     {
-     "src": "files/slides/toxico-kinetics/33.jpg",
+     "src": "files/slides/toxico-kinetics/33.webp",
      "lec": "Toxicokinetics",
      "n": 33
     },
     {
-     "src": "files/slides/toxico-kinetics/63.jpg",
+     "src": "files/slides/toxico-kinetics/63.webp",
      "lec": "Toxicokinetics",
      "n": 63
     }
@@ -1332,7 +1332,7 @@ SINA.lectures["toxico-kinetics"] = {
    "why": "Neutralised by glutathione conjugation.",
    "slides": [
     {
-     "src": "files/slides/toxico-kinetics/44.jpg",
+     "src": "files/slides/toxico-kinetics/44.webp",
      "lec": "Toxicokinetics",
      "n": 44
     }
@@ -1350,7 +1350,7 @@ SINA.lectures["toxico-kinetics"] = {
    "why": "Fast and slow acetylators differ genetically.",
    "slides": [
     {
-     "src": "files/slides/toxico-kinetics/49.jpg",
+     "src": "files/slides/toxico-kinetics/49.webp",
      "lec": "Toxicokinetics",
      "n": 49
     }
@@ -1368,7 +1368,7 @@ SINA.lectures["toxico-kinetics"] = {
    "why": "Smoking and alcohol also induce.",
    "slides": [
     {
-     "src": "files/slides/toxico-kinetics/49.jpg",
+     "src": "files/slides/toxico-kinetics/49.webp",
      "lec": "Toxicokinetics",
      "n": 49
     }
@@ -1386,7 +1386,7 @@ SINA.lectures["toxico-kinetics"] = {
    "why": "Ionised weak acids are not reabsorbed.",
    "slides": [
     {
-     "src": "files/slides/toxico-kinetics/56.jpg",
+     "src": "files/slides/toxico-kinetics/56.webp",
      "lec": "Toxicokinetics",
      "n": 56
     }
@@ -1404,7 +1404,7 @@ SINA.lectures["toxico-kinetics"] = {
    "why": "A retrospective calendar of exposure.",
    "slides": [
     {
-     "src": "files/slides/toxico-kinetics/60.jpg",
+     "src": "files/slides/toxico-kinetics/60.webp",
      "lec": "Toxicokinetics",
      "n": 60
     }
@@ -1422,7 +1422,7 @@ SINA.lectures["toxico-kinetics"] = {
    "why": "Also ln2 / K.",
    "slides": [
     {
-     "src": "files/slides/toxico-kinetics/64.jpg",
+     "src": "files/slides/toxico-kinetics/64.webp",
      "lec": "Toxicokinetics",
      "n": 64
     }
@@ -1440,7 +1440,7 @@ SINA.lectures["toxico-kinetics"] = {
    "why": "A constant amount is removed per unit time.",
    "slides": [
     {
-     "src": "files/slides/toxico-kinetics/64.jpg",
+     "src": "files/slides/toxico-kinetics/64.webp",
      "lec": "Toxicokinetics",
      "n": 64
     }
@@ -1458,7 +1458,7 @@ SINA.lectures["toxico-kinetics"] = {
    "why": "Intake then equals elimination.",
    "slides": [
     {
-     "src": "files/slides/toxico-kinetics/64.jpg",
+     "src": "files/slides/toxico-kinetics/64.webp",
      "lec": "Toxicokinetics",
      "n": 64
     }
@@ -1476,12 +1476,12 @@ SINA.lectures["toxico-kinetics"] = {
    "why": "Vitreous humour is also resistant to redistribution.",
    "slides": [
     {
-     "src": "files/slides/toxico-kinetics/69.jpg",
+     "src": "files/slides/toxico-kinetics/69.webp",
      "lec": "Toxicokinetics",
      "n": 69
     },
     {
-     "src": "files/slides/toxico-kinetics/77.jpg",
+     "src": "files/slides/toxico-kinetics/77.webp",
      "lec": "Toxicokinetics",
      "n": 77
     }
@@ -1499,12 +1499,12 @@ SINA.lectures["toxico-kinetics"] = {
    "why": "Vitreous humour helps check it.",
    "slides": [
     {
-     "src": "files/slides/toxico-kinetics/66.jpg",
+     "src": "files/slides/toxico-kinetics/66.webp",
      "lec": "Toxicokinetics",
      "n": 66
     },
     {
-     "src": "files/slides/toxico-kinetics/69.jpg",
+     "src": "files/slides/toxico-kinetics/69.webp",
      "lec": "Toxicokinetics",
      "n": 69
     }
@@ -1547,7 +1547,7 @@ SINA.lectures["toxico-kinetics"] = {
    "why": "The arrow points to: Metabolism. Phase I functionalisation by CYP450 (may create toxic metabolites) and phase II conjugation.",
    "slides": [
     {
-     "src": "files/slides/toxico-kinetics/44.jpg",
+     "src": "files/slides/toxico-kinetics/44.webp",
      "lec": "Toxicokinetics",
      "n": 44
     }
@@ -1920,7 +1920,7 @@ SINA.lectures["toxico-experimental"] = {
    "why": "It had not been tested for teratogenicity.",
    "slides": [
     {
-     "src": "files/slides/toxico-experimental/06.jpg",
+     "src": "files/slides/toxico-experimental/06.webp",
      "lec": "Experimental (preclinical) toxicology",
      "n": 6
     }
@@ -1938,7 +1938,7 @@ SINA.lectures["toxico-experimental"] = {
    "why": "Thanks to its antiangiogenic action.",
    "slides": [
     {
-     "src": "files/slides/toxico-experimental/08.jpg",
+     "src": "files/slides/toxico-experimental/08.webp",
      "lec": "Experimental (preclinical) toxicology",
      "n": 8
     }
@@ -1956,7 +1956,7 @@ SINA.lectures["toxico-experimental"] = {
    "why": "After a single administration.",
    "slides": [
     {
-     "src": "files/slides/toxico-experimental/14.jpg",
+     "src": "files/slides/toxico-experimental/14.webp",
      "lec": "Experimental (preclinical) toxicology",
      "n": 14
     }
@@ -1974,12 +1974,12 @@ SINA.lectures["toxico-experimental"] = {
    "why": "Botulinum toxin has an LD₅₀ of about 1 ng/kg.",
    "slides": [
     {
-     "src": "files/slides/toxico-experimental/27.jpg",
+     "src": "files/slides/toxico-experimental/27.webp",
      "lec": "Experimental (preclinical) toxicology",
      "n": 27
     },
     {
-     "src": "files/slides/toxico-experimental/29.jpg",
+     "src": "files/slides/toxico-experimental/29.webp",
      "lec": "Experimental (preclinical) toxicology",
      "n": 29
     }
@@ -1997,7 +1997,7 @@ SINA.lectures["toxico-experimental"] = {
    "why": "Expressed in mg/L or ppm.",
    "slides": [
     {
-     "src": "files/slides/toxico-experimental/24.jpg",
+     "src": "files/slides/toxico-experimental/24.webp",
      "lec": "Experimental (preclinical) toxicology",
      "n": 24
     }
@@ -2015,7 +2015,7 @@ SINA.lectures["toxico-experimental"] = {
    "why": "Clinical signs, weight, food, behaviour, mortality.",
    "slides": [
     {
-     "src": "files/slides/toxico-experimental/19.jpg",
+     "src": "files/slides/toxico-experimental/19.webp",
      "lec": "Experimental (preclinical) toxicology",
      "n": 19
     }
@@ -2033,7 +2033,7 @@ SINA.lectures["toxico-experimental"] = {
    "why": "The ethical framework for animal testing.",
    "slides": [
     {
-     "src": "files/slides/toxico-experimental/21.jpg",
+     "src": "files/slides/toxico-experimental/21.webp",
      "lec": "Experimental (preclinical) toxicology",
      "n": 21
     }
@@ -2051,7 +2051,7 @@ SINA.lectures["toxico-experimental"] = {
    "why": "Subacute 28 days; chronic 6 months or more.",
    "slides": [
     {
-     "src": "files/slides/toxico-experimental/35.jpg",
+     "src": "files/slides/toxico-experimental/35.webp",
      "lec": "Experimental (preclinical) toxicology",
      "n": 35
     }
@@ -2069,12 +2069,12 @@ SINA.lectures["toxico-experimental"] = {
    "why": "The no observed adverse effect level.",
    "slides": [
     {
-     "src": "files/slides/toxico-experimental/33.jpg",
+     "src": "files/slides/toxico-experimental/33.webp",
      "lec": "Experimental (preclinical) toxicology",
      "n": 33
     },
     {
-     "src": "files/slides/toxico-experimental/37.jpg",
+     "src": "files/slides/toxico-experimental/37.webp",
      "lec": "Experimental (preclinical) toxicology",
      "n": 37
     }
@@ -2092,7 +2092,7 @@ SINA.lectures["toxico-experimental"] = {
    "why": "Mutagens cause reverse mutations to histidine independence.",
    "slides": [
     {
-     "src": "files/slides/toxico-experimental/43.jpg",
+     "src": "files/slides/toxico-experimental/43.webp",
      "lec": "Experimental (preclinical) toxicology",
      "n": 43
     }
@@ -2110,12 +2110,12 @@ SINA.lectures["toxico-experimental"] = {
    "why": "Some substances are mutagenic only after metabolism.",
    "slides": [
     {
-     "src": "files/slides/toxico-experimental/44.jpg",
+     "src": "files/slides/toxico-experimental/44.webp",
      "lec": "Experimental (preclinical) toxicology",
      "n": 44
     },
     {
-     "src": "files/slides/toxico-experimental/50.jpg",
+     "src": "files/slides/toxico-experimental/50.webp",
      "lec": "Experimental (preclinical) toxicology",
      "n": 50
     }
@@ -2133,12 +2133,12 @@ SINA.lectures["toxico-experimental"] = {
    "why": "Aneugenic effects change chromosome number.",
    "slides": [
     {
-     "src": "files/slides/toxico-experimental/41.jpg",
+     "src": "files/slides/toxico-experimental/41.webp",
      "lec": "Experimental (preclinical) toxicology",
      "n": 41
     },
     {
-     "src": "files/slides/toxico-experimental/56.jpg",
+     "src": "files/slides/toxico-experimental/56.webp",
      "lec": "Experimental (preclinical) toxicology",
      "n": 56
     }
@@ -2156,7 +2156,7 @@ SINA.lectures["toxico-experimental"] = {
    "why": "Micronuclei come from fragments or lagging chromosomes.",
    "slides": [
     {
-     "src": "files/slides/toxico-experimental/56.jpg",
+     "src": "files/slides/toxico-experimental/56.webp",
      "lec": "Experimental (preclinical) toxicology",
      "n": 56
     }
@@ -2174,7 +2174,7 @@ SINA.lectures["toxico-experimental"] = {
    "why": "Chromosomes are then analysed microscopically.",
    "slides": [
     {
-     "src": "files/slides/toxico-experimental/53.jpg",
+     "src": "files/slides/toxico-experimental/53.webp",
      "lec": "Experimental (preclinical) toxicology",
      "n": 53
     }
@@ -2192,7 +2192,7 @@ SINA.lectures["toxico-experimental"] = {
    "why": "Carcinogenic to humans.",
    "slides": [
     {
-     "src": "files/slides/toxico-experimental/63.jpg",
+     "src": "files/slides/toxico-experimental/63.webp",
      "lec": "Experimental (preclinical) toxicology",
      "n": 63
     }
@@ -2210,7 +2210,7 @@ SINA.lectures["toxico-experimental"] = {
    "why": "Roughly the rodent lifetime.",
    "slides": [
     {
-     "src": "files/slides/toxico-experimental/64.jpg",
+     "src": "files/slides/toxico-experimental/64.webp",
      "lec": "Experimental (preclinical) toxicology",
      "n": 64
     }
@@ -2228,12 +2228,12 @@ SINA.lectures["toxico-experimental"] = {
    "why": "TG 471 is the Ames test.",
    "slides": [
     {
-     "src": "files/slides/toxico-experimental/46.jpg",
+     "src": "files/slides/toxico-experimental/46.webp",
      "lec": "Experimental (preclinical) toxicology",
      "n": 46
     },
     {
-     "src": "files/slides/toxico-experimental/69.jpg",
+     "src": "files/slides/toxico-experimental/69.webp",
      "lec": "Experimental (preclinical) toxicology",
      "n": 69
     }
@@ -2714,12 +2714,12 @@ SINA.lectures["toxico-systemic"] = {
    "why": "Ferric iron cannot bind oxygen.",
    "slides": [
     {
-     "src": "files/slides/toxico-systemic/12.jpg",
+     "src": "files/slides/toxico-systemic/12.webp",
      "lec": "Systemic toxicology",
      "n": 12
     },
     {
-     "src": "files/slides/toxico-systemic/24.jpg",
+     "src": "files/slides/toxico-systemic/24.webp",
      "lec": "Systemic toxicology",
      "n": 24
     }
@@ -2737,12 +2737,12 @@ SINA.lectures["toxico-systemic"] = {
    "why": "Pulse oximetry reads about 85%.",
    "slides": [
     {
-     "src": "files/slides/toxico-systemic/17.jpg",
+     "src": "files/slides/toxico-systemic/17.webp",
      "lec": "Systemic toxicology",
      "n": 17
     },
     {
-     "src": "files/slides/toxico-systemic/24.jpg",
+     "src": "files/slides/toxico-systemic/24.webp",
      "lec": "Systemic toxicology",
      "n": 24
     }
@@ -2760,7 +2760,7 @@ SINA.lectures["toxico-systemic"] = {
    "why": "Also dapsone, lidocaine, nitrates, sulphonamides.",
    "slides": [
     {
-     "src": "files/slides/toxico-systemic/15.jpg",
+     "src": "files/slides/toxico-systemic/15.webp",
      "lec": "Systemic toxicology",
      "n": 15
     }
@@ -2778,7 +2778,7 @@ SINA.lectures["toxico-systemic"] = {
    "why": "1-2 mg/kg IV over 5 minutes.",
    "slides": [
     {
-     "src": "files/slides/toxico-systemic/18.jpg",
+     "src": "files/slides/toxico-systemic/18.webp",
      "lec": "Systemic toxicology",
      "n": 18
     }
@@ -2796,12 +2796,12 @@ SINA.lectures["toxico-systemic"] = {
    "why": "Risk of haemolysis.",
    "slides": [
     {
-     "src": "files/slides/toxico-systemic/18.jpg",
+     "src": "files/slides/toxico-systemic/18.webp",
      "lec": "Systemic toxicology",
      "n": 18
     },
     {
-     "src": "files/slides/toxico-systemic/19.jpg",
+     "src": "files/slides/toxico-systemic/19.webp",
      "lec": "Systemic toxicology",
      "n": 19
     }
@@ -2819,7 +2819,7 @@ SINA.lectures["toxico-systemic"] = {
    "why": "It cannot distinguish COHb from oxyhaemoglobin.",
    "slides": [
     {
-     "src": "files/slides/toxico-systemic/24.jpg",
+     "src": "files/slides/toxico-systemic/24.webp",
      "lec": "Systemic toxicology",
      "n": 24
     }
@@ -2837,7 +2837,7 @@ SINA.lectures["toxico-systemic"] = {
    "why": "About 4-6 hours on room air.",
    "slides": [
     {
-     "src": "files/slides/toxico-systemic/23.jpg",
+     "src": "files/slides/toxico-systemic/23.webp",
      "lec": "Systemic toxicology",
      "n": 23
     }
@@ -2855,7 +2855,7 @@ SINA.lectures["toxico-systemic"] = {
    "why": "Over 25% in other adults.",
    "slides": [
     {
-     "src": "files/slides/toxico-systemic/23.jpg",
+     "src": "files/slides/toxico-systemic/23.webp",
      "lec": "Systemic toxicology",
      "n": 23
     }
@@ -2873,7 +2873,7 @@ SINA.lectures["toxico-systemic"] = {
    "why": "Found in paint strippers.",
    "slides": [
     {
-     "src": "files/slides/toxico-systemic/21.jpg",
+     "src": "files/slides/toxico-systemic/21.webp",
      "lec": "Systemic toxicology",
      "n": 21
     }
@@ -2891,7 +2891,7 @@ SINA.lectures["toxico-systemic"] = {
    "why": "Lead inhibits δ-ALA dehydratase and ferrochelatase.",
    "slides": [
     {
-     "src": "files/slides/toxico-systemic/28.jpg",
+     "src": "files/slides/toxico-systemic/28.webp",
      "lec": "Systemic toxicology",
      "n": 28
     }
@@ -2909,7 +2909,7 @@ SINA.lectures["toxico-systemic"] = {
    "why": "MCV above 100 fL.",
    "slides": [
     {
-     "src": "files/slides/toxico-systemic/29.jpg",
+     "src": "files/slides/toxico-systemic/29.webp",
      "lec": "Systemic toxicology",
      "n": 29
     }
@@ -2927,7 +2927,7 @@ SINA.lectures["toxico-systemic"] = {
    "why": "Oxidative damage to red cells.",
    "slides": [
     {
-     "src": "files/slides/toxico-systemic/30.jpg",
+     "src": "files/slides/toxico-systemic/30.webp",
      "lec": "Systemic toxicology",
      "n": 30
     }
@@ -2945,7 +2945,7 @@ SINA.lectures["toxico-systemic"] = {
    "why": "G6PD deficiency.",
    "slides": [
     {
-     "src": "files/slides/toxico-systemic/31.jpg",
+     "src": "files/slides/toxico-systemic/31.webp",
      "lec": "Systemic toxicology",
      "n": 31
     }
@@ -2963,7 +2963,7 @@ SINA.lectures["toxico-systemic"] = {
    "why": "Neutrophils under 500/µL.",
    "slides": [
     {
-     "src": "files/slides/toxico-systemic/37.jpg",
+     "src": "files/slides/toxico-systemic/37.webp",
      "lec": "Systemic toxicology",
      "n": 37
     }
@@ -2981,7 +2981,7 @@ SINA.lectures["toxico-systemic"] = {
    "why": "A cause of toxic pancytopenia.",
    "slides": [
     {
-     "src": "files/slides/toxico-systemic/43.jpg",
+     "src": "files/slides/toxico-systemic/43.webp",
      "lec": "Systemic toxicology",
      "n": 43
     }
@@ -2999,7 +2999,7 @@ SINA.lectures["toxico-systemic"] = {
    "why": "Clopidogrel blocks ADP receptors.",
    "slides": [
     {
-     "src": "files/slides/toxico-systemic/40.jpg",
+     "src": "files/slides/toxico-systemic/40.webp",
      "lec": "Systemic toxicology",
      "n": 40
     }
@@ -3017,7 +3017,7 @@ SINA.lectures["toxico-systemic"] = {
    "why": "Factors II, VII, IX and X fall.",
    "slides": [
     {
-     "src": "files/slides/toxico-systemic/47.jpg",
+     "src": "files/slides/toxico-systemic/47.webp",
      "lec": "Systemic toxicology",
      "n": 47
     }
@@ -3035,7 +3035,7 @@ SINA.lectures["toxico-systemic"] = {
    "why": "Via formic acid.",
    "slides": [
     {
-     "src": "files/slides/toxico-systemic/62.jpg",
+     "src": "files/slides/toxico-systemic/62.webp",
      "lec": "Systemic toxicology",
      "n": 62
     }
@@ -3053,7 +3053,7 @@ SINA.lectures["toxico-systemic"] = {
    "why": "Via glycolic and oxalic acids.",
    "slides": [
     {
-     "src": "files/slides/toxico-systemic/62.jpg",
+     "src": "files/slides/toxico-systemic/62.webp",
      "lec": "Systemic toxicology",
      "n": 62
     }
@@ -3071,7 +3071,7 @@ SINA.lectures["toxico-systemic"] = {
    "why": "Via renal tubular acidosis.",
    "slides": [
     {
-     "src": "files/slides/toxico-systemic/63.jpg",
+     "src": "files/slides/toxico-systemic/63.webp",
      "lec": "Systemic toxicology",
      "n": 63
     }
@@ -3089,7 +3089,7 @@ SINA.lectures["toxico-systemic"] = {
    "why": "Later a high anion gap metabolic acidosis.",
    "slides": [
     {
-     "src": "files/slides/toxico-systemic/62.jpg",
+     "src": "files/slides/toxico-systemic/62.webp",
      "lec": "Systemic toxicology",
      "n": 62
     }
@@ -3107,7 +3107,7 @@ SINA.lectures["toxico-systemic"] = {
    "why": "With myoglobinuria and dark urine.",
    "slides": [
     {
-     "src": "files/slides/toxico-systemic/68.jpg",
+     "src": "files/slides/toxico-systemic/68.webp",
      "lec": "Systemic toxicology",
      "n": 68
     }
@@ -3125,7 +3125,7 @@ SINA.lectures["toxico-systemic"] = {
    "why": "Sometimes with urine alkalinisation.",
    "slides": [
     {
-     "src": "files/slides/toxico-systemic/69.jpg",
+     "src": "files/slides/toxico-systemic/69.webp",
      "lec": "Systemic toxicology",
      "n": 69
     }
@@ -3143,7 +3143,7 @@ SINA.lectures["toxico-systemic"] = {
    "why": "By disrupting muscle metabolism.",
    "slides": [
     {
-     "src": "files/slides/toxico-systemic/70.jpg",
+     "src": "files/slides/toxico-systemic/70.webp",
      "lec": "Systemic toxicology",
      "n": 70
     }
@@ -3198,7 +3198,7 @@ SINA.lectures["toxico-systemic"] = {
    "why": "The arrow points to: Coagulation. Hypocoagulation (warfarin, rodenticides, liver toxins), hypercoagulation (oestrogens, chemotherapy), DIC (sepsis, venoms).",
    "slides": [
     {
-     "src": "files/slides/toxico-systemic/47.jpg",
+     "src": "files/slides/toxico-systemic/47.webp",
      "lec": "Systemic toxicology",
      "n": 47
     }

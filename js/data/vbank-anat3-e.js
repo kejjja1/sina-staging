@@ -26,27 +26,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/12.jpg",
+      "src": "files/slides/anat3-spinal-cord/12.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-spinal-cord/15.jpg",
+      "src": "files/slides/anat3-spinal-cord/15.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-spinal-cord/20.jpg",
+      "src": "files/slides/anat3-spinal-cord/20.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 20
      },
      {
-      "src": "files/slides/anat3-pns/44.jpg",
+      "src": "files/slides/anat3-pns/44.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 44
      },
      {
-      "src": "files/slides/anat3-pns/45.jpg",
+      "src": "files/slides/anat3-pns/45.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 45
      }
@@ -88,22 +88,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/08.jpg",
+      "src": "files/slides/anat3-spinal-cord/08.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 8
      },
      {
-      "src": "files/slides/anat3-spinal-cord/09.jpg",
+      "src": "files/slides/anat3-spinal-cord/09.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 9
      },
      {
-      "src": "files/slides/anat3-spinal-cord/12.jpg",
+      "src": "files/slides/anat3-spinal-cord/12.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-spinal-cord/30.jpg",
+      "src": "files/slides/anat3-spinal-cord/30.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 30
      }
@@ -145,22 +145,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/20.jpg",
+      "src": "files/slides/anat3-spinal-cord/20.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 20
      },
      {
-      "src": "files/slides/anat3-pns/42.jpg",
+      "src": "files/slides/anat3-pns/42.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 42
      },
      {
-      "src": "files/slides/anat3-pns/43.jpg",
+      "src": "files/slides/anat3-pns/43.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 43
      },
      {
-      "src": "files/slides/anat3-pns/48.jpg",
+      "src": "files/slides/anat3-pns/48.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 48
      }
@@ -202,22 +202,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/15.jpg",
+      "src": "files/slides/anat3-spinal-cord/15.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-spinal-cord/20.jpg",
+      "src": "files/slides/anat3-spinal-cord/20.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 20
      },
      {
-      "src": "files/slides/anat3-spinal-cord/21.jpg",
+      "src": "files/slides/anat3-spinal-cord/21.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 21
      },
      {
-      "src": "files/slides/anat3-descending-tracts/48.jpg",
+      "src": "files/slides/anat3-descending-tracts/48.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 48
      }
@@ -259,27 +259,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/15.jpg",
+      "src": "files/slides/anat3-spinal-cord/15.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-spinal-cord/21.jpg",
+      "src": "files/slides/anat3-spinal-cord/21.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 21
      },
      {
-      "src": "files/slides/anat3-spinal-cord/23.jpg",
+      "src": "files/slides/anat3-spinal-cord/23.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-spinal-cord/41.jpg",
+      "src": "files/slides/anat3-spinal-cord/41.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 41
      },
      {
-      "src": "files/slides/anat3-descending-tracts/29.jpg",
+      "src": "files/slides/anat3-descending-tracts/29.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 29
      }
@@ -321,27 +321,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/12.jpg",
+      "src": "files/slides/anat3-spinal-cord/12.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-spinal-cord/15.jpg",
+      "src": "files/slides/anat3-spinal-cord/15.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-spinal-cord/30.jpg",
+      "src": "files/slides/anat3-spinal-cord/30.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 30
      },
      {
-      "src": "files/slides/anat3-spinal-cord/32.jpg",
+      "src": "files/slides/anat3-spinal-cord/32.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 32
      },
      {
-      "src": "files/slides/anat3-spinal-cord/33.jpg",
+      "src": "files/slides/anat3-spinal-cord/33.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 33
      }
@@ -377,27 +377,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/12.jpg",
+      "src": "files/slides/anat3-spinal-cord/12.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-spinal-cord/15.jpg",
+      "src": "files/slides/anat3-spinal-cord/15.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-spinal-cord/20.jpg",
+      "src": "files/slides/anat3-spinal-cord/20.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 20
      },
      {
-      "src": "files/slides/anat3-spinal-cord/34.jpg",
+      "src": "files/slides/anat3-spinal-cord/34.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 34
      },
      {
-      "src": "files/slides/anat3-pns/45.jpg",
+      "src": "files/slides/anat3-pns/45.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 45
      }
@@ -439,27 +439,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ascending-tracts/05.jpg",
+      "src": "files/slides/anat3-ascending-tracts/05.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 5
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/09.jpg",
+      "src": "files/slides/anat3-ascending-tracts/09.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 9
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/11.jpg",
+      "src": "files/slides/anat3-ascending-tracts/11.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/35.jpg",
+      "src": "files/slides/anat3-ascending-tracts/35.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 35
      },
      {
-      "src": "files/slides/anat3-spinal-cord/43.jpg",
+      "src": "files/slides/anat3-spinal-cord/43.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 43
      }
@@ -501,22 +501,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ascending-tracts/11.jpg",
+      "src": "files/slides/anat3-ascending-tracts/11.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/09.jpg",
+      "src": "files/slides/anat3-ascending-tracts/09.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 9
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/28.jpg",
+      "src": "files/slides/anat3-ascending-tracts/28.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 28
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/34.jpg",
+      "src": "files/slides/anat3-ascending-tracts/34.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 34
      }
@@ -558,22 +558,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ascending-tracts/05.jpg",
+      "src": "files/slides/anat3-ascending-tracts/05.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 5
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/09.jpg",
+      "src": "files/slides/anat3-ascending-tracts/09.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 9
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/14.jpg",
+      "src": "files/slides/anat3-ascending-tracts/14.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/33.jpg",
+      "src": "files/slides/anat3-ascending-tracts/33.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 33
      }
@@ -615,22 +615,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ascending-tracts/05.jpg",
+      "src": "files/slides/anat3-ascending-tracts/05.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 5
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/09.jpg",
+      "src": "files/slides/anat3-ascending-tracts/09.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 9
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/11.jpg",
+      "src": "files/slides/anat3-ascending-tracts/11.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/33.jpg",
+      "src": "files/slides/anat3-ascending-tracts/33.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 33
      }
@@ -672,27 +672,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ascending-tracts/13.jpg",
+      "src": "files/slides/anat3-ascending-tracts/13.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 13
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/14.jpg",
+      "src": "files/slides/anat3-ascending-tracts/14.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/15.jpg",
+      "src": "files/slides/anat3-ascending-tracts/15.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/16.jpg",
+      "src": "files/slides/anat3-ascending-tracts/16.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 16
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/19.jpg",
+      "src": "files/slides/anat3-ascending-tracts/19.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 19
      }
@@ -734,22 +734,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ascending-tracts/05.jpg",
+      "src": "files/slides/anat3-ascending-tracts/05.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 5
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/09.jpg",
+      "src": "files/slides/anat3-ascending-tracts/09.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 9
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/11.jpg",
+      "src": "files/slides/anat3-ascending-tracts/11.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/19.jpg",
+      "src": "files/slides/anat3-ascending-tracts/19.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 19
      }
@@ -791,27 +791,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ascending-tracts/07.jpg",
+      "src": "files/slides/anat3-ascending-tracts/07.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 7
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/09.jpg",
+      "src": "files/slides/anat3-ascending-tracts/09.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 9
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/10.jpg",
+      "src": "files/slides/anat3-ascending-tracts/10.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/12.jpg",
+      "src": "files/slides/anat3-ascending-tracts/12.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/33.jpg",
+      "src": "files/slides/anat3-ascending-tracts/33.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 33
      }
@@ -847,17 +847,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/23.jpg",
+      "src": "files/slides/anat3-spinal-cord/23.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-descending-tracts/29.jpg",
+      "src": "files/slides/anat3-descending-tracts/29.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 29
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/11.jpg",
+      "src": "files/slides/anat3-ascending-tracts/11.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 11
      }
@@ -899,22 +899,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-descending-tracts/20.jpg",
+      "src": "files/slides/anat3-descending-tracts/20.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 20
      },
      {
-      "src": "files/slides/anat3-descending-tracts/43.jpg",
+      "src": "files/slides/anat3-descending-tracts/43.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 43
      },
      {
-      "src": "files/slides/anat3-descending-tracts/44.jpg",
+      "src": "files/slides/anat3-descending-tracts/44.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 44
      },
      {
-      "src": "files/slides/anat3-spinal-cord/27.jpg",
+      "src": "files/slides/anat3-spinal-cord/27.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 27
      }
@@ -950,32 +950,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-descending-tracts/10.jpg",
+      "src": "files/slides/anat3-descending-tracts/10.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-descending-tracts/22.jpg",
+      "src": "files/slides/anat3-descending-tracts/22.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 22
      },
      {
-      "src": "files/slides/anat3-descending-tracts/28.jpg",
+      "src": "files/slides/anat3-descending-tracts/28.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 28
      },
      {
-      "src": "files/slides/anat3-descending-tracts/29.jpg",
+      "src": "files/slides/anat3-descending-tracts/29.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 29
      },
      {
-      "src": "files/slides/anat3-descending-tracts/32.jpg",
+      "src": "files/slides/anat3-descending-tracts/32.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 32
      },
      {
-      "src": "files/slides/anat3-descending-tracts/44.jpg",
+      "src": "files/slides/anat3-descending-tracts/44.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 44
      }
@@ -1017,22 +1017,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-descending-tracts/51.jpg",
+      "src": "files/slides/anat3-descending-tracts/51.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 51
      },
      {
-      "src": "files/slides/anat3-descending-tracts/52.jpg",
+      "src": "files/slides/anat3-descending-tracts/52.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 52
      },
      {
-      "src": "files/slides/anat3-descending-tracts/53.jpg",
+      "src": "files/slides/anat3-descending-tracts/53.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 53
      },
      {
-      "src": "files/slides/anat3-descending-tracts/35.jpg",
+      "src": "files/slides/anat3-descending-tracts/35.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 35
      }
@@ -1068,22 +1068,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-descending-tracts/06.jpg",
+      "src": "files/slides/anat3-descending-tracts/06.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 6
      },
      {
-      "src": "files/slides/anat3-descending-tracts/35.jpg",
+      "src": "files/slides/anat3-descending-tracts/35.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 35
      },
      {
-      "src": "files/slides/anat3-descending-tracts/52.jpg",
+      "src": "files/slides/anat3-descending-tracts/52.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 52
      },
      {
-      "src": "files/slides/anat3-descending-tracts/53.jpg",
+      "src": "files/slides/anat3-descending-tracts/53.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 53
      }
@@ -1125,22 +1125,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-descending-tracts/25.jpg",
+      "src": "files/slides/anat3-descending-tracts/25.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 25
      },
      {
-      "src": "files/slides/anat3-descending-tracts/27.jpg",
+      "src": "files/slides/anat3-descending-tracts/27.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 27
      },
      {
-      "src": "files/slides/anat3-descending-tracts/28.jpg",
+      "src": "files/slides/anat3-descending-tracts/28.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 28
      },
      {
-      "src": "files/slides/anat3-descending-tracts/29.jpg",
+      "src": "files/slides/anat3-descending-tracts/29.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 29
      }
@@ -1182,22 +1182,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-descending-tracts/28.jpg",
+      "src": "files/slides/anat3-descending-tracts/28.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 28
      },
      {
-      "src": "files/slides/anat3-descending-tracts/29.jpg",
+      "src": "files/slides/anat3-descending-tracts/29.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 29
      },
      {
-      "src": "files/slides/anat3-spinal-cord/23.jpg",
+      "src": "files/slides/anat3-spinal-cord/23.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-spinal-cord/43.jpg",
+      "src": "files/slides/anat3-spinal-cord/43.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 43
      }
@@ -1239,17 +1239,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/21.jpg",
+      "src": "files/slides/anat3-pns/21.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 21
      },
      {
-      "src": "files/slides/anat3-pns/23.jpg",
+      "src": "files/slides/anat3-pns/23.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-pns/24.jpg",
+      "src": "files/slides/anat3-pns/24.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 24
      }
@@ -1291,22 +1291,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/20.jpg",
+      "src": "files/slides/anat3-pns/20.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 20
      },
      {
-      "src": "files/slides/anat3-pns/21.jpg",
+      "src": "files/slides/anat3-pns/21.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 21
      },
      {
-      "src": "files/slides/anat3-pns/22.jpg",
+      "src": "files/slides/anat3-pns/22.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 22
      },
      {
-      "src": "files/slides/anat3-pns/23.jpg",
+      "src": "files/slides/anat3-pns/23.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 23
      }
@@ -1348,17 +1348,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/10.jpg",
+      "src": "files/slides/anat3-pns/10.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-pns/12.jpg",
+      "src": "files/slides/anat3-pns/12.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-pns/20.jpg",
+      "src": "files/slides/anat3-pns/20.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 20
      }
@@ -1400,17 +1400,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/10.jpg",
+      "src": "files/slides/anat3-pns/10.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-pns/28.jpg",
+      "src": "files/slides/anat3-pns/28.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 28
      },
      {
-      "src": "files/slides/anat3-pns/29.jpg",
+      "src": "files/slides/anat3-pns/29.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 29
      }
@@ -1452,17 +1452,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/28.jpg",
+      "src": "files/slides/anat3-pns/28.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 28
      },
      {
-      "src": "files/slides/anat3-pns/30.jpg",
+      "src": "files/slides/anat3-pns/30.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 30
      },
      {
-      "src": "files/slides/anat3-pns/31.jpg",
+      "src": "files/slides/anat3-pns/31.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 31
      }
@@ -1504,22 +1504,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/40.jpg",
+      "src": "files/slides/anat3-pns/40.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 40
      },
      {
-      "src": "files/slides/anat3-pns/43.jpg",
+      "src": "files/slides/anat3-pns/43.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 43
      },
      {
-      "src": "files/slides/anat3-pns/45.jpg",
+      "src": "files/slides/anat3-pns/45.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 45
      },
      {
-      "src": "files/slides/anat3-pns/48.jpg",
+      "src": "files/slides/anat3-pns/48.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 48
      }
@@ -1555,7 +1555,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/20.jpg",
+      "src": "files/slides/anat3-pns/20.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 20
      }

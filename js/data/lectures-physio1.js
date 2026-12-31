@@ -174,7 +174,7 @@ SINA.lectures["physio1-cardiovascular"] = {
    "why": "Exception to the rule.",
    "slides": [
     {
-     "src": "files/slides/physio1-cardiovascular/10.jpg",
+     "src": "files/slides/physio1-cardiovascular/10.webp",
      "lec": "The cardiovascular system",
      "n": 10
     }
@@ -192,7 +192,7 @@ SINA.lectures["physio1-cardiovascular"] = {
    "why": "Oxygenated blood.",
    "slides": [
     {
-     "src": "files/slides/physio1-cardiovascular/12.jpg",
+     "src": "files/slides/physio1-cardiovascular/12.webp",
      "lec": "The cardiovascular system",
      "n": 12
     }
@@ -210,12 +210,12 @@ SINA.lectures["physio1-cardiovascular"] = {
    "why": "Pulmonary holds the rest.",
    "slides": [
     {
-     "src": "files/slides/physio1-cardiovascular/09.jpg",
+     "src": "files/slides/physio1-cardiovascular/09.webp",
      "lec": "The cardiovascular system",
      "n": 9
     },
     {
-     "src": "files/slides/physio1-cardiovascular/10.jpg",
+     "src": "files/slides/physio1-cardiovascular/10.webp",
      "lec": "The cardiovascular system",
      "n": 10
     }
@@ -233,7 +233,7 @@ SINA.lectures["physio1-cardiovascular"] = {
    "why": "Ohm's law analogue.",
    "slides": [
     {
-     "src": "files/slides/physio1-cardiovascular/15.jpg",
+     "src": "files/slides/physio1-cardiovascular/15.webp",
      "lec": "The cardiovascular system",
      "n": 15
     }
@@ -251,7 +251,7 @@ SINA.lectures["physio1-cardiovascular"] = {
    "why": "R = 8ηL/πr⁴.",
    "slides": [
     {
-     "src": "files/slides/physio1-cardiovascular/16.jpg",
+     "src": "files/slides/physio1-cardiovascular/16.webp",
      "lec": "The cardiovascular system",
      "n": 16
     }
@@ -269,7 +269,7 @@ SINA.lectures["physio1-cardiovascular"] = {
    "why": "2⁴ = 16.",
    "slides": [
     {
-     "src": "files/slides/physio1-cardiovascular/17.jpg",
+     "src": "files/slides/physio1-cardiovascular/17.webp",
      "lec": "The cardiovascular system",
      "n": 17
     }
@@ -287,7 +287,7 @@ SINA.lectures["physio1-cardiovascular"] = {
    "why": "Small, muscular.",
    "slides": [
     {
-     "src": "files/slides/physio1-cardiovascular/16.jpg",
+     "src": "files/slides/physio1-cardiovascular/16.webp",
      "lec": "The cardiovascular system",
      "n": 16
     }
@@ -305,7 +305,7 @@ SINA.lectures["physio1-cardiovascular"] = {
    "why": "Haematocrit.",
    "slides": [
     {
-     "src": "files/slides/physio1-cardiovascular/16.jpg",
+     "src": "files/slides/physio1-cardiovascular/16.webp",
      "lec": "The cardiovascular system",
      "n": 16
     }
@@ -323,7 +323,7 @@ SINA.lectures["physio1-cardiovascular"] = {
    "why": "Largest total cross-section.",
    "slides": [
     {
-     "src": "files/slides/physio1-cardiovascular/10.jpg",
+     "src": "files/slides/physio1-cardiovascular/10.webp",
      "lec": "The cardiovascular system",
      "n": 10
     }
@@ -341,7 +341,7 @@ SINA.lectures["physio1-cardiovascular"] = {
    "why": "Systemic.",
    "slides": [
     {
-     "src": "files/slides/physio1-cardiovascular/19.jpg",
+     "src": "files/slides/physio1-cardiovascular/19.webp",
      "lec": "The cardiovascular system",
      "n": 19
     }
@@ -359,12 +359,12 @@ SINA.lectures["physio1-cardiovascular"] = {
    "why": "Low-pressure loop.",
    "slides": [
     {
-     "src": "files/slides/physio1-cardiovascular/16.jpg",
+     "src": "files/slides/physio1-cardiovascular/16.webp",
      "lec": "The cardiovascular system",
      "n": 16
     },
     {
-     "src": "files/slides/physio1-cardiovascular/19.jpg",
+     "src": "files/slides/physio1-cardiovascular/19.webp",
      "lec": "The cardiovascular system",
      "n": 19
     }
@@ -382,7 +382,7 @@ SINA.lectures["physio1-cardiovascular"] = {
    "why": "Nobel 1998.",
    "slides": [
     {
-     "src": "files/slides/physio1-cardiovascular/27.jpg",
+     "src": "files/slides/physio1-cardiovascular/27.webp",
      "lec": "The cardiovascular system",
      "n": 27
     }
@@ -400,12 +400,12 @@ SINA.lectures["physio1-cardiovascular"] = {
    "why": "Direct muscarinic effect on muscle.",
    "slides": [
     {
-     "src": "files/slides/physio1-cardiovascular/23.jpg",
+     "src": "files/slides/physio1-cardiovascular/23.webp",
      "lec": "The cardiovascular system",
      "n": 23
     },
     {
-     "src": "files/slides/physio1-cardiovascular/25.jpg",
+     "src": "files/slides/physio1-cardiovascular/25.webp",
      "lec": "The cardiovascular system",
      "n": 25
     }
@@ -434,7 +434,7 @@ SINA.lectures["physio1-cardiovascular"] = {
    "why": "Flow-mediated dilatation.",
    "slides": [
     {
-     "src": "files/slides/physio1-cardiovascular/24.jpg",
+     "src": "files/slides/physio1-cardiovascular/24.webp",
      "lec": "The cardiovascular system",
      "n": 24
     }
@@ -501,7 +501,7 @@ SINA.lectures["physio1-cardiovascular"] = {
    "why": "The arrow points to: Flow, pressure, resistance. Flow equals driving pressure over resistance; by Poiseuille, resistance rises with viscosity and length and falls with the fourth power of radius.",
    "slides": [
     {
-     "src": "files/slides/physio1-cardiovascular/16.jpg",
+     "src": "files/slides/physio1-cardiovascular/16.webp",
      "lec": "The cardiovascular system",
      "n": 16
     }
@@ -808,12 +808,12 @@ SINA.lectures["physio1-heart"] = {
    "why": "Cardiac muscle.",
    "slides": [
     {
-     "src": "files/slides/physio1-heart/04.jpg",
+     "src": "files/slides/physio1-heart/04.webp",
      "lec": "Physiology of the heart",
      "n": 4
     },
     {
-     "src": "files/slides/physio1-heart/05.jpg",
+     "src": "files/slides/physio1-heart/05.webp",
      "lec": "Physiology of the heart",
      "n": 5
     }
@@ -831,7 +831,7 @@ SINA.lectures["physio1-heart"] = {
    "why": "Endothelium.",
    "slides": [
     {
-     "src": "files/slides/physio1-heart/05.jpg",
+     "src": "files/slides/physio1-heart/05.webp",
      "lec": "Physiology of the heart",
      "n": 5
     }
@@ -849,7 +849,7 @@ SINA.lectures["physio1-heart"] = {
    "why": "About 70/min.",
    "slides": [
     {
-     "src": "files/slides/physio1-heart/15.jpg",
+     "src": "files/slides/physio1-heart/15.webp",
      "lec": "Physiology of the heart",
      "n": 15
     }
@@ -867,7 +867,7 @@ SINA.lectures["physio1-heart"] = {
    "why": "Lets atria finish filling.",
    "slides": [
     {
-     "src": "files/slides/physio1-heart/31.jpg",
+     "src": "files/slides/physio1-heart/31.webp",
      "lec": "Physiology of the heart",
      "n": 31
     }
@@ -885,12 +885,12 @@ SINA.lectures["physio1-heart"] = {
    "why": "Escape rhythm.",
    "slides": [
     {
-     "src": "files/slides/physio1-heart/28.jpg",
+     "src": "files/slides/physio1-heart/28.webp",
      "lec": "Physiology of the heart",
      "n": 28
     },
     {
-     "src": "files/slides/physio1-heart/29.jpg",
+     "src": "files/slides/physio1-heart/29.webp",
      "lec": "Physiology of the heart",
      "n": 29
     }
@@ -908,7 +908,7 @@ SINA.lectures["physio1-heart"] = {
    "why": "HCN channels.",
    "slides": [
     {
-     "src": "files/slides/physio1-heart/24.jpg",
+     "src": "files/slides/physio1-heart/24.webp",
      "lec": "Physiology of the heart",
      "n": 24
     }
@@ -926,7 +926,7 @@ SINA.lectures["physio1-heart"] = {
    "why": "Electrical coupling.",
    "slides": [
     {
-     "src": "files/slides/physio1-heart/14.jpg",
+     "src": "files/slides/physio1-heart/14.webp",
      "lec": "Physiology of the heart",
      "n": 14
     }
@@ -944,7 +944,7 @@ SINA.lectures["physio1-heart"] = {
    "why": "↑ rate and force.",
    "slides": [
     {
-     "src": "files/slides/physio1-heart/20.jpg",
+     "src": "files/slides/physio1-heart/20.webp",
      "lec": "Physiology of the heart",
      "n": 20
     }
@@ -962,7 +962,7 @@ SINA.lectures["physio1-heart"] = {
    "why": "Slows the SA node.",
    "slides": [
     {
-     "src": "files/slides/physio1-heart/20.jpg",
+     "src": "files/slides/physio1-heart/20.webp",
      "lec": "Physiology of the heart",
      "n": 20
     }
@@ -980,7 +980,7 @@ SINA.lectures["physio1-heart"] = {
    "why": "SA and AV nodes.",
    "slides": [
     {
-     "src": "files/slides/physio1-heart/19.jpg",
+     "src": "files/slides/physio1-heart/19.webp",
      "lec": "Physiology of the heart",
      "n": 19
     }
@@ -998,7 +998,7 @@ SINA.lectures["physio1-heart"] = {
    "why": "When stretched.",
    "slides": [
     {
-     "src": "files/slides/physio1-heart/17.jpg",
+     "src": "files/slides/physio1-heart/17.webp",
      "lec": "Physiology of the heart",
      "n": 17
     }
@@ -1016,12 +1016,12 @@ SINA.lectures["physio1-heart"] = {
    "why": "Natriuresis.",
    "slides": [
     {
-     "src": "files/slides/physio1-heart/17.jpg",
+     "src": "files/slides/physio1-heart/17.webp",
      "lec": "Physiology of the heart",
      "n": 17
     },
     {
-     "src": "files/slides/physio1-heart/18.jpg",
+     "src": "files/slides/physio1-heart/18.webp",
      "lec": "Physiology of the heart",
      "n": 18
     }
@@ -1039,7 +1039,7 @@ SINA.lectures["physio1-heart"] = {
    "why": "Stasis in atria.",
    "slides": [
     {
-     "src": "files/slides/physio1-heart/17.jpg",
+     "src": "files/slides/physio1-heart/17.webp",
      "lec": "Physiology of the heart",
      "n": 17
     }
@@ -1057,7 +1057,7 @@ SINA.lectures["physio1-heart"] = {
    "why": "Emergency shock.",
    "slides": [
     {
-     "src": "files/slides/physio1-heart/31.jpg",
+     "src": "files/slides/physio1-heart/31.webp",
      "lec": "Physiology of the heart",
      "n": 31
     }
@@ -1075,12 +1075,12 @@ SINA.lectures["physio1-heart"] = {
    "why": "Very limited repair.",
    "slides": [
     {
-     "src": "files/slides/physio1-heart/11.jpg",
+     "src": "files/slides/physio1-heart/11.webp",
      "lec": "Physiology of the heart",
      "n": 11
     },
     {
-     "src": "files/slides/physio1-heart/12.jpg",
+     "src": "files/slides/physio1-heart/12.webp",
      "lec": "Physiology of the heart",
      "n": 12
     }
@@ -1442,7 +1442,7 @@ SINA.lectures["physio1-cardiac-cycle"] = {
    "why": "Diastole is filling.",
    "slides": [
     {
-     "src": "files/slides/physio1-cardiac-cycle/05.jpg",
+     "src": "files/slides/physio1-cardiac-cycle/05.webp",
      "lec": "The cardiac cycle and cardiac output",
      "n": 5
     }
@@ -1460,7 +1460,7 @@ SINA.lectures["physio1-cardiac-cycle"] = {
    "why": "Start of systole.",
    "slides": [
     {
-     "src": "files/slides/physio1-cardiac-cycle/22.jpg",
+     "src": "files/slides/physio1-cardiac-cycle/22.webp",
      "lec": "The cardiac cycle and cardiac output",
      "n": 22
     }
@@ -1478,12 +1478,12 @@ SINA.lectures["physio1-cardiac-cycle"] = {
    "why": "Obstruction or leak.",
    "slides": [
     {
-     "src": "files/slides/physio1-cardiac-cycle/11.jpg",
+     "src": "files/slides/physio1-cardiac-cycle/11.webp",
      "lec": "The cardiac cycle and cardiac output",
      "n": 11
     },
     {
-     "src": "files/slides/physio1-cardiac-cycle/12.jpg",
+     "src": "files/slides/physio1-cardiac-cycle/12.webp",
      "lec": "The cardiac cycle and cardiac output",
      "n": 12
     }
@@ -1501,12 +1501,12 @@ SINA.lectures["physio1-cardiac-cycle"] = {
    "why": "Blood leaks back into LA as LV contracts.",
    "slides": [
     {
-     "src": "files/slides/physio1-cardiac-cycle/02.jpg",
+     "src": "files/slides/physio1-cardiac-cycle/02.webp",
      "lec": "The cardiac cycle and cardiac output",
      "n": 2
     },
     {
-     "src": "files/slides/physio1-cardiac-cycle/05.jpg",
+     "src": "files/slides/physio1-cardiac-cycle/05.webp",
      "lec": "The cardiac cycle and cardiac output",
      "n": 5
     }
@@ -1524,12 +1524,12 @@ SINA.lectures["physio1-cardiac-cycle"] = {
    "why": "Narrow outflow in ejection.",
    "slides": [
     {
-     "src": "files/slides/physio1-cardiac-cycle/05.jpg",
+     "src": "files/slides/physio1-cardiac-cycle/05.webp",
      "lec": "The cardiac cycle and cardiac output",
      "n": 5
     },
     {
-     "src": "files/slides/physio1-cardiac-cycle/21.jpg",
+     "src": "files/slides/physio1-cardiac-cycle/21.webp",
      "lec": "The cardiac cycle and cardiac output",
      "n": 21
     }
@@ -1547,12 +1547,12 @@ SINA.lectures["physio1-cardiac-cycle"] = {
    "why": "About 5 L/min.",
    "slides": [
     {
-     "src": "files/slides/physio1-cardiac-cycle/23.jpg",
+     "src": "files/slides/physio1-cardiac-cycle/23.webp",
      "lec": "The cardiac cycle and cardiac output",
      "n": 23
     },
     {
-     "src": "files/slides/physio1-cardiac-cycle/42.jpg",
+     "src": "files/slides/physio1-cardiac-cycle/42.webp",
      "lec": "The cardiac cycle and cardiac output",
      "n": 42
     }
@@ -1570,12 +1570,12 @@ SINA.lectures["physio1-cardiac-cycle"] = {
    "why": "70 × 70 mL.",
    "slides": [
     {
-     "src": "files/slides/physio1-cardiac-cycle/23.jpg",
+     "src": "files/slides/physio1-cardiac-cycle/23.webp",
      "lec": "The cardiac cycle and cardiac output",
      "n": 23
     },
     {
-     "src": "files/slides/physio1-cardiac-cycle/42.jpg",
+     "src": "files/slides/physio1-cardiac-cycle/42.webp",
      "lec": "The cardiac cycle and cardiac output",
      "n": 42
     }
@@ -1593,12 +1593,12 @@ SINA.lectures["physio1-cardiac-cycle"] = {
    "why": "About 70 mL.",
    "slides": [
     {
-     "src": "files/slides/physio1-cardiac-cycle/43.jpg",
+     "src": "files/slides/physio1-cardiac-cycle/43.webp",
      "lec": "The cardiac cycle and cardiac output",
      "n": 43
     },
     {
-     "src": "files/slides/physio1-cardiac-cycle/45.jpg",
+     "src": "files/slides/physio1-cardiac-cycle/45.webp",
      "lec": "The cardiac cycle and cardiac output",
      "n": 45
     }
@@ -1616,12 +1616,12 @@ SINA.lectures["physio1-cardiac-cycle"] = {
    "why": "Fibre stretch.",
    "slides": [
     {
-     "src": "files/slides/physio1-cardiac-cycle/34.jpg",
+     "src": "files/slides/physio1-cardiac-cycle/34.webp",
      "lec": "The cardiac cycle and cardiac output",
      "n": 34
     },
     {
-     "src": "files/slides/physio1-cardiac-cycle/35.jpg",
+     "src": "files/slides/physio1-cardiac-cycle/35.webp",
      "lec": "The cardiac cycle and cardiac output",
      "n": 35
     }
@@ -1639,7 +1639,7 @@ SINA.lectures["physio1-cardiac-cycle"] = {
    "why": "Sets EDV.",
    "slides": [
     {
-     "src": "files/slides/physio1-cardiac-cycle/35.jpg",
+     "src": "files/slides/physio1-cardiac-cycle/35.webp",
      "lec": "The cardiac cycle and cardiac output",
      "n": 35
     }
@@ -1657,12 +1657,12 @@ SINA.lectures["physio1-cardiac-cycle"] = {
    "why": "Contractility.",
    "slides": [
     {
-     "src": "files/slides/physio1-cardiac-cycle/37.jpg",
+     "src": "files/slides/physio1-cardiac-cycle/37.webp",
      "lec": "The cardiac cycle and cardiac output",
      "n": 37
     },
     {
-     "src": "files/slides/physio1-cardiac-cycle/40.jpg",
+     "src": "files/slides/physio1-cardiac-cycle/40.webp",
      "lec": "The cardiac cycle and cardiac output",
      "n": 40
     }
@@ -1680,7 +1680,7 @@ SINA.lectures["physio1-cardiac-cycle"] = {
    "why": "50-75% normally.",
    "slides": [
     {
-     "src": "files/slides/physio1-cardiac-cycle/49.jpg",
+     "src": "files/slides/physio1-cardiac-cycle/49.webp",
      "lec": "The cardiac cycle and cardiac output",
      "n": 49
     }
@@ -1698,12 +1698,12 @@ SINA.lectures["physio1-cardiac-cycle"] = {
    "why": "Both mechanisms.",
    "slides": [
     {
-     "src": "files/slides/physio1-cardiac-cycle/43.jpg",
+     "src": "files/slides/physio1-cardiac-cycle/43.webp",
      "lec": "The cardiac cycle and cardiac output",
      "n": 43
     },
     {
-     "src": "files/slides/physio1-cardiac-cycle/48.jpg",
+     "src": "files/slides/physio1-cardiac-cycle/48.webp",
      "lec": "The cardiac cycle and cardiac output",
      "n": 48
     }
@@ -1721,7 +1721,7 @@ SINA.lectures["physio1-cardiac-cycle"] = {
    "why": "Slows the SA node.",
    "slides": [
     {
-     "src": "files/slides/physio1-cardiac-cycle/27.jpg",
+     "src": "files/slides/physio1-cardiac-cycle/27.webp",
      "lec": "The cardiac cycle and cardiac output",
      "n": 27
     }
@@ -1739,12 +1739,12 @@ SINA.lectures["physio1-cardiac-cycle"] = {
    "why": "Tachycardia.",
    "slides": [
     {
-     "src": "files/slides/physio1-cardiac-cycle/23.jpg",
+     "src": "files/slides/physio1-cardiac-cycle/23.webp",
      "lec": "The cardiac cycle and cardiac output",
      "n": 23
     },
     {
-     "src": "files/slides/physio1-cardiac-cycle/26.jpg",
+     "src": "files/slides/physio1-cardiac-cycle/26.webp",
      "lec": "The cardiac cycle and cardiac output",
      "n": 26
     }
@@ -2133,7 +2133,7 @@ SINA.lectures["physio1-ecg"] = {
    "why": "Thin atrial wall → small wave.",
    "slides": [
     {
-     "src": "files/slides/physio1-ecg/20.jpg",
+     "src": "files/slides/physio1-ecg/20.webp",
      "lec": "Electrocardiography (ECG)",
      "n": 20
     }
@@ -2151,7 +2151,7 @@ SINA.lectures["physio1-ecg"] = {
    "why": "Atrial repolarisation is hidden in it.",
    "slides": [
     {
-     "src": "files/slides/physio1-ecg/31.jpg",
+     "src": "files/slides/physio1-ecg/31.webp",
      "lec": "Electrocardiography (ECG)",
      "n": 31
     }
@@ -2169,12 +2169,12 @@ SINA.lectures["physio1-ecg"] = {
    "why": "Normally positive.",
    "slides": [
     {
-     "src": "files/slides/physio1-ecg/43.jpg",
+     "src": "files/slides/physio1-ecg/43.webp",
      "lec": "Electrocardiography (ECG)",
      "n": 43
     },
     {
-     "src": "files/slides/physio1-ecg/47.jpg",
+     "src": "files/slides/physio1-ecg/47.webp",
      "lec": "Electrocardiography (ECG)",
      "n": 47
     }
@@ -2192,7 +2192,7 @@ SINA.lectures["physio1-ecg"] = {
    "why": "AV conduction.",
    "slides": [
     {
-     "src": "files/slides/physio1-ecg/43.jpg",
+     "src": "files/slides/physio1-ecg/43.webp",
      "lec": "Electrocardiography (ECG)",
      "n": 43
     }
@@ -2210,7 +2210,7 @@ SINA.lectures["physio1-ecg"] = {
    "why": "Slow AV conduction.",
    "slides": [
     {
-     "src": "files/slides/physio1-ecg/43.jpg",
+     "src": "files/slides/physio1-ecg/43.webp",
      "lec": "Electrocardiography (ECG)",
      "n": 43
     }
@@ -2228,7 +2228,7 @@ SINA.lectures["physio1-ecg"] = {
    "why": "Five squares = 0.2 s.",
    "slides": [
     {
-     "src": "files/slides/physio1-ecg/24.jpg",
+     "src": "files/slides/physio1-ecg/24.webp",
      "lec": "Electrocardiography (ECG)",
      "n": 24
     }
@@ -2246,12 +2246,12 @@ SINA.lectures["physio1-ecg"] = {
    "why": "Bipolar limb leads.",
    "slides": [
     {
-     "src": "files/slides/physio1-ecg/26.jpg",
+     "src": "files/slides/physio1-ecg/26.webp",
      "lec": "Electrocardiography (ECG)",
      "n": 26
     },
     {
-     "src": "files/slides/physio1-ecg/28.jpg",
+     "src": "files/slides/physio1-ecg/28.webp",
      "lec": "Electrocardiography (ECG)",
      "n": 28
     }
@@ -2269,7 +2269,7 @@ SINA.lectures["physio1-ecg"] = {
    "why": "Einthoven.",
    "slides": [
     {
-     "src": "files/slides/physio1-ecg/26.jpg",
+     "src": "files/slides/physio1-ecg/26.webp",
      "lec": "Electrocardiography (ECG)",
      "n": 26
     }
@@ -2287,7 +2287,7 @@ SINA.lectures["physio1-ecg"] = {
    "why": "V2 on the left.",
    "slides": [
     {
-     "src": "files/slides/physio1-ecg/27.jpg",
+     "src": "files/slides/physio1-ecg/27.webp",
      "lec": "Electrocardiography (ECG)",
      "n": 27
     }
@@ -2305,7 +2305,7 @@ SINA.lectures["physio1-ecg"] = {
    "why": "Dipole rule.",
    "slides": [
     {
-     "src": "files/slides/physio1-ecg/18.jpg",
+     "src": "files/slides/physio1-ecg/18.webp",
      "lec": "Electrocardiography (ECG)",
      "n": 18
     }
@@ -2323,7 +2323,7 @@ SINA.lectures["physio1-ecg"] = {
    "why": "Fast depolarisation.",
    "slides": [
     {
-     "src": "files/slides/physio1-ecg/09.jpg",
+     "src": "files/slides/physio1-ecg/09.webp",
      "lec": "Electrocardiography (ECG)",
      "n": 9
     }
@@ -2341,7 +2341,7 @@ SINA.lectures["physio1-ecg"] = {
    "why": "Prolongs contraction.",
    "slides": [
     {
-     "src": "files/slides/physio1-ecg/09.jpg",
+     "src": "files/slides/physio1-ecg/09.webp",
      "lec": "Electrocardiography (ECG)",
      "n": 9
     }
@@ -2359,7 +2359,7 @@ SINA.lectures["physio1-ecg"] = {
    "why": "Tachycardia > 100.",
    "slides": [
     {
-     "src": "files/slides/physio1-ecg/37.jpg",
+     "src": "files/slides/physio1-ecg/37.webp",
      "lec": "Electrocardiography (ECG)",
      "n": 37
     }
@@ -2377,7 +2377,7 @@ SINA.lectures["physio1-ecg"] = {
    "why": "Diaphragmatic wall.",
    "slides": [
     {
-     "src": "files/slides/physio1-ecg/36.jpg",
+     "src": "files/slides/physio1-ecg/36.webp",
      "lec": "Electrocardiography (ECG)",
      "n": 36
     }
@@ -2395,7 +2395,7 @@ SINA.lectures["physio1-ecg"] = {
    "why": "> 0.04 s, > 1/3 of R.",
    "slides": [
     {
-     "src": "files/slides/physio1-ecg/45.jpg",
+     "src": "files/slides/physio1-ecg/45.webp",
      "lec": "Electrocardiography (ECG)",
      "n": 45
     }
@@ -2426,7 +2426,7 @@ SINA.lectures["physio1-ecg"] = {
    "why": "The arrow points to: PR interval. Atrioventricular conduction time from the start of P to the start of QRS, 0.12-0.20 s; longer suggests first-degree AV block.",
    "slides": [
     {
-     "src": "files/slides/physio1-ecg/43.jpg",
+     "src": "files/slides/physio1-ecg/43.webp",
      "lec": "Electrocardiography (ECG)",
      "n": 43
     }
@@ -2445,7 +2445,7 @@ SINA.lectures["physio1-ecg"] = {
    "why": "The arrow points to: QRS complex. Ventricular depolarisation starting in the left side of the septum; Q is the first negative, R the first positive and S the next negative deflection.",
    "slides": [
     {
-     "src": "files/slides/physio1-ecg/43.jpg",
+     "src": "files/slides/physio1-ecg/43.webp",
      "lec": "Electrocardiography (ECG)",
      "n": 43
     }
@@ -2464,7 +2464,7 @@ SINA.lectures["physio1-ecg"] = {
    "why": "The arrow points to: ST segment. Isoelectric while the ventricles are fully depolarised; elevation can signal myocardial ischaemia or injury.",
    "slides": [
     {
-     "src": "files/slides/physio1-ecg/31.jpg",
+     "src": "files/slides/physio1-ecg/31.webp",
      "lec": "Electrocardiography (ECG)",
      "n": 31
     }
@@ -2483,7 +2483,7 @@ SINA.lectures["physio1-ecg"] = {
    "why": "The arrow points to: T wave. Ventricular repolarisation; normally positive except in aVR, V1, V2 and sometimes DIII.",
    "slides": [
     {
-     "src": "files/slides/physio1-ecg/47.jpg",
+     "src": "files/slides/physio1-ecg/47.webp",
      "lec": "Electrocardiography (ECG)",
      "n": 47
     }
@@ -2808,12 +2808,12 @@ SINA.lectures["physio1-respiratory"] = {
    "why": "(760 − 47) × 0.21.",
    "slides": [
     {
-     "src": "files/slides/physio1-respiratory/13.jpg",
+     "src": "files/slides/physio1-respiratory/13.webp",
      "lec": "Introduction to the respiratory system",
      "n": 13
     },
     {
-     "src": "files/slides/physio1-respiratory/14.jpg",
+     "src": "files/slides/physio1-respiratory/14.webp",
      "lec": "Introduction to the respiratory system",
      "n": 14
     }
@@ -2831,7 +2831,7 @@ SINA.lectures["physio1-respiratory"] = {
    "why": "Air is humidified.",
    "slides": [
     {
-     "src": "files/slides/physio1-respiratory/27.jpg",
+     "src": "files/slides/physio1-respiratory/27.webp",
      "lec": "Introduction to the respiratory system",
      "n": 27
     }
@@ -2849,12 +2849,12 @@ SINA.lectures["physio1-respiratory"] = {
    "why": "PACO₂ ≈ 40.",
    "slides": [
     {
-     "src": "files/slides/physio1-respiratory/14.jpg",
+     "src": "files/slides/physio1-respiratory/14.webp",
      "lec": "Introduction to the respiratory system",
      "n": 14
     },
     {
-     "src": "files/slides/physio1-respiratory/15.jpg",
+     "src": "files/slides/physio1-respiratory/15.webp",
      "lec": "Introduction to the respiratory system",
      "n": 15
     }
@@ -2872,12 +2872,12 @@ SINA.lectures["physio1-respiratory"] = {
    "why": "PvO₂ ≈ 40.",
    "slides": [
     {
-     "src": "files/slides/physio1-respiratory/16.jpg",
+     "src": "files/slides/physio1-respiratory/16.webp",
      "lec": "Introduction to the respiratory system",
      "n": 16
     },
     {
-     "src": "files/slides/physio1-respiratory/21.jpg",
+     "src": "files/slides/physio1-respiratory/21.webp",
      "lec": "Introduction to the respiratory system",
      "n": 21
     }
@@ -2895,7 +2895,7 @@ SINA.lectures["physio1-respiratory"] = {
    "why": "(360 − 47) × 0.21.",
    "slides": [
     {
-     "src": "files/slides/physio1-respiratory/19.jpg",
+     "src": "files/slides/physio1-respiratory/19.webp",
      "lec": "Introduction to the respiratory system",
      "n": 19
     }
@@ -2913,7 +2913,7 @@ SINA.lectures["physio1-respiratory"] = {
    "why": "(250 − 47) × 0.21.",
    "slides": [
     {
-     "src": "files/slides/physio1-respiratory/20.jpg",
+     "src": "files/slides/physio1-respiratory/20.webp",
      "lec": "Introduction to the respiratory system",
      "n": 20
     }
@@ -2931,7 +2931,7 @@ SINA.lectures["physio1-respiratory"] = {
    "why": "CO₂ equilibrates.",
    "slides": [
     {
-     "src": "files/slides/physio1-respiratory/21.jpg",
+     "src": "files/slides/physio1-respiratory/21.webp",
      "lec": "Introduction to the respiratory system",
      "n": 21
     }
@@ -2949,12 +2949,12 @@ SINA.lectures["physio1-respiratory"] = {
    "why": "Thicker = slower.",
    "slides": [
     {
-     "src": "files/slides/physio1-respiratory/10.jpg",
+     "src": "files/slides/physio1-respiratory/10.webp",
      "lec": "Introduction to the respiratory system",
      "n": 10
     },
     {
-     "src": "files/slides/physio1-respiratory/11.jpg",
+     "src": "files/slides/physio1-respiratory/11.webp",
      "lec": "Introduction to the respiratory system",
      "n": 11
     }
@@ -2972,12 +2972,12 @@ SINA.lectures["physio1-respiratory"] = {
    "why": "Gas exchange starts.",
    "slides": [
     {
-     "src": "files/slides/physio1-respiratory/25.jpg",
+     "src": "files/slides/physio1-respiratory/25.webp",
      "lec": "Introduction to the respiratory system",
      "n": 25
     },
     {
-     "src": "files/slides/physio1-respiratory/30.jpg",
+     "src": "files/slides/physio1-respiratory/30.webp",
      "lec": "Introduction to the respiratory system",
      "n": 30
     }
@@ -2995,12 +2995,12 @@ SINA.lectures["physio1-respiratory"] = {
    "why": "Anatomical dead space.",
    "slides": [
     {
-     "src": "files/slides/physio1-respiratory/25.jpg",
+     "src": "files/slides/physio1-respiratory/25.webp",
      "lec": "Introduction to the respiratory system",
      "n": 25
     },
     {
-     "src": "files/slides/physio1-respiratory/30.jpg",
+     "src": "files/slides/physio1-respiratory/30.webp",
      "lec": "Introduction to the respiratory system",
      "n": 30
     }
@@ -3018,12 +3018,12 @@ SINA.lectures["physio1-respiratory"] = {
    "why": "VT = VD + VA.",
    "slides": [
     {
-     "src": "files/slides/physio1-respiratory/34.jpg",
+     "src": "files/slides/physio1-respiratory/34.webp",
      "lec": "Introduction to the respiratory system",
      "n": 34
     },
     {
-     "src": "files/slides/physio1-respiratory/38.jpg",
+     "src": "files/slides/physio1-respiratory/38.webp",
      "lec": "Introduction to the respiratory system",
      "n": 38
     }
@@ -3041,12 +3041,12 @@ SINA.lectures["physio1-respiratory"] = {
    "why": "500 × 15.",
    "slides": [
     {
-     "src": "files/slides/physio1-respiratory/34.jpg",
+     "src": "files/slides/physio1-respiratory/34.webp",
      "lec": "Introduction to the respiratory system",
      "n": 34
     },
     {
-     "src": "files/slides/physio1-respiratory/38.jpg",
+     "src": "files/slides/physio1-respiratory/38.webp",
      "lec": "Introduction to the respiratory system",
      "n": 38
     }
@@ -3064,12 +3064,12 @@ SINA.lectures["physio1-respiratory"] = {
    "why": "350 × 15.",
    "slides": [
     {
-     "src": "files/slides/physio1-respiratory/34.jpg",
+     "src": "files/slides/physio1-respiratory/34.webp",
      "lec": "Introduction to the respiratory system",
      "n": 34
     },
     {
-     "src": "files/slides/physio1-respiratory/38.jpg",
+     "src": "files/slides/physio1-respiratory/38.webp",
      "lec": "Introduction to the respiratory system",
      "n": 38
     }
@@ -3087,7 +3087,7 @@ SINA.lectures["physio1-respiratory"] = {
    "why": "≈ 4.9 L/min.",
    "slides": [
     {
-     "src": "files/slides/physio1-respiratory/36.jpg",
+     "src": "files/slides/physio1-respiratory/36.webp",
      "lec": "Introduction to the respiratory system",
      "n": 36
     }
@@ -3105,12 +3105,12 @@ SINA.lectures["physio1-respiratory"] = {
    "why": "5.25/4.9.",
    "slides": [
     {
-     "src": "files/slides/physio1-respiratory/36.jpg",
+     "src": "files/slides/physio1-respiratory/36.webp",
      "lec": "Introduction to the respiratory system",
      "n": 36
     },
     {
-     "src": "files/slides/physio1-respiratory/37.jpg",
+     "src": "files/slides/physio1-respiratory/37.webp",
      "lec": "Introduction to the respiratory system",
      "n": 37
     }
@@ -3539,12 +3539,12 @@ SINA.lectures["physio1-lung-volumes"] = {
    "why": "Quiet breathing.",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-volumes/02.jpg",
+     "src": "files/slides/physio1-lung-volumes/02.webp",
      "lec": "Lung volumes and capacities",
      "n": 2
     },
     {
-     "src": "files/slides/physio1-lung-volumes/14.jpg",
+     "src": "files/slides/physio1-lung-volumes/14.webp",
      "lec": "Lung volumes and capacities",
      "n": 14
     }
@@ -3562,12 +3562,12 @@ SINA.lectures["physio1-lung-volumes"] = {
    "why": "Not measurable by spirometry.",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-volumes/14.jpg",
+     "src": "files/slides/physio1-lung-volumes/14.webp",
      "lec": "Lung volumes and capacities",
      "n": 14
     },
     {
-     "src": "files/slides/physio1-lung-volumes/18.jpg",
+     "src": "files/slides/physio1-lung-volumes/18.webp",
      "lec": "Lung volumes and capacities",
      "n": 18
     }
@@ -3585,7 +3585,7 @@ SINA.lectures["physio1-lung-volumes"] = {
    "why": "Maximal exhaled volume.",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-volumes/21.jpg",
+     "src": "files/slides/physio1-lung-volumes/21.webp",
      "lec": "Lung volumes and capacities",
      "n": 21
     }
@@ -3603,12 +3603,12 @@ SINA.lectures["physio1-lung-volumes"] = {
    "why": "After normal expiration.",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-volumes/20.jpg",
+     "src": "files/slides/physio1-lung-volumes/20.webp",
      "lec": "Lung volumes and capacities",
      "n": 20
     },
     {
-     "src": "files/slides/physio1-lung-volumes/21.jpg",
+     "src": "files/slides/physio1-lung-volumes/21.webp",
      "lec": "Lung volumes and capacities",
      "n": 21
     }
@@ -3626,12 +3626,12 @@ SINA.lectures["physio1-lung-volumes"] = {
    "why": "About 6 L.",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-volumes/21.jpg",
+     "src": "files/slides/physio1-lung-volumes/21.webp",
      "lec": "Lung volumes and capacities",
      "n": 21
     },
     {
-     "src": "files/slides/physio1-lung-volumes/40.jpg",
+     "src": "files/slides/physio1-lung-volumes/40.webp",
      "lec": "Lung volumes and capacities",
      "n": 40
     }
@@ -3649,12 +3649,12 @@ SINA.lectures["physio1-lung-volumes"] = {
    "why": "From end of normal expiration.",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-volumes/20.jpg",
+     "src": "files/slides/physio1-lung-volumes/20.webp",
      "lec": "Lung volumes and capacities",
      "n": 20
     },
     {
-     "src": "files/slides/physio1-lung-volumes/21.jpg",
+     "src": "files/slides/physio1-lung-volumes/21.webp",
      "lec": "Lung volumes and capacities",
      "n": 21
     }
@@ -3672,7 +3672,7 @@ SINA.lectures["physio1-lung-volumes"] = {
    "why": "Needs plethysmography or gas dilution.",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-volumes/23.jpg",
+     "src": "files/slides/physio1-lung-volumes/23.webp",
      "lec": "Lung volumes and capacities",
      "n": 23
     }
@@ -3690,7 +3690,7 @@ SINA.lectures["physio1-lung-volumes"] = {
    "why": "Air flows in.",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-volumes/09.jpg",
+     "src": "files/slides/physio1-lung-volumes/09.webp",
      "lec": "Lung volumes and capacities",
      "n": 9
     }
@@ -3708,7 +3708,7 @@ SINA.lectures["physio1-lung-volumes"] = {
    "why": "About 756 mmHg.",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-volumes/09.jpg",
+     "src": "files/slides/physio1-lung-volumes/09.webp",
      "lec": "Lung volumes and capacities",
      "n": 9
     }
@@ -3726,7 +3726,7 @@ SINA.lectures["physio1-lung-volumes"] = {
    "why": "Air trapping.",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-volumes/36.jpg",
+     "src": "files/slides/physio1-lung-volumes/36.webp",
      "lec": "Lung volumes and capacities",
      "n": 36
     }
@@ -3744,7 +3744,7 @@ SINA.lectures["physio1-lung-volumes"] = {
    "why": "Distension.",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-volumes/36.jpg",
+     "src": "files/slides/physio1-lung-volumes/36.webp",
      "lec": "Lung volumes and capacities",
      "n": 36
     }
@@ -3762,7 +3762,7 @@ SINA.lectures["physio1-lung-volumes"] = {
    "why": "Mostly smoking.",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-volumes/34.jpg",
+     "src": "files/slides/physio1-lung-volumes/34.webp",
      "lec": "Lung volumes and capacities",
      "n": 34
     }
@@ -3791,12 +3791,12 @@ SINA.lectures["physio1-lung-volumes"] = {
    "why": "~6-7.5 L/min.",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-volumes/02.jpg",
+     "src": "files/slides/physio1-lung-volumes/02.webp",
      "lec": "Lung volumes and capacities",
      "n": 2
     },
     {
-     "src": "files/slides/physio1-lung-volumes/41.jpg",
+     "src": "files/slides/physio1-lung-volumes/41.webp",
      "lec": "Lung volumes and capacities",
      "n": 41
     }
@@ -3814,12 +3814,12 @@ SINA.lectures["physio1-lung-volumes"] = {
    "why": "Sum of the three.",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-volumes/19.jpg",
+     "src": "files/slides/physio1-lung-volumes/19.webp",
      "lec": "Lung volumes and capacities",
      "n": 19
     },
     {
-     "src": "files/slides/physio1-lung-volumes/21.jpg",
+     "src": "files/slides/physio1-lung-volumes/21.webp",
      "lec": "Lung volumes and capacities",
      "n": 21
     }
@@ -3898,7 +3898,7 @@ SINA.lectures["physio1-lung-volumes"] = {
    "why": "The arrow points to: Functional residual capacity. The gas left after a normal expiration: ERV + RV; increased by air trapping in obstructive disease.",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-volumes/40.jpg",
+     "src": "files/slides/physio1-lung-volumes/40.webp",
      "lec": "Lung volumes and capacities",
      "n": 40
     }
@@ -4265,12 +4265,12 @@ SINA.lectures["physio1-pulmonary-vascular"] = {
    "why": "Local alveolar hypoxia.",
    "slides": [
     {
-     "src": "files/slides/physio1-pulmonary-vascular/03.jpg",
+     "src": "files/slides/physio1-pulmonary-vascular/03.webp",
      "lec": "Pulmonary vascular physiology",
      "n": 3
     },
     {
-     "src": "files/slides/physio1-pulmonary-vascular/04.jpg",
+     "src": "files/slides/physio1-pulmonary-vascular/04.webp",
      "lec": "Pulmonary vascular physiology",
      "n": 4
     }
@@ -4310,7 +4310,7 @@ SINA.lectures["physio1-pulmonary-vascular"] = {
    "why": "Right heart strain.",
    "slides": [
     {
-     "src": "files/slides/physio1-pulmonary-vascular/03.jpg",
+     "src": "files/slides/physio1-pulmonary-vascular/03.webp",
      "lec": "Pulmonary vascular physiology",
      "n": 3
     }
@@ -4328,7 +4328,7 @@ SINA.lectures["physio1-pulmonary-vascular"] = {
    "why": "Depolarisation → Ca²⁺ entry.",
    "slides": [
     {
-     "src": "files/slides/physio1-pulmonary-vascular/pg16.jpg",
+     "src": "files/slides/physio1-pulmonary-vascular/pg16.webp",
      "lec": "Pulmonary vascular physiology",
      "n": 16
     }
@@ -4346,7 +4346,7 @@ SINA.lectures["physio1-pulmonary-vascular"] = {
    "why": "Lungs not ventilated.",
    "slides": [
     {
-     "src": "files/slides/physio1-pulmonary-vascular/pg02.jpg",
+     "src": "files/slides/physio1-pulmonary-vascular/pg02.webp",
      "lec": "Pulmonary vascular physiology",
      "n": 2
     }
@@ -4364,7 +4364,7 @@ SINA.lectures["physio1-pulmonary-vascular"] = {
    "why": "Dead space, high V/Q.",
    "slides": [
     {
-     "src": "files/slides/physio1-pulmonary-vascular/pg02.jpg",
+     "src": "files/slides/physio1-pulmonary-vascular/pg02.webp",
      "lec": "Pulmonary vascular physiology",
      "n": 2
     }
@@ -4393,7 +4393,7 @@ SINA.lectures["physio1-pulmonary-vascular"] = {
    "why": "Low PCO₂.",
    "slides": [
     {
-     "src": "files/slides/physio1-pulmonary-vascular/21.jpg",
+     "src": "files/slides/physio1-pulmonary-vascular/21.webp",
      "lec": "Pulmonary vascular physiology",
      "n": 21
     }
@@ -4411,7 +4411,7 @@ SINA.lectures["physio1-pulmonary-vascular"] = {
    "why": "Low-pressure circuit.",
    "slides": [
     {
-     "src": "files/slides/physio1-pulmonary-vascular/15.jpg",
+     "src": "files/slides/physio1-pulmonary-vascular/15.webp",
      "lec": "Pulmonary vascular physiology",
      "n": 15
     }
@@ -4440,7 +4440,7 @@ SINA.lectures["physio1-pulmonary-vascular"] = {
    "why": "Close after birth.",
    "slides": [
     {
-     "src": "files/slides/physio1-pulmonary-vascular/13.jpg",
+     "src": "files/slides/physio1-pulmonary-vascular/13.webp",
      "lec": "Pulmonary vascular physiology",
      "n": 13
     }
@@ -4469,7 +4469,7 @@ SINA.lectures["physio1-pulmonary-vascular"] = {
    "why": "High PO₂.",
    "slides": [
     {
-     "src": "files/slides/physio1-pulmonary-vascular/20.jpg",
+     "src": "files/slides/physio1-pulmonary-vascular/20.webp",
      "lec": "Pulmonary vascular physiology",
      "n": 20
     }
@@ -4487,12 +4487,12 @@ SINA.lectures["physio1-pulmonary-vascular"] = {
    "why": "Matching.",
    "slides": [
     {
-     "src": "files/slides/physio1-pulmonary-vascular/05.jpg",
+     "src": "files/slides/physio1-pulmonary-vascular/05.webp",
      "lec": "Pulmonary vascular physiology",
      "n": 5
     },
     {
-     "src": "files/slides/physio1-pulmonary-vascular/06.jpg",
+     "src": "files/slides/physio1-pulmonary-vascular/06.webp",
      "lec": "Pulmonary vascular physiology",
      "n": 6
     }
@@ -4893,12 +4893,12 @@ SINA.lectures["physio1-gi-intro"] = {
    "why": "Villi and microvilli give a vast surface.",
    "slides": [
     {
-     "src": "files/slides/physio1-gi-intro/04.jpg",
+     "src": "files/slides/physio1-gi-intro/04.webp",
      "lec": "Introduction to digestive physiology",
      "n": 4
     },
     {
-     "src": "files/slides/physio1-gi-intro/07.jpg",
+     "src": "files/slides/physio1-gi-intro/07.webp",
      "lec": "Introduction to digestive physiology",
      "n": 7
     }
@@ -4927,7 +4927,7 @@ SINA.lectures["physio1-gi-intro"] = {
    "why": "Meissner's plexus.",
    "slides": [
     {
-     "src": "files/slides/physio1-colon-motility/17.jpg",
+     "src": "files/slides/physio1-colon-motility/17.webp",
      "lec": "Colon motility",
      "n": 17
     }
@@ -4945,7 +4945,7 @@ SINA.lectures["physio1-gi-intro"] = {
    "why": "No enzymes in bile.",
    "slides": [
     {
-     "src": "files/slides/physio1-gi-intro/07.jpg",
+     "src": "files/slides/physio1-gi-intro/07.webp",
      "lec": "Introduction to digestive physiology",
      "n": 7
     }
@@ -4963,7 +4963,7 @@ SINA.lectures["physio1-gi-intro"] = {
    "why": "Amylase, proteases, lipase.",
    "slides": [
     {
-     "src": "files/slides/physio1-gi-intro/07.jpg",
+     "src": "files/slides/physio1-gi-intro/07.webp",
      "lec": "Introduction to digestive physiology",
      "n": 7
     }
@@ -4981,7 +4981,7 @@ SINA.lectures["physio1-gi-intro"] = {
    "why": "Plus storage.",
    "slides": [
     {
-     "src": "files/slides/physio1-gi-intro/07.jpg",
+     "src": "files/slides/physio1-gi-intro/07.webp",
      "lec": "Introduction to digestive physiology",
      "n": 7
     }
@@ -4999,12 +4999,12 @@ SINA.lectures["physio1-gi-intro"] = {
    "why": "Stimulates motility and secretion.",
    "slides": [
     {
-     "src": "files/slides/physio1-gi-intro/02.jpg",
+     "src": "files/slides/physio1-gi-intro/02.webp",
      "lec": "Introduction to digestive physiology",
      "n": 2
     },
     {
-     "src": "files/slides/physio1-gi-intro/06.jpg",
+     "src": "files/slides/physio1-gi-intro/06.webp",
      "lec": "Introduction to digestive physiology",
      "n": 6
     }
@@ -5022,7 +5022,7 @@ SINA.lectures["physio1-gi-intro"] = {
    "why": "Vagally mediated.",
    "slides": [
     {
-     "src": "files/slides/physio1-gi-intro/07.jpg",
+     "src": "files/slides/physio1-gi-intro/07.webp",
      "lec": "Introduction to digestive physiology",
      "n": 7
     }
@@ -5040,7 +5040,7 @@ SINA.lectures["physio1-gi-intro"] = {
    "why": "Neutralises acid chyme.",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-intro/20.jpg",
+     "src": "files/slides/physio1-endocrine-intro/20.webp",
      "lec": "Introduction to endocrine physiology",
      "n": 20
     }
@@ -5058,7 +5058,7 @@ SINA.lectures["physio1-gi-intro"] = {
    "why": "Chemical digestion.",
    "slides": [
     {
-     "src": "files/slides/physio1-gi-intro/03.jpg",
+     "src": "files/slides/physio1-gi-intro/03.webp",
      "lec": "Introduction to digestive physiology",
      "n": 3
     }
@@ -5076,7 +5076,7 @@ SINA.lectures["physio1-gi-intro"] = {
    "why": "Fight or flight.",
    "slides": [
     {
-     "src": "files/slides/physio1-gi-intro/03.jpg",
+     "src": "files/slides/physio1-gi-intro/03.webp",
      "lec": "Introduction to digestive physiology",
      "n": 3
     }
@@ -5481,7 +5481,7 @@ SINA.lectures["physio1-oral"] = {
    "why": "Ducts remove salt, not water.",
    "slides": [
     {
-     "src": "files/slides/physio1-oral/09.jpg",
+     "src": "files/slides/physio1-oral/09.webp",
      "lec": "Saliva, mastication and deglutition",
      "n": 9
     }
@@ -5499,7 +5499,7 @@ SINA.lectures["physio1-oral"] = {
    "why": "Plasma-like.",
    "slides": [
     {
-     "src": "files/slides/physio1-oral/09.jpg",
+     "src": "files/slides/physio1-oral/09.webp",
      "lec": "Saliva, mastication and deglutition",
      "n": 9
     }
@@ -5517,12 +5517,12 @@ SINA.lectures["physio1-oral"] = {
    "why": "And reabsorb Na⁺/Cl⁻.",
    "slides": [
     {
-     "src": "files/slides/physio1-oral/09.jpg",
+     "src": "files/slides/physio1-oral/09.webp",
      "lec": "Saliva, mastication and deglutition",
      "n": 9
     },
     {
-     "src": "files/slides/physio1-oral/12.jpg",
+     "src": "files/slides/physio1-oral/12.webp",
      "lec": "Saliva, mastication and deglutition",
      "n": 12
     }
@@ -5540,7 +5540,7 @@ SINA.lectures["physio1-oral"] = {
    "why": "Watery saliva.",
    "slides": [
     {
-     "src": "files/slides/physio1-oral/11.jpg",
+     "src": "files/slides/physio1-oral/11.webp",
      "lec": "Saliva, mastication and deglutition",
      "n": 11
     }
@@ -5558,7 +5558,7 @@ SINA.lectures["physio1-oral"] = {
    "why": "Ptyalin.",
    "slides": [
     {
-     "src": "files/slides/physio1-oral/13.jpg",
+     "src": "files/slides/physio1-oral/13.webp",
      "lec": "Saliva, mastication and deglutition",
      "n": 13
     }
@@ -5576,7 +5576,7 @@ SINA.lectures["physio1-oral"] = {
    "why": "Trigeminal motor root.",
    "slides": [
     {
-     "src": "files/slides/physio1-oral/24.jpg",
+     "src": "files/slides/physio1-oral/24.webp",
      "lec": "Saliva, mastication and deglutition",
      "n": 24
     }
@@ -5594,7 +5594,7 @@ SINA.lectures["physio1-oral"] = {
    "why": "The rest is reflex.",
    "slides": [
     {
-     "src": "files/slides/physio1-oral/10.jpg",
+     "src": "files/slides/physio1-oral/10.webp",
      "lec": "Saliva, mastication and deglutition",
      "n": 10
     }
@@ -5612,7 +5612,7 @@ SINA.lectures["physio1-oral"] = {
    "why": "Brainstem.",
    "slides": [
     {
-     "src": "files/slides/physio1-oral/27.jpg",
+     "src": "files/slides/physio1-oral/27.webp",
      "lec": "Saliva, mastication and deglutition",
      "n": 27
     }
@@ -5630,7 +5630,7 @@ SINA.lectures["physio1-oral"] = {
    "why": "Breathing stops briefly.",
    "slides": [
     {
-     "src": "files/slides/physio1-oral/27.jpg",
+     "src": "files/slides/physio1-oral/27.webp",
      "lec": "Saliva, mastication and deglutition",
      "n": 27
     }
@@ -5648,7 +5648,7 @@ SINA.lectures["physio1-oral"] = {
    "why": "Autoimmune exocrinopathy.",
    "slides": [
     {
-     "src": "files/slides/physio1-oral/17.jpg",
+     "src": "files/slides/physio1-oral/17.webp",
      "lec": "Saliva, mastication and deglutition",
      "n": 17
     }
@@ -5666,12 +5666,12 @@ SINA.lectures["physio1-oral"] = {
    "why": "Pharyngo-oesophageal pouch.",
    "slides": [
     {
-     "src": "files/slides/physio1-oral/27.jpg",
+     "src": "files/slides/physio1-oral/27.webp",
      "lec": "Saliva, mastication and deglutition",
      "n": 27
     },
     {
-     "src": "files/slides/physio1-oral/29.jpg",
+     "src": "files/slides/physio1-oral/29.webp",
      "lec": "Saliva, mastication and deglutition",
      "n": 29
     }
@@ -5689,7 +5689,7 @@ SINA.lectures["physio1-oral"] = {
    "why": "Like the kidney.",
    "slides": [
     {
-     "src": "files/slides/physio1-oral/12.jpg",
+     "src": "files/slides/physio1-oral/12.webp",
      "lec": "Saliva, mastication and deglutition",
      "n": 12
     }
@@ -5707,7 +5707,7 @@ SINA.lectures["physio1-oral"] = {
    "why": "Less time for duct modification.",
    "slides": [
     {
-     "src": "files/slides/physio1-oral/09.jpg",
+     "src": "files/slides/physio1-oral/09.webp",
      "lec": "Saliva, mastication and deglutition",
      "n": 9
     }
@@ -6117,7 +6117,7 @@ SINA.lectures["physio1-gastric-motility"] = {
    "why": "Generate slow waves.",
    "slides": [
     {
-     "src": "files/slides/physio1-gastric-motility/08.jpg",
+     "src": "files/slides/physio1-gastric-motility/08.webp",
      "lec": "Gastric motility",
      "n": 8
     }
@@ -6135,7 +6135,7 @@ SINA.lectures["physio1-gastric-motility"] = {
    "why": "Fasting housekeeper.",
    "slides": [
     {
-     "src": "files/slides/physio1-gastric-motility/11.jpg",
+     "src": "files/slides/physio1-gastric-motility/11.webp",
      "lec": "Gastric motility",
      "n": 11
     }
@@ -6153,7 +6153,7 @@ SINA.lectures["physio1-gastric-motility"] = {
    "why": "Interrupted by feeding.",
    "slides": [
     {
-     "src": "files/slides/physio1-gastric-motility/13.jpg",
+     "src": "files/slides/physio1-gastric-motility/13.webp",
      "lec": "Gastric motility",
      "n": 13
     }
@@ -6171,7 +6171,7 @@ SINA.lectures["physio1-gastric-motility"] = {
    "why": "Vagovagal reflex.",
    "slides": [
     {
-     "src": "files/slides/physio1-gastric-motility/17.jpg",
+     "src": "files/slides/physio1-gastric-motility/17.webp",
      "lec": "Gastric motility",
      "n": 17
     }
@@ -6189,12 +6189,12 @@ SINA.lectures["physio1-gastric-motility"] = {
    "why": "Pressure gradient.",
    "slides": [
     {
-     "src": "files/slides/physio1-gastric-motility/03.jpg",
+     "src": "files/slides/physio1-gastric-motility/03.webp",
      "lec": "Gastric motility",
      "n": 3
     },
     {
-     "src": "files/slides/physio1-gastric-motility/16.jpg",
+     "src": "files/slides/physio1-gastric-motility/16.webp",
      "lec": "Gastric motility",
      "n": 16
     }
@@ -6223,7 +6223,7 @@ SINA.lectures["physio1-gastric-motility"] = {
    "why": "Motilin accelerates.",
    "slides": [
     {
-     "src": "files/slides/physio1-gastric-motility/40.jpg",
+     "src": "files/slides/physio1-gastric-motility/40.webp",
      "lec": "Gastric motility",
      "n": 40
     }
@@ -6241,7 +6241,7 @@ SINA.lectures["physio1-gastric-motility"] = {
    "why": "Motilin agonist.",
    "slides": [
     {
-     "src": "files/slides/physio1-gastric-motility/40.jpg",
+     "src": "files/slides/physio1-gastric-motility/40.webp",
      "lec": "Gastric motility",
      "n": 40
     }
@@ -6259,7 +6259,7 @@ SINA.lectures["physio1-gastric-motility"] = {
    "why": "Vagal neuropathy.",
    "slides": [
     {
-     "src": "files/slides/physio1-gastric-motility/36.jpg",
+     "src": "files/slides/physio1-gastric-motility/36.webp",
      "lec": "Gastric motility",
      "n": 36
     }
@@ -6288,7 +6288,7 @@ SINA.lectures["physio1-gastric-motility"] = {
    "why": "Prokinetics.",
    "slides": [
     {
-     "src": "files/slides/physio1-gastric-motility/40.jpg",
+     "src": "files/slides/physio1-gastric-motility/40.webp",
      "lec": "Gastric motility",
      "n": 40
     }
@@ -6306,12 +6306,12 @@ SINA.lectures["physio1-gastric-motility"] = {
    "why": "Fasting state.",
    "slides": [
     {
-     "src": "files/slides/physio1-gastric-motility/11.jpg",
+     "src": "files/slides/physio1-gastric-motility/11.webp",
      "lec": "Gastric motility",
      "n": 11
     },
     {
-     "src": "files/slides/physio1-gastric-motility/20.jpg",
+     "src": "files/slides/physio1-gastric-motility/20.webp",
      "lec": "Gastric motility",
      "n": 20
     }
@@ -6329,12 +6329,12 @@ SINA.lectures["physio1-gastric-motility"] = {
    "why": "Grinding.",
    "slides": [
     {
-     "src": "files/slides/physio1-gastric-motility/20.jpg",
+     "src": "files/slides/physio1-gastric-motility/20.webp",
      "lec": "Gastric motility",
      "n": 20
     },
     {
-     "src": "files/slides/physio1-gastric-motility/21.jpg",
+     "src": "files/slides/physio1-gastric-motility/21.webp",
      "lec": "Gastric motility",
      "n": 21
     }
@@ -6352,7 +6352,7 @@ SINA.lectures["physio1-gastric-motility"] = {
    "why": "Often after gastric surgery.",
    "slides": [
     {
-     "src": "files/slides/physio1-gastric-motility/41.jpg",
+     "src": "files/slides/physio1-gastric-motility/41.webp",
      "lec": "Gastric motility",
      "n": 41
     }
@@ -6765,7 +6765,7 @@ SINA.lectures["physio1-gastric-secretion"] = {
    "why": "Along with HCl.",
    "slides": [
     {
-     "src": "files/slides/physio1-gastric-secretion/18.jpg",
+     "src": "files/slides/physio1-gastric-secretion/18.webp",
      "lec": "Gastric secretion",
      "n": 18
     }
@@ -6783,12 +6783,12 @@ SINA.lectures["physio1-gastric-secretion"] = {
    "why": "Activated by acid.",
    "slides": [
     {
-     "src": "files/slides/physio1-gastric-secretion/46.jpg",
+     "src": "files/slides/physio1-gastric-secretion/46.webp",
      "lec": "Gastric secretion",
      "n": 46
     },
     {
-     "src": "files/slides/physio1-gastric-secretion/30.jpg",
+     "src": "files/slides/physio1-gastric-secretion/30.webp",
      "lec": "Gastric secretion",
      "n": 30
     }
@@ -6806,12 +6806,12 @@ SINA.lectures["physio1-gastric-secretion"] = {
    "why": "Antral glands.",
    "slides": [
     {
-     "src": "files/slides/physio1-gastric-secretion/07.jpg",
+     "src": "files/slides/physio1-gastric-secretion/07.webp",
      "lec": "Gastric secretion",
      "n": 7
     },
     {
-     "src": "files/slides/physio1-gastric-secretion/44.jpg",
+     "src": "files/slides/physio1-gastric-secretion/44.webp",
      "lec": "Gastric secretion",
      "n": 44
     }
@@ -6829,7 +6829,7 @@ SINA.lectures["physio1-gastric-secretion"] = {
    "why": "H⁺/K⁺ ATPase.",
    "slides": [
     {
-     "src": "files/slides/physio1-gastric-secretion/27.jpg",
+     "src": "files/slides/physio1-gastric-secretion/27.webp",
      "lec": "Gastric secretion",
      "n": 27
     }
@@ -6847,7 +6847,7 @@ SINA.lectures["physio1-gastric-secretion"] = {
    "why": "Alkaline tide.",
    "slides": [
     {
-     "src": "files/slides/physio1-gastric-secretion/27.jpg",
+     "src": "files/slides/physio1-gastric-secretion/27.webp",
      "lec": "Gastric secretion",
      "n": 27
     }
@@ -6865,12 +6865,12 @@ SINA.lectures["physio1-gastric-secretion"] = {
    "why": "Cimetidine blocks it.",
    "slides": [
     {
-     "src": "files/slides/physio1-gastric-secretion/25.jpg",
+     "src": "files/slides/physio1-gastric-secretion/25.webp",
      "lec": "Gastric secretion",
      "n": 25
     },
     {
-     "src": "files/slides/physio1-gastric-secretion/50.jpg",
+     "src": "files/slides/physio1-gastric-secretion/50.webp",
      "lec": "Gastric secretion",
      "n": 50
     }
@@ -6888,12 +6888,12 @@ SINA.lectures["physio1-gastric-secretion"] = {
    "why": "Ca²⁺ pathway.",
    "slides": [
     {
-     "src": "files/slides/physio1-gastric-secretion/25.jpg",
+     "src": "files/slides/physio1-gastric-secretion/25.webp",
      "lec": "Gastric secretion",
      "n": 25
     },
     {
-     "src": "files/slides/physio1-gastric-secretion/43.jpg",
+     "src": "files/slides/physio1-gastric-secretion/43.webp",
      "lec": "Gastric secretion",
      "n": 43
     }
@@ -6911,12 +6911,12 @@ SINA.lectures["physio1-gastric-secretion"] = {
    "why": "From D cells when pH < 3.",
    "slides": [
     {
-     "src": "files/slides/physio1-gastric-secretion/14.jpg",
+     "src": "files/slides/physio1-gastric-secretion/14.webp",
      "lec": "Gastric secretion",
      "n": 14
     },
     {
-     "src": "files/slides/physio1-gastric-secretion/31.jpg",
+     "src": "files/slides/physio1-gastric-secretion/31.webp",
      "lec": "Gastric secretion",
      "n": 31
     }
@@ -6934,7 +6934,7 @@ SINA.lectures["physio1-gastric-secretion"] = {
    "why": "About 60%.",
    "slides": [
     {
-     "src": "files/slides/physio1-gastric-secretion/36.jpg",
+     "src": "files/slides/physio1-gastric-secretion/36.webp",
      "lec": "Gastric secretion",
      "n": 36
     }
@@ -6952,7 +6952,7 @@ SINA.lectures["physio1-gastric-secretion"] = {
    "why": "Specific receptor.",
    "slides": [
     {
-     "src": "files/slides/physio1-gastric-secretion/31.jpg",
+     "src": "files/slides/physio1-gastric-secretion/31.webp",
      "lec": "Gastric secretion",
      "n": 31
     }
@@ -6970,7 +6970,7 @@ SINA.lectures["physio1-gastric-secretion"] = {
    "why": "Less mucus and HCO₃⁻.",
    "slides": [
     {
-     "src": "files/slides/physio1-gastric-secretion/31.jpg",
+     "src": "files/slides/physio1-gastric-secretion/31.webp",
      "lec": "Gastric secretion",
      "n": 31
     }
@@ -6999,7 +6999,7 @@ SINA.lectures["physio1-gastric-secretion"] = {
    "why": "Gastrinoma.",
    "slides": [
     {
-     "src": "files/slides/physio1-gastric-secretion/58.jpg",
+     "src": "files/slides/physio1-gastric-secretion/58.webp",
      "lec": "Gastric secretion",
      "n": 58
     }
@@ -7017,12 +7017,12 @@ SINA.lectures["physio1-gastric-secretion"] = {
    "why": "No acid to inhibit it.",
    "slides": [
     {
-     "src": "files/slides/physio1-gastric-secretion/35.jpg",
+     "src": "files/slides/physio1-gastric-secretion/35.webp",
      "lec": "Gastric secretion",
      "n": 35
     },
     {
-     "src": "files/slides/physio1-gastric-secretion/44.jpg",
+     "src": "files/slides/physio1-gastric-secretion/44.webp",
      "lec": "Gastric secretion",
      "n": 44
     }
@@ -7040,7 +7040,7 @@ SINA.lectures["physio1-gastric-secretion"] = {
    "why": "Rate varies, not concentration.",
    "slides": [
     {
-     "src": "files/slides/physio1-gastric-secretion/22.jpg",
+     "src": "files/slides/physio1-gastric-secretion/22.webp",
      "lec": "Gastric secretion",
      "n": 22
     }
@@ -7058,7 +7058,7 @@ SINA.lectures["physio1-gastric-secretion"] = {
    "why": "More important in newborns.",
    "slides": [
     {
-     "src": "files/slides/physio1-gastric-secretion/30.jpg",
+     "src": "files/slides/physio1-gastric-secretion/30.webp",
      "lec": "Gastric secretion",
      "n": 30
     }
@@ -7076,7 +7076,7 @@ SINA.lectures["physio1-gastric-secretion"] = {
    "why": "Not ACh directly.",
    "slides": [
     {
-     "src": "files/slides/physio1-gastric-secretion/43.jpg",
+     "src": "files/slides/physio1-gastric-secretion/43.webp",
      "lec": "Gastric secretion",
      "n": 43
     }
@@ -7094,7 +7094,7 @@ SINA.lectures["physio1-gastric-secretion"] = {
    "why": "Bile emulsifies fat.",
    "slides": [
     {
-     "src": "files/slides/physio1-absorption/13.jpg",
+     "src": "files/slides/physio1-absorption/13.webp",
      "lec": "Intestinal absorption",
      "n": 13
     }
@@ -7535,7 +7535,7 @@ SINA.lectures["physio1-pancreas"] = {
    "why": "Stimulated by secretin.",
    "slides": [
     {
-     "src": "files/slides/physio1-pancreas/34.jpg",
+     "src": "files/slides/physio1-pancreas/34.webp",
      "lec": "Exocrine pancreas",
      "n": 34
     }
@@ -7564,7 +7564,7 @@ SINA.lectures["physio1-pancreas"] = {
    "why": "From I cells.",
    "slides": [
     {
-     "src": "files/slides/physio1-pancreas/04.jpg",
+     "src": "files/slides/physio1-pancreas/04.webp",
      "lec": "Exocrine pancreas",
      "n": 4
     }
@@ -7582,12 +7582,12 @@ SINA.lectures["physio1-pancreas"] = {
    "why": "Duodenal brush border.",
    "slides": [
     {
-     "src": "files/slides/physio1-pancreas/16.jpg",
+     "src": "files/slides/physio1-pancreas/16.webp",
      "lec": "Exocrine pancreas",
      "n": 16
     },
     {
-     "src": "files/slides/physio1-pancreas/18.jpg",
+     "src": "files/slides/physio1-pancreas/18.webp",
      "lec": "Exocrine pancreas",
      "n": 18
     }
@@ -7605,7 +7605,7 @@ SINA.lectures["physio1-pancreas"] = {
    "why": "Needs colipase.",
    "slides": [
     {
-     "src": "files/slides/physio1-pancreas/17.jpg",
+     "src": "files/slides/physio1-pancreas/17.webp",
      "lec": "Exocrine pancreas",
      "n": 17
     }
@@ -7623,7 +7623,7 @@ SINA.lectures["physio1-pancreas"] = {
    "why": "PSTI.",
    "slides": [
     {
-     "src": "files/slides/physio1-pancreas/19.jpg",
+     "src": "files/slides/physio1-pancreas/19.webp",
      "lec": "Exocrine pancreas",
      "n": 19
     }
@@ -7647,7 +7647,7 @@ SINA.lectures["physio1-pancreas"] = {
    "why": "The pancreas secretes about 1.5 to 3 L of juice a day.",
    "slides": [
     {
-     "src": "files/slides/physio1-pancreas/13.jpg",
+     "src": "files/slides/physio1-pancreas/13.webp",
      "lec": "Exocrine pancreas",
      "n": 13
     }
@@ -7676,7 +7676,7 @@ SINA.lectures["physio1-pancreas"] = {
    "why": "Cl⁻/HCO₃⁻ channel.",
    "slides": [
     {
-     "src": "files/slides/physio1-pancreas/33.jpg",
+     "src": "files/slides/physio1-pancreas/33.webp",
      "lec": "Exocrine pancreas",
      "n": 33
     }
@@ -7694,7 +7694,7 @@ SINA.lectures["physio1-pancreas"] = {
    "why": "> 3 × normal.",
    "slides": [
     {
-     "src": "files/slides/physio1-pancreas/27.jpg",
+     "src": "files/slides/physio1-pancreas/27.webp",
      "lec": "Exocrine pancreas",
      "n": 27
     }
@@ -7718,7 +7718,7 @@ SINA.lectures["physio1-pancreas"] = {
    "why": "Gallstones and alcohol cause most cases of acute pancreatitis.",
    "slides": [
     {
-     "src": "files/slides/physio1-pancreas/34.jpg",
+     "src": "files/slides/physio1-pancreas/34.webp",
      "lec": "Exocrine pancreas",
      "n": 34
     }
@@ -7736,7 +7736,7 @@ SINA.lectures["physio1-pancreas"] = {
    "why": "Low in insufficiency.",
    "slides": [
     {
-     "src": "files/slides/physio1-pancreas/33.jpg",
+     "src": "files/slides/physio1-pancreas/33.webp",
      "lec": "Exocrine pancreas",
      "n": 33
     }
@@ -7754,7 +7754,7 @@ SINA.lectures["physio1-pancreas"] = {
    "why": "Endocrine loss.",
    "slides": [
     {
-     "src": "files/slides/physio1-pancreas/33.jpg",
+     "src": "files/slides/physio1-pancreas/33.webp",
      "lec": "Exocrine pancreas",
      "n": 33
     }
@@ -7772,12 +7772,12 @@ SINA.lectures["physio1-pancreas"] = {
    "why": "Secretin and CCK.",
    "slides": [
     {
-     "src": "files/slides/physio1-pancreas/22.jpg",
+     "src": "files/slides/physio1-pancreas/22.webp",
      "lec": "Exocrine pancreas",
      "n": 22
     },
     {
-     "src": "files/slides/physio1-pancreas/25.jpg",
+     "src": "files/slides/physio1-pancreas/25.webp",
      "lec": "Exocrine pancreas",
      "n": 25
     }
@@ -7795,7 +7795,7 @@ SINA.lectures["physio1-pancreas"] = {
    "why": "Also SPINK1, CFTR.",
    "slides": [
     {
-     "src": "files/slides/physio1-pancreas/33.jpg",
+     "src": "files/slides/physio1-pancreas/33.webp",
      "lec": "Exocrine pancreas",
      "n": 33
     }
@@ -8240,7 +8240,7 @@ SINA.lectures["physio1-small-intestine-motility"] = {
    "why": "Fasting state.",
    "slides": [
     {
-     "src": "files/slides/physio1-small-intestine-motility/06.jpg",
+     "src": "files/slides/physio1-small-intestine-motility/06.webp",
      "lec": "Small intestine motility",
      "n": 6
     }
@@ -8258,7 +8258,7 @@ SINA.lectures["physio1-small-intestine-motility"] = {
    "why": "From duodenal M cells.",
    "slides": [
     {
-     "src": "files/slides/physio1-small-intestine-motility/06.jpg",
+     "src": "files/slides/physio1-small-intestine-motility/06.webp",
      "lec": "Small intestine motility",
      "n": 6
     }
@@ -8276,7 +8276,7 @@ SINA.lectures["physio1-small-intestine-motility"] = {
    "why": "Intense contractions.",
    "slides": [
     {
-     "src": "files/slides/physio1-small-intestine-motility/06.jpg",
+     "src": "files/slides/physio1-small-intestine-motility/06.webp",
      "lec": "Small intestine motility",
      "n": 6
     }
@@ -8294,7 +8294,7 @@ SINA.lectures["physio1-small-intestine-motility"] = {
    "why": "Fed pattern replaces it.",
    "slides": [
     {
-     "src": "files/slides/physio1-small-intestine-motility/06.jpg",
+     "src": "files/slides/physio1-small-intestine-motility/06.webp",
      "lec": "Small intestine motility",
      "n": 6
     }
@@ -8312,12 +8312,12 @@ SINA.lectures["physio1-small-intestine-motility"] = {
    "why": "Local contractions.",
    "slides": [
     {
-     "src": "files/slides/physio1-small-intestine-motility/07.jpg",
+     "src": "files/slides/physio1-small-intestine-motility/07.webp",
      "lec": "Small intestine motility",
      "n": 7
     },
     {
-     "src": "files/slides/physio1-small-intestine-motility/08.jpg",
+     "src": "files/slides/physio1-small-intestine-motility/08.webp",
      "lec": "Small intestine motility",
      "n": 8
     }
@@ -8335,7 +8335,7 @@ SINA.lectures["physio1-small-intestine-motility"] = {
    "why": "Law of the intestine.",
    "slides": [
     {
-     "src": "files/slides/physio1-small-intestine-motility/08.jpg",
+     "src": "files/slides/physio1-small-intestine-motility/08.webp",
      "lec": "Small intestine motility",
      "n": 8
     }
@@ -8353,7 +8353,7 @@ SINA.lectures["physio1-small-intestine-motility"] = {
    "why": "Auerbach.",
    "slides": [
     {
-     "src": "files/slides/physio1-small-intestine-motility/05.jpg",
+     "src": "files/slides/physio1-small-intestine-motility/05.webp",
      "lec": "Small intestine motility",
      "n": 5
     }
@@ -8371,7 +8371,7 @@ SINA.lectures["physio1-small-intestine-motility"] = {
    "why": "Noradrenaline.",
    "slides": [
     {
-     "src": "files/slides/physio1-small-intestine-motility/09.jpg",
+     "src": "files/slides/physio1-small-intestine-motility/09.webp",
      "lec": "Small intestine motility",
      "n": 9
     }
@@ -8389,7 +8389,7 @@ SINA.lectures["physio1-small-intestine-motility"] = {
    "why": "With ACh and substance P.",
    "slides": [
     {
-     "src": "files/slides/physio1-small-intestine-motility/08.jpg",
+     "src": "files/slides/physio1-small-intestine-motility/08.webp",
      "lec": "Small intestine motility",
      "n": 8
     }
@@ -8407,12 +8407,12 @@ SINA.lectures["physio1-small-intestine-motility"] = {
    "why": "Residue not cleared.",
    "slides": [
     {
-     "src": "files/slides/physio1-small-intestine-motility/06.jpg",
+     "src": "files/slides/physio1-small-intestine-motility/06.webp",
      "lec": "Small intestine motility",
      "n": 6
     },
     {
-     "src": "files/slides/physio1-small-intestine-motility/10.jpg",
+     "src": "files/slides/physio1-small-intestine-motility/10.webp",
      "lec": "Small intestine motility",
      "n": 10
     }
@@ -8430,12 +8430,12 @@ SINA.lectures["physio1-small-intestine-motility"] = {
    "why": "No mechanical obstruction.",
    "slides": [
     {
-     "src": "files/slides/physio1-small-intestine-motility/10.jpg",
+     "src": "files/slides/physio1-small-intestine-motility/10.webp",
      "lec": "Small intestine motility",
      "n": 10
     },
     {
-     "src": "files/slides/physio1-small-intestine-motility/11.jpg",
+     "src": "files/slides/physio1-small-intestine-motility/11.webp",
      "lec": "Small intestine motility",
      "n": 11
     }
@@ -8453,7 +8453,7 @@ SINA.lectures["physio1-small-intestine-motility"] = {
    "why": "About 3 m.",
    "slides": [
     {
-     "src": "files/slides/physio1-small-intestine-motility/04.jpg",
+     "src": "files/slides/physio1-small-intestine-motility/04.webp",
      "lec": "Small intestine motility",
      "n": 4
     }
@@ -8477,7 +8477,7 @@ SINA.lectures["physio1-small-intestine-motility"] = {
    "why": "Faster motility shortens the time for absorption, so more fluid reaches the colon.",
    "slides": [
     {
-     "src": "files/slides/physio1-small-intestine-motility/10.jpg",
+     "src": "files/slides/physio1-small-intestine-motility/10.webp",
      "lec": "Small intestine motility",
      "n": 10
     }
@@ -8496,7 +8496,7 @@ SINA.lectures["physio1-small-intestine-motility"] = {
    "why": "The arrow points to: Fasting state. Between meals the small intestine is not at rest: it runs the migrating motor complex.",
    "slides": [
     {
-     "src": "files/slides/physio1-small-intestine-motility/06.jpg",
+     "src": "files/slides/physio1-small-intestine-motility/06.webp",
      "lec": "Small intestine motility",
      "n": 6
     }
@@ -8515,7 +8515,7 @@ SINA.lectures["physio1-small-intestine-motility"] = {
    "why": "The arrow points to: Migrating motor complex. A cycle every 90-120 minutes in three phases, started by motilin and suppressed by eating.",
    "slides": [
     {
-     "src": "files/slides/physio1-small-intestine-motility/06.jpg",
+     "src": "files/slides/physio1-small-intestine-motility/06.webp",
      "lec": "Small intestine motility",
      "n": 6
     }
@@ -8534,7 +8534,7 @@ SINA.lectures["physio1-small-intestine-motility"] = {
    "why": "The arrow points to: Phase III. Intense rhythmic contractions that clear undigested residue and bacteria: the housekeeper.",
    "slides": [
     {
-     "src": "files/slides/physio1-small-intestine-motility/06.jpg",
+     "src": "files/slides/physio1-small-intestine-motility/06.webp",
      "lec": "Small intestine motility",
      "n": 6
     }
@@ -8553,7 +8553,7 @@ SINA.lectures["physio1-small-intestine-motility"] = {
    "why": "The arrow points to: Fed state. After a meal the MMC stops and the gut switches to mixing and slow propulsion.",
    "slides": [
     {
-     "src": "files/slides/physio1-small-intestine-motility/06.jpg",
+     "src": "files/slides/physio1-small-intestine-motility/06.webp",
      "lec": "Small intestine motility",
      "n": 6
     }
@@ -8572,7 +8572,7 @@ SINA.lectures["physio1-small-intestine-motility"] = {
    "why": "The arrow points to: Segmentation. Rhythmic, local ring contractions that mix chyme and increase contact with the mucosa.",
    "slides": [
     {
-     "src": "files/slides/physio1-small-intestine-motility/07.jpg",
+     "src": "files/slides/physio1-small-intestine-motility/07.webp",
      "lec": "Small intestine motility",
      "n": 7
     }
@@ -8591,7 +8591,7 @@ SINA.lectures["physio1-small-intestine-motility"] = {
    "why": "The arrow points to: Peristalsis. Contraction behind the bolus and relaxation ahead of it, moving chyme aborally.",
    "slides": [
     {
-     "src": "files/slides/physio1-small-intestine-motility/08.jpg",
+     "src": "files/slides/physio1-small-intestine-motility/08.webp",
      "lec": "Small intestine motility",
      "n": 8
     }
@@ -8952,7 +8952,7 @@ SINA.lectures["physio1-absorption"] = {
    "why": "Secondary active transport.",
    "slides": [
     {
-     "src": "files/slides/physio1-absorption/14.jpg",
+     "src": "files/slides/physio1-absorption/14.webp",
      "lec": "Intestinal absorption",
      "n": 14
     }
@@ -8970,7 +8970,7 @@ SINA.lectures["physio1-absorption"] = {
    "why": "Facilitated diffusion.",
    "slides": [
     {
-     "src": "files/slides/physio1-absorption/16.jpg",
+     "src": "files/slides/physio1-absorption/16.webp",
      "lec": "Intestinal absorption",
      "n": 16
     }
@@ -8988,7 +8988,7 @@ SINA.lectures["physio1-absorption"] = {
    "why": "Basolateral.",
    "slides": [
     {
-     "src": "files/slides/physio1-absorption/16.jpg",
+     "src": "files/slides/physio1-absorption/16.webp",
      "lec": "Intestinal absorption",
      "n": 16
     }
@@ -9006,7 +9006,7 @@ SINA.lectures["physio1-absorption"] = {
    "why": "By lactase.",
    "slides": [
     {
-     "src": "files/slides/physio1-absorption/11.jpg",
+     "src": "files/slides/physio1-absorption/11.webp",
      "lec": "Intestinal absorption",
      "n": 11
     }
@@ -9024,7 +9024,7 @@ SINA.lectures["physio1-absorption"] = {
    "why": "With intrinsic factor.",
    "slides": [
     {
-     "src": "files/slides/physio1-absorption/27.jpg",
+     "src": "files/slides/physio1-absorption/27.webp",
      "lec": "Intestinal absorption",
      "n": 27
     }
@@ -9042,7 +9042,7 @@ SINA.lectures["physio1-absorption"] = {
    "why": "Too large for capillaries.",
    "slides": [
     {
-     "src": "files/slides/physio1-absorption/24.jpg",
+     "src": "files/slides/physio1-absorption/24.webp",
      "lec": "Intestinal absorption",
      "n": 24
     }
@@ -9060,7 +9060,7 @@ SINA.lectures["physio1-absorption"] = {
    "why": "And lecithin.",
    "slides": [
     {
-     "src": "files/slides/physio1-absorption/22.jpg",
+     "src": "files/slides/physio1-absorption/22.webp",
      "lec": "Intestinal absorption",
      "n": 22
     }
@@ -9078,7 +9078,7 @@ SINA.lectures["physio1-absorption"] = {
    "why": "Follow lipids.",
    "slides": [
     {
-     "src": "files/slides/physio1-absorption/25.jpg",
+     "src": "files/slides/physio1-absorption/25.webp",
      "lec": "Intestinal absorption",
      "n": 25
     }
@@ -9096,7 +9096,7 @@ SINA.lectures["physio1-absorption"] = {
    "why": "And PTH.",
    "slides": [
     {
-     "src": "files/slides/physio1-absorption/29.jpg",
+     "src": "files/slides/physio1-absorption/29.webp",
      "lec": "Intestinal absorption",
      "n": 29
     }
@@ -9114,7 +9114,7 @@ SINA.lectures["physio1-absorption"] = {
    "why": "Proximal.",
    "slides": [
     {
-     "src": "files/slides/physio1-absorption/30.jpg",
+     "src": "files/slides/physio1-absorption/30.webp",
      "lec": "Intestinal absorption",
      "n": 30
     }
@@ -9132,12 +9132,12 @@ SINA.lectures["physio1-absorption"] = {
    "why": "Folds, villi, microvilli.",
    "slides": [
     {
-     "src": "files/slides/physio1-absorption/03.jpg",
+     "src": "files/slides/physio1-absorption/03.webp",
      "lec": "Intestinal absorption",
      "n": 3
     },
     {
-     "src": "files/slides/physio1-absorption/07.jpg",
+     "src": "files/slides/physio1-absorption/07.webp",
      "lec": "Intestinal absorption",
      "n": 7
     }
@@ -9155,7 +9155,7 @@ SINA.lectures["physio1-absorption"] = {
    "why": "Villous atrophy.",
    "slides": [
     {
-     "src": "files/slides/physio1-absorption/32.jpg",
+     "src": "files/slides/physio1-absorption/32.webp",
      "lec": "Intestinal absorption",
      "n": 32
     }
@@ -9173,7 +9173,7 @@ SINA.lectures["physio1-absorption"] = {
    "why": "Follows solutes.",
    "slides": [
     {
-     "src": "files/slides/physio1-absorption/28.jpg",
+     "src": "files/slides/physio1-absorption/28.webp",
      "lec": "Intestinal absorption",
      "n": 28
     }
@@ -9191,7 +9191,7 @@ SINA.lectures["physio1-absorption"] = {
    "why": "Most is absorbed.",
    "slides": [
     {
-     "src": "files/slides/physio1-absorption/28.jpg",
+     "src": "files/slides/physio1-absorption/28.webp",
      "lec": "Intestinal absorption",
      "n": 28
     }
@@ -9209,7 +9209,7 @@ SINA.lectures["physio1-absorption"] = {
    "why": "In the duodenum.",
    "slides": [
     {
-     "src": "files/slides/physio1-absorption/27.jpg",
+     "src": "files/slides/physio1-absorption/27.webp",
      "lec": "Intestinal absorption",
      "n": 27
     }
@@ -9227,7 +9227,7 @@ SINA.lectures["physio1-absorption"] = {
    "why": "Microbiota.",
    "slides": [
     {
-     "src": "files/slides/physio1-absorption/34.jpg",
+     "src": "files/slides/physio1-absorption/34.webp",
      "lec": "Intestinal absorption",
      "n": 34
     }
@@ -9245,7 +9245,7 @@ SINA.lectures["physio1-absorption"] = {
    "why": "Enterohepatic circulation.",
    "slides": [
     {
-     "src": "files/slides/physio1-absorption/24.jpg",
+     "src": "files/slides/physio1-absorption/24.webp",
      "lec": "Intestinal absorption",
      "n": 24
     }
@@ -9312,7 +9312,7 @@ SINA.lectures["physio1-absorption"] = {
    "why": "The arrow points to: Micelles. Bile salts carry lipolysis products to the brush border, where they diffuse into the cell.",
    "slides": [
     {
-     "src": "files/slides/physio1-absorption/22.jpg",
+     "src": "files/slides/physio1-absorption/22.webp",
      "lec": "Intestinal absorption",
      "n": 22
     }
@@ -9343,7 +9343,7 @@ SINA.lectures["physio1-absorption"] = {
    "why": "The arrow points to: Lymphatic route. Chylomicrons are too large for capillaries: they enter lacteals and reach blood through the thoracic duct.",
    "slides": [
     {
-     "src": "files/slides/physio1-absorption/24.jpg",
+     "src": "files/slides/physio1-absorption/24.webp",
      "lec": "Intestinal absorption",
      "n": 24
     }
@@ -9696,7 +9696,7 @@ SINA.lectures["physio1-colon-motility"] = {
    "why": "Three bands.",
    "slides": [
     {
-     "src": "files/slides/physio1-colon-motility/06.jpg",
+     "src": "files/slides/physio1-colon-motility/06.webp",
      "lec": "Colon motility",
      "n": 6
     }
@@ -9714,12 +9714,12 @@ SINA.lectures["physio1-colon-motility"] = {
    "why": "Absorptive colon.",
    "slides": [
     {
-     "src": "files/slides/physio1-colon-motility/11.jpg",
+     "src": "files/slides/physio1-colon-motility/11.webp",
      "lec": "Colon motility",
      "n": 11
     },
     {
-     "src": "files/slides/physio1-colon-motility/12.jpg",
+     "src": "files/slides/physio1-colon-motility/12.webp",
      "lec": "Colon motility",
      "n": 12
     }
@@ -9737,7 +9737,7 @@ SINA.lectures["physio1-colon-motility"] = {
    "why": "Proximal colon.",
    "slides": [
     {
-     "src": "files/slides/physio1-colon-motility/12.jpg",
+     "src": "files/slides/physio1-colon-motility/12.webp",
      "lec": "Colon motility",
      "n": 12
     }
@@ -9755,7 +9755,7 @@ SINA.lectures["physio1-colon-motility"] = {
    "why": "High-amplitude propagating contractions.",
    "slides": [
     {
-     "src": "files/slides/physio1-colon-motility/16.jpg",
+     "src": "files/slides/physio1-colon-motility/16.webp",
      "lec": "Colon motility",
      "n": 16
     }
@@ -9773,7 +9773,7 @@ SINA.lectures["physio1-colon-motility"] = {
    "why": "Gastric distension.",
    "slides": [
     {
-     "src": "files/slides/physio1-colon-motility/22.jpg",
+     "src": "files/slides/physio1-colon-motility/22.webp",
      "lec": "Colon motility",
      "n": 22
     }
@@ -9791,7 +9791,7 @@ SINA.lectures["physio1-colon-motility"] = {
    "why": "About 2-6/min.",
    "slides": [
     {
-     "src": "files/slides/physio1-colon-motility/18.jpg",
+     "src": "files/slides/physio1-colon-motility/18.webp",
      "lec": "Colon motility",
      "n": 18
     }
@@ -9815,12 +9815,12 @@ SINA.lectures["physio1-colon-motility"] = {
    "why": "The distal colon gets its parasympathetic supply from the pelvic splanchnic nerves, S2 to S4; the vagus reaches only the proximal colon.",
    "slides": [
     {
-     "src": "files/slides/physio1-colon-motility/07.jpg",
+     "src": "files/slides/physio1-colon-motility/07.webp",
      "lec": "Colon motility",
      "n": 7
     },
     {
-     "src": "files/slides/physio1-colon-motility/18.jpg",
+     "src": "files/slides/physio1-colon-motility/18.webp",
      "lec": "Colon motility",
      "n": 18
     }
@@ -9844,7 +9844,7 @@ SINA.lectures["physio1-colon-motility"] = {
    "why": "Sympathetic stimulation inhibits colonic motility and contracts the internal anal sphincter.",
    "slides": [
     {
-     "src": "files/slides/physio1-colon-motility/18.jpg",
+     "src": "files/slides/physio1-colon-motility/18.webp",
      "lec": "Colon motility",
      "n": 18
     }
@@ -9862,7 +9862,7 @@ SINA.lectures["physio1-colon-motility"] = {
    "why": "Aganglionosis.",
    "slides": [
     {
-     "src": "files/slides/physio1-colon-motility/25.jpg",
+     "src": "files/slides/physio1-colon-motility/25.webp",
      "lec": "Colon motility",
      "n": 25
     }
@@ -9886,7 +9886,7 @@ SINA.lectures["physio1-colon-motility"] = {
    "why": "Hirschsprung disease is confirmed by rectal biopsy showing absent ganglion cells.",
    "slides": [
     {
-     "src": "files/slides/physio1-colon-motility/25.jpg",
+     "src": "files/slides/physio1-colon-motility/25.webp",
      "lec": "Colon motility",
      "n": 25
     }
@@ -9910,7 +9910,7 @@ SINA.lectures["physio1-colon-motility"] = {
    "why": "Retrograde contractions slow transit, keeping contents longer for absorption of water and salts.",
    "slides": [
     {
-     "src": "files/slides/physio1-colon-motility/15.jpg",
+     "src": "files/slides/physio1-colon-motility/15.webp",
      "lec": "Colon motility",
      "n": 15
     }
@@ -9928,7 +9928,7 @@ SINA.lectures["physio1-colon-motility"] = {
    "why": "Weak propulsion.",
    "slides": [
     {
-     "src": "files/slides/physio1-colon-motility/24.jpg",
+     "src": "files/slides/physio1-colon-motility/24.webp",
      "lec": "Colon motility",
      "n": 24
     }
@@ -9946,7 +9946,7 @@ SINA.lectures["physio1-colon-motility"] = {
    "why": "Protective, lubricating.",
    "slides": [
     {
-     "src": "files/slides/physio1-colon-motility/09.jpg",
+     "src": "files/slides/physio1-colon-motility/09.webp",
      "lec": "Colon motility",
      "n": 9
     }
@@ -9965,7 +9965,7 @@ SINA.lectures["physio1-colon-motility"] = {
    "why": "The arrow points to: Haustral contractions. Non-propulsive ring contractions of the proximal colon that mix contents, maximise water absorption and keep contact with the microbiota.",
    "slides": [
     {
-     "src": "files/slides/physio1-colon-motility/12.jpg",
+     "src": "files/slides/physio1-colon-motility/12.webp",
      "lec": "Colon motility",
      "n": 12
     }
@@ -9984,7 +9984,7 @@ SINA.lectures["physio1-colon-motility"] = {
    "why": "The arrow points to: Retrograde contractions. Start at the ascending-transverse junction and run back towards the caecum, slowing transit and preventing premature rectal filling.",
    "slides": [
     {
-     "src": "files/slides/physio1-colon-motility/15.jpg",
+     "src": "files/slides/physio1-colon-motility/15.webp",
      "lec": "Colon motility",
      "n": 15
     }
@@ -10015,7 +10015,7 @@ SINA.lectures["physio1-colon-motility"] = {
    "why": "The arrow points to: Mass movements (HAPCs). Mass movements, a few times a day, pushing stool from the ascending colon to the rectosigmoid.",
    "slides": [
     {
-     "src": "files/slides/physio1-colon-motility/16.jpg",
+     "src": "files/slides/physio1-colon-motility/16.webp",
      "lec": "Colon motility",
      "n": 16
     }
@@ -10034,7 +10034,7 @@ SINA.lectures["physio1-colon-motility"] = {
    "why": "The arrow points to: Gastrocolic reflex. Gastric distension after a meal increases colonic motor activity via vagal and spinal afferents, modulated by gastrin.",
    "slides": [
     {
-     "src": "files/slides/physio1-colon-motility/22.jpg",
+     "src": "files/slides/physio1-colon-motility/22.webp",
      "lec": "Colon motility",
      "n": 22
     }
@@ -10053,7 +10053,7 @@ SINA.lectures["physio1-colon-motility"] = {
    "why": "The arrow points to: Urge. Mass movements filling the rectum precede the sensation of urgency and defecation.",
    "slides": [
     {
-     "src": "files/slides/physio1-colon-motility/16.jpg",
+     "src": "files/slides/physio1-colon-motility/16.webp",
      "lec": "Colon motility",
      "n": 16
     }
@@ -10403,7 +10403,7 @@ SINA.lectures["physio1-anorectal"] = {
    "why": "About 70%.",
    "slides": [
     {
-     "src": "files/slides/physio1-anorectal/06.jpg",
+     "src": "files/slides/physio1-anorectal/06.webp",
      "lec": "Anorectal motility",
      "n": 6
     }
@@ -10421,12 +10421,12 @@ SINA.lectures["physio1-anorectal"] = {
    "why": "Pudendal nerve.",
    "slides": [
     {
-     "src": "files/slides/physio1-anorectal/23.jpg",
+     "src": "files/slides/physio1-anorectal/23.webp",
      "lec": "Anorectal motility",
      "n": 23
     },
     {
-     "src": "files/slides/physio1-anorectal/06.jpg",
+     "src": "files/slides/physio1-anorectal/06.webp",
      "lec": "Anorectal motility",
      "n": 6
     }
@@ -10444,12 +10444,12 @@ SINA.lectures["physio1-anorectal"] = {
    "why": "At rest.",
    "slides": [
     {
-     "src": "files/slides/physio1-anorectal/06.jpg",
+     "src": "files/slides/physio1-anorectal/06.webp",
      "lec": "Anorectal motility",
      "n": 6
     },
     {
-     "src": "files/slides/physio1-anorectal/14.jpg",
+     "src": "files/slides/physio1-anorectal/14.webp",
      "lec": "Anorectal motility",
      "n": 14
     }
@@ -10467,12 +10467,12 @@ SINA.lectures["physio1-anorectal"] = {
    "why": "Sampling.",
    "slides": [
     {
-     "src": "files/slides/physio1-anorectal/18.jpg",
+     "src": "files/slides/physio1-anorectal/18.webp",
      "lec": "Anorectal motility",
      "n": 18
     },
     {
-     "src": "files/slides/physio1-anorectal/19.jpg",
+     "src": "files/slides/physio1-anorectal/19.webp",
      "lec": "Anorectal motility",
      "n": 19
     }
@@ -10490,7 +10490,7 @@ SINA.lectures["physio1-anorectal"] = {
    "why": "Guarding reflex.",
    "slides": [
     {
-     "src": "files/slides/physio1-anorectal/20.jpg",
+     "src": "files/slides/physio1-anorectal/20.webp",
      "lec": "Anorectal motility",
      "n": 20
     }
@@ -10508,7 +10508,7 @@ SINA.lectures["physio1-anorectal"] = {
    "why": "Capacitive system.",
    "slides": [
     {
-     "src": "files/slides/physio1-anorectal/12.jpg",
+     "src": "files/slides/physio1-anorectal/12.webp",
      "lec": "Anorectal motility",
      "n": 12
     }
@@ -10526,7 +10526,7 @@ SINA.lectures["physio1-anorectal"] = {
    "why": "S2-S4.",
    "slides": [
     {
-     "src": "files/slides/physio1-anorectal/23.jpg",
+     "src": "files/slides/physio1-anorectal/23.webp",
      "lec": "Anorectal motility",
      "n": 23
     }
@@ -10544,7 +10544,7 @@ SINA.lectures["physio1-anorectal"] = {
    "why": "Puborectalis relaxes.",
    "slides": [
     {
-     "src": "files/slides/physio1-anorectal/23.jpg",
+     "src": "files/slides/physio1-anorectal/23.webp",
      "lec": "Anorectal motility",
      "n": 23
     }
@@ -10562,12 +10562,12 @@ SINA.lectures["physio1-anorectal"] = {
    "why": "IAS.",
    "slides": [
     {
-     "src": "files/slides/physio1-anorectal/09.jpg",
+     "src": "files/slides/physio1-anorectal/09.webp",
      "lec": "Anorectal motility",
      "n": 9
     },
     {
-     "src": "files/slides/physio1-anorectal/11.jpg",
+     "src": "files/slides/physio1-anorectal/11.webp",
      "lec": "Anorectal motility",
      "n": 11
     }
@@ -10591,7 +10591,7 @@ SINA.lectures["physio1-anorectal"] = {
    "why": "Dyssynergic defecation: the pelvic floor contracts instead of relaxing on straining.",
    "slides": [
     {
-     "src": "files/slides/physio1-anorectal/28.jpg",
+     "src": "files/slides/physio1-anorectal/28.webp",
      "lec": "Anorectal motility",
      "n": 28
     }
@@ -10615,7 +10615,7 @@ SINA.lectures["physio1-anorectal"] = {
    "why": "Endoanal ultrasound shows the anatomy of the sphincters and their defects; manometry measures function.",
    "slides": [
     {
-     "src": "files/slides/physio1-anorectal/27.jpg",
+     "src": "files/slides/physio1-anorectal/27.webp",
      "lec": "Anorectal motility",
      "n": 27
     }
@@ -10639,7 +10639,7 @@ SINA.lectures["physio1-anorectal"] = {
    "why": "The external anal sphincter is striated muscle: it can hold continence only briefly before it tires.",
    "slides": [
     {
-     "src": "files/slides/physio1-anorectal/13.jpg",
+     "src": "files/slides/physio1-anorectal/13.webp",
      "lec": "Anorectal motility",
      "n": 13
     }
@@ -10669,7 +10669,7 @@ SINA.lectures["physio1-anorectal"] = {
    "why": "The arrow points to: Rectal distension. Stool entering the rectum stretches its wall; signals go through the pelvic nerves to the brain.",
    "slides": [
     {
-     "src": "files/slides/physio1-anorectal/18.jpg",
+     "src": "files/slides/physio1-anorectal/18.webp",
      "lec": "Anorectal motility",
      "n": 18
     }
@@ -10700,7 +10700,7 @@ SINA.lectures["physio1-anorectal"] = {
    "why": "The arrow points to: Recto-anal excitatory reflex. Reflex contraction of the external sphincter guards continence while the internal sphincter is relaxed.",
    "slides": [
     {
-     "src": "files/slides/physio1-anorectal/20.jpg",
+     "src": "files/slides/physio1-anorectal/20.webp",
      "lec": "Anorectal motility",
      "n": 20
     }
@@ -10743,7 +10743,7 @@ SINA.lectures["physio1-anorectal"] = {
    "why": "The arrow points to: Sphincter and puborectalis relaxation. Voluntary relaxation via the pudendal nerve (S2-S4); the puborectalis relaxes and the anorectal angle straightens.",
    "slides": [
     {
-     "src": "files/slides/physio1-anorectal/23.jpg",
+     "src": "files/slides/physio1-anorectal/23.webp",
      "lec": "Anorectal motility",
      "n": 23
     }
@@ -11079,7 +11079,7 @@ SINA.lectures["physio1-microbiota"] = {
    "why": "About 95%.",
    "slides": [
     {
-     "src": "files/slides/physio1-microbiota/04.jpg",
+     "src": "files/slides/physio1-microbiota/04.webp",
      "lec": "Intestinal microbiota",
      "n": 4
     }
@@ -11097,7 +11097,7 @@ SINA.lectures["physio1-microbiota"] = {
    "why": "~10¹²/g.",
    "slides": [
     {
-     "src": "files/slides/physio1-microbiota/08.jpg",
+     "src": "files/slides/physio1-microbiota/08.webp",
      "lec": "Intestinal microbiota",
      "n": 8
     }
@@ -11115,7 +11115,7 @@ SINA.lectures["physio1-microbiota"] = {
    "why": "SCFA.",
    "slides": [
     {
-     "src": "files/slides/physio1-microbiota/18.jpg",
+     "src": "files/slides/physio1-microbiota/18.webp",
      "lec": "Intestinal microbiota",
      "n": 18
     }
@@ -11139,7 +11139,7 @@ SINA.lectures["physio1-microbiota"] = {
    "why": "Of the short-chain fatty acids, propionate goes to the liver and regulates gluconeogenesis; butyrate feeds colonocytes.",
    "slides": [
     {
-     "src": "files/slides/physio1-microbiota/10.jpg",
+     "src": "files/slides/physio1-microbiota/10.webp",
      "lec": "Intestinal microbiota",
      "n": 10
     }
@@ -11157,12 +11157,12 @@ SINA.lectures["physio1-microbiota"] = {
    "why": "Also B vitamins.",
    "slides": [
     {
-     "src": "files/slides/physio1-microbiota/05.jpg",
+     "src": "files/slides/physio1-microbiota/05.webp",
      "lec": "Intestinal microbiota",
      "n": 5
     },
     {
-     "src": "files/slides/physio1-microbiota/11.jpg",
+     "src": "files/slides/physio1-microbiota/11.webp",
      "lec": "Intestinal microbiota",
      "n": 11
     }
@@ -11186,7 +11186,7 @@ SINA.lectures["physio1-microbiota"] = {
    "why": "Akkermansia muciniphila lives in the mucus layer and is associated with its integrity.",
    "slides": [
     {
-     "src": "files/slides/physio1-microbiota/12.jpg",
+     "src": "files/slides/physio1-microbiota/12.webp",
      "lec": "Intestinal microbiota",
      "n": 12
     }
@@ -11204,7 +11204,7 @@ SINA.lectures["physio1-microbiota"] = {
    "why": "Methane.",
    "slides": [
     {
-     "src": "files/slides/physio1-microbiota/07.jpg",
+     "src": "files/slides/physio1-microbiota/07.webp",
      "lec": "Intestinal microbiota",
      "n": 7
     }
@@ -11222,7 +11222,7 @@ SINA.lectures["physio1-microbiota"] = {
    "why": "E.g. inulin.",
    "slides": [
     {
-     "src": "files/slides/physio1-microbiota/18.jpg",
+     "src": "files/slides/physio1-microbiota/18.webp",
      "lec": "Intestinal microbiota",
      "n": 18
     }
@@ -11240,7 +11240,7 @@ SINA.lectures["physio1-microbiota"] = {
    "why": "Yeast.",
    "slides": [
     {
-     "src": "files/slides/physio1-microbiota/17.jpg",
+     "src": "files/slides/physio1-microbiota/17.webp",
      "lec": "Intestinal microbiota",
      "n": 17
     }
@@ -11258,7 +11258,7 @@ SINA.lectures["physio1-microbiota"] = {
    "why": "~90% success.",
    "slides": [
     {
-     "src": "files/slides/physio1-microbiota/20.jpg",
+     "src": "files/slides/physio1-microbiota/20.webp",
      "lec": "Intestinal microbiota",
      "n": 20
     }
@@ -11282,7 +11282,7 @@ SINA.lectures["physio1-microbiota"] = {
    "why": "Colonisation resistance: commensal bacteria stop pathogens from settling and growing.",
    "slides": [
     {
-     "src": "files/slides/physio1-microbiota/12.jpg",
+     "src": "files/slides/physio1-microbiota/12.webp",
      "lec": "Intestinal microbiota",
      "n": 12
     }
@@ -11306,7 +11306,7 @@ SINA.lectures["physio1-microbiota"] = {
    "why": "Gut bacteria turn primary bile acids into secondary bile acids, such as deoxycholic and lithocholic acid.",
    "slides": [
     {
-     "src": "files/slides/physio1-microbiota/11.jpg",
+     "src": "files/slides/physio1-microbiota/11.webp",
      "lec": "Intestinal microbiota",
      "n": 11
     }
@@ -11324,7 +11324,7 @@ SINA.lectures["physio1-microbiota"] = {
    "why": "Vaginal vs caesarean.",
    "slides": [
     {
-     "src": "files/slides/physio1-microbiota/09.jpg",
+     "src": "files/slides/physio1-microbiota/09.webp",
      "lec": "Intestinal microbiota",
      "n": 9
     }
@@ -11367,7 +11367,7 @@ SINA.lectures["physio1-microbiota"] = {
    "why": "The arrow points to: Colonisation resistance. Competition for nutrients and sites, bacteriocins and organic acids, and mucus support keep pathogens out.",
    "slides": [
     {
-     "src": "files/slides/physio1-microbiota/12.jpg",
+     "src": "files/slides/physio1-microbiota/12.webp",
      "lec": "Intestinal microbiota",
      "n": 12
     }
@@ -11759,12 +11759,12 @@ SINA.lectures["physio1-endocrine-intro"] = {
    "why": "Classic exception.",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-intro/22.jpg",
+     "src": "files/slides/physio1-endocrine-intro/22.webp",
      "lec": "Introduction to endocrine physiology",
      "n": 22
     },
     {
-     "src": "files/slides/physio1-endocrine-intro/49.jpg",
+     "src": "files/slides/physio1-endocrine-intro/49.webp",
      "lec": "Introduction to endocrine physiology",
      "n": 49
     }
@@ -11788,7 +11788,7 @@ SINA.lectures["physio1-endocrine-intro"] = {
    "why": "Steroid hormones are made from cholesterol.",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-intro/25.jpg",
+     "src": "files/slides/physio1-endocrine-intro/25.webp",
      "lec": "Introduction to endocrine physiology",
      "n": 25
     }
@@ -11806,7 +11806,7 @@ SINA.lectures["physio1-endocrine-intro"] = {
    "why": "Stored in granules.",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-intro/23.jpg",
+     "src": "files/slides/physio1-endocrine-intro/23.webp",
      "lec": "Introduction to endocrine physiology",
      "n": 23
     }
@@ -11824,7 +11824,7 @@ SINA.lectures["physio1-endocrine-intro"] = {
    "why": "JAK2.",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-intro/34.jpg",
+     "src": "files/slides/physio1-endocrine-intro/34.webp",
      "lec": "Introduction to endocrine physiology",
      "n": 34
     }
@@ -11842,12 +11842,12 @@ SINA.lectures["physio1-endocrine-intro"] = {
    "why": "Intrinsic kinase.",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-intro/32.jpg",
+     "src": "files/slides/physio1-endocrine-intro/32.webp",
      "lec": "Introduction to endocrine physiology",
      "n": 32
     },
     {
-     "src": "files/slides/physio1-endocrine-intro/34.jpg",
+     "src": "files/slides/physio1-endocrine-intro/34.webp",
      "lec": "Introduction to endocrine physiology",
      "n": 34
     }
@@ -11871,7 +11871,7 @@ SINA.lectures["physio1-endocrine-intro"] = {
    "why": "TRH and GnRH receptors are Gq-coupled: phospholipase C, IP₃ and Ca²⁺.",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-intro/49.jpg",
+     "src": "files/slides/physio1-endocrine-intro/49.webp",
      "lec": "Introduction to endocrine physiology",
      "n": 49
     }
@@ -11889,7 +11889,7 @@ SINA.lectures["physio1-endocrine-intro"] = {
    "why": "↓ cAMP.",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-intro/49.jpg",
+     "src": "files/slides/physio1-endocrine-intro/49.webp",
      "lec": "Introduction to endocrine physiology",
      "n": 49
     }
@@ -11907,12 +11907,12 @@ SINA.lectures["physio1-endocrine-intro"] = {
    "why": "Euthyroid.",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-intro/28.jpg",
+     "src": "files/slides/physio1-endocrine-intro/28.webp",
      "lec": "Introduction to endocrine physiology",
      "n": 28
     },
     {
-     "src": "files/slides/physio1-endocrine-intro/50.jpg",
+     "src": "files/slides/physio1-endocrine-intro/50.webp",
      "lec": "Introduction to endocrine physiology",
      "n": 50
     }
@@ -11930,7 +11930,7 @@ SINA.lectures["physio1-endocrine-intro"] = {
    "why": "Loss of negative feedback.",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-intro/53.jpg",
+     "src": "files/slides/physio1-endocrine-intro/53.webp",
      "lec": "Introduction to endocrine physiology",
      "n": 53
     }
@@ -11948,12 +11948,12 @@ SINA.lectures["physio1-endocrine-intro"] = {
    "why": "Tropic deficiency.",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-intro/47.jpg",
+     "src": "files/slides/physio1-endocrine-intro/47.webp",
      "lec": "Introduction to endocrine physiology",
      "n": 47
     },
     {
-     "src": "files/slides/physio1-endocrine-intro/48.jpg",
+     "src": "files/slides/physio1-endocrine-intro/48.webp",
      "lec": "Introduction to endocrine physiology",
      "n": 48
     }
@@ -11971,7 +11971,7 @@ SINA.lectures["physio1-endocrine-intro"] = {
    "why": "Ends with ovulation.",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-intro/43.jpg",
+     "src": "files/slides/physio1-endocrine-intro/43.webp",
      "lec": "Introduction to endocrine physiology",
      "n": 43
     }
@@ -11989,7 +11989,7 @@ SINA.lectures["physio1-endocrine-intro"] = {
    "why": "Catecholamines.",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-intro/19.jpg",
+     "src": "files/slides/physio1-endocrine-intro/19.webp",
      "lec": "Introduction to endocrine physiology",
      "n": 19
     }
@@ -12013,7 +12013,7 @@ SINA.lectures["physio1-endocrine-intro"] = {
    "why": "Tachyphylaxis is a rapid loss of response that more hormone does not overcome.",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-intro/36.jpg",
+     "src": "files/slides/physio1-endocrine-intro/36.webp",
      "lec": "Introduction to endocrine physiology",
      "n": 36
     }
@@ -12031,7 +12031,7 @@ SINA.lectures["physio1-endocrine-intro"] = {
    "why": "E.g. dexamethasone.",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-intro/48.jpg",
+     "src": "files/slides/physio1-endocrine-intro/48.webp",
      "lec": "Introduction to endocrine physiology",
      "n": 48
     }
@@ -12055,7 +12055,7 @@ SINA.lectures["physio1-endocrine-intro"] = {
    "why": "Autocrine: the hormone acts on the cell that released it.",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-intro/27.jpg",
+     "src": "files/slides/physio1-endocrine-intro/27.webp",
      "lec": "Introduction to endocrine physiology",
      "n": 27
     }
@@ -12073,7 +12073,7 @@ SINA.lectures["physio1-endocrine-intro"] = {
    "why": "Continuous GnRH suppresses LH/FSH.",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-intro/51.jpg",
+     "src": "files/slides/physio1-endocrine-intro/51.webp",
      "lec": "Introduction to endocrine physiology",
      "n": 51
     }
@@ -12091,7 +12091,7 @@ SINA.lectures["physio1-endocrine-intro"] = {
    "why": "Cross-regulation.",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-intro/37.jpg",
+     "src": "files/slides/physio1-endocrine-intro/37.webp",
      "lec": "Introduction to endocrine physiology",
      "n": 37
     }
@@ -12109,12 +12109,12 @@ SINA.lectures["physio1-endocrine-intro"] = {
    "why": "Glucose.",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-intro/47.jpg",
+     "src": "files/slides/physio1-endocrine-intro/47.webp",
      "lec": "Introduction to endocrine physiology",
      "n": 47
     },
     {
-     "src": "files/slides/physio1-endocrine-intro/51.jpg",
+     "src": "files/slides/physio1-endocrine-intro/51.webp",
      "lec": "Introduction to endocrine physiology",
      "n": 51
     }
@@ -12563,7 +12563,7 @@ SINA.lectures["physio1-hypothalamus-pituitary"] = {
    "why": "Magnocellular neurons.",
    "slides": [
     {
-     "src": "files/slides/physio1-hypothalamus-pituitary/03.jpg",
+     "src": "files/slides/physio1-hypothalamus-pituitary/03.webp",
      "lec": "Hypothalamus and pituitary",
      "n": 3
     }
@@ -12581,7 +12581,7 @@ SINA.lectures["physio1-hypothalamus-pituitary"] = {
    "why": "Osmoreceptors.",
    "slides": [
     {
-     "src": "files/slides/physio1-hypothalamus-pituitary/03.jpg",
+     "src": "files/slides/physio1-hypothalamus-pituitary/03.webp",
      "lec": "Hypothalamus and pituitary",
      "n": 3
     }
@@ -12599,7 +12599,7 @@ SINA.lectures["physio1-hypothalamus-pituitary"] = {
    "why": "Gs, cAMP.",
    "slides": [
     {
-     "src": "files/slides/physio1-hypothalamus-pituitary/05.jpg",
+     "src": "files/slides/physio1-hypothalamus-pituitary/05.webp",
      "lec": "Hypothalamus and pituitary",
      "n": 5
     }
@@ -12617,7 +12617,7 @@ SINA.lectures["physio1-hypothalamus-pituitary"] = {
    "why": "Gq.",
    "slides": [
     {
-     "src": "files/slides/physio1-hypothalamus-pituitary/05.jpg",
+     "src": "files/slides/physio1-hypothalamus-pituitary/05.webp",
      "lec": "Hypothalamus and pituitary",
      "n": 5
     }
@@ -12635,7 +12635,7 @@ SINA.lectures["physio1-hypothalamus-pituitary"] = {
    "why": "Renal resistance.",
    "slides": [
     {
-     "src": "files/slides/physio1-hypothalamus-pituitary/05.jpg",
+     "src": "files/slides/physio1-hypothalamus-pituitary/05.webp",
      "lec": "Hypothalamus and pituitary",
      "n": 5
     }
@@ -12653,7 +12653,7 @@ SINA.lectures["physio1-hypothalamus-pituitary"] = {
    "why": "Dilutional.",
    "slides": [
     {
-     "src": "files/slides/physio1-hypothalamus-pituitary/05.jpg",
+     "src": "files/slides/physio1-hypothalamus-pituitary/05.webp",
      "lec": "Hypothalamus and pituitary",
      "n": 5
     }
@@ -12677,7 +12677,7 @@ SINA.lectures["physio1-hypothalamus-pituitary"] = {
    "why": "Alcohol inhibits ADH release, so less water is reabsorbed and diuresis follows.",
    "slides": [
     {
-     "src": "files/slides/physio1-hypothalamus-pituitary/03.jpg",
+     "src": "files/slides/physio1-hypothalamus-pituitary/03.webp",
      "lec": "Hypothalamus and pituitary",
      "n": 3
     }
@@ -12695,7 +12695,7 @@ SINA.lectures["physio1-hypothalamus-pituitary"] = {
    "why": "Myoepithelial contraction.",
    "slides": [
     {
-     "src": "files/slides/physio1-hypothalamus-pituitary/04.jpg",
+     "src": "files/slides/physio1-hypothalamus-pituitary/04.webp",
      "lec": "Hypothalamus and pituitary",
      "n": 4
     }
@@ -12724,7 +12724,7 @@ SINA.lectures["physio1-hypothalamus-pituitary"] = {
    "why": "Cytokine receptor.",
    "slides": [
     {
-     "src": "files/slides/physio1-hypothalamus-pituitary/06.jpg",
+     "src": "files/slides/physio1-hypothalamus-pituitary/06.webp",
      "lec": "Hypothalamus and pituitary",
      "n": 6
     }
@@ -12742,7 +12742,7 @@ SINA.lectures["physio1-hypothalamus-pituitary"] = {
    "why": "Opposes insulin.",
    "slides": [
     {
-     "src": "files/slides/physio1-hypothalamus-pituitary/06.jpg",
+     "src": "files/slides/physio1-hypothalamus-pituitary/06.webp",
      "lec": "Hypothalamus and pituitary",
      "n": 6
     }
@@ -12760,7 +12760,7 @@ SINA.lectures["physio1-hypothalamus-pituitary"] = {
    "why": "Also arginine, ghrelin, stress.",
    "slides": [
     {
-     "src": "files/slides/physio1-hypothalamus-pituitary/07.jpg",
+     "src": "files/slides/physio1-hypothalamus-pituitary/07.webp",
      "lec": "Hypothalamus and pituitary",
      "n": 7
     }
@@ -12778,7 +12778,7 @@ SINA.lectures["physio1-hypothalamus-pituitary"] = {
    "why": "In response to GH.",
    "slides": [
     {
-     "src": "files/slides/physio1-hypothalamus-pituitary/02.jpg",
+     "src": "files/slides/physio1-hypothalamus-pituitary/02.webp",
      "lec": "Hypothalamus and pituitary",
      "n": 2
     }
@@ -12796,7 +12796,7 @@ SINA.lectures["physio1-hypothalamus-pituitary"] = {
    "why": "β confers specificity.",
    "slides": [
     {
-     "src": "files/slides/physio1-hypothalamus-pituitary/02.jpg",
+     "src": "files/slides/physio1-hypothalamus-pituitary/02.webp",
      "lec": "Hypothalamus and pituitary",
      "n": 2
     }
@@ -12814,7 +12814,7 @@ SINA.lectures["physio1-hypothalamus-pituitary"] = {
    "why": "With MSH and β-endorphin.",
    "slides": [
     {
-     "src": "files/slides/physio1-hypothalamus-pituitary/05.jpg",
+     "src": "files/slides/physio1-hypothalamus-pituitary/05.webp",
      "lec": "Hypothalamus and pituitary",
      "n": 5
     }
@@ -12838,12 +12838,12 @@ SINA.lectures["physio1-hypothalamus-pituitary"] = {
    "why": "In primary hypothyroidism, TRH rises; TRH also stimulates prolactin secretion.",
    "slides": [
     {
-     "src": "files/slides/physio1-hypothalamus-pituitary/05.jpg",
+     "src": "files/slides/physio1-hypothalamus-pituitary/05.webp",
      "lec": "Hypothalamus and pituitary",
      "n": 5
     },
     {
-     "src": "files/slides/physio1-hypothalamus-pituitary/07.jpg",
+     "src": "files/slides/physio1-hypothalamus-pituitary/07.webp",
      "lec": "Hypothalamus and pituitary",
      "n": 7
     }
@@ -12861,7 +12861,7 @@ SINA.lectures["physio1-hypothalamus-pituitary"] = {
    "why": "Median eminence.",
    "slides": [
     {
-     "src": "files/slides/physio1-hypothalamus-pituitary/06.jpg",
+     "src": "files/slides/physio1-hypothalamus-pituitary/06.webp",
      "lec": "Hypothalamus and pituitary",
      "n": 6
     }
@@ -12897,7 +12897,7 @@ SINA.lectures["physio1-hypothalamus-pituitary"] = {
    "why": "The arrow points to: Magnocellular neurons. Cell bodies in the supraoptic and paraventricular nuclei make ADH and oxytocin with their neurophysins.",
    "slides": [
     {
-     "src": "files/slides/physio1-hypothalamus-pituitary/03.jpg",
+     "src": "files/slides/physio1-hypothalamus-pituitary/03.webp",
      "lec": "Hypothalamus and pituitary",
      "n": 3
     }
@@ -12916,7 +12916,7 @@ SINA.lectures["physio1-hypothalamus-pituitary"] = {
    "why": "The arrow points to: Posterior pituitary. Neural lobe: axon terminals store and release ADH and oxytocin.",
    "slides": [
     {
-     "src": "files/slides/physio1-hypothalamus-pituitary/03.jpg",
+     "src": "files/slides/physio1-hypothalamus-pituitary/03.webp",
      "lec": "Hypothalamus and pituitary",
      "n": 3
     }
@@ -12935,7 +12935,7 @@ SINA.lectures["physio1-hypothalamus-pituitary"] = {
    "why": "The arrow points to: Direct release. The posterior lobe hormones enter systemic blood by exocytosis from nerve endings.",
    "slides": [
     {
-     "src": "files/slides/physio1-hypothalamus-pituitary/03.jpg",
+     "src": "files/slides/physio1-hypothalamus-pituitary/03.webp",
      "lec": "Hypothalamus and pituitary",
      "n": 3
     }
@@ -13353,7 +13353,7 @@ SINA.lectures["physio1-thyroid"] = {
    "why": "Basolateral, secondary active.",
    "slides": [
     {
-     "src": "files/slides/physio1-thyroid/07.jpg",
+     "src": "files/slides/physio1-thyroid/07.webp",
      "lec": "Thyroid physiology",
      "n": 7
     }
@@ -13371,7 +13371,7 @@ SINA.lectures["physio1-thyroid"] = {
    "why": "Uses H₂O₂.",
    "slides": [
     {
-     "src": "files/slides/physio1-thyroid/08.jpg",
+     "src": "files/slides/physio1-thyroid/08.webp",
      "lec": "Thyroid physiology",
      "n": 8
     }
@@ -13395,7 +13395,7 @@ SINA.lectures["physio1-thyroid"] = {
    "why": "Coupling on thyroglobulin: DIT + DIT gives T4; MIT + DIT gives T3.",
    "slides": [
     {
-     "src": "files/slides/physio1-thyroid/02.jpg",
+     "src": "files/slides/physio1-thyroid/02.webp",
      "lec": "Thyroid physiology",
      "n": 2
     }
@@ -13413,7 +13413,7 @@ SINA.lectures["physio1-thyroid"] = {
    "why": "3-5 times.",
    "slides": [
     {
-     "src": "files/slides/physio1-thyroid/02.jpg",
+     "src": "files/slides/physio1-thyroid/02.webp",
      "lec": "Thyroid physiology",
      "n": 2
     }
@@ -13431,7 +13431,7 @@ SINA.lectures["physio1-thyroid"] = {
    "why": "Highest affinity.",
    "slides": [
     {
-     "src": "files/slides/physio1-thyroid/03.jpg",
+     "src": "files/slides/physio1-thyroid/03.webp",
      "lec": "Thyroid physiology",
      "n": 3
     }
@@ -13449,7 +13449,7 @@ SINA.lectures["physio1-thyroid"] = {
    "why": "Euthyroid.",
    "slides": [
     {
-     "src": "files/slides/physio1-thyroid/03.jpg",
+     "src": "files/slides/physio1-thyroid/03.webp",
      "lec": "Thyroid physiology",
      "n": 3
     }
@@ -13467,7 +13467,7 @@ SINA.lectures["physio1-thyroid"] = {
    "why": "Selenocysteine.",
    "slides": [
     {
-     "src": "files/slides/physio1-thyroid/03.jpg",
+     "src": "files/slides/physio1-thyroid/03.webp",
      "lec": "Thyroid physiology",
      "n": 3
     }
@@ -13485,7 +13485,7 @@ SINA.lectures["physio1-thyroid"] = {
    "why": "Inner-ring.",
    "slides": [
     {
-     "src": "files/slides/physio1-thyroid/03.jpg",
+     "src": "files/slides/physio1-thyroid/03.webp",
      "lec": "Thyroid physiology",
      "n": 3
     }
@@ -13509,7 +13509,7 @@ SINA.lectures["physio1-thyroid"] = {
    "why": "TRH binds a Gq-coupled receptor: phospholipase C, IP₃ and a rise in Ca²⁺ in the thyrotrophs.",
    "slides": [
     {
-     "src": "files/slides/physio1-thyroid/pg04.jpg",
+     "src": "files/slides/physio1-thyroid/pg04.webp",
      "lec": "Thyroid physiology",
      "n": 4
     }
@@ -13527,7 +13527,7 @@ SINA.lectures["physio1-thyroid"] = {
    "why": "Steep inverse relation.",
    "slides": [
     {
-     "src": "files/slides/physio1-thyroid/05.jpg",
+     "src": "files/slides/physio1-thyroid/05.webp",
      "lec": "Thyroid physiology",
      "n": 5
     }
@@ -13551,7 +13551,7 @@ SINA.lectures["physio1-thyroid"] = {
    "why": "Wolff-Chaikoff: a large iodide load acutely blocks organification and hormone synthesis.",
    "slides": [
     {
-     "src": "files/slides/physio1-thyroid/02.jpg",
+     "src": "files/slides/physio1-thyroid/02.webp",
      "lec": "Thyroid physiology",
      "n": 2
     }
@@ -13575,12 +13575,12 @@ SINA.lectures["physio1-thyroid"] = {
    "why": "Graves' disease: antibodies stimulate the TSH receptor, so the gland overproduces hormone without TSH.",
    "slides": [
     {
-     "src": "files/slides/physio1-thyroid/05.jpg",
+     "src": "files/slides/physio1-thyroid/05.webp",
      "lec": "Thyroid physiology",
      "n": 5
     },
     {
-     "src": "files/slides/physio1-thyroid/07.jpg",
+     "src": "files/slides/physio1-thyroid/07.webp",
      "lec": "Thyroid physiology",
      "n": 7
     }
@@ -13598,7 +13598,7 @@ SINA.lectures["physio1-thyroid"] = {
    "why": "Loss of feedback.",
    "slides": [
     {
-     "src": "files/slides/physio1-thyroid/08.jpg",
+     "src": "files/slides/physio1-thyroid/08.webp",
      "lec": "Thyroid physiology",
      "n": 8
     }
@@ -13622,12 +13622,12 @@ SINA.lectures["physio1-thyroid"] = {
    "why": "Thyroid hormone up-regulates cardiac β-adrenergic receptors, making the heart more sensitive to catecholamines: tachycardia.",
    "slides": [
     {
-     "src": "files/slides/physio1-thyroid/06.jpg",
+     "src": "files/slides/physio1-thyroid/06.webp",
      "lec": "Thyroid physiology",
      "n": 6
     },
     {
-     "src": "files/slides/physio1-thyroid/07.jpg",
+     "src": "files/slides/physio1-thyroid/07.webp",
      "lec": "Thyroid physiology",
      "n": 7
     }
@@ -13651,7 +13651,7 @@ SINA.lectures["physio1-thyroid"] = {
    "why": "Thyroid hormone lack from birth causes cretinism: impaired growth and mental development.",
    "slides": [
     {
-     "src": "files/slides/physio1-thyroid/08.jpg",
+     "src": "files/slides/physio1-thyroid/08.webp",
      "lec": "Thyroid physiology",
      "n": 8
     }
@@ -13675,7 +13675,7 @@ SINA.lectures["physio1-thyroid"] = {
    "why": "Hashimoto's is autoimmune destruction of the thyroid with anti-TPO antibodies; TSH rises as hormone falls.",
    "slides": [
     {
-     "src": "files/slides/physio1-thyroid/08.jpg",
+     "src": "files/slides/physio1-thyroid/08.webp",
      "lec": "Thyroid physiology",
      "n": 8
     }
@@ -13693,7 +13693,7 @@ SINA.lectures["physio1-thyroid"] = {
    "why": "Also testes, spleen.",
    "slides": [
     {
-     "src": "files/slides/physio1-thyroid/07.jpg",
+     "src": "files/slides/physio1-thyroid/07.webp",
      "lec": "Thyroid physiology",
      "n": 7
     }
@@ -13717,7 +13717,7 @@ SINA.lectures["physio1-thyroid"] = {
    "why": "The thyroid hormone receptor binds DNA mostly as a heterodimer with the retinoid X receptor, RXR.",
    "slides": [
     {
-     "src": "files/slides/physio1-thyroid/06.jpg",
+     "src": "files/slides/physio1-thyroid/06.webp",
      "lec": "Thyroid physiology",
      "n": 6
     }
@@ -13784,7 +13784,7 @@ SINA.lectures["physio1-thyroid"] = {
    "why": "The arrow points to: Colloid storage. Hormone stays attached to thyroglobulin in the colloid, a 2-3 month supply.",
    "slides": [
     {
-     "src": "files/slides/physio1-thyroid/02.jpg",
+     "src": "files/slides/physio1-thyroid/02.webp",
      "lec": "Thyroid physiology",
      "n": 2
     }
@@ -13803,7 +13803,7 @@ SINA.lectures["physio1-thyroid"] = {
    "why": "The arrow points to: Secretion. TSH triggers endocytosis of thyroglobulin; lysosomes free T4 (mostly) and T3; MIT and DIT are deiodinated and recycled.",
    "slides": [
     {
-     "src": "files/slides/physio1-thyroid/02.jpg",
+     "src": "files/slides/physio1-thyroid/02.webp",
      "lec": "Thyroid physiology",
      "n": 2
     }
@@ -14018,7 +14018,7 @@ SINA.lectures["physio1-lung-compliance"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-compliance/02.jpg",
+     "src": "files/slides/physio1-lung-compliance/02.webp",
      "lec": "Lung compliance",
      "n": 2
     }
@@ -14048,7 +14048,7 @@ SINA.lectures["physio1-lung-compliance"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-compliance/03.jpg",
+     "src": "files/slides/physio1-lung-compliance/03.webp",
      "lec": "Lung compliance",
      "n": 3
     }
@@ -14078,12 +14078,12 @@ SINA.lectures["physio1-lung-compliance"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-compliance/07.jpg",
+     "src": "files/slides/physio1-lung-compliance/07.webp",
      "lec": "Lung compliance",
      "n": 7
     },
     {
-     "src": "files/slides/physio1-lung-compliance/08.jpg",
+     "src": "files/slides/physio1-lung-compliance/08.webp",
      "lec": "Lung compliance",
      "n": 8
     }
@@ -14113,17 +14113,17 @@ SINA.lectures["physio1-lung-compliance"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-compliance/04.jpg",
+     "src": "files/slides/physio1-lung-compliance/04.webp",
      "lec": "Lung compliance",
      "n": 4
     },
     {
-     "src": "files/slides/physio1-lung-compliance/05.jpg",
+     "src": "files/slides/physio1-lung-compliance/05.webp",
      "lec": "Lung compliance",
      "n": 5
     },
     {
-     "src": "files/slides/physio1-lung-compliance/06.jpg",
+     "src": "files/slides/physio1-lung-compliance/06.webp",
      "lec": "Lung compliance",
      "n": 6
     }
@@ -14153,7 +14153,7 @@ SINA.lectures["physio1-lung-compliance"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-compliance/09.jpg",
+     "src": "files/slides/physio1-lung-compliance/09.webp",
      "lec": "Lung compliance",
      "n": 9
     }
@@ -14183,12 +14183,12 @@ SINA.lectures["physio1-lung-compliance"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-compliance/08.jpg",
+     "src": "files/slides/physio1-lung-compliance/08.webp",
      "lec": "Lung compliance",
      "n": 8
     },
     {
-     "src": "files/slides/physio1-lung-compliance/12.jpg",
+     "src": "files/slides/physio1-lung-compliance/12.webp",
      "lec": "Lung compliance",
      "n": 12
     }
@@ -14218,12 +14218,12 @@ SINA.lectures["physio1-lung-compliance"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-compliance/12.jpg",
+     "src": "files/slides/physio1-lung-compliance/12.webp",
      "lec": "Lung compliance",
      "n": 12
     },
     {
-     "src": "files/slides/physio1-lung-compliance/13.jpg",
+     "src": "files/slides/physio1-lung-compliance/13.webp",
      "lec": "Lung compliance",
      "n": 13
     }
@@ -14253,12 +14253,12 @@ SINA.lectures["physio1-lung-compliance"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-compliance/13.jpg",
+     "src": "files/slides/physio1-lung-compliance/13.webp",
      "lec": "Lung compliance",
      "n": 13
     },
     {
-     "src": "files/slides/physio1-lung-compliance/18.jpg",
+     "src": "files/slides/physio1-lung-compliance/18.webp",
      "lec": "Lung compliance",
      "n": 18
     }
@@ -14288,7 +14288,7 @@ SINA.lectures["physio1-lung-compliance"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-compliance/14.jpg",
+     "src": "files/slides/physio1-lung-compliance/14.webp",
      "lec": "Lung compliance",
      "n": 14
     }
@@ -14318,7 +14318,7 @@ SINA.lectures["physio1-lung-compliance"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-compliance/14.jpg",
+     "src": "files/slides/physio1-lung-compliance/14.webp",
      "lec": "Lung compliance",
      "n": 14
     }
@@ -14348,17 +14348,17 @@ SINA.lectures["physio1-lung-compliance"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-compliance/15.jpg",
+     "src": "files/slides/physio1-lung-compliance/15.webp",
      "lec": "Lung compliance",
      "n": 15
     },
     {
-     "src": "files/slides/physio1-lung-compliance/16.jpg",
+     "src": "files/slides/physio1-lung-compliance/16.webp",
      "lec": "Lung compliance",
      "n": 16
     },
     {
-     "src": "files/slides/physio1-lung-compliance/17.jpg",
+     "src": "files/slides/physio1-lung-compliance/17.webp",
      "lec": "Lung compliance",
      "n": 17
     }
@@ -14388,12 +14388,12 @@ SINA.lectures["physio1-lung-compliance"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-compliance/18.jpg",
+     "src": "files/slides/physio1-lung-compliance/18.webp",
      "lec": "Lung compliance",
      "n": 18
     },
     {
-     "src": "files/slides/physio1-lung-compliance/19.jpg",
+     "src": "files/slides/physio1-lung-compliance/19.webp",
      "lec": "Lung compliance",
      "n": 19
     }
@@ -14423,12 +14423,12 @@ SINA.lectures["physio1-lung-compliance"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-compliance/20.jpg",
+     "src": "files/slides/physio1-lung-compliance/20.webp",
      "lec": "Lung compliance",
      "n": 20
     },
     {
-     "src": "files/slides/physio1-lung-compliance/25.jpg",
+     "src": "files/slides/physio1-lung-compliance/25.webp",
      "lec": "Lung compliance",
      "n": 25
     }
@@ -14458,12 +14458,12 @@ SINA.lectures["physio1-lung-compliance"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-compliance/20.jpg",
+     "src": "files/slides/physio1-lung-compliance/20.webp",
      "lec": "Lung compliance",
      "n": 20
     },
     {
-     "src": "files/slides/physio1-lung-compliance/22.jpg",
+     "src": "files/slides/physio1-lung-compliance/22.webp",
      "lec": "Lung compliance",
      "n": 22
     }
@@ -14493,7 +14493,7 @@ SINA.lectures["physio1-lung-compliance"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-compliance/26.jpg",
+     "src": "files/slides/physio1-lung-compliance/26.webp",
      "lec": "Lung compliance",
      "n": 26
     }
@@ -14523,7 +14523,7 @@ SINA.lectures["physio1-lung-compliance"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-compliance/26.jpg",
+     "src": "files/slides/physio1-lung-compliance/26.webp",
      "lec": "Lung compliance",
      "n": 26
     }
@@ -14553,7 +14553,7 @@ SINA.lectures["physio1-lung-compliance"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-compliance/28.jpg",
+     "src": "files/slides/physio1-lung-compliance/28.webp",
      "lec": "Lung compliance",
      "n": 28
     }
@@ -14583,7 +14583,7 @@ SINA.lectures["physio1-lung-compliance"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-lung-compliance/28.jpg",
+     "src": "files/slides/physio1-lung-compliance/28.webp",
      "lec": "Lung compliance",
      "n": 28
     }
@@ -14723,7 +14723,7 @@ SINA.lectures["physio1-gas-transport"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-gas-transport/04.jpg",
+     "src": "files/slides/physio1-gas-transport/04.webp",
      "lec": "Gas transport",
      "n": 4
     }
@@ -14753,12 +14753,12 @@ SINA.lectures["physio1-gas-transport"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-gas-transport/02.jpg",
+     "src": "files/slides/physio1-gas-transport/02.webp",
      "lec": "Gas transport",
      "n": 2
     },
     {
-     "src": "files/slides/physio1-gas-transport/03.jpg",
+     "src": "files/slides/physio1-gas-transport/03.webp",
      "lec": "Gas transport",
      "n": 3
     }
@@ -14788,12 +14788,12 @@ SINA.lectures["physio1-gas-transport"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-gas-transport/05.jpg",
+     "src": "files/slides/physio1-gas-transport/05.webp",
      "lec": "Gas transport",
      "n": 5
     },
     {
-     "src": "files/slides/physio1-gas-transport/06.jpg",
+     "src": "files/slides/physio1-gas-transport/06.webp",
      "lec": "Gas transport",
      "n": 6
     }
@@ -14823,7 +14823,7 @@ SINA.lectures["physio1-gas-transport"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-gas-transport/07.jpg",
+     "src": "files/slides/physio1-gas-transport/07.webp",
      "lec": "Gas transport",
      "n": 7
     }
@@ -14853,7 +14853,7 @@ SINA.lectures["physio1-gas-transport"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-gas-transport/07.jpg",
+     "src": "files/slides/physio1-gas-transport/07.webp",
      "lec": "Gas transport",
      "n": 7
     }
@@ -14883,7 +14883,7 @@ SINA.lectures["physio1-gas-transport"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-gas-transport/09.jpg",
+     "src": "files/slides/physio1-gas-transport/09.webp",
      "lec": "Gas transport",
      "n": 9
     }
@@ -14913,7 +14913,7 @@ SINA.lectures["physio1-gas-transport"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-gas-transport/10.jpg",
+     "src": "files/slides/physio1-gas-transport/10.webp",
      "lec": "Gas transport",
      "n": 10
     }
@@ -14943,12 +14943,12 @@ SINA.lectures["physio1-gas-transport"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-gas-transport/10.jpg",
+     "src": "files/slides/physio1-gas-transport/10.webp",
      "lec": "Gas transport",
      "n": 10
     },
     {
-     "src": "files/slides/physio1-gas-transport/12.jpg",
+     "src": "files/slides/physio1-gas-transport/12.webp",
      "lec": "Gas transport",
      "n": 12
     }
@@ -14978,12 +14978,12 @@ SINA.lectures["physio1-gas-transport"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-gas-transport/19.jpg",
+     "src": "files/slides/physio1-gas-transport/19.webp",
      "lec": "Gas transport",
      "n": 19
     },
     {
-     "src": "files/slides/physio1-gas-transport/20.jpg",
+     "src": "files/slides/physio1-gas-transport/20.webp",
      "lec": "Gas transport",
      "n": 20
     }
@@ -15013,12 +15013,12 @@ SINA.lectures["physio1-gas-transport"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-gas-transport/19.jpg",
+     "src": "files/slides/physio1-gas-transport/19.webp",
      "lec": "Gas transport",
      "n": 19
     },
     {
-     "src": "files/slides/physio1-gas-transport/20.jpg",
+     "src": "files/slides/physio1-gas-transport/20.webp",
      "lec": "Gas transport",
      "n": 20
     }
@@ -15048,7 +15048,7 @@ SINA.lectures["physio1-gas-transport"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-gas-transport/23.jpg",
+     "src": "files/slides/physio1-gas-transport/23.webp",
      "lec": "Gas transport",
      "n": 23
     }
@@ -15078,7 +15078,7 @@ SINA.lectures["physio1-gas-transport"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-gas-transport/26.jpg",
+     "src": "files/slides/physio1-gas-transport/26.webp",
      "lec": "Gas transport",
      "n": 26
     }
@@ -15108,12 +15108,12 @@ SINA.lectures["physio1-gas-transport"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-gas-transport/24.jpg",
+     "src": "files/slides/physio1-gas-transport/24.webp",
      "lec": "Gas transport",
      "n": 24
     },
     {
-     "src": "files/slides/physio1-gas-transport/25.jpg",
+     "src": "files/slides/physio1-gas-transport/25.webp",
      "lec": "Gas transport",
      "n": 25
     }
@@ -15143,12 +15143,12 @@ SINA.lectures["physio1-gas-transport"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-gas-transport/27.jpg",
+     "src": "files/slides/physio1-gas-transport/27.webp",
      "lec": "Gas transport",
      "n": 27
     },
     {
-     "src": "files/slides/physio1-gas-transport/28.jpg",
+     "src": "files/slides/physio1-gas-transport/28.webp",
      "lec": "Gas transport",
      "n": 28
     }
@@ -15178,7 +15178,7 @@ SINA.lectures["physio1-gas-transport"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-gas-transport/30.jpg",
+     "src": "files/slides/physio1-gas-transport/30.webp",
      "lec": "Gas transport",
      "n": 30
     }
@@ -15208,7 +15208,7 @@ SINA.lectures["physio1-gas-transport"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-gas-transport/31.jpg",
+     "src": "files/slides/physio1-gas-transport/31.webp",
      "lec": "Gas transport",
      "n": 31
     }
@@ -15238,12 +15238,12 @@ SINA.lectures["physio1-gas-transport"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-gas-transport/32.jpg",
+     "src": "files/slides/physio1-gas-transport/32.webp",
      "lec": "Gas transport",
      "n": 32
     },
     {
-     "src": "files/slides/physio1-gas-transport/34.jpg",
+     "src": "files/slides/physio1-gas-transport/34.webp",
      "lec": "Gas transport",
      "n": 34
     }
@@ -15273,7 +15273,7 @@ SINA.lectures["physio1-gas-transport"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-gas-transport/33.jpg",
+     "src": "files/slides/physio1-gas-transport/33.webp",
      "lec": "Gas transport",
      "n": 33
     }
@@ -15303,7 +15303,7 @@ SINA.lectures["physio1-gas-transport"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-gas-transport/34.jpg",
+     "src": "files/slides/physio1-gas-transport/34.webp",
      "lec": "Gas transport",
      "n": 34
     }
@@ -15447,7 +15447,7 @@ SINA.lectures["physio1-chronic-resp-failure"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-chronic-resp-failure/02.jpg",
+     "src": "files/slides/physio1-chronic-resp-failure/02.webp",
      "lec": "Chronic respiratory failure",
      "n": 2
     }
@@ -15477,7 +15477,7 @@ SINA.lectures["physio1-chronic-resp-failure"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-chronic-resp-failure/03.jpg",
+     "src": "files/slides/physio1-chronic-resp-failure/03.webp",
      "lec": "Chronic respiratory failure",
      "n": 3
     }
@@ -15507,12 +15507,12 @@ SINA.lectures["physio1-chronic-resp-failure"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-chronic-resp-failure/06.jpg",
+     "src": "files/slides/physio1-chronic-resp-failure/06.webp",
      "lec": "Chronic respiratory failure",
      "n": 6
     },
     {
-     "src": "files/slides/physio1-chronic-resp-failure/07.jpg",
+     "src": "files/slides/physio1-chronic-resp-failure/07.webp",
      "lec": "Chronic respiratory failure",
      "n": 7
     }
@@ -15542,12 +15542,12 @@ SINA.lectures["physio1-chronic-resp-failure"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-chronic-resp-failure/07.jpg",
+     "src": "files/slides/physio1-chronic-resp-failure/07.webp",
      "lec": "Chronic respiratory failure",
      "n": 7
     },
     {
-     "src": "files/slides/physio1-chronic-resp-failure/08.jpg",
+     "src": "files/slides/physio1-chronic-resp-failure/08.webp",
      "lec": "Chronic respiratory failure",
      "n": 8
     }
@@ -15577,7 +15577,7 @@ SINA.lectures["physio1-chronic-resp-failure"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-chronic-resp-failure/10.jpg",
+     "src": "files/slides/physio1-chronic-resp-failure/10.webp",
      "lec": "Chronic respiratory failure",
      "n": 10
     }
@@ -15607,12 +15607,12 @@ SINA.lectures["physio1-chronic-resp-failure"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-chronic-resp-failure/11.jpg",
+     "src": "files/slides/physio1-chronic-resp-failure/11.webp",
      "lec": "Chronic respiratory failure",
      "n": 11
     },
     {
-     "src": "files/slides/physio1-chronic-resp-failure/12.jpg",
+     "src": "files/slides/physio1-chronic-resp-failure/12.webp",
      "lec": "Chronic respiratory failure",
      "n": 12
     }
@@ -15642,12 +15642,12 @@ SINA.lectures["physio1-chronic-resp-failure"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-chronic-resp-failure/13.jpg",
+     "src": "files/slides/physio1-chronic-resp-failure/13.webp",
      "lec": "Chronic respiratory failure",
      "n": 13
     },
     {
-     "src": "files/slides/physio1-chronic-resp-failure/16.jpg",
+     "src": "files/slides/physio1-chronic-resp-failure/16.webp",
      "lec": "Chronic respiratory failure",
      "n": 16
     }
@@ -15677,12 +15677,12 @@ SINA.lectures["physio1-chronic-resp-failure"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-chronic-resp-failure/14.jpg",
+     "src": "files/slides/physio1-chronic-resp-failure/14.webp",
      "lec": "Chronic respiratory failure",
      "n": 14
     },
     {
-     "src": "files/slides/physio1-chronic-resp-failure/15.jpg",
+     "src": "files/slides/physio1-chronic-resp-failure/15.webp",
      "lec": "Chronic respiratory failure",
      "n": 15
     }
@@ -15712,7 +15712,7 @@ SINA.lectures["physio1-chronic-resp-failure"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-chronic-resp-failure/14.jpg",
+     "src": "files/slides/physio1-chronic-resp-failure/14.webp",
      "lec": "Chronic respiratory failure",
      "n": 14
     }
@@ -15742,7 +15742,7 @@ SINA.lectures["physio1-chronic-resp-failure"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-chronic-resp-failure/13.jpg",
+     "src": "files/slides/physio1-chronic-resp-failure/13.webp",
      "lec": "Chronic respiratory failure",
      "n": 13
     }
@@ -15772,12 +15772,12 @@ SINA.lectures["physio1-chronic-resp-failure"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-chronic-resp-failure/19.jpg",
+     "src": "files/slides/physio1-chronic-resp-failure/19.webp",
      "lec": "Chronic respiratory failure",
      "n": 19
     },
     {
-     "src": "files/slides/physio1-chronic-resp-failure/20.jpg",
+     "src": "files/slides/physio1-chronic-resp-failure/20.webp",
      "lec": "Chronic respiratory failure",
      "n": 20
     }
@@ -15807,12 +15807,12 @@ SINA.lectures["physio1-chronic-resp-failure"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-chronic-resp-failure/14.jpg",
+     "src": "files/slides/physio1-chronic-resp-failure/14.webp",
      "lec": "Chronic respiratory failure",
      "n": 14
     },
     {
-     "src": "files/slides/physio1-chronic-resp-failure/15.jpg",
+     "src": "files/slides/physio1-chronic-resp-failure/15.webp",
      "lec": "Chronic respiratory failure",
      "n": 15
     }
@@ -15842,17 +15842,17 @@ SINA.lectures["physio1-chronic-resp-failure"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-chronic-resp-failure/25.jpg",
+     "src": "files/slides/physio1-chronic-resp-failure/25.webp",
      "lec": "Chronic respiratory failure",
      "n": 25
     },
     {
-     "src": "files/slides/physio1-chronic-resp-failure/26.jpg",
+     "src": "files/slides/physio1-chronic-resp-failure/26.webp",
      "lec": "Chronic respiratory failure",
      "n": 26
     },
     {
-     "src": "files/slides/physio1-chronic-resp-failure/27.jpg",
+     "src": "files/slides/physio1-chronic-resp-failure/27.webp",
      "lec": "Chronic respiratory failure",
      "n": 27
     }
@@ -15882,17 +15882,17 @@ SINA.lectures["physio1-chronic-resp-failure"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-chronic-resp-failure/37.jpg",
+     "src": "files/slides/physio1-chronic-resp-failure/37.webp",
      "lec": "Chronic respiratory failure",
      "n": 37
     },
     {
-     "src": "files/slides/physio1-chronic-resp-failure/38.jpg",
+     "src": "files/slides/physio1-chronic-resp-failure/38.webp",
      "lec": "Chronic respiratory failure",
      "n": 38
     },
     {
-     "src": "files/slides/physio1-chronic-resp-failure/39.jpg",
+     "src": "files/slides/physio1-chronic-resp-failure/39.webp",
      "lec": "Chronic respiratory failure",
      "n": 39
     }
@@ -15922,7 +15922,7 @@ SINA.lectures["physio1-chronic-resp-failure"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-chronic-resp-failure/37.jpg",
+     "src": "files/slides/physio1-chronic-resp-failure/37.webp",
      "lec": "Chronic respiratory failure",
      "n": 37
     }
@@ -15952,7 +15952,7 @@ SINA.lectures["physio1-chronic-resp-failure"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-chronic-resp-failure/23.jpg",
+     "src": "files/slides/physio1-chronic-resp-failure/23.webp",
      "lec": "Chronic respiratory failure",
      "n": 23
     }
@@ -16076,12 +16076,12 @@ SINA.lectures["physio1-coronary"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-coronary/02.jpg",
+     "src": "files/slides/physio1-coronary/02.webp",
      "lec": "Coronary circulation",
      "n": 2
     },
     {
-     "src": "files/slides/physio1-coronary/03.jpg",
+     "src": "files/slides/physio1-coronary/03.webp",
      "lec": "Coronary circulation",
      "n": 3
     }
@@ -16111,7 +16111,7 @@ SINA.lectures["physio1-coronary"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-coronary/03.jpg",
+     "src": "files/slides/physio1-coronary/03.webp",
      "lec": "Coronary circulation",
      "n": 3
     }
@@ -16141,7 +16141,7 @@ SINA.lectures["physio1-coronary"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-coronary/05.jpg",
+     "src": "files/slides/physio1-coronary/05.webp",
      "lec": "Coronary circulation",
      "n": 5
     }
@@ -16171,17 +16171,17 @@ SINA.lectures["physio1-coronary"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-coronary/07.jpg",
+     "src": "files/slides/physio1-coronary/07.webp",
      "lec": "Coronary circulation",
      "n": 7
     },
     {
-     "src": "files/slides/physio1-coronary/08.jpg",
+     "src": "files/slides/physio1-coronary/08.webp",
      "lec": "Coronary circulation",
      "n": 8
     },
     {
-     "src": "files/slides/physio1-coronary/09.jpg",
+     "src": "files/slides/physio1-coronary/09.webp",
      "lec": "Coronary circulation",
      "n": 9
     }
@@ -16211,17 +16211,17 @@ SINA.lectures["physio1-coronary"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-coronary/10.jpg",
+     "src": "files/slides/physio1-coronary/10.webp",
      "lec": "Coronary circulation",
      "n": 10
     },
     {
-     "src": "files/slides/physio1-coronary/11.jpg",
+     "src": "files/slides/physio1-coronary/11.webp",
      "lec": "Coronary circulation",
      "n": 11
     },
     {
-     "src": "files/slides/physio1-coronary/12.jpg",
+     "src": "files/slides/physio1-coronary/12.webp",
      "lec": "Coronary circulation",
      "n": 12
     }
@@ -16251,12 +16251,12 @@ SINA.lectures["physio1-coronary"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-coronary/11.jpg",
+     "src": "files/slides/physio1-coronary/11.webp",
      "lec": "Coronary circulation",
      "n": 11
     },
     {
-     "src": "files/slides/physio1-coronary/12.jpg",
+     "src": "files/slides/physio1-coronary/12.webp",
      "lec": "Coronary circulation",
      "n": 12
     }
@@ -16286,7 +16286,7 @@ SINA.lectures["physio1-coronary"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-coronary/14.jpg",
+     "src": "files/slides/physio1-coronary/14.webp",
      "lec": "Coronary circulation",
      "n": 14
     }
@@ -16316,27 +16316,27 @@ SINA.lectures["physio1-coronary"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-coronary/15.jpg",
+     "src": "files/slides/physio1-coronary/15.webp",
      "lec": "Coronary circulation",
      "n": 15
     },
     {
-     "src": "files/slides/physio1-coronary/16.jpg",
+     "src": "files/slides/physio1-coronary/16.webp",
      "lec": "Coronary circulation",
      "n": 16
     },
     {
-     "src": "files/slides/physio1-coronary/17.jpg",
+     "src": "files/slides/physio1-coronary/17.webp",
      "lec": "Coronary circulation",
      "n": 17
     },
     {
-     "src": "files/slides/physio1-coronary/18.jpg",
+     "src": "files/slides/physio1-coronary/18.webp",
      "lec": "Coronary circulation",
      "n": 18
     },
     {
-     "src": "files/slides/physio1-coronary/19.jpg",
+     "src": "files/slides/physio1-coronary/19.webp",
      "lec": "Coronary circulation",
      "n": 19
     }
@@ -16366,12 +16366,12 @@ SINA.lectures["physio1-coronary"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-coronary/18.jpg",
+     "src": "files/slides/physio1-coronary/18.webp",
      "lec": "Coronary circulation",
      "n": 18
     },
     {
-     "src": "files/slides/physio1-coronary/19.jpg",
+     "src": "files/slides/physio1-coronary/19.webp",
      "lec": "Coronary circulation",
      "n": 19
     }
@@ -16401,12 +16401,12 @@ SINA.lectures["physio1-coronary"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-coronary/22.jpg",
+     "src": "files/slides/physio1-coronary/22.webp",
      "lec": "Coronary circulation",
      "n": 22
     },
     {
-     "src": "files/slides/physio1-coronary/23.jpg",
+     "src": "files/slides/physio1-coronary/23.webp",
      "lec": "Coronary circulation",
      "n": 23
     }
@@ -16436,7 +16436,7 @@ SINA.lectures["physio1-coronary"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-coronary/26.jpg",
+     "src": "files/slides/physio1-coronary/26.webp",
      "lec": "Coronary circulation",
      "n": 26
     }
@@ -16466,7 +16466,7 @@ SINA.lectures["physio1-coronary"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-coronary/28.jpg",
+     "src": "files/slides/physio1-coronary/28.webp",
      "lec": "Coronary circulation",
      "n": 28
     }
@@ -16496,7 +16496,7 @@ SINA.lectures["physio1-coronary"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-coronary/25.jpg",
+     "src": "files/slides/physio1-coronary/25.webp",
      "lec": "Coronary circulation",
      "n": 25
     }
@@ -16623,7 +16623,7 @@ SINA.lectures["physio1-vascular"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-vascular/02.jpg",
+     "src": "files/slides/physio1-vascular/02.webp",
      "lec": "Vascular system",
      "n": 2
     }
@@ -16653,12 +16653,12 @@ SINA.lectures["physio1-vascular"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-vascular/04.jpg",
+     "src": "files/slides/physio1-vascular/04.webp",
      "lec": "Vascular system",
      "n": 4
     },
     {
-     "src": "files/slides/physio1-vascular/09.jpg",
+     "src": "files/slides/physio1-vascular/09.webp",
      "lec": "Vascular system",
      "n": 9
     }
@@ -16688,12 +16688,12 @@ SINA.lectures["physio1-vascular"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-vascular/06.jpg",
+     "src": "files/slides/physio1-vascular/06.webp",
      "lec": "Vascular system",
      "n": 6
     },
     {
-     "src": "files/slides/physio1-vascular/09.jpg",
+     "src": "files/slides/physio1-vascular/09.webp",
      "lec": "Vascular system",
      "n": 9
     }
@@ -16723,7 +16723,7 @@ SINA.lectures["physio1-vascular"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-vascular/11.jpg",
+     "src": "files/slides/physio1-vascular/11.webp",
      "lec": "Vascular system",
      "n": 11
     }
@@ -16753,7 +16753,7 @@ SINA.lectures["physio1-vascular"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-vascular/15.jpg",
+     "src": "files/slides/physio1-vascular/15.webp",
      "lec": "Vascular system",
      "n": 15
     }
@@ -16783,12 +16783,12 @@ SINA.lectures["physio1-vascular"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-vascular/15.jpg",
+     "src": "files/slides/physio1-vascular/15.webp",
      "lec": "Vascular system",
      "n": 15
     },
     {
-     "src": "files/slides/physio1-vascular/17.jpg",
+     "src": "files/slides/physio1-vascular/17.webp",
      "lec": "Vascular system",
      "n": 17
     }
@@ -16818,7 +16818,7 @@ SINA.lectures["physio1-vascular"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-vascular/15.jpg",
+     "src": "files/slides/physio1-vascular/15.webp",
      "lec": "Vascular system",
      "n": 15
     }
@@ -16848,7 +16848,7 @@ SINA.lectures["physio1-vascular"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-vascular/16.jpg",
+     "src": "files/slides/physio1-vascular/16.webp",
      "lec": "Vascular system",
      "n": 16
     }
@@ -16878,7 +16878,7 @@ SINA.lectures["physio1-vascular"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-vascular/16.jpg",
+     "src": "files/slides/physio1-vascular/16.webp",
      "lec": "Vascular system",
      "n": 16
     }
@@ -16908,12 +16908,12 @@ SINA.lectures["physio1-vascular"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-vascular/18.jpg",
+     "src": "files/slides/physio1-vascular/18.webp",
      "lec": "Vascular system",
      "n": 18
     },
     {
-     "src": "files/slides/physio1-vascular/19.jpg",
+     "src": "files/slides/physio1-vascular/19.webp",
      "lec": "Vascular system",
      "n": 19
     }
@@ -16943,7 +16943,7 @@ SINA.lectures["physio1-vascular"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-vascular/22.jpg",
+     "src": "files/slides/physio1-vascular/22.webp",
      "lec": "Vascular system",
      "n": 22
     }
@@ -16973,7 +16973,7 @@ SINA.lectures["physio1-vascular"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-vascular/23.jpg",
+     "src": "files/slides/physio1-vascular/23.webp",
      "lec": "Vascular system",
      "n": 23
     }
@@ -17003,7 +17003,7 @@ SINA.lectures["physio1-vascular"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-vascular/24.jpg",
+     "src": "files/slides/physio1-vascular/24.webp",
      "lec": "Vascular system",
      "n": 24
     }
@@ -17033,12 +17033,12 @@ SINA.lectures["physio1-vascular"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio1-vascular/25.jpg",
+     "src": "files/slides/physio1-vascular/25.webp",
      "lec": "Vascular system",
      "n": 25
     },
     {
-     "src": "files/slides/physio1-vascular/27.jpg",
+     "src": "files/slides/physio1-vascular/27.webp",
      "lec": "Vascular system",
      "n": 27
     }
@@ -17068,12 +17068,12 @@ SINA.lectures["physio1-vascular"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio1-vascular/25.jpg",
+     "src": "files/slides/physio1-vascular/25.webp",
      "lec": "Vascular system",
      "n": 25
     },
     {
-     "src": "files/slides/physio1-vascular/27.jpg",
+     "src": "files/slides/physio1-vascular/27.webp",
      "lec": "Vascular system",
      "n": 27
     }
@@ -17103,12 +17103,12 @@ SINA.lectures["physio1-vascular"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio1-vascular/29.jpg",
+     "src": "files/slides/physio1-vascular/29.webp",
      "lec": "Vascular system",
      "n": 29
     },
     {
-     "src": "files/slides/physio1-vascular/30.jpg",
+     "src": "files/slides/physio1-vascular/30.webp",
      "lec": "Vascular system",
      "n": 30
     }
@@ -17242,7 +17242,7 @@ SINA.lectures["physio1-cv-overview"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-cv-overview/03.jpg",
+     "src": "files/slides/physio1-cv-overview/03.webp",
      "lec": "Cardiovascular overview",
      "n": 3
     }
@@ -17272,12 +17272,12 @@ SINA.lectures["physio1-cv-overview"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-cv-overview/04.jpg",
+     "src": "files/slides/physio1-cv-overview/04.webp",
      "lec": "Cardiovascular overview",
      "n": 4
     },
     {
-     "src": "files/slides/physio1-cv-overview/09.jpg",
+     "src": "files/slides/physio1-cv-overview/09.webp",
      "lec": "Cardiovascular overview",
      "n": 9
     }
@@ -17307,7 +17307,7 @@ SINA.lectures["physio1-cv-overview"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-cv-overview/05.jpg",
+     "src": "files/slides/physio1-cv-overview/05.webp",
      "lec": "Cardiovascular overview",
      "n": 5
     }
@@ -17337,12 +17337,12 @@ SINA.lectures["physio1-cv-overview"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-cv-overview/07.jpg",
+     "src": "files/slides/physio1-cv-overview/07.webp",
      "lec": "Cardiovascular overview",
      "n": 7
     },
     {
-     "src": "files/slides/physio1-cv-overview/10.jpg",
+     "src": "files/slides/physio1-cv-overview/10.webp",
      "lec": "Cardiovascular overview",
      "n": 10
     }
@@ -17372,7 +17372,7 @@ SINA.lectures["physio1-cv-overview"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-cv-overview/08.jpg",
+     "src": "files/slides/physio1-cv-overview/08.webp",
      "lec": "Cardiovascular overview",
      "n": 8
     }
@@ -17402,12 +17402,12 @@ SINA.lectures["physio1-cv-overview"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-cv-overview/12.jpg",
+     "src": "files/slides/physio1-cv-overview/12.webp",
      "lec": "Cardiovascular overview",
      "n": 12
     },
     {
-     "src": "files/slides/physio1-cv-overview/13.jpg",
+     "src": "files/slides/physio1-cv-overview/13.webp",
      "lec": "Cardiovascular overview",
      "n": 13
     }
@@ -17437,7 +17437,7 @@ SINA.lectures["physio1-cv-overview"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-cv-overview/13.jpg",
+     "src": "files/slides/physio1-cv-overview/13.webp",
      "lec": "Cardiovascular overview",
      "n": 13
     }
@@ -17467,7 +17467,7 @@ SINA.lectures["physio1-cv-overview"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-cv-overview/13.jpg",
+     "src": "files/slides/physio1-cv-overview/13.webp",
      "lec": "Cardiovascular overview",
      "n": 13
     }
@@ -17497,7 +17497,7 @@ SINA.lectures["physio1-cv-overview"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-cv-overview/14.jpg",
+     "src": "files/slides/physio1-cv-overview/14.webp",
      "lec": "Cardiovascular overview",
      "n": 14
     }
@@ -17527,7 +17527,7 @@ SINA.lectures["physio1-cv-overview"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-cv-overview/15.jpg",
+     "src": "files/slides/physio1-cv-overview/15.webp",
      "lec": "Cardiovascular overview",
      "n": 15
     }
@@ -17557,7 +17557,7 @@ SINA.lectures["physio1-cv-overview"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-cv-overview/16.jpg",
+     "src": "files/slides/physio1-cv-overview/16.webp",
      "lec": "Cardiovascular overview",
      "n": 16
     }
@@ -17587,12 +17587,12 @@ SINA.lectures["physio1-cv-overview"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-cv-overview/18.jpg",
+     "src": "files/slides/physio1-cv-overview/18.webp",
      "lec": "Cardiovascular overview",
      "n": 18
     },
     {
-     "src": "files/slides/physio1-cv-overview/19.jpg",
+     "src": "files/slides/physio1-cv-overview/19.webp",
      "lec": "Cardiovascular overview",
      "n": 19
     }
@@ -17622,12 +17622,12 @@ SINA.lectures["physio1-cv-overview"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-cv-overview/22.jpg",
+     "src": "files/slides/physio1-cv-overview/22.webp",
      "lec": "Cardiovascular overview",
      "n": 22
     },
     {
-     "src": "files/slides/physio1-cv-overview/23.jpg",
+     "src": "files/slides/physio1-cv-overview/23.webp",
      "lec": "Cardiovascular overview",
      "n": 23
     }
@@ -17657,12 +17657,12 @@ SINA.lectures["physio1-cv-overview"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-cv-overview/22.jpg",
+     "src": "files/slides/physio1-cv-overview/22.webp",
      "lec": "Cardiovascular overview",
      "n": 22
     },
     {
-     "src": "files/slides/physio1-cv-overview/23.jpg",
+     "src": "files/slides/physio1-cv-overview/23.webp",
      "lec": "Cardiovascular overview",
      "n": 23
     }
@@ -17692,12 +17692,12 @@ SINA.lectures["physio1-cv-overview"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-cv-overview/24.jpg",
+     "src": "files/slides/physio1-cv-overview/24.webp",
      "lec": "Cardiovascular overview",
      "n": 24
     },
     {
-     "src": "files/slides/physio1-cv-overview/25.jpg",
+     "src": "files/slides/physio1-cv-overview/25.webp",
      "lec": "Cardiovascular overview",
      "n": 25
     }
@@ -17829,12 +17829,12 @@ SINA.lectures["physio1-spirometry-tutorial"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-spirometry-tutorial/06.jpg",
+     "src": "files/slides/physio1-spirometry-tutorial/06.webp",
      "lec": "Spirometry tutorial",
      "n": 6
     },
     {
-     "src": "files/slides/physio1-spirometry-tutorial/22.jpg",
+     "src": "files/slides/physio1-spirometry-tutorial/22.webp",
      "lec": "Spirometry tutorial",
      "n": 22
     }
@@ -17864,12 +17864,12 @@ SINA.lectures["physio1-spirometry-tutorial"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-spirometry-tutorial/09.jpg",
+     "src": "files/slides/physio1-spirometry-tutorial/09.webp",
      "lec": "Spirometry tutorial",
      "n": 9
     },
     {
-     "src": "files/slides/physio1-spirometry-tutorial/10.jpg",
+     "src": "files/slides/physio1-spirometry-tutorial/10.webp",
      "lec": "Spirometry tutorial",
      "n": 10
     }
@@ -17899,7 +17899,7 @@ SINA.lectures["physio1-spirometry-tutorial"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-spirometry-tutorial/08.jpg",
+     "src": "files/slides/physio1-spirometry-tutorial/08.webp",
      "lec": "Spirometry tutorial",
      "n": 8
     }
@@ -17929,7 +17929,7 @@ SINA.lectures["physio1-spirometry-tutorial"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-spirometry-tutorial/13.jpg",
+     "src": "files/slides/physio1-spirometry-tutorial/13.webp",
      "lec": "Spirometry tutorial",
      "n": 13
     }
@@ -17959,7 +17959,7 @@ SINA.lectures["physio1-spirometry-tutorial"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-spirometry-tutorial/14.jpg",
+     "src": "files/slides/physio1-spirometry-tutorial/14.webp",
      "lec": "Spirometry tutorial",
      "n": 14
     }
@@ -17989,12 +17989,12 @@ SINA.lectures["physio1-spirometry-tutorial"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-spirometry-tutorial/15.jpg",
+     "src": "files/slides/physio1-spirometry-tutorial/15.webp",
      "lec": "Spirometry tutorial",
      "n": 15
     },
     {
-     "src": "files/slides/physio1-spirometry-tutorial/16.jpg",
+     "src": "files/slides/physio1-spirometry-tutorial/16.webp",
      "lec": "Spirometry tutorial",
      "n": 16
     }
@@ -18024,7 +18024,7 @@ SINA.lectures["physio1-spirometry-tutorial"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-spirometry-tutorial/17.jpg",
+     "src": "files/slides/physio1-spirometry-tutorial/17.webp",
      "lec": "Spirometry tutorial",
      "n": 17
     }
@@ -18054,7 +18054,7 @@ SINA.lectures["physio1-spirometry-tutorial"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-spirometry-tutorial/24.jpg",
+     "src": "files/slides/physio1-spirometry-tutorial/24.webp",
      "lec": "Spirometry tutorial",
      "n": 24
     }
@@ -18084,7 +18084,7 @@ SINA.lectures["physio1-spirometry-tutorial"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-spirometry-tutorial/26.jpg",
+     "src": "files/slides/physio1-spirometry-tutorial/26.webp",
      "lec": "Spirometry tutorial",
      "n": 26
     }
@@ -18114,12 +18114,12 @@ SINA.lectures["physio1-spirometry-tutorial"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-spirometry-tutorial/31.jpg",
+     "src": "files/slides/physio1-spirometry-tutorial/31.webp",
      "lec": "Spirometry tutorial",
      "n": 31
     },
     {
-     "src": "files/slides/physio1-spirometry-tutorial/32.jpg",
+     "src": "files/slides/physio1-spirometry-tutorial/32.webp",
      "lec": "Spirometry tutorial",
      "n": 32
     }
@@ -18149,7 +18149,7 @@ SINA.lectures["physio1-spirometry-tutorial"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-spirometry-tutorial/32.jpg",
+     "src": "files/slides/physio1-spirometry-tutorial/32.webp",
      "lec": "Spirometry tutorial",
      "n": 32
     }
@@ -18179,7 +18179,7 @@ SINA.lectures["physio1-spirometry-tutorial"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-spirometry-tutorial/33.jpg",
+     "src": "files/slides/physio1-spirometry-tutorial/33.webp",
      "lec": "Spirometry tutorial",
      "n": 33
     }
@@ -18209,12 +18209,12 @@ SINA.lectures["physio1-spirometry-tutorial"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-spirometry-tutorial/33.jpg",
+     "src": "files/slides/physio1-spirometry-tutorial/33.webp",
      "lec": "Spirometry tutorial",
      "n": 33
     },
     {
-     "src": "files/slides/physio1-spirometry-tutorial/41.jpg",
+     "src": "files/slides/physio1-spirometry-tutorial/41.webp",
      "lec": "Spirometry tutorial",
      "n": 41
     }
@@ -18244,7 +18244,7 @@ SINA.lectures["physio1-spirometry-tutorial"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-spirometry-tutorial/35.jpg",
+     "src": "files/slides/physio1-spirometry-tutorial/35.webp",
      "lec": "Spirometry tutorial",
      "n": 35
     }
@@ -18274,7 +18274,7 @@ SINA.lectures["physio1-spirometry-tutorial"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-spirometry-tutorial/36.jpg",
+     "src": "files/slides/physio1-spirometry-tutorial/36.webp",
      "lec": "Spirometry tutorial",
      "n": 36
     }
@@ -18304,12 +18304,12 @@ SINA.lectures["physio1-spirometry-tutorial"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-spirometry-tutorial/40.jpg",
+     "src": "files/slides/physio1-spirometry-tutorial/40.webp",
      "lec": "Spirometry tutorial",
      "n": 40
     },
     {
-     "src": "files/slides/physio1-spirometry-tutorial/41.jpg",
+     "src": "files/slides/physio1-spirometry-tutorial/41.webp",
      "lec": "Spirometry tutorial",
      "n": 41
     }
@@ -18436,7 +18436,7 @@ SINA.lectures["physio1-bile"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-bile/05.jpg",
+     "src": "files/slides/physio1-bile/05.webp",
      "lec": "Bile physiology",
      "n": 5
     }
@@ -18466,7 +18466,7 @@ SINA.lectures["physio1-bile"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-bile/11.jpg",
+     "src": "files/slides/physio1-bile/11.webp",
      "lec": "Bile physiology",
      "n": 11
     }
@@ -18496,7 +18496,7 @@ SINA.lectures["physio1-bile"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-bile/12.jpg",
+     "src": "files/slides/physio1-bile/12.webp",
      "lec": "Bile physiology",
      "n": 12
     }
@@ -18526,7 +18526,7 @@ SINA.lectures["physio1-bile"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-bile/13.jpg",
+     "src": "files/slides/physio1-bile/13.webp",
      "lec": "Bile physiology",
      "n": 13
     }
@@ -18556,12 +18556,12 @@ SINA.lectures["physio1-bile"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-bile/13.jpg",
+     "src": "files/slides/physio1-bile/13.webp",
      "lec": "Bile physiology",
      "n": 13
     },
     {
-     "src": "files/slides/physio1-bile/14.jpg",
+     "src": "files/slides/physio1-bile/14.webp",
      "lec": "Bile physiology",
      "n": 14
     }
@@ -18591,7 +18591,7 @@ SINA.lectures["physio1-bile"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-bile/16.jpg",
+     "src": "files/slides/physio1-bile/16.webp",
      "lec": "Bile physiology",
      "n": 16
     }
@@ -18621,7 +18621,7 @@ SINA.lectures["physio1-bile"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-bile/16.jpg",
+     "src": "files/slides/physio1-bile/16.webp",
      "lec": "Bile physiology",
      "n": 16
     }
@@ -18651,7 +18651,7 @@ SINA.lectures["physio1-bile"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-bile/18.jpg",
+     "src": "files/slides/physio1-bile/18.webp",
      "lec": "Bile physiology",
      "n": 18
     }
@@ -18681,7 +18681,7 @@ SINA.lectures["physio1-bile"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-bile/19.jpg",
+     "src": "files/slides/physio1-bile/19.webp",
      "lec": "Bile physiology",
      "n": 19
     }
@@ -18711,12 +18711,12 @@ SINA.lectures["physio1-bile"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-bile/13.jpg",
+     "src": "files/slides/physio1-bile/13.webp",
      "lec": "Bile physiology",
      "n": 13
     },
     {
-     "src": "files/slides/physio1-bile/19.jpg",
+     "src": "files/slides/physio1-bile/19.webp",
      "lec": "Bile physiology",
      "n": 19
     }
@@ -18746,7 +18746,7 @@ SINA.lectures["physio1-bile"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-bile/21.jpg",
+     "src": "files/slides/physio1-bile/21.webp",
      "lec": "Bile physiology",
      "n": 21
     }
@@ -18776,7 +18776,7 @@ SINA.lectures["physio1-bile"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-bile/23.jpg",
+     "src": "files/slides/physio1-bile/23.webp",
      "lec": "Bile physiology",
      "n": 23
     }
@@ -18806,7 +18806,7 @@ SINA.lectures["physio1-bile"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-bile/26.jpg",
+     "src": "files/slides/physio1-bile/26.webp",
      "lec": "Bile physiology",
      "n": 26
     }
@@ -18836,7 +18836,7 @@ SINA.lectures["physio1-bile"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-bile/26.jpg",
+     "src": "files/slides/physio1-bile/26.webp",
      "lec": "Bile physiology",
      "n": 26
     }
@@ -18866,7 +18866,7 @@ SINA.lectures["physio1-bile"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-bile/28.jpg",
+     "src": "files/slides/physio1-bile/28.webp",
      "lec": "Bile physiology",
      "n": 28
     }
@@ -18896,12 +18896,12 @@ SINA.lectures["physio1-bile"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-bile/30.jpg",
+     "src": "files/slides/physio1-bile/30.webp",
      "lec": "Bile physiology",
      "n": 30
     },
     {
-     "src": "files/slides/physio1-bile/32.jpg",
+     "src": "files/slides/physio1-bile/32.webp",
      "lec": "Bile physiology",
      "n": 32
     }
@@ -18931,7 +18931,7 @@ SINA.lectures["physio1-bile"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-bile/29.jpg",
+     "src": "files/slides/physio1-bile/29.webp",
      "lec": "Bile physiology",
      "n": 29
     }
@@ -18961,7 +18961,7 @@ SINA.lectures["physio1-bile"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio1-bile/35.jpg",
+     "src": "files/slides/physio1-bile/35.webp",
      "lec": "Bile physiology",
      "n": 35
     }
@@ -18991,7 +18991,7 @@ SINA.lectures["physio1-bile"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio1-bile/35.jpg",
+     "src": "files/slides/physio1-bile/35.webp",
      "lec": "Bile physiology",
      "n": 35
     }
@@ -19021,7 +19021,7 @@ SINA.lectures["physio1-bile"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio1-bile/37.jpg",
+     "src": "files/slides/physio1-bile/37.webp",
      "lec": "Bile physiology",
      "n": 37
     }
@@ -19164,7 +19164,7 @@ SINA.lectures["physio1-oesophagus"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-oesophagus/05.jpg",
+     "src": "files/slides/physio1-oesophagus/05.webp",
      "lec": "Oesophagus motility",
      "n": 5
     }
@@ -19194,7 +19194,7 @@ SINA.lectures["physio1-oesophagus"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-oesophagus/05.jpg",
+     "src": "files/slides/physio1-oesophagus/05.webp",
      "lec": "Oesophagus motility",
      "n": 5
     }
@@ -19224,7 +19224,7 @@ SINA.lectures["physio1-oesophagus"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-oesophagus/06.jpg",
+     "src": "files/slides/physio1-oesophagus/06.webp",
      "lec": "Oesophagus motility",
      "n": 6
     }
@@ -19254,7 +19254,7 @@ SINA.lectures["physio1-oesophagus"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-oesophagus/07.jpg",
+     "src": "files/slides/physio1-oesophagus/07.webp",
      "lec": "Oesophagus motility",
      "n": 7
     }
@@ -19284,7 +19284,7 @@ SINA.lectures["physio1-oesophagus"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-oesophagus/07.jpg",
+     "src": "files/slides/physio1-oesophagus/07.webp",
      "lec": "Oesophagus motility",
      "n": 7
     }
@@ -19314,7 +19314,7 @@ SINA.lectures["physio1-oesophagus"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-oesophagus/08.jpg",
+     "src": "files/slides/physio1-oesophagus/08.webp",
      "lec": "Oesophagus motility",
      "n": 8
     }
@@ -19344,17 +19344,17 @@ SINA.lectures["physio1-oesophagus"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-oesophagus/09.jpg",
+     "src": "files/slides/physio1-oesophagus/09.webp",
      "lec": "Oesophagus motility",
      "n": 9
     },
     {
-     "src": "files/slides/physio1-oesophagus/10.jpg",
+     "src": "files/slides/physio1-oesophagus/10.webp",
      "lec": "Oesophagus motility",
      "n": 10
     },
     {
-     "src": "files/slides/physio1-oesophagus/11.jpg",
+     "src": "files/slides/physio1-oesophagus/11.webp",
      "lec": "Oesophagus motility",
      "n": 11
     }
@@ -19384,12 +19384,12 @@ SINA.lectures["physio1-oesophagus"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-oesophagus/10.jpg",
+     "src": "files/slides/physio1-oesophagus/10.webp",
      "lec": "Oesophagus motility",
      "n": 10
     },
     {
-     "src": "files/slides/physio1-oesophagus/23.jpg",
+     "src": "files/slides/physio1-oesophagus/23.webp",
      "lec": "Oesophagus motility",
      "n": 23
     }
@@ -19419,12 +19419,12 @@ SINA.lectures["physio1-oesophagus"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-oesophagus/12.jpg",
+     "src": "files/slides/physio1-oesophagus/12.webp",
      "lec": "Oesophagus motility",
      "n": 12
     },
     {
-     "src": "files/slides/physio1-oesophagus/25.jpg",
+     "src": "files/slides/physio1-oesophagus/25.webp",
      "lec": "Oesophagus motility",
      "n": 25
     }
@@ -19454,7 +19454,7 @@ SINA.lectures["physio1-oesophagus"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-oesophagus/16.jpg",
+     "src": "files/slides/physio1-oesophagus/16.webp",
      "lec": "Oesophagus motility",
      "n": 16
     }
@@ -19484,12 +19484,12 @@ SINA.lectures["physio1-oesophagus"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-oesophagus/15.jpg",
+     "src": "files/slides/physio1-oesophagus/15.webp",
      "lec": "Oesophagus motility",
      "n": 15
     },
     {
-     "src": "files/slides/physio1-oesophagus/21.jpg",
+     "src": "files/slides/physio1-oesophagus/21.webp",
      "lec": "Oesophagus motility",
      "n": 21
     }
@@ -19519,7 +19519,7 @@ SINA.lectures["physio1-oesophagus"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-oesophagus/22.jpg",
+     "src": "files/slides/physio1-oesophagus/22.webp",
      "lec": "Oesophagus motility",
      "n": 22
     }
@@ -19549,7 +19549,7 @@ SINA.lectures["physio1-oesophagus"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-oesophagus/22.jpg",
+     "src": "files/slides/physio1-oesophagus/22.webp",
      "lec": "Oesophagus motility",
      "n": 22
     }
@@ -19579,7 +19579,7 @@ SINA.lectures["physio1-oesophagus"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio1-oesophagus/23.jpg",
+     "src": "files/slides/physio1-oesophagus/23.webp",
      "lec": "Oesophagus motility",
      "n": 23
     }
@@ -19609,7 +19609,7 @@ SINA.lectures["physio1-oesophagus"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio1-oesophagus/25.jpg",
+     "src": "files/slides/physio1-oesophagus/25.webp",
      "lec": "Oesophagus motility",
      "n": 25
     }
@@ -19639,12 +19639,12 @@ SINA.lectures["physio1-oesophagus"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio1-oesophagus/27.jpg",
+     "src": "files/slides/physio1-oesophagus/27.webp",
      "lec": "Oesophagus motility",
      "n": 27
     },
     {
-     "src": "files/slides/physio1-oesophagus/28.jpg",
+     "src": "files/slides/physio1-oesophagus/28.webp",
      "lec": "Oesophagus motility",
      "n": 28
     }
@@ -19674,7 +19674,7 @@ SINA.lectures["physio1-oesophagus"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio1-oesophagus/29.jpg",
+     "src": "files/slides/physio1-oesophagus/29.webp",
      "lec": "Oesophagus motility",
      "n": 29
     }
@@ -19704,7 +19704,7 @@ SINA.lectures["physio1-oesophagus"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio1-oesophagus/30.jpg",
+     "src": "files/slides/physio1-oesophagus/30.webp",
      "lec": "Oesophagus motility",
      "n": 30
     }
@@ -19734,7 +19734,7 @@ SINA.lectures["physio1-oesophagus"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio1-oesophagus/33.jpg",
+     "src": "files/slides/physio1-oesophagus/33.webp",
      "lec": "Oesophagus motility",
      "n": 33
     }
@@ -19764,7 +19764,7 @@ SINA.lectures["physio1-oesophagus"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio1-oesophagus/34.jpg",
+     "src": "files/slides/physio1-oesophagus/34.webp",
      "lec": "Oesophagus motility",
      "n": 34
     }
@@ -19902,12 +19902,12 @@ SINA.lectures["physio1-adrenal"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-adrenal/04.jpg",
+     "src": "files/slides/physio1-adrenal/04.webp",
      "lec": "Adrenal physiology",
      "n": 4
     },
     {
-     "src": "files/slides/physio1-adrenal/47.jpg",
+     "src": "files/slides/physio1-adrenal/47.webp",
      "lec": "Adrenal physiology",
      "n": 47
     }
@@ -19937,7 +19937,7 @@ SINA.lectures["physio1-adrenal"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-adrenal/05.jpg",
+     "src": "files/slides/physio1-adrenal/05.webp",
      "lec": "Adrenal physiology",
      "n": 5
     }
@@ -19967,7 +19967,7 @@ SINA.lectures["physio1-adrenal"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-adrenal/07.jpg",
+     "src": "files/slides/physio1-adrenal/07.webp",
      "lec": "Adrenal physiology",
      "n": 7
     }
@@ -19997,12 +19997,12 @@ SINA.lectures["physio1-adrenal"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-adrenal/07.jpg",
+     "src": "files/slides/physio1-adrenal/07.webp",
      "lec": "Adrenal physiology",
      "n": 7
     },
     {
-     "src": "files/slides/physio1-adrenal/08.jpg",
+     "src": "files/slides/physio1-adrenal/08.webp",
      "lec": "Adrenal physiology",
      "n": 8
     }
@@ -20032,12 +20032,12 @@ SINA.lectures["physio1-adrenal"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-adrenal/12.jpg",
+     "src": "files/slides/physio1-adrenal/12.webp",
      "lec": "Adrenal physiology",
      "n": 12
     },
     {
-     "src": "files/slides/physio1-adrenal/13.jpg",
+     "src": "files/slides/physio1-adrenal/13.webp",
      "lec": "Adrenal physiology",
      "n": 13
     }
@@ -20067,12 +20067,12 @@ SINA.lectures["physio1-adrenal"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-adrenal/12.jpg",
+     "src": "files/slides/physio1-adrenal/12.webp",
      "lec": "Adrenal physiology",
      "n": 12
     },
     {
-     "src": "files/slides/physio1-adrenal/13.jpg",
+     "src": "files/slides/physio1-adrenal/13.webp",
      "lec": "Adrenal physiology",
      "n": 13
     }
@@ -20102,12 +20102,12 @@ SINA.lectures["physio1-adrenal"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-adrenal/15.jpg",
+     "src": "files/slides/physio1-adrenal/15.webp",
      "lec": "Adrenal physiology",
      "n": 15
     },
     {
-     "src": "files/slides/physio1-adrenal/17.jpg",
+     "src": "files/slides/physio1-adrenal/17.webp",
      "lec": "Adrenal physiology",
      "n": 17
     }
@@ -20137,7 +20137,7 @@ SINA.lectures["physio1-adrenal"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-adrenal/18.jpg",
+     "src": "files/slides/physio1-adrenal/18.webp",
      "lec": "Adrenal physiology",
      "n": 18
     }
@@ -20167,7 +20167,7 @@ SINA.lectures["physio1-adrenal"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-adrenal/22.jpg",
+     "src": "files/slides/physio1-adrenal/22.webp",
      "lec": "Adrenal physiology",
      "n": 22
     }
@@ -20197,7 +20197,7 @@ SINA.lectures["physio1-adrenal"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-adrenal/22.jpg",
+     "src": "files/slides/physio1-adrenal/22.webp",
      "lec": "Adrenal physiology",
      "n": 22
     }
@@ -20227,7 +20227,7 @@ SINA.lectures["physio1-adrenal"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-adrenal/23.jpg",
+     "src": "files/slides/physio1-adrenal/23.webp",
      "lec": "Adrenal physiology",
      "n": 23
     }
@@ -20257,7 +20257,7 @@ SINA.lectures["physio1-adrenal"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-adrenal/24.jpg",
+     "src": "files/slides/physio1-adrenal/24.webp",
      "lec": "Adrenal physiology",
      "n": 24
     }
@@ -20287,7 +20287,7 @@ SINA.lectures["physio1-adrenal"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-adrenal/27.jpg",
+     "src": "files/slides/physio1-adrenal/27.webp",
      "lec": "Adrenal physiology",
      "n": 27
     }
@@ -20317,17 +20317,17 @@ SINA.lectures["physio1-adrenal"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-adrenal/25.jpg",
+     "src": "files/slides/physio1-adrenal/25.webp",
      "lec": "Adrenal physiology",
      "n": 25
     },
     {
-     "src": "files/slides/physio1-adrenal/26.jpg",
+     "src": "files/slides/physio1-adrenal/26.webp",
      "lec": "Adrenal physiology",
      "n": 26
     },
     {
-     "src": "files/slides/physio1-adrenal/28.jpg",
+     "src": "files/slides/physio1-adrenal/28.webp",
      "lec": "Adrenal physiology",
      "n": 28
     }
@@ -20357,12 +20357,12 @@ SINA.lectures["physio1-adrenal"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-adrenal/25.jpg",
+     "src": "files/slides/physio1-adrenal/25.webp",
      "lec": "Adrenal physiology",
      "n": 25
     },
     {
-     "src": "files/slides/physio1-adrenal/46.jpg",
+     "src": "files/slides/physio1-adrenal/46.webp",
      "lec": "Adrenal physiology",
      "n": 46
     }
@@ -20392,12 +20392,12 @@ SINA.lectures["physio1-adrenal"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-adrenal/32.jpg",
+     "src": "files/slides/physio1-adrenal/32.webp",
      "lec": "Adrenal physiology",
      "n": 32
     },
     {
-     "src": "files/slides/physio1-adrenal/33.jpg",
+     "src": "files/slides/physio1-adrenal/33.webp",
      "lec": "Adrenal physiology",
      "n": 33
     }
@@ -20427,7 +20427,7 @@ SINA.lectures["physio1-adrenal"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-adrenal/34.jpg",
+     "src": "files/slides/physio1-adrenal/34.webp",
      "lec": "Adrenal physiology",
      "n": 34
     }
@@ -20457,7 +20457,7 @@ SINA.lectures["physio1-adrenal"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-adrenal/35.jpg",
+     "src": "files/slides/physio1-adrenal/35.webp",
      "lec": "Adrenal physiology",
      "n": 35
     }
@@ -20487,12 +20487,12 @@ SINA.lectures["physio1-adrenal"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-adrenal/36.jpg",
+     "src": "files/slides/physio1-adrenal/36.webp",
      "lec": "Adrenal physiology",
      "n": 36
     },
     {
-     "src": "files/slides/physio1-adrenal/37.jpg",
+     "src": "files/slides/physio1-adrenal/37.webp",
      "lec": "Adrenal physiology",
      "n": 37
     }
@@ -20522,7 +20522,7 @@ SINA.lectures["physio1-adrenal"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-adrenal/36.jpg",
+     "src": "files/slides/physio1-adrenal/36.webp",
      "lec": "Adrenal physiology",
      "n": 36
     }
@@ -20552,12 +20552,12 @@ SINA.lectures["physio1-adrenal"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio1-adrenal/38.jpg",
+     "src": "files/slides/physio1-adrenal/38.webp",
      "lec": "Adrenal physiology",
      "n": 38
     },
     {
-     "src": "files/slides/physio1-adrenal/39.jpg",
+     "src": "files/slides/physio1-adrenal/39.webp",
      "lec": "Adrenal physiology",
      "n": 39
     }
@@ -20587,12 +20587,12 @@ SINA.lectures["physio1-adrenal"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio1-adrenal/40.jpg",
+     "src": "files/slides/physio1-adrenal/40.webp",
      "lec": "Adrenal physiology",
      "n": 40
     },
     {
-     "src": "files/slides/physio1-adrenal/42.jpg",
+     "src": "files/slides/physio1-adrenal/42.webp",
      "lec": "Adrenal physiology",
      "n": 42
     }
@@ -20747,7 +20747,7 @@ SINA.lectures["physio1-endocrine-pancreas"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-pancreas/07.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/07.webp",
      "lec": "Endocrine pancreas",
      "n": 7
     }
@@ -20777,7 +20777,7 @@ SINA.lectures["physio1-endocrine-pancreas"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-pancreas/07.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/07.webp",
      "lec": "Endocrine pancreas",
      "n": 7
     }
@@ -20807,7 +20807,7 @@ SINA.lectures["physio1-endocrine-pancreas"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-pancreas/09.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/09.webp",
      "lec": "Endocrine pancreas",
      "n": 9
     }
@@ -20837,12 +20837,12 @@ SINA.lectures["physio1-endocrine-pancreas"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-pancreas/12.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/12.webp",
      "lec": "Endocrine pancreas",
      "n": 12
     },
     {
-     "src": "files/slides/physio1-endocrine-pancreas/13.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/13.webp",
      "lec": "Endocrine pancreas",
      "n": 13
     }
@@ -20872,7 +20872,7 @@ SINA.lectures["physio1-endocrine-pancreas"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-pancreas/15.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/15.webp",
      "lec": "Endocrine pancreas",
      "n": 15
     }
@@ -20902,12 +20902,12 @@ SINA.lectures["physio1-endocrine-pancreas"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-pancreas/17.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/17.webp",
      "lec": "Endocrine pancreas",
      "n": 17
     },
     {
-     "src": "files/slides/physio1-endocrine-pancreas/18.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/18.webp",
      "lec": "Endocrine pancreas",
      "n": 18
     }
@@ -20937,7 +20937,7 @@ SINA.lectures["physio1-endocrine-pancreas"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-pancreas/18.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/18.webp",
      "lec": "Endocrine pancreas",
      "n": 18
     }
@@ -20967,12 +20967,12 @@ SINA.lectures["physio1-endocrine-pancreas"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-pancreas/18.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/18.webp",
      "lec": "Endocrine pancreas",
      "n": 18
     },
     {
-     "src": "files/slides/physio1-endocrine-pancreas/19.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/19.webp",
      "lec": "Endocrine pancreas",
      "n": 19
     }
@@ -21002,12 +21002,12 @@ SINA.lectures["physio1-endocrine-pancreas"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-pancreas/12.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/12.webp",
      "lec": "Endocrine pancreas",
      "n": 12
     },
     {
-     "src": "files/slides/physio1-endocrine-pancreas/19.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/19.webp",
      "lec": "Endocrine pancreas",
      "n": 19
     }
@@ -21037,12 +21037,12 @@ SINA.lectures["physio1-endocrine-pancreas"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-pancreas/20.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/20.webp",
      "lec": "Endocrine pancreas",
      "n": 20
     },
     {
-     "src": "files/slides/physio1-endocrine-pancreas/21.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/21.webp",
      "lec": "Endocrine pancreas",
      "n": 21
     }
@@ -21072,7 +21072,7 @@ SINA.lectures["physio1-endocrine-pancreas"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-pancreas/22.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/22.webp",
      "lec": "Endocrine pancreas",
      "n": 22
     }
@@ -21102,12 +21102,12 @@ SINA.lectures["physio1-endocrine-pancreas"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-pancreas/26.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/26.webp",
      "lec": "Endocrine pancreas",
      "n": 26
     },
     {
-     "src": "files/slides/physio1-endocrine-pancreas/48.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/48.webp",
      "lec": "Endocrine pancreas",
      "n": 48
     }
@@ -21137,17 +21137,17 @@ SINA.lectures["physio1-endocrine-pancreas"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-pancreas/28.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/28.webp",
      "lec": "Endocrine pancreas",
      "n": 28
     },
     {
-     "src": "files/slides/physio1-endocrine-pancreas/29.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/29.webp",
      "lec": "Endocrine pancreas",
      "n": 29
     },
     {
-     "src": "files/slides/physio1-endocrine-pancreas/33.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/33.webp",
      "lec": "Endocrine pancreas",
      "n": 33
     }
@@ -21177,7 +21177,7 @@ SINA.lectures["physio1-endocrine-pancreas"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-pancreas/27.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/27.webp",
      "lec": "Endocrine pancreas",
      "n": 27
     }
@@ -21207,7 +21207,7 @@ SINA.lectures["physio1-endocrine-pancreas"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-pancreas/32.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/32.webp",
      "lec": "Endocrine pancreas",
      "n": 32
     }
@@ -21237,7 +21237,7 @@ SINA.lectures["physio1-endocrine-pancreas"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-pancreas/34.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/34.webp",
      "lec": "Endocrine pancreas",
      "n": 34
     }
@@ -21267,12 +21267,12 @@ SINA.lectures["physio1-endocrine-pancreas"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-pancreas/34.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/34.webp",
      "lec": "Endocrine pancreas",
      "n": 34
     },
     {
-     "src": "files/slides/physio1-endocrine-pancreas/36.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/36.webp",
      "lec": "Endocrine pancreas",
      "n": 36
     }
@@ -21302,12 +21302,12 @@ SINA.lectures["physio1-endocrine-pancreas"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-pancreas/38.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/38.webp",
      "lec": "Endocrine pancreas",
      "n": 38
     },
     {
-     "src": "files/slides/physio1-endocrine-pancreas/39.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/39.webp",
      "lec": "Endocrine pancreas",
      "n": 39
     }
@@ -21337,7 +21337,7 @@ SINA.lectures["physio1-endocrine-pancreas"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-pancreas/41.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/41.webp",
      "lec": "Endocrine pancreas",
      "n": 41
     }
@@ -21367,7 +21367,7 @@ SINA.lectures["physio1-endocrine-pancreas"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-pancreas/44.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/44.webp",
      "lec": "Endocrine pancreas",
      "n": 44
     }
@@ -21397,12 +21397,12 @@ SINA.lectures["physio1-endocrine-pancreas"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-pancreas/45.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/45.webp",
      "lec": "Endocrine pancreas",
      "n": 45
     },
     {
-     "src": "files/slides/physio1-endocrine-pancreas/47.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/47.webp",
      "lec": "Endocrine pancreas",
      "n": 47
     }
@@ -21432,7 +21432,7 @@ SINA.lectures["physio1-endocrine-pancreas"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio1-endocrine-pancreas/46.jpg",
+     "src": "files/slides/physio1-endocrine-pancreas/46.webp",
      "lec": "Endocrine pancreas",
      "n": 46
     }
@@ -21578,7 +21578,7 @@ SINA.lectures["physio1-gonads"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-gonads/05.jpg",
+     "src": "files/slides/physio1-gonads/05.webp",
      "lec": "Gonads physiology",
      "n": 5
     }
@@ -21608,7 +21608,7 @@ SINA.lectures["physio1-gonads"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-gonads/06.jpg",
+     "src": "files/slides/physio1-gonads/06.webp",
      "lec": "Gonads physiology",
      "n": 6
     }
@@ -21638,7 +21638,7 @@ SINA.lectures["physio1-gonads"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-gonads/09.jpg",
+     "src": "files/slides/physio1-gonads/09.webp",
      "lec": "Gonads physiology",
      "n": 9
     }
@@ -21668,7 +21668,7 @@ SINA.lectures["physio1-gonads"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-gonads/12.jpg",
+     "src": "files/slides/physio1-gonads/12.webp",
      "lec": "Gonads physiology",
      "n": 12
     }
@@ -21698,12 +21698,12 @@ SINA.lectures["physio1-gonads"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-gonads/13.jpg",
+     "src": "files/slides/physio1-gonads/13.webp",
      "lec": "Gonads physiology",
      "n": 13
     },
     {
-     "src": "files/slides/physio1-gonads/16.jpg",
+     "src": "files/slides/physio1-gonads/16.webp",
      "lec": "Gonads physiology",
      "n": 16
     }
@@ -21733,12 +21733,12 @@ SINA.lectures["physio1-gonads"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-gonads/17.jpg",
+     "src": "files/slides/physio1-gonads/17.webp",
      "lec": "Gonads physiology",
      "n": 17
     },
     {
-     "src": "files/slides/physio1-gonads/30.jpg",
+     "src": "files/slides/physio1-gonads/30.webp",
      "lec": "Gonads physiology",
      "n": 30
     }
@@ -21768,22 +21768,22 @@ SINA.lectures["physio1-gonads"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-gonads/18.jpg",
+     "src": "files/slides/physio1-gonads/18.webp",
      "lec": "Gonads physiology",
      "n": 18
     },
     {
-     "src": "files/slides/physio1-gonads/20.jpg",
+     "src": "files/slides/physio1-gonads/20.webp",
      "lec": "Gonads physiology",
      "n": 20
     },
     {
-     "src": "files/slides/physio1-gonads/27.jpg",
+     "src": "files/slides/physio1-gonads/27.webp",
      "lec": "Gonads physiology",
      "n": 27
     },
     {
-     "src": "files/slides/physio1-gonads/28.jpg",
+     "src": "files/slides/physio1-gonads/28.webp",
      "lec": "Gonads physiology",
      "n": 28
     }
@@ -21813,7 +21813,7 @@ SINA.lectures["physio1-gonads"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-gonads/20.jpg",
+     "src": "files/slides/physio1-gonads/20.webp",
      "lec": "Gonads physiology",
      "n": 20
     }
@@ -21843,7 +21843,7 @@ SINA.lectures["physio1-gonads"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-gonads/22.jpg",
+     "src": "files/slides/physio1-gonads/22.webp",
      "lec": "Gonads physiology",
      "n": 22
     }
@@ -21873,12 +21873,12 @@ SINA.lectures["physio1-gonads"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-gonads/22.jpg",
+     "src": "files/slides/physio1-gonads/22.webp",
      "lec": "Gonads physiology",
      "n": 22
     },
     {
-     "src": "files/slides/physio1-gonads/34.jpg",
+     "src": "files/slides/physio1-gonads/34.webp",
      "lec": "Gonads physiology",
      "n": 34
     }
@@ -21908,7 +21908,7 @@ SINA.lectures["physio1-gonads"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-gonads/24.jpg",
+     "src": "files/slides/physio1-gonads/24.webp",
      "lec": "Gonads physiology",
      "n": 24
     }
@@ -21938,7 +21938,7 @@ SINA.lectures["physio1-gonads"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-gonads/29.jpg",
+     "src": "files/slides/physio1-gonads/29.webp",
      "lec": "Gonads physiology",
      "n": 29
     }
@@ -21968,7 +21968,7 @@ SINA.lectures["physio1-gonads"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-gonads/32.jpg",
+     "src": "files/slides/physio1-gonads/32.webp",
      "lec": "Gonads physiology",
      "n": 32
     }
@@ -21998,7 +21998,7 @@ SINA.lectures["physio1-gonads"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-gonads/31.jpg",
+     "src": "files/slides/physio1-gonads/31.webp",
      "lec": "Gonads physiology",
      "n": 31
     }
@@ -22028,7 +22028,7 @@ SINA.lectures["physio1-gonads"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-gonads/38.jpg",
+     "src": "files/slides/physio1-gonads/38.webp",
      "lec": "Gonads physiology",
      "n": 38
     }
@@ -22058,17 +22058,17 @@ SINA.lectures["physio1-gonads"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio1-gonads/45.jpg",
+     "src": "files/slides/physio1-gonads/45.webp",
      "lec": "Gonads physiology",
      "n": 45
     },
     {
-     "src": "files/slides/physio1-gonads/47.jpg",
+     "src": "files/slides/physio1-gonads/47.webp",
      "lec": "Gonads physiology",
      "n": 47
     },
     {
-     "src": "files/slides/physio1-gonads/50.jpg",
+     "src": "files/slides/physio1-gonads/50.webp",
      "lec": "Gonads physiology",
      "n": 50
     }
@@ -22098,7 +22098,7 @@ SINA.lectures["physio1-gonads"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio1-gonads/62.jpg",
+     "src": "files/slides/physio1-gonads/62.webp",
      "lec": "Gonads physiology",
      "n": 62
     }
@@ -22128,12 +22128,12 @@ SINA.lectures["physio1-gonads"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio1-gonads/53.jpg",
+     "src": "files/slides/physio1-gonads/53.webp",
      "lec": "Gonads physiology",
      "n": 53
     },
     {
-     "src": "files/slides/physio1-gonads/56.jpg",
+     "src": "files/slides/physio1-gonads/56.webp",
      "lec": "Gonads physiology",
      "n": 56
     }
@@ -22163,7 +22163,7 @@ SINA.lectures["physio1-gonads"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio1-gonads/53.jpg",
+     "src": "files/slides/physio1-gonads/53.webp",
      "lec": "Gonads physiology",
      "n": 53
     }
@@ -22193,7 +22193,7 @@ SINA.lectures["physio1-gonads"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio1-gonads/63.jpg",
+     "src": "files/slides/physio1-gonads/63.webp",
      "lec": "Gonads physiology",
      "n": 63
     }
@@ -22223,7 +22223,7 @@ SINA.lectures["physio1-gonads"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio1-gonads/64.jpg",
+     "src": "files/slides/physio1-gonads/64.webp",
      "lec": "Gonads physiology",
      "n": 64
     }
@@ -22369,7 +22369,7 @@ SINA.lectures["physio1-calcium"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-calcium/04.jpg",
+     "src": "files/slides/physio1-calcium/04.webp",
      "lec": "Calcium homeostasis",
      "n": 4
     }
@@ -22399,7 +22399,7 @@ SINA.lectures["physio1-calcium"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-calcium/06.jpg",
+     "src": "files/slides/physio1-calcium/06.webp",
      "lec": "Calcium homeostasis",
      "n": 6
     }
@@ -22429,7 +22429,7 @@ SINA.lectures["physio1-calcium"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-calcium/08.jpg",
+     "src": "files/slides/physio1-calcium/08.webp",
      "lec": "Calcium homeostasis",
      "n": 8
     }
@@ -22459,7 +22459,7 @@ SINA.lectures["physio1-calcium"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-calcium/09.jpg",
+     "src": "files/slides/physio1-calcium/09.webp",
      "lec": "Calcium homeostasis",
      "n": 9
     }
@@ -22489,7 +22489,7 @@ SINA.lectures["physio1-calcium"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-calcium/11.jpg",
+     "src": "files/slides/physio1-calcium/11.webp",
      "lec": "Calcium homeostasis",
      "n": 11
     }
@@ -22519,7 +22519,7 @@ SINA.lectures["physio1-calcium"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-calcium/16.jpg",
+     "src": "files/slides/physio1-calcium/16.webp",
      "lec": "Calcium homeostasis",
      "n": 16
     }
@@ -22549,17 +22549,17 @@ SINA.lectures["physio1-calcium"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-calcium/17.jpg",
+     "src": "files/slides/physio1-calcium/17.webp",
      "lec": "Calcium homeostasis",
      "n": 17
     },
     {
-     "src": "files/slides/physio1-calcium/19.jpg",
+     "src": "files/slides/physio1-calcium/19.webp",
      "lec": "Calcium homeostasis",
      "n": 19
     },
     {
-     "src": "files/slides/physio1-calcium/20.jpg",
+     "src": "files/slides/physio1-calcium/20.webp",
      "lec": "Calcium homeostasis",
      "n": 20
     }
@@ -22589,7 +22589,7 @@ SINA.lectures["physio1-calcium"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-calcium/18.jpg",
+     "src": "files/slides/physio1-calcium/18.webp",
      "lec": "Calcium homeostasis",
      "n": 18
     }
@@ -22619,17 +22619,17 @@ SINA.lectures["physio1-calcium"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-calcium/17.jpg",
+     "src": "files/slides/physio1-calcium/17.webp",
      "lec": "Calcium homeostasis",
      "n": 17
     },
     {
-     "src": "files/slides/physio1-calcium/26.jpg",
+     "src": "files/slides/physio1-calcium/26.webp",
      "lec": "Calcium homeostasis",
      "n": 26
     },
     {
-     "src": "files/slides/physio1-calcium/27.jpg",
+     "src": "files/slides/physio1-calcium/27.webp",
      "lec": "Calcium homeostasis",
      "n": 27
     }
@@ -22659,12 +22659,12 @@ SINA.lectures["physio1-calcium"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-calcium/21.jpg",
+     "src": "files/slides/physio1-calcium/21.webp",
      "lec": "Calcium homeostasis",
      "n": 21
     },
     {
-     "src": "files/slides/physio1-calcium/28.jpg",
+     "src": "files/slides/physio1-calcium/28.webp",
      "lec": "Calcium homeostasis",
      "n": 28
     }
@@ -22694,12 +22694,12 @@ SINA.lectures["physio1-calcium"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-calcium/22.jpg",
+     "src": "files/slides/physio1-calcium/22.webp",
      "lec": "Calcium homeostasis",
      "n": 22
     },
     {
-     "src": "files/slides/physio1-calcium/29.jpg",
+     "src": "files/slides/physio1-calcium/29.webp",
      "lec": "Calcium homeostasis",
      "n": 29
     }
@@ -22729,12 +22729,12 @@ SINA.lectures["physio1-calcium"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-calcium/23.jpg",
+     "src": "files/slides/physio1-calcium/23.webp",
      "lec": "Calcium homeostasis",
      "n": 23
     },
     {
-     "src": "files/slides/physio1-calcium/25.jpg",
+     "src": "files/slides/physio1-calcium/25.webp",
      "lec": "Calcium homeostasis",
      "n": 25
     }
@@ -22764,12 +22764,12 @@ SINA.lectures["physio1-calcium"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-calcium/23.jpg",
+     "src": "files/slides/physio1-calcium/23.webp",
      "lec": "Calcium homeostasis",
      "n": 23
     },
     {
-     "src": "files/slides/physio1-calcium/24.jpg",
+     "src": "files/slides/physio1-calcium/24.webp",
      "lec": "Calcium homeostasis",
      "n": 24
     }
@@ -22799,7 +22799,7 @@ SINA.lectures["physio1-calcium"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-calcium/29.jpg",
+     "src": "files/slides/physio1-calcium/29.webp",
      "lec": "Calcium homeostasis",
      "n": 29
     }
@@ -22829,7 +22829,7 @@ SINA.lectures["physio1-calcium"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-calcium/32.jpg",
+     "src": "files/slides/physio1-calcium/32.webp",
      "lec": "Calcium homeostasis",
      "n": 32
     }
@@ -22859,7 +22859,7 @@ SINA.lectures["physio1-calcium"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-calcium/32.jpg",
+     "src": "files/slides/physio1-calcium/32.webp",
      "lec": "Calcium homeostasis",
      "n": 32
     }
@@ -22889,12 +22889,12 @@ SINA.lectures["physio1-calcium"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-calcium/31.jpg",
+     "src": "files/slides/physio1-calcium/31.webp",
      "lec": "Calcium homeostasis",
      "n": 31
     },
     {
-     "src": "files/slides/physio1-calcium/40.jpg",
+     "src": "files/slides/physio1-calcium/40.webp",
      "lec": "Calcium homeostasis",
      "n": 40
     }
@@ -22924,7 +22924,7 @@ SINA.lectures["physio1-calcium"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio1-calcium/35.jpg",
+     "src": "files/slides/physio1-calcium/35.webp",
      "lec": "Calcium homeostasis",
      "n": 35
     }
@@ -22954,7 +22954,7 @@ SINA.lectures["physio1-calcium"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio1-calcium/37.jpg",
+     "src": "files/slides/physio1-calcium/37.webp",
      "lec": "Calcium homeostasis",
      "n": 37
     }
@@ -22984,12 +22984,12 @@ SINA.lectures["physio1-calcium"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio1-calcium/38.jpg",
+     "src": "files/slides/physio1-calcium/38.webp",
      "lec": "Calcium homeostasis",
      "n": 38
     },
     {
-     "src": "files/slides/physio1-calcium/41.jpg",
+     "src": "files/slides/physio1-calcium/41.webp",
      "lec": "Calcium homeostasis",
      "n": 41
     }
@@ -23122,12 +23122,12 @@ SINA.lectures["physio1-tuto-malabsorption"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-tuto-malabsorption/02.jpg",
+     "src": "files/slides/physio1-tuto-malabsorption/02.webp",
      "lec": "Malabsorption tutorial",
      "n": 2
     },
     {
-     "src": "files/slides/physio1-tuto-malabsorption/03.jpg",
+     "src": "files/slides/physio1-tuto-malabsorption/03.webp",
      "lec": "Malabsorption tutorial",
      "n": 3
     }
@@ -23157,12 +23157,12 @@ SINA.lectures["physio1-tuto-malabsorption"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-tuto-malabsorption/04.jpg",
+     "src": "files/slides/physio1-tuto-malabsorption/04.webp",
      "lec": "Malabsorption tutorial",
      "n": 4
     },
     {
-     "src": "files/slides/physio1-tuto-malabsorption/05.jpg",
+     "src": "files/slides/physio1-tuto-malabsorption/05.webp",
      "lec": "Malabsorption tutorial",
      "n": 5
     }
@@ -23192,7 +23192,7 @@ SINA.lectures["physio1-tuto-malabsorption"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-tuto-malabsorption/05.jpg",
+     "src": "files/slides/physio1-tuto-malabsorption/05.webp",
      "lec": "Malabsorption tutorial",
      "n": 5
     }
@@ -23222,12 +23222,12 @@ SINA.lectures["physio1-tuto-malabsorption"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-tuto-malabsorption/06.jpg",
+     "src": "files/slides/physio1-tuto-malabsorption/06.webp",
      "lec": "Malabsorption tutorial",
      "n": 6
     },
     {
-     "src": "files/slides/physio1-tuto-malabsorption/07.jpg",
+     "src": "files/slides/physio1-tuto-malabsorption/07.webp",
      "lec": "Malabsorption tutorial",
      "n": 7
     }
@@ -23257,12 +23257,12 @@ SINA.lectures["physio1-tuto-malabsorption"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-tuto-malabsorption/19.jpg",
+     "src": "files/slides/physio1-tuto-malabsorption/19.webp",
      "lec": "Malabsorption tutorial",
      "n": 19
     },
     {
-     "src": "files/slides/physio1-tuto-malabsorption/20.jpg",
+     "src": "files/slides/physio1-tuto-malabsorption/20.webp",
      "lec": "Malabsorption tutorial",
      "n": 20
     }
@@ -23292,12 +23292,12 @@ SINA.lectures["physio1-tuto-malabsorption"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-tuto-malabsorption/08.jpg",
+     "src": "files/slides/physio1-tuto-malabsorption/08.webp",
      "lec": "Malabsorption tutorial",
      "n": 8
     },
     {
-     "src": "files/slides/physio1-tuto-malabsorption/10.jpg",
+     "src": "files/slides/physio1-tuto-malabsorption/10.webp",
      "lec": "Malabsorption tutorial",
      "n": 10
     }
@@ -23327,12 +23327,12 @@ SINA.lectures["physio1-tuto-malabsorption"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-tuto-malabsorption/11.jpg",
+     "src": "files/slides/physio1-tuto-malabsorption/11.webp",
      "lec": "Malabsorption tutorial",
      "n": 11
     },
     {
-     "src": "files/slides/physio1-tuto-malabsorption/12.jpg",
+     "src": "files/slides/physio1-tuto-malabsorption/12.webp",
      "lec": "Malabsorption tutorial",
      "n": 12
     }
@@ -23362,12 +23362,12 @@ SINA.lectures["physio1-tuto-malabsorption"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-tuto-malabsorption/13.jpg",
+     "src": "files/slides/physio1-tuto-malabsorption/13.webp",
      "lec": "Malabsorption tutorial",
      "n": 13
     },
     {
-     "src": "files/slides/physio1-tuto-malabsorption/24.jpg",
+     "src": "files/slides/physio1-tuto-malabsorption/24.webp",
      "lec": "Malabsorption tutorial",
      "n": 24
     }
@@ -23397,7 +23397,7 @@ SINA.lectures["physio1-tuto-malabsorption"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-tuto-malabsorption/18.jpg",
+     "src": "files/slides/physio1-tuto-malabsorption/18.webp",
      "lec": "Malabsorption tutorial",
      "n": 18
     }
@@ -23427,12 +23427,12 @@ SINA.lectures["physio1-tuto-malabsorption"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-tuto-malabsorption/21.jpg",
+     "src": "files/slides/physio1-tuto-malabsorption/21.webp",
      "lec": "Malabsorption tutorial",
      "n": 21
     },
     {
-     "src": "files/slides/physio1-tuto-malabsorption/22.jpg",
+     "src": "files/slides/physio1-tuto-malabsorption/22.webp",
      "lec": "Malabsorption tutorial",
      "n": 22
     }
@@ -23540,12 +23540,12 @@ SINA.lectures["physio1-tuto-jaundice"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-tuto-jaundice/03.jpg",
+     "src": "files/slides/physio1-tuto-jaundice/03.webp",
      "lec": "Jaundice tutorial",
      "n": 3
     },
     {
-     "src": "files/slides/physio1-tuto-jaundice/04.jpg",
+     "src": "files/slides/physio1-tuto-jaundice/04.webp",
      "lec": "Jaundice tutorial",
      "n": 4
     }
@@ -23575,7 +23575,7 @@ SINA.lectures["physio1-tuto-jaundice"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-tuto-jaundice/06.jpg",
+     "src": "files/slides/physio1-tuto-jaundice/06.webp",
      "lec": "Jaundice tutorial",
      "n": 6
     }
@@ -23605,12 +23605,12 @@ SINA.lectures["physio1-tuto-jaundice"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-tuto-jaundice/10.jpg",
+     "src": "files/slides/physio1-tuto-jaundice/10.webp",
      "lec": "Jaundice tutorial",
      "n": 10
     },
     {
-     "src": "files/slides/physio1-tuto-jaundice/11.jpg",
+     "src": "files/slides/physio1-tuto-jaundice/11.webp",
      "lec": "Jaundice tutorial",
      "n": 11
     }
@@ -23640,12 +23640,12 @@ SINA.lectures["physio1-tuto-jaundice"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-tuto-jaundice/12.jpg",
+     "src": "files/slides/physio1-tuto-jaundice/12.webp",
      "lec": "Jaundice tutorial",
      "n": 12
     },
     {
-     "src": "files/slides/physio1-tuto-jaundice/13.jpg",
+     "src": "files/slides/physio1-tuto-jaundice/13.webp",
      "lec": "Jaundice tutorial",
      "n": 13
     }
@@ -23675,7 +23675,7 @@ SINA.lectures["physio1-tuto-jaundice"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-tuto-jaundice/14.jpg",
+     "src": "files/slides/physio1-tuto-jaundice/14.webp",
      "lec": "Jaundice tutorial",
      "n": 14
     }
@@ -23705,12 +23705,12 @@ SINA.lectures["physio1-tuto-jaundice"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-tuto-jaundice/17.jpg",
+     "src": "files/slides/physio1-tuto-jaundice/17.webp",
      "lec": "Jaundice tutorial",
      "n": 17
     },
     {
-     "src": "files/slides/physio1-tuto-jaundice/18.jpg",
+     "src": "files/slides/physio1-tuto-jaundice/18.webp",
      "lec": "Jaundice tutorial",
      "n": 18
     }
@@ -23740,12 +23740,12 @@ SINA.lectures["physio1-tuto-jaundice"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-tuto-jaundice/20.jpg",
+     "src": "files/slides/physio1-tuto-jaundice/20.webp",
      "lec": "Jaundice tutorial",
      "n": 20
     },
     {
-     "src": "files/slides/physio1-tuto-jaundice/21.jpg",
+     "src": "files/slides/physio1-tuto-jaundice/21.webp",
      "lec": "Jaundice tutorial",
      "n": 21
     }
@@ -23775,7 +23775,7 @@ SINA.lectures["physio1-tuto-jaundice"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-tuto-jaundice/21.jpg",
+     "src": "files/slides/physio1-tuto-jaundice/21.webp",
      "lec": "Jaundice tutorial",
      "n": 21
     }
@@ -23882,7 +23882,7 @@ SINA.lectures["physio1-tuto-achalasia"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio1-tuto-achalasia/04.jpg",
+     "src": "files/slides/physio1-tuto-achalasia/04.webp",
      "lec": "Oesophagus motility tutorial",
      "n": 4
     }
@@ -23912,12 +23912,12 @@ SINA.lectures["physio1-tuto-achalasia"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-tuto-achalasia/07.jpg",
+     "src": "files/slides/physio1-tuto-achalasia/07.webp",
      "lec": "Oesophagus motility tutorial",
      "n": 7
     },
     {
-     "src": "files/slides/physio1-tuto-achalasia/09.jpg",
+     "src": "files/slides/physio1-tuto-achalasia/09.webp",
      "lec": "Oesophagus motility tutorial",
      "n": 9
     }
@@ -23947,7 +23947,7 @@ SINA.lectures["physio1-tuto-achalasia"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-tuto-achalasia/11.jpg",
+     "src": "files/slides/physio1-tuto-achalasia/11.webp",
      "lec": "Oesophagus motility tutorial",
      "n": 11
     }
@@ -23977,12 +23977,12 @@ SINA.lectures["physio1-tuto-achalasia"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-tuto-achalasia/16.jpg",
+     "src": "files/slides/physio1-tuto-achalasia/16.webp",
      "lec": "Oesophagus motility tutorial",
      "n": 16
     },
     {
-     "src": "files/slides/physio1-tuto-achalasia/17.jpg",
+     "src": "files/slides/physio1-tuto-achalasia/17.webp",
      "lec": "Oesophagus motility tutorial",
      "n": 17
     }
@@ -24012,7 +24012,7 @@ SINA.lectures["physio1-tuto-achalasia"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio1-tuto-achalasia/19.jpg",
+     "src": "files/slides/physio1-tuto-achalasia/19.webp",
      "lec": "Oesophagus motility tutorial",
      "n": 19
     }
@@ -24042,7 +24042,7 @@ SINA.lectures["physio1-tuto-achalasia"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-tuto-achalasia/27.jpg",
+     "src": "files/slides/physio1-tuto-achalasia/27.webp",
      "lec": "Oesophagus motility tutorial",
      "n": 27
     }
@@ -24072,7 +24072,7 @@ SINA.lectures["physio1-tuto-achalasia"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-tuto-achalasia/31.jpg",
+     "src": "files/slides/physio1-tuto-achalasia/31.webp",
      "lec": "Oesophagus motility tutorial",
      "n": 31
     }
@@ -24102,7 +24102,7 @@ SINA.lectures["physio1-tuto-achalasia"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio1-tuto-achalasia/30.jpg",
+     "src": "files/slides/physio1-tuto-achalasia/30.webp",
      "lec": "Oesophagus motility tutorial",
      "n": 30
     }

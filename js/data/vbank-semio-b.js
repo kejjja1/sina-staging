@@ -26,17 +26,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-intro/14.jpg",
+      "src": "files/slides/semio-cv-intro/14.webp",
       "lec": "Cardiovascular semiology: introduction",
       "n": 14
      },
      {
-      "src": "files/slides/semio-cv-intro/15.jpg",
+      "src": "files/slides/semio-cv-intro/15.webp",
       "lec": "Cardiovascular semiology: introduction",
       "n": 15
      },
      {
-      "src": "files/slides/semio-cv-intro/16.jpg",
+      "src": "files/slides/semio-cv-intro/16.webp",
       "lec": "Cardiovascular semiology: introduction",
       "n": 16
      }
@@ -78,32 +78,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-intro/06.jpg",
+      "src": "files/slides/semio-cv-intro/06.webp",
       "lec": "Cardiovascular semiology: introduction",
       "n": 6
      },
      {
-      "src": "files/slides/semio-cv-intro/08.jpg",
+      "src": "files/slides/semio-cv-intro/08.webp",
       "lec": "Cardiovascular semiology: introduction",
       "n": 8
      },
      {
-      "src": "files/slides/semio-cv-onsite/16.jpg",
+      "src": "files/slides/semio-cv-onsite/16.webp",
       "lec": "Cardiovascular on site revision",
       "n": 16
      },
      {
-      "src": "files/slides/semio-cv-onsite/24.jpg",
+      "src": "files/slides/semio-cv-onsite/24.webp",
       "lec": "Cardiovascular on site revision",
       "n": 24
      },
      {
-      "src": "files/slides/semio-cv-onsite/25.jpg",
+      "src": "files/slides/semio-cv-onsite/25.webp",
       "lec": "Cardiovascular on site revision",
       "n": 25
      },
      {
-      "src": "files/slides/semio-cv-angina/07.jpg",
+      "src": "files/slides/semio-cv-angina/07.webp",
       "lec": "Angina pectoris",
       "n": 7
      }
@@ -145,12 +145,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-intro/12.jpg",
+      "src": "files/slides/semio-cv-intro/12.webp",
       "lec": "Cardiovascular semiology: introduction",
       "n": 12
      },
      {
-      "src": "files/slides/semio-cv-intro/13.jpg",
+      "src": "files/slides/semio-cv-intro/13.webp",
       "lec": "Cardiovascular semiology: introduction",
       "n": 13
      }
@@ -192,22 +192,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-lhf/02.jpg",
+      "src": "files/slides/semio-cv-lhf/02.webp",
       "lec": "Left heart failure",
       "n": 2
      },
      {
-      "src": "files/slides/semio-cv-lhf/22.jpg",
+      "src": "files/slides/semio-cv-lhf/22.webp",
       "lec": "Left heart failure",
       "n": 22
      },
      {
-      "src": "files/slides/semio-cv-lhf/23.jpg",
+      "src": "files/slides/semio-cv-lhf/23.webp",
       "lec": "Left heart failure",
       "n": 23
      },
      {
-      "src": "files/slides/semio-cv-rhf/15.jpg",
+      "src": "files/slides/semio-cv-rhf/15.webp",
       "lec": "Right heart failure",
       "n": 15
      }
@@ -249,17 +249,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-lhf/06.jpg",
+      "src": "files/slides/semio-cv-lhf/06.webp",
       "lec": "Left heart failure",
       "n": 6
      },
      {
-      "src": "files/slides/semio-cv-lhf/15.jpg",
+      "src": "files/slides/semio-cv-lhf/15.webp",
       "lec": "Left heart failure",
       "n": 15
      },
      {
-      "src": "files/slides/semio-cv-lhf/21.jpg",
+      "src": "files/slides/semio-cv-lhf/21.webp",
       "lec": "Left heart failure",
       "n": 21
      }
@@ -301,22 +301,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-lhf/06.jpg",
+      "src": "files/slides/semio-cv-lhf/06.webp",
       "lec": "Left heart failure",
       "n": 6
      },
      {
-      "src": "files/slides/semio-cv-lhf/07.jpg",
+      "src": "files/slides/semio-cv-lhf/07.webp",
       "lec": "Left heart failure",
       "n": 7
      },
      {
-      "src": "files/slides/semio-cv-lhf/14.jpg",
+      "src": "files/slides/semio-cv-lhf/14.webp",
       "lec": "Left heart failure",
       "n": 14
      },
      {
-      "src": "files/slides/semio-cv-angina/05.jpg",
+      "src": "files/slides/semio-cv-angina/05.webp",
       "lec": "Angina pectoris",
       "n": 5
      }
@@ -358,27 +358,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-lhf/04.jpg",
+      "src": "files/slides/semio-cv-lhf/04.webp",
       "lec": "Left heart failure",
       "n": 4
      },
      {
-      "src": "files/slides/semio-cv-lhf/06.jpg",
+      "src": "files/slides/semio-cv-lhf/06.webp",
       "lec": "Left heart failure",
       "n": 6
      },
      {
-      "src": "files/slides/semio-cv-lhf/25.jpg",
+      "src": "files/slides/semio-cv-lhf/25.webp",
       "lec": "Left heart failure",
       "n": 25
      },
      {
-      "src": "files/slides/semio-cv-arrhythmia/16.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/16.webp",
       "lec": "Arrhythmias",
       "n": 16
      },
      {
-      "src": "files/slides/semio-cv-arrhythmia/27.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/27.webp",
       "lec": "Arrhythmias",
       "n": 27
      }
@@ -420,17 +420,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-lhf/10.jpg",
+      "src": "files/slides/semio-cv-lhf/10.webp",
       "lec": "Left heart failure",
       "n": 10
      },
      {
-      "src": "files/slides/semio-cv-lhf/11.jpg",
+      "src": "files/slides/semio-cv-lhf/11.webp",
       "lec": "Left heart failure",
       "n": 11
      },
      {
-      "src": "files/slides/semio-cv-lhf/16.jpg",
+      "src": "files/slides/semio-cv-lhf/16.webp",
       "lec": "Left heart failure",
       "n": 16
      }
@@ -466,22 +466,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-rhf/04.jpg",
+      "src": "files/slides/semio-cv-rhf/04.webp",
       "lec": "Right heart failure",
       "n": 4
      },
      {
-      "src": "files/slides/semio-cv-rhf/05.jpg",
+      "src": "files/slides/semio-cv-rhf/05.webp",
       "lec": "Right heart failure",
       "n": 5
      },
      {
-      "src": "files/slides/semio-cv-rhf/06.jpg",
+      "src": "files/slides/semio-cv-rhf/06.webp",
       "lec": "Right heart failure",
       "n": 6
      },
      {
-      "src": "files/slides/semio-cv-rhf/12.jpg",
+      "src": "files/slides/semio-cv-rhf/12.webp",
       "lec": "Right heart failure",
       "n": 12
      }
@@ -523,22 +523,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-rhf/08.jpg",
+      "src": "files/slides/semio-cv-rhf/08.webp",
       "lec": "Right heart failure",
       "n": 8
      },
      {
-      "src": "files/slides/semio-cv-rhf/09.jpg",
+      "src": "files/slides/semio-cv-rhf/09.webp",
       "lec": "Right heart failure",
       "n": 9
      },
      {
-      "src": "files/slides/semio-cv-rhf/12.jpg",
+      "src": "files/slides/semio-cv-rhf/12.webp",
       "lec": "Right heart failure",
       "n": 12
      },
      {
-      "src": "files/slides/semio-cv-rhf/13.jpg",
+      "src": "files/slides/semio-cv-rhf/13.webp",
       "lec": "Right heart failure",
       "n": 13
      }
@@ -580,22 +580,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-rhf/04.jpg",
+      "src": "files/slides/semio-cv-rhf/04.webp",
       "lec": "Right heart failure",
       "n": 4
      },
      {
-      "src": "files/slides/semio-cv-rhf/12.jpg",
+      "src": "files/slides/semio-cv-rhf/12.webp",
       "lec": "Right heart failure",
       "n": 12
      },
      {
-      "src": "files/slides/semio-cv-lhf/22.jpg",
+      "src": "files/slides/semio-cv-lhf/22.webp",
       "lec": "Left heart failure",
       "n": 22
      },
      {
-      "src": "files/slides/semio-cv-onsite/21.jpg",
+      "src": "files/slides/semio-cv-onsite/21.webp",
       "lec": "Cardiovascular on site revision",
       "n": 21
      }
@@ -637,12 +637,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-rhf/16.jpg",
+      "src": "files/slides/semio-cv-rhf/16.webp",
       "lec": "Right heart failure",
       "n": 16
      },
      {
-      "src": "files/slides/semio-cv-rhf/15.jpg",
+      "src": "files/slides/semio-cv-rhf/15.webp",
       "lec": "Right heart failure",
       "n": 15
      }
@@ -678,22 +678,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-angina/20.jpg",
+      "src": "files/slides/semio-cv-angina/20.webp",
       "lec": "Angina pectoris",
       "n": 20
      },
      {
-      "src": "files/slides/semio-cv-angina/21.jpg",
+      "src": "files/slides/semio-cv-angina/21.webp",
       "lec": "Angina pectoris",
       "n": 21
      },
      {
-      "src": "files/slides/semio-cv-angina/24.jpg",
+      "src": "files/slides/semio-cv-angina/24.webp",
       "lec": "Angina pectoris",
       "n": 24
      },
      {
-      "src": "files/slides/semio-cv-angina/15.jpg",
+      "src": "files/slides/semio-cv-angina/15.webp",
       "lec": "Angina pectoris",
       "n": 15
      }
@@ -735,37 +735,37 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-angina/13.jpg",
+      "src": "files/slides/semio-cv-angina/13.webp",
       "lec": "Angina pectoris",
       "n": 13
      },
      {
-      "src": "files/slides/semio-cv-angina/14.jpg",
+      "src": "files/slides/semio-cv-angina/14.webp",
       "lec": "Angina pectoris",
       "n": 14
      },
      {
-      "src": "files/slides/semio-cv-angina/17.jpg",
+      "src": "files/slides/semio-cv-angina/17.webp",
       "lec": "Angina pectoris",
       "n": 17
      },
      {
-      "src": "files/slides/semio-cv-angina/18.jpg",
+      "src": "files/slides/semio-cv-angina/18.webp",
       "lec": "Angina pectoris",
       "n": 18
      },
      {
-      "src": "files/slides/semio-cv-angina/19.jpg",
+      "src": "files/slides/semio-cv-angina/19.webp",
       "lec": "Angina pectoris",
       "n": 19
      },
      {
-      "src": "files/slides/semio-cv-revision/26.jpg",
+      "src": "files/slides/semio-cv-revision/26.webp",
       "lec": "Cardiovascular revision",
       "n": 26
      },
      {
-      "src": "files/slides/semio-cv-revision/27.jpg",
+      "src": "files/slides/semio-cv-revision/27.webp",
       "lec": "Cardiovascular revision",
       "n": 27
      }
@@ -807,32 +807,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-angina/07.jpg",
+      "src": "files/slides/semio-cv-angina/07.webp",
       "lec": "Angina pectoris",
       "n": 7
      },
      {
-      "src": "files/slides/semio-cv-angina/18.jpg",
+      "src": "files/slides/semio-cv-angina/18.webp",
       "lec": "Angina pectoris",
       "n": 18
      },
      {
-      "src": "files/slides/semio-cv-angina/20.jpg",
+      "src": "files/slides/semio-cv-angina/20.webp",
       "lec": "Angina pectoris",
       "n": 20
      },
      {
-      "src": "files/slides/semio-cv-onsite/23.jpg",
+      "src": "files/slides/semio-cv-onsite/23.webp",
       "lec": "Cardiovascular on site revision",
       "n": 23
      },
      {
-      "src": "files/slides/semio-cv-onsite/24.jpg",
+      "src": "files/slides/semio-cv-onsite/24.webp",
       "lec": "Cardiovascular on site revision",
       "n": 24
      },
      {
-      "src": "files/slides/semio-cv-onsite/25.jpg",
+      "src": "files/slides/semio-cv-onsite/25.webp",
       "lec": "Cardiovascular on site revision",
       "n": 25
      }
@@ -874,22 +874,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-angina/06.jpg",
+      "src": "files/slides/semio-cv-angina/06.webp",
       "lec": "Angina pectoris",
       "n": 6
      },
      {
-      "src": "files/slides/semio-cv-angina/17.jpg",
+      "src": "files/slides/semio-cv-angina/17.webp",
       "lec": "Angina pectoris",
       "n": 17
      },
      {
-      "src": "files/slides/semio-cv-angina/18.jpg",
+      "src": "files/slides/semio-cv-angina/18.webp",
       "lec": "Angina pectoris",
       "n": 18
      },
      {
-      "src": "files/slides/semio-cv-angina/20.jpg",
+      "src": "files/slides/semio-cv-angina/20.webp",
       "lec": "Angina pectoris",
       "n": 20
      }
@@ -931,17 +931,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-angina/06.jpg",
+      "src": "files/slides/semio-cv-angina/06.webp",
       "lec": "Angina pectoris",
       "n": 6
      },
      {
-      "src": "files/slides/semio-cv-angina/11.jpg",
+      "src": "files/slides/semio-cv-angina/11.webp",
       "lec": "Angina pectoris",
       "n": 11
      },
      {
-      "src": "files/slides/semio-cv-angina/12.jpg",
+      "src": "files/slides/semio-cv-angina/12.webp",
       "lec": "Angina pectoris",
       "n": 12
      }
@@ -977,37 +977,37 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-arrhythmia/17.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/17.webp",
       "lec": "Arrhythmias",
       "n": 17
      },
      {
-      "src": "files/slides/semio-cv-arrhythmia/18.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/18.webp",
       "lec": "Arrhythmias",
       "n": 18
      },
      {
-      "src": "files/slides/semio-cv-arrhythmia/27.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/27.webp",
       "lec": "Arrhythmias",
       "n": 27
      },
      {
-      "src": "files/slides/semio-cv-onsite/19.jpg",
+      "src": "files/slides/semio-cv-onsite/19.webp",
       "lec": "Cardiovascular on site revision",
       "n": 19
      },
      {
-      "src": "files/slides/semio-cv-onsite/20.jpg",
+      "src": "files/slides/semio-cv-onsite/20.webp",
       "lec": "Cardiovascular on site revision",
       "n": 20
      },
      {
-      "src": "files/slides/semio-cv-onsite/21.jpg",
+      "src": "files/slides/semio-cv-onsite/21.webp",
       "lec": "Cardiovascular on site revision",
       "n": 21
      },
      {
-      "src": "files/slides/semio-cv-onsite/25.jpg",
+      "src": "files/slides/semio-cv-onsite/25.webp",
       "lec": "Cardiovascular on site revision",
       "n": 25
      }
@@ -1049,27 +1049,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-arrhythmia/16.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/16.webp",
       "lec": "Arrhythmias",
       "n": 16
      },
      {
-      "src": "files/slides/semio-cv-arrhythmia/19.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/19.webp",
       "lec": "Arrhythmias",
       "n": 19
      },
      {
-      "src": "files/slides/semio-cv-arrhythmia/20.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/20.webp",
       "lec": "Arrhythmias",
       "n": 20
      },
      {
-      "src": "files/slides/semio-cv-arrhythmia/21.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/21.webp",
       "lec": "Arrhythmias",
       "n": 21
      },
      {
-      "src": "files/slides/semio-cv-arrhythmia/23.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/23.webp",
       "lec": "Arrhythmias",
       "n": 23
      }
@@ -1111,27 +1111,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-arrhythmia/11.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/11.webp",
       "lec": "Arrhythmias",
       "n": 11
      },
      {
-      "src": "files/slides/semio-cv-arrhythmia/12.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/12.webp",
       "lec": "Arrhythmias",
       "n": 12
      },
      {
-      "src": "files/slides/semio-cv-arrhythmia/16.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/16.webp",
       "lec": "Arrhythmias",
       "n": 16
      },
      {
-      "src": "files/slides/semio-cv-arrhythmia/26.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/26.webp",
       "lec": "Arrhythmias",
       "n": 26
      },
      {
-      "src": "files/slides/semio-cv-arrhythmia/27.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/27.webp",
       "lec": "Arrhythmias",
       "n": 27
      }
@@ -1173,17 +1173,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-arrhythmia/26.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/26.webp",
       "lec": "Arrhythmias",
       "n": 26
      },
      {
-      "src": "files/slides/semio-cv-arrhythmia/27.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/27.webp",
       "lec": "Arrhythmias",
       "n": 27
      },
      {
-      "src": "files/slides/semio-cv-arrhythmia/28.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/28.webp",
       "lec": "Arrhythmias",
       "n": 28
      }
@@ -1225,27 +1225,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-arrhythmia/05.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/05.webp",
       "lec": "Arrhythmias",
       "n": 5
      },
      {
-      "src": "files/slides/semio-cv-arrhythmia/16.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/16.webp",
       "lec": "Arrhythmias",
       "n": 16
      },
      {
-      "src": "files/slides/semio-cv-arrhythmia/17.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/17.webp",
       "lec": "Arrhythmias",
       "n": 17
      },
      {
-      "src": "files/slides/semio-cv-arrhythmia/27.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/27.webp",
       "lec": "Arrhythmias",
       "n": 27
      },
      {
-      "src": "files/slides/semio-cv-lhf/25.jpg",
+      "src": "files/slides/semio-cv-lhf/25.webp",
       "lec": "Left heart failure",
       "n": 25
      }
@@ -1281,27 +1281,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-onsite/14.jpg",
+      "src": "files/slides/semio-cv-onsite/14.webp",
       "lec": "Cardiovascular on site revision",
       "n": 14
      },
      {
-      "src": "files/slides/semio-cv-onsite/16.jpg",
+      "src": "files/slides/semio-cv-onsite/16.webp",
       "lec": "Cardiovascular on site revision",
       "n": 16
      },
      {
-      "src": "files/slides/semio-cv-onsite/23.jpg",
+      "src": "files/slides/semio-cv-onsite/23.webp",
       "lec": "Cardiovascular on site revision",
       "n": 23
      },
      {
-      "src": "files/slides/semio-cv-onsite/24.jpg",
+      "src": "files/slides/semio-cv-onsite/24.webp",
       "lec": "Cardiovascular on site revision",
       "n": 24
      },
      {
-      "src": "files/slides/semio-cv-onsite/25.jpg",
+      "src": "files/slides/semio-cv-onsite/25.webp",
       "lec": "Cardiovascular on site revision",
       "n": 25
      }
@@ -1343,17 +1343,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-onsite/05.jpg",
+      "src": "files/slides/semio-cv-onsite/05.webp",
       "lec": "Cardiovascular on site revision",
       "n": 5
      },
      {
-      "src": "files/slides/semio-cv-onsite/06.jpg",
+      "src": "files/slides/semio-cv-onsite/06.webp",
       "lec": "Cardiovascular on site revision",
       "n": 6
      },
      {
-      "src": "files/slides/semio-cv-onsite/07.jpg",
+      "src": "files/slides/semio-cv-onsite/07.webp",
       "lec": "Cardiovascular on site revision",
       "n": 7
      }
@@ -1395,17 +1395,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-onsite/09.jpg",
+      "src": "files/slides/semio-cv-onsite/09.webp",
       "lec": "Cardiovascular on site revision",
       "n": 9
      },
      {
-      "src": "files/slides/semio-cv-onsite/10.jpg",
+      "src": "files/slides/semio-cv-onsite/10.webp",
       "lec": "Cardiovascular on site revision",
       "n": 10
      },
      {
-      "src": "files/slides/semio-cv-angina/20.jpg",
+      "src": "files/slides/semio-cv-angina/20.webp",
       "lec": "Angina pectoris",
       "n": 20
      }
@@ -1442,17 +1442,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-revision/17.jpg",
+      "src": "files/slides/semio-cv-revision/17.webp",
       "lec": "Cardiovascular revision",
       "n": 17
      },
      {
-      "src": "files/slides/semio-cv-revision/20.jpg",
+      "src": "files/slides/semio-cv-revision/20.webp",
       "lec": "Cardiovascular revision",
       "n": 20
      },
      {
-      "src": "files/slides/semio-cv-revision/21.jpg",
+      "src": "files/slides/semio-cv-revision/21.webp",
       "lec": "Cardiovascular revision",
       "n": 21
      }
@@ -1495,22 +1495,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-revision/28.jpg",
+      "src": "files/slides/semio-cv-revision/28.webp",
       "lec": "Cardiovascular revision",
       "n": 28
      },
      {
-      "src": "files/slides/semio-cv-revision/27.jpg",
+      "src": "files/slides/semio-cv-revision/27.webp",
       "lec": "Cardiovascular revision",
       "n": 27
      },
      {
-      "src": "files/slides/semio-cv-revision/26.jpg",
+      "src": "files/slides/semio-cv-revision/26.webp",
       "lec": "Cardiovascular revision",
       "n": 26
      },
      {
-      "src": "files/slides/semio-cv-angina/27.jpg",
+      "src": "files/slides/semio-cv-angina/27.webp",
       "lec": "Angina pectoris",
       "n": 27
      }
@@ -1552,17 +1552,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-revision/15.jpg",
+      "src": "files/slides/semio-cv-revision/15.webp",
       "lec": "Cardiovascular revision",
       "n": 15
      },
      {
-      "src": "files/slides/semio-cv-revision/27.jpg",
+      "src": "files/slides/semio-cv-revision/27.webp",
       "lec": "Cardiovascular revision",
       "n": 27
      },
      {
-      "src": "files/slides/semio-cv-angina/10.jpg",
+      "src": "files/slides/semio-cv-angina/10.webp",
       "lec": "Angina pectoris",
       "n": 10
      }

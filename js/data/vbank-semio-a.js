@@ -26,22 +26,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-symptoms/37.jpg",
+      "src": "files/slides/semio-resp-symptoms/37.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 37
      },
      {
-      "src": "files/slides/semio-resp-symptoms/38.jpg",
+      "src": "files/slides/semio-resp-symptoms/38.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 38
      },
      {
-      "src": "files/slides/semio-resp-symptoms/39.jpg",
+      "src": "files/slides/semio-resp-symptoms/39.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 39
      },
      {
-      "src": "files/slides/semio-resp-symptoms/44.jpg",
+      "src": "files/slides/semio-resp-symptoms/44.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 44
      }
@@ -83,17 +83,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-symptoms/25.jpg",
+      "src": "files/slides/semio-resp-symptoms/25.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 25
      },
      {
-      "src": "files/slides/semio-resp-symptoms/26.jpg",
+      "src": "files/slides/semio-resp-symptoms/26.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 26
      },
      {
-      "src": "files/slides/semio-resp-symptoms/27.jpg",
+      "src": "files/slides/semio-resp-symptoms/27.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 27
      }
@@ -135,27 +135,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-symptoms/30.jpg",
+      "src": "files/slides/semio-resp-symptoms/30.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 30
      },
      {
-      "src": "files/slides/semio-resp-symptoms/31.jpg",
+      "src": "files/slides/semio-resp-symptoms/31.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 31
      },
      {
-      "src": "files/slides/semio-resp-symptoms/33.jpg",
+      "src": "files/slides/semio-resp-symptoms/33.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 33
      },
      {
-      "src": "files/slides/semio-resp-symptoms/21.jpg",
+      "src": "files/slides/semio-resp-symptoms/21.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 21
      },
      {
-      "src": "files/slides/semio-resp-symptoms/25.jpg",
+      "src": "files/slides/semio-resp-symptoms/25.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 25
      }
@@ -197,17 +197,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-symptoms/07.jpg",
+      "src": "files/slides/semio-resp-symptoms/07.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 7
      },
      {
-      "src": "files/slides/semio-resp-symptoms/13.jpg",
+      "src": "files/slides/semio-resp-symptoms/13.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 13
      },
      {
-      "src": "files/slides/semio-resp-symptoms/61.jpg",
+      "src": "files/slides/semio-resp-symptoms/61.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 61
      }
@@ -249,27 +249,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-symptoms/22.jpg",
+      "src": "files/slides/semio-resp-symptoms/22.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 22
      },
      {
-      "src": "files/slides/semio-resp-symptoms/23.jpg",
+      "src": "files/slides/semio-resp-symptoms/23.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 23
      },
      {
-      "src": "files/slides/semio-resp-symptoms/26.jpg",
+      "src": "files/slides/semio-resp-symptoms/26.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 26
      },
      {
-      "src": "files/slides/semio-resp-symptoms/17.jpg",
+      "src": "files/slides/semio-resp-symptoms/17.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 17
      },
      {
-      "src": "files/slides/semio-resp-symptoms/10.jpg",
+      "src": "files/slides/semio-resp-symptoms/10.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 10
      }
@@ -311,17 +311,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-symptoms/47.jpg",
+      "src": "files/slides/semio-resp-symptoms/47.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 47
      },
      {
-      "src": "files/slides/semio-resp-symptoms/48.jpg",
+      "src": "files/slides/semio-resp-symptoms/48.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 48
      },
      {
-      "src": "files/slides/semio-resp-symptoms/57.jpg",
+      "src": "files/slides/semio-resp-symptoms/57.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 57
      }
@@ -363,12 +363,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-symptoms/75.jpg",
+      "src": "files/slides/semio-resp-symptoms/75.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 75
      },
      {
-      "src": "files/slides/semio-resp-symptoms/71.jpg",
+      "src": "files/slides/semio-resp-symptoms/71.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 71
      }
@@ -410,17 +410,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-symptoms/40.jpg",
+      "src": "files/slides/semio-resp-symptoms/40.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 40
      },
      {
-      "src": "files/slides/semio-resp-symptoms/41.jpg",
+      "src": "files/slides/semio-resp-symptoms/41.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 41
      },
      {
-      "src": "files/slides/semio-resp-symptoms/42.jpg",
+      "src": "files/slides/semio-resp-symptoms/42.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 42
      }
@@ -457,27 +457,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-symptoms/69.jpg",
+      "src": "files/slides/semio-resp-symptoms/69.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 69
      },
      {
-      "src": "files/slides/semio-resp-symptoms/70.jpg",
+      "src": "files/slides/semio-resp-symptoms/70.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 70
      },
      {
-      "src": "files/slides/semio-resp-symptoms/17.jpg",
+      "src": "files/slides/semio-resp-symptoms/17.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 17
      },
      {
-      "src": "files/slides/semio-resp-exam/40.jpg",
+      "src": "files/slides/semio-resp-exam/40.webp",
       "lec": "Respiratory clinical examination",
       "n": 40
      },
      {
-      "src": "files/slides/semio-resp-exam/22.jpg",
+      "src": "files/slides/semio-resp-exam/22.webp",
       "lec": "Respiratory clinical examination",
       "n": 22
      }
@@ -520,32 +520,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-exam/28.jpg",
+      "src": "files/slides/semio-resp-exam/28.webp",
       "lec": "Respiratory clinical examination",
       "n": 28
      },
      {
-      "src": "files/slides/semio-resp-exam/29.jpg",
+      "src": "files/slides/semio-resp-exam/29.webp",
       "lec": "Respiratory clinical examination",
       "n": 29
      },
      {
-      "src": "files/slides/semio-resp-syndromes/71.jpg",
+      "src": "files/slides/semio-resp-syndromes/71.webp",
       "lec": "Thoracic syndromes",
       "n": 71
      },
      {
-      "src": "files/slides/semio-resp-syndromes/66.jpg",
+      "src": "files/slides/semio-resp-syndromes/66.webp",
       "lec": "Thoracic syndromes",
       "n": 66
      },
      {
-      "src": "files/slides/semio-resp-syndromes/75.jpg",
+      "src": "files/slides/semio-resp-syndromes/75.webp",
       "lec": "Thoracic syndromes",
       "n": 75
      },
      {
-      "src": "files/slides/semio-resp-symptoms/12.jpg",
+      "src": "files/slides/semio-resp-symptoms/12.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 12
      }
@@ -587,27 +587,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-exam/21.jpg",
+      "src": "files/slides/semio-resp-exam/21.webp",
       "lec": "Respiratory clinical examination",
       "n": 21
      },
      {
-      "src": "files/slides/semio-resp-exam/22.jpg",
+      "src": "files/slides/semio-resp-exam/22.webp",
       "lec": "Respiratory clinical examination",
       "n": 22
      },
      {
-      "src": "files/slides/semio-resp-exam/24.jpg",
+      "src": "files/slides/semio-resp-exam/24.webp",
       "lec": "Respiratory clinical examination",
       "n": 24
      },
      {
-      "src": "files/slides/semio-resp-exam/25.jpg",
+      "src": "files/slides/semio-resp-exam/25.webp",
       "lec": "Respiratory clinical examination",
       "n": 25
      },
      {
-      "src": "files/slides/semio-resp-exam/27.jpg",
+      "src": "files/slides/semio-resp-exam/27.webp",
       "lec": "Respiratory clinical examination",
       "n": 27
      }
@@ -650,27 +650,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-exam/41.jpg",
+      "src": "files/slides/semio-resp-exam/41.webp",
       "lec": "Respiratory clinical examination",
       "n": 41
      },
      {
-      "src": "files/slides/semio-resp-exam/40.jpg",
+      "src": "files/slides/semio-resp-exam/40.webp",
       "lec": "Respiratory clinical examination",
       "n": 40
      },
      {
-      "src": "files/slides/semio-resp-exam/39.jpg",
+      "src": "files/slides/semio-resp-exam/39.webp",
       "lec": "Respiratory clinical examination",
       "n": 39
      },
      {
-      "src": "files/slides/semio-resp-exam/42.jpg",
+      "src": "files/slides/semio-resp-exam/42.webp",
       "lec": "Respiratory clinical examination",
       "n": 42
      },
      {
-      "src": "files/slides/semio-resp-symptoms/75.jpg",
+      "src": "files/slides/semio-resp-symptoms/75.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 75
      }
@@ -712,17 +712,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-exam/32.jpg",
+      "src": "files/slides/semio-resp-exam/32.webp",
       "lec": "Respiratory clinical examination",
       "n": 32
      },
      {
-      "src": "files/slides/semio-resp-exam/40.jpg",
+      "src": "files/slides/semio-resp-exam/40.webp",
       "lec": "Respiratory clinical examination",
       "n": 40
      },
      {
-      "src": "files/slides/semio-resp-exam/41.jpg",
+      "src": "files/slides/semio-resp-exam/41.webp",
       "lec": "Respiratory clinical examination",
       "n": 41
      }
@@ -764,17 +764,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-exam/40.jpg",
+      "src": "files/slides/semio-resp-exam/40.webp",
       "lec": "Respiratory clinical examination",
       "n": 40
      },
      {
-      "src": "files/slides/semio-resp-exam/42.jpg",
+      "src": "files/slides/semio-resp-exam/42.webp",
       "lec": "Respiratory clinical examination",
       "n": 42
      },
      {
-      "src": "files/slides/semio-resp-exam/35.jpg",
+      "src": "files/slides/semio-resp-exam/35.webp",
       "lec": "Respiratory clinical examination",
       "n": 35
      }
@@ -817,22 +817,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-exam/31.jpg",
+      "src": "files/slides/semio-resp-exam/31.webp",
       "lec": "Respiratory clinical examination",
       "n": 31
      },
      {
-      "src": "files/slides/semio-resp-exam/35.jpg",
+      "src": "files/slides/semio-resp-exam/35.webp",
       "lec": "Respiratory clinical examination",
       "n": 35
      },
      {
-      "src": "files/slides/semio-resp-exam/42.jpg",
+      "src": "files/slides/semio-resp-exam/42.webp",
       "lec": "Respiratory clinical examination",
       "n": 42
      },
      {
-      "src": "files/slides/semio-resp-syndromes/27.jpg",
+      "src": "files/slides/semio-resp-syndromes/27.webp",
       "lec": "Thoracic syndromes",
       "n": 27
      }
@@ -874,22 +874,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-exam/41.jpg",
+      "src": "files/slides/semio-resp-exam/41.webp",
       "lec": "Respiratory clinical examination",
       "n": 41
      },
      {
-      "src": "files/slides/semio-resp-exam/43.jpg",
+      "src": "files/slides/semio-resp-exam/43.webp",
       "lec": "Respiratory clinical examination",
       "n": 43
      },
      {
-      "src": "files/slides/semio-resp-exam/44.jpg",
+      "src": "files/slides/semio-resp-exam/44.webp",
       "lec": "Respiratory clinical examination",
       "n": 44
      },
      {
-      "src": "files/slides/semio-resp-symptoms/59.jpg",
+      "src": "files/slides/semio-resp-symptoms/59.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 59
      }
@@ -926,32 +926,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-syndromes/65.jpg",
+      "src": "files/slides/semio-resp-syndromes/65.webp",
       "lec": "Thoracic syndromes",
       "n": 65
      },
      {
-      "src": "files/slides/semio-resp-syndromes/66.jpg",
+      "src": "files/slides/semio-resp-syndromes/66.webp",
       "lec": "Thoracic syndromes",
       "n": 66
      },
      {
-      "src": "files/slides/semio-resp-syndromes/67.jpg",
+      "src": "files/slides/semio-resp-syndromes/67.webp",
       "lec": "Thoracic syndromes",
       "n": 67
      },
      {
-      "src": "files/slides/semio-resp-syndromes/70.jpg",
+      "src": "files/slides/semio-resp-syndromes/70.webp",
       "lec": "Thoracic syndromes",
       "n": 70
      },
      {
-      "src": "files/slides/semio-resp-exam/18.jpg",
+      "src": "files/slides/semio-resp-exam/18.webp",
       "lec": "Respiratory clinical examination",
       "n": 18
      },
      {
-      "src": "files/slides/semio-resp-exam/19.jpg",
+      "src": "files/slides/semio-resp-exam/19.webp",
       "lec": "Respiratory clinical examination",
       "n": 19
      }
@@ -993,17 +993,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-syndromes/72.jpg",
+      "src": "files/slides/semio-resp-syndromes/72.webp",
       "lec": "Thoracic syndromes",
       "n": 72
      },
      {
-      "src": "files/slides/semio-resp-syndromes/66.jpg",
+      "src": "files/slides/semio-resp-syndromes/66.webp",
       "lec": "Thoracic syndromes",
       "n": 66
      },
      {
-      "src": "files/slides/semio-resp-syndromes/67.jpg",
+      "src": "files/slides/semio-resp-syndromes/67.webp",
       "lec": "Thoracic syndromes",
       "n": 67
      }
@@ -1045,27 +1045,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-syndromes/04.jpg",
+      "src": "files/slides/semio-resp-syndromes/04.webp",
       "lec": "Thoracic syndromes",
       "n": 4
      },
      {
-      "src": "files/slides/semio-resp-syndromes/05.jpg",
+      "src": "files/slides/semio-resp-syndromes/05.webp",
       "lec": "Thoracic syndromes",
       "n": 5
      },
      {
-      "src": "files/slides/semio-resp-syndromes/37.jpg",
+      "src": "files/slides/semio-resp-syndromes/37.webp",
       "lec": "Thoracic syndromes",
       "n": 37
      },
      {
-      "src": "files/slides/semio-resp-syndromes/27.jpg",
+      "src": "files/slides/semio-resp-syndromes/27.webp",
       "lec": "Thoracic syndromes",
       "n": 27
      },
      {
-      "src": "files/slides/semio-resp-syndromes/52.jpg",
+      "src": "files/slides/semio-resp-syndromes/52.webp",
       "lec": "Thoracic syndromes",
       "n": 52
      }
@@ -1107,22 +1107,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-syndromes/06.jpg",
+      "src": "files/slides/semio-resp-syndromes/06.webp",
       "lec": "Thoracic syndromes",
       "n": 6
      },
      {
-      "src": "files/slides/semio-resp-syndromes/09.jpg",
+      "src": "files/slides/semio-resp-syndromes/09.webp",
       "lec": "Thoracic syndromes",
       "n": 9
      },
      {
-      "src": "files/slides/semio-resp-syndromes/42.jpg",
+      "src": "files/slides/semio-resp-syndromes/42.webp",
       "lec": "Thoracic syndromes",
       "n": 42
      },
      {
-      "src": "files/slides/semio-resp-exam/07.jpg",
+      "src": "files/slides/semio-resp-exam/07.webp",
       "lec": "Respiratory clinical examination",
       "n": 7
      }
@@ -1164,22 +1164,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-syndromes/40.jpg",
+      "src": "files/slides/semio-resp-syndromes/40.webp",
       "lec": "Thoracic syndromes",
       "n": 40
      },
      {
-      "src": "files/slides/semio-resp-syndromes/41.jpg",
+      "src": "files/slides/semio-resp-syndromes/41.webp",
       "lec": "Thoracic syndromes",
       "n": 41
      },
      {
-      "src": "files/slides/semio-resp-syndromes/42.jpg",
+      "src": "files/slides/semio-resp-syndromes/42.webp",
       "lec": "Thoracic syndromes",
       "n": 42
      },
      {
-      "src": "files/slides/semio-resp-syndromes/43.jpg",
+      "src": "files/slides/semio-resp-syndromes/43.webp",
       "lec": "Thoracic syndromes",
       "n": 43
      }
@@ -1221,32 +1221,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-syndromes/33.jpg",
+      "src": "files/slides/semio-resp-syndromes/33.webp",
       "lec": "Thoracic syndromes",
       "n": 33
      },
      {
-      "src": "files/slides/semio-resp-syndromes/34.jpg",
+      "src": "files/slides/semio-resp-syndromes/34.webp",
       "lec": "Thoracic syndromes",
       "n": 34
      },
      {
-      "src": "files/slides/semio-resp-syndromes/35.jpg",
+      "src": "files/slides/semio-resp-syndromes/35.webp",
       "lec": "Thoracic syndromes",
       "n": 35
      },
      {
-      "src": "files/slides/semio-resp-syndromes/28.jpg",
+      "src": "files/slides/semio-resp-syndromes/28.webp",
       "lec": "Thoracic syndromes",
       "n": 28
      },
      {
-      "src": "files/slides/semio-resp-syndromes/38.jpg",
+      "src": "files/slides/semio-resp-syndromes/38.webp",
       "lec": "Thoracic syndromes",
       "n": 38
      },
      {
-      "src": "files/slides/semio-resp-syndromes/39.jpg",
+      "src": "files/slides/semio-resp-syndromes/39.webp",
       "lec": "Thoracic syndromes",
       "n": 39
      }
@@ -1288,17 +1288,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-syndromes/22.jpg",
+      "src": "files/slides/semio-resp-syndromes/22.webp",
       "lec": "Thoracic syndromes",
       "n": 22
      },
      {
-      "src": "files/slides/semio-resp-syndromes/23.jpg",
+      "src": "files/slides/semio-resp-syndromes/23.webp",
       "lec": "Thoracic syndromes",
       "n": 23
      },
      {
-      "src": "files/slides/semio-resp-syndromes/24.jpg",
+      "src": "files/slides/semio-resp-syndromes/24.webp",
       "lec": "Thoracic syndromes",
       "n": 24
      }
@@ -1341,37 +1341,37 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-syndromes/37.jpg",
+      "src": "files/slides/semio-resp-syndromes/37.webp",
       "lec": "Thoracic syndromes",
       "n": 37
      },
      {
-      "src": "files/slides/semio-resp-syndromes/38.jpg",
+      "src": "files/slides/semio-resp-syndromes/38.webp",
       "lec": "Thoracic syndromes",
       "n": 38
      },
      {
-      "src": "files/slides/semio-resp-syndromes/39.jpg",
+      "src": "files/slides/semio-resp-syndromes/39.webp",
       "lec": "Thoracic syndromes",
       "n": 39
      },
      {
-      "src": "files/slides/semio-resp-syndromes/42.jpg",
+      "src": "files/slides/semio-resp-syndromes/42.webp",
       "lec": "Thoracic syndromes",
       "n": 42
      },
      {
-      "src": "files/slides/semio-resp-syndromes/43.jpg",
+      "src": "files/slides/semio-resp-syndromes/43.webp",
       "lec": "Thoracic syndromes",
       "n": 43
      },
      {
-      "src": "files/slides/semio-resp-syndromes/06.jpg",
+      "src": "files/slides/semio-resp-syndromes/06.webp",
       "lec": "Thoracic syndromes",
       "n": 6
      },
      {
-      "src": "files/slides/semio-resp-symptoms/57.jpg",
+      "src": "files/slides/semio-resp-symptoms/57.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 57
      }
@@ -1408,27 +1408,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-syndromes/46.jpg",
+      "src": "files/slides/semio-resp-syndromes/46.webp",
       "lec": "Thoracic syndromes",
       "n": 46
      },
      {
-      "src": "files/slides/semio-resp-syndromes/26.jpg",
+      "src": "files/slides/semio-resp-syndromes/26.webp",
       "lec": "Thoracic syndromes",
       "n": 26
      },
      {
-      "src": "files/slides/semio-resp-syndromes/27.jpg",
+      "src": "files/slides/semio-resp-syndromes/27.webp",
       "lec": "Thoracic syndromes",
       "n": 27
      },
      {
-      "src": "files/slides/semio-resp-exam/13.jpg",
+      "src": "files/slides/semio-resp-exam/13.webp",
       "lec": "Respiratory clinical examination",
       "n": 13
      },
      {
-      "src": "files/slides/semio-resp-symptoms/75.jpg",
+      "src": "files/slides/semio-resp-symptoms/75.webp",
       "lec": "Respiratory clinical symptoms",
       "n": 75
      }
@@ -1464,22 +1464,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-resp-syndromes/51.jpg",
+      "src": "files/slides/semio-resp-syndromes/51.webp",
       "lec": "Thoracic syndromes",
       "n": 51
      },
      {
-      "src": "files/slides/semio-resp-syndromes/52.jpg",
+      "src": "files/slides/semio-resp-syndromes/52.webp",
       "lec": "Thoracic syndromes",
       "n": 52
      },
      {
-      "src": "files/slides/semio-resp-syndromes/53.jpg",
+      "src": "files/slides/semio-resp-syndromes/53.webp",
       "lec": "Thoracic syndromes",
       "n": 53
      },
      {
-      "src": "files/slides/semio-resp-syndromes/33.jpg",
+      "src": "files/slides/semio-resp-syndromes/33.webp",
       "lec": "Thoracic syndromes",
       "n": 33
      }

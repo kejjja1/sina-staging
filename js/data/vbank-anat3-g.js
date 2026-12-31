@@ -26,32 +26,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply/34.jpg",
+      "src": "files/slides/anat3-blood-supply/34.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 34
      },
      {
-      "src": "files/slides/anat3-blood-supply/37.jpg",
+      "src": "files/slides/anat3-blood-supply/37.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 37
      },
      {
-      "src": "files/slides/anat3-blood-supply/38.jpg",
+      "src": "files/slides/anat3-blood-supply/38.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 38
      },
      {
-      "src": "files/slides/anat3-blood-supply/39.jpg",
+      "src": "files/slides/anat3-blood-supply/39.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 39
      },
      {
-      "src": "files/slides/anat3-blood-supply/41.jpg",
+      "src": "files/slides/anat3-blood-supply/41.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 41
      },
      {
-      "src": "files/slides/anat3-blood-supply/42.jpg",
+      "src": "files/slides/anat3-blood-supply/42.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 42
      }
@@ -93,22 +93,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply/45.jpg",
+      "src": "files/slides/anat3-blood-supply/45.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 45
      },
      {
-      "src": "files/slides/anat3-blood-supply/46.jpg",
+      "src": "files/slides/anat3-blood-supply/46.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 46
      },
      {
-      "src": "files/slides/anat3-blood-supply/47.jpg",
+      "src": "files/slides/anat3-blood-supply/47.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 47
      },
      {
-      "src": "files/slides/anat3-blood-supply/48.jpg",
+      "src": "files/slides/anat3-blood-supply/48.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 48
      }
@@ -150,17 +150,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/32.jpg",
+      "src": "files/slides/anat3-ear-1/32.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 32
      },
      {
-      "src": "files/slides/anat3-ear-1/41.jpg",
+      "src": "files/slides/anat3-ear-1/41.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 41
      },
      {
-      "src": "files/slides/anat3-ear-1/42.jpg",
+      "src": "files/slides/anat3-ear-1/42.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 42
      }
@@ -202,22 +202,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/40.jpg",
+      "src": "files/slides/anat3-ear-1/40.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 40
      },
      {
-      "src": "files/slides/anat3-ear-1/41.jpg",
+      "src": "files/slides/anat3-ear-1/41.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 41
      },
      {
-      "src": "files/slides/anat3-ear-1/42.jpg",
+      "src": "files/slides/anat3-ear-1/42.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 42
      },
      {
-      "src": "files/slides/anat3-ear-1/43.jpg",
+      "src": "files/slides/anat3-ear-1/43.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 43
      }
@@ -259,17 +259,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-2/22.jpg",
+      "src": "files/slides/anat3-ear-2/22.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 22
      },
      {
-      "src": "files/slides/anat3-ear-2/33.jpg",
+      "src": "files/slides/anat3-ear-2/33.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 33
      },
      {
-      "src": "files/slides/anat3-ear-2/35.jpg",
+      "src": "files/slides/anat3-ear-2/35.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 35
      }
@@ -311,22 +311,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-2/16.jpg",
+      "src": "files/slides/anat3-ear-2/16.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 16
      },
      {
-      "src": "files/slides/anat3-ear-2/18.jpg",
+      "src": "files/slides/anat3-ear-2/18.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 18
      },
      {
-      "src": "files/slides/anat3-ear-2/22.jpg",
+      "src": "files/slides/anat3-ear-2/22.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 22
      },
      {
-      "src": "files/slides/anat3-ear-2/34.jpg",
+      "src": "files/slides/anat3-ear-2/34.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 34
      }
@@ -368,17 +368,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-face-osteology/14.jpg",
+      "src": "files/slides/anat3-face-osteology/14.webp",
       "lec": "Osteology of the face",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-face-osteology/21.jpg",
+      "src": "files/slides/anat3-face-osteology/21.webp",
       "lec": "Osteology of the face",
       "n": 21
      },
      {
-      "src": "files/slides/anat3-face-osteology/22.jpg",
+      "src": "files/slides/anat3-face-osteology/22.webp",
       "lec": "Osteology of the face",
       "n": 22
      }
@@ -421,27 +421,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-face-osteology/06.jpg",
+      "src": "files/slides/anat3-face-osteology/06.webp",
       "lec": "Osteology of the face",
       "n": 6
      },
      {
-      "src": "files/slides/anat3-face-osteology/12.jpg",
+      "src": "files/slides/anat3-face-osteology/12.webp",
       "lec": "Osteology of the face",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-nasal-cavity/14.jpg",
+      "src": "files/slides/anat3-nasal-cavity/14.webp",
       "lec": "Anatomy of the nasal cavity",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-nasal-cavity/21.jpg",
+      "src": "files/slides/anat3-nasal-cavity/21.webp",
       "lec": "Anatomy of the nasal cavity",
       "n": 21
      },
      {
-      "src": "files/slides/anat3-nasal-cavity/39.jpg",
+      "src": "files/slides/anat3-nasal-cavity/39.webp",
       "lec": "Anatomy of the nasal cavity",
       "n": 39
      }
@@ -483,17 +483,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-facial-muscles/34.jpg",
+      "src": "files/slides/anat3-facial-muscles/34.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 34
      },
      {
-      "src": "files/slides/anat3-facial-muscles/41.jpg",
+      "src": "files/slides/anat3-facial-muscles/41.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 41
      },
      {
-      "src": "files/slides/anat3-facial-muscles/43.jpg",
+      "src": "files/slides/anat3-facial-muscles/43.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 43
      }
@@ -535,17 +535,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-facial-muscles/05.jpg",
+      "src": "files/slides/anat3-facial-muscles/05.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 5
      },
      {
-      "src": "files/slides/anat3-facial-muscles/23.jpg",
+      "src": "files/slides/anat3-facial-muscles/23.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-facial-muscles/24.jpg",
+      "src": "files/slides/anat3-facial-muscles/24.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 24
      }
@@ -581,12 +581,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/37.jpg",
+      "src": "files/slides/anat3-larynx/37.webp",
       "lec": "Anatomy of the larynx",
       "n": 37
      },
      {
-      "src": "files/slides/anat3-larynx/55.jpg",
+      "src": "files/slides/anat3-larynx/55.webp",
       "lec": "Anatomy of the larynx",
       "n": 55
      }
@@ -629,22 +629,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/37.jpg",
+      "src": "files/slides/anat3-larynx/37.webp",
       "lec": "Anatomy of the larynx",
       "n": 37
      },
      {
-      "src": "files/slides/anat3-larynx/55.jpg",
+      "src": "files/slides/anat3-larynx/55.webp",
       "lec": "Anatomy of the larynx",
       "n": 55
      },
      {
-      "src": "files/slides/anat3-thyroid/31.jpg",
+      "src": "files/slides/anat3-thyroid/31.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 31
      },
      {
-      "src": "files/slides/anat3-thyroid/32.jpg",
+      "src": "files/slides/anat3-thyroid/32.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 32
      }
@@ -686,17 +686,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-nasal-cavity/13.jpg",
+      "src": "files/slides/anat3-nasal-cavity/13.webp",
       "lec": "Anatomy of the nasal cavity",
       "n": 13
      },
      {
-      "src": "files/slides/anat3-nasal-cavity/16.jpg",
+      "src": "files/slides/anat3-nasal-cavity/16.webp",
       "lec": "Anatomy of the nasal cavity",
       "n": 16
      },
      {
-      "src": "files/slides/anat3-nasal-cavity/19.jpg",
+      "src": "files/slides/anat3-nasal-cavity/19.webp",
       "lec": "Anatomy of the nasal cavity",
       "n": 19
      }
@@ -738,17 +738,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-nasal-cavity/36.jpg",
+      "src": "files/slides/anat3-nasal-cavity/36.webp",
       "lec": "Anatomy of the nasal cavity",
       "n": 36
      },
      {
-      "src": "files/slides/anat3-nasal-cavity/37.jpg",
+      "src": "files/slides/anat3-nasal-cavity/37.webp",
       "lec": "Anatomy of the nasal cavity",
       "n": 37
      },
      {
-      "src": "files/slides/anat3-nasal-cavity/56.jpg",
+      "src": "files/slides/anat3-nasal-cavity/56.webp",
       "lec": "Anatomy of the nasal cavity",
       "n": 56
      }
@@ -784,7 +784,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neck-triangles/02.jpg",
+      "src": "files/slides/anat3-neck-triangles/02.webp",
       "lec": "The forgotten triangles of the neck",
       "n": 2
      }
@@ -826,7 +826,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neck-triangles/02.jpg",
+      "src": "files/slides/anat3-neck-triangles/02.webp",
       "lec": "The forgotten triangles of the neck",
       "n": 2
      }
@@ -864,32 +864,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pharynx/27.jpg",
+      "src": "files/slides/anat3-pharynx/27.webp",
       "lec": "Anatomy of the pharynx",
       "n": 27
      },
      {
-      "src": "files/slides/anat3-ear-1/43.jpg",
+      "src": "files/slides/anat3-ear-1/43.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 43
      },
      {
-      "src": "files/slides/anat3-ear-1/53.jpg",
+      "src": "files/slides/anat3-ear-1/53.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 53
      },
      {
-      "src": "files/slides/anat3-ear-1/54.jpg",
+      "src": "files/slides/anat3-ear-1/54.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 54
      },
      {
-      "src": "files/slides/anat3-ear-2/33.jpg",
+      "src": "files/slides/anat3-ear-2/33.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 33
      },
      {
-      "src": "files/slides/anat3-nasal-cavity/19.jpg",
+      "src": "files/slides/anat3-nasal-cavity/19.webp",
       "lec": "Anatomy of the nasal cavity",
       "n": 19
      }
@@ -932,27 +932,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pharynx/35.jpg",
+      "src": "files/slides/anat3-pharynx/35.webp",
       "lec": "Anatomy of the pharynx",
       "n": 35
      },
      {
-      "src": "files/slides/anat3-blood-supply/09.jpg",
+      "src": "files/slides/anat3-blood-supply/09.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 9
      },
      {
-      "src": "files/slides/anat3-blood-supply/18.jpg",
+      "src": "files/slides/anat3-blood-supply/18.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 18
      },
      {
-      "src": "files/slides/anat3-blood-supply/23.jpg",
+      "src": "files/slides/anat3-blood-supply/23.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-blood-supply/28.jpg",
+      "src": "files/slides/anat3-blood-supply/28.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 28
      }
@@ -994,17 +994,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/34.jpg",
+      "src": "files/slides/anat3-thyroid/34.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 34
      },
      {
-      "src": "files/slides/anat3-thyroid/45.jpg",
+      "src": "files/slides/anat3-thyroid/45.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 45
      },
      {
-      "src": "files/slides/anat3-thyroid/46.jpg",
+      "src": "files/slides/anat3-thyroid/46.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 46
      }
@@ -1047,22 +1047,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/36.jpg",
+      "src": "files/slides/anat3-thyroid/36.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 36
      },
      {
-      "src": "files/slides/anat3-thyroid/37.jpg",
+      "src": "files/slides/anat3-thyroid/37.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 37
      },
      {
-      "src": "files/slides/anat3-larynx/37.jpg",
+      "src": "files/slides/anat3-larynx/37.webp",
       "lec": "Anatomy of the larynx",
       "n": 37
      },
      {
-      "src": "files/slides/anat3-larynx/55.jpg",
+      "src": "files/slides/anat3-larynx/55.webp",
       "lec": "Anatomy of the larynx",
       "n": 55
      }

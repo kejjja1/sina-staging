@@ -26,22 +26,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/18.jpg",
+      "src": "files/slides/anat3-sinuses/18.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 18
      },
      {
-      "src": "files/slides/anat3-sinuses/24.jpg",
+      "src": "files/slides/anat3-sinuses/24.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 24
      },
      {
-      "src": "files/slides/anat3-sinuses/09.jpg",
+      "src": "files/slides/anat3-sinuses/09.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 9
      },
      {
-      "src": "files/slides/anat3-sinuses/16.jpg",
+      "src": "files/slides/anat3-sinuses/16.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 16
      }
@@ -83,27 +83,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/18.jpg",
+      "src": "files/slides/anat3-sinuses/18.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 18
      },
      {
-      "src": "files/slides/anat3-sinuses/19.jpg",
+      "src": "files/slides/anat3-sinuses/19.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 19
      },
      {
-      "src": "files/slides/anat3-sinuses/13.jpg",
+      "src": "files/slides/anat3-sinuses/13.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 13
      },
      {
-      "src": "files/slides/anat3-sinuses/15.jpg",
+      "src": "files/slides/anat3-sinuses/15.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-oral-cavity/07.jpg",
+      "src": "files/slides/anat3-oral-cavity/07.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 7
      }
@@ -145,22 +145,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/06.jpg",
+      "src": "files/slides/anat3-sinuses/06.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 6
      },
      {
-      "src": "files/slides/anat3-sinuses/12.jpg",
+      "src": "files/slides/anat3-sinuses/12.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-sinuses/16.jpg",
+      "src": "files/slides/anat3-sinuses/16.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 16
      },
      {
-      "src": "files/slides/anat3-sinuses/24.jpg",
+      "src": "files/slides/anat3-sinuses/24.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 24
      }
@@ -202,17 +202,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/06.jpg",
+      "src": "files/slides/anat3-sinuses/06.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 6
      },
      {
-      "src": "files/slides/anat3-sinuses/16.jpg",
+      "src": "files/slides/anat3-sinuses/16.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 16
      },
      {
-      "src": "files/slides/anat3-sinuses/24.jpg",
+      "src": "files/slides/anat3-sinuses/24.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 24
      }
@@ -254,22 +254,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/18.jpg",
+      "src": "files/slides/anat3-sinuses/18.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 18
      },
      {
-      "src": "files/slides/anat3-sinuses/19.jpg",
+      "src": "files/slides/anat3-sinuses/19.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 19
      },
      {
-      "src": "files/slides/anat3-sinuses/15.jpg",
+      "src": "files/slides/anat3-sinuses/15.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-oral-cavity/17.jpg",
+      "src": "files/slides/anat3-oral-cavity/17.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 17
      }
@@ -311,7 +311,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/18.jpg",
+      "src": "files/slides/anat3-sinuses/18.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 18
      }
@@ -353,12 +353,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/22.jpg",
+      "src": "files/slides/anat3-sinuses/22.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 22
      },
      {
-      "src": "files/slides/anat3-sinuses/21.jpg",
+      "src": "files/slides/anat3-sinuses/21.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 21
      }
@@ -400,22 +400,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/21.jpg",
+      "src": "files/slides/anat3-sinuses/21.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 21
      },
      {
-      "src": "files/slides/anat3-sinuses/22.jpg",
+      "src": "files/slides/anat3-sinuses/22.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 22
      },
      {
-      "src": "files/slides/anat3-sinuses/06.jpg",
+      "src": "files/slides/anat3-sinuses/06.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 6
      },
      {
-      "src": "files/slides/anat3-sinuses/24.jpg",
+      "src": "files/slides/anat3-sinuses/24.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 24
      }
@@ -457,32 +457,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/14.jpg",
+      "src": "files/slides/anat3-sinuses/14.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-orbit/14.jpg",
+      "src": "files/slides/anat3-orbit/14.webp",
       "lec": "The orbit: osteology and myology",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-sinuses/09.jpg",
+      "src": "files/slides/anat3-sinuses/09.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 9
      },
      {
-      "src": "files/slides/anat3-sinuses/12.jpg",
+      "src": "files/slides/anat3-sinuses/12.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-sinuses/18.jpg",
+      "src": "files/slides/anat3-sinuses/18.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 18
      },
      {
-      "src": "files/slides/anat3-sinuses/22.jpg",
+      "src": "files/slides/anat3-sinuses/22.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 22
      }
@@ -524,22 +524,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/13.jpg",
+      "src": "files/slides/anat3-sinuses/13.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 13
      },
      {
-      "src": "files/slides/anat3-sinuses/15.jpg",
+      "src": "files/slides/anat3-sinuses/15.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-sinuses/19.jpg",
+      "src": "files/slides/anat3-sinuses/19.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 19
      },
      {
-      "src": "files/slides/anat3-sinuses/23.jpg",
+      "src": "files/slides/anat3-sinuses/23.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 23
      }
@@ -581,22 +581,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/15.jpg",
+      "src": "files/slides/anat3-sinuses/15.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-sinuses/24.jpg",
+      "src": "files/slides/anat3-sinuses/24.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 24
      },
      {
-      "src": "files/slides/anat3-sinuses/16.jpg",
+      "src": "files/slides/anat3-sinuses/16.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 16
      },
      {
-      "src": "files/slides/anat3-oral-cavity/17.jpg",
+      "src": "files/slides/anat3-oral-cavity/17.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 17
      }
@@ -632,17 +632,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/11.jpg",
+      "src": "files/slides/anat3-sinuses/11.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-sinuses/12.jpg",
+      "src": "files/slides/anat3-sinuses/12.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-sinuses/14.jpg",
+      "src": "files/slides/anat3-sinuses/14.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 14
      }
@@ -678,17 +678,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/15.jpg",
+      "src": "files/slides/anat3-oral-cavity/15.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-oral-cavity/31.jpg",
+      "src": "files/slides/anat3-oral-cavity/31.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 31
      },
      {
-      "src": "files/slides/anat3-oral-cavity/09.jpg",
+      "src": "files/slides/anat3-oral-cavity/09.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 9
      }
@@ -730,17 +730,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/15.jpg",
+      "src": "files/slides/anat3-oral-cavity/15.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-oral-cavity/13.jpg",
+      "src": "files/slides/anat3-oral-cavity/13.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 13
      },
      {
-      "src": "files/slides/anat3-oral-cavity/14.jpg",
+      "src": "files/slides/anat3-oral-cavity/14.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 14
      }
@@ -782,12 +782,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/31.jpg",
+      "src": "files/slides/anat3-oral-cavity/31.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 31
      },
      {
-      "src": "files/slides/anat3-oral-cavity/25.jpg",
+      "src": "files/slides/anat3-oral-cavity/25.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 25
      }
@@ -829,22 +829,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/26.jpg",
+      "src": "files/slides/anat3-oral-cavity/26.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 26
      },
      {
-      "src": "files/slides/anat3-oral-cavity/04.jpg",
+      "src": "files/slides/anat3-oral-cavity/04.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 4
      },
      {
-      "src": "files/slides/anat3-oral-cavity/25.jpg",
+      "src": "files/slides/anat3-oral-cavity/25.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 25
      },
      {
-      "src": "files/slides/anat3-oral-cavity/03.jpg",
+      "src": "files/slides/anat3-oral-cavity/03.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 3
      }
@@ -886,22 +886,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/29.jpg",
+      "src": "files/slides/anat3-oral-cavity/29.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 29
      },
      {
-      "src": "files/slides/anat3-oral-cavity/27.jpg",
+      "src": "files/slides/anat3-oral-cavity/27.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 27
      },
      {
-      "src": "files/slides/anat3-oral-cavity/06.jpg",
+      "src": "files/slides/anat3-oral-cavity/06.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 6
      },
      {
-      "src": "files/slides/anat3-oral-cavity/31.jpg",
+      "src": "files/slides/anat3-oral-cavity/31.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 31
      }
@@ -943,22 +943,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/09.jpg",
+      "src": "files/slides/anat3-oral-cavity/09.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 9
      },
      {
-      "src": "files/slides/anat3-oral-cavity/10.jpg",
+      "src": "files/slides/anat3-oral-cavity/10.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-oral-cavity/11.jpg",
+      "src": "files/slides/anat3-oral-cavity/11.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-oral-cavity/06.jpg",
+      "src": "files/slides/anat3-oral-cavity/06.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 6
      }
@@ -1000,17 +1000,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/25.jpg",
+      "src": "files/slides/anat3-oral-cavity/25.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 25
      },
      {
-      "src": "files/slides/anat3-oral-cavity/31.jpg",
+      "src": "files/slides/anat3-oral-cavity/31.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 31
      },
      {
-      "src": "files/slides/anat3-oral-cavity/07.jpg",
+      "src": "files/slides/anat3-oral-cavity/07.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 7
      }
@@ -1052,17 +1052,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/20.jpg",
+      "src": "files/slides/anat3-oral-cavity/20.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 20
      },
      {
-      "src": "files/slides/anat3-oral-cavity/19.jpg",
+      "src": "files/slides/anat3-oral-cavity/19.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 19
      },
      {
-      "src": "files/slides/anat3-sinuses/18.jpg",
+      "src": "files/slides/anat3-sinuses/18.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 18
      }
@@ -1104,17 +1104,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/23.jpg",
+      "src": "files/slides/anat3-oral-cavity/23.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-oral-cavity/21.jpg",
+      "src": "files/slides/anat3-oral-cavity/21.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 21
      },
      {
-      "src": "files/slides/anat3-oral-cavity/22.jpg",
+      "src": "files/slides/anat3-oral-cavity/22.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 22
      }
@@ -1156,12 +1156,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/17.jpg",
+      "src": "files/slides/anat3-oral-cavity/17.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 17
      },
      {
-      "src": "files/slides/anat3-oral-cavity/08.jpg",
+      "src": "files/slides/anat3-oral-cavity/08.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 8
      }
@@ -1197,22 +1197,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/03.jpg",
+      "src": "files/slides/anat3-oral-cavity/03.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 3
      },
      {
-      "src": "files/slides/anat3-oral-cavity/02.jpg",
+      "src": "files/slides/anat3-oral-cavity/02.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 2
      },
      {
-      "src": "files/slides/anat3-oral-cavity/04.jpg",
+      "src": "files/slides/anat3-oral-cavity/04.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 4
      },
      {
-      "src": "files/slides/anat3-oral-cavity/05.jpg",
+      "src": "files/slides/anat3-oral-cavity/05.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 5
      }
@@ -1248,12 +1248,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/15.jpg",
+      "src": "files/slides/anat3-oral-cavity/15.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-oral-cavity/09.jpg",
+      "src": "files/slides/anat3-oral-cavity/09.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 9
      }

@@ -26,27 +26,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-pituitary/04.jpg",
+      "src": "files/slides/semio-endo-pituitary/04.webp",
       "lec": "Pituitary semiology",
       "n": 4
      },
      {
-      "src": "files/slides/semio-endo-pituitary/15.jpg",
+      "src": "files/slides/semio-endo-pituitary/15.webp",
       "lec": "Pituitary semiology",
       "n": 15
      },
      {
-      "src": "files/slides/semio-endo-pituitary/08.jpg",
+      "src": "files/slides/semio-endo-pituitary/08.webp",
       "lec": "Pituitary semiology",
       "n": 8
      },
      {
-      "src": "files/slides/semio-endo-pituitary/22.jpg",
+      "src": "files/slides/semio-endo-pituitary/22.webp",
       "lec": "Pituitary semiology",
       "n": 22
      },
      {
-      "src": "files/slides/semio-endo-pituitary/24.jpg",
+      "src": "files/slides/semio-endo-pituitary/24.webp",
       "lec": "Pituitary semiology",
       "n": 24
      }
@@ -88,17 +88,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-pituitary/08.jpg",
+      "src": "files/slides/semio-endo-pituitary/08.webp",
       "lec": "Pituitary semiology",
       "n": 8
      },
      {
-      "src": "files/slides/semio-endo-pituitary/09.jpg",
+      "src": "files/slides/semio-endo-pituitary/09.webp",
       "lec": "Pituitary semiology",
       "n": 9
      },
      {
-      "src": "files/slides/semio-endo-pituitary/11.jpg",
+      "src": "files/slides/semio-endo-pituitary/11.webp",
       "lec": "Pituitary semiology",
       "n": 11
      }
@@ -140,17 +140,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-pituitary/12.jpg",
+      "src": "files/slides/semio-endo-pituitary/12.webp",
       "lec": "Pituitary semiology",
       "n": 12
      },
      {
-      "src": "files/slides/semio-endo-pituitary/13.jpg",
+      "src": "files/slides/semio-endo-pituitary/13.webp",
       "lec": "Pituitary semiology",
       "n": 13
      },
      {
-      "src": "files/slides/semio-endo-pituitary/14.jpg",
+      "src": "files/slides/semio-endo-pituitary/14.webp",
       "lec": "Pituitary semiology",
       "n": 14
      }
@@ -192,22 +192,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-pituitary/04.jpg",
+      "src": "files/slides/semio-endo-pituitary/04.webp",
       "lec": "Pituitary semiology",
       "n": 4
      },
      {
-      "src": "files/slides/semio-endo-pituitary/22.jpg",
+      "src": "files/slides/semio-endo-pituitary/22.webp",
       "lec": "Pituitary semiology",
       "n": 22
      },
      {
-      "src": "files/slides/semio-endo-pituitary/24.jpg",
+      "src": "files/slides/semio-endo-pituitary/24.webp",
       "lec": "Pituitary semiology",
       "n": 24
      },
      {
-      "src": "files/slides/semio-endo-pituitary/25.jpg",
+      "src": "files/slides/semio-endo-pituitary/25.webp",
       "lec": "Pituitary semiology",
       "n": 25
      }
@@ -250,32 +250,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-pituitary/28.jpg",
+      "src": "files/slides/semio-endo-pituitary/28.webp",
       "lec": "Pituitary semiology",
       "n": 28
      },
      {
-      "src": "files/slides/semio-endo-pituitary/29.jpg",
+      "src": "files/slides/semio-endo-pituitary/29.webp",
       "lec": "Pituitary semiology",
       "n": 29
      },
      {
-      "src": "files/slides/semio-endo-pituitary/31.jpg",
+      "src": "files/slides/semio-endo-pituitary/31.webp",
       "lec": "Pituitary semiology",
       "n": 31
      },
      {
-      "src": "files/slides/semio-endo-thyroid/11.jpg",
+      "src": "files/slides/semio-endo-thyroid/11.webp",
       "lec": "Thyroid semiology",
       "n": 11
      },
      {
-      "src": "files/slides/semio-endo-thyroid/40.jpg",
+      "src": "files/slides/semio-endo-thyroid/40.webp",
       "lec": "Thyroid semiology",
       "n": 40
      },
      {
-      "src": "files/slides/semio-endo-thyroid/50.jpg",
+      "src": "files/slides/semio-endo-thyroid/50.webp",
       "lec": "Thyroid semiology",
       "n": 50
      }
@@ -317,27 +317,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-thyroid/43.jpg",
+      "src": "files/slides/semio-endo-thyroid/43.webp",
       "lec": "Thyroid semiology",
       "n": 43
      },
      {
-      "src": "files/slides/semio-endo-thyroid/45.jpg",
+      "src": "files/slides/semio-endo-thyroid/45.webp",
       "lec": "Thyroid semiology",
       "n": 45
      },
      {
-      "src": "files/slides/semio-endo-thyroid/46.jpg",
+      "src": "files/slides/semio-endo-thyroid/46.webp",
       "lec": "Thyroid semiology",
       "n": 46
      },
      {
-      "src": "files/slides/semio-endo-thyroid/47.jpg",
+      "src": "files/slides/semio-endo-thyroid/47.webp",
       "lec": "Thyroid semiology",
       "n": 47
      },
      {
-      "src": "files/slides/semio-endo-thyroid/50.jpg",
+      "src": "files/slides/semio-endo-thyroid/50.webp",
       "lec": "Thyroid semiology",
       "n": 50
      }
@@ -379,27 +379,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-thyroid/22.jpg",
+      "src": "files/slides/semio-endo-thyroid/22.webp",
       "lec": "Thyroid semiology",
       "n": 22
      },
      {
-      "src": "files/slides/semio-endo-thyroid/29.jpg",
+      "src": "files/slides/semio-endo-thyroid/29.webp",
       "lec": "Thyroid semiology",
       "n": 29
      },
      {
-      "src": "files/slides/semio-endo-thyroid/30.jpg",
+      "src": "files/slides/semio-endo-thyroid/30.webp",
       "lec": "Thyroid semiology",
       "n": 30
      },
      {
-      "src": "files/slides/semio-endo-thyroid/49.jpg",
+      "src": "files/slides/semio-endo-thyroid/49.webp",
       "lec": "Thyroid semiology",
       "n": 49
      },
      {
-      "src": "files/slides/semio-endo-pituitary/22.jpg",
+      "src": "files/slides/semio-endo-pituitary/22.webp",
       "lec": "Pituitary semiology",
       "n": 22
      }
@@ -441,37 +441,37 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-thyroid/16.jpg",
+      "src": "files/slides/semio-endo-thyroid/16.webp",
       "lec": "Thyroid semiology",
       "n": 16
      },
      {
-      "src": "files/slides/semio-endo-thyroid/24.jpg",
+      "src": "files/slides/semio-endo-thyroid/24.webp",
       "lec": "Thyroid semiology",
       "n": 24
      },
      {
-      "src": "files/slides/semio-endo-thyroid/25.jpg",
+      "src": "files/slides/semio-endo-thyroid/25.webp",
       "lec": "Thyroid semiology",
       "n": 25
      },
      {
-      "src": "files/slides/semio-endo-thyroid/31.jpg",
+      "src": "files/slides/semio-endo-thyroid/31.webp",
       "lec": "Thyroid semiology",
       "n": 31
      },
      {
-      "src": "files/slides/semio-endo-thyroid/34.jpg",
+      "src": "files/slides/semio-endo-thyroid/34.webp",
       "lec": "Thyroid semiology",
       "n": 34
      },
      {
-      "src": "files/slides/semio-endo-thyroid/35.jpg",
+      "src": "files/slides/semio-endo-thyroid/35.webp",
       "lec": "Thyroid semiology",
       "n": 35
      },
      {
-      "src": "files/slides/semio-endo-thyroid/36.jpg",
+      "src": "files/slides/semio-endo-thyroid/36.webp",
       "lec": "Thyroid semiology",
       "n": 36
      }
@@ -507,37 +507,37 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-thyroid/16.jpg",
+      "src": "files/slides/semio-endo-thyroid/16.webp",
       "lec": "Thyroid semiology",
       "n": 16
      },
      {
-      "src": "files/slides/semio-endo-thyroid/17.jpg",
+      "src": "files/slides/semio-endo-thyroid/17.webp",
       "lec": "Thyroid semiology",
       "n": 17
      },
      {
-      "src": "files/slides/semio-endo-thyroid/27.jpg",
+      "src": "files/slides/semio-endo-thyroid/27.webp",
       "lec": "Thyroid semiology",
       "n": 27
      },
      {
-      "src": "files/slides/semio-endo-thyroid/31.jpg",
+      "src": "files/slides/semio-endo-thyroid/31.webp",
       "lec": "Thyroid semiology",
       "n": 31
      },
      {
-      "src": "files/slides/semio-endo-thyroid/36.jpg",
+      "src": "files/slides/semio-endo-thyroid/36.webp",
       "lec": "Thyroid semiology",
       "n": 36
      },
      {
-      "src": "files/slides/semio-endo-thyroid/37.jpg",
+      "src": "files/slides/semio-endo-thyroid/37.webp",
       "lec": "Thyroid semiology",
       "n": 37
      },
      {
-      "src": "files/slides/semio-endo-pituitary/19.jpg",
+      "src": "files/slides/semio-endo-pituitary/19.webp",
       "lec": "Pituitary semiology",
       "n": 19
      }
@@ -579,27 +579,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-thyroid/17.jpg",
+      "src": "files/slides/semio-endo-thyroid/17.webp",
       "lec": "Thyroid semiology",
       "n": 17
      },
      {
-      "src": "files/slides/semio-endo-thyroid/37.jpg",
+      "src": "files/slides/semio-endo-thyroid/37.webp",
       "lec": "Thyroid semiology",
       "n": 37
      },
      {
-      "src": "files/slides/semio-endo-thyroid/38.jpg",
+      "src": "files/slides/semio-endo-thyroid/38.webp",
       "lec": "Thyroid semiology",
       "n": 38
      },
      {
-      "src": "files/slides/semio-endo-thyroid/43.jpg",
+      "src": "files/slides/semio-endo-thyroid/43.webp",
       "lec": "Thyroid semiology",
       "n": 43
      },
      {
-      "src": "files/slides/semio-endo-thyroid/46.jpg",
+      "src": "files/slides/semio-endo-thyroid/46.webp",
       "lec": "Thyroid semiology",
       "n": 46
      }
@@ -642,37 +642,37 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-thyroid/41.jpg",
+      "src": "files/slides/semio-endo-thyroid/41.webp",
       "lec": "Thyroid semiology",
       "n": 41
      },
      {
-      "src": "files/slides/semio-endo-thyroid/45.jpg",
+      "src": "files/slides/semio-endo-thyroid/45.webp",
       "lec": "Thyroid semiology",
       "n": 45
      },
      {
-      "src": "files/slides/semio-endo-thyroid/49.jpg",
+      "src": "files/slides/semio-endo-thyroid/49.webp",
       "lec": "Thyroid semiology",
       "n": 49
      },
      {
-      "src": "files/slides/semio-endo-pituitary/10.jpg",
+      "src": "files/slides/semio-endo-pituitary/10.webp",
       "lec": "Pituitary semiology",
       "n": 10
      },
      {
-      "src": "files/slides/semio-endo-pituitary/11.jpg",
+      "src": "files/slides/semio-endo-pituitary/11.webp",
       "lec": "Pituitary semiology",
       "n": 11
      },
      {
-      "src": "files/slides/semio-endo-pituitary/14.jpg",
+      "src": "files/slides/semio-endo-pituitary/14.webp",
       "lec": "Pituitary semiology",
       "n": 14
      },
      {
-      "src": "files/slides/semio-endo-pituitary/18.jpg",
+      "src": "files/slides/semio-endo-pituitary/18.webp",
       "lec": "Pituitary semiology",
       "n": 18
      }
@@ -714,37 +714,37 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-thyroid/46.jpg",
+      "src": "files/slides/semio-endo-thyroid/46.webp",
       "lec": "Thyroid semiology",
       "n": 46
      },
      {
-      "src": "files/slides/semio-endo-thyroid/48.jpg",
+      "src": "files/slides/semio-endo-thyroid/48.webp",
       "lec": "Thyroid semiology",
       "n": 48
      },
      {
-      "src": "files/slides/semio-endo-thyroid/49.jpg",
+      "src": "files/slides/semio-endo-thyroid/49.webp",
       "lec": "Thyroid semiology",
       "n": 49
      },
      {
-      "src": "files/slides/semio-endo-thyroid/20.jpg",
+      "src": "files/slides/semio-endo-thyroid/20.webp",
       "lec": "Thyroid semiology",
       "n": 20
      },
      {
-      "src": "files/slides/semio-endo-parathyroid/27.jpg",
+      "src": "files/slides/semio-endo-parathyroid/27.webp",
       "lec": "Parathyroid semiology",
       "n": 27
      },
      {
-      "src": "files/slides/semio-endo-parathyroid/30.jpg",
+      "src": "files/slides/semio-endo-parathyroid/30.webp",
       "lec": "Parathyroid semiology",
       "n": 30
      },
      {
-      "src": "files/slides/semio-endo-adrenal/61.jpg",
+      "src": "files/slides/semio-endo-adrenal/61.webp",
       "lec": "Adrenal semiology",
       "n": 61
      }
@@ -786,27 +786,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-thyroid/16.jpg",
+      "src": "files/slides/semio-endo-thyroid/16.webp",
       "lec": "Thyroid semiology",
       "n": 16
      },
      {
-      "src": "files/slides/semio-endo-thyroid/53.jpg",
+      "src": "files/slides/semio-endo-thyroid/53.webp",
       "lec": "Thyroid semiology",
       "n": 53
      },
      {
-      "src": "files/slides/semio-endo-thyroid/54.jpg",
+      "src": "files/slides/semio-endo-thyroid/54.webp",
       "lec": "Thyroid semiology",
       "n": 54
      },
      {
-      "src": "files/slides/semio-endo-thyroid/57.jpg",
+      "src": "files/slides/semio-endo-thyroid/57.webp",
       "lec": "Thyroid semiology",
       "n": 57
      },
      {
-      "src": "files/slides/semio-endo-thyroid/58.jpg",
+      "src": "files/slides/semio-endo-thyroid/58.webp",
       "lec": "Thyroid semiology",
       "n": 58
      }
@@ -842,37 +842,37 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-parathyroid/07.jpg",
+      "src": "files/slides/semio-endo-parathyroid/07.webp",
       "lec": "Parathyroid semiology",
       "n": 7
      },
      {
-      "src": "files/slides/semio-endo-parathyroid/08.jpg",
+      "src": "files/slides/semio-endo-parathyroid/08.webp",
       "lec": "Parathyroid semiology",
       "n": 8
      },
      {
-      "src": "files/slides/semio-endo-parathyroid/11.jpg",
+      "src": "files/slides/semio-endo-parathyroid/11.webp",
       "lec": "Parathyroid semiology",
       "n": 11
      },
      {
-      "src": "files/slides/semio-endo-parathyroid/16.jpg",
+      "src": "files/slides/semio-endo-parathyroid/16.webp",
       "lec": "Parathyroid semiology",
       "n": 16
      },
      {
-      "src": "files/slides/semio-endo-parathyroid/21.jpg",
+      "src": "files/slides/semio-endo-parathyroid/21.webp",
       "lec": "Parathyroid semiology",
       "n": 21
      },
      {
-      "src": "files/slides/semio-endo-parathyroid/22.jpg",
+      "src": "files/slides/semio-endo-parathyroid/22.webp",
       "lec": "Parathyroid semiology",
       "n": 22
      },
      {
-      "src": "files/slides/semio-endo-parathyroid/32.jpg",
+      "src": "files/slides/semio-endo-parathyroid/32.webp",
       "lec": "Parathyroid semiology",
       "n": 32
      }
@@ -914,27 +914,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-parathyroid/07.jpg",
+      "src": "files/slides/semio-endo-parathyroid/07.webp",
       "lec": "Parathyroid semiology",
       "n": 7
      },
      {
-      "src": "files/slides/semio-endo-parathyroid/15.jpg",
+      "src": "files/slides/semio-endo-parathyroid/15.webp",
       "lec": "Parathyroid semiology",
       "n": 15
      },
      {
-      "src": "files/slides/semio-endo-parathyroid/16.jpg",
+      "src": "files/slides/semio-endo-parathyroid/16.webp",
       "lec": "Parathyroid semiology",
       "n": 16
      },
      {
-      "src": "files/slides/semio-endo-parathyroid/17.jpg",
+      "src": "files/slides/semio-endo-parathyroid/17.webp",
       "lec": "Parathyroid semiology",
       "n": 17
      },
      {
-      "src": "files/slides/semio-endo-parathyroid/18.jpg",
+      "src": "files/slides/semio-endo-parathyroid/18.webp",
       "lec": "Parathyroid semiology",
       "n": 18
      }
@@ -976,27 +976,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-parathyroid/15.jpg",
+      "src": "files/slides/semio-endo-parathyroid/15.webp",
       "lec": "Parathyroid semiology",
       "n": 15
      },
      {
-      "src": "files/slides/semio-endo-parathyroid/21.jpg",
+      "src": "files/slides/semio-endo-parathyroid/21.webp",
       "lec": "Parathyroid semiology",
       "n": 21
      },
      {
-      "src": "files/slides/semio-endo-parathyroid/22.jpg",
+      "src": "files/slides/semio-endo-parathyroid/22.webp",
       "lec": "Parathyroid semiology",
       "n": 22
      },
      {
-      "src": "files/slides/semio-endo-parathyroid/23.jpg",
+      "src": "files/slides/semio-endo-parathyroid/23.webp",
       "lec": "Parathyroid semiology",
       "n": 23
      },
      {
-      "src": "files/slides/semio-endo-parathyroid/24.jpg",
+      "src": "files/slides/semio-endo-parathyroid/24.webp",
       "lec": "Parathyroid semiology",
       "n": 24
      }
@@ -1038,32 +1038,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-parathyroid/08.jpg",
+      "src": "files/slides/semio-endo-parathyroid/08.webp",
       "lec": "Parathyroid semiology",
       "n": 8
      },
      {
-      "src": "files/slides/semio-endo-parathyroid/27.jpg",
+      "src": "files/slides/semio-endo-parathyroid/27.webp",
       "lec": "Parathyroid semiology",
       "n": 27
      },
      {
-      "src": "files/slides/semio-endo-parathyroid/29.jpg",
+      "src": "files/slides/semio-endo-parathyroid/29.webp",
       "lec": "Parathyroid semiology",
       "n": 29
      },
      {
-      "src": "files/slides/semio-endo-parathyroid/30.jpg",
+      "src": "files/slides/semio-endo-parathyroid/30.webp",
       "lec": "Parathyroid semiology",
       "n": 30
      },
      {
-      "src": "files/slides/semio-endo-parathyroid/31.jpg",
+      "src": "files/slides/semio-endo-parathyroid/31.webp",
       "lec": "Parathyroid semiology",
       "n": 31
      },
      {
-      "src": "files/slides/semio-endo-parathyroid/32.jpg",
+      "src": "files/slides/semio-endo-parathyroid/32.webp",
       "lec": "Parathyroid semiology",
       "n": 32
      }
@@ -1105,27 +1105,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-parathyroid/26.jpg",
+      "src": "files/slides/semio-endo-parathyroid/26.webp",
       "lec": "Parathyroid semiology",
       "n": 26
      },
      {
-      "src": "files/slides/semio-endo-parathyroid/27.jpg",
+      "src": "files/slides/semio-endo-parathyroid/27.webp",
       "lec": "Parathyroid semiology",
       "n": 27
      },
      {
-      "src": "files/slides/semio-endo-parathyroid/28.jpg",
+      "src": "files/slides/semio-endo-parathyroid/28.webp",
       "lec": "Parathyroid semiology",
       "n": 28
      },
      {
-      "src": "files/slides/semio-endo-parathyroid/29.jpg",
+      "src": "files/slides/semio-endo-parathyroid/29.webp",
       "lec": "Parathyroid semiology",
       "n": 29
      },
      {
-      "src": "files/slides/semio-endo-parathyroid/33.jpg",
+      "src": "files/slides/semio-endo-parathyroid/33.webp",
       "lec": "Parathyroid semiology",
       "n": 33
      }

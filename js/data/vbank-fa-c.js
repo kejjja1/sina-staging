@@ -26,12 +26,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-endocrine/22.jpg",
+      "src": "files/slides/fa-endocrine/22.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 22
      },
      {
-      "src": "files/slides/fa-endocrine/25.jpg",
+      "src": "files/slides/fa-endocrine/25.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 25
      }
@@ -73,22 +73,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-endocrine/11.jpg",
+      "src": "files/slides/fa-endocrine/11.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 11
      },
      {
-      "src": "files/slides/fa-endocrine/16.jpg",
+      "src": "files/slides/fa-endocrine/16.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 16
      },
      {
-      "src": "files/slides/fa-endocrine/18.jpg",
+      "src": "files/slides/fa-endocrine/18.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 18
      },
      {
-      "src": "files/slides/fa-endocrine/24.jpg",
+      "src": "files/slides/fa-endocrine/24.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 24
      }
@@ -130,22 +130,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-endocrine/18.jpg",
+      "src": "files/slides/fa-endocrine/18.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 18
      },
      {
-      "src": "files/slides/fa-endocrine/22.jpg",
+      "src": "files/slides/fa-endocrine/22.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 22
      },
      {
-      "src": "files/slides/fa-endocrine/23.jpg",
+      "src": "files/slides/fa-endocrine/23.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 23
      },
      {
-      "src": "files/slides/fa-endocrine/24.jpg",
+      "src": "files/slides/fa-endocrine/24.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 24
      }
@@ -187,12 +187,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-endocrine/31.jpg",
+      "src": "files/slides/fa-endocrine/31.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 31
      },
      {
-      "src": "files/slides/fa-endocrine/35.jpg",
+      "src": "files/slides/fa-endocrine/35.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 35
      }
@@ -234,12 +234,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-endocrine/41.jpg",
+      "src": "files/slides/fa-endocrine/41.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 41
      },
      {
-      "src": "files/slides/fa-endocrine/42.jpg",
+      "src": "files/slides/fa-endocrine/42.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 42
      }
@@ -281,22 +281,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-endocrine/26.jpg",
+      "src": "files/slides/fa-endocrine/26.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 26
      },
      {
-      "src": "files/slides/fa-endocrine/34.jpg",
+      "src": "files/slides/fa-endocrine/34.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 34
      },
      {
-      "src": "files/slides/fa-endocrine/40.jpg",
+      "src": "files/slides/fa-endocrine/40.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 40
      },
      {
-      "src": "files/slides/fa-endocrine/41.jpg",
+      "src": "files/slides/fa-endocrine/41.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 41
      }
@@ -338,12 +338,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-immune/34.jpg",
+      "src": "files/slides/fa-immune/34.webp",
       "lec": "Immune function",
       "n": 34
      },
      {
-      "src": "files/slides/fa-immune/35.jpg",
+      "src": "files/slides/fa-immune/35.webp",
       "lec": "Immune function",
       "n": 35
      }
@@ -385,17 +385,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-immune/33.jpg",
+      "src": "files/slides/fa-immune/33.webp",
       "lec": "Immune function",
       "n": 33
      },
      {
-      "src": "files/slides/fa-immune/34.jpg",
+      "src": "files/slides/fa-immune/34.webp",
       "lec": "Immune function",
       "n": 34
      },
      {
-      "src": "files/slides/fa-immune/38.jpg",
+      "src": "files/slides/fa-immune/38.webp",
       "lec": "Immune function",
       "n": 38
      }
@@ -431,17 +431,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-immune/29.jpg",
+      "src": "files/slides/fa-immune/29.webp",
       "lec": "Immune function",
       "n": 29
      },
      {
-      "src": "files/slides/fa-immune/30.jpg",
+      "src": "files/slides/fa-immune/30.webp",
       "lec": "Immune function",
       "n": 30
      },
      {
-      "src": "files/slides/fa-immune/31.jpg",
+      "src": "files/slides/fa-immune/31.webp",
       "lec": "Immune function",
       "n": 31
      }
@@ -483,7 +483,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-immune/42.jpg",
+      "src": "files/slides/fa-immune/42.webp",
       "lec": "Immune function",
       "n": 42
      }
@@ -525,12 +525,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-immune/40.jpg",
+      "src": "files/slides/fa-immune/40.webp",
       "lec": "Immune function",
       "n": 40
      },
      {
-      "src": "files/slides/fa-immune/41.jpg",
+      "src": "files/slides/fa-immune/41.webp",
       "lec": "Immune function",
       "n": 41
      }
@@ -572,22 +572,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-immune/10.jpg",
+      "src": "files/slides/fa-immune/10.webp",
       "lec": "Immune function",
       "n": 10
      },
      {
-      "src": "files/slides/fa-immune/15.jpg",
+      "src": "files/slides/fa-immune/15.webp",
       "lec": "Immune function",
       "n": 15
      },
      {
-      "src": "files/slides/fa-immune/31.jpg",
+      "src": "files/slides/fa-immune/31.webp",
       "lec": "Immune function",
       "n": 31
      },
      {
-      "src": "files/slides/fa-immune/32.jpg",
+      "src": "files/slides/fa-immune/32.webp",
       "lec": "Immune function",
       "n": 32
      }
@@ -629,27 +629,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-digestive/02.jpg",
+      "src": "files/slides/fa-digestive/02.webp",
       "lec": "Digestive and nutrition function",
       "n": 2
      },
      {
-      "src": "files/slides/fa-digestive/29.jpg",
+      "src": "files/slides/fa-digestive/29.webp",
       "lec": "Digestive and nutrition function",
       "n": 29
      },
      {
-      "src": "files/slides/fa-digestive/31.jpg",
+      "src": "files/slides/fa-digestive/31.webp",
       "lec": "Digestive and nutrition function",
       "n": 31
      },
      {
-      "src": "files/slides/fa-digestive/45.jpg",
+      "src": "files/slides/fa-digestive/45.webp",
       "lec": "Digestive and nutrition function",
       "n": 45
      },
      {
-      "src": "files/slides/fa-digestive/48.jpg",
+      "src": "files/slides/fa-digestive/48.webp",
       "lec": "Digestive and nutrition function",
       "n": 48
      }
@@ -691,12 +691,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-digestive/20.jpg",
+      "src": "files/slides/fa-digestive/20.webp",
       "lec": "Digestive and nutrition function",
       "n": 20
      },
      {
-      "src": "files/slides/fa-digestive/21.jpg",
+      "src": "files/slides/fa-digestive/21.webp",
       "lec": "Digestive and nutrition function",
       "n": 21
      }
@@ -738,22 +738,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-digestive/19.jpg",
+      "src": "files/slides/fa-digestive/19.webp",
       "lec": "Digestive and nutrition function",
       "n": 19
      },
      {
-      "src": "files/slides/fa-digestive/21.jpg",
+      "src": "files/slides/fa-digestive/21.webp",
       "lec": "Digestive and nutrition function",
       "n": 21
      },
      {
-      "src": "files/slides/fa-digestive/34.jpg",
+      "src": "files/slides/fa-digestive/34.webp",
       "lec": "Digestive and nutrition function",
       "n": 34
      },
      {
-      "src": "files/slides/fa-digestive/48.jpg",
+      "src": "files/slides/fa-digestive/48.webp",
       "lec": "Digestive and nutrition function",
       "n": 48
      }
@@ -795,27 +795,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-digestive/23.jpg",
+      "src": "files/slides/fa-digestive/23.webp",
       "lec": "Digestive and nutrition function",
       "n": 23
      },
      {
-      "src": "files/slides/fa-digestive/26.jpg",
+      "src": "files/slides/fa-digestive/26.webp",
       "lec": "Digestive and nutrition function",
       "n": 26
      },
      {
-      "src": "files/slides/fa-digestive/35.jpg",
+      "src": "files/slides/fa-digestive/35.webp",
       "lec": "Digestive and nutrition function",
       "n": 35
      },
      {
-      "src": "files/slides/fa-digestive/37.jpg",
+      "src": "files/slides/fa-digestive/37.webp",
       "lec": "Digestive and nutrition function",
       "n": 37
      },
      {
-      "src": "files/slides/fa-digestive/39.jpg",
+      "src": "files/slides/fa-digestive/39.webp",
       "lec": "Digestive and nutrition function",
       "n": 39
      }
@@ -857,12 +857,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-digestive/22.jpg",
+      "src": "files/slides/fa-digestive/22.webp",
       "lec": "Digestive and nutrition function",
       "n": 22
      },
      {
-      "src": "files/slides/fa-digestive/41.jpg",
+      "src": "files/slides/fa-digestive/41.webp",
       "lec": "Digestive and nutrition function",
       "n": 41
      }
@@ -904,27 +904,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-digestive/23.jpg",
+      "src": "files/slides/fa-digestive/23.webp",
       "lec": "Digestive and nutrition function",
       "n": 23
      },
      {
-      "src": "files/slides/fa-digestive/26.jpg",
+      "src": "files/slides/fa-digestive/26.webp",
       "lec": "Digestive and nutrition function",
       "n": 26
      },
      {
-      "src": "files/slides/fa-digestive/41.jpg",
+      "src": "files/slides/fa-digestive/41.webp",
       "lec": "Digestive and nutrition function",
       "n": 41
      },
      {
-      "src": "files/slides/fa-digestive/43.jpg",
+      "src": "files/slides/fa-digestive/43.webp",
       "lec": "Digestive and nutrition function",
       "n": 43
      },
      {
-      "src": "files/slides/fa-digestive/47.jpg",
+      "src": "files/slides/fa-digestive/47.webp",
       "lec": "Digestive and nutrition function",
       "n": 47
      }
@@ -966,12 +966,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-case-gi-bleeding/11.jpg",
+      "src": "files/slides/fa-case-gi-bleeding/11.webp",
       "lec": "Case study: massive upper GI bleeding",
       "n": 11
      },
      {
-      "src": "files/slides/fa-case-gi-bleeding/12.jpg",
+      "src": "files/slides/fa-case-gi-bleeding/12.webp",
       "lec": "Case study: massive upper GI bleeding",
       "n": 12
      }
@@ -1013,12 +1013,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-case-gi-bleeding/27.jpg",
+      "src": "files/slides/fa-case-gi-bleeding/27.webp",
       "lec": "Case study: massive upper GI bleeding",
       "n": 27
      },
      {
-      "src": "files/slides/fa-case-gi-bleeding/28.jpg",
+      "src": "files/slides/fa-case-gi-bleeding/28.webp",
       "lec": "Case study: massive upper GI bleeding",
       "n": 28
      }
@@ -1060,7 +1060,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-case-gi-bleeding/23.jpg",
+      "src": "files/slides/fa-case-gi-bleeding/23.webp",
       "lec": "Case study: massive upper GI bleeding",
       "n": 23
      }
@@ -1096,17 +1096,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-case-dyspnea/11.jpg",
+      "src": "files/slides/fa-case-dyspnea/11.webp",
       "lec": "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)",
       "n": 11
      },
      {
-      "src": "files/slides/fa-case-dyspnea/17.jpg",
+      "src": "files/slides/fa-case-dyspnea/17.webp",
       "lec": "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)",
       "n": 17
      },
      {
-      "src": "files/slides/fa-case-dyspnea/39.jpg",
+      "src": "files/slides/fa-case-dyspnea/39.webp",
       "lec": "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)",
       "n": 39
      }
@@ -1142,22 +1142,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-case-dyspnea/19.jpg",
+      "src": "files/slides/fa-case-dyspnea/19.webp",
       "lec": "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)",
       "n": 19
      },
      {
-      "src": "files/slides/fa-case-dyspnea/39.jpg",
+      "src": "files/slides/fa-case-dyspnea/39.webp",
       "lec": "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)",
       "n": 39
      },
      {
-      "src": "files/slides/fa-case-dyspnea/41.jpg",
+      "src": "files/slides/fa-case-dyspnea/41.webp",
       "lec": "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)",
       "n": 41
      },
      {
-      "src": "files/slides/fa-case-dyspnea/43.jpg",
+      "src": "files/slides/fa-case-dyspnea/43.webp",
       "lec": "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)",
       "n": 43
      }
@@ -1199,17 +1199,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-case-dyspnea/02.jpg",
+      "src": "files/slides/fa-case-dyspnea/02.webp",
       "lec": "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)",
       "n": 2
      },
      {
-      "src": "files/slides/fa-case-dyspnea/61.jpg",
+      "src": "files/slides/fa-case-dyspnea/61.webp",
       "lec": "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)",
       "n": 61
      },
      {
-      "src": "files/slides/fa-case-dyspnea/62.jpg",
+      "src": "files/slides/fa-case-dyspnea/62.webp",
       "lec": "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)",
       "n": 62
      }

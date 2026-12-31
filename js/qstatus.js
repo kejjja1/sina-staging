@@ -35,11 +35,16 @@
     /* search and mistakes remember positions: build them again */
     if (window.SinaBeta && SinaBeta.reindex) SinaBeta.reindex();
   }
-  /* the released list, before anything is added or hidden: duels use its positions (js/friends.js) */
-  Object.keys(S.lectures || {}).forEach(function (l) { var L = S.lectures[l]; if (!L._base) L._base = L.mcqs || []; });
-  /* questions published by a staff decision */
-  Object.keys(st.published || {}).forEach(function (l) { var L = S.lectures[l]; if (L) L.mcqs = (L.mcqs || []).concat(st.published[l]); });
-  applyAll();
+  /* the released list, before anything is added or hidden: duels use its positions (js/friends.js).
+     Runs again for every subject that arrives after the first screen (boot.js fires "sina:data"). */
+  function prepare() {
+    Object.keys(S.lectures || {}).forEach(function (l) { var L = S.lectures[l]; if (!L._stub && !L._base) L._base = L.mcqs || []; });
+    /* questions published by a staff decision */
+    Object.keys(st.published || {}).forEach(function (l) { var L = S.lectures[l]; if (L && !L._stub && !L._pub) { L.mcqs = (L.mcqs || []).concat(st.published[l]); L._pub = 1; } });
+    applyAll();
+  }
+  prepare();
+  document.addEventListener("sina:data", prepare);
 
   /* a page opened from a local server only ever talks to a local staging server, never to the live Sheet */
   var local = /^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname);

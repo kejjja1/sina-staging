@@ -26,22 +26,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-protection/38.jpg",
+      "src": "files/slides/fa-protection/38.webp",
       "lec": "Protection and alert",
       "n": 38
      },
      {
-      "src": "files/slides/fa-protection/40.jpg",
+      "src": "files/slides/fa-protection/40.webp",
       "lec": "Protection and alert",
       "n": 40
      },
      {
-      "src": "files/slides/fa-protection/41.jpg",
+      "src": "files/slides/fa-protection/41.webp",
       "lec": "Protection and alert",
       "n": 41
      },
      {
-      "src": "files/slides/fa-protection/22.jpg",
+      "src": "files/slides/fa-protection/22.webp",
       "lec": "Protection and alert",
       "n": 22
      }
@@ -83,27 +83,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-protection/07.jpg",
+      "src": "files/slides/fa-protection/07.webp",
       "lec": "Protection and alert",
       "n": 7
      },
      {
-      "src": "files/slides/fa-protection/08.jpg",
+      "src": "files/slides/fa-protection/08.webp",
       "lec": "Protection and alert",
       "n": 8
      },
      {
-      "src": "files/slides/fa-protection/10.jpg",
+      "src": "files/slides/fa-protection/10.webp",
       "lec": "Protection and alert",
       "n": 10
      },
      {
-      "src": "files/slides/fa-protection/11.jpg",
+      "src": "files/slides/fa-protection/11.webp",
       "lec": "Protection and alert",
       "n": 11
      },
      {
-      "src": "files/slides/fa-protection/06.jpg",
+      "src": "files/slides/fa-protection/06.webp",
       "lec": "Protection and alert",
       "n": 6
      }
@@ -145,22 +145,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-protection/37.jpg",
+      "src": "files/slides/fa-protection/37.webp",
       "lec": "Protection and alert",
       "n": 37
      },
      {
-      "src": "files/slides/fa-protection/39.jpg",
+      "src": "files/slides/fa-protection/39.webp",
       "lec": "Protection and alert",
       "n": 39
      },
      {
-      "src": "files/slides/fa-protection/40.jpg",
+      "src": "files/slides/fa-protection/40.webp",
       "lec": "Protection and alert",
       "n": 40
      },
      {
-      "src": "files/slides/fa-protection/21.jpg",
+      "src": "files/slides/fa-protection/21.webp",
       "lec": "Protection and alert",
       "n": 21
      }
@@ -202,17 +202,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-protection/19.jpg",
+      "src": "files/slides/fa-protection/19.webp",
       "lec": "Protection and alert",
       "n": 19
      },
      {
-      "src": "files/slides/fa-protection/20.jpg",
+      "src": "files/slides/fa-protection/20.webp",
       "lec": "Protection and alert",
       "n": 20
      },
      {
-      "src": "files/slides/fa-trauma-burns/06.jpg",
+      "src": "files/slides/fa-trauma-burns/06.webp",
       "lec": "Trauma injuries and burns",
       "n": 6
      }
@@ -254,17 +254,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-protection/20.jpg",
+      "src": "files/slides/fa-protection/20.webp",
       "lec": "Protection and alert",
       "n": 20
      },
      {
-      "src": "files/slides/fa-protection/10.jpg",
+      "src": "files/slides/fa-protection/10.webp",
       "lec": "Protection and alert",
       "n": 10
      },
      {
-      "src": "files/slides/fa-trauma-burns/06.jpg",
+      "src": "files/slides/fa-trauma-burns/06.webp",
       "lec": "Trauma injuries and burns",
       "n": 6
      }
@@ -306,17 +306,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-protection/44.jpg",
+      "src": "files/slides/fa-protection/44.webp",
       "lec": "Protection and alert",
       "n": 44
      },
      {
-      "src": "files/slides/fa-protection/39.jpg",
+      "src": "files/slides/fa-protection/39.webp",
       "lec": "Protection and alert",
       "n": 39
      },
      {
-      "src": "files/slides/fa-protection/21.jpg",
+      "src": "files/slides/fa-protection/21.webp",
       "lec": "Protection and alert",
       "n": 21
      }
@@ -352,22 +352,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-cardiac-arrest/11.jpg",
+      "src": "files/slides/fa-cardiac-arrest/11.webp",
       "lec": "Cardiac arrest",
       "n": 11
      },
      {
-      "src": "files/slides/fa-cardiac-arrest/13.jpg",
+      "src": "files/slides/fa-cardiac-arrest/13.webp",
       "lec": "Cardiac arrest",
       "n": 13
      },
      {
-      "src": "files/slides/fa-cardiac-arrest/14.jpg",
+      "src": "files/slides/fa-cardiac-arrest/14.webp",
       "lec": "Cardiac arrest",
       "n": 14
      },
      {
-      "src": "files/slides/fa-protection/18.jpg",
+      "src": "files/slides/fa-protection/18.webp",
       "lec": "Protection and alert",
       "n": 18
      }
@@ -409,17 +409,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-cardiac-arrest/22.jpg",
+      "src": "files/slides/fa-cardiac-arrest/22.webp",
       "lec": "Cardiac arrest",
       "n": 22
      },
      {
-      "src": "files/slides/fa-cardiac-arrest/14.jpg",
+      "src": "files/slides/fa-cardiac-arrest/14.webp",
       "lec": "Cardiac arrest",
       "n": 14
      },
      {
-      "src": "files/slides/fa-cardiac-arrest/13.jpg",
+      "src": "files/slides/fa-cardiac-arrest/13.webp",
       "lec": "Cardiac arrest",
       "n": 13
      }
@@ -461,22 +461,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-cardiac-arrest/06.jpg",
+      "src": "files/slides/fa-cardiac-arrest/06.webp",
       "lec": "Cardiac arrest",
       "n": 6
      },
      {
-      "src": "files/slides/fa-cardiac-arrest/26.jpg",
+      "src": "files/slides/fa-cardiac-arrest/26.webp",
       "lec": "Cardiac arrest",
       "n": 26
      },
      {
-      "src": "files/slides/fa-cardiac-arrest/27.jpg",
+      "src": "files/slides/fa-cardiac-arrest/27.webp",
       "lec": "Cardiac arrest",
       "n": 27
      },
      {
-      "src": "files/slides/fa-cardiac-arrest/02.jpg",
+      "src": "files/slides/fa-cardiac-arrest/02.webp",
       "lec": "Cardiac arrest",
       "n": 2
      }
@@ -518,17 +518,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-cardiac-arrest/26.jpg",
+      "src": "files/slides/fa-cardiac-arrest/26.webp",
       "lec": "Cardiac arrest",
       "n": 26
      },
      {
-      "src": "files/slides/fa-cardiac-arrest/27.jpg",
+      "src": "files/slides/fa-cardiac-arrest/27.webp",
       "lec": "Cardiac arrest",
       "n": 27
      },
      {
-      "src": "files/slides/fa-cardiac-arrest/28.jpg",
+      "src": "files/slides/fa-cardiac-arrest/28.webp",
       "lec": "Cardiac arrest",
       "n": 28
      }
@@ -570,22 +570,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-cardiac-arrest/13.jpg",
+      "src": "files/slides/fa-cardiac-arrest/13.webp",
       "lec": "Cardiac arrest",
       "n": 13
      },
      {
-      "src": "files/slides/fa-cardiac-arrest/11.jpg",
+      "src": "files/slides/fa-cardiac-arrest/11.webp",
       "lec": "Cardiac arrest",
       "n": 11
      },
      {
-      "src": "files/slides/fa-cardiac-arrest/08.jpg",
+      "src": "files/slides/fa-cardiac-arrest/08.webp",
       "lec": "Cardiac arrest",
       "n": 8
      },
      {
-      "src": "files/slides/fa-cardiac-arrest/09.jpg",
+      "src": "files/slides/fa-cardiac-arrest/09.webp",
       "lec": "Cardiac arrest",
       "n": 9
      }
@@ -627,17 +627,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-cardiac-arrest/14.jpg",
+      "src": "files/slides/fa-cardiac-arrest/14.webp",
       "lec": "Cardiac arrest",
       "n": 14
      },
      {
-      "src": "files/slides/fa-cardiac-arrest/11.jpg",
+      "src": "files/slides/fa-cardiac-arrest/11.webp",
       "lec": "Cardiac arrest",
       "n": 11
      },
      {
-      "src": "files/slides/fa-cardiac-arrest/16.jpg",
+      "src": "files/slides/fa-cardiac-arrest/16.webp",
       "lec": "Cardiac arrest",
       "n": 16
      }
@@ -673,22 +673,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-cardiac-arrest/12.jpg",
+      "src": "files/slides/fa-cardiac-arrest/12.webp",
       "lec": "Cardiac arrest",
       "n": 12
      },
      {
-      "src": "files/slides/fa-cardiac-arrest/11.jpg",
+      "src": "files/slides/fa-cardiac-arrest/11.webp",
       "lec": "Cardiac arrest",
       "n": 11
      },
      {
-      "src": "files/slides/fa-cardiac-arrest/13.jpg",
+      "src": "files/slides/fa-cardiac-arrest/13.webp",
       "lec": "Cardiac arrest",
       "n": 13
      },
      {
-      "src": "files/slides/fa-cardiac-arrest/08.jpg",
+      "src": "files/slides/fa-cardiac-arrest/08.webp",
       "lec": "Cardiac arrest",
       "n": 8
      }
@@ -724,12 +724,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-bleeding/04.jpg",
+      "src": "files/slides/fa-bleeding/04.webp",
       "lec": "Bleeding",
       "n": 4
      },
      {
-      "src": "files/slides/fa-trauma-burns/05.jpg",
+      "src": "files/slides/fa-trauma-burns/05.webp",
       "lec": "Trauma injuries and burns",
       "n": 5
      }
@@ -771,17 +771,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-protection/40.jpg",
+      "src": "files/slides/fa-protection/40.webp",
       "lec": "Protection and alert",
       "n": 40
      },
      {
-      "src": "files/slides/fa-protection/41.jpg",
+      "src": "files/slides/fa-protection/41.webp",
       "lec": "Protection and alert",
       "n": 41
      },
      {
-      "src": "files/slides/fa-protection/42.jpg",
+      "src": "files/slides/fa-protection/42.webp",
       "lec": "Protection and alert",
       "n": 42
      }
@@ -823,17 +823,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-bleeding/12.jpg",
+      "src": "files/slides/fa-bleeding/12.webp",
       "lec": "Bleeding",
       "n": 12
      },
      {
-      "src": "files/slides/fa-bleeding/10.jpg",
+      "src": "files/slides/fa-bleeding/10.webp",
       "lec": "Bleeding",
       "n": 10
      },
      {
-      "src": "files/slides/fa-bleeding/11.jpg",
+      "src": "files/slides/fa-bleeding/11.webp",
       "lec": "Bleeding",
       "n": 11
      }
@@ -875,17 +875,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-bleeding/15.jpg",
+      "src": "files/slides/fa-bleeding/15.webp",
       "lec": "Bleeding",
       "n": 15
      },
      {
-      "src": "files/slides/fa-bleeding/16.jpg",
+      "src": "files/slides/fa-bleeding/16.webp",
       "lec": "Bleeding",
       "n": 16
      },
      {
-      "src": "files/slides/fa-trauma-burns/17.jpg",
+      "src": "files/slides/fa-trauma-burns/17.webp",
       "lec": "Trauma injuries and burns",
       "n": 17
      }
@@ -927,17 +927,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-bleeding/11.jpg",
+      "src": "files/slides/fa-bleeding/11.webp",
       "lec": "Bleeding",
       "n": 11
      },
      {
-      "src": "files/slides/fa-bleeding/12.jpg",
+      "src": "files/slides/fa-bleeding/12.webp",
       "lec": "Bleeding",
       "n": 12
      },
      {
-      "src": "files/slides/fa-bleeding/10.jpg",
+      "src": "files/slides/fa-bleeding/10.webp",
       "lec": "Bleeding",
       "n": 10
      }
@@ -979,22 +979,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-bleeding/05.jpg",
+      "src": "files/slides/fa-bleeding/05.webp",
       "lec": "Bleeding",
       "n": 5
      },
      {
-      "src": "files/slides/fa-bleeding/04.jpg",
+      "src": "files/slides/fa-bleeding/04.webp",
       "lec": "Bleeding",
       "n": 4
      },
      {
-      "src": "files/slides/fa-protection/17.jpg",
+      "src": "files/slides/fa-protection/17.webp",
       "lec": "Protection and alert",
       "n": 17
      },
      {
-      "src": "files/slides/fa-trauma-burns/04.jpg",
+      "src": "files/slides/fa-trauma-burns/04.webp",
       "lec": "Trauma injuries and burns",
       "n": 4
      }
@@ -1030,12 +1030,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-bleeding/07.jpg",
+      "src": "files/slides/fa-bleeding/07.webp",
       "lec": "Bleeding",
       "n": 7
      },
      {
-      "src": "files/slides/fa-bleeding/06.jpg",
+      "src": "files/slides/fa-bleeding/06.webp",
       "lec": "Bleeding",
       "n": 6
      }
@@ -1071,22 +1071,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-trauma-burns/06.jpg",
+      "src": "files/slides/fa-trauma-burns/06.webp",
       "lec": "Trauma injuries and burns",
       "n": 6
      },
      {
-      "src": "files/slides/fa-trauma-burns/07.jpg",
+      "src": "files/slides/fa-trauma-burns/07.webp",
       "lec": "Trauma injuries and burns",
       "n": 7
      },
      {
-      "src": "files/slides/fa-trauma-burns/04.jpg",
+      "src": "files/slides/fa-trauma-burns/04.webp",
       "lec": "Trauma injuries and burns",
       "n": 4
      },
      {
-      "src": "files/slides/fa-protection/19.jpg",
+      "src": "files/slides/fa-protection/19.webp",
       "lec": "Protection and alert",
       "n": 19
      }
@@ -1128,7 +1128,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-trauma-burns/24.jpg",
+      "src": "files/slides/fa-trauma-burns/24.webp",
       "lec": "Trauma injuries and burns",
       "n": 24
      }
@@ -1170,12 +1170,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-trauma-burns/26.jpg",
+      "src": "files/slides/fa-trauma-burns/26.webp",
       "lec": "Trauma injuries and burns",
       "n": 26
      },
      {
-      "src": "files/slides/fa-trauma-burns/25.jpg",
+      "src": "files/slides/fa-trauma-burns/25.webp",
       "lec": "Trauma injuries and burns",
       "n": 25
      }
@@ -1217,17 +1217,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-trauma-burns/25.jpg",
+      "src": "files/slides/fa-trauma-burns/25.webp",
       "lec": "Trauma injuries and burns",
       "n": 25
      },
      {
-      "src": "files/slides/fa-trauma-burns/26.jpg",
+      "src": "files/slides/fa-trauma-burns/26.webp",
       "lec": "Trauma injuries and burns",
       "n": 26
      },
      {
-      "src": "files/slides/fa-trauma-burns/27.jpg",
+      "src": "files/slides/fa-trauma-burns/27.webp",
       "lec": "Trauma injuries and burns",
       "n": 27
      }
@@ -1269,7 +1269,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-trauma-burns/05.jpg",
+      "src": "files/slides/fa-trauma-burns/05.webp",
       "lec": "Trauma injuries and burns",
       "n": 5
      }
@@ -1311,27 +1311,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-trauma-burns/19.jpg",
+      "src": "files/slides/fa-trauma-burns/19.webp",
       "lec": "Trauma injuries and burns",
       "n": 19
      },
      {
-      "src": "files/slides/fa-trauma-burns/20.jpg",
+      "src": "files/slides/fa-trauma-burns/20.webp",
       "lec": "Trauma injuries and burns",
       "n": 20
      },
      {
-      "src": "files/slides/fa-trauma-burns/22.jpg",
+      "src": "files/slides/fa-trauma-burns/22.webp",
       "lec": "Trauma injuries and burns",
       "n": 22
      },
      {
-      "src": "files/slides/fa-trauma-burns/21.jpg",
+      "src": "files/slides/fa-trauma-burns/21.webp",
       "lec": "Trauma injuries and burns",
       "n": 21
      },
      {
-      "src": "files/slides/fa-trauma-burns/23.jpg",
+      "src": "files/slides/fa-trauma-burns/23.webp",
       "lec": "Trauma injuries and burns",
       "n": 23
      }
@@ -1367,12 +1367,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-trauma-burns/15.jpg",
+      "src": "files/slides/fa-trauma-burns/15.webp",
       "lec": "Trauma injuries and burns",
       "n": 15
      },
      {
-      "src": "files/slides/fa-trauma-burns/14.jpg",
+      "src": "files/slides/fa-trauma-burns/14.webp",
       "lec": "Trauma injuries and burns",
       "n": 14
      }

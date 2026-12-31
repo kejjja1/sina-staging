@@ -357,7 +357,7 @@ SINA.lectures["biophys1-radioactivity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioactivity/09.jpg",
+     "src": "files/slides/biophys1-radioactivity/09.webp",
      "lec": "Radioactivity: general concepts",
      "n": 9
     }
@@ -393,7 +393,7 @@ SINA.lectures["biophys1-radioactivity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioactivity/13.jpg",
+     "src": "files/slides/biophys1-radioactivity/13.webp",
      "lec": "Radioactivity: general concepts",
      "n": 13
     }
@@ -429,7 +429,7 @@ SINA.lectures["biophys1-radioactivity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioactivity/12.jpg",
+     "src": "files/slides/biophys1-radioactivity/12.webp",
      "lec": "Radioactivity: general concepts",
      "n": 12
     }
@@ -473,7 +473,7 @@ SINA.lectures["biophys1-radioactivity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioactivity/12.jpg",
+     "src": "files/slides/biophys1-radioactivity/12.webp",
      "lec": "Radioactivity: general concepts",
      "n": 12
     }
@@ -509,7 +509,7 @@ SINA.lectures["biophys1-radioactivity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioactivity/03.jpg",
+     "src": "files/slides/biophys1-radioactivity/03.webp",
      "lec": "Radioactivity: general concepts",
      "n": 3
     }
@@ -583,7 +583,7 @@ SINA.lectures["biophys1-radioactivity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioactivity/15.jpg",
+     "src": "files/slides/biophys1-radioactivity/15.webp",
      "lec": "Radioactivity: general concepts",
      "n": 15
     }
@@ -649,7 +649,7 @@ SINA.lectures["biophys1-radioactivity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioactivity/20.jpg",
+     "src": "files/slides/biophys1-radioactivity/20.webp",
      "lec": "Radioactivity: general concepts",
      "n": 20
     }
@@ -692,7 +692,7 @@ SINA.lectures["biophys1-radioactivity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioactivity/19.jpg",
+     "src": "files/slides/biophys1-radioactivity/19.webp",
      "lec": "Radioactivity: general concepts",
      "n": 19
     }
@@ -736,7 +736,7 @@ SINA.lectures["biophys1-radioactivity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioactivity/23.jpg",
+     "src": "files/slides/biophys1-radioactivity/23.webp",
      "lec": "Radioactivity: general concepts",
      "n": 23
     }
@@ -776,7 +776,7 @@ SINA.lectures["biophys1-radioactivity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioactivity/24.jpg",
+     "src": "files/slides/biophys1-radioactivity/24.webp",
      "lec": "Radioactivity: general concepts",
      "n": 24
     }
@@ -812,7 +812,7 @@ SINA.lectures["biophys1-radioactivity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioactivity/27.jpg",
+     "src": "files/slides/biophys1-radioactivity/27.webp",
      "lec": "Radioactivity: general concepts",
      "n": 27
     }
@@ -865,7 +865,7 @@ SINA.lectures["biophys1-radioactivity"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biophys1-radioactivity/25.jpg",
+     "src": "files/slides/biophys1-radioactivity/25.webp",
      "lec": "Radioactivity: general concepts",
      "n": 25
     }
@@ -938,7 +938,7 @@ SINA.lectures["biophys1-radioactivity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioactivity/27.jpg",
+     "src": "files/slides/biophys1-radioactivity/27.webp",
      "lec": "Radioactivity: general concepts",
      "n": 27
     }
@@ -974,7 +974,7 @@ SINA.lectures["biophys1-radioactivity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioactivity/19.jpg",
+     "src": "files/slides/biophys1-radioactivity/19.webp",
      "lec": "Radioactivity: general concepts",
      "n": 19
     }
@@ -1087,7 +1087,7 @@ SINA.lectures["biophys1-radioactivity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioactivity/42.jpg",
+     "src": "files/slides/biophys1-radioactivity/42.webp",
      "lec": "Radioactivity: general concepts",
      "n": 42
     }
@@ -1130,7 +1130,7 @@ SINA.lectures["biophys1-radioactivity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioactivity/31.jpg",
+     "src": "files/slides/biophys1-radioactivity/31.webp",
      "lec": "Radioactivity: general concepts",
      "n": 31
     }
@@ -1203,7 +1203,7 @@ SINA.lectures["biophys1-radioactivity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioactivity/33.jpg",
+     "src": "files/slides/biophys1-radioactivity/33.webp",
      "lec": "Radioactivity: general concepts",
      "n": 33
     }
@@ -1239,7 +1239,7 @@ SINA.lectures["biophys1-radioactivity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioactivity/33.jpg",
+     "src": "files/slides/biophys1-radioactivity/33.webp",
      "lec": "Radioactivity: general concepts",
      "n": 33
     }
@@ -1275,7 +1275,7 @@ SINA.lectures["biophys1-radioactivity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioactivity/39.jpg",
+     "src": "files/slides/biophys1-radioactivity/39.webp",
      "lec": "Radioactivity: general concepts",
      "n": 39
     }
@@ -1311,7 +1311,7 @@ SINA.lectures["biophys1-radioactivity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioactivity/39.jpg",
+     "src": "files/slides/biophys1-radioactivity/39.webp",
      "lec": "Radioactivity: general concepts",
      "n": 39
     }
@@ -1347,7 +1347,7 @@ SINA.lectures["biophys1-radioactivity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioactivity/34.jpg",
+     "src": "files/slides/biophys1-radioactivity/34.webp",
      "lec": "Radioactivity: general concepts",
      "n": 34
     }
@@ -1383,7 +1383,7 @@ SINA.lectures["biophys1-radioactivity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioactivity/37.jpg",
+     "src": "files/slides/biophys1-radioactivity/37.webp",
      "lec": "Radioactivity: general concepts",
      "n": 37
     }
@@ -1419,7 +1419,7 @@ SINA.lectures["biophys1-radioactivity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioactivity/38.jpg",
+     "src": "files/slides/biophys1-radioactivity/38.webp",
      "lec": "Radioactivity: general concepts",
      "n": 38
     }
@@ -1459,7 +1459,7 @@ SINA.lectures["biophys1-radioactivity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioactivity/38.jpg",
+     "src": "files/slides/biophys1-radioactivity/38.webp",
      "lec": "Radioactivity: general concepts",
      "n": 38
     }
@@ -1500,7 +1500,7 @@ SINA.lectures["biophys1-radioactivity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioactivity/34.jpg",
+     "src": "files/slides/biophys1-radioactivity/34.webp",
      "lec": "Radioactivity: general concepts",
      "n": 34
     }
@@ -2217,7 +2217,7 @@ SINA.lectures["biophys1-interactions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-interactions/16.jpg",
+     "src": "files/slides/biophys1-interactions/16.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 16
     }
@@ -2267,7 +2267,7 @@ SINA.lectures["biophys1-interactions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-interactions/11.jpg",
+     "src": "files/slides/biophys1-interactions/11.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 11
     }
@@ -2311,7 +2311,7 @@ SINA.lectures["biophys1-interactions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-interactions/03.jpg",
+     "src": "files/slides/biophys1-interactions/03.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 3
     }
@@ -2356,17 +2356,17 @@ SINA.lectures["biophys1-interactions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-interactions/03.jpg",
+     "src": "files/slides/biophys1-interactions/03.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 3
     },
     {
-     "src": "files/slides/biophys1-interactions/05.jpg",
+     "src": "files/slides/biophys1-interactions/05.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 5
     },
     {
-     "src": "files/slides/biophys1-interactions/09.jpg",
+     "src": "files/slides/biophys1-interactions/09.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 9
     }
@@ -2402,7 +2402,7 @@ SINA.lectures["biophys1-interactions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-interactions/06.jpg",
+     "src": "files/slides/biophys1-interactions/06.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 6
     }
@@ -2467,7 +2467,7 @@ SINA.lectures["biophys1-interactions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-interactions/07.jpg",
+     "src": "files/slides/biophys1-interactions/07.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 7
     }
@@ -2540,7 +2540,7 @@ SINA.lectures["biophys1-interactions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-interactions/09.jpg",
+     "src": "files/slides/biophys1-interactions/09.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 9
     }
@@ -2576,7 +2576,7 @@ SINA.lectures["biophys1-interactions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-interactions/11.jpg",
+     "src": "files/slides/biophys1-interactions/11.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 11
     }
@@ -2622,12 +2622,12 @@ SINA.lectures["biophys1-interactions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-interactions/11.jpg",
+     "src": "files/slides/biophys1-interactions/11.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 11
     },
     {
-     "src": "files/slides/biophys1-interactions/13.jpg",
+     "src": "files/slides/biophys1-interactions/13.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 13
     }
@@ -2663,7 +2663,7 @@ SINA.lectures["biophys1-interactions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-interactions/15.jpg",
+     "src": "files/slides/biophys1-interactions/15.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 15
     }
@@ -2699,7 +2699,7 @@ SINA.lectures["biophys1-interactions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-interactions/15.jpg",
+     "src": "files/slides/biophys1-interactions/15.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 15
     }
@@ -2735,7 +2735,7 @@ SINA.lectures["biophys1-interactions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-interactions/17.jpg",
+     "src": "files/slides/biophys1-interactions/17.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 17
     }
@@ -2781,17 +2781,17 @@ SINA.lectures["biophys1-interactions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-interactions/15.jpg",
+     "src": "files/slides/biophys1-interactions/15.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 15
     },
     {
-     "src": "files/slides/biophys1-interactions/16.jpg",
+     "src": "files/slides/biophys1-interactions/16.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 16
     },
     {
-     "src": "files/slides/biophys1-interactions/17.jpg",
+     "src": "files/slides/biophys1-interactions/17.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 17
     }
@@ -2827,7 +2827,7 @@ SINA.lectures["biophys1-interactions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-interactions/19.jpg",
+     "src": "files/slides/biophys1-interactions/19.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 19
     }
@@ -2863,7 +2863,7 @@ SINA.lectures["biophys1-interactions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-interactions/19.jpg",
+     "src": "files/slides/biophys1-interactions/19.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 19
     }
@@ -2907,12 +2907,12 @@ SINA.lectures["biophys1-interactions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-interactions/19.jpg",
+     "src": "files/slides/biophys1-interactions/19.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 19
     },
     {
-     "src": "files/slides/biophys1-interactions/27.jpg",
+     "src": "files/slides/biophys1-interactions/27.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 27
     }
@@ -2948,7 +2948,7 @@ SINA.lectures["biophys1-interactions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-interactions/21.jpg",
+     "src": "files/slides/biophys1-interactions/21.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 21
     }
@@ -2994,17 +2994,17 @@ SINA.lectures["biophys1-interactions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-interactions/15.jpg",
+     "src": "files/slides/biophys1-interactions/15.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 15
     },
     {
-     "src": "files/slides/biophys1-interactions/19.jpg",
+     "src": "files/slides/biophys1-interactions/19.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 19
     },
     {
-     "src": "files/slides/biophys1-interactions/21.jpg",
+     "src": "files/slides/biophys1-interactions/21.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 21
     }
@@ -3040,7 +3040,7 @@ SINA.lectures["biophys1-interactions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-interactions/25.jpg",
+     "src": "files/slides/biophys1-interactions/25.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 25
     }
@@ -3076,7 +3076,7 @@ SINA.lectures["biophys1-interactions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-interactions/25.jpg",
+     "src": "files/slides/biophys1-interactions/25.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 25
     }
@@ -3120,7 +3120,7 @@ SINA.lectures["biophys1-interactions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-interactions/26.jpg",
+     "src": "files/slides/biophys1-interactions/26.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 26
     }
@@ -3156,7 +3156,7 @@ SINA.lectures["biophys1-interactions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-interactions/29.jpg",
+     "src": "files/slides/biophys1-interactions/29.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 29
     }
@@ -3208,12 +3208,12 @@ SINA.lectures["biophys1-interactions"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biophys1-interactions/29.jpg",
+     "src": "files/slides/biophys1-interactions/29.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 29
     },
     {
-     "src": "files/slides/biophys1-interactions/31.jpg",
+     "src": "files/slides/biophys1-interactions/31.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 31
     }
@@ -3249,7 +3249,7 @@ SINA.lectures["biophys1-interactions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-interactions/31.jpg",
+     "src": "files/slides/biophys1-interactions/31.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 31
     }
@@ -3294,7 +3294,7 @@ SINA.lectures["biophys1-interactions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-interactions/38.jpg",
+     "src": "files/slides/biophys1-interactions/38.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 38
     }
@@ -3367,7 +3367,7 @@ SINA.lectures["biophys1-interactions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-interactions/40.jpg",
+     "src": "files/slides/biophys1-interactions/40.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 40
     }
@@ -3403,7 +3403,7 @@ SINA.lectures["biophys1-interactions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-interactions/42.jpg",
+     "src": "files/slides/biophys1-interactions/42.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 42
     }
@@ -3644,7 +3644,7 @@ SINA.lectures["biophys1-interactions"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biophys1-interactions/17.jpg",
+     "src": "files/slides/biophys1-interactions/17.webp",
      "lec": "Radiation-matter interactions, detection and dosimetry",
      "n": 17
     }
@@ -4212,7 +4212,7 @@ SINA.lectures["biophys1-radiobiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radiobiology/08.jpg",
+     "src": "files/slides/biophys1-radiobiology/08.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 8
     }
@@ -4346,7 +4346,7 @@ SINA.lectures["biophys1-radiobiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radiobiology/04.jpg",
+     "src": "files/slides/biophys1-radiobiology/04.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 4
     }
@@ -4382,7 +4382,7 @@ SINA.lectures["biophys1-radiobiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radiobiology/05.jpg",
+     "src": "files/slides/biophys1-radiobiology/05.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 5
     }
@@ -4418,7 +4418,7 @@ SINA.lectures["biophys1-radiobiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radiobiology/06.jpg",
+     "src": "files/slides/biophys1-radiobiology/06.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 6
     }
@@ -4454,7 +4454,7 @@ SINA.lectures["biophys1-radiobiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radiobiology/06.jpg",
+     "src": "files/slides/biophys1-radiobiology/06.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 6
     }
@@ -4498,7 +4498,7 @@ SINA.lectures["biophys1-radiobiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radiobiology/07.jpg",
+     "src": "files/slides/biophys1-radiobiology/07.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 7
     }
@@ -4534,7 +4534,7 @@ SINA.lectures["biophys1-radiobiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radiobiology/08.jpg",
+     "src": "files/slides/biophys1-radiobiology/08.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 8
     }
@@ -4570,7 +4570,7 @@ SINA.lectures["biophys1-radiobiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radiobiology/08.jpg",
+     "src": "files/slides/biophys1-radiobiology/08.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 8
     }
@@ -4614,7 +4614,7 @@ SINA.lectures["biophys1-radiobiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radiobiology/09.jpg",
+     "src": "files/slides/biophys1-radiobiology/09.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 9
     }
@@ -4650,7 +4650,7 @@ SINA.lectures["biophys1-radiobiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radiobiology/11.jpg",
+     "src": "files/slides/biophys1-radiobiology/11.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 11
     }
@@ -4686,7 +4686,7 @@ SINA.lectures["biophys1-radiobiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radiobiology/11.jpg",
+     "src": "files/slides/biophys1-radiobiology/11.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 11
     }
@@ -4726,7 +4726,7 @@ SINA.lectures["biophys1-radiobiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radiobiology/13.jpg",
+     "src": "files/slides/biophys1-radiobiology/13.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 13
     }
@@ -4767,7 +4767,7 @@ SINA.lectures["biophys1-radiobiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radiobiology/14.jpg",
+     "src": "files/slides/biophys1-radiobiology/14.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 14
     }
@@ -4840,7 +4840,7 @@ SINA.lectures["biophys1-radiobiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radiobiology/17.jpg",
+     "src": "files/slides/biophys1-radiobiology/17.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 17
     }
@@ -4876,7 +4876,7 @@ SINA.lectures["biophys1-radiobiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radiobiology/20.jpg",
+     "src": "files/slides/biophys1-radiobiology/20.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 20
     }
@@ -4917,7 +4917,7 @@ SINA.lectures["biophys1-radiobiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radiobiology/20.jpg",
+     "src": "files/slides/biophys1-radiobiology/20.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 20
     }
@@ -4953,7 +4953,7 @@ SINA.lectures["biophys1-radiobiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radiobiology/22.jpg",
+     "src": "files/slides/biophys1-radiobiology/22.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 22
     }
@@ -4989,7 +4989,7 @@ SINA.lectures["biophys1-radiobiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radiobiology/27.jpg",
+     "src": "files/slides/biophys1-radiobiology/27.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 27
     }
@@ -5030,7 +5030,7 @@ SINA.lectures["biophys1-radiobiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radiobiology/26.jpg",
+     "src": "files/slides/biophys1-radiobiology/26.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 26
     }
@@ -5066,7 +5066,7 @@ SINA.lectures["biophys1-radiobiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radiobiology/25.jpg",
+     "src": "files/slides/biophys1-radiobiology/25.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 25
     }
@@ -5110,7 +5110,7 @@ SINA.lectures["biophys1-radiobiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radiobiology/31.jpg",
+     "src": "files/slides/biophys1-radiobiology/31.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 31
     }
@@ -5150,7 +5150,7 @@ SINA.lectures["biophys1-radiobiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radiobiology/32.jpg",
+     "src": "files/slides/biophys1-radiobiology/32.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 32
     }
@@ -5194,7 +5194,7 @@ SINA.lectures["biophys1-radiobiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radiobiology/36.jpg",
+     "src": "files/slides/biophys1-radiobiology/36.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 36
     }
@@ -5238,7 +5238,7 @@ SINA.lectures["biophys1-radiobiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radiobiology/39.jpg",
+     "src": "files/slides/biophys1-radiobiology/39.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 39
     }
@@ -5274,7 +5274,7 @@ SINA.lectures["biophys1-radiobiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radiobiology/40.jpg",
+     "src": "files/slides/biophys1-radiobiology/40.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 40
     }
@@ -5310,7 +5310,7 @@ SINA.lectures["biophys1-radiobiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radiobiology/37.jpg",
+     "src": "files/slides/biophys1-radiobiology/37.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 37
     }
@@ -5346,7 +5346,7 @@ SINA.lectures["biophys1-radiobiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radiobiology/37.jpg",
+     "src": "files/slides/biophys1-radiobiology/37.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 37
     }
@@ -5382,7 +5382,7 @@ SINA.lectures["biophys1-radiobiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radiobiology/37.jpg",
+     "src": "files/slides/biophys1-radiobiology/37.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 37
     }
@@ -5426,7 +5426,7 @@ SINA.lectures["biophys1-radiobiology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radiobiology/37.jpg",
+     "src": "files/slides/biophys1-radiobiology/37.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 37
     }
@@ -5732,7 +5732,7 @@ SINA.lectures["biophys1-radiobiology"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biophys1-radiobiology/31.jpg",
+     "src": "files/slides/biophys1-radiobiology/31.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 31
     }
@@ -5793,7 +5793,7 @@ SINA.lectures["biophys1-radiobiology"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biophys1-radiobiology/14.jpg",
+     "src": "files/slides/biophys1-radiobiology/14.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 14
     }
@@ -6357,7 +6357,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radiobiology/06.jpg",
+     "src": "files/slides/biophys1-radiobiology/06.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 6
     }
@@ -6448,7 +6448,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioprotection/30.jpg",
+     "src": "files/slides/biophys1-radioprotection/30.webp",
      "lec": "Radiation protection and safety in the medical sector",
      "n": 30
     }
@@ -6498,7 +6498,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioprotection/32.jpg",
+     "src": "files/slides/biophys1-radioprotection/32.webp",
      "lec": "Radiation protection and safety in the medical sector",
      "n": 32
     }
@@ -6539,7 +6539,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioprotection/04.jpg",
+     "src": "files/slides/biophys1-radioprotection/04.webp",
      "lec": "Radiation protection and safety in the medical sector",
      "n": 4
     }
@@ -6575,7 +6575,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioprotection/05.jpg",
+     "src": "files/slides/biophys1-radioprotection/05.webp",
      "lec": "Radiation protection and safety in the medical sector",
      "n": 5
     }
@@ -6619,7 +6619,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioprotection/06.jpg",
+     "src": "files/slides/biophys1-radioprotection/06.webp",
      "lec": "Radiation protection and safety in the medical sector",
      "n": 6
     }
@@ -6655,7 +6655,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioprotection/08.jpg",
+     "src": "files/slides/biophys1-radioprotection/08.webp",
      "lec": "Radiation protection and safety in the medical sector",
      "n": 8
     }
@@ -6699,7 +6699,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioprotection/09.jpg",
+     "src": "files/slides/biophys1-radioprotection/09.webp",
      "lec": "Radiation protection and safety in the medical sector",
      "n": 9
     }
@@ -6735,7 +6735,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioprotection/09.jpg",
+     "src": "files/slides/biophys1-radioprotection/09.webp",
      "lec": "Radiation protection and safety in the medical sector",
      "n": 9
     }
@@ -6771,7 +6771,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioprotection/11.jpg",
+     "src": "files/slides/biophys1-radioprotection/11.webp",
      "lec": "Radiation protection and safety in the medical sector",
      "n": 11
     }
@@ -6815,7 +6815,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioprotection/12.jpg",
+     "src": "files/slides/biophys1-radioprotection/12.webp",
      "lec": "Radiation protection and safety in the medical sector",
      "n": 12
     }
@@ -6851,7 +6851,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioprotection/13.jpg",
+     "src": "files/slides/biophys1-radioprotection/13.webp",
      "lec": "Radiation protection and safety in the medical sector",
      "n": 13
     }
@@ -6887,7 +6887,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioprotection/39.jpg",
+     "src": "files/slides/biophys1-radioprotection/39.webp",
      "lec": "Radiation protection and safety in the medical sector",
      "n": 39
     }
@@ -6923,7 +6923,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioprotection/29.jpg",
+     "src": "files/slides/biophys1-radioprotection/29.webp",
      "lec": "Radiation protection and safety in the medical sector",
      "n": 29
     }
@@ -6996,7 +6996,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioprotection/21.jpg",
+     "src": "files/slides/biophys1-radioprotection/21.webp",
      "lec": "Radiation protection and safety in the medical sector",
      "n": 21
     }
@@ -7036,7 +7036,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioprotection/22.jpg",
+     "src": "files/slides/biophys1-radioprotection/22.webp",
      "lec": "Radiation protection and safety in the medical sector",
      "n": 22
     }
@@ -7077,7 +7077,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioprotection/40.jpg",
+     "src": "files/slides/biophys1-radioprotection/40.webp",
      "lec": "Radiation protection and safety in the medical sector",
      "n": 40
     }
@@ -7113,7 +7113,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioprotection/27.jpg",
+     "src": "files/slides/biophys1-radioprotection/27.webp",
      "lec": "Radiation protection and safety in the medical sector",
      "n": 27
     }
@@ -7149,7 +7149,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioprotection/28.jpg",
+     "src": "files/slides/biophys1-radioprotection/28.webp",
      "lec": "Radiation protection and safety in the medical sector",
      "n": 28
     }
@@ -7193,7 +7193,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioprotection/31.jpg",
+     "src": "files/slides/biophys1-radioprotection/31.webp",
      "lec": "Radiation protection and safety in the medical sector",
      "n": 31
     }
@@ -7229,7 +7229,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioprotection/31.jpg",
+     "src": "files/slides/biophys1-radioprotection/31.webp",
      "lec": "Radiation protection and safety in the medical sector",
      "n": 31
     }
@@ -7265,7 +7265,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioprotection/31.jpg",
+     "src": "files/slides/biophys1-radioprotection/31.webp",
      "lec": "Radiation protection and safety in the medical sector",
      "n": 31
     }
@@ -7301,7 +7301,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioprotection/31.jpg",
+     "src": "files/slides/biophys1-radioprotection/31.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 31
     }
@@ -7337,7 +7337,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioprotection/32.jpg",
+     "src": "files/slides/biophys1-radioprotection/32.webp",
      "lec": "Radiation protection and safety in the medical sector",
      "n": 32
     }
@@ -7378,7 +7378,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioprotection/35.jpg",
+     "src": "files/slides/biophys1-radioprotection/35.webp",
      "lec": "Radiation protection and safety in the medical sector",
      "n": 35
     }
@@ -7414,7 +7414,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioprotection/37.jpg",
+     "src": "files/slides/biophys1-radioprotection/37.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 37
     }
@@ -7455,7 +7455,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioprotection/39.jpg",
+     "src": "files/slides/biophys1-radioprotection/39.webp",
      "lec": "Radiation protection and safety in the medical sector",
      "n": 39
     }
@@ -7496,7 +7496,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioprotection/41.jpg",
+     "src": "files/slides/biophys1-radioprotection/41.webp",
      "lec": "Radiation protection and safety in the medical sector",
      "n": 41
     }
@@ -7563,7 +7563,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioprotection/29.jpg",
+     "src": "files/slides/biophys1-radioprotection/29.webp",
      "lec": "Radiation protection and safety in the medical sector",
      "n": 29
     }
@@ -7660,7 +7660,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioprotection/22.jpg",
+     "src": "files/slides/biophys1-radioprotection/22.webp",
      "lec": "Radiation protection and safety in the medical sector",
      "n": 22
     }
@@ -7697,7 +7697,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-radioprotection/32.jpg",
+     "src": "files/slides/biophys1-radioprotection/32.webp",
      "lec": "Radiation protection and safety in the medical sector",
      "n": 32
     }
@@ -7758,7 +7758,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biophys1-radioprotection/31.jpg",
+     "src": "files/slides/biophys1-radioprotection/31.webp",
      "lec": "Radiation protection and safety in the medical sector",
      "n": 31
     }
@@ -7880,7 +7880,7 @@ SINA.lectures["biophys1-radioprotection"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biophys1-radioprotection/28.jpg",
+     "src": "files/slides/biophys1-radioprotection/28.webp",
      "lec": "Radiobiology: biological effects of ionising radiation",
      "n": 28
     }
@@ -8325,7 +8325,7 @@ SINA.lectures["biophys1-optics"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/04.jpg",
+     "src": "files/slides/biophys1-optics/04.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 4
     }
@@ -8360,7 +8360,7 @@ SINA.lectures["biophys1-optics"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/06.jpg",
+     "src": "files/slides/biophys1-optics/06.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 6
     }
@@ -8404,7 +8404,7 @@ SINA.lectures["biophys1-optics"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/06.jpg",
+     "src": "files/slides/biophys1-optics/06.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 6
     }
@@ -8441,7 +8441,7 @@ SINA.lectures["biophys1-optics"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/10.jpg",
+     "src": "files/slides/biophys1-optics/10.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 10
     }
@@ -8484,7 +8484,7 @@ SINA.lectures["biophys1-optics"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/10.jpg",
+     "src": "files/slides/biophys1-optics/10.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 10
     }
@@ -8529,7 +8529,7 @@ SINA.lectures["biophys1-optics"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/08.jpg",
+     "src": "files/slides/biophys1-optics/08.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 8
     }
@@ -8564,7 +8564,7 @@ SINA.lectures["biophys1-optics"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/12.jpg",
+     "src": "files/slides/biophys1-optics/12.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 12
     }
@@ -8600,7 +8600,7 @@ SINA.lectures["biophys1-optics"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/12.jpg",
+     "src": "files/slides/biophys1-optics/12.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 12
     }
@@ -8645,7 +8645,7 @@ SINA.lectures["biophys1-optics"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/13.jpg",
+     "src": "files/slides/biophys1-optics/13.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 13
     }
@@ -8681,7 +8681,7 @@ SINA.lectures["biophys1-optics"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/16.jpg",
+     "src": "files/slides/biophys1-optics/16.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 16
     }
@@ -8716,7 +8716,7 @@ SINA.lectures["biophys1-optics"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/21.jpg",
+     "src": "files/slides/biophys1-optics/21.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 21
     }
@@ -8781,7 +8781,7 @@ SINA.lectures["biophys1-optics"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/25.jpg",
+     "src": "files/slides/biophys1-optics/25.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 25
     }
@@ -8826,7 +8826,7 @@ SINA.lectures["biophys1-optics"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/23.jpg",
+     "src": "files/slides/biophys1-optics/23.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 23
     }
@@ -8861,7 +8861,7 @@ SINA.lectures["biophys1-optics"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/28.jpg",
+     "src": "files/slides/biophys1-optics/28.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 28
     }
@@ -8898,7 +8898,7 @@ SINA.lectures["biophys1-optics"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/29.jpg",
+     "src": "files/slides/biophys1-optics/29.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 29
     }
@@ -8941,7 +8941,7 @@ SINA.lectures["biophys1-optics"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/31.jpg",
+     "src": "files/slides/biophys1-optics/31.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 31
     }
@@ -8977,7 +8977,7 @@ SINA.lectures["biophys1-optics"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/32.jpg",
+     "src": "files/slides/biophys1-optics/32.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 32
     }
@@ -9021,7 +9021,7 @@ SINA.lectures["biophys1-optics"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/32.jpg",
+     "src": "files/slides/biophys1-optics/32.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 32
     }
@@ -9057,7 +9057,7 @@ SINA.lectures["biophys1-optics"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/44.jpg",
+     "src": "files/slides/biophys1-optics/44.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 44
     }
@@ -9094,7 +9094,7 @@ SINA.lectures["biophys1-optics"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/33.jpg",
+     "src": "files/slides/biophys1-optics/33.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 33
     }
@@ -9137,7 +9137,7 @@ SINA.lectures["biophys1-optics"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/36.jpg",
+     "src": "files/slides/biophys1-optics/36.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 36
     }
@@ -9173,7 +9173,7 @@ SINA.lectures["biophys1-optics"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/40.jpg",
+     "src": "files/slides/biophys1-optics/40.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 40
     }
@@ -9217,7 +9217,7 @@ SINA.lectures["biophys1-optics"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/42.jpg",
+     "src": "files/slides/biophys1-optics/42.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 42
     }
@@ -9253,7 +9253,7 @@ SINA.lectures["biophys1-optics"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/43.jpg",
+     "src": "files/slides/biophys1-optics/43.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 43
     }
@@ -9298,7 +9298,7 @@ SINA.lectures["biophys1-optics"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/45.jpg",
+     "src": "files/slides/biophys1-optics/45.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 45
     }
@@ -9334,7 +9334,7 @@ SINA.lectures["biophys1-optics"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/46.jpg",
+     "src": "files/slides/biophys1-optics/46.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 46
     }
@@ -9370,7 +9370,7 @@ SINA.lectures["biophys1-optics"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/47.jpg",
+     "src": "files/slides/biophys1-optics/47.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 47
     }
@@ -9414,7 +9414,7 @@ SINA.lectures["biophys1-optics"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/52.jpg",
+     "src": "files/slides/biophys1-optics/52.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 52
     }
@@ -9457,7 +9457,7 @@ SINA.lectures["biophys1-optics"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/31.jpg",
+     "src": "files/slides/biophys1-optics/31.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 31
     }
@@ -9505,12 +9505,12 @@ SINA.lectures["biophys1-optics"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/28.jpg",
+     "src": "files/slides/biophys1-optics/28.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 28
     },
     {
-     "src": "files/slides/biophys1-optics/31.jpg",
+     "src": "files/slides/biophys1-optics/31.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 31
     }
@@ -9560,12 +9560,12 @@ SINA.lectures["biophys1-optics"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/43.jpg",
+     "src": "files/slides/biophys1-optics/43.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 43
     },
     {
-     "src": "files/slides/biophys1-optics/44.jpg",
+     "src": "files/slides/biophys1-optics/44.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 44
     }
@@ -9614,7 +9614,7 @@ SINA.lectures["biophys1-optics"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/25.jpg",
+     "src": "files/slides/biophys1-optics/25.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 25
     }
@@ -9663,7 +9663,7 @@ SINA.lectures["biophys1-optics"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/32.jpg",
+     "src": "files/slides/biophys1-optics/32.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 32
     }
@@ -9706,7 +9706,7 @@ SINA.lectures["biophys1-optics"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/21.jpg",
+     "src": "files/slides/biophys1-optics/21.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 21
     }
@@ -9979,7 +9979,7 @@ SINA.lectures["biophys1-optics"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biophys1-optics/36.jpg",
+     "src": "files/slides/biophys1-optics/36.webp",
      "lec": "Geometrical optics applied to vision",
      "n": 36
     }
@@ -10508,7 +10508,7 @@ SINA.lectures["biophys1-hearing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/03.jpg",
+     "src": "files/slides/biophys1-hearing/03.webp",
      "lec": "Biophysics of hearing",
      "n": 3
     }
@@ -10544,7 +10544,7 @@ SINA.lectures["biophys1-hearing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/03.jpg",
+     "src": "files/slides/biophys1-hearing/03.webp",
      "lec": "Biophysics of hearing",
      "n": 3
     }
@@ -10588,7 +10588,7 @@ SINA.lectures["biophys1-hearing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/03.jpg",
+     "src": "files/slides/biophys1-hearing/03.webp",
      "lec": "Biophysics of hearing",
      "n": 3
     }
@@ -10624,7 +10624,7 @@ SINA.lectures["biophys1-hearing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/03.jpg",
+     "src": "files/slides/biophys1-hearing/03.webp",
      "lec": "Biophysics of hearing",
      "n": 3
     }
@@ -10660,7 +10660,7 @@ SINA.lectures["biophys1-hearing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/04.jpg",
+     "src": "files/slides/biophys1-hearing/04.webp",
      "lec": "Biophysics of hearing",
      "n": 4
     }
@@ -10696,7 +10696,7 @@ SINA.lectures["biophys1-hearing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/04.jpg",
+     "src": "files/slides/biophys1-hearing/04.webp",
      "lec": "Biophysics of hearing",
      "n": 4
     }
@@ -10732,7 +10732,7 @@ SINA.lectures["biophys1-hearing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/05.jpg",
+     "src": "files/slides/biophys1-hearing/05.webp",
      "lec": "Biophysics of hearing",
      "n": 5
     }
@@ -10768,7 +10768,7 @@ SINA.lectures["biophys1-hearing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/05.jpg",
+     "src": "files/slides/biophys1-hearing/05.webp",
      "lec": "Biophysics of hearing",
      "n": 5
     }
@@ -10808,12 +10808,12 @@ SINA.lectures["biophys1-hearing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/05.jpg",
+     "src": "files/slides/biophys1-hearing/05.webp",
      "lec": "Biophysics of hearing",
      "n": 5
     },
     {
-     "src": "files/slides/biophys1-hearing/08.jpg",
+     "src": "files/slides/biophys1-hearing/08.webp",
      "lec": "Biophysics of hearing",
      "n": 8
     }
@@ -10849,7 +10849,7 @@ SINA.lectures["biophys1-hearing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/04.jpg",
+     "src": "files/slides/biophys1-hearing/04.webp",
      "lec": "Biophysics of hearing",
      "n": 4
     }
@@ -10885,7 +10885,7 @@ SINA.lectures["biophys1-hearing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/08.jpg",
+     "src": "files/slides/biophys1-hearing/08.webp",
      "lec": "Biophysics of hearing",
      "n": 8
     }
@@ -10921,7 +10921,7 @@ SINA.lectures["biophys1-hearing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/09.jpg",
+     "src": "files/slides/biophys1-hearing/09.webp",
      "lec": "Biophysics of hearing",
      "n": 9
     }
@@ -10961,7 +10961,7 @@ SINA.lectures["biophys1-hearing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/09.jpg",
+     "src": "files/slides/biophys1-hearing/09.webp",
      "lec": "Biophysics of hearing",
      "n": 9
     }
@@ -11006,7 +11006,7 @@ SINA.lectures["biophys1-hearing"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/12.jpg",
+     "src": "files/slides/biophys1-hearing/12.webp",
      "lec": "Biophysics of hearing",
      "n": 12
     }
@@ -11042,7 +11042,7 @@ SINA.lectures["biophys1-hearing"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/13.jpg",
+     "src": "files/slides/biophys1-hearing/13.webp",
      "lec": "Biophysics of hearing",
      "n": 13
     }
@@ -11077,7 +11077,7 @@ SINA.lectures["biophys1-hearing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/14.jpg",
+     "src": "files/slides/biophys1-hearing/14.webp",
      "lec": "Biophysics of hearing",
      "n": 14
     }
@@ -11114,7 +11114,7 @@ SINA.lectures["biophys1-hearing"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/15.jpg",
+     "src": "files/slides/biophys1-hearing/15.webp",
      "lec": "Biophysics of hearing",
      "n": 15
     }
@@ -11157,12 +11157,12 @@ SINA.lectures["biophys1-hearing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/16.jpg",
+     "src": "files/slides/biophys1-hearing/16.webp",
      "lec": "Biophysics of hearing",
      "n": 16
     },
     {
-     "src": "files/slides/biophys1-hearing/17.jpg",
+     "src": "files/slides/biophys1-hearing/17.webp",
      "lec": "Biophysics of hearing",
      "n": 17
     }
@@ -11203,7 +11203,7 @@ SINA.lectures["biophys1-hearing"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/19.jpg",
+     "src": "files/slides/biophys1-hearing/19.webp",
      "lec": "Biophysics of hearing",
      "n": 19
     }
@@ -11247,7 +11247,7 @@ SINA.lectures["biophys1-hearing"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/20.jpg",
+     "src": "files/slides/biophys1-hearing/20.webp",
      "lec": "Biophysics of hearing",
      "n": 20
     }
@@ -11282,7 +11282,7 @@ SINA.lectures["biophys1-hearing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/21.jpg",
+     "src": "files/slides/biophys1-hearing/21.webp",
      "lec": "Biophysics of hearing",
      "n": 21
     }
@@ -11318,12 +11318,12 @@ SINA.lectures["biophys1-hearing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/21.jpg",
+     "src": "files/slides/biophys1-hearing/21.webp",
      "lec": "Biophysics of hearing",
      "n": 21
     },
     {
-     "src": "files/slides/biophys1-hearing/23.jpg",
+     "src": "files/slides/biophys1-hearing/23.webp",
      "lec": "Biophysics of hearing",
      "n": 23
     }
@@ -11363,7 +11363,7 @@ SINA.lectures["biophys1-hearing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/24.jpg",
+     "src": "files/slides/biophys1-hearing/24.webp",
      "lec": "Biophysics of hearing",
      "n": 24
     }
@@ -11399,7 +11399,7 @@ SINA.lectures["biophys1-hearing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/25.jpg",
+     "src": "files/slides/biophys1-hearing/25.webp",
      "lec": "Biophysics of hearing",
      "n": 25
     }
@@ -11440,7 +11440,7 @@ SINA.lectures["biophys1-hearing"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/27.jpg",
+     "src": "files/slides/biophys1-hearing/27.webp",
      "lec": "Biophysics of hearing",
      "n": 27
     }
@@ -11484,7 +11484,7 @@ SINA.lectures["biophys1-hearing"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/29.jpg",
+     "src": "files/slides/biophys1-hearing/29.webp",
      "lec": "Biophysics of hearing",
      "n": 29
     }
@@ -11519,7 +11519,7 @@ SINA.lectures["biophys1-hearing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/31.jpg",
+     "src": "files/slides/biophys1-hearing/31.webp",
      "lec": "Biophysics of hearing",
      "n": 31
     }
@@ -11559,7 +11559,7 @@ SINA.lectures["biophys1-hearing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/31.jpg",
+     "src": "files/slides/biophys1-hearing/31.webp",
      "lec": "Biophysics of hearing",
      "n": 31
     }
@@ -11603,7 +11603,7 @@ SINA.lectures["biophys1-hearing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/33.jpg",
+     "src": "files/slides/biophys1-hearing/33.webp",
      "lec": "Biophysics of hearing",
      "n": 33
     }
@@ -11640,7 +11640,7 @@ SINA.lectures["biophys1-hearing"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/35.jpg",
+     "src": "files/slides/biophys1-hearing/35.webp",
      "lec": "Biophysics of hearing",
      "n": 35
     }
@@ -11679,7 +11679,7 @@ SINA.lectures["biophys1-hearing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/36.jpg",
+     "src": "files/slides/biophys1-hearing/36.webp",
      "lec": "Biophysics of hearing",
      "n": 36
     }
@@ -11784,7 +11784,7 @@ SINA.lectures["biophys1-hearing"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/14.jpg",
+     "src": "files/slides/biophys1-hearing/14.webp",
      "lec": "Biophysics of hearing",
      "n": 14
     }
@@ -11881,7 +11881,7 @@ SINA.lectures["biophys1-hearing"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/24.jpg",
+     "src": "files/slides/biophys1-hearing/24.webp",
      "lec": "Biophysics of hearing",
      "n": 24
     }
@@ -11918,7 +11918,7 @@ SINA.lectures["biophys1-hearing"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/24.jpg",
+     "src": "files/slides/biophys1-hearing/24.webp",
      "lec": "Biophysics of hearing",
      "n": 24
     }
@@ -12017,7 +12017,7 @@ SINA.lectures["biophys1-hearing"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/31.jpg",
+     "src": "files/slides/biophys1-hearing/31.webp",
      "lec": "Biophysics of hearing",
      "n": 31
     }
@@ -12078,7 +12078,7 @@ SINA.lectures["biophys1-hearing"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/36.jpg",
+     "src": "files/slides/biophys1-hearing/36.webp",
      "lec": "Biophysics of hearing",
      "n": 36
     }
@@ -12139,7 +12139,7 @@ SINA.lectures["biophys1-hearing"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing/27.jpg",
+     "src": "files/slides/biophys1-hearing/27.webp",
      "lec": "Biophysics of hearing",
      "n": 27
     }
@@ -12394,12 +12394,12 @@ SINA.lectures["biophys1-ir-applications"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-ir-applications/03.jpg",
+     "src": "files/slides/biophys1-ir-applications/03.webp",
      "lec": "IR applications",
      "n": 3
     },
     {
-     "src": "files/slides/biophys1-ir-applications/04.jpg",
+     "src": "files/slides/biophys1-ir-applications/04.webp",
      "lec": "IR applications",
      "n": 4
     }
@@ -12429,12 +12429,12 @@ SINA.lectures["biophys1-ir-applications"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-ir-applications/05.jpg",
+     "src": "files/slides/biophys1-ir-applications/05.webp",
      "lec": "IR applications",
      "n": 5
     },
     {
-     "src": "files/slides/biophys1-ir-applications/58.jpg",
+     "src": "files/slides/biophys1-ir-applications/58.webp",
      "lec": "IR applications",
      "n": 58
     }
@@ -12464,7 +12464,7 @@ SINA.lectures["biophys1-ir-applications"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/biophys1-ir-applications/07.jpg",
+     "src": "files/slides/biophys1-ir-applications/07.webp",
      "lec": "IR applications",
      "n": 7
     }
@@ -12494,7 +12494,7 @@ SINA.lectures["biophys1-ir-applications"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/biophys1-ir-applications/10.jpg",
+     "src": "files/slides/biophys1-ir-applications/10.webp",
      "lec": "IR applications",
      "n": 10
     }
@@ -12524,7 +12524,7 @@ SINA.lectures["biophys1-ir-applications"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/biophys1-ir-applications/11.jpg",
+     "src": "files/slides/biophys1-ir-applications/11.webp",
      "lec": "IR applications",
      "n": 11
     }
@@ -12554,12 +12554,12 @@ SINA.lectures["biophys1-ir-applications"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/biophys1-ir-applications/13.jpg",
+     "src": "files/slides/biophys1-ir-applications/13.webp",
      "lec": "IR applications",
      "n": 13
     },
     {
-     "src": "files/slides/biophys1-ir-applications/14.jpg",
+     "src": "files/slides/biophys1-ir-applications/14.webp",
      "lec": "IR applications",
      "n": 14
     }
@@ -12589,7 +12589,7 @@ SINA.lectures["biophys1-ir-applications"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/biophys1-ir-applications/17.jpg",
+     "src": "files/slides/biophys1-ir-applications/17.webp",
      "lec": "IR applications",
      "n": 17
     }
@@ -12619,7 +12619,7 @@ SINA.lectures["biophys1-ir-applications"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/biophys1-ir-applications/23.jpg",
+     "src": "files/slides/biophys1-ir-applications/23.webp",
      "lec": "IR applications",
      "n": 23
     }
@@ -12649,7 +12649,7 @@ SINA.lectures["biophys1-ir-applications"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/biophys1-ir-applications/18.jpg",
+     "src": "files/slides/biophys1-ir-applications/18.webp",
      "lec": "IR applications",
      "n": 18
     }
@@ -12679,12 +12679,12 @@ SINA.lectures["biophys1-ir-applications"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/biophys1-ir-applications/34.jpg",
+     "src": "files/slides/biophys1-ir-applications/34.webp",
      "lec": "IR applications",
      "n": 34
     },
     {
-     "src": "files/slides/biophys1-ir-applications/38.jpg",
+     "src": "files/slides/biophys1-ir-applications/38.webp",
      "lec": "IR applications",
      "n": 38
     }
@@ -12714,7 +12714,7 @@ SINA.lectures["biophys1-ir-applications"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/biophys1-ir-applications/34.jpg",
+     "src": "files/slides/biophys1-ir-applications/34.webp",
      "lec": "IR applications",
      "n": 34
     }
@@ -12744,7 +12744,7 @@ SINA.lectures["biophys1-ir-applications"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/biophys1-ir-applications/43.jpg",
+     "src": "files/slides/biophys1-ir-applications/43.webp",
      "lec": "IR applications",
      "n": 43
     }
@@ -12774,7 +12774,7 @@ SINA.lectures["biophys1-ir-applications"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/biophys1-ir-applications/45.jpg",
+     "src": "files/slides/biophys1-ir-applications/45.webp",
      "lec": "IR applications",
      "n": 45
     }
@@ -12804,7 +12804,7 @@ SINA.lectures["biophys1-ir-applications"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/biophys1-ir-applications/45.jpg",
+     "src": "files/slides/biophys1-ir-applications/45.webp",
      "lec": "IR applications",
      "n": 45
     }
@@ -12834,7 +12834,7 @@ SINA.lectures["biophys1-ir-applications"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/biophys1-ir-applications/40.jpg",
+     "src": "files/slides/biophys1-ir-applications/40.webp",
      "lec": "IR applications",
      "n": 40
     }
@@ -12864,7 +12864,7 @@ SINA.lectures["biophys1-ir-applications"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/biophys1-ir-applications/50.jpg",
+     "src": "files/slides/biophys1-ir-applications/50.webp",
      "lec": "IR applications",
      "n": 50
     }
@@ -12894,7 +12894,7 @@ SINA.lectures["biophys1-ir-applications"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/biophys1-ir-applications/52.jpg",
+     "src": "files/slides/biophys1-ir-applications/52.webp",
      "lec": "IR applications",
      "n": 52
     }
@@ -12924,12 +12924,12 @@ SINA.lectures["biophys1-ir-applications"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/biophys1-ir-applications/52.jpg",
+     "src": "files/slides/biophys1-ir-applications/52.webp",
      "lec": "IR applications",
      "n": 52
     },
     {
-     "src": "files/slides/biophys1-ir-applications/53.jpg",
+     "src": "files/slides/biophys1-ir-applications/53.webp",
      "lec": "IR applications",
      "n": 53
     }
@@ -12959,7 +12959,7 @@ SINA.lectures["biophys1-ir-applications"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/biophys1-ir-applications/56.jpg",
+     "src": "files/slides/biophys1-ir-applications/56.webp",
      "lec": "IR applications",
      "n": 56
     }
@@ -12989,7 +12989,7 @@ SINA.lectures["biophys1-ir-applications"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/biophys1-ir-applications/60.jpg",
+     "src": "files/slides/biophys1-ir-applications/60.webp",
      "lec": "IR applications",
      "n": 60
     }
@@ -13112,7 +13112,7 @@ SINA.lectures["biophys1-hearing-exercises"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing-exercises/01.jpg",
+     "src": "files/slides/biophys1-hearing-exercises/01.webp",
      "lec": "Hearing exercises",
      "n": 1
     }
@@ -13146,7 +13146,7 @@ SINA.lectures["biophys1-hearing-exercises"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing-exercises/01.jpg",
+     "src": "files/slides/biophys1-hearing-exercises/01.webp",
      "lec": "Hearing exercises",
      "n": 1
     }
@@ -13176,7 +13176,7 @@ SINA.lectures["biophys1-hearing-exercises"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing-exercises/01.jpg",
+     "src": "files/slides/biophys1-hearing-exercises/01.webp",
      "lec": "Hearing exercises",
      "n": 1
     }
@@ -13210,7 +13210,7 @@ SINA.lectures["biophys1-hearing-exercises"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing-exercises/01.jpg",
+     "src": "files/slides/biophys1-hearing-exercises/01.webp",
      "lec": "Hearing exercises",
      "n": 1
     }
@@ -13244,7 +13244,7 @@ SINA.lectures["biophys1-hearing-exercises"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing-exercises/01.jpg",
+     "src": "files/slides/biophys1-hearing-exercises/01.webp",
      "lec": "Hearing exercises",
      "n": 1
     }
@@ -13278,7 +13278,7 @@ SINA.lectures["biophys1-hearing-exercises"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing-exercises/01.jpg",
+     "src": "files/slides/biophys1-hearing-exercises/01.webp",
      "lec": "Hearing exercises",
      "n": 1
     }
@@ -13308,7 +13308,7 @@ SINA.lectures["biophys1-hearing-exercises"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing-exercises/02.jpg",
+     "src": "files/slides/biophys1-hearing-exercises/02.webp",
      "lec": "Hearing exercises",
      "n": 2
     }
@@ -13342,7 +13342,7 @@ SINA.lectures["biophys1-hearing-exercises"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing-exercises/02.jpg",
+     "src": "files/slides/biophys1-hearing-exercises/02.webp",
      "lec": "Hearing exercises",
      "n": 2
     }
@@ -13376,7 +13376,7 @@ SINA.lectures["biophys1-hearing-exercises"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing-exercises/02.jpg",
+     "src": "files/slides/biophys1-hearing-exercises/02.webp",
      "lec": "Hearing exercises",
      "n": 2
     }
@@ -13410,7 +13410,7 @@ SINA.lectures["biophys1-hearing-exercises"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing-exercises/02.jpg",
+     "src": "files/slides/biophys1-hearing-exercises/02.webp",
      "lec": "Hearing exercises",
      "n": 2
     }
@@ -13444,7 +13444,7 @@ SINA.lectures["biophys1-hearing-exercises"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing-exercises/02.jpg",
+     "src": "files/slides/biophys1-hearing-exercises/02.webp",
      "lec": "Hearing exercises",
      "n": 2
     }
@@ -13478,7 +13478,7 @@ SINA.lectures["biophys1-hearing-exercises"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing-exercises/03.jpg",
+     "src": "files/slides/biophys1-hearing-exercises/03.webp",
      "lec": "Hearing exercises",
      "n": 3
     }
@@ -13513,7 +13513,7 @@ SINA.lectures["biophys1-hearing-exercises"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing-exercises/03.jpg",
+     "src": "files/slides/biophys1-hearing-exercises/03.webp",
      "lec": "Hearing exercises",
      "n": 3
     }
@@ -13547,7 +13547,7 @@ SINA.lectures["biophys1-hearing-exercises"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing-exercises/03.jpg",
+     "src": "files/slides/biophys1-hearing-exercises/03.webp",
      "lec": "Hearing exercises",
      "n": 3
     }
@@ -13581,7 +13581,7 @@ SINA.lectures["biophys1-hearing-exercises"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing-exercises/03.jpg",
+     "src": "files/slides/biophys1-hearing-exercises/03.webp",
      "lec": "Hearing exercises",
      "n": 3
     }
@@ -13616,7 +13616,7 @@ SINA.lectures["biophys1-hearing-exercises"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing-exercises/03.jpg",
+     "src": "files/slides/biophys1-hearing-exercises/03.webp",
      "lec": "Hearing exercises",
      "n": 3
     }
@@ -13650,7 +13650,7 @@ SINA.lectures["biophys1-hearing-exercises"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-hearing-exercises/04.jpg",
+     "src": "files/slides/biophys1-hearing-exercises/04.webp",
      "lec": "Hearing exercises",
      "n": 4
     }
@@ -13759,7 +13759,7 @@ SINA.lectures["biophys1-practice-qcm"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-practice-qcm/02.jpg",
+     "src": "files/slides/biophys1-practice-qcm/02.webp",
      "lec": "Biophysics QCM",
      "n": 2
     }
@@ -13793,7 +13793,7 @@ SINA.lectures["biophys1-practice-qcm"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-practice-qcm/03.jpg",
+     "src": "files/slides/biophys1-practice-qcm/03.webp",
      "lec": "Biophysics QCM",
      "n": 3
     }
@@ -13828,7 +13828,7 @@ SINA.lectures["biophys1-practice-qcm"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-practice-qcm/06.jpg",
+     "src": "files/slides/biophys1-practice-qcm/06.webp",
      "lec": "Biophysics QCM",
      "n": 6
     }
@@ -13863,7 +13863,7 @@ SINA.lectures["biophys1-practice-qcm"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-practice-qcm/07.jpg",
+     "src": "files/slides/biophys1-practice-qcm/07.webp",
      "lec": "Biophysics QCM",
      "n": 7
     }
@@ -13897,7 +13897,7 @@ SINA.lectures["biophys1-practice-qcm"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-practice-qcm/08.jpg",
+     "src": "files/slides/biophys1-practice-qcm/08.webp",
      "lec": "Biophysics QCM",
      "n": 8
     }
@@ -13932,7 +13932,7 @@ SINA.lectures["biophys1-practice-qcm"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-practice-qcm/11.jpg",
+     "src": "files/slides/biophys1-practice-qcm/11.webp",
      "lec": "Biophysics QCM",
      "n": 11
     }
@@ -13967,7 +13967,7 @@ SINA.lectures["biophys1-practice-qcm"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-practice-qcm/12.jpg",
+     "src": "files/slides/biophys1-practice-qcm/12.webp",
      "lec": "Biophysics QCM",
      "n": 12
     }
@@ -14002,7 +14002,7 @@ SINA.lectures["biophys1-practice-qcm"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-practice-qcm/14.jpg",
+     "src": "files/slides/biophys1-practice-qcm/14.webp",
      "lec": "Biophysics QCM",
      "n": 14
     }
@@ -14032,12 +14032,12 @@ SINA.lectures["biophys1-practice-qcm"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-practice-qcm/15.jpg",
+     "src": "files/slides/biophys1-practice-qcm/15.webp",
      "lec": "Biophysics QCM",
      "n": 15
     },
     {
-     "src": "files/slides/biophys1-practice-qcm/16.jpg",
+     "src": "files/slides/biophys1-practice-qcm/16.webp",
      "lec": "Biophysics QCM",
      "n": 16
     }
@@ -14071,7 +14071,7 @@ SINA.lectures["biophys1-practice-qcm"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-practice-qcm/18.jpg",
+     "src": "files/slides/biophys1-practice-qcm/18.webp",
      "lec": "Biophysics QCM",
      "n": 18
     }
@@ -14105,7 +14105,7 @@ SINA.lectures["biophys1-practice-qcm"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-practice-qcm/20.jpg",
+     "src": "files/slides/biophys1-practice-qcm/20.webp",
      "lec": "Biophysics QCM",
      "n": 20
     }
@@ -14139,7 +14139,7 @@ SINA.lectures["biophys1-practice-qcm"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-practice-qcm/21.jpg",
+     "src": "files/slides/biophys1-practice-qcm/21.webp",
      "lec": "Biophysics QCM",
      "n": 21
     }
@@ -14173,7 +14173,7 @@ SINA.lectures["biophys1-practice-qcm"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-practice-qcm/25.jpg",
+     "src": "files/slides/biophys1-practice-qcm/25.webp",
      "lec": "Biophysics QCM",
      "n": 25
     }
@@ -14208,7 +14208,7 @@ SINA.lectures["biophys1-practice-qcm"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-practice-qcm/26.jpg",
+     "src": "files/slides/biophys1-practice-qcm/26.webp",
      "lec": "Biophysics QCM",
      "n": 26
     }
@@ -14238,7 +14238,7 @@ SINA.lectures["biophys1-practice-qcm"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-practice-qcm/30.jpg",
+     "src": "files/slides/biophys1-practice-qcm/30.webp",
      "lec": "Biophysics QCM",
      "n": 30
     }
@@ -14272,7 +14272,7 @@ SINA.lectures["biophys1-practice-qcm"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-practice-qcm/29.jpg",
+     "src": "files/slides/biophys1-practice-qcm/29.webp",
      "lec": "Biophysics QCM",
      "n": 29
     }
@@ -14304,7 +14304,7 @@ SINA.lectures["biophys1-practice-qcm"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-practice-qcm/32.jpg",
+     "src": "files/slides/biophys1-practice-qcm/32.webp",
      "lec": "Biophysics QCM",
      "n": 32
     }
@@ -14410,7 +14410,7 @@ SINA.lectures["biophys1-exercises-radioactivity"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radioactivity/02.jpg",
+     "src": "files/slides/biophys1-exercises-radioactivity/02.webp",
      "lec": "Biophysics exercises 1",
      "n": 2
     }
@@ -14440,7 +14440,7 @@ SINA.lectures["biophys1-exercises-radioactivity"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radioactivity/03.jpg",
+     "src": "files/slides/biophys1-exercises-radioactivity/03.webp",
      "lec": "Biophysics exercises 1",
      "n": 3
     }
@@ -14470,7 +14470,7 @@ SINA.lectures["biophys1-exercises-radioactivity"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radioactivity/04.jpg",
+     "src": "files/slides/biophys1-exercises-radioactivity/04.webp",
      "lec": "Biophysics exercises 1",
      "n": 4
     }
@@ -14505,7 +14505,7 @@ SINA.lectures["biophys1-exercises-radioactivity"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radioactivity/05.jpg",
+     "src": "files/slides/biophys1-exercises-radioactivity/05.webp",
      "lec": "Biophysics exercises 1",
      "n": 5
     }
@@ -14540,7 +14540,7 @@ SINA.lectures["biophys1-exercises-radioactivity"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radioactivity/06.jpg",
+     "src": "files/slides/biophys1-exercises-radioactivity/06.webp",
      "lec": "Biophysics exercises 1",
      "n": 6
     }
@@ -14575,12 +14575,12 @@ SINA.lectures["biophys1-exercises-radioactivity"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radioactivity/07.jpg",
+     "src": "files/slides/biophys1-exercises-radioactivity/07.webp",
      "lec": "Biophysics exercises 1",
      "n": 7
     },
     {
-     "src": "files/slides/biophys1-exercises-radioactivity/08.jpg",
+     "src": "files/slides/biophys1-exercises-radioactivity/08.webp",
      "lec": "Biophysics exercises 1",
      "n": 8
     }
@@ -14614,7 +14614,7 @@ SINA.lectures["biophys1-exercises-radioactivity"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radioactivity/09.jpg",
+     "src": "files/slides/biophys1-exercises-radioactivity/09.webp",
      "lec": "Biophysics exercises 1",
      "n": 9
     }
@@ -14644,7 +14644,7 @@ SINA.lectures["biophys1-exercises-radioactivity"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radioactivity/10.jpg",
+     "src": "files/slides/biophys1-exercises-radioactivity/10.webp",
      "lec": "Biophysics exercises 1",
      "n": 10
     }
@@ -14674,7 +14674,7 @@ SINA.lectures["biophys1-exercises-radioactivity"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radioactivity/11.jpg",
+     "src": "files/slides/biophys1-exercises-radioactivity/11.webp",
      "lec": "Biophysics exercises 1",
      "n": 11
     }
@@ -14708,7 +14708,7 @@ SINA.lectures["biophys1-exercises-radioactivity"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radioactivity/12.jpg",
+     "src": "files/slides/biophys1-exercises-radioactivity/12.webp",
      "lec": "Biophysics exercises 1",
      "n": 12
     }
@@ -14738,7 +14738,7 @@ SINA.lectures["biophys1-exercises-radioactivity"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radioactivity/13.jpg",
+     "src": "files/slides/biophys1-exercises-radioactivity/13.webp",
      "lec": "Biophysics exercises 1",
      "n": 13
     }
@@ -14773,7 +14773,7 @@ SINA.lectures["biophys1-exercises-radioactivity"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radioactivity/14.jpg",
+     "src": "files/slides/biophys1-exercises-radioactivity/14.webp",
      "lec": "Biophysics exercises 1",
      "n": 14
     }
@@ -14807,7 +14807,7 @@ SINA.lectures["biophys1-exercises-radioactivity"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radioactivity/15.jpg",
+     "src": "files/slides/biophys1-exercises-radioactivity/15.webp",
      "lec": "Biophysics exercises 1",
      "n": 15
     }
@@ -14837,7 +14837,7 @@ SINA.lectures["biophys1-exercises-radioactivity"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radioactivity/16.jpg",
+     "src": "files/slides/biophys1-exercises-radioactivity/16.webp",
      "lec": "Biophysics exercises 1",
      "n": 16
     }
@@ -14871,7 +14871,7 @@ SINA.lectures["biophys1-exercises-radioactivity"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radioactivity/17.jpg",
+     "src": "files/slides/biophys1-exercises-radioactivity/17.webp",
      "lec": "Biophysics exercises 1",
      "n": 17
     }
@@ -14906,7 +14906,7 @@ SINA.lectures["biophys1-exercises-radioactivity"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radioactivity/18.jpg",
+     "src": "files/slides/biophys1-exercises-radioactivity/18.webp",
      "lec": "Biophysics exercises 1",
      "n": 18
     }
@@ -14941,7 +14941,7 @@ SINA.lectures["biophys1-exercises-radioactivity"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radioactivity/19.jpg",
+     "src": "files/slides/biophys1-exercises-radioactivity/19.webp",
      "lec": "Biophysics exercises 1",
      "n": 19
     }
@@ -14975,7 +14975,7 @@ SINA.lectures["biophys1-exercises-radioactivity"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radioactivity/20.jpg",
+     "src": "files/slides/biophys1-exercises-radioactivity/20.webp",
      "lec": "Biophysics exercises 1",
      "n": 20
     }
@@ -15009,7 +15009,7 @@ SINA.lectures["biophys1-exercises-radioactivity"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radioactivity/21.jpg",
+     "src": "files/slides/biophys1-exercises-radioactivity/21.webp",
      "lec": "Biophysics exercises 1",
      "n": 21
     }
@@ -15042,7 +15042,7 @@ SINA.lectures["biophys1-exercises-radioactivity"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radioactivity/22.jpg",
+     "src": "files/slides/biophys1-exercises-radioactivity/22.webp",
      "lec": "Biophysics exercises 1",
      "n": 22
     }
@@ -15150,7 +15150,7 @@ SINA.lectures["biophys1-exercises-radiobiology"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radiobiology/02.jpg",
+     "src": "files/slides/biophys1-exercises-radiobiology/02.webp",
      "lec": "Biophysics exercises 2",
      "n": 2
     }
@@ -15184,7 +15184,7 @@ SINA.lectures["biophys1-exercises-radiobiology"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radiobiology/04.jpg",
+     "src": "files/slides/biophys1-exercises-radiobiology/04.webp",
      "lec": "Biophysics exercises 2",
      "n": 4
     }
@@ -15219,7 +15219,7 @@ SINA.lectures["biophys1-exercises-radiobiology"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radiobiology/05.jpg",
+     "src": "files/slides/biophys1-exercises-radiobiology/05.webp",
      "lec": "Biophysics exercises 2",
      "n": 5
     }
@@ -15254,7 +15254,7 @@ SINA.lectures["biophys1-exercises-radiobiology"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radiobiology/06.jpg",
+     "src": "files/slides/biophys1-exercises-radiobiology/06.webp",
      "lec": "Biophysics exercises 2",
      "n": 6
     }
@@ -15288,7 +15288,7 @@ SINA.lectures["biophys1-exercises-radiobiology"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radiobiology/07.jpg",
+     "src": "files/slides/biophys1-exercises-radiobiology/07.webp",
      "lec": "Biophysics exercises 2",
      "n": 7
     }
@@ -15323,7 +15323,7 @@ SINA.lectures["biophys1-exercises-radiobiology"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radiobiology/08.jpg",
+     "src": "files/slides/biophys1-exercises-radiobiology/08.webp",
      "lec": "Biophysics exercises 2",
      "n": 8
     }
@@ -15357,7 +15357,7 @@ SINA.lectures["biophys1-exercises-radiobiology"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radiobiology/09.jpg",
+     "src": "files/slides/biophys1-exercises-radiobiology/09.webp",
      "lec": "Biophysics exercises 2",
      "n": 9
     }
@@ -15391,7 +15391,7 @@ SINA.lectures["biophys1-exercises-radiobiology"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radiobiology/10.jpg",
+     "src": "files/slides/biophys1-exercises-radiobiology/10.webp",
      "lec": "Biophysics exercises 2",
      "n": 10
     }
@@ -15423,7 +15423,7 @@ SINA.lectures["biophys1-exercises-radiobiology"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radiobiology/11.jpg",
+     "src": "files/slides/biophys1-exercises-radiobiology/11.webp",
      "lec": "Biophysics exercises 2",
      "n": 11
     }
@@ -15451,7 +15451,7 @@ SINA.lectures["biophys1-exercises-radiobiology"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radiobiology/12.jpg",
+     "src": "files/slides/biophys1-exercises-radiobiology/12.webp",
      "lec": "Biophysics exercises 2",
      "n": 12
     }
@@ -15484,7 +15484,7 @@ SINA.lectures["biophys1-exercises-radiobiology"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radiobiology/13.jpg",
+     "src": "files/slides/biophys1-exercises-radiobiology/13.webp",
      "lec": "Biophysics exercises 2",
      "n": 13
     }
@@ -15519,7 +15519,7 @@ SINA.lectures["biophys1-exercises-radiobiology"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radiobiology/14.jpg",
+     "src": "files/slides/biophys1-exercises-radiobiology/14.webp",
      "lec": "Biophysics exercises 2",
      "n": 14
     }
@@ -15554,7 +15554,7 @@ SINA.lectures["biophys1-exercises-radiobiology"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radiobiology/15.jpg",
+     "src": "files/slides/biophys1-exercises-radiobiology/15.webp",
      "lec": "Biophysics exercises 2",
      "n": 15
     }
@@ -15588,7 +15588,7 @@ SINA.lectures["biophys1-exercises-radiobiology"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radiobiology/16.jpg",
+     "src": "files/slides/biophys1-exercises-radiobiology/16.webp",
      "lec": "Biophysics exercises 2",
      "n": 16
     }
@@ -15622,7 +15622,7 @@ SINA.lectures["biophys1-exercises-radiobiology"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-radiobiology/17.jpg",
+     "src": "files/slides/biophys1-exercises-radiobiology/17.webp",
      "lec": "Biophysics exercises 2",
      "n": 17
     }
@@ -15723,7 +15723,7 @@ SINA.lectures["biophys1-exercises-optics"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-optics/02.jpg",
+     "src": "files/slides/biophys1-exercises-optics/02.webp",
      "lec": "Biophysics exercises 3",
      "n": 2
     }
@@ -15753,7 +15753,7 @@ SINA.lectures["biophys1-exercises-optics"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-optics/02.jpg",
+     "src": "files/slides/biophys1-exercises-optics/02.webp",
      "lec": "Biophysics exercises 3",
      "n": 2
     }
@@ -15783,7 +15783,7 @@ SINA.lectures["biophys1-exercises-optics"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-optics/03.jpg",
+     "src": "files/slides/biophys1-exercises-optics/03.webp",
      "lec": "Biophysics exercises 3",
      "n": 3
     }
@@ -15817,7 +15817,7 @@ SINA.lectures["biophys1-exercises-optics"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-optics/03.jpg",
+     "src": "files/slides/biophys1-exercises-optics/03.webp",
      "lec": "Biophysics exercises 3",
      "n": 3
     }
@@ -15851,7 +15851,7 @@ SINA.lectures["biophys1-exercises-optics"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-optics/04.jpg",
+     "src": "files/slides/biophys1-exercises-optics/04.webp",
      "lec": "Biophysics exercises 3",
      "n": 4
     }
@@ -15881,7 +15881,7 @@ SINA.lectures["biophys1-exercises-optics"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-optics/04.jpg",
+     "src": "files/slides/biophys1-exercises-optics/04.webp",
      "lec": "Biophysics exercises 3",
      "n": 4
     }
@@ -15911,7 +15911,7 @@ SINA.lectures["biophys1-exercises-optics"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-optics/05.jpg",
+     "src": "files/slides/biophys1-exercises-optics/05.webp",
      "lec": "Biophysics exercises 3",
      "n": 5
     }
@@ -15941,7 +15941,7 @@ SINA.lectures["biophys1-exercises-optics"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-optics/06.jpg",
+     "src": "files/slides/biophys1-exercises-optics/06.webp",
      "lec": "Biophysics exercises 3",
      "n": 6
     }
@@ -15971,7 +15971,7 @@ SINA.lectures["biophys1-exercises-optics"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-optics/07.jpg",
+     "src": "files/slides/biophys1-exercises-optics/07.webp",
      "lec": "Biophysics exercises 3",
      "n": 7
     }
@@ -16001,7 +16001,7 @@ SINA.lectures["biophys1-exercises-optics"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-optics/07.jpg",
+     "src": "files/slides/biophys1-exercises-optics/07.webp",
      "lec": "Biophysics exercises 3",
      "n": 7
     }
@@ -16031,7 +16031,7 @@ SINA.lectures["biophys1-exercises-optics"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-optics/08.jpg",
+     "src": "files/slides/biophys1-exercises-optics/08.webp",
      "lec": "Biophysics exercises 3",
      "n": 8
     }
@@ -16061,7 +16061,7 @@ SINA.lectures["biophys1-exercises-optics"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-optics/08.jpg",
+     "src": "files/slides/biophys1-exercises-optics/08.webp",
      "lec": "Biophysics exercises 3",
      "n": 8
     }
@@ -16091,7 +16091,7 @@ SINA.lectures["biophys1-exercises-optics"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-optics/09.jpg",
+     "src": "files/slides/biophys1-exercises-optics/09.webp",
      "lec": "Biophysics exercises 3",
      "n": 9
     }
@@ -16121,7 +16121,7 @@ SINA.lectures["biophys1-exercises-optics"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-optics/09.jpg",
+     "src": "files/slides/biophys1-exercises-optics/09.webp",
      "lec": "Biophysics exercises 3",
      "n": 9
     }
@@ -16151,7 +16151,7 @@ SINA.lectures["biophys1-exercises-optics"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-optics/10.jpg",
+     "src": "files/slides/biophys1-exercises-optics/10.webp",
      "lec": "Biophysics exercises 3",
      "n": 10
     }
@@ -16181,7 +16181,7 @@ SINA.lectures["biophys1-exercises-optics"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-optics/10.jpg",
+     "src": "files/slides/biophys1-exercises-optics/10.webp",
      "lec": "Biophysics exercises 3",
      "n": 10
     }
@@ -16211,7 +16211,7 @@ SINA.lectures["biophys1-exercises-optics"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-optics/11.jpg",
+     "src": "files/slides/biophys1-exercises-optics/11.webp",
      "lec": "Biophysics exercises 3",
      "n": 11
     }
@@ -16241,7 +16241,7 @@ SINA.lectures["biophys1-exercises-optics"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-optics/11.jpg",
+     "src": "files/slides/biophys1-exercises-optics/11.webp",
      "lec": "Biophysics exercises 3",
      "n": 11
     }
@@ -16271,7 +16271,7 @@ SINA.lectures["biophys1-exercises-optics"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-optics/12.jpg",
+     "src": "files/slides/biophys1-exercises-optics/12.webp",
      "lec": "Biophysics exercises 3",
      "n": 12
     }
@@ -16301,7 +16301,7 @@ SINA.lectures["biophys1-exercises-optics"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-optics/13.jpg",
+     "src": "files/slides/biophys1-exercises-optics/13.webp",
      "lec": "Biophysics exercises 3",
      "n": 13
     }
@@ -16336,7 +16336,7 @@ SINA.lectures["biophys1-exercises-optics"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-optics/15.jpg",
+     "src": "files/slides/biophys1-exercises-optics/15.webp",
      "lec": "Biophysics exercises 3",
      "n": 15
     }
@@ -16366,7 +16366,7 @@ SINA.lectures["biophys1-exercises-optics"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-optics/19.jpg",
+     "src": "files/slides/biophys1-exercises-optics/19.webp",
      "lec": "Biophysics exercises 3",
      "n": 19
     }
@@ -16400,7 +16400,7 @@ SINA.lectures["biophys1-exercises-optics"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biophys1-exercises-optics/20.jpg",
+     "src": "files/slides/biophys1-exercises-optics/20.webp",
      "lec": "Biophysics exercises 3",
      "n": 20
     }

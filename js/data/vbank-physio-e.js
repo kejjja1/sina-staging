@@ -26,12 +26,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-intro/14.jpg",
+      "src": "files/slides/physio-bioen-intro/14.webp",
       "lec": "Bioenergetics 1: introduction",
       "n": 14
      },
      {
-      "src": "files/slides/physio-bioen-intro/15.jpg",
+      "src": "files/slides/physio-bioen-intro/15.webp",
       "lec": "Bioenergetics 1: introduction",
       "n": 15
      }
@@ -73,27 +73,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-intro/19.jpg",
+      "src": "files/slides/physio-bioen-intro/19.webp",
       "lec": "Bioenergetics 1: introduction",
       "n": 19
      },
      {
-      "src": "files/slides/physio-bioen-intro/20.jpg",
+      "src": "files/slides/physio-bioen-intro/20.webp",
       "lec": "Bioenergetics 1: introduction",
       "n": 20
      },
      {
-      "src": "files/slides/physio-bioen-intro/07.jpg",
+      "src": "files/slides/physio-bioen-intro/07.webp",
       "lec": "Bioenergetics 1: introduction",
       "n": 7
      },
      {
-      "src": "files/slides/physio-bioen-regulation/06.jpg",
+      "src": "files/slides/physio-bioen-regulation/06.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 6
      },
      {
-      "src": "files/slides/physio-bioen-regulation/08.jpg",
+      "src": "files/slides/physio-bioen-regulation/08.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 8
      }
@@ -135,12 +135,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-intro/03.jpg",
+      "src": "files/slides/physio-bioen-intro/03.webp",
       "lec": "Bioenergetics 1: introduction",
       "n": 3
      },
      {
-      "src": "files/slides/physio-bioen-intro/04.jpg",
+      "src": "files/slides/physio-bioen-intro/04.webp",
       "lec": "Bioenergetics 1: introduction",
       "n": 4
      }
@@ -182,27 +182,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-regulation/40.jpg",
+      "src": "files/slides/physio-bioen-regulation/40.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 40
      },
      {
-      "src": "files/slides/physio-bioen-regulation/32.jpg",
+      "src": "files/slides/physio-bioen-regulation/32.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 32
      },
      {
-      "src": "files/slides/physio-bioen-regulation/37.jpg",
+      "src": "files/slides/physio-bioen-regulation/37.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 37
      },
      {
-      "src": "files/slides/physio-bioen-regulation/39.jpg",
+      "src": "files/slides/physio-bioen-regulation/39.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 39
      },
      {
-      "src": "files/slides/physio-bioen-lipids/14.jpg",
+      "src": "files/slides/physio-bioen-lipids/14.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 14
      }
@@ -244,22 +244,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-regulation/10.jpg",
+      "src": "files/slides/physio-bioen-regulation/10.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 10
      },
      {
-      "src": "files/slides/physio-bioen-regulation/12.jpg",
+      "src": "files/slides/physio-bioen-regulation/12.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 12
      },
      {
-      "src": "files/slides/physio-bioen-regulation/11.jpg",
+      "src": "files/slides/physio-bioen-regulation/11.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 11
      },
      {
-      "src": "files/slides/physio-bioen-regulation/06.jpg",
+      "src": "files/slides/physio-bioen-regulation/06.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 6
      }
@@ -301,22 +301,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-regulation/23.jpg",
+      "src": "files/slides/physio-bioen-regulation/23.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 23
      },
      {
-      "src": "files/slides/physio-bioen-regulation/22.jpg",
+      "src": "files/slides/physio-bioen-regulation/22.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 22
      },
      {
-      "src": "files/slides/physio-bioen-regulation/29.jpg",
+      "src": "files/slides/physio-bioen-regulation/29.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 29
      },
      {
-      "src": "files/slides/physio-bioen-regulation/18.jpg",
+      "src": "files/slides/physio-bioen-regulation/18.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 18
      }
@@ -358,22 +358,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-regulation/32.jpg",
+      "src": "files/slides/physio-bioen-regulation/32.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 32
      },
      {
-      "src": "files/slides/physio-bioen-regulation/40.jpg",
+      "src": "files/slides/physio-bioen-regulation/40.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 40
      },
      {
-      "src": "files/slides/physio-bioen-regulation/35.jpg",
+      "src": "files/slides/physio-bioen-regulation/35.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 35
      },
      {
-      "src": "files/slides/physio-bioen-regulation/19.jpg",
+      "src": "files/slides/physio-bioen-regulation/19.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 19
      }
@@ -415,32 +415,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-regulation/16.jpg",
+      "src": "files/slides/physio-bioen-regulation/16.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 16
      },
      {
-      "src": "files/slides/physio-bioen-regulation/18.jpg",
+      "src": "files/slides/physio-bioen-regulation/18.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 18
      },
      {
-      "src": "files/slides/physio-bioen-regulation/35.jpg",
+      "src": "files/slides/physio-bioen-regulation/35.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 35
      },
      {
-      "src": "files/slides/physio-bioen-regulation/19.jpg",
+      "src": "files/slides/physio-bioen-regulation/19.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 19
      },
      {
-      "src": "files/slides/physio-bioen-regulation/22.jpg",
+      "src": "files/slides/physio-bioen-regulation/22.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 22
      },
      {
-      "src": "files/slides/physio-bioen-regulation/23.jpg",
+      "src": "files/slides/physio-bioen-regulation/23.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 23
      }
@@ -482,22 +482,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-lipids/03.jpg",
+      "src": "files/slides/physio-bioen-lipids/03.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 3
      },
      {
-      "src": "files/slides/physio-bioen-lipids/14.jpg",
+      "src": "files/slides/physio-bioen-lipids/14.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 14
      },
      {
-      "src": "files/slides/physio-bioen-lipids/13.jpg",
+      "src": "files/slides/physio-bioen-lipids/13.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 13
      },
      {
-      "src": "files/slides/physio-bioen-intro/14.jpg",
+      "src": "files/slides/physio-bioen-intro/14.webp",
       "lec": "Bioenergetics 1: introduction",
       "n": 14
      }
@@ -539,17 +539,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-lipids/14.jpg",
+      "src": "files/slides/physio-bioen-lipids/14.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 14
      },
      {
-      "src": "files/slides/physio-bioen-lipids/12.jpg",
+      "src": "files/slides/physio-bioen-lipids/12.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 12
      },
      {
-      "src": "files/slides/physio-bioen-lipids/10.jpg",
+      "src": "files/slides/physio-bioen-lipids/10.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 10
      }
@@ -591,17 +591,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-lipids/14.jpg",
+      "src": "files/slides/physio-bioen-lipids/14.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 14
      },
      {
-      "src": "files/slides/physio-bioen-lipids/10.jpg",
+      "src": "files/slides/physio-bioen-lipids/10.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 10
      },
      {
-      "src": "files/slides/physio-bioen-lipids/07.jpg",
+      "src": "files/slides/physio-bioen-lipids/07.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 7
      }
@@ -643,17 +643,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-atp/20.jpg",
+      "src": "files/slides/physio-bioen-atp/20.webp",
       "lec": "Bioenergetics 4: ATP as energy source",
       "n": 20
      },
      {
-      "src": "files/slides/physio-bioen-atp/19.jpg",
+      "src": "files/slides/physio-bioen-atp/19.webp",
       "lec": "Bioenergetics 4: ATP as energy source",
       "n": 19
      },
      {
-      "src": "files/slides/physio-bioen-atp/15.jpg",
+      "src": "files/slides/physio-bioen-atp/15.webp",
       "lec": "Bioenergetics 4: ATP as energy source",
       "n": 15
      }
@@ -695,27 +695,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-atp/03.jpg",
+      "src": "files/slides/physio-bioen-atp/03.webp",
       "lec": "Bioenergetics 4: ATP as energy source",
       "n": 3
      },
      {
-      "src": "files/slides/physio-bioen-regulation/32.jpg",
+      "src": "files/slides/physio-bioen-regulation/32.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 32
      },
      {
-      "src": "files/slides/physio-bioen-regulation/29.jpg",
+      "src": "files/slides/physio-bioen-regulation/29.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 29
      },
      {
-      "src": "files/slides/physio-bioen-regulation/40.jpg",
+      "src": "files/slides/physio-bioen-regulation/40.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 40
      },
      {
-      "src": "files/slides/physio-bioen-lipids/05.jpg",
+      "src": "files/slides/physio-bioen-lipids/05.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 5
      }
@@ -757,22 +757,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-atp/15.jpg",
+      "src": "files/slides/physio-bioen-atp/15.webp",
       "lec": "Bioenergetics 4: ATP as energy source",
       "n": 15
      },
      {
-      "src": "files/slides/physio-bioen-atp/14.jpg",
+      "src": "files/slides/physio-bioen-atp/14.webp",
       "lec": "Bioenergetics 4: ATP as energy source",
       "n": 14
      },
      {
-      "src": "files/slides/physio-bioen-atp/19.jpg",
+      "src": "files/slides/physio-bioen-atp/19.webp",
       "lec": "Bioenergetics 4: ATP as energy source",
       "n": 19
      },
      {
-      "src": "files/slides/physio-bioen-atp/20.jpg",
+      "src": "files/slides/physio-bioen-atp/20.webp",
       "lec": "Bioenergetics 4: ATP as energy source",
       "n": 20
      }
@@ -814,32 +814,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-lipids/03.jpg",
+      "src": "files/slides/physio-bioen-lipids/03.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 3
      },
      {
-      "src": "files/slides/physio-bioen-atp/17.jpg",
+      "src": "files/slides/physio-bioen-atp/17.webp",
       "lec": "Bioenergetics 4: ATP as energy source",
       "n": 17
      },
      {
-      "src": "files/slides/physio-bioen-atp/16.jpg",
+      "src": "files/slides/physio-bioen-atp/16.webp",
       "lec": "Bioenergetics 4: ATP as energy source",
       "n": 16
      },
      {
-      "src": "files/slides/physio-bioen-regulation/36.jpg",
+      "src": "files/slides/physio-bioen-regulation/36.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 36
      },
      {
-      "src": "files/slides/physio-bioen-revision/17.jpg",
+      "src": "files/slides/physio-bioen-revision/17.webp",
       "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
       "n": 17
      },
      {
-      "src": "files/slides/physio-bioen-atp/20.jpg",
+      "src": "files/slides/physio-bioen-atp/20.webp",
       "lec": "Bioenergetics 4: ATP as energy source",
       "n": 20
      }
@@ -881,17 +881,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-balance/03.jpg",
+      "src": "files/slides/physio-bioen-balance/03.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 3
      },
      {
-      "src": "files/slides/physio-bioen-balance/05.jpg",
+      "src": "files/slides/physio-bioen-balance/05.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 5
      },
      {
-      "src": "files/slides/physio-bioen-balance/02.jpg",
+      "src": "files/slides/physio-bioen-balance/02.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 2
      }
@@ -933,17 +933,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-balance/04.jpg",
+      "src": "files/slides/physio-bioen-balance/04.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 4
      },
      {
-      "src": "files/slides/physio-bioen-balance/05.jpg",
+      "src": "files/slides/physio-bioen-balance/05.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 5
      },
      {
-      "src": "files/slides/physio-bioen-regulation/34.jpg",
+      "src": "files/slides/physio-bioen-regulation/34.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 34
      }
@@ -985,27 +985,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-balance/24.jpg",
+      "src": "files/slides/physio-bioen-balance/24.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 24
      },
      {
-      "src": "files/slides/physio-bioen-balance/25.jpg",
+      "src": "files/slides/physio-bioen-balance/25.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 25
      },
      {
-      "src": "files/slides/physio-bioen-balance/31.jpg",
+      "src": "files/slides/physio-bioen-balance/31.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 31
      },
      {
-      "src": "files/slides/physio-bioen-balance/32.jpg",
+      "src": "files/slides/physio-bioen-balance/32.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 32
      },
      {
-      "src": "files/slides/physio-bioen-balance/14.jpg",
+      "src": "files/slides/physio-bioen-balance/14.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 14
      }
@@ -1047,22 +1047,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-balance/07.jpg",
+      "src": "files/slides/physio-bioen-balance/07.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 7
      },
      {
-      "src": "files/slides/physio-bioen-balance/16.jpg",
+      "src": "files/slides/physio-bioen-balance/16.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 16
      },
      {
-      "src": "files/slides/physio-bioen-balance/32.jpg",
+      "src": "files/slides/physio-bioen-balance/32.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 32
      },
      {
-      "src": "files/slides/physio-bioen-revision/16.jpg",
+      "src": "files/slides/physio-bioen-revision/16.webp",
       "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
       "n": 16
      }
@@ -1104,22 +1104,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-balance/18.jpg",
+      "src": "files/slides/physio-bioen-balance/18.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 18
      },
      {
-      "src": "files/slides/physio-bioen-balance/27.jpg",
+      "src": "files/slides/physio-bioen-balance/27.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 27
      },
      {
-      "src": "files/slides/physio-bioen-balance/28.jpg",
+      "src": "files/slides/physio-bioen-balance/28.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 28
      },
      {
-      "src": "files/slides/physio-bioen-balance/32.jpg",
+      "src": "files/slides/physio-bioen-balance/32.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 32
      }
@@ -1155,22 +1155,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-revision/16.jpg",
+      "src": "files/slides/physio-bioen-revision/16.webp",
       "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
       "n": 16
      },
      {
-      "src": "files/slides/physio-bioen-revision/18.jpg",
+      "src": "files/slides/physio-bioen-revision/18.webp",
       "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
       "n": 18
      },
      {
-      "src": "files/slides/physio-bioen-revision/17.jpg",
+      "src": "files/slides/physio-bioen-revision/17.webp",
       "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
       "n": 17
      },
      {
-      "src": "files/slides/physio-bioen-revision/05.jpg",
+      "src": "files/slides/physio-bioen-revision/05.webp",
       "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
       "n": 5
      }
@@ -1212,27 +1212,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-revision/08.jpg",
+      "src": "files/slides/physio-bioen-revision/08.webp",
       "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
       "n": 8
      },
      {
-      "src": "files/slides/physio-bioen-revision/05.jpg",
+      "src": "files/slides/physio-bioen-revision/05.webp",
       "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
       "n": 5
      },
      {
-      "src": "files/slides/physio-bioen-onsite/10.jpg",
+      "src": "files/slides/physio-bioen-onsite/10.webp",
       "lec": "Bioenergetics 7: on-site revision (appetite and nutrients)",
       "n": 10
      },
      {
-      "src": "files/slides/physio-bioen-revision/04.jpg",
+      "src": "files/slides/physio-bioen-revision/04.webp",
       "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
       "n": 4
      },
      {
-      "src": "files/slides/physio-bioen-balance/14.jpg",
+      "src": "files/slides/physio-bioen-balance/14.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 14
      }
@@ -1274,27 +1274,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-onsite/44.jpg",
+      "src": "files/slides/physio-bioen-onsite/44.webp",
       "lec": "Bioenergetics 7: on-site revision (appetite and nutrients)",
       "n": 44
      },
      {
-      "src": "files/slides/physio-bioen-onsite/42.jpg",
+      "src": "files/slides/physio-bioen-onsite/42.webp",
       "lec": "Bioenergetics 7: on-site revision (appetite and nutrients)",
       "n": 42
      },
      {
-      "src": "files/slides/physio-bioen-onsite/38.jpg",
+      "src": "files/slides/physio-bioen-onsite/38.webp",
       "lec": "Bioenergetics 7: on-site revision (appetite and nutrients)",
       "n": 38
      },
      {
-      "src": "files/slides/physio-bioen-lipids/03.jpg",
+      "src": "files/slides/physio-bioen-lipids/03.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 3
      },
      {
-      "src": "files/slides/physio-bioen-lipids/13.jpg",
+      "src": "files/slides/physio-bioen-lipids/13.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 13
      }
@@ -1336,27 +1336,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-onsite/24.jpg",
+      "src": "files/slides/physio-bioen-onsite/24.webp",
       "lec": "Bioenergetics 7: on-site revision (appetite and nutrients)",
       "n": 24
      },
      {
-      "src": "files/slides/physio-bioen-onsite/25.jpg",
+      "src": "files/slides/physio-bioen-onsite/25.webp",
       "lec": "Bioenergetics 7: on-site revision (appetite and nutrients)",
       "n": 25
      },
      {
-      "src": "files/slides/physio-bioen-balance/30.jpg",
+      "src": "files/slides/physio-bioen-balance/30.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 30
      },
      {
-      "src": "files/slides/physio-bioen-balance/18.jpg",
+      "src": "files/slides/physio-bioen-balance/18.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 18
      },
      {
-      "src": "files/slides/physio-bioen-onsite/08.jpg",
+      "src": "files/slides/physio-bioen-onsite/08.webp",
       "lec": "Bioenergetics 7: on-site revision (appetite and nutrients)",
       "n": 8
      }
@@ -1398,27 +1398,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-onsite/59.jpg",
+      "src": "files/slides/physio-bioen-onsite/59.webp",
       "lec": "Bioenergetics 7: on-site revision (appetite and nutrients)",
       "n": 59
      },
      {
-      "src": "files/slides/physio-bioen-onsite/58.jpg",
+      "src": "files/slides/physio-bioen-onsite/58.webp",
       "lec": "Bioenergetics 7: on-site revision (appetite and nutrients)",
       "n": 58
      },
      {
-      "src": "files/slides/physio-bioen-onsite/63.jpg",
+      "src": "files/slides/physio-bioen-onsite/63.webp",
       "lec": "Bioenergetics 7: on-site revision (appetite and nutrients)",
       "n": 63
      },
      {
-      "src": "files/slides/physio-bioen-balance/04.jpg",
+      "src": "files/slides/physio-bioen-balance/04.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 4
      },
      {
-      "src": "files/slides/physio-bioen-regulation/18.jpg",
+      "src": "files/slides/physio-bioen-regulation/18.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 18
      }
@@ -1460,32 +1460,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-onsite/14.jpg",
+      "src": "files/slides/physio-bioen-onsite/14.webp",
       "lec": "Bioenergetics 7: on-site revision (appetite and nutrients)",
       "n": 14
      },
      {
-      "src": "files/slides/physio-bioen-onsite/35.jpg",
+      "src": "files/slides/physio-bioen-onsite/35.webp",
       "lec": "Bioenergetics 7: on-site revision (appetite and nutrients)",
       "n": 35
      },
      {
-      "src": "files/slides/physio-bioen-onsite/15.jpg",
+      "src": "files/slides/physio-bioen-onsite/15.webp",
       "lec": "Bioenergetics 7: on-site revision (appetite and nutrients)",
       "n": 15
      },
      {
-      "src": "files/slides/physio-bioen-onsite/08.jpg",
+      "src": "files/slides/physio-bioen-onsite/08.webp",
       "lec": "Bioenergetics 7: on-site revision (appetite and nutrients)",
       "n": 8
      },
      {
-      "src": "files/slides/physio-bioen-onsite/18.jpg",
+      "src": "files/slides/physio-bioen-onsite/18.webp",
       "lec": "Bioenergetics 7: on-site revision (appetite and nutrients)",
       "n": 18
      },
      {
-      "src": "files/slides/physio-bioen-balance/32.jpg",
+      "src": "files/slides/physio-bioen-balance/32.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 32
      }

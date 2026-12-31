@@ -201,7 +201,7 @@ SINA.lectures["histo1-intro"] = {
    "why": "Three microscopic levels.",
    "slides": [
     {
-     "src": "files/slides/histo1-intro/03.jpg",
+     "src": "files/slides/histo1-intro/03.webp",
      "lec": "Introduction to histology",
      "n": 3
     }
@@ -219,7 +219,7 @@ SINA.lectures["histo1-intro"] = {
    "why": "Fix first to stop autolysis.",
    "slides": [
     {
-     "src": "files/slides/histo1-intro/28.jpg",
+     "src": "files/slides/histo1-intro/28.webp",
      "lec": "Introduction to histology",
      "n": 28
     }
@@ -237,7 +237,7 @@ SINA.lectures["histo1-intro"] = {
    "why": "Stops autolysis.",
    "slides": [
     {
-     "src": "files/slides/histo1-intro/29.jpg",
+     "src": "files/slides/histo1-intro/29.webp",
      "lec": "Introduction to histology",
      "n": 29
     }
@@ -255,7 +255,7 @@ SINA.lectures["histo1-intro"] = {
    "why": "With osmium tetroxide.",
    "slides": [
     {
-     "src": "files/slides/histo1-intro/29.jpg",
+     "src": "files/slides/histo1-intro/29.webp",
      "lec": "Introduction to histology",
      "n": 29
     }
@@ -273,7 +273,7 @@ SINA.lectures["histo1-intro"] = {
    "why": "With a microtome.",
    "slides": [
     {
-     "src": "files/slides/histo1-intro/31.jpg",
+     "src": "files/slides/histo1-intro/31.webp",
      "lec": "Introduction to histology",
      "n": 31
     }
@@ -291,7 +291,7 @@ SINA.lectures["histo1-intro"] = {
    "why": "Ethanol then a clearing agent.",
    "slides": [
     {
-     "src": "files/slides/histo1-intro/29.jpg",
+     "src": "files/slides/histo1-intro/29.webp",
      "lec": "Introduction to histology",
      "n": 29
     }
@@ -309,7 +309,7 @@ SINA.lectures["histo1-intro"] = {
    "why": "Basophilia.",
    "slides": [
     {
-     "src": "files/slides/histo1-intro/33.jpg",
+     "src": "files/slides/histo1-intro/33.webp",
      "lec": "Introduction to histology",
      "n": 33
     }
@@ -327,7 +327,7 @@ SINA.lectures["histo1-intro"] = {
    "why": "Acid dye.",
    "slides": [
     {
-     "src": "files/slides/histo1-intro/32.jpg",
+     "src": "files/slides/histo1-intro/32.webp",
      "lec": "Introduction to histology",
      "n": 32
     }
@@ -345,7 +345,7 @@ SINA.lectures["histo1-intro"] = {
    "why": "Binds the basic dye.",
    "slides": [
     {
-     "src": "files/slides/histo1-intro/33.jpg",
+     "src": "files/slides/histo1-intro/33.webp",
      "lec": "Introduction to histology",
      "n": 33
     }
@@ -363,7 +363,7 @@ SINA.lectures["histo1-intro"] = {
    "why": "E.g. 40 × 10 = 400.",
    "slides": [
     {
-     "src": "files/slides/histo1-intro/16.jpg",
+     "src": "files/slides/histo1-intro/16.webp",
      "lec": "Introduction to histology",
      "n": 16
     }
@@ -381,12 +381,12 @@ SINA.lectures["histo1-intro"] = {
    "why": "Not the same as magnification.",
    "slides": [
     {
-     "src": "files/slides/histo1-intro/19.jpg",
+     "src": "files/slides/histo1-intro/19.webp",
      "lec": "Introduction to histology",
      "n": 19
     },
     {
-     "src": "files/slides/histo1-intro/24.jpg",
+     "src": "files/slides/histo1-intro/24.webp",
      "lec": "Introduction to histology",
      "n": 24
     }
@@ -404,12 +404,12 @@ SINA.lectures["histo1-intro"] = {
    "why": "Converts phase differences to contrast.",
    "slides": [
     {
-     "src": "files/slides/histo1-intro/35.jpg",
+     "src": "files/slides/histo1-intro/35.webp",
      "lec": "Introduction to histology",
      "n": 35
     },
     {
-     "src": "files/slides/histo1-intro/36.jpg",
+     "src": "files/slides/histo1-intro/36.webp",
      "lec": "Introduction to histology",
      "n": 36
     }
@@ -427,7 +427,7 @@ SINA.lectures["histo1-intro"] = {
    "why": "Birefringence.",
    "slides": [
     {
-     "src": "files/slides/histo1-intro/38.jpg",
+     "src": "files/slides/histo1-intro/38.webp",
      "lec": "Introduction to histology",
      "n": 38
     }
@@ -445,7 +445,7 @@ SINA.lectures["histo1-intro"] = {
    "why": "Vacuum and fixation.",
    "slides": [
     {
-     "src": "files/slides/histo1-intro/36.jpg",
+     "src": "files/slides/histo1-intro/36.webp",
      "lec": "Introduction to histology",
      "n": 36
     }
@@ -463,7 +463,7 @@ SINA.lectures["histo1-intro"] = {
    "why": "Also methylene blue.",
    "slides": [
     {
-     "src": "files/slides/histo1-intro/32.jpg",
+     "src": "files/slides/histo1-intro/32.webp",
      "lec": "Introduction to histology",
      "n": 32
     }
@@ -482,7 +482,7 @@ SINA.lectures["histo1-intro"] = {
    "why": "The arrow points to: Fixation. Stops autolysis and preserves structure: chemical (formaldehyde; glutaraldehyde and osmium tetroxide for electron microscopy) or physical (rapid freezing).",
    "slides": [
     {
-     "src": "files/slides/histo1-intro/29.jpg",
+     "src": "files/slides/histo1-intro/29.webp",
      "lec": "Introduction to histology",
      "n": 29
     }
@@ -501,7 +501,7 @@ SINA.lectures["histo1-intro"] = {
    "why": "The arrow points to: Embedding. Tissue is dehydrated in graded ethanol, cleared, then infiltrated with paraffin or plastic resin to make a rigid block.",
    "slides": [
     {
-     "src": "files/slides/histo1-intro/29.jpg",
+     "src": "files/slides/histo1-intro/29.webp",
      "lec": "Introduction to histology",
      "n": 29
     }
@@ -520,7 +520,7 @@ SINA.lectures["histo1-intro"] = {
    "why": "The arrow points to: Sectioning. A microtome's steel or glass blade cuts sections 1-10 µm thick, floated on water and picked up on glass slides.",
    "slides": [
     {
-     "src": "files/slides/histo1-intro/31.jpg",
+     "src": "files/slides/histo1-intro/31.webp",
      "lec": "Introduction to histology",
      "n": 31
     }
@@ -551,7 +551,7 @@ SINA.lectures["histo1-intro"] = {
    "why": "The arrow points to: Haematoxylin. With aluminium it acts as a positively charged basic dye binding negatively charged, basophilic structures such as nucleic acids: nuclei stain blue or purple.",
    "slides": [
     {
-     "src": "files/slides/histo1-intro/33.jpg",
+     "src": "files/slides/histo1-intro/33.webp",
      "lec": "Introduction to histology",
      "n": 33
     }
@@ -900,12 +900,12 @@ SINA.lectures["histo1-epithelium"] = {
    "why": "Fed by diffusion.",
    "slides": [
     {
-     "src": "files/slides/histo1-epithelium/05.jpg",
+     "src": "files/slides/histo1-epithelium/05.webp",
      "lec": "Epithelial tissue",
      "n": 5
     },
     {
-     "src": "files/slides/histo1-epithelium/13.jpg",
+     "src": "files/slides/histo1-epithelium/13.webp",
      "lec": "Epithelial tissue",
      "n": 13
     }
@@ -923,7 +923,7 @@ SINA.lectures["histo1-epithelium"] = {
    "why": "Cilia contain microtubules.",
    "slides": [
     {
-     "src": "files/slides/histo1-epithelium/09.jpg",
+     "src": "files/slides/histo1-epithelium/09.webp",
      "lec": "Epithelial tissue",
      "n": 9
     }
@@ -941,7 +941,7 @@ SINA.lectures["histo1-epithelium"] = {
    "why": "Also inner-ear hair cells.",
    "slides": [
     {
-     "src": "files/slides/histo1-epithelium/10.jpg",
+     "src": "files/slides/histo1-epithelium/10.webp",
      "lec": "Epithelial tissue",
      "n": 10
     }
@@ -959,7 +959,7 @@ SINA.lectures["histo1-epithelium"] = {
    "why": "And uterine tubes.",
    "slides": [
     {
-     "src": "files/slides/histo1-epithelium/11.jpg",
+     "src": "files/slides/histo1-epithelium/11.webp",
      "lec": "Epithelial tissue",
      "n": 11
     }
@@ -977,7 +977,7 @@ SINA.lectures["histo1-epithelium"] = {
    "why": "Connexon channels.",
    "slides": [
     {
-     "src": "files/slides/histo1-epithelium/23.jpg",
+     "src": "files/slides/histo1-epithelium/23.webp",
      "lec": "Epithelial tissue",
      "n": 23
     }
@@ -995,7 +995,7 @@ SINA.lectures["histo1-epithelium"] = {
    "why": "Occluding junction.",
    "slides": [
     {
-     "src": "files/slides/histo1-epithelium/23.jpg",
+     "src": "files/slides/histo1-epithelium/23.webp",
      "lec": "Epithelial tissue",
      "n": 23
     }
@@ -1013,7 +1013,7 @@ SINA.lectures["histo1-epithelium"] = {
    "why": "The reticular lamina has type III.",
    "slides": [
     {
-     "src": "files/slides/histo1-epithelium/15.jpg",
+     "src": "files/slides/histo1-epithelium/15.webp",
      "lec": "Epithelial tissue",
      "n": 15
     }
@@ -1031,7 +1031,7 @@ SINA.lectures["histo1-epithelium"] = {
    "why": "Via integrins.",
    "slides": [
     {
-     "src": "files/slides/histo1-epithelium/21.jpg",
+     "src": "files/slides/histo1-epithelium/21.webp",
      "lec": "Epithelial tissue",
      "n": 21
     }
@@ -1049,7 +1049,7 @@ SINA.lectures["histo1-epithelium"] = {
    "why": "Thin for diffusion.",
    "slides": [
     {
-     "src": "files/slides/histo1-epithelium/33.jpg",
+     "src": "files/slides/histo1-epithelium/33.webp",
      "lec": "Epithelial tissue",
      "n": 33
     }
@@ -1067,7 +1067,7 @@ SINA.lectures["histo1-epithelium"] = {
    "why": "With goblet cells.",
    "slides": [
     {
-     "src": "files/slides/histo1-epithelium/33.jpg",
+     "src": "files/slides/histo1-epithelium/33.webp",
      "lec": "Epithelial tissue",
      "n": 33
     }
@@ -1085,7 +1085,7 @@ SINA.lectures["histo1-epithelium"] = {
    "why": "Urothelium.",
    "slides": [
     {
-     "src": "files/slides/histo1-epithelium/33.jpg",
+     "src": "files/slides/histo1-epithelium/33.webp",
      "lec": "Epithelial tissue",
      "n": 33
     }
@@ -1103,12 +1103,12 @@ SINA.lectures["histo1-epithelium"] = {
    "why": "Waterproof protection.",
    "slides": [
     {
-     "src": "files/slides/histo1-epithelium/33.jpg",
+     "src": "files/slides/histo1-epithelium/33.webp",
      "lec": "Epithelial tissue",
      "n": 33
     },
     {
-     "src": "files/slides/histo1-epithelium/34.jpg",
+     "src": "files/slides/histo1-epithelium/34.webp",
      "lec": "Epithelial tissue",
      "n": 34
     }
@@ -1126,7 +1126,7 @@ SINA.lectures["histo1-epithelium"] = {
    "why": "Secretes mucus.",
    "slides": [
     {
-     "src": "files/slides/histo1-epithelium/36.jpg",
+     "src": "files/slides/histo1-epithelium/36.webp",
      "lec": "Epithelial tissue",
      "n": 36
     }
@@ -1144,7 +1144,7 @@ SINA.lectures["histo1-epithelium"] = {
    "why": "Unbranched = simple.",
    "slides": [
     {
-     "src": "files/slides/histo1-epithelium/38.jpg",
+     "src": "files/slides/histo1-epithelium/38.webp",
      "lec": "Epithelial tissue",
      "n": 38
     }
@@ -1162,12 +1162,12 @@ SINA.lectures["histo1-epithelium"] = {
    "why": "Sebaceous glands.",
    "slides": [
     {
-     "src": "files/slides/histo1-epithelium/36.jpg",
+     "src": "files/slides/histo1-epithelium/36.webp",
      "lec": "Epithelial tissue",
      "n": 36
     },
     {
-     "src": "files/slides/histo1-epithelium/40.jpg",
+     "src": "files/slides/histo1-epithelium/40.webp",
      "lec": "Epithelial tissue",
      "n": 40
     }
@@ -1186,7 +1186,7 @@ SINA.lectures["histo1-epithelium"] = {
    "why": "The arrow points to: Simple squamous epithelium. One layer of flat cells with irregular borders; lines vessels (endothelium), lung alveoli and serous cavities (mesothelium); diffusion and filtration.",
    "slides": [
     {
-     "src": "files/slides/histo1-epithelium/33.jpg",
+     "src": "files/slides/histo1-epithelium/33.webp",
      "lec": "Epithelial tissue",
      "n": 33
     }
@@ -1205,7 +1205,7 @@ SINA.lectures["histo1-epithelium"] = {
    "why": "The arrow points to: Simple cuboidal epithelium. One layer of cube-shaped cells; kidney tubules (with microvilli in the proximal tubule) and gland ducts; absorption and secretion.",
    "slides": [
     {
-     "src": "files/slides/histo1-epithelium/33.jpg",
+     "src": "files/slides/histo1-epithelium/33.webp",
      "lec": "Epithelial tissue",
      "n": 33
     }
@@ -1224,7 +1224,7 @@ SINA.lectures["histo1-epithelium"] = {
    "why": "The arrow points to: Simple columnar epithelium. One layer of tall cells, often with microvilli or goblet cells; lines the digestive tract; absorption and mucus secretion.",
    "slides": [
     {
-     "src": "files/slides/histo1-epithelium/33.jpg",
+     "src": "files/slides/histo1-epithelium/33.webp",
      "lec": "Epithelial tissue",
      "n": 33
     }
@@ -1243,7 +1243,7 @@ SINA.lectures["histo1-epithelium"] = {
    "why": "The arrow points to: Pseudostratified columnar epithelium. One layer whose nuclei sit at different heights so it looks layered; ciliated with goblet cells in the respiratory passages.",
    "slides": [
     {
-     "src": "files/slides/histo1-epithelium/33.jpg",
+     "src": "files/slides/histo1-epithelium/33.webp",
      "lec": "Epithelial tissue",
      "n": 33
     }
@@ -1274,7 +1274,7 @@ SINA.lectures["histo1-epithelium"] = {
    "why": "The arrow points to: Transitional epithelium (urothelium). Stratified epithelium of the urinary passages: dome-shaped surface cells when empty, flattened when stretched; a barrier to urine.",
    "slides": [
     {
-     "src": "files/slides/histo1-epithelium/33.jpg",
+     "src": "files/slides/histo1-epithelium/33.webp",
      "lec": "Epithelial tissue",
      "n": 33
     }
@@ -1566,7 +1566,7 @@ SINA.lectures["histo1-connective"] = {
    "why": "Mostly mesodermal.",
    "slides": [
     {
-     "src": "files/slides/histo1-connective/06.jpg",
+     "src": "files/slides/histo1-connective/06.webp",
      "lec": "Connective tissue",
      "n": 6
     }
@@ -1584,12 +1584,12 @@ SINA.lectures["histo1-connective"] = {
    "why": "Nourished by diffusion.",
    "slides": [
     {
-     "src": "files/slides/histo1-connective/04.jpg",
+     "src": "files/slides/histo1-connective/04.webp",
      "lec": "Connective tissue",
      "n": 4
     },
     {
-     "src": "files/slides/histo1-connective/05.jpg",
+     "src": "files/slides/histo1-connective/05.webp",
      "lec": "Connective tissue",
      "n": 5
     }
@@ -1607,7 +1607,7 @@ SINA.lectures["histo1-connective"] = {
    "why": "Makes fibres and ground substance.",
    "slides": [
     {
-     "src": "files/slides/histo1-connective/10.jpg",
+     "src": "files/slides/histo1-connective/10.webp",
      "lec": "Connective tissue",
      "n": 10
     }
@@ -1625,7 +1625,7 @@ SINA.lectures["histo1-connective"] = {
    "why": "Released via IgE.",
    "slides": [
     {
-     "src": "files/slides/histo1-connective/14.jpg",
+     "src": "files/slides/histo1-connective/14.webp",
      "lec": "Connective tissue",
      "n": 14
     }
@@ -1643,7 +1643,7 @@ SINA.lectures["histo1-connective"] = {
    "why": "Antibody-secreting cell.",
    "slides": [
     {
-     "src": "files/slides/histo1-connective/16.jpg",
+     "src": "files/slides/histo1-connective/16.webp",
      "lec": "Connective tissue",
      "n": 16
     }
@@ -1661,7 +1661,7 @@ SINA.lectures["histo1-connective"] = {
    "why": "Phagocytosis, antigen presentation.",
    "slides": [
     {
-     "src": "files/slides/histo1-connective/15.jpg",
+     "src": "files/slides/histo1-connective/15.webp",
      "lec": "Connective tissue",
      "n": 15
     }
@@ -1679,12 +1679,12 @@ SINA.lectures["histo1-connective"] = {
    "why": "Bone, tendon, dermis.",
    "slides": [
     {
-     "src": "files/slides/histo1-connective/14.jpg",
+     "src": "files/slides/histo1-connective/14.webp",
      "lec": "Connective tissue",
      "n": 14
     },
     {
-     "src": "files/slides/histo1-connective/21.jpg",
+     "src": "files/slides/histo1-connective/21.webp",
      "lec": "Connective tissue",
      "n": 21
     }
@@ -1702,7 +1702,7 @@ SINA.lectures["histo1-connective"] = {
    "why": "Stained by silver.",
    "slides": [
     {
-     "src": "files/slides/histo1-connective/24.jpg",
+     "src": "files/slides/histo1-connective/24.webp",
      "lec": "Connective tissue",
      "n": 24
     }
@@ -1720,7 +1720,7 @@ SINA.lectures["histo1-connective"] = {
    "why": "Deficiency: scurvy.",
    "slides": [
     {
-     "src": "files/slides/histo1-connective/22.jpg",
+     "src": "files/slides/histo1-connective/22.webp",
      "lec": "Connective tissue",
      "n": 22
     }
@@ -1738,12 +1738,12 @@ SINA.lectures["histo1-connective"] = {
    "why": "Procollagen peptidase.",
    "slides": [
     {
-     "src": "files/slides/histo1-connective/22.jpg",
+     "src": "files/slides/histo1-connective/22.webp",
      "lec": "Connective tissue",
      "n": 22
     },
     {
-     "src": "files/slides/histo1-connective/23.jpg",
+     "src": "files/slides/histo1-connective/23.webp",
      "lec": "Connective tissue",
      "n": 23
     }
@@ -1761,7 +1761,7 @@ SINA.lectures["histo1-connective"] = {
    "why": "Also lungs, yellow ligaments.",
    "slides": [
     {
-     "src": "files/slides/histo1-connective/25.jpg",
+     "src": "files/slides/histo1-connective/25.webp",
      "lec": "Connective tissue",
      "n": 25
     }
@@ -1779,12 +1779,12 @@ SINA.lectures["histo1-connective"] = {
    "why": "Parallel collagen.",
    "slides": [
     {
-     "src": "files/slides/histo1-connective/04.jpg",
+     "src": "files/slides/histo1-connective/04.webp",
      "lec": "Connective tissue",
      "n": 4
     },
     {
-     "src": "files/slides/histo1-connective/28.jpg",
+     "src": "files/slides/histo1-connective/28.webp",
      "lec": "Connective tissue",
      "n": 28
     }
@@ -1802,12 +1802,12 @@ SINA.lectures["histo1-connective"] = {
    "why": "Resists pull in all directions.",
    "slides": [
     {
-     "src": "files/slides/histo1-connective/04.jpg",
+     "src": "files/slides/histo1-connective/04.webp",
      "lec": "Connective tissue",
      "n": 4
     },
     {
-     "src": "files/slides/histo1-connective/28.jpg",
+     "src": "files/slides/histo1-connective/28.webp",
      "lec": "Connective tissue",
      "n": 28
     }
@@ -1825,7 +1825,7 @@ SINA.lectures["histo1-connective"] = {
    "why": "Rich in hyaluronan.",
    "slides": [
     {
-     "src": "files/slides/histo1-connective/32.jpg",
+     "src": "files/slides/histo1-connective/32.webp",
      "lec": "Connective tissue",
      "n": 32
     }
@@ -1843,7 +1843,7 @@ SINA.lectures["histo1-connective"] = {
    "why": "Many mitochondria.",
    "slides": [
     {
-     "src": "files/slides/histo1-connective/35.jpg",
+     "src": "files/slides/histo1-connective/35.webp",
      "lec": "Connective tissue",
      "n": 35
     }
@@ -1862,7 +1862,7 @@ SINA.lectures["histo1-connective"] = {
    "why": "The arrow points to: Connective tissue. About half of body weight; cells scattered in an extracellular matrix of fibres and ground substance; vascular except cartilage; all from mesenchyme.",
    "slides": [
     {
-     "src": "files/slides/histo1-connective/05.jpg",
+     "src": "files/slides/histo1-connective/05.webp",
      "lec": "Connective tissue",
      "n": 5
     }
@@ -1881,7 +1881,7 @@ SINA.lectures["histo1-connective"] = {
    "why": "The arrow points to: Connective tissue proper. Loose (areolar) under epithelia; dense irregular with interwoven collagen (dermis, capsules); dense regular with parallel collagen (tendons, ligaments).",
    "slides": [
     {
-     "src": "files/slides/histo1-connective/04.jpg",
+     "src": "files/slides/histo1-connective/04.webp",
      "lec": "Connective tissue",
      "n": 4
     }
@@ -1900,7 +1900,7 @@ SINA.lectures["histo1-connective"] = {
    "why": "The arrow points to: Connective tissue with special properties. Adipose (white and brown fat), elastic (yellow ligaments), reticular (stroma of haematopoietic and lymphoid organs) and mucous (Wharton's jelly).",
    "slides": [
     {
-     "src": "files/slides/histo1-connective/04.jpg",
+     "src": "files/slides/histo1-connective/04.webp",
      "lec": "Connective tissue",
      "n": 4
     }
@@ -1919,7 +1919,7 @@ SINA.lectures["histo1-connective"] = {
    "why": "The arrow points to: Supporting connective tissue. Cartilage and bone, which bear load; blood is a connective tissue with a fluid matrix.",
    "slides": [
     {
-     "src": "files/slides/histo1-connective/04.jpg",
+     "src": "files/slides/histo1-connective/04.webp",
      "lec": "Connective tissue",
      "n": 4
     }
@@ -2241,7 +2241,7 @@ SINA.lectures["histo1-cartilage"] = {
    "why": "It is avascular.",
    "slides": [
     {
-     "src": "files/slides/histo1-cartilage/11.jpg",
+     "src": "files/slides/histo1-cartilage/11.webp",
      "lec": "Cartilage",
      "n": 11
     }
@@ -2259,12 +2259,12 @@ SINA.lectures["histo1-cartilage"] = {
    "why": "Fibrocartilage adds type I.",
    "slides": [
     {
-     "src": "files/slides/histo1-cartilage/12.jpg",
+     "src": "files/slides/histo1-cartilage/12.webp",
      "lec": "Cartilage",
      "n": 12
     },
     {
-     "src": "files/slides/histo1-cartilage/16.jpg",
+     "src": "files/slides/histo1-cartilage/16.webp",
      "lec": "Cartilage",
      "n": 16
     }
@@ -2282,7 +2282,7 @@ SINA.lectures["histo1-cartilage"] = {
    "why": "Often in isogenous groups.",
    "slides": [
     {
-     "src": "files/slides/histo1-cartilage/14.jpg",
+     "src": "files/slides/histo1-cartilage/14.webp",
      "lec": "Cartilage",
      "n": 14
     }
@@ -2300,12 +2300,12 @@ SINA.lectures["histo1-cartilage"] = {
    "why": "Sign of interstitial growth.",
    "slides": [
     {
-     "src": "files/slides/histo1-cartilage/14.jpg",
+     "src": "files/slides/histo1-cartilage/14.webp",
      "lec": "Cartilage",
      "n": 14
     },
     {
-     "src": "files/slides/histo1-cartilage/20.jpg",
+     "src": "files/slides/histo1-cartilage/20.webp",
      "lec": "Cartilage",
      "n": 20
     }
@@ -2323,7 +2323,7 @@ SINA.lectures["histo1-cartilage"] = {
    "why": "Growth from within.",
    "slides": [
     {
-     "src": "files/slides/histo1-cartilage/20.jpg",
+     "src": "files/slides/histo1-cartilage/20.webp",
      "lec": "Cartilage",
      "n": 20
     }
@@ -2341,7 +2341,7 @@ SINA.lectures["histo1-cartilage"] = {
    "why": "Growth in girth.",
    "slides": [
     {
-     "src": "files/slides/histo1-cartilage/20.jpg",
+     "src": "files/slides/histo1-cartilage/20.webp",
      "lec": "Cartilage",
      "n": 20
     }
@@ -2359,7 +2359,7 @@ SINA.lectures["histo1-cartilage"] = {
    "why": "Glassy matrix.",
    "slides": [
     {
-     "src": "files/slides/histo1-cartilage/23.jpg",
+     "src": "files/slides/histo1-cartilage/23.webp",
      "lec": "Cartilage",
      "n": 23
     }
@@ -2377,7 +2377,7 @@ SINA.lectures["histo1-cartilage"] = {
    "why": "Also the epiglottis.",
    "slides": [
     {
-     "src": "files/slides/histo1-cartilage/26.jpg",
+     "src": "files/slides/histo1-cartilage/26.webp",
      "lec": "Cartilage",
      "n": 26
     }
@@ -2395,7 +2395,7 @@ SINA.lectures["histo1-cartilage"] = {
    "why": "And articular cartilage.",
    "slides": [
     {
-     "src": "files/slides/histo1-cartilage/23.jpg",
+     "src": "files/slides/histo1-cartilage/23.webp",
      "lec": "Cartilage",
      "n": 23
     }
@@ -2413,7 +2413,7 @@ SINA.lectures["histo1-cartilage"] = {
    "why": "Also menisci, pubic symphysis.",
    "slides": [
     {
-     "src": "files/slides/histo1-cartilage/31.jpg",
+     "src": "files/slides/histo1-cartilage/31.webp",
      "lec": "Cartilage",
      "n": 31
     }
@@ -2431,12 +2431,12 @@ SINA.lectures["histo1-cartilage"] = {
    "why": "Model for bone.",
    "slides": [
     {
-     "src": "files/slides/histo1-cartilage/33.jpg",
+     "src": "files/slides/histo1-cartilage/33.webp",
      "lec": "Cartilage",
      "n": 33
     },
     {
-     "src": "files/slides/histo1-cartilage/23.jpg",
+     "src": "files/slides/histo1-cartilage/23.webp",
      "lec": "Cartilage",
      "n": 23
     }
@@ -2454,7 +2454,7 @@ SINA.lectures["histo1-cartilage"] = {
    "why": "Glassy appearance.",
    "slides": [
     {
-     "src": "files/slides/histo1-cartilage/25.jpg",
+     "src": "files/slides/histo1-cartilage/25.webp",
      "lec": "Cartilage",
      "n": 25
     }
@@ -2472,17 +2472,17 @@ SINA.lectures["histo1-cartilage"] = {
    "why": "Contains chondroblasts.",
    "slides": [
     {
-     "src": "files/slides/histo1-cartilage/28.jpg",
+     "src": "files/slides/histo1-cartilage/28.webp",
      "lec": "Cartilage",
      "n": 28
     },
     {
-     "src": "files/slides/histo1-cartilage/33.jpg",
+     "src": "files/slides/histo1-cartilage/33.webp",
      "lec": "Cartilage",
      "n": 33
     },
     {
-     "src": "files/slides/histo1-cartilage/20.jpg",
+     "src": "files/slides/histo1-cartilage/20.webp",
      "lec": "Cartilage",
      "n": 20
     }
@@ -2500,7 +2500,7 @@ SINA.lectures["histo1-cartilage"] = {
    "why": "On a core protein.",
    "slides": [
     {
-     "src": "files/slides/histo1-cartilage/16.jpg",
+     "src": "files/slides/histo1-cartilage/16.webp",
      "lec": "Cartilage",
      "n": 16
     }
@@ -2518,12 +2518,12 @@ SINA.lectures["histo1-cartilage"] = {
    "why": "Flexible support.",
    "slides": [
     {
-     "src": "files/slides/histo1-cartilage/26.jpg",
+     "src": "files/slides/histo1-cartilage/26.webp",
      "lec": "Cartilage",
      "n": 26
     },
     {
-     "src": "files/slides/histo1-cartilage/33.jpg",
+     "src": "files/slides/histo1-cartilage/33.webp",
      "lec": "Cartilage",
      "n": 33
     }
@@ -2542,7 +2542,7 @@ SINA.lectures["histo1-cartilage"] = {
    "why": "The arrow points to: Hyaline cartilage. The most abundant type: homogeneous, glassy, basophilic matrix whose fine type II collagen has the same refractive index as the ground substance; isogenous groups; perichondrium except on joint surfaces.",
    "slides": [
     {
-     "src": "files/slides/histo1-cartilage/25.jpg",
+     "src": "files/slides/histo1-cartilage/25.webp",
      "lec": "Cartilage",
      "n": 25
     }
@@ -2585,7 +2585,7 @@ SINA.lectures["histo1-cartilage"] = {
    "why": "The arrow points to: Sites of hyaline cartilage. Fetal skeleton, articular surfaces, costal cartilages, trachea and most laryngeal cartilages, external nose, epiphyseal growth plates.",
    "slides": [
     {
-     "src": "files/slides/histo1-cartilage/23.jpg",
+     "src": "files/slides/histo1-cartilage/23.webp",
      "lec": "Cartilage",
      "n": 23
     }
@@ -2604,7 +2604,7 @@ SINA.lectures["histo1-cartilage"] = {
    "why": "The arrow points to: Sites of elastic cartilage. External ear (auricle), epiglottis, corniculate and cuneiform cartilages of the larynx.",
    "slides": [
     {
-     "src": "files/slides/histo1-cartilage/26.jpg",
+     "src": "files/slides/histo1-cartilage/26.webp",
      "lec": "Cartilage",
      "n": 26
     }
@@ -2623,7 +2623,7 @@ SINA.lectures["histo1-cartilage"] = {
    "why": "The arrow points to: Sites of fibrocartilage. Intervertebral disc (annulus fibrosus), menisci of the knee, pubic symphysis, some tendon insertions; it has no perichondrium.",
    "slides": [
     {
-     "src": "files/slides/histo1-cartilage/31.jpg",
+     "src": "files/slides/histo1-cartilage/31.webp",
      "lec": "Cartilage",
      "n": 31
     }
@@ -2959,7 +2959,7 @@ SINA.lectures["histo1-bone"] = {
    "why": "85-95% of bone protein.",
    "slides": [
     {
-     "src": "files/slides/histo1-bone/20.jpg",
+     "src": "files/slides/histo1-bone/20.webp",
      "lec": "Bone",
      "n": 20
     }
@@ -2977,7 +2977,7 @@ SINA.lectures["histo1-bone"] = {
    "why": "Collagen alone bends.",
    "slides": [
     {
-     "src": "files/slides/histo1-bone/07.jpg",
+     "src": "files/slides/histo1-bone/07.webp",
      "lec": "Bone",
      "n": 7
     }
@@ -2995,12 +2995,12 @@ SINA.lectures["histo1-bone"] = {
    "why": "Then becomes an osteocyte.",
    "slides": [
     {
-     "src": "files/slides/histo1-bone/10.jpg",
+     "src": "files/slides/histo1-bone/10.webp",
      "lec": "Bone",
      "n": 10
     },
     {
-     "src": "files/slides/histo1-bone/12.jpg",
+     "src": "files/slides/histo1-bone/12.webp",
      "lec": "Bone",
      "n": 12
     }
@@ -3018,7 +3018,7 @@ SINA.lectures["histo1-bone"] = {
    "why": "Processes link cells.",
    "slides": [
     {
-     "src": "files/slides/histo1-bone/16.jpg",
+     "src": "files/slides/histo1-bone/16.webp",
      "lec": "Bone",
      "n": 16
     }
@@ -3036,7 +3036,7 @@ SINA.lectures["histo1-bone"] = {
    "why": "Fused, multinucleated.",
    "slides": [
     {
-     "src": "files/slides/histo1-bone/10.jpg",
+     "src": "files/slides/histo1-bone/10.webp",
      "lec": "Bone",
      "n": 10
     }
@@ -3054,7 +3054,7 @@ SINA.lectures["histo1-bone"] = {
    "why": "Resorption bays.",
    "slides": [
     {
-     "src": "files/slides/histo1-bone/17.jpg",
+     "src": "files/slides/histo1-bone/17.webp",
      "lec": "Bone",
      "n": 17
     }
@@ -3072,7 +3072,7 @@ SINA.lectures["histo1-bone"] = {
    "why": "Collagen fibres.",
    "slides": [
     {
-     "src": "files/slides/histo1-bone/18.jpg",
+     "src": "files/slides/histo1-bone/18.webp",
      "lec": "Bone",
      "n": 18
     }
@@ -3090,7 +3090,7 @@ SINA.lectures["histo1-bone"] = {
    "why": "Perforating canals.",
    "slides": [
     {
-     "src": "files/slides/histo1-bone/37.jpg",
+     "src": "files/slides/histo1-bone/37.webp",
      "lec": "Bone",
      "n": 37
     }
@@ -3108,12 +3108,12 @@ SINA.lectures["histo1-bone"] = {
    "why": "Between newer osteons.",
    "slides": [
     {
-     "src": "files/slides/histo1-bone/37.jpg",
+     "src": "files/slides/histo1-bone/37.webp",
      "lec": "Bone",
      "n": 37
     },
     {
-     "src": "files/slides/histo1-bone/38.jpg",
+     "src": "files/slides/histo1-bone/38.webp",
      "lec": "Bone",
      "n": 38
     }
@@ -3131,7 +3131,7 @@ SINA.lectures["histo1-bone"] = {
    "why": "First bone formed.",
    "slides": [
     {
-     "src": "files/slides/histo1-bone/31.jpg",
+     "src": "files/slides/histo1-bone/31.webp",
      "lec": "Bone",
      "n": 31
     }
@@ -3149,7 +3149,7 @@ SINA.lectures["histo1-bone"] = {
    "why": "Directly from mesenchyme.",
    "slides": [
     {
-     "src": "files/slides/histo1-bone/29.jpg",
+     "src": "files/slides/histo1-bone/29.webp",
      "lec": "Bone",
      "n": 29
     }
@@ -3167,7 +3167,7 @@ SINA.lectures["histo1-bone"] = {
    "why": "Columns of dividing chondrocytes.",
    "slides": [
     {
-     "src": "files/slides/histo1-bone/28.jpg",
+     "src": "files/slides/histo1-bone/28.webp",
      "lec": "Bone",
      "n": 28
     }
@@ -3185,7 +3185,7 @@ SINA.lectures["histo1-bone"] = {
    "why": "Then bone is laid.",
    "slides": [
     {
-     "src": "files/slides/histo1-bone/28.jpg",
+     "src": "files/slides/histo1-bone/28.webp",
      "lec": "Bone",
      "n": 28
     }
@@ -3214,7 +3214,7 @@ SINA.lectures["histo1-bone"] = {
    "why": "Short stature.",
    "slides": [
     {
-     "src": "files/slides/histo1-bone/45.jpg",
+     "src": "files/slides/histo1-bone/45.webp",
      "lec": "Bone",
      "n": 45
     }
@@ -3233,7 +3233,7 @@ SINA.lectures["histo1-bone"] = {
    "why": "The arrow points to: Haversian (central) canal. Central channel of each osteon carrying blood vessels and nerves, lined by endosteum.",
    "slides": [
     {
-     "src": "files/slides/histo1-bone/37.jpg",
+     "src": "files/slides/histo1-bone/37.webp",
      "lec": "Bone",
      "n": 37
     }
@@ -3288,7 +3288,7 @@ SINA.lectures["histo1-bone"] = {
    "why": "The arrow points to: Cement line. A layer of mineralised matrix, poor in collagen, marking the outer limit of each osteon.",
    "slides": [
     {
-     "src": "files/slides/histo1-bone/38.jpg",
+     "src": "files/slides/histo1-bone/38.webp",
      "lec": "Bone",
      "n": 38
     }
@@ -3680,7 +3680,7 @@ SINA.lectures["histo1-blood"] = {
    "why": "5-6 L in men.",
    "slides": [
     {
-     "src": "files/slides/histo1-blood/05.jpg",
+     "src": "files/slides/histo1-blood/05.webp",
      "lec": "Blood",
      "n": 5
     }
@@ -3698,7 +3698,7 @@ SINA.lectures["histo1-blood"] = {
    "why": "10% solutes.",
    "slides": [
     {
-     "src": "files/slides/histo1-blood/08.jpg",
+     "src": "files/slides/histo1-blood/08.webp",
      "lec": "Blood",
      "n": 8
     }
@@ -3716,7 +3716,7 @@ SINA.lectures["histo1-blood"] = {
    "why": "Largest fraction.",
    "slides": [
     {
-     "src": "files/slides/histo1-blood/08.jpg",
+     "src": "files/slides/histo1-blood/08.webp",
      "lec": "Blood",
      "n": 8
     }
@@ -3734,12 +3734,12 @@ SINA.lectures["histo1-blood"] = {
    "why": "Between plasma and red cells.",
    "slides": [
     {
-     "src": "files/slides/histo1-blood/06.jpg",
+     "src": "files/slides/histo1-blood/06.webp",
      "lec": "Blood",
      "n": 6
     },
     {
-     "src": "files/slides/histo1-blood/10.jpg",
+     "src": "files/slides/histo1-blood/10.webp",
      "lec": "Blood",
      "n": 10
     }
@@ -3757,12 +3757,12 @@ SINA.lectures["histo1-blood"] = {
    "why": "Packed cell volume.",
    "slides": [
     {
-     "src": "files/slides/histo1-blood/11.jpg",
+     "src": "files/slides/histo1-blood/11.webp",
      "lec": "Blood",
      "n": 11
     },
     {
-     "src": "files/slides/histo1-blood/14.jpg",
+     "src": "files/slides/histo1-blood/14.webp",
      "lec": "Blood",
      "n": 14
     }
@@ -3780,7 +3780,7 @@ SINA.lectures["histo1-blood"] = {
    "why": "Membrane skeleton.",
    "slides": [
     {
-     "src": "files/slides/histo1-blood/12.jpg",
+     "src": "files/slides/histo1-blood/12.webp",
      "lec": "Blood",
      "n": 12
     }
@@ -3798,7 +3798,7 @@ SINA.lectures["histo1-blood"] = {
    "why": "Removed by the spleen.",
    "slides": [
     {
-     "src": "files/slides/histo1-blood/12.jpg",
+     "src": "files/slides/histo1-blood/12.webp",
      "lec": "Blood",
      "n": 12
     }
@@ -3816,7 +3816,7 @@ SINA.lectures["histo1-blood"] = {
    "why": "2-6 lobes.",
    "slides": [
     {
-     "src": "files/slides/histo1-blood/23.jpg",
+     "src": "files/slides/histo1-blood/23.webp",
      "lec": "Blood",
      "n": 23
     }
@@ -3834,12 +3834,12 @@ SINA.lectures["histo1-blood"] = {
    "why": "Parasites and allergy.",
    "slides": [
     {
-     "src": "files/slides/histo1-blood/24.jpg",
+     "src": "files/slides/histo1-blood/24.webp",
      "lec": "Blood",
      "n": 24
     },
     {
-     "src": "files/slides/histo1-blood/20.jpg",
+     "src": "files/slides/histo1-blood/20.webp",
      "lec": "Blood",
      "n": 20
     }
@@ -3857,7 +3857,7 @@ SINA.lectures["histo1-blood"] = {
    "why": "< 1%.",
    "slides": [
     {
-     "src": "files/slides/histo1-blood/28.jpg",
+     "src": "files/slides/histo1-blood/28.webp",
      "lec": "Blood",
      "n": 28
     }
@@ -3875,7 +3875,7 @@ SINA.lectures["histo1-blood"] = {
    "why": "Becomes a macrophage.",
    "slides": [
     {
-     "src": "files/slides/histo1-blood/27.jpg",
+     "src": "files/slides/histo1-blood/27.webp",
      "lec": "Blood",
      "n": 27
     }
@@ -3893,7 +3893,7 @@ SINA.lectures["histo1-blood"] = {
    "why": "Antibody secretion.",
    "slides": [
     {
-     "src": "files/slides/histo1-blood/26.jpg",
+     "src": "files/slides/histo1-blood/26.webp",
      "lec": "Blood",
      "n": 26
     }
@@ -3911,7 +3911,7 @@ SINA.lectures["histo1-blood"] = {
    "why": "Stain purple.",
    "slides": [
     {
-     "src": "files/slides/histo1-blood/21.jpg",
+     "src": "files/slides/histo1-blood/21.webp",
      "lec": "Blood",
      "n": 21
     }
@@ -3929,12 +3929,12 @@ SINA.lectures["histo1-blood"] = {
    "why": "Pale periphery = hyalomere.",
    "slides": [
     {
-     "src": "files/slides/histo1-blood/28.jpg",
+     "src": "files/slides/histo1-blood/28.webp",
      "lec": "Blood",
      "n": 28
     },
     {
-     "src": "files/slides/histo1-blood/41.jpg",
+     "src": "files/slides/histo1-blood/41.webp",
      "lec": "Blood",
      "n": 41
     }
@@ -3952,7 +3952,7 @@ SINA.lectures["histo1-blood"] = {
    "why": "Removed by the spleen.",
    "slides": [
     {
-     "src": "files/slides/histo1-blood/41.jpg",
+     "src": "files/slides/histo1-blood/41.webp",
      "lec": "Blood",
      "n": 41
     }
@@ -3971,7 +3971,7 @@ SINA.lectures["histo1-blood"] = {
    "why": "The arrow points to: Plasma. About 55% of blood: 90% water with electrolytes, nutrients, wastes and proteins (albumin for osmotic pressure, globulins for transport and immunity, fibrinogen for clotting).",
    "slides": [
     {
-     "src": "files/slides/histo1-blood/08.jpg",
+     "src": "files/slides/histo1-blood/08.webp",
      "lec": "Blood",
      "n": 8
     }
@@ -4026,7 +4026,7 @@ SINA.lectures["histo1-blood"] = {
    "why": "The arrow points to: Lymphocyte. 20-45% of leucocytes; large round dark nucleus with a thin rim of pale blue cytoplasm; T cells and B cells of adaptive immunity.",
    "slides": [
     {
-     "src": "files/slides/histo1-blood/28.jpg",
+     "src": "files/slides/histo1-blood/28.webp",
      "lec": "Blood",
      "n": 28
     }
@@ -4389,12 +4389,12 @@ SINA.lectures["histo1-muscle"] = {
    "why": "Cardiac and smooth: central.",
    "slides": [
     {
-     "src": "files/slides/histo1-muscle/03.jpg",
+     "src": "files/slides/histo1-muscle/03.webp",
      "lec": "Muscle tissue",
      "n": 3
     },
     {
-     "src": "files/slides/histo1-muscle/48.jpg",
+     "src": "files/slides/histo1-muscle/48.webp",
      "lec": "Muscle tissue",
      "n": 48
     }
@@ -4412,12 +4412,12 @@ SINA.lectures["histo1-muscle"] = {
    "why": "Gap junctions and desmosomes.",
    "slides": [
     {
-     "src": "files/slides/histo1-muscle/34.jpg",
+     "src": "files/slides/histo1-muscle/34.webp",
      "lec": "Muscle tissue",
      "n": 34
     },
     {
-     "src": "files/slides/histo1-muscle/52.jpg",
+     "src": "files/slides/histo1-muscle/52.webp",
      "lec": "Muscle tissue",
      "n": 52
     }
@@ -4435,7 +4435,7 @@ SINA.lectures["histo1-muscle"] = {
    "why": "Anchored to dense bodies.",
    "slides": [
     {
-     "src": "files/slides/histo1-muscle/38.jpg",
+     "src": "files/slides/histo1-muscle/38.webp",
      "lec": "Muscle tissue",
      "n": 38
     }
@@ -4453,12 +4453,12 @@ SINA.lectures["histo1-muscle"] = {
    "why": "Bisected by the Z line.",
    "slides": [
     {
-     "src": "files/slides/histo1-muscle/15.jpg",
+     "src": "files/slides/histo1-muscle/15.webp",
      "lec": "Muscle tissue",
      "n": 15
     },
     {
-     "src": "files/slides/histo1-muscle/16.jpg",
+     "src": "files/slides/histo1-muscle/16.webp",
      "lec": "Muscle tissue",
      "n": 16
     }
@@ -4476,12 +4476,12 @@ SINA.lectures["histo1-muscle"] = {
    "why": "Equals myosin length.",
    "slides": [
     {
-     "src": "files/slides/histo1-muscle/15.jpg",
+     "src": "files/slides/histo1-muscle/15.webp",
      "lec": "Muscle tissue",
      "n": 15
     },
     {
-     "src": "files/slides/histo1-muscle/16.jpg",
+     "src": "files/slides/histo1-muscle/16.webp",
      "lec": "Muscle tissue",
      "n": 16
     }
@@ -4499,12 +4499,12 @@ SINA.lectures["histo1-muscle"] = {
    "why": "Repeating unit.",
    "slides": [
     {
-     "src": "files/slides/histo1-muscle/07.jpg",
+     "src": "files/slides/histo1-muscle/07.webp",
      "lec": "Muscle tissue",
      "n": 7
     },
     {
-     "src": "files/slides/histo1-muscle/14.jpg",
+     "src": "files/slides/histo1-muscle/14.webp",
      "lec": "Muscle tissue",
      "n": 14
     }
@@ -4522,7 +4522,7 @@ SINA.lectures["histo1-muscle"] = {
    "why": "Endomysium surrounds one fibre.",
    "slides": [
     {
-     "src": "files/slides/histo1-muscle/04.jpg",
+     "src": "files/slides/histo1-muscle/04.webp",
      "lec": "Muscle tissue",
      "n": 4
     }
@@ -4540,7 +4540,7 @@ SINA.lectures["histo1-muscle"] = {
    "why": "The heart beats as a unit.",
    "slides": [
     {
-     "src": "files/slides/histo1-muscle/52.jpg",
+     "src": "files/slides/histo1-muscle/52.webp",
      "lec": "Muscle tissue",
      "n": 52
     }
@@ -4558,7 +4558,7 @@ SINA.lectures["histo1-muscle"] = {
    "why": "Muscle stem cells.",
    "slides": [
     {
-     "src": "files/slides/histo1-muscle/51.jpg",
+     "src": "files/slides/histo1-muscle/51.webp",
      "lec": "Muscle tissue",
      "n": 51
     }
@@ -4587,7 +4587,7 @@ SINA.lectures["histo1-muscle"] = {
    "why": "Gut, vessels.",
    "slides": [
     {
-     "src": "files/slides/histo1-muscle/53.jpg",
+     "src": "files/slides/histo1-muscle/53.webp",
      "lec": "Muscle tissue",
      "n": 53
     }
@@ -4605,12 +4605,12 @@ SINA.lectures["histo1-muscle"] = {
    "why": "Calcium release.",
    "slides": [
     {
-     "src": "files/slides/histo1-muscle/20.jpg",
+     "src": "files/slides/histo1-muscle/20.webp",
      "lec": "Muscle tissue",
      "n": 20
     },
     {
-     "src": "files/slides/histo1-muscle/23.jpg",
+     "src": "files/slides/histo1-muscle/23.webp",
      "lec": "Muscle tissue",
      "n": 23
     }
@@ -4628,7 +4628,7 @@ SINA.lectures["histo1-muscle"] = {
    "why": "Somatic motor nerves.",
    "slides": [
     {
-     "src": "files/slides/histo1-muscle/51.jpg",
+     "src": "files/slides/histo1-muscle/51.webp",
      "lec": "Muscle tissue",
      "n": 51
     }
@@ -4646,7 +4646,7 @@ SINA.lectures["histo1-muscle"] = {
    "why": "Released to trigger contraction.",
    "slides": [
     {
-     "src": "files/slides/histo1-muscle/19.jpg",
+     "src": "files/slides/histo1-muscle/19.webp",
      "lec": "Muscle tissue",
      "n": 19
     }
@@ -4664,12 +4664,12 @@ SINA.lectures["histo1-muscle"] = {
    "why": "Myocardium.",
    "slides": [
     {
-     "src": "files/slides/histo1-muscle/50.jpg",
+     "src": "files/slides/histo1-muscle/50.webp",
      "lec": "Muscle tissue",
      "n": 50
     },
     {
-     "src": "files/slides/histo1-muscle/52.jpg",
+     "src": "files/slides/histo1-muscle/52.webp",
      "lec": "Muscle tissue",
      "n": 52
     }
@@ -4700,7 +4700,7 @@ SINA.lectures["histo1-muscle"] = {
    "why": "The arrow points to: I band. Light band containing only thin (actin) filaments, bisected by the Z line; it shortens during contraction.",
    "slides": [
     {
-     "src": "files/slides/histo1-muscle/16.jpg",
+     "src": "files/slides/histo1-muscle/16.webp",
      "lec": "Muscle tissue",
      "n": 16
     }
@@ -5043,12 +5043,12 @@ SINA.lectures["histo1-nervous"] = {
    "why": "Basophilic.",
    "slides": [
     {
-     "src": "files/slides/histo1-nervous/11.jpg",
+     "src": "files/slides/histo1-nervous/11.webp",
      "lec": "Nervous tissue",
      "n": 11
     },
     {
-     "src": "files/slides/histo1-nervous/12.jpg",
+     "src": "files/slides/histo1-nervous/12.webp",
      "lec": "Nervous tissue",
      "n": 12
     }
@@ -5066,12 +5066,12 @@ SINA.lectures["histo1-nervous"] = {
    "why": "And the axon.",
    "slides": [
     {
-     "src": "files/slides/histo1-nervous/09.jpg",
+     "src": "files/slides/histo1-nervous/09.webp",
      "lec": "Nervous tissue",
      "n": 9
     },
     {
-     "src": "files/slides/histo1-nervous/14.jpg",
+     "src": "files/slides/histo1-nervous/14.webp",
      "lec": "Nervous tissue",
      "n": 14
     }
@@ -5089,12 +5089,12 @@ SINA.lectures["histo1-nervous"] = {
    "why": "Axons carry away.",
    "slides": [
     {
-     "src": "files/slides/histo1-nervous/07.jpg",
+     "src": "files/slides/histo1-nervous/07.webp",
      "lec": "Nervous tissue",
      "n": 7
     },
     {
-     "src": "files/slides/histo1-nervous/09.jpg",
+     "src": "files/slides/histo1-nervous/09.webp",
      "lec": "Nervous tissue",
      "n": 9
     }
@@ -5112,7 +5112,7 @@ SINA.lectures["histo1-nervous"] = {
    "why": "About 99%.",
    "slides": [
     {
-     "src": "files/slides/histo1-nervous/24.jpg",
+     "src": "files/slides/histo1-nervous/24.webp",
      "lec": "Nervous tissue",
      "n": 24
     }
@@ -5130,7 +5130,7 @@ SINA.lectures["histo1-nervous"] = {
    "why": "One process splits in two.",
    "slides": [
     {
-     "src": "files/slides/histo1-nervous/24.jpg",
+     "src": "files/slides/histo1-nervous/24.webp",
      "lec": "Nervous tissue",
      "n": 24
     }
@@ -5159,7 +5159,7 @@ SINA.lectures["histo1-nervous"] = {
    "why": "Up to ~50 axons each.",
    "slides": [
     {
-     "src": "files/slides/histo1-nervous/17.jpg",
+     "src": "files/slides/histo1-nervous/17.webp",
      "lec": "Nervous tissue",
      "n": 17
     }
@@ -5177,12 +5177,12 @@ SINA.lectures["histo1-nervous"] = {
    "why": "PNS.",
    "slides": [
     {
-     "src": "files/slides/histo1-nervous/17.jpg",
+     "src": "files/slides/histo1-nervous/17.webp",
      "lec": "Nervous tissue",
      "n": 17
     },
     {
-     "src": "files/slides/histo1-nervous/20.jpg",
+     "src": "files/slides/histo1-nervous/20.webp",
      "lec": "Nervous tissue",
      "n": 20
     }
@@ -5200,7 +5200,7 @@ SINA.lectures["histo1-nervous"] = {
    "why": "Much faster.",
    "slides": [
     {
-     "src": "files/slides/histo1-nervous/40.jpg",
+     "src": "files/slides/histo1-nervous/40.webp",
      "lec": "Nervous tissue",
      "n": 40
     }
@@ -5218,7 +5218,7 @@ SINA.lectures["histo1-nervous"] = {
    "why": "Forms a barrier.",
    "slides": [
     {
-     "src": "files/slides/histo1-nervous/32.jpg",
+     "src": "files/slides/histo1-nervous/32.webp",
      "lec": "Nervous tissue",
      "n": 32
     }
@@ -5236,7 +5236,7 @@ SINA.lectures["histo1-nervous"] = {
    "why": "With endothelium and basement membrane.",
    "slides": [
     {
-     "src": "files/slides/histo1-nervous/37.jpg",
+     "src": "files/slides/histo1-nervous/37.webp",
      "lec": "Nervous tissue",
      "n": 37
     }
@@ -5254,7 +5254,7 @@ SINA.lectures["histo1-nervous"] = {
    "why": "From monocytes.",
    "slides": [
     {
-     "src": "files/slides/histo1-nervous/45.jpg",
+     "src": "files/slides/histo1-nervous/45.webp",
      "lec": "Nervous tissue",
      "n": 45
     }
@@ -5272,7 +5272,7 @@ SINA.lectures["histo1-nervous"] = {
    "why": "CSF.",
    "slides": [
     {
-     "src": "files/slides/histo1-nervous/44.jpg",
+     "src": "files/slides/histo1-nervous/44.webp",
      "lec": "Nervous tissue",
      "n": 44
     }
@@ -5290,7 +5290,7 @@ SINA.lectures["histo1-nervous"] = {
    "why": "Grey matter has cell bodies.",
    "slides": [
     {
-     "src": "files/slides/histo1-nervous/53.jpg",
+     "src": "files/slides/histo1-nervous/53.webp",
      "lec": "Nervous tissue",
      "n": 53
     }
@@ -5645,7 +5645,7 @@ SINA.lectures["histo1-git"] = {
    "why": "Loose CT of the mucosa.",
    "slides": [
     {
-     "src": "files/slides/histo1-git/08.jpg",
+     "src": "files/slides/histo1-git/08.webp",
      "lec": "Histology of the digestive system",
      "n": 8
     }
@@ -5663,12 +5663,12 @@ SINA.lectures["histo1-git"] = {
    "why": "Controls peristalsis.",
    "slides": [
     {
-     "src": "files/slides/histo1-git/10.jpg",
+     "src": "files/slides/histo1-git/10.webp",
      "lec": "Histology of the digestive system",
      "n": 10
     },
     {
-     "src": "files/slides/histo1-git/12.jpg",
+     "src": "files/slides/histo1-git/12.webp",
      "lec": "Histology of the digestive system",
      "n": 12
     }
@@ -5686,7 +5686,7 @@ SINA.lectures["histo1-git"] = {
    "why": "Forms sphincters.",
    "slides": [
     {
-     "src": "files/slides/histo1-git/10.jpg",
+     "src": "files/slides/histo1-git/10.webp",
      "lec": "Histology of the digestive system",
      "n": 10
     }
@@ -5704,7 +5704,7 @@ SINA.lectures["histo1-git"] = {
    "why": "E.g. oesophagus.",
    "slides": [
     {
-     "src": "files/slides/histo1-git/11.jpg",
+     "src": "files/slides/histo1-git/11.webp",
      "lec": "Histology of the digestive system",
      "n": 11
     }
@@ -5722,7 +5722,7 @@ SINA.lectures["histo1-git"] = {
    "why": "Protection against abrasion.",
    "slides": [
     {
-     "src": "files/slides/histo1-git/14.jpg",
+     "src": "files/slides/histo1-git/14.webp",
      "lec": "Histology of the digestive system",
      "n": 14
     }
@@ -5740,7 +5740,7 @@ SINA.lectures["histo1-git"] = {
    "why": "Flatten on filling.",
    "slides": [
     {
-     "src": "files/slides/histo1-git/20.jpg",
+     "src": "files/slides/histo1-git/20.webp",
      "lec": "Histology of the digestive system",
      "n": 20
     }
@@ -5758,12 +5758,12 @@ SINA.lectures["histo1-git"] = {
    "why": "Surface foveolae.",
    "slides": [
     {
-     "src": "files/slides/histo1-git/23.jpg",
+     "src": "files/slides/histo1-git/23.webp",
      "lec": "Histology of the digestive system",
      "n": 23
     },
     {
-     "src": "files/slides/histo1-git/24.jpg",
+     "src": "files/slides/histo1-git/24.webp",
      "lec": "Histology of the digestive system",
      "n": 24
     }
@@ -5781,7 +5781,7 @@ SINA.lectures["histo1-git"] = {
    "why": "Permanent folds.",
    "slides": [
     {
-     "src": "files/slides/histo1-git/31.jpg",
+     "src": "files/slides/histo1-git/31.webp",
      "lec": "Histology of the digestive system",
      "n": 31
     }
@@ -5799,7 +5799,7 @@ SINA.lectures["histo1-git"] = {
    "why": "Absorbs fat.",
    "slides": [
     {
-     "src": "files/slides/histo1-git/32.jpg",
+     "src": "files/slides/histo1-git/32.webp",
      "lec": "Histology of the digestive system",
      "n": 32
     }
@@ -5817,12 +5817,12 @@ SINA.lectures["histo1-git"] = {
    "why": "Antimicrobial secretion.",
    "slides": [
     {
-     "src": "files/slides/histo1-git/40.jpg",
+     "src": "files/slides/histo1-git/40.webp",
      "lec": "Histology of the digestive system",
      "n": 40
     },
     {
-     "src": "files/slides/histo1-git/45.jpg",
+     "src": "files/slides/histo1-git/45.webp",
      "lec": "Histology of the digestive system",
      "n": 45
     }
@@ -5840,7 +5840,7 @@ SINA.lectures["histo1-git"] = {
    "why": "Alkaline mucus.",
    "slides": [
     {
-     "src": "files/slides/histo1-git/40.jpg",
+     "src": "files/slides/histo1-git/40.webp",
      "lec": "Histology of the digestive system",
      "n": 40
     }
@@ -5858,7 +5858,7 @@ SINA.lectures["histo1-git"] = {
    "why": "Lymphoid follicles.",
    "slides": [
     {
-     "src": "files/slides/histo1-git/39.jpg",
+     "src": "files/slides/histo1-git/39.webp",
      "lec": "Histology of the digestive system",
      "n": 39
     }
@@ -5876,7 +5876,7 @@ SINA.lectures["histo1-git"] = {
    "why": "Three bands in the colon.",
    "slides": [
     {
-     "src": "files/slides/histo1-git/46.jpg",
+     "src": "files/slides/histo1-git/46.webp",
      "lec": "Histology of the digestive system",
      "n": 46
     }
@@ -5894,7 +5894,7 @@ SINA.lectures["histo1-git"] = {
    "why": "No villi or plicae.",
    "slides": [
     {
-     "src": "files/slides/histo1-git/45.jpg",
+     "src": "files/slides/histo1-git/45.webp",
      "lec": "Histology of the digestive system",
      "n": 45
     }
@@ -5912,7 +5912,7 @@ SINA.lectures["histo1-git"] = {
    "why": "Insulin, glucagon.",
    "slides": [
     {
-     "src": "files/slides/histo1-git/54.jpg",
+     "src": "files/slides/histo1-git/54.webp",
      "lec": "Histology of the digestive system",
      "n": 54
     }
@@ -5931,7 +5931,7 @@ SINA.lectures["histo1-git"] = {
    "why": "The arrow points to: Mucosa. Lining epithelium (absorbs, secretes), lamina propria (loose CT with capillaries and most MALT) and muscularis mucosae (thin muscle for local movements).",
    "slides": [
     {
-     "src": "files/slides/histo1-git/08.jpg",
+     "src": "files/slides/histo1-git/08.webp",
      "lec": "Histology of the digestive system",
      "n": 8
     }
@@ -5950,7 +5950,7 @@ SINA.lectures["histo1-git"] = {
    "why": "The arrow points to: Submucosa. Connective tissue with the larger vessels, lymphatics and nerves (submucosal plexus); elastic fibres restore shape; Brunner's glands in the duodenum.",
    "slides": [
     {
-     "src": "files/slides/histo1-git/11.jpg",
+     "src": "files/slides/histo1-git/11.webp",
      "lec": "Histology of the digestive system",
      "n": 11
     }
@@ -5969,7 +5969,7 @@ SINA.lectures["histo1-git"] = {
    "why": "The arrow points to: Muscularis externa. Inner circular layer (squeezes, forms sphincters) and outer longitudinal layer (shortens), with the myenteric plexus between them: peristalsis.",
    "slides": [
     {
-     "src": "files/slides/histo1-git/10.jpg",
+     "src": "files/slides/histo1-git/10.webp",
      "lec": "Histology of the digestive system",
      "n": 10
     }
@@ -5988,7 +5988,7 @@ SINA.lectures["histo1-git"] = {
    "why": "The arrow points to: Serosa or adventitia. Serosa = mesothelium on loose CT for intraperitoneal parts; adventitia = connective tissue blending with surroundings where there is no peritoneum.",
    "slides": [
     {
-     "src": "files/slides/histo1-git/11.jpg",
+     "src": "files/slides/histo1-git/11.webp",
      "lec": "Histology of the digestive system",
      "n": 11
     }
@@ -6311,7 +6311,7 @@ SINA.lectures["histo1-urinary"] = {
    "why": "They concentrate urine.",
    "slides": [
     {
-     "src": "files/slides/histo1-urinary/10.jpg",
+     "src": "files/slides/histo1-urinary/10.webp",
      "lec": "Histology of the urinary system",
      "n": 10
     }
@@ -6329,12 +6329,12 @@ SINA.lectures["histo1-urinary"] = {
    "why": "Pedicels on the GBM.",
    "slides": [
     {
-     "src": "files/slides/histo1-urinary/15.jpg",
+     "src": "files/slides/histo1-urinary/15.webp",
      "lec": "Histology of the urinary system",
      "n": 15
     },
     {
-     "src": "files/slides/histo1-urinary/18.jpg",
+     "src": "files/slides/histo1-urinary/18.webp",
      "lec": "Histology of the urinary system",
      "n": 18
     }
@@ -6352,7 +6352,7 @@ SINA.lectures["histo1-urinary"] = {
    "why": "Becomes cuboidal at the urinary pole.",
    "slides": [
     {
-     "src": "files/slides/histo1-urinary/18.jpg",
+     "src": "files/slides/histo1-urinary/18.webp",
      "lec": "Histology of the urinary system",
      "n": 18
     }
@@ -6370,7 +6370,7 @@ SINA.lectures["histo1-urinary"] = {
    "why": "Restricts anions.",
    "slides": [
     {
-     "src": "files/slides/histo1-urinary/15.jpg",
+     "src": "files/slides/histo1-urinary/15.webp",
      "lec": "Histology of the urinary system",
      "n": 15
     }
@@ -6388,7 +6388,7 @@ SINA.lectures["histo1-urinary"] = {
    "why": "Bridged by a diaphragm.",
    "slides": [
     {
-     "src": "files/slides/histo1-urinary/15.jpg",
+     "src": "files/slides/histo1-urinary/15.webp",
      "lec": "Histology of the urinary system",
      "n": 15
     }
@@ -6406,7 +6406,7 @@ SINA.lectures["histo1-urinary"] = {
    "why": "Reducing glomerular flow.",
    "slides": [
     {
-     "src": "files/slides/histo1-urinary/19.jpg",
+     "src": "files/slides/histo1-urinary/19.webp",
      "lec": "Histology of the urinary system",
      "n": 19
     }
@@ -6424,7 +6424,7 @@ SINA.lectures["histo1-urinary"] = {
    "why": "Many mitochondria.",
    "slides": [
     {
-     "src": "files/slides/histo1-urinary/23.jpg",
+     "src": "files/slides/histo1-urinary/23.webp",
      "lec": "Histology of the urinary system",
      "n": 23
     }
@@ -6442,7 +6442,7 @@ SINA.lectures["histo1-urinary"] = {
    "why": "Ascending limb impermeable.",
    "slides": [
     {
-     "src": "files/slides/histo1-urinary/23.jpg",
+     "src": "files/slides/histo1-urinary/23.webp",
      "lec": "Histology of the urinary system",
      "n": 23
     }
@@ -6460,7 +6460,7 @@ SINA.lectures["histo1-urinary"] = {
    "why": "Also the collecting duct.",
    "slides": [
     {
-     "src": "files/slides/histo1-urinary/31.jpg",
+     "src": "files/slides/histo1-urinary/31.webp",
      "lec": "Histology of the urinary system",
      "n": 31
     }
@@ -6478,12 +6478,12 @@ SINA.lectures["histo1-urinary"] = {
    "why": "Modified smooth muscle of the afferent arteriole.",
    "slides": [
     {
-     "src": "files/slides/histo1-urinary/19.jpg",
+     "src": "files/slides/histo1-urinary/19.webp",
      "lec": "Histology of the urinary system",
      "n": 19
     },
     {
-     "src": "files/slides/histo1-urinary/23.jpg",
+     "src": "files/slides/histo1-urinary/23.webp",
      "lec": "Histology of the urinary system",
      "n": 23
     }
@@ -6501,7 +6501,7 @@ SINA.lectures["histo1-urinary"] = {
    "why": "Senses tubular fluid.",
    "slides": [
     {
-     "src": "files/slides/histo1-urinary/23.jpg",
+     "src": "files/slides/histo1-urinary/23.webp",
      "lec": "Histology of the urinary system",
      "n": 23
     }
@@ -6519,7 +6519,7 @@ SINA.lectures["histo1-urinary"] = {
    "why": "Acid-base balance.",
    "slides": [
     {
-     "src": "files/slides/histo1-urinary/31.jpg",
+     "src": "files/slides/histo1-urinary/31.webp",
      "lec": "Histology of the urinary system",
      "n": 31
     }
@@ -6537,7 +6537,7 @@ SINA.lectures["histo1-urinary"] = {
    "why": "Adjust to volume.",
    "slides": [
     {
-     "src": "files/slides/histo1-urinary/33.jpg",
+     "src": "files/slides/histo1-urinary/33.webp",
      "lec": "Histology of the urinary system",
      "n": 33
     }
@@ -6555,7 +6555,7 @@ SINA.lectures["histo1-urinary"] = {
    "why": "Outer longitudinal only distally.",
    "slides": [
     {
-     "src": "files/slides/histo1-urinary/35.jpg",
+     "src": "files/slides/histo1-urinary/35.webp",
      "lec": "Histology of the urinary system",
      "n": 35
     }
@@ -6573,7 +6573,7 @@ SINA.lectures["histo1-urinary"] = {
    "why": "Prostatic ducts open into it.",
    "slides": [
     {
-     "src": "files/slides/histo1-urinary/39.jpg",
+     "src": "files/slides/histo1-urinary/39.webp",
      "lec": "Histology of the urinary system",
      "n": 39
     }
@@ -6604,7 +6604,7 @@ SINA.lectures["histo1-urinary"] = {
    "why": "The arrow points to: Proximal convoluted tubule. Cuboidal cells with acidophilic cytoplasm (many mitochondria), lysosomes and a microvillous brush border; bulk reabsorption.",
    "slides": [
     {
-     "src": "files/slides/histo1-urinary/23.jpg",
+     "src": "files/slides/histo1-urinary/23.webp",
      "lec": "Histology of the urinary system",
      "n": 23
     }
@@ -6623,7 +6623,7 @@ SINA.lectures["histo1-urinary"] = {
    "why": "The arrow points to: Loop of Henle. U-shaped: thin segments lined by squamous epithelium, thick segments by low cuboidal cells; the thin descending limb is permeable to water, the ascending limb is not.",
    "slides": [
     {
-     "src": "files/slides/histo1-urinary/23.jpg",
+     "src": "files/slides/histo1-urinary/23.webp",
      "lec": "Histology of the urinary system",
      "n": 23
     }
@@ -6642,7 +6642,7 @@ SINA.lectures["histo1-urinary"] = {
    "why": "The arrow points to: Distal convoluted tubule. Shorter cuboidal cells without a brush border; aldosterone-driven Na⁺ reabsorption and K⁺ secretion; where it meets the vascular pole it forms the macula densa.",
    "slides": [
     {
-     "src": "files/slides/histo1-urinary/23.jpg",
+     "src": "files/slides/histo1-urinary/23.webp",
      "lec": "Histology of the urinary system",
      "n": 23
     }
@@ -6673,7 +6673,7 @@ SINA.lectures["histo1-urinary"] = {
    "why": "The arrow points to: Juxtaglomerular apparatus. Macula densa (senses tubular fluid), juxtaglomerular cells of the afferent arteriole (renin granules) and extraglomerular mesangial cells.",
    "slides": [
     {
-     "src": "files/slides/histo1-urinary/19.jpg",
+     "src": "files/slides/histo1-urinary/19.webp",
      "lec": "Histology of the urinary system",
      "n": 19
     }
@@ -6870,12 +6870,12 @@ SINA.lectures["histo1-circulatory"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/histo1-circulatory/11.jpg",
+     "src": "files/slides/histo1-circulatory/11.webp",
      "lec": "Circulatory histology",
      "n": 11
     },
     {
-     "src": "files/slides/histo1-circulatory/12.jpg",
+     "src": "files/slides/histo1-circulatory/12.webp",
      "lec": "Circulatory histology",
      "n": 12
     }
@@ -6905,7 +6905,7 @@ SINA.lectures["histo1-circulatory"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/histo1-circulatory/11.jpg",
+     "src": "files/slides/histo1-circulatory/11.webp",
      "lec": "Circulatory histology",
      "n": 11
     }
@@ -6935,12 +6935,12 @@ SINA.lectures["histo1-circulatory"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/histo1-circulatory/13.jpg",
+     "src": "files/slides/histo1-circulatory/13.webp",
      "lec": "Circulatory histology",
      "n": 13
     },
     {
-     "src": "files/slides/histo1-circulatory/14.jpg",
+     "src": "files/slides/histo1-circulatory/14.webp",
      "lec": "Circulatory histology",
      "n": 14
     }
@@ -6970,7 +6970,7 @@ SINA.lectures["histo1-circulatory"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/histo1-circulatory/16.jpg",
+     "src": "files/slides/histo1-circulatory/16.webp",
      "lec": "Circulatory histology",
      "n": 16
     }
@@ -7000,7 +7000,7 @@ SINA.lectures["histo1-circulatory"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/histo1-circulatory/16.jpg",
+     "src": "files/slides/histo1-circulatory/16.webp",
      "lec": "Circulatory histology",
      "n": 16
     }
@@ -7030,7 +7030,7 @@ SINA.lectures["histo1-circulatory"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/histo1-circulatory/15.jpg",
+     "src": "files/slides/histo1-circulatory/15.webp",
      "lec": "Circulatory histology",
      "n": 15
     }
@@ -7060,7 +7060,7 @@ SINA.lectures["histo1-circulatory"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/histo1-circulatory/17.jpg",
+     "src": "files/slides/histo1-circulatory/17.webp",
      "lec": "Circulatory histology",
      "n": 17
     }
@@ -7090,7 +7090,7 @@ SINA.lectures["histo1-circulatory"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/histo1-circulatory/17.jpg",
+     "src": "files/slides/histo1-circulatory/17.webp",
      "lec": "Circulatory histology",
      "n": 17
     }
@@ -7120,7 +7120,7 @@ SINA.lectures["histo1-circulatory"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/histo1-circulatory/25.jpg",
+     "src": "files/slides/histo1-circulatory/25.webp",
      "lec": "Circulatory histology",
      "n": 25
     }
@@ -7150,7 +7150,7 @@ SINA.lectures["histo1-circulatory"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/histo1-circulatory/25.jpg",
+     "src": "files/slides/histo1-circulatory/25.webp",
      "lec": "Circulatory histology",
      "n": 25
     }
@@ -7180,12 +7180,12 @@ SINA.lectures["histo1-circulatory"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/histo1-circulatory/18.jpg",
+     "src": "files/slides/histo1-circulatory/18.webp",
      "lec": "Circulatory histology",
      "n": 18
     },
     {
-     "src": "files/slides/histo1-circulatory/45.jpg",
+     "src": "files/slides/histo1-circulatory/45.webp",
      "lec": "Circulatory histology",
      "n": 45
     }
@@ -7215,17 +7215,17 @@ SINA.lectures["histo1-circulatory"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/histo1-circulatory/21.jpg",
+     "src": "files/slides/histo1-circulatory/21.webp",
      "lec": "Circulatory histology",
      "n": 21
     },
     {
-     "src": "files/slides/histo1-circulatory/22.jpg",
+     "src": "files/slides/histo1-circulatory/22.webp",
      "lec": "Circulatory histology",
      "n": 22
     },
     {
-     "src": "files/slides/histo1-circulatory/23.jpg",
+     "src": "files/slides/histo1-circulatory/23.webp",
      "lec": "Circulatory histology",
      "n": 23
     }
@@ -7255,7 +7255,7 @@ SINA.lectures["histo1-circulatory"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/histo1-circulatory/23.jpg",
+     "src": "files/slides/histo1-circulatory/23.webp",
      "lec": "Circulatory histology",
      "n": 23
     }
@@ -7285,7 +7285,7 @@ SINA.lectures["histo1-circulatory"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/histo1-circulatory/34.jpg",
+     "src": "files/slides/histo1-circulatory/34.webp",
      "lec": "Circulatory histology",
      "n": 34
     }
@@ -7315,7 +7315,7 @@ SINA.lectures["histo1-circulatory"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/histo1-circulatory/34.jpg",
+     "src": "files/slides/histo1-circulatory/34.webp",
      "lec": "Circulatory histology",
      "n": 34
     }
@@ -7345,7 +7345,7 @@ SINA.lectures["histo1-circulatory"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/histo1-circulatory/35.jpg",
+     "src": "files/slides/histo1-circulatory/35.webp",
      "lec": "Circulatory histology",
      "n": 35
     }
@@ -7375,7 +7375,7 @@ SINA.lectures["histo1-circulatory"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/histo1-circulatory/42.jpg",
+     "src": "files/slides/histo1-circulatory/42.webp",
      "lec": "Circulatory histology",
      "n": 42
     }
@@ -7405,7 +7405,7 @@ SINA.lectures["histo1-circulatory"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/histo1-circulatory/52.jpg",
+     "src": "files/slides/histo1-circulatory/52.webp",
      "lec": "Circulatory histology",
      "n": 52
     }

@@ -236,12 +236,12 @@ SINA.lectures["physics1-units"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-units/12.jpg",
+     "src": "files/slides/physics1-units/12.webp",
      "lec": "Quantities, units and measurement",
      "n": 12
     },
     {
-     "src": "files/slides/physics1-units/13.jpg",
+     "src": "files/slides/physics1-units/13.webp",
      "lec": "Quantities, units and measurement",
      "n": 13
     }
@@ -285,12 +285,12 @@ SINA.lectures["physics1-units"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-units/08.jpg",
+     "src": "files/slides/physics1-units/08.webp",
      "lec": "Quantities, units and measurement",
      "n": 8
     },
     {
-     "src": "files/slides/physics1-units/22.jpg",
+     "src": "files/slides/physics1-units/22.webp",
      "lec": "Quantities, units and measurement",
      "n": 22
     }
@@ -334,12 +334,12 @@ SINA.lectures["physics1-units"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-units/27.jpg",
+     "src": "files/slides/physics1-units/27.webp",
      "lec": "Quantities, units and measurement",
      "n": 27
     },
     {
-     "src": "files/slides/physics1-units/30.jpg",
+     "src": "files/slides/physics1-units/30.webp",
      "lec": "Quantities, units and measurement",
      "n": 30
     }
@@ -383,7 +383,7 @@ SINA.lectures["physics1-units"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-units/51.jpg",
+     "src": "files/slides/physics1-units/51.webp",
      "lec": "Quantities, units and measurement",
      "n": 51
     }
@@ -457,12 +457,12 @@ SINA.lectures["physics1-units"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-units/12.jpg",
+     "src": "files/slides/physics1-units/12.webp",
      "lec": "Quantities, units and measurement",
      "n": 12
     },
     {
-     "src": "files/slides/physics1-units/13.jpg",
+     "src": "files/slides/physics1-units/13.webp",
      "lec": "Quantities, units and measurement",
      "n": 13
     }
@@ -503,7 +503,7 @@ SINA.lectures["physics1-units"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-units/08.jpg",
+     "src": "files/slides/physics1-units/08.webp",
      "lec": "Quantities, units and measurement",
      "n": 8
     }
@@ -539,12 +539,12 @@ SINA.lectures["physics1-units"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-units/11.jpg",
+     "src": "files/slides/physics1-units/11.webp",
      "lec": "Quantities, units and measurement",
      "n": 11
     },
     {
-     "src": "files/slides/physics1-units/24.jpg",
+     "src": "files/slides/physics1-units/24.webp",
      "lec": "Quantities, units and measurement",
      "n": 24
     }
@@ -580,7 +580,7 @@ SINA.lectures["physics1-units"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-units/11.jpg",
+     "src": "files/slides/physics1-units/11.webp",
      "lec": "Quantities, units and measurement",
      "n": 11
     }
@@ -618,7 +618,7 @@ SINA.lectures["physics1-units"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-units/08.jpg",
+     "src": "files/slides/physics1-units/08.webp",
      "lec": "Quantities, units and measurement uncertainties",
      "n": 8
     }
@@ -653,12 +653,12 @@ SINA.lectures["physics1-units"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-units/17.jpg",
+     "src": "files/slides/physics1-units/17.webp",
      "lec": "Quantities, units and measurement",
      "n": 17
     },
     {
-     "src": "files/slides/physics1-units/24.jpg",
+     "src": "files/slides/physics1-units/24.webp",
      "lec": "Quantities, units and measurement",
      "n": 24
     }
@@ -695,7 +695,7 @@ SINA.lectures["physics1-units"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-units/17.jpg",
+     "src": "files/slides/physics1-units/17.webp",
      "lec": "Quantities, units and measurement",
      "n": 17
     }
@@ -731,12 +731,12 @@ SINA.lectures["physics1-units"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-units/11.jpg",
+     "src": "files/slides/physics1-units/11.webp",
      "lec": "Quantities, units and measurement",
      "n": 11
     },
     {
-     "src": "files/slides/physics1-units/17.jpg",
+     "src": "files/slides/physics1-units/17.webp",
      "lec": "Quantities, units and measurement",
      "n": 17
     }
@@ -772,7 +772,7 @@ SINA.lectures["physics1-units"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-units/15.jpg",
+     "src": "files/slides/physics1-units/15.webp",
      "lec": "Quantities, units and measurement",
      "n": 15
     }
@@ -838,7 +838,7 @@ SINA.lectures["physics1-units"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-units/43.jpg",
+     "src": "files/slides/physics1-units/43.webp",
      "lec": "Quantities, units and measurement",
      "n": 43
     }
@@ -904,7 +904,7 @@ SINA.lectures["physics1-units"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-units/46.jpg",
+     "src": "files/slides/physics1-units/46.webp",
      "lec": "Quantities, units and measurement",
      "n": 46
     }
@@ -939,7 +939,7 @@ SINA.lectures["physics1-units"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-units/51.jpg",
+     "src": "files/slides/physics1-units/51.webp",
      "lec": "Quantities, units and measurement",
      "n": 51
     }
@@ -977,7 +977,7 @@ SINA.lectures["physics1-units"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-units/08.jpg",
+     "src": "files/slides/physics1-units/08.webp",
      "lec": "Quantities, units and measurement uncertainties",
      "n": 8
     }
@@ -1012,7 +1012,7 @@ SINA.lectures["physics1-units"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-units/51.jpg",
+     "src": "files/slides/physics1-units/51.webp",
      "lec": "Quantities, units and measurement",
      "n": 51
     }
@@ -1048,7 +1048,7 @@ SINA.lectures["physics1-units"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-units/51.jpg",
+     "src": "files/slides/physics1-units/51.webp",
      "lec": "Quantities, units and measurement",
      "n": 51
     }
@@ -1084,12 +1084,12 @@ SINA.lectures["physics1-units"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-units/30.jpg",
+     "src": "files/slides/physics1-units/30.webp",
      "lec": "Quantities, units and measurement",
      "n": 30
     },
     {
-     "src": "files/slides/physics1-units/32.jpg",
+     "src": "files/slides/physics1-units/32.webp",
      "lec": "Quantities, units and measurement",
      "n": 32
     }
@@ -1125,7 +1125,7 @@ SINA.lectures["physics1-units"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-units/30.jpg",
+     "src": "files/slides/physics1-units/30.webp",
      "lec": "Quantities, units and measurement",
      "n": 30
     }
@@ -1200,7 +1200,7 @@ SINA.lectures["physics1-units"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-units/39.jpg",
+     "src": "files/slides/physics1-units/39.webp",
      "lec": "Quantities, units and measurement",
      "n": 39
     }
@@ -1240,7 +1240,7 @@ SINA.lectures["physics1-units"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-units/31.jpg",
+     "src": "files/slides/physics1-units/31.webp",
      "lec": "Quantities, units and measurement",
      "n": 31
     }
@@ -1284,7 +1284,7 @@ SINA.lectures["physics1-units"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-units/15.jpg",
+     "src": "files/slides/physics1-units/15.webp",
      "lec": "Quantities, units and measurement uncertainties",
      "n": 15
     }
@@ -1319,12 +1319,12 @@ SINA.lectures["physics1-units"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-units/12.jpg",
+     "src": "files/slides/physics1-units/12.webp",
      "lec": "Quantities, units and measurement",
      "n": 12
     },
     {
-     "src": "files/slides/physics1-units/13.jpg",
+     "src": "files/slides/physics1-units/13.webp",
      "lec": "Quantities, units and measurement",
      "n": 13
     }
@@ -1362,7 +1362,7 @@ SINA.lectures["physics1-units"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-units/08.jpg",
+     "src": "files/slides/physics1-units/08.webp",
      "lec": "Quantities, units and measurement uncertainties",
      "n": 8
     }
@@ -1456,7 +1456,7 @@ SINA.lectures["physics1-units"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-units/23.jpg",
+     "src": "files/slides/physics1-units/23.webp",
      "lec": "Quantities, units and measurement",
      "n": 23
     }
@@ -1499,7 +1499,7 @@ SINA.lectures["physics1-units"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-units/11.jpg",
+     "src": "files/slides/physics1-units/11.webp",
      "lec": "Quantities, units and measurement",
      "n": 11
     }
@@ -1537,7 +1537,7 @@ SINA.lectures["physics1-units"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-units/08.jpg",
+     "src": "files/slides/physics1-units/08.webp",
      "lec": "Quantities, units and measurement uncertainties",
      "n": 8
     }
@@ -1573,7 +1573,7 @@ SINA.lectures["physics1-units"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-units/26.jpg",
+     "src": "files/slides/physics1-units/26.webp",
      "lec": "Quantities, units and measurement",
      "n": 26
     }
@@ -1608,7 +1608,7 @@ SINA.lectures["physics1-units"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-units/43.jpg",
+     "src": "files/slides/physics1-units/43.webp",
      "lec": "Quantities, units and measurement",
      "n": 43
     }
@@ -1645,7 +1645,7 @@ SINA.lectures["physics1-units"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-units/46.jpg",
+     "src": "files/slides/physics1-units/46.webp",
      "lec": "Quantities, units and measurement",
      "n": 46
     }
@@ -2049,7 +2049,7 @@ SINA.lectures["physics1-states"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-states/09.jpg",
+     "src": "files/slides/physics1-states/09.webp",
      "lec": "Physical states of matter",
      "n": 9
     }
@@ -2099,7 +2099,7 @@ SINA.lectures["physics1-states"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-states/18.jpg",
+     "src": "files/slides/physics1-states/18.webp",
      "lec": "Physical states of matter",
      "n": 18
     }
@@ -2137,12 +2137,12 @@ SINA.lectures["physics1-states"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-states/32.jpg",
+     "src": "files/slides/physics1-states/32.webp",
      "lec": "Physical states of matter",
      "n": 32
     },
     {
-     "src": "files/slides/physics1-states/33.jpg",
+     "src": "files/slides/physics1-states/33.webp",
      "lec": "Physical states of matter",
      "n": 33
     }
@@ -2192,7 +2192,7 @@ SINA.lectures["physics1-states"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-states/32.jpg",
+     "src": "files/slides/physics1-states/32.webp",
      "lec": "Physical states of matter",
      "n": 32
     }
@@ -2241,7 +2241,7 @@ SINA.lectures["physics1-states"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-states/09.jpg",
+     "src": "files/slides/physics1-states/09.webp",
      "lec": "Physical states of matter",
      "n": 9
     }
@@ -2279,7 +2279,7 @@ SINA.lectures["physics1-states"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-states/33.jpg",
+     "src": "files/slides/physics1-states/33.webp",
      "lec": "Physical states of matter",
      "n": 33
     }
@@ -2320,12 +2320,12 @@ SINA.lectures["physics1-states"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-states/04.jpg",
+     "src": "files/slides/physics1-states/04.webp",
      "lec": "Physical states of matter",
      "n": 4
     },
     {
-     "src": "files/slides/physics1-states/05.jpg",
+     "src": "files/slides/physics1-states/05.webp",
      "lec": "Physical states of matter",
      "n": 5
     }
@@ -2361,7 +2361,7 @@ SINA.lectures["physics1-states"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-states/07.jpg",
+     "src": "files/slides/physics1-states/07.webp",
      "lec": "Physical states of matter",
      "n": 7
     }
@@ -2397,12 +2397,12 @@ SINA.lectures["physics1-states"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-states/07.jpg",
+     "src": "files/slides/physics1-states/07.webp",
      "lec": "Physical states of matter",
      "n": 7
     },
     {
-     "src": "files/slides/physics1-states/08.jpg",
+     "src": "files/slides/physics1-states/08.webp",
      "lec": "Physical states of matter",
      "n": 8
     }
@@ -2468,7 +2468,7 @@ SINA.lectures["physics1-states"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-states/07.jpg",
+     "src": "files/slides/physics1-states/07.webp",
      "lec": "Physical states of matter",
      "n": 7
     }
@@ -2505,7 +2505,7 @@ SINA.lectures["physics1-states"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-states/08.jpg",
+     "src": "files/slides/physics1-states/08.webp",
      "lec": "Physical states of matter",
      "n": 8
     }
@@ -2545,7 +2545,7 @@ SINA.lectures["physics1-states"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-states/09.jpg",
+     "src": "files/slides/physics1-states/09.webp",
      "lec": "Physical states of matter",
      "n": 9
     }
@@ -2581,7 +2581,7 @@ SINA.lectures["physics1-states"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-states/13.jpg",
+     "src": "files/slides/physics1-states/13.webp",
      "lec": "Physical states of matter",
      "n": 13
     }
@@ -2648,7 +2648,7 @@ SINA.lectures["physics1-states"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-states/11.jpg",
+     "src": "files/slides/physics1-states/11.webp",
      "lec": "Physical states of matter",
      "n": 11
     }
@@ -2684,7 +2684,7 @@ SINA.lectures["physics1-states"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-states/14.jpg",
+     "src": "files/slides/physics1-states/14.webp",
      "lec": "Physical states of matter",
      "n": 14
     }
@@ -2719,7 +2719,7 @@ SINA.lectures["physics1-states"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-states/15.jpg",
+     "src": "files/slides/physics1-states/15.webp",
      "lec": "Physical states of matter",
      "n": 15
     }
@@ -2763,7 +2763,7 @@ SINA.lectures["physics1-states"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-states/19.jpg",
+     "src": "files/slides/physics1-states/19.webp",
      "lec": "Physical states of matter",
      "n": 19
     }
@@ -2801,7 +2801,7 @@ SINA.lectures["physics1-states"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-states/20.jpg",
+     "src": "files/slides/physics1-states/20.webp",
      "lec": "Physical states of matter",
      "n": 20
     }
@@ -2836,12 +2836,12 @@ SINA.lectures["physics1-states"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-states/19.jpg",
+     "src": "files/slides/physics1-states/19.webp",
      "lec": "Physical states of matter",
      "n": 19
     },
     {
-     "src": "files/slides/physics1-states/20.jpg",
+     "src": "files/slides/physics1-states/20.webp",
      "lec": "Physical states of matter",
      "n": 20
     }
@@ -2878,7 +2878,7 @@ SINA.lectures["physics1-states"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-states/21.jpg",
+     "src": "files/slides/physics1-states/21.webp",
      "lec": "Physical states of matter",
      "n": 21
     }
@@ -2913,7 +2913,7 @@ SINA.lectures["physics1-states"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-states/23.jpg",
+     "src": "files/slides/physics1-states/23.webp",
      "lec": "Physical states of matter",
      "n": 23
     }
@@ -2949,7 +2949,7 @@ SINA.lectures["physics1-states"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-states/24.jpg",
+     "src": "files/slides/physics1-states/24.webp",
      "lec": "Physical states of matter",
      "n": 24
     }
@@ -2987,7 +2987,7 @@ SINA.lectures["physics1-states"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-states/07.jpg",
+     "src": "files/slides/physics1-states/07.webp",
      "lec": "Physical states of matter",
      "n": 7
     }
@@ -3022,12 +3022,12 @@ SINA.lectures["physics1-states"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-states/25.jpg",
+     "src": "files/slides/physics1-states/25.webp",
      "lec": "Physical states of matter",
      "n": 25
     },
     {
-     "src": "files/slides/physics1-states/26.jpg",
+     "src": "files/slides/physics1-states/26.webp",
      "lec": "Physical states of matter",
      "n": 26
     }
@@ -3064,7 +3064,7 @@ SINA.lectures["physics1-states"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-states/29.jpg",
+     "src": "files/slides/physics1-states/29.webp",
      "lec": "Physical states of matter",
      "n": 29
     }
@@ -3100,7 +3100,7 @@ SINA.lectures["physics1-states"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-states/25.jpg",
+     "src": "files/slides/physics1-states/25.webp",
      "lec": "Physical states of matter",
      "n": 25
     }
@@ -3140,7 +3140,7 @@ SINA.lectures["physics1-states"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-states/30.jpg",
+     "src": "files/slides/physics1-states/30.webp",
      "lec": "Physical states of matter",
      "n": 30
     }
@@ -3206,7 +3206,7 @@ SINA.lectures["physics1-states"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-states/28.jpg",
+     "src": "files/slides/physics1-states/28.webp",
      "lec": "Physical states of matter",
      "n": 28
     }
@@ -3242,7 +3242,7 @@ SINA.lectures["physics1-states"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-states/31.jpg",
+     "src": "files/slides/physics1-states/31.webp",
      "lec": "Physical states of matter",
      "n": 31
     }
@@ -3277,7 +3277,7 @@ SINA.lectures["physics1-states"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-states/32.jpg",
+     "src": "files/slides/physics1-states/32.webp",
      "lec": "Physical states of matter",
      "n": 32
     }
@@ -3314,7 +3314,7 @@ SINA.lectures["physics1-states"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-states/35.jpg",
+     "src": "files/slides/physics1-states/35.webp",
      "lec": "Physical states of matter",
      "n": 35
     }
@@ -3725,7 +3725,7 @@ SINA.lectures["physics1-water"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-water/04.jpg",
+     "src": "files/slides/physics1-water/04.webp",
      "lec": "Biophysics of water and solutions",
      "n": 4
     }
@@ -3770,7 +3770,7 @@ SINA.lectures["physics1-water"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-water/05.jpg",
+     "src": "files/slides/physics1-water/05.webp",
      "lec": "Biophysics of water and solutions",
      "n": 5
     }
@@ -3821,7 +3821,7 @@ SINA.lectures["physics1-water"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-water/09.jpg",
+     "src": "files/slides/physics1-water/09.webp",
      "lec": "Biophysics of water and solutions",
      "n": 9
     }
@@ -3859,7 +3859,7 @@ SINA.lectures["physics1-water"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-water/13.jpg",
+     "src": "files/slides/physics1-water/13.webp",
      "lec": "Biophysics of water and solutions",
      "n": 13
     }
@@ -3903,12 +3903,12 @@ SINA.lectures["physics1-water"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-water/12.jpg",
+     "src": "files/slides/physics1-water/12.webp",
      "lec": "Biophysics of water and solutions",
      "n": 12
     },
     {
-     "src": "files/slides/physics1-water/13.jpg",
+     "src": "files/slides/physics1-water/13.webp",
      "lec": "Biophysics of water and solutions",
      "n": 13
     }
@@ -3952,7 +3952,7 @@ SINA.lectures["physics1-water"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-water/31.jpg",
+     "src": "files/slides/physics1-water/31.webp",
      "lec": "Biophysics of water and solutions",
      "n": 31
     }
@@ -3995,7 +3995,7 @@ SINA.lectures["physics1-water"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-water/04.jpg",
+     "src": "files/slides/physics1-water/04.webp",
      "lec": "Biophysics of water and solutions",
      "n": 4
     }
@@ -4039,7 +4039,7 @@ SINA.lectures["physics1-water"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-water/37.jpg",
+     "src": "files/slides/physics1-water/37.webp",
      "lec": "Biophysics of water and solutions",
      "n": 37
     }
@@ -4074,7 +4074,7 @@ SINA.lectures["physics1-water"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-water/04.jpg",
+     "src": "files/slides/physics1-water/04.webp",
      "lec": "Biophysics of water and solutions",
      "n": 4
     }
@@ -4110,7 +4110,7 @@ SINA.lectures["physics1-water"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-water/04.jpg",
+     "src": "files/slides/physics1-water/04.webp",
      "lec": "Biophysics of water and solutions",
      "n": 4
     }
@@ -4146,7 +4146,7 @@ SINA.lectures["physics1-water"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-water/04.jpg",
+     "src": "files/slides/physics1-water/04.webp",
      "lec": "Biophysics of water and solutions",
      "n": 4
     }
@@ -4182,7 +4182,7 @@ SINA.lectures["physics1-water"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-water/05.jpg",
+     "src": "files/slides/physics1-water/05.webp",
      "lec": "Biophysics of water and solutions",
      "n": 5
     }
@@ -4218,7 +4218,7 @@ SINA.lectures["physics1-water"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-water/05.jpg",
+     "src": "files/slides/physics1-water/05.webp",
      "lec": "Biophysics of water and solutions",
      "n": 5
     }
@@ -4256,7 +4256,7 @@ SINA.lectures["physics1-water"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-water/04.jpg",
+     "src": "files/slides/physics1-water/04.webp",
      "lec": "Biophysics of water and solutions",
      "n": 4
     }
@@ -4291,7 +4291,7 @@ SINA.lectures["physics1-water"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-water/06.jpg",
+     "src": "files/slides/physics1-water/06.webp",
      "lec": "Biophysics of water and solutions",
      "n": 6
     }
@@ -4327,7 +4327,7 @@ SINA.lectures["physics1-water"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-water/07.jpg",
+     "src": "files/slides/physics1-water/07.webp",
      "lec": "Biophysics of water and solutions",
      "n": 7
     }
@@ -4363,7 +4363,7 @@ SINA.lectures["physics1-water"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-water/08.jpg",
+     "src": "files/slides/physics1-water/08.webp",
      "lec": "Biophysics of water and solutions",
      "n": 8
     }
@@ -4399,7 +4399,7 @@ SINA.lectures["physics1-water"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-water/07.jpg",
+     "src": "files/slides/physics1-water/07.webp",
      "lec": "Biophysics of water and solutions",
      "n": 7
     }
@@ -4435,12 +4435,12 @@ SINA.lectures["physics1-water"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-water/10.jpg",
+     "src": "files/slides/physics1-water/10.webp",
      "lec": "Biophysics of water and solutions",
      "n": 10
     },
     {
-     "src": "files/slides/physics1-water/14.jpg",
+     "src": "files/slides/physics1-water/14.webp",
      "lec": "Biophysics of water and solutions",
      "n": 14
     }
@@ -4476,12 +4476,12 @@ SINA.lectures["physics1-water"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-water/12.jpg",
+     "src": "files/slides/physics1-water/12.webp",
      "lec": "Biophysics of water and solutions",
      "n": 12
     },
     {
-     "src": "files/slides/physics1-water/13.jpg",
+     "src": "files/slides/physics1-water/13.webp",
      "lec": "Biophysics of water and solutions",
      "n": 13
     }
@@ -4519,7 +4519,7 @@ SINA.lectures["physics1-water"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-water/04.jpg",
+     "src": "files/slides/physics1-water/04.webp",
      "lec": "Biophysics of water and solutions",
      "n": 4
     }
@@ -4554,7 +4554,7 @@ SINA.lectures["physics1-water"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-water/12.jpg",
+     "src": "files/slides/physics1-water/12.webp",
      "lec": "Biophysics of water and solutions",
      "n": 12
     }
@@ -4590,7 +4590,7 @@ SINA.lectures["physics1-water"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-water/18.jpg",
+     "src": "files/slides/physics1-water/18.webp",
      "lec": "Biophysics of water and solutions",
      "n": 18
     }
@@ -4627,7 +4627,7 @@ SINA.lectures["physics1-water"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-water/14.jpg",
+     "src": "files/slides/physics1-water/14.webp",
      "lec": "Biophysics of water and solutions",
      "n": 14
     }
@@ -4672,7 +4672,7 @@ SINA.lectures["physics1-water"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-water/19.jpg",
+     "src": "files/slides/physics1-water/19.webp",
      "lec": "Biophysics of water and solutions",
      "n": 19
     }
@@ -4708,7 +4708,7 @@ SINA.lectures["physics1-water"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-water/26.jpg",
+     "src": "files/slides/physics1-water/26.webp",
      "lec": "Biophysics of water and solutions",
      "n": 26
     }
@@ -4744,7 +4744,7 @@ SINA.lectures["physics1-water"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-water/24.jpg",
+     "src": "files/slides/physics1-water/24.webp",
      "lec": "Biophysics of water and solutions",
      "n": 24
     }
@@ -4781,7 +4781,7 @@ SINA.lectures["physics1-water"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-water/04.jpg",
+     "src": "files/slides/physics1-water/04.webp",
      "lec": "Biophysics of water and solutions",
      "n": 4
     }
@@ -4825,7 +4825,7 @@ SINA.lectures["physics1-water"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-water/27.jpg",
+     "src": "files/slides/physics1-water/27.webp",
      "lec": "Biophysics of water and solutions",
      "n": 27
     }
@@ -4861,7 +4861,7 @@ SINA.lectures["physics1-water"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-water/23.jpg",
+     "src": "files/slides/physics1-water/23.webp",
      "lec": "Biophysics of water and solutions",
      "n": 23
     }
@@ -4905,7 +4905,7 @@ SINA.lectures["physics1-water"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-water/32.jpg",
+     "src": "files/slides/physics1-water/32.webp",
      "lec": "Biophysics of water and solutions",
      "n": 32
     }
@@ -4941,7 +4941,7 @@ SINA.lectures["physics1-water"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-water/33.jpg",
+     "src": "files/slides/physics1-water/33.webp",
      "lec": "Biophysics of water and solutions",
      "n": 33
     }
@@ -4977,7 +4977,7 @@ SINA.lectures["physics1-water"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-water/34.jpg",
+     "src": "files/slides/physics1-water/34.webp",
      "lec": "Biophysics of water and solutions",
      "n": 34
     }
@@ -5013,7 +5013,7 @@ SINA.lectures["physics1-water"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-water/38.jpg",
+     "src": "files/slides/physics1-water/38.webp",
      "lec": "Biophysics of water and solutions",
      "n": 38
     }
@@ -5050,7 +5050,7 @@ SINA.lectures["physics1-water"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-water/04.jpg",
+     "src": "files/slides/physics1-water/04.webp",
      "lec": "Biophysics of water and solutions",
      "n": 4
     }
@@ -5086,7 +5086,7 @@ SINA.lectures["physics1-water"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-water/31.jpg",
+     "src": "files/slides/physics1-water/31.webp",
      "lec": "Biophysics of water and solutions",
      "n": 31
     }
@@ -5502,7 +5502,7 @@ SINA.lectures["physics1-gases"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-gases/11.jpg",
+     "src": "files/slides/physics1-gases/11.webp",
      "lec": "Biophysics of the gaseous state",
      "n": 11
     }
@@ -5538,7 +5538,7 @@ SINA.lectures["physics1-gases"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-gases/05.jpg",
+     "src": "files/slides/physics1-gases/05.webp",
      "lec": "Biophysics of the gaseous state",
      "n": 5
     }
@@ -5573,12 +5573,12 @@ SINA.lectures["physics1-gases"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-gases/06.jpg",
+     "src": "files/slides/physics1-gases/06.webp",
      "lec": "Biophysics of the gaseous state",
      "n": 6
     },
     {
-     "src": "files/slides/physics1-gases/07.jpg",
+     "src": "files/slides/physics1-gases/07.webp",
      "lec": "Biophysics of the gaseous state",
      "n": 7
     }
@@ -5622,7 +5622,7 @@ SINA.lectures["physics1-gases"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-gases/07.jpg",
+     "src": "files/slides/physics1-gases/07.webp",
      "lec": "Biophysics of the gaseous state",
      "n": 7
     }
@@ -5688,7 +5688,7 @@ SINA.lectures["physics1-gases"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-gases/07.jpg",
+     "src": "files/slides/physics1-gases/07.webp",
      "lec": "Biophysics of the gaseous state",
      "n": 7
     }
@@ -5732,7 +5732,7 @@ SINA.lectures["physics1-gases"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-gases/08.jpg",
+     "src": "files/slides/physics1-gases/08.webp",
      "lec": "Biophysics of the gaseous state",
      "n": 8
     }
@@ -5769,7 +5769,7 @@ SINA.lectures["physics1-gases"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-gases/07.jpg",
+     "src": "files/slides/physics1-gases/07.webp",
      "lec": "Biophysics of the gaseous state",
      "n": 7
     }
@@ -5804,7 +5804,7 @@ SINA.lectures["physics1-gases"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-gases/10.jpg",
+     "src": "files/slides/physics1-gases/10.webp",
      "lec": "Biophysics of the gaseous state",
      "n": 10
     }
@@ -5840,7 +5840,7 @@ SINA.lectures["physics1-gases"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-gases/10.jpg",
+     "src": "files/slides/physics1-gases/10.webp",
      "lec": "Biophysics of the gaseous state",
      "n": 10
     }
@@ -5876,7 +5876,7 @@ SINA.lectures["physics1-gases"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-gases/11.jpg",
+     "src": "files/slides/physics1-gases/11.webp",
      "lec": "Biophysics of the gaseous state",
      "n": 11
     }
@@ -5914,7 +5914,7 @@ SINA.lectures["physics1-gases"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-gases/11.jpg",
+     "src": "files/slides/physics1-gases/11.webp",
      "lec": "Biophysics of the gaseous state",
      "n": 11
     }
@@ -5950,7 +5950,7 @@ SINA.lectures["physics1-gases"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-gases/13.jpg",
+     "src": "files/slides/physics1-gases/13.webp",
      "lec": "Biophysics of the gaseous state",
      "n": 13
     }
@@ -5985,7 +5985,7 @@ SINA.lectures["physics1-gases"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-gases/14.jpg",
+     "src": "files/slides/physics1-gases/14.webp",
      "lec": "Biophysics of the gaseous state",
      "n": 14
     }
@@ -6021,12 +6021,12 @@ SINA.lectures["physics1-gases"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-gases/15.jpg",
+     "src": "files/slides/physics1-gases/15.webp",
      "lec": "Biophysics of the gaseous state",
      "n": 15
     },
     {
-     "src": "files/slides/physics1-gases/16.jpg",
+     "src": "files/slides/physics1-gases/16.webp",
      "lec": "Biophysics of the gaseous state",
      "n": 16
     }
@@ -6062,7 +6062,7 @@ SINA.lectures["physics1-gases"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-gases/16.jpg",
+     "src": "files/slides/physics1-gases/16.webp",
      "lec": "Biophysics of the gaseous state",
      "n": 16
     }
@@ -6098,7 +6098,7 @@ SINA.lectures["physics1-gases"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-gases/16.jpg",
+     "src": "files/slides/physics1-gases/16.webp",
      "lec": "Biophysics of the gaseous state",
      "n": 16
     }
@@ -6134,7 +6134,7 @@ SINA.lectures["physics1-gases"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-gases/19.jpg",
+     "src": "files/slides/physics1-gases/19.webp",
      "lec": "Biophysics of the gaseous state",
      "n": 19
     }
@@ -6200,7 +6200,7 @@ SINA.lectures["physics1-gases"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-gases/19.jpg",
+     "src": "files/slides/physics1-gases/19.webp",
      "lec": "Biophysics of the gaseous state",
      "n": 19
     }
@@ -6237,7 +6237,7 @@ SINA.lectures["physics1-gases"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-gases/21.jpg",
+     "src": "files/slides/physics1-gases/21.webp",
      "lec": "Biophysics of the gaseous state",
      "n": 21
     }
@@ -6273,7 +6273,7 @@ SINA.lectures["physics1-gases"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-gases/22.jpg",
+     "src": "files/slides/physics1-gases/22.webp",
      "lec": "Biophysics of the gaseous state",
      "n": 22
     }
@@ -6310,7 +6310,7 @@ SINA.lectures["physics1-gases"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-gases/21.jpg",
+     "src": "files/slides/physics1-gases/21.webp",
      "lec": "Biophysics of the gaseous state",
      "n": 21
     }
@@ -6346,7 +6346,7 @@ SINA.lectures["physics1-gases"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-gases/24.jpg",
+     "src": "files/slides/physics1-gases/24.webp",
      "lec": "Biophysics of the gaseous state",
      "n": 24
     }
@@ -6412,7 +6412,7 @@ SINA.lectures["physics1-gases"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-gases/14.jpg",
+     "src": "files/slides/physics1-gases/14.webp",
      "lec": "Biophysics of the gaseous state",
      "n": 14
     }
@@ -6485,7 +6485,7 @@ SINA.lectures["physics1-gases"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-gases/24.jpg",
+     "src": "files/slides/physics1-gases/24.webp",
      "lec": "Biophysics of the gaseous state",
      "n": 24
     }
@@ -6521,7 +6521,7 @@ SINA.lectures["physics1-gases"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-gases/27.jpg",
+     "src": "files/slides/physics1-gases/27.webp",
      "lec": "Biophysics of the gaseous state",
      "n": 27
     }
@@ -6558,7 +6558,7 @@ SINA.lectures["physics1-gases"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-gases/28.jpg",
+     "src": "files/slides/physics1-gases/28.webp",
      "lec": "Biophysics of the gaseous state",
      "n": 28
     }
@@ -6594,7 +6594,7 @@ SINA.lectures["physics1-gases"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-gases/31.jpg",
+     "src": "files/slides/physics1-gases/31.webp",
      "lec": "Biophysics of the gaseous state",
      "n": 31
     }
@@ -6629,7 +6629,7 @@ SINA.lectures["physics1-gases"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-gases/26.jpg",
+     "src": "files/slides/physics1-gases/26.webp",
      "lec": "Biophysics of the gaseous state",
      "n": 26
     }
@@ -6721,7 +6721,7 @@ SINA.lectures["physics1-gases"] = {
    },
    "slides": [
     {
-     "src": "files/slides/physics1-gases/26.jpg",
+     "src": "files/slides/physics1-gases/26.webp",
      "lec": "Biophysics of the gaseous state",
      "n": 26
     }
@@ -6844,7 +6844,7 @@ SINA.lectures["physics1-gases"] = {
    },
    "slides": [
     {
-     "src": "files/slides/physics1-gases/31.jpg",
+     "src": "files/slides/physics1-gases/31.webp",
      "lec": "Biophysics of the gaseous state",
      "n": 31
     }
@@ -7234,7 +7234,7 @@ SINA.lectures["physics1-energetics"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-energetics/04.jpg",
+     "src": "files/slides/physics1-energetics/04.webp",
      "lec": "Energetics: work, potentials and chemical potential",
      "n": 4
     }
@@ -7256,7 +7256,7 @@ SINA.lectures["physics1-energetics"] = {
    "why": "dW = F·dl·cos α depends on F, on the angle α between F and dl, and on the displacement dl.",
    "slides": [
     {
-     "src": "files/slides/physics1-energetics/06.jpg",
+     "src": "files/slides/physics1-energetics/06.webp",
      "lec": "Energetics: work, potentials and chemical potential",
      "n": 6
     }
@@ -7291,7 +7291,7 @@ SINA.lectures["physics1-energetics"] = {
    "why": "dW = F·dl = F·dl·cos α, with α the angle between F and dl; the SI unit is the joule.",
    "slides": [
     {
-     "src": "files/slides/physics1-energetics/06.jpg",
+     "src": "files/slides/physics1-energetics/06.webp",
      "lec": "Energetics: work, potentials and chemical potential",
      "n": 6
     }
@@ -7326,7 +7326,7 @@ SINA.lectures["physics1-energetics"] = {
    "why": "Dim W = F·L = M·L·T⁻² × L = M·L²·T⁻², the dimension of the joule, kg·m²·s⁻².",
    "slides": [
     {
-     "src": "files/slides/physics1-energetics/06.jpg",
+     "src": "files/slides/physics1-energetics/06.webp",
      "lec": "Energetics: work, potentials and chemical potential",
      "n": 6
     }
@@ -7365,12 +7365,12 @@ SINA.lectures["physics1-energetics"] = {
    "why": "Work is algebraic: positive for acute angles, negative for obtuse angles and zero at 90°.",
    "slides": [
     {
-     "src": "files/slides/physics1-energetics/07.jpg",
+     "src": "files/slides/physics1-energetics/07.webp",
      "lec": "Energetics: work, potentials and chemical potential",
      "n": 7
     },
     {
-     "src": "files/slides/physics1-energetics/08.jpg",
+     "src": "files/slides/physics1-energetics/08.webp",
      "lec": "Energetics: work, potentials and chemical potential",
      "n": 8
     }
@@ -7405,12 +7405,12 @@ SINA.lectures["physics1-energetics"] = {
    "why": "W = F·dl·cos α = 10 × 3 × 0.5 = 15 J.",
    "slides": [
     {
-     "src": "files/slides/physics1-energetics/06.jpg",
+     "src": "files/slides/physics1-energetics/06.webp",
      "lec": "Energetics: work, potentials and chemical potential",
      "n": 6
     },
     {
-     "src": "files/slides/physics1-energetics/07.jpg",
+     "src": "files/slides/physics1-energetics/07.webp",
      "lec": "Energetics: work, potentials and chemical potential",
      "n": 7
     }
@@ -7445,7 +7445,7 @@ SINA.lectures["physics1-energetics"] = {
    "why": "The force and displacement are at α = 180°, so W = F·dl·cos 180° = 40 × 5 × (−1) = −200 J: negative or resistive work.",
    "slides": [
     {
-     "src": "files/slides/physics1-energetics/07.jpg",
+     "src": "files/slides/physics1-energetics/07.webp",
      "lec": "Energetics: work, potentials and chemical potential",
      "n": 7
     }
@@ -7498,7 +7498,7 @@ SINA.lectures["physics1-energetics"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-energetics/11.jpg",
+     "src": "files/slides/physics1-energetics/11.webp",
      "lec": "Energetics: work, potentials and chemical potential",
      "n": 11
     }
@@ -7516,7 +7516,7 @@ SINA.lectures["physics1-energetics"] = {
    "why": "Positive W is produced by the system itself and is spontaneous, so ΔE < 0; negative W is not spontaneous and the system gains energy.",
    "slides": [
     {
-     "src": "files/slides/physics1-energetics/11.jpg",
+     "src": "files/slides/physics1-energetics/11.webp",
      "lec": "Energetics: work, potentials and chemical potential",
      "n": 11
     }
@@ -7551,7 +7551,7 @@ SINA.lectures["physics1-energetics"] = {
    "why": "By the convention dE = −dW, the work done by the fluid is a loss of energy: dE = −P·dV = −2 J.",
    "slides": [
     {
-     "src": "files/slides/physics1-energetics/11.jpg",
+     "src": "files/slides/physics1-energetics/11.webp",
      "lec": "Energetics: work, potentials and chemical potential",
      "n": 11
     }
@@ -7603,7 +7603,7 @@ SINA.lectures["physics1-energetics"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-energetics/12.jpg",
+     "src": "files/slides/physics1-energetics/12.webp",
      "lec": "Energetics: work, potentials and chemical potential",
      "n": 12
     }
@@ -7621,7 +7621,7 @@ SINA.lectures["physics1-energetics"] = {
    "why": "ΔY = ΔE/X is the potential energy difference per unit quantity, so it does not depend on the amount moved.",
    "slides": [
     {
-     "src": "files/slides/physics1-energetics/13.jpg",
+     "src": "files/slides/physics1-energetics/13.webp",
      "lec": "Energetics: work, potentials and chemical potential",
      "n": 13
     }
@@ -7660,7 +7660,7 @@ SINA.lectures["physics1-energetics"] = {
    "why": "Any spontaneous displacement decreases potential energy, by transformation into another form; any movement that increases it needs external energy.",
    "slides": [
     {
-     "src": "files/slides/physics1-energetics/14.jpg",
+     "src": "files/slides/physics1-energetics/14.webp",
      "lec": "Energetics: work, potentials and chemical potential",
      "n": 14
     }
@@ -7695,7 +7695,7 @@ SINA.lectures["physics1-energetics"] = {
    "why": "Y = Ep/m = g·h, the energy carried by a unit mass, in J/kg.",
    "slides": [
     {
-     "src": "files/slides/physics1-energetics/15.jpg",
+     "src": "files/slides/physics1-energetics/15.webp",
      "lec": "Energetics: work, potentials and chemical potential",
      "n": 15
     }
@@ -7730,7 +7730,7 @@ SINA.lectures["physics1-energetics"] = {
    "why": "Y = g·h = 10 × 5 = 50 J/kg and Ep = m·Y = 2 × 50 = 100 J.",
    "slides": [
     {
-     "src": "files/slides/physics1-energetics/15.jpg",
+     "src": "files/slides/physics1-energetics/15.webp",
      "lec": "Energetics: work, potentials and chemical potential",
      "n": 15
     }
@@ -7765,7 +7765,7 @@ SINA.lectures["physics1-energetics"] = {
    "why": "The electrical potential is the energy per unit charge: V = J/C.",
    "slides": [
     {
-     "src": "files/slides/physics1-energetics/16.jpg",
+     "src": "files/slides/physics1-energetics/16.webp",
      "lec": "Energetics: work, potentials and chemical potential",
      "n": 16
     }
@@ -7800,7 +7800,7 @@ SINA.lectures["physics1-energetics"] = {
    "why": "ΔE = q·(VA − VB) = 2 × 5 = 10 J.",
    "slides": [
     {
-     "src": "files/slides/physics1-energetics/16.jpg",
+     "src": "files/slides/physics1-energetics/16.webp",
      "lec": "Energetics: work, potentials and chemical potential",
      "n": 16
     }
@@ -7863,7 +7863,7 @@ SINA.lectures["physics1-energetics"] = {
    "why": "µ = E/n = µ0 + RT ln P, in J/mol.",
    "slides": [
     {
-     "src": "files/slides/physics1-energetics/19.jpg",
+     "src": "files/slides/physics1-energetics/19.webp",
      "lec": "Energetics: work, potentials and chemical potential",
      "n": 19
     }
@@ -7899,7 +7899,7 @@ SINA.lectures["physics1-energetics"] = {
    "why": "µ = µ0 + RT ln P, in J/mol. µ0 and R are constants. T also appears in the product RT ln P, but the equation is written at a fixed temperature and µ0 itself depends on T, so the variable the equation singles out is the pressure P.",
    "slides": [
     {
-     "src": "files/slides/physics1-energetics/19.jpg",
+     "src": "files/slides/physics1-energetics/19.webp",
      "lec": "Energetics: work, potentials and chemical potential",
      "n": 19
     }
@@ -7958,7 +7958,7 @@ SINA.lectures["physics1-energetics"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-energetics/20.jpg",
+     "src": "files/slides/physics1-energetics/20.webp",
      "lec": "Energetics: work, potentials and chemical potential",
      "n": 20
     }
@@ -8001,7 +8001,7 @@ SINA.lectures["physics1-energetics"] = {
    },
    "slides": [
     {
-     "src": "files/slides/physics1-energetics/20.jpg",
+     "src": "files/slides/physics1-energetics/20.webp",
      "lec": "Energetics: work, potentials and chemical potential",
      "n": 20
     }
@@ -8036,7 +8036,7 @@ SINA.lectures["physics1-energetics"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-energetics/20.jpg",
+     "src": "files/slides/physics1-energetics/20.webp",
      "lec": "Energetics: work, potentials and chemical potential",
      "n": 20
     }
@@ -8071,7 +8071,7 @@ SINA.lectures["physics1-energetics"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-energetics/22.jpg",
+     "src": "files/slides/physics1-energetics/22.webp",
      "lec": "Energetics: work, potentials and chemical potential",
      "n": 22
     }
@@ -8106,7 +8106,7 @@ SINA.lectures["physics1-energetics"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-energetics/22.jpg",
+     "src": "files/slides/physics1-energetics/22.webp",
      "lec": "Energetics: work, potentials and chemical potential",
      "n": 22
     }
@@ -8124,7 +8124,7 @@ SINA.lectures["physics1-energetics"] = {
    "why": "The units differ, so the only common quantity is energy: the chemical energy Ech = µi·ni and the electrical energy Eel = V·Q.",
    "slides": [
     {
-     "src": "files/slides/physics1-energetics/24.jpg",
+     "src": "files/slides/physics1-energetics/24.webp",
      "lec": "Energetics: work, potentials and chemical potential",
      "n": 24
     }
@@ -8163,7 +8163,7 @@ SINA.lectures["physics1-energetics"] = {
    "why": "dET = μi·dni + V·zi·q0·dni; divided by dQ = zi·q0·dni it gives V + μi/(zi·q0) in volts, and divided by dni it gives μi + V·zi·q0 in J/mol.",
    "slides": [
     {
-     "src": "files/slides/physics1-energetics/28.jpg",
+     "src": "files/slides/physics1-energetics/28.webp",
      "lec": "Energetics: work, potentials and chemical potential",
      "n": 28
     }
@@ -8210,7 +8210,7 @@ SINA.lectures["physics1-energetics"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physics1-energetics/15.jpg",
+     "src": "files/slides/physics1-energetics/15.webp",
      "lec": "Energetics: work, potentials and chemical potential",
      "n": 15
     }
@@ -8309,7 +8309,7 @@ SINA.lectures["physics1-energetics"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physics1-energetics/14.jpg",
+     "src": "files/slides/physics1-energetics/14.webp",
      "lec": "Energetics: work, potentials and chemical potential",
      "n": 14
     }
@@ -8713,7 +8713,7 @@ SINA.lectures["physics1-viscosity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-viscosity/08.jpg",
+     "src": "files/slides/physics1-viscosity/08.webp",
      "lec": "Viscosity applied to biological fluids",
      "n": 8
     }
@@ -8750,7 +8750,7 @@ SINA.lectures["physics1-viscosity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-viscosity/15.jpg",
+     "src": "files/slides/physics1-viscosity/15.webp",
      "lec": "Viscosity applied to biological fluids",
      "n": 15
     }
@@ -8854,7 +8854,7 @@ SINA.lectures["physics1-viscosity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-viscosity/07.jpg",
+     "src": "files/slides/physics1-viscosity/07.webp",
      "lec": "Viscosity applied to biological fluids",
      "n": 7
     }
@@ -8890,7 +8890,7 @@ SINA.lectures["physics1-viscosity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-viscosity/07.jpg",
+     "src": "files/slides/physics1-viscosity/07.webp",
      "lec": "Viscosity applied to biological fluids",
      "n": 7
     }
@@ -8926,7 +8926,7 @@ SINA.lectures["physics1-viscosity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-viscosity/07.jpg",
+     "src": "files/slides/physics1-viscosity/07.webp",
      "lec": "Viscosity applied to biological fluids",
      "n": 7
     }
@@ -8962,7 +8962,7 @@ SINA.lectures["physics1-viscosity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-viscosity/08.jpg",
+     "src": "files/slides/physics1-viscosity/08.webp",
      "lec": "Viscosity applied to biological fluids",
      "n": 8
     }
@@ -8998,7 +8998,7 @@ SINA.lectures["physics1-viscosity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-viscosity/08.jpg",
+     "src": "files/slides/physics1-viscosity/08.webp",
      "lec": "Viscosity applied to biological fluids",
      "n": 8
     }
@@ -9034,7 +9034,7 @@ SINA.lectures["physics1-viscosity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-viscosity/08.jpg",
+     "src": "files/slides/physics1-viscosity/08.webp",
      "lec": "Viscosity applied to biological fluids",
      "n": 8
     }
@@ -9070,7 +9070,7 @@ SINA.lectures["physics1-viscosity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-viscosity/10.jpg",
+     "src": "files/slides/physics1-viscosity/10.webp",
      "lec": "Viscosity applied to biological fluids",
      "n": 10
     }
@@ -9106,7 +9106,7 @@ SINA.lectures["physics1-viscosity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-viscosity/09.jpg",
+     "src": "files/slides/physics1-viscosity/09.webp",
      "lec": "Viscosity applied to biological fluids",
      "n": 9
     }
@@ -9142,7 +9142,7 @@ SINA.lectures["physics1-viscosity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-viscosity/13.jpg",
+     "src": "files/slides/physics1-viscosity/13.webp",
      "lec": "Viscosity applied to biological fluids",
      "n": 13
     }
@@ -9186,7 +9186,7 @@ SINA.lectures["physics1-viscosity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-viscosity/19.jpg",
+     "src": "files/slides/physics1-viscosity/19.webp",
      "lec": "Viscosity applied to biological fluids",
      "n": 19
     }
@@ -9222,7 +9222,7 @@ SINA.lectures["physics1-viscosity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-viscosity/15.jpg",
+     "src": "files/slides/physics1-viscosity/15.webp",
      "lec": "Viscosity applied to biological fluids",
      "n": 15
     }
@@ -9258,7 +9258,7 @@ SINA.lectures["physics1-viscosity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-viscosity/15.jpg",
+     "src": "files/slides/physics1-viscosity/15.webp",
      "lec": "Viscosity applied to biological fluids",
      "n": 15
     }
@@ -9331,7 +9331,7 @@ SINA.lectures["physics1-viscosity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-viscosity/18.jpg",
+     "src": "files/slides/physics1-viscosity/18.webp",
      "lec": "Viscosity applied to biological fluids",
      "n": 18
     }
@@ -9367,7 +9367,7 @@ SINA.lectures["physics1-viscosity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-viscosity/19.jpg",
+     "src": "files/slides/physics1-viscosity/19.webp",
      "lec": "Viscosity applied to biological fluids",
      "n": 19
     }
@@ -9432,7 +9432,7 @@ SINA.lectures["physics1-viscosity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-viscosity/21.jpg",
+     "src": "files/slides/physics1-viscosity/21.webp",
      "lec": "Viscosity applied to biological fluids",
      "n": 21
     }
@@ -9468,7 +9468,7 @@ SINA.lectures["physics1-viscosity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-viscosity/04.jpg",
+     "src": "files/slides/physics1-viscosity/04.webp",
      "lec": "Viscosity applied to biological fluids",
      "n": 4
     }
@@ -9935,7 +9935,7 @@ SINA.lectures["physics1-migration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-migration/04.jpg",
+     "src": "files/slides/physics1-migration/04.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 4
     }
@@ -9957,17 +9957,17 @@ SINA.lectures["physics1-migration"] = {
    "why": "External causes: gravity, centrifugal acceleration and electric field. Internal cause: diffusion, driven by concentration or partial pressure differences.",
    "slides": [
     {
-     "src": "files/slides/physics1-migration/03.jpg",
+     "src": "files/slides/physics1-migration/03.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 3
     },
     {
-     "src": "files/slides/physics1-migration/13.jpg",
+     "src": "files/slides/physics1-migration/13.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 13
     },
     {
-     "src": "files/slides/physics1-migration/16.jpg",
+     "src": "files/slides/physics1-migration/16.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 16
     }
@@ -10002,7 +10002,7 @@ SINA.lectures["physics1-migration"] = {
    "why": "The frictional, viscous force R has the same intensity as the driving force and the opposite direction once the velocity is constant.",
    "slides": [
     {
-     "src": "files/slides/physics1-migration/05.jpg",
+     "src": "files/slides/physics1-migration/05.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 5
     }
@@ -10037,7 +10037,7 @@ SINA.lectures["physics1-migration"] = {
    "why": "Stokes' law: R = −k·η·v, with k a factor depending on the shape of the particle.",
    "slides": [
     {
-     "src": "files/slides/physics1-migration/06.jpg",
+     "src": "files/slides/physics1-migration/06.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 6
     }
@@ -10072,7 +10072,7 @@ SINA.lectures["physics1-migration"] = {
    "why": "R = −6πrηv for a sphere: linear in r, η and v.",
    "slides": [
     {
-     "src": "files/slides/physics1-migration/06.jpg",
+     "src": "files/slides/physics1-migration/06.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 6
     }
@@ -10107,7 +10107,7 @@ SINA.lectures["physics1-migration"] = {
    "why": "R = −6πrηv is proportional to r and v, so the factor is 2 × 3 = 6.",
    "slides": [
     {
-     "src": "files/slides/physics1-migration/06.jpg",
+     "src": "files/slides/physics1-migration/06.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 6
     }
@@ -10142,12 +10142,12 @@ SINA.lectures["physics1-migration"] = {
    "why": "k is a shape factor: for a sphere of radius r, k = 6πr.",
    "slides": [
     {
-     "src": "files/slides/physics1-migration/06.jpg",
+     "src": "files/slides/physics1-migration/06.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 6
     },
     {
-     "src": "files/slides/physics1-migration/16.jpg",
+     "src": "files/slides/physics1-migration/16.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 16
     }
@@ -10182,7 +10182,7 @@ SINA.lectures["physics1-migration"] = {
    "why": "F = V·ρS·g − V·ρ0·g = V·g·(ρS − ρ0), with V = 4/3 π r³; ρS is the density of the sphere, ρ0 that of the liquid.",
    "slides": [
     {
-     "src": "files/slides/physics1-migration/08.jpg",
+     "src": "files/slides/physics1-migration/08.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 8
     }
@@ -10217,7 +10217,7 @@ SINA.lectures["physics1-migration"] = {
    "why": "F = V·g·(ρS − ρ0) = 2×10⁻⁶ × 10 × 100 = 2×10⁻³ N.",
    "slides": [
     {
-     "src": "files/slides/physics1-migration/08.jpg",
+     "src": "files/slides/physics1-migration/08.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 8
     }
@@ -10252,17 +10252,17 @@ SINA.lectures["physics1-migration"] = {
    "why": "The drag R = −6πrηv increases with v; at the limit velocity it balances the apparent weight and the velocity stays constant.",
    "slides": [
     {
-     "src": "files/slides/physics1-migration/05.jpg",
+     "src": "files/slides/physics1-migration/05.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 5
     },
     {
-     "src": "files/slides/physics1-migration/06.jpg",
+     "src": "files/slides/physics1-migration/06.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 6
     },
     {
-     "src": "files/slides/physics1-migration/08.jpg",
+     "src": "files/slides/physics1-migration/08.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 8
     }
@@ -10301,12 +10301,12 @@ SINA.lectures["physics1-migration"] = {
    "why": "At balance, 6πrηv = 4/3 π r³ g (ρS − ρ0): v rises with r² and with ρS − ρ0, and falls with η. This follows from balancing the two forces; the slide's own velocity formula is not legible.",
    "slides": [
     {
-     "src": "files/slides/physics1-migration/06.jpg",
+     "src": "files/slides/physics1-migration/06.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 6
     },
     {
-     "src": "files/slides/physics1-migration/08.jpg",
+     "src": "files/slides/physics1-migration/08.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 8
     }
@@ -10341,17 +10341,17 @@ SINA.lectures["physics1-migration"] = {
    "why": "In anticoagulated blood left in a vertical tube, red cells sediment and the ESR is the height of cell-free plasma after 1 h, with a control after 2 h.",
    "slides": [
     {
-     "src": "files/slides/physics1-migration/10.jpg",
+     "src": "files/slides/physics1-migration/10.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 10
     },
     {
-     "src": "files/slides/physics1-migration/11.jpg",
+     "src": "files/slides/physics1-migration/11.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 11
     },
     {
-     "src": "files/slides/physics1-migration/12.jpg",
+     "src": "files/slides/physics1-migration/12.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 12
     }
@@ -10386,7 +10386,7 @@ SINA.lectures["physics1-migration"] = {
    "why": "ESR is normally below 10 mm at the first hour; it can be elevated in cases of infection or inflammation.",
    "slides": [
     {
-     "src": "files/slides/physics1-migration/12.jpg",
+     "src": "files/slides/physics1-migration/12.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 12
     }
@@ -10421,7 +10421,7 @@ SINA.lectures["physics1-migration"] = {
    "why": "γ = ω²R: doubling ω multiplies it by 4 and halving R by 1/2, so the factor is 4 × 1/2 = 2.",
    "slides": [
     {
-     "src": "files/slides/physics1-migration/13.jpg",
+     "src": "files/slides/physics1-migration/13.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 13
     }
@@ -10456,7 +10456,7 @@ SINA.lectures["physics1-migration"] = {
    "why": "γ = ω²R = 100² × 0.1 = 1000 m/s², about 100 times g.",
    "slides": [
     {
-     "src": "files/slides/physics1-migration/13.jpg",
+     "src": "files/slides/physics1-migration/13.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 13
     }
@@ -10491,7 +10491,7 @@ SINA.lectures["physics1-migration"] = {
    "why": "When gravity is insufficient, rotation gives an acceleration γ = ω²R greater than g, so cells, bacteria and macromolecules can be separated from urine, blood and other solutions.",
    "slides": [
     {
-     "src": "files/slides/physics1-migration/13.jpg",
+     "src": "files/slides/physics1-migration/13.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 13
     }
@@ -10526,7 +10526,7 @@ SINA.lectures["physics1-migration"] = {
    "why": "F = E·q drives the particle; the resistance R = −k·η·v is due to the viscosity of the medium, and the velocity quickly becomes constant.",
    "slides": [
     {
-     "src": "files/slides/physics1-migration/16.jpg",
+     "src": "files/slides/physics1-migration/16.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 16
     }
@@ -10561,7 +10561,7 @@ SINA.lectures["physics1-migration"] = {
    "why": "F = E·q = 5×10³ × 2×10⁻⁹ = 1×10⁻⁵ N.",
    "slides": [
     {
-     "src": "files/slides/physics1-migration/16.jpg",
+     "src": "files/slides/physics1-migration/16.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 16
     }
@@ -10596,7 +10596,7 @@ SINA.lectures["physics1-migration"] = {
    "why": "Φ = C·S·v = 20 × 2×10⁻⁴ × 5×10⁻⁶ = 2×10⁻⁸ mol/s.",
    "slides": [
     {
-     "src": "files/slides/physics1-migration/18.jpg",
+     "src": "files/slides/physics1-migration/18.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 18
     }
@@ -10648,7 +10648,7 @@ SINA.lectures["physics1-migration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-migration/19.jpg",
+     "src": "files/slides/physics1-migration/19.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 19
     }
@@ -10666,7 +10666,7 @@ SINA.lectures["physics1-migration"] = {
    "why": "In an electric field, macro-ions move at different velocities; when the field is stopped the distances travelled differ, which separates them.",
    "slides": [
     {
-     "src": "files/slides/physics1-migration/20.jpg",
+     "src": "files/slides/physics1-migration/20.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 20
     }
@@ -10718,7 +10718,7 @@ SINA.lectures["physics1-migration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-migration/23.jpg",
+     "src": "files/slides/physics1-migration/23.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 23
     }
@@ -10753,7 +10753,7 @@ SINA.lectures["physics1-migration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-migration/27.jpg",
+     "src": "files/slides/physics1-migration/27.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 27
     }
@@ -10792,7 +10792,7 @@ SINA.lectures["physics1-migration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-migration/24.jpg",
+     "src": "files/slides/physics1-migration/24.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 24
     }
@@ -10856,7 +10856,7 @@ SINA.lectures["physics1-migration"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physics1-migration/06.jpg",
+     "src": "files/slides/physics1-migration/06.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 6
     }
@@ -10891,7 +10891,7 @@ SINA.lectures["physics1-migration"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physics1-migration/24.jpg",
+     "src": "files/slides/physics1-migration/24.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 24
     }
@@ -10927,7 +10927,7 @@ SINA.lectures["physics1-migration"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physics1-migration/05.jpg",
+     "src": "files/slides/physics1-migration/05.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 5
     }
@@ -10962,7 +10962,7 @@ SINA.lectures["physics1-migration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-migration/31.jpg",
+     "src": "files/slides/physics1-migration/31.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 31
     }
@@ -11084,7 +11084,7 @@ SINA.lectures["physics1-migration"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physics1-migration/03.jpg",
+     "src": "files/slides/physics1-migration/03.webp",
      "lec": "Migration movements: sedimentation, centrifugation, electrophoresis",
      "n": 3
     }
@@ -11451,7 +11451,7 @@ SINA.lectures["physics1-diffusion"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-diffusion/08.jpg",
+     "src": "files/slides/physics1-diffusion/08.webp",
      "lec": "Membranes and simple elementary phenomena",
      "n": 8
     }
@@ -11637,7 +11637,7 @@ SINA.lectures["physics1-diffusion"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-diffusion/04.jpg",
+     "src": "files/slides/physics1-diffusion/04.webp",
      "lec": "Membranes and simple elementary phenomena",
      "n": 4
     }
@@ -11702,7 +11702,7 @@ SINA.lectures["physics1-diffusion"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-diffusion/04.jpg",
+     "src": "files/slides/physics1-diffusion/04.webp",
      "lec": "Membranes and simple elementary phenomena",
      "n": 4
     }
@@ -11746,7 +11746,7 @@ SINA.lectures["physics1-diffusion"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-diffusion/05.jpg",
+     "src": "files/slides/physics1-diffusion/05.webp",
      "lec": "Membranes and simple elementary phenomena",
      "n": 5
     }
@@ -11782,7 +11782,7 @@ SINA.lectures["physics1-diffusion"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-diffusion/05.jpg",
+     "src": "files/slides/physics1-diffusion/05.webp",
      "lec": "Membranes and simple elementary phenomena",
      "n": 5
     }
@@ -11823,7 +11823,7 @@ SINA.lectures["physics1-diffusion"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-diffusion/06.jpg",
+     "src": "files/slides/physics1-diffusion/06.webp",
      "lec": "Membranes and simple elementary phenomena",
      "n": 6
     }
@@ -11859,7 +11859,7 @@ SINA.lectures["physics1-diffusion"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-diffusion/09.jpg",
+     "src": "files/slides/physics1-diffusion/09.webp",
      "lec": "Membranes and simple elementary phenomena",
      "n": 9
     }
@@ -11895,7 +11895,7 @@ SINA.lectures["physics1-diffusion"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-diffusion/11.jpg",
+     "src": "files/slides/physics1-diffusion/11.webp",
      "lec": "Membranes and simple elementary phenomena",
      "n": 11
     }
@@ -11931,7 +11931,7 @@ SINA.lectures["physics1-diffusion"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-diffusion/17.jpg",
+     "src": "files/slides/physics1-diffusion/17.webp",
      "lec": "Membranes and simple elementary phenomena",
      "n": 17
     }
@@ -11967,7 +11967,7 @@ SINA.lectures["physics1-diffusion"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-diffusion/15.jpg",
+     "src": "files/slides/physics1-diffusion/15.webp",
      "lec": "Membranes and simple elementary phenomena",
      "n": 15
     }
@@ -12003,7 +12003,7 @@ SINA.lectures["physics1-diffusion"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-diffusion/12.jpg",
+     "src": "files/slides/physics1-diffusion/12.webp",
      "lec": "Membranes and simple elementary phenomena",
      "n": 12
     }
@@ -12039,7 +12039,7 @@ SINA.lectures["physics1-diffusion"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-diffusion/26.jpg",
+     "src": "files/slides/physics1-diffusion/26.webp",
      "lec": "Membranes and simple elementary phenomena",
      "n": 26
     }
@@ -12075,7 +12075,7 @@ SINA.lectures["physics1-diffusion"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-diffusion/17.jpg",
+     "src": "files/slides/physics1-diffusion/17.webp",
      "lec": "Membranes and simple elementary phenomena",
      "n": 17
     }
@@ -12169,7 +12169,7 @@ SINA.lectures["physics1-diffusion"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-diffusion/15.jpg",
+     "src": "files/slides/physics1-diffusion/15.webp",
      "lec": "Membranes and simple elementary phenomena",
      "n": 15
     }
@@ -12205,7 +12205,7 @@ SINA.lectures["physics1-diffusion"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-diffusion/20.jpg",
+     "src": "files/slides/physics1-diffusion/20.webp",
      "lec": "Membranes and simple elementary phenomena",
      "n": 20
     }
@@ -12241,7 +12241,7 @@ SINA.lectures["physics1-diffusion"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-diffusion/25.jpg",
+     "src": "files/slides/physics1-diffusion/25.webp",
      "lec": "Membranes and simple elementary phenomena",
      "n": 25
     }
@@ -12277,7 +12277,7 @@ SINA.lectures["physics1-diffusion"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-diffusion/26.jpg",
+     "src": "files/slides/physics1-diffusion/26.webp",
      "lec": "Membranes and simple elementary phenomena",
      "n": 26
     }
@@ -12313,7 +12313,7 @@ SINA.lectures["physics1-diffusion"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-diffusion/27.jpg",
+     "src": "files/slides/physics1-diffusion/27.webp",
      "lec": "Membranes and simple elementary phenomena",
      "n": 27
     }
@@ -12349,7 +12349,7 @@ SINA.lectures["physics1-diffusion"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-diffusion/29.jpg",
+     "src": "files/slides/physics1-diffusion/29.webp",
      "lec": "Membranes and simple elementary phenomena",
      "n": 29
     }
@@ -12410,7 +12410,7 @@ SINA.lectures["physics1-diffusion"] = {
    },
    "slides": [
     {
-     "src": "files/slides/physics1-diffusion/15.jpg",
+     "src": "files/slides/physics1-diffusion/15.webp",
      "lec": "Membranes and simple elementary phenomena",
      "n": 15
     }
@@ -12479,7 +12479,7 @@ SINA.lectures["physics1-diffusion"] = {
    },
    "slides": [
     {
-     "src": "files/slides/physics1-diffusion/20.jpg",
+     "src": "files/slides/physics1-diffusion/20.webp",
      "lec": "Membranes and simple elementary phenomena",
      "n": 20
     }
@@ -12568,7 +12568,7 @@ SINA.lectures["physics1-diffusion"] = {
      "cation with C₁ > C₂: ln(C₂/C₁) < 0, so side 1 ends up negative"
     ]
    ],
-   "img": "files/slides/physics1-diffusion/18.jpg"
+   "img": "files/slides/physics1-diffusion/18.webp"
   },
   {
    "id": "img-conv",
@@ -12937,7 +12937,7 @@ SINA.lectures["physics1-osmosis"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-osmosis/08.jpg",
+     "src": "files/slides/physics1-osmosis/08.webp",
      "lec": "Osmotic phenomena and oncotic pressure",
      "n": 8
     }
@@ -12974,7 +12974,7 @@ SINA.lectures["physics1-osmosis"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-osmosis/16.jpg",
+     "src": "files/slides/physics1-osmosis/16.webp",
      "lec": "Osmotic phenomena and oncotic pressure",
      "n": 16
     }
@@ -13010,7 +13010,7 @@ SINA.lectures["physics1-osmosis"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-osmosis/05.jpg",
+     "src": "files/slides/physics1-osmosis/05.webp",
      "lec": "Osmotic phenomena and oncotic pressure",
      "n": 5
     }
@@ -13046,7 +13046,7 @@ SINA.lectures["physics1-osmosis"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-osmosis/05.jpg",
+     "src": "files/slides/physics1-osmosis/05.webp",
      "lec": "Osmotic phenomena and oncotic pressure",
      "n": 5
     }
@@ -13111,7 +13111,7 @@ SINA.lectures["physics1-osmosis"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-osmosis/08.jpg",
+     "src": "files/slides/physics1-osmosis/08.webp",
      "lec": "Osmotic phenomena and oncotic pressure",
      "n": 8
     }
@@ -13147,7 +13147,7 @@ SINA.lectures["physics1-osmosis"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-osmosis/08.jpg",
+     "src": "files/slides/physics1-osmosis/08.webp",
      "lec": "Osmotic phenomena and oncotic pressure",
      "n": 8
     }
@@ -13245,7 +13245,7 @@ SINA.lectures["physics1-osmosis"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-osmosis/13.jpg",
+     "src": "files/slides/physics1-osmosis/13.webp",
      "lec": "Osmotic phenomena and oncotic pressure",
      "n": 13
     }
@@ -13310,7 +13310,7 @@ SINA.lectures["physics1-osmosis"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-osmosis/16.jpg",
+     "src": "files/slides/physics1-osmosis/16.webp",
      "lec": "Osmotic phenomena and oncotic pressure",
      "n": 16
     }
@@ -13346,7 +13346,7 @@ SINA.lectures["physics1-osmosis"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-osmosis/16.jpg",
+     "src": "files/slides/physics1-osmosis/16.webp",
      "lec": "Osmotic phenomena and oncotic pressure",
      "n": 16
     }
@@ -13382,7 +13382,7 @@ SINA.lectures["physics1-osmosis"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-osmosis/20.jpg",
+     "src": "files/slides/physics1-osmosis/20.webp",
      "lec": "Osmotic phenomena and oncotic pressure",
      "n": 20
     }
@@ -13418,7 +13418,7 @@ SINA.lectures["physics1-osmosis"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-osmosis/18.jpg",
+     "src": "files/slides/physics1-osmosis/18.webp",
      "lec": "Osmotic phenomena and oncotic pressure",
      "n": 18
     }
@@ -13487,7 +13487,7 @@ SINA.lectures["physics1-osmosis"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-osmosis/22.jpg",
+     "src": "files/slides/physics1-osmosis/22.webp",
      "lec": "Osmotic phenomena and oncotic pressure",
      "n": 22
     }
@@ -13523,7 +13523,7 @@ SINA.lectures["physics1-osmosis"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-osmosis/22.jpg",
+     "src": "files/slides/physics1-osmosis/22.webp",
      "lec": "Osmotic phenomena and oncotic pressure",
      "n": 22
     }
@@ -13559,7 +13559,7 @@ SINA.lectures["physics1-osmosis"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-osmosis/16.jpg",
+     "src": "files/slides/physics1-osmosis/16.webp",
      "lec": "Osmotic phenomena and oncotic pressure",
      "n": 16
     }
@@ -13595,7 +13595,7 @@ SINA.lectures["physics1-osmosis"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-osmosis/27.jpg",
+     "src": "files/slides/physics1-osmosis/27.webp",
      "lec": "Osmotic phenomena and oncotic pressure",
      "n": 27
     }
@@ -13631,7 +13631,7 @@ SINA.lectures["physics1-osmosis"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-osmosis/16.jpg",
+     "src": "files/slides/physics1-osmosis/16.webp",
      "lec": "Osmotic phenomena and oncotic pressure",
      "n": 16
     }
@@ -13667,7 +13667,7 @@ SINA.lectures["physics1-osmosis"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-osmosis/30.jpg",
+     "src": "files/slides/physics1-osmosis/30.webp",
      "lec": "Osmotic phenomena and oncotic pressure",
      "n": 30
     }
@@ -13757,7 +13757,7 @@ SINA.lectures["physics1-osmosis"] = {
    },
    "slides": [
     {
-     "src": "files/slides/physics1-osmosis/22.jpg",
+     "src": "files/slides/physics1-osmosis/22.webp",
      "lec": "Osmotic phenomena and oncotic pressure",
      "n": 22
     }
@@ -14148,7 +14148,7 @@ SINA.lectures["physics1-fluid-transfers"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-fluid-transfers/12.jpg",
+     "src": "files/slides/physics1-fluid-transfers/12.webp",
      "lec": "Fluid transfers in the organism",
      "n": 12
     }
@@ -14185,7 +14185,7 @@ SINA.lectures["physics1-fluid-transfers"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-fluid-transfers/13.jpg",
+     "src": "files/slides/physics1-fluid-transfers/13.webp",
      "lec": "Fluid transfers in the organism",
      "n": 13
     }
@@ -14281,7 +14281,7 @@ SINA.lectures["physics1-fluid-transfers"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-fluid-transfers/04.jpg",
+     "src": "files/slides/physics1-fluid-transfers/04.webp",
      "lec": "Fluid transfers in the organism",
      "n": 4
     }
@@ -14317,7 +14317,7 @@ SINA.lectures["physics1-fluid-transfers"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-fluid-transfers/04.jpg",
+     "src": "files/slides/physics1-fluid-transfers/04.webp",
      "lec": "Fluid transfers in the organism",
      "n": 4
     }
@@ -14390,7 +14390,7 @@ SINA.lectures["physics1-fluid-transfers"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-fluid-transfers/07.jpg",
+     "src": "files/slides/physics1-fluid-transfers/07.webp",
      "lec": "Fluid transfers in the organism",
      "n": 7
     }
@@ -14426,7 +14426,7 @@ SINA.lectures["physics1-fluid-transfers"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-fluid-transfers/07.jpg",
+     "src": "files/slides/physics1-fluid-transfers/07.webp",
      "lec": "Fluid transfers in the organism",
      "n": 7
     }
@@ -14462,7 +14462,7 @@ SINA.lectures["physics1-fluid-transfers"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-fluid-transfers/09.jpg",
+     "src": "files/slides/physics1-fluid-transfers/09.webp",
      "lec": "Fluid transfers in the organism",
      "n": 9
     }
@@ -14498,7 +14498,7 @@ SINA.lectures["physics1-fluid-transfers"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-fluid-transfers/10.jpg",
+     "src": "files/slides/physics1-fluid-transfers/10.webp",
      "lec": "Fluid transfers in the organism",
      "n": 10
     }
@@ -14534,7 +14534,7 @@ SINA.lectures["physics1-fluid-transfers"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-fluid-transfers/11.jpg",
+     "src": "files/slides/physics1-fluid-transfers/11.webp",
      "lec": "Fluid transfers in the organism",
      "n": 11
     }
@@ -14570,7 +14570,7 @@ SINA.lectures["physics1-fluid-transfers"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-fluid-transfers/11.jpg",
+     "src": "files/slides/physics1-fluid-transfers/11.webp",
      "lec": "Fluid transfers in the organism",
      "n": 11
     }
@@ -14606,7 +14606,7 @@ SINA.lectures["physics1-fluid-transfers"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-fluid-transfers/15.jpg",
+     "src": "files/slides/physics1-fluid-transfers/15.webp",
      "lec": "Fluid transfers in the organism",
      "n": 15
     }
@@ -14675,7 +14675,7 @@ SINA.lectures["physics1-fluid-transfers"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-fluid-transfers/15.jpg",
+     "src": "files/slides/physics1-fluid-transfers/15.webp",
      "lec": "Fluid transfers in the organism",
      "n": 15
     }
@@ -14719,7 +14719,7 @@ SINA.lectures["physics1-fluid-transfers"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-fluid-transfers/15.jpg",
+     "src": "files/slides/physics1-fluid-transfers/15.webp",
      "lec": "Fluid transfers in the organism",
      "n": 15
     }
@@ -14755,7 +14755,7 @@ SINA.lectures["physics1-fluid-transfers"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-fluid-transfers/16.jpg",
+     "src": "files/slides/physics1-fluid-transfers/16.webp",
      "lec": "Fluid transfers in the organism",
      "n": 16
     }
@@ -14791,7 +14791,7 @@ SINA.lectures["physics1-fluid-transfers"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-fluid-transfers/17.jpg",
+     "src": "files/slides/physics1-fluid-transfers/17.webp",
      "lec": "Fluid transfers in the organism",
      "n": 17
     }
@@ -14827,7 +14827,7 @@ SINA.lectures["physics1-fluid-transfers"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-fluid-transfers/19.jpg",
+     "src": "files/slides/physics1-fluid-transfers/19.webp",
      "lec": "Fluid transfers in the organism",
      "n": 19
     }
@@ -14863,7 +14863,7 @@ SINA.lectures["physics1-fluid-transfers"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-fluid-transfers/17.jpg",
+     "src": "files/slides/physics1-fluid-transfers/17.webp",
      "lec": "Fluid transfers in the organism",
      "n": 17
     }
@@ -14944,7 +14944,7 @@ SINA.lectures["physics1-fluid-transfers"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-fluid-transfers/20.jpg",
+     "src": "files/slides/physics1-fluid-transfers/20.webp",
      "lec": "Fluid transfers in the organism",
      "n": 20
     }
@@ -14980,7 +14980,7 @@ SINA.lectures["physics1-fluid-transfers"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-fluid-transfers/20.jpg",
+     "src": "files/slides/physics1-fluid-transfers/20.webp",
      "lec": "Fluid transfers in the organism",
      "n": 20
     }
@@ -15016,7 +15016,7 @@ SINA.lectures["physics1-fluid-transfers"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physics1-fluid-transfers/05.jpg",
+     "src": "files/slides/physics1-fluid-transfers/05.webp",
      "lec": "Fluid transfers in the organism",
      "n": 5
     }
@@ -15139,7 +15139,7 @@ SINA.lectures["physics1-fluid-transfers"] = {
    },
    "slides": [
     {
-     "src": "files/slides/physics1-fluid-transfers/09.jpg",
+     "src": "files/slides/physics1-fluid-transfers/09.webp",
      "lec": "Fluid transfers in the organism",
      "n": 9
     }
@@ -15207,7 +15207,7 @@ SINA.lectures["physics1-fluid-transfers"] = {
    },
    "slides": [
     {
-     "src": "files/slides/physics1-fluid-transfers/20.jpg",
+     "src": "files/slides/physics1-fluid-transfers/20.webp",
      "lec": "Fluid transfers in the organism",
      "n": 20
     }
@@ -15525,12 +15525,12 @@ SINA.lectures["physics1-circulation"] = {
    "why": "The heart is a double pump: the septa separate the right pump from the left, and valves let atria, ventricles and vessels communicate.",
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/06.jpg",
+     "src": "files/slides/physics1-circulation/06.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 6
     },
     {
-     "src": "files/slides/physics1-circulation/08.jpg",
+     "src": "files/slides/physics1-circulation/08.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 8
     }
@@ -15569,7 +15569,7 @@ SINA.lectures["physics1-circulation"] = {
    "why": "Oxygenated blood returns by the pulmonary veins to the left atrium, passes to the left ventricle and leaves by the aorta to the organs: the systemic circulation.",
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/08.jpg",
+     "src": "files/slides/physics1-circulation/08.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 8
     }
@@ -15604,7 +15604,7 @@ SINA.lectures["physics1-circulation"] = {
    "why": "Blood is a suspension of cells in plasma and a non-Newtonian fluid: its viscosity depends on flow conditions and rises in small vessels as red cells agglomerate reversibly.",
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/09.jpg",
+     "src": "files/slides/physics1-circulation/09.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 9
     }
@@ -15639,7 +15639,7 @@ SINA.lectures["physics1-circulation"] = {
    "why": "Poiseuille: Q = ΔP·π·r⁴/8ηl. Halving r multiplies flow by (1/2)⁴ = 1/16.",
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/10.jpg",
+     "src": "files/slides/physics1-circulation/10.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 10
     }
@@ -15674,7 +15674,7 @@ SINA.lectures["physics1-circulation"] = {
    "why": "Q = ΔP·π·r⁴/8ηl: at constant Q, ΔP is proportional to η. This is why polycythaemia raises blood pressure.",
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/10.jpg",
+     "src": "files/slides/physics1-circulation/10.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 10
     }
@@ -15709,7 +15709,7 @@ SINA.lectures["physics1-circulation"] = {
    "why": "Poiseuille: resistance = 8ηl/πr⁴. Doubling l doubles it and doubling r divides it by 2⁴ = 16, so the net effect is 2/16 = 1/8.",
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/10.jpg",
+     "src": "files/slides/physics1-circulation/10.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 10
     }
@@ -15762,7 +15762,7 @@ SINA.lectures["physics1-circulation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/11.jpg",
+     "src": "files/slides/physics1-circulation/11.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 11
     }
@@ -15797,7 +15797,7 @@ SINA.lectures["physics1-circulation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/11.jpg",
+     "src": "files/slides/physics1-circulation/11.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 11
     }
@@ -15819,7 +15819,7 @@ SINA.lectures["physics1-circulation"] = {
    "why": "Large vessels: turbulence from high velocity. Medium vessels: laminar flow, plasma peripheral, cells central. Capillaries: red cells in single file.",
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/12.jpg",
+     "src": "files/slides/physics1-circulation/12.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 12
     }
@@ -15858,12 +15858,12 @@ SINA.lectures["physics1-circulation"] = {
    "why": "R = ρvr/η rises with density, velocity and radius and falls with viscosity; the aorta, with high velocity and wide radius, has R of about 4500.",
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/12.jpg",
+     "src": "files/slides/physics1-circulation/12.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 12
     },
     {
-     "src": "files/slides/physics1-circulation/14.jpg",
+     "src": "files/slides/physics1-circulation/14.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 14
     }
@@ -15898,7 +15898,7 @@ SINA.lectures["physics1-circulation"] = {
    "why": "Bernoulli expresses conservation of energy: potential energy ρgh, kinetic energy ½ρv² and pressure energy P add up to a constant.",
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/13.jpg",
+     "src": "files/slides/physics1-circulation/13.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 13
     }
@@ -15933,7 +15933,7 @@ SINA.lectures["physics1-circulation"] = {
    "why": "Narrowing forces the same flow through a smaller section: velocity rises, and by Bernoulli pressure falls.",
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/14.jpg",
+     "src": "files/slides/physics1-circulation/14.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 14
     }
@@ -15972,7 +15972,7 @@ SINA.lectures["physics1-circulation"] = {
    "why": "By Bernoulli, a wider segment has lower velocity and so higher pressure; the reverse occurs in a stenosis.",
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/13.jpg",
+     "src": "files/slides/physics1-circulation/13.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 13
     }
@@ -16007,7 +16007,7 @@ SINA.lectures["physics1-circulation"] = {
    "why": "In a stenosis, pressure falls and velocity rises; this produces a murmur (audible) and a thrill (palpable vibrations).",
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/14.jpg",
+     "src": "files/slides/physics1-circulation/14.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 14
     }
@@ -16042,7 +16042,7 @@ SINA.lectures["physics1-circulation"] = {
    "why": "Caliber falls, but the number of vessels rises so much that the overall section area is largest at the capillaries and falls again toward the vena cava.",
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/17.jpg",
+     "src": "files/slides/physics1-circulation/17.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 17
     }
@@ -16077,7 +16077,7 @@ SINA.lectures["physics1-circulation"] = {
    "why": "Continuity: Q = S·v. At constant Q a tenfold larger S gives a tenfold lower v, which favours exchanges in the capillaries.",
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/17.jpg",
+     "src": "files/slides/physics1-circulation/17.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 17
     }
@@ -16112,7 +16112,7 @@ SINA.lectures["physics1-circulation"] = {
    "why": "Laplace's law for a cylinder: P = T/r, so T = P·r. Wide vessels carry more tension at the same pressure.",
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/18.jpg",
+     "src": "files/slides/physics1-circulation/18.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 18
     }
@@ -16164,7 +16164,7 @@ SINA.lectures["physics1-circulation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/21.jpg",
+     "src": "files/slides/physics1-circulation/21.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 21
     }
@@ -16199,7 +16199,7 @@ SINA.lectures["physics1-circulation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/19.jpg",
+     "src": "files/slides/physics1-circulation/19.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 19
     }
@@ -16234,7 +16234,7 @@ SINA.lectures["physics1-circulation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/23.jpg",
+     "src": "files/slides/physics1-circulation/23.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 23
     }
@@ -16269,7 +16269,7 @@ SINA.lectures["physics1-circulation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/23.jpg",
+     "src": "files/slides/physics1-circulation/23.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 23
     }
@@ -16364,7 +16364,7 @@ SINA.lectures["physics1-circulation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/25.jpg",
+     "src": "files/slides/physics1-circulation/25.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 25
     }
@@ -16399,7 +16399,7 @@ SINA.lectures["physics1-circulation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/28.jpg",
+     "src": "files/slides/physics1-circulation/28.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 28
     }
@@ -16434,7 +16434,7 @@ SINA.lectures["physics1-circulation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/29.jpg",
+     "src": "files/slides/physics1-circulation/29.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 29
     }
@@ -16469,7 +16469,7 @@ SINA.lectures["physics1-circulation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/29.jpg",
+     "src": "files/slides/physics1-circulation/29.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 29
     }
@@ -16508,7 +16508,7 @@ SINA.lectures["physics1-circulation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/31.jpg",
+     "src": "files/slides/physics1-circulation/31.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 31
     }
@@ -16543,7 +16543,7 @@ SINA.lectures["physics1-circulation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/32.jpg",
+     "src": "files/slides/physics1-circulation/32.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 32
     }
@@ -16578,7 +16578,7 @@ SINA.lectures["physics1-circulation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/34.jpg",
+     "src": "files/slides/physics1-circulation/34.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 34
     }
@@ -16613,7 +16613,7 @@ SINA.lectures["physics1-circulation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/35.jpg",
+     "src": "files/slides/physics1-circulation/35.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 35
     }
@@ -16648,7 +16648,7 @@ SINA.lectures["physics1-circulation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/35.jpg",
+     "src": "files/slides/physics1-circulation/35.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 35
     }
@@ -16687,7 +16687,7 @@ SINA.lectures["physics1-circulation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/37.jpg",
+     "src": "files/slides/physics1-circulation/37.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 37
     }
@@ -16740,7 +16740,7 @@ SINA.lectures["physics1-circulation"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/13.jpg",
+     "src": "files/slides/physics1-circulation/13.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 13
     }
@@ -16932,7 +16932,7 @@ SINA.lectures["physics1-circulation"] = {
    },
    "slides": [
     {
-     "src": "files/slides/physics1-circulation/29.jpg",
+     "src": "files/slides/physics1-circulation/29.webp",
      "lec": "Biophysics of the blood circulation",
      "n": 29
     }
@@ -17356,7 +17356,7 @@ SINA.lectures["physics1-respiration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/04.jpg",
+     "src": "files/slides/physics1-respiration/04.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 4
     }
@@ -17378,7 +17378,7 @@ SINA.lectures["physics1-respiration"] = {
    "why": "The conduction zone, from the upper aerodigestive tract to the terminal bronchioles, warms, dusts and humidifies the air; gas exchange is in the respiratory zone.",
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/05.jpg",
+     "src": "files/slides/physics1-respiration/05.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 5
     }
@@ -17413,7 +17413,7 @@ SINA.lectures["physics1-respiration"] = {
    "why": "A lobule is a respiratory bronchiole with several alveolar ducts opening into several alveoli.",
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/05.jpg",
+     "src": "files/slides/physics1-respiration/05.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 5
     }
@@ -17448,7 +17448,7 @@ SINA.lectures["physics1-respiration"] = {
    "why": "Inspiration requires respiratory muscle contraction; expiration is passive and slightly slower.",
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/07.jpg",
+     "src": "files/slides/physics1-respiration/07.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 7
     }
@@ -17500,7 +17500,7 @@ SINA.lectures["physics1-respiration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/08.jpg",
+     "src": "files/slides/physics1-respiration/08.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 8
     }
@@ -17518,12 +17518,12 @@ SINA.lectures["physics1-respiration"] = {
    "why": "A gas always diffuses from the compartment with the higher partial pressure to the lower one: O₂ enters the blood and CO₂ leaves it.",
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/10.jpg",
+     "src": "files/slides/physics1-respiration/10.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 10
     },
     {
-     "src": "files/slides/physics1-respiration/18.jpg",
+     "src": "files/slides/physics1-respiration/18.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 18
     }
@@ -17558,12 +17558,12 @@ SINA.lectures["physics1-respiration"] = {
    "why": "ΔPO₂ = 100 − 40 = 60 mmHg; for CO₂, 47 − 40 = 7 mmHg.",
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/10.jpg",
+     "src": "files/slides/physics1-respiration/10.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 10
     },
     {
-     "src": "files/slides/physics1-respiration/18.jpg",
+     "src": "files/slides/physics1-respiration/18.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 18
     }
@@ -17602,12 +17602,12 @@ SINA.lectures["physics1-respiration"] = {
    "why": "Φ is proportional to D·s·S·ΔP and inversely proportional to the membrane thickness e.",
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/10.jpg",
+     "src": "files/slides/physics1-respiration/10.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 10
     },
     {
-     "src": "files/slides/physics1-respiration/11.jpg",
+     "src": "files/slides/physics1-respiration/11.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 11
     }
@@ -17642,7 +17642,7 @@ SINA.lectures["physics1-respiration"] = {
    "why": "Φ is proportional to 1/e, so doubling e halves the flux.",
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/10.jpg",
+     "src": "files/slides/physics1-respiration/10.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 10
     }
@@ -17677,7 +17677,7 @@ SINA.lectures["physics1-respiration"] = {
    "why": "Both gases cross as dissolved gas; the solubility coefficient of CO₂ is about 20 times that of O₂, so CO₂ diffuses more easily.",
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/11.jpg",
+     "src": "files/slides/physics1-respiration/11.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 11
     }
@@ -17712,7 +17712,7 @@ SINA.lectures["physics1-respiration"] = {
    "why": "Because CO₂ diffuses much more easily, a diffusion disorder shows first as hypoxia, with hyperventilation lowering PaCO₂.",
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/11.jpg",
+     "src": "files/slides/physics1-respiration/11.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 11
     }
@@ -17764,7 +17764,7 @@ SINA.lectures["physics1-respiration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/12.jpg",
+     "src": "files/slides/physics1-respiration/12.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 12
     }
@@ -17803,7 +17803,7 @@ SINA.lectures["physics1-respiration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/14.jpg",
+     "src": "files/slides/physics1-respiration/14.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 14
     }
@@ -17838,7 +17838,7 @@ SINA.lectures["physics1-respiration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/15.jpg",
+     "src": "files/slides/physics1-respiration/15.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 15
     }
@@ -17860,7 +17860,7 @@ SINA.lectures["physics1-respiration"] = {
    "why": "Surfactant lowers the air-liquid surface tension, stabilizes alveolar volumes, keeps alveoli open at low volume and reduces inspiratory work.",
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/06.jpg",
+     "src": "files/slides/physics1-respiration/06.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 6
     }
@@ -17895,12 +17895,12 @@ SINA.lectures["physics1-respiration"] = {
    "why": "The alveolar floor is lined with a film produced by type II pneumocytes.",
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/06.jpg",
+     "src": "files/slides/physics1-respiration/06.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 6
     },
     {
-     "src": "files/slides/physics1-respiration/17.jpg",
+     "src": "files/slides/physics1-respiration/17.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 17
     }
@@ -17935,7 +17935,7 @@ SINA.lectures["physics1-respiration"] = {
    "why": "Without surfactant newborn alveoli cannot open and the infant cannot ventilate, leading to death if untreated.",
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/06.jpg",
+     "src": "files/slides/physics1-respiration/06.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 6
     }
@@ -17970,7 +17970,7 @@ SINA.lectures["physics1-respiration"] = {
    "why": "21 − 16.5 = 4.5 L of O₂ taken up; the exhaled air carries 4.5 L of CO₂, and nitrogen stays at 79 L.",
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/18.jpg",
+     "src": "files/slides/physics1-respiration/18.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 18
     }
@@ -18022,7 +18022,7 @@ SINA.lectures["physics1-respiration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/19.jpg",
+     "src": "files/slides/physics1-respiration/19.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 19
     }
@@ -18057,7 +18057,7 @@ SINA.lectures["physics1-respiration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/20.jpg",
+     "src": "files/slides/physics1-respiration/20.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 20
     }
@@ -18092,7 +18092,7 @@ SINA.lectures["physics1-respiration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/21.jpg",
+     "src": "files/slides/physics1-respiration/21.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 21
     }
@@ -18127,7 +18127,7 @@ SINA.lectures["physics1-respiration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/22.jpg",
+     "src": "files/slides/physics1-respiration/22.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 22
     }
@@ -18145,7 +18145,7 @@ SINA.lectures["physics1-respiration"] = {
    "why": "1.39 mL/g × 10 g = 13.9 mL of O₂ per 100 mL of blood, the maximum combined O₂.",
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/24.jpg",
+     "src": "files/slides/physics1-respiration/24.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 24
     }
@@ -18180,7 +18180,7 @@ SINA.lectures["physics1-respiration"] = {
    "why": "SO₂ = oxyHb/(oxyHb + deoxyHb) × 100; it is 95-100% in normal arterial blood.",
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/25.jpg",
+     "src": "files/slides/physics1-respiration/25.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 25
     }
@@ -18232,7 +18232,7 @@ SINA.lectures["physics1-respiration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/26.jpg",
+     "src": "files/slides/physics1-respiration/26.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 26
     }
@@ -18299,7 +18299,7 @@ SINA.lectures["physics1-respiration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/30.jpg",
+     "src": "files/slides/physics1-respiration/30.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 30
     }
@@ -18334,7 +18334,7 @@ SINA.lectures["physics1-respiration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/29.jpg",
+     "src": "files/slides/physics1-respiration/29.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 29
     }
@@ -18369,7 +18369,7 @@ SINA.lectures["physics1-respiration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/31.jpg",
+     "src": "files/slides/physics1-respiration/31.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 31
     }
@@ -18404,7 +18404,7 @@ SINA.lectures["physics1-respiration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/32.jpg",
+     "src": "files/slides/physics1-respiration/32.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 32
     }
@@ -18439,7 +18439,7 @@ SINA.lectures["physics1-respiration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/32.jpg",
+     "src": "files/slides/physics1-respiration/32.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 32
     }
@@ -18474,7 +18474,7 @@ SINA.lectures["physics1-respiration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/33.jpg",
+     "src": "files/slides/physics1-respiration/33.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 33
     }
@@ -18509,7 +18509,7 @@ SINA.lectures["physics1-respiration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/32.jpg",
+     "src": "files/slides/physics1-respiration/32.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 32
     }
@@ -18544,7 +18544,7 @@ SINA.lectures["physics1-respiration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/35.jpg",
+     "src": "files/slides/physics1-respiration/35.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 35
     }
@@ -18574,7 +18574,7 @@ SINA.lectures["physics1-respiration"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/09.jpg",
+     "src": "files/slides/physics1-respiration/09.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 9
     }
@@ -18604,7 +18604,7 @@ SINA.lectures["physics1-respiration"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/09.jpg",
+     "src": "files/slides/physics1-respiration/09.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 9
     }
@@ -18796,7 +18796,7 @@ SINA.lectures["physics1-respiration"] = {
    },
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/25.jpg",
+     "src": "files/slides/physics1-respiration/25.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 25
     }
@@ -18857,7 +18857,7 @@ SINA.lectures["physics1-respiration"] = {
    },
    "slides": [
     {
-     "src": "files/slides/physics1-respiration/16.jpg",
+     "src": "files/slides/physics1-respiration/16.webp",
      "lec": "Biophysics of respiration and gas transport",
      "n": 16
     }
@@ -19275,7 +19275,7 @@ SINA.lectures["physics1-acid-base"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base/04.jpg",
+     "src": "files/slides/physics1-acid-base/04.webp",
      "lec": "Acid-base balance",
      "n": 4
     }
@@ -19338,7 +19338,7 @@ SINA.lectures["physics1-acid-base"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base/05.jpg",
+     "src": "files/slides/physics1-acid-base/05.webp",
      "lec": "Acid-base balance",
      "n": 5
     }
@@ -19356,7 +19356,7 @@ SINA.lectures["physics1-acid-base"] = {
    "why": "Arterial pH 7.38-7.42, venous 7.36-7.41, and the range compatible with life 7.00-7.80.",
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base/16.jpg",
+     "src": "files/slides/physics1-acid-base/16.webp",
      "lec": "Acid-base balance",
      "n": 16
     }
@@ -19412,7 +19412,7 @@ SINA.lectures["physics1-acid-base"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base/17.jpg",
+     "src": "files/slides/physics1-acid-base/17.webp",
      "lec": "Acid-base balance",
      "n": 17
     }
@@ -19430,7 +19430,7 @@ SINA.lectures["physics1-acid-base"] = {
    "why": "A strong acid dissociates easily: high Ka, low pKa = −log Ka. A weak acid has low Ka and high pKa.",
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base/07.jpg",
+     "src": "files/slides/physics1-acid-base/07.webp",
      "lec": "Acid-base balance",
      "n": 7
     }
@@ -19482,7 +19482,7 @@ SINA.lectures["physics1-acid-base"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base/09.jpg",
+     "src": "files/slides/physics1-acid-base/09.webp",
      "lec": "Acid-base balance",
      "n": 9
     }
@@ -19504,7 +19504,7 @@ SINA.lectures["physics1-acid-base"] = {
    "why": "Open: H₂CO₃/HCO₃⁻, whose components change through ventilation and renal regeneration. Closed: phosphate, proteins and haemoglobin, with [A] + [B] constant.",
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base/13.jpg",
+     "src": "files/slides/physics1-acid-base/13.webp",
      "lec": "Acid-base balance",
      "n": 13
     }
@@ -19539,12 +19539,12 @@ SINA.lectures["physics1-acid-base"] = {
    "why": "H₂CO₃/HCO₃⁻ has pKa 6.1 at 37 °C; the phosphate pair has 6.82.",
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base/11.jpg",
+     "src": "files/slides/physics1-acid-base/11.webp",
      "lec": "Acid-base balance",
      "n": 11
     },
     {
-     "src": "files/slides/physics1-acid-base/13.jpg",
+     "src": "files/slides/physics1-acid-base/13.webp",
      "lec": "Acid-base balance",
      "n": 13
     }
@@ -19579,12 +19579,12 @@ SINA.lectures["physics1-acid-base"] = {
    "why": "Plasma bicarbonate is 24-28 mmol/L and arterial PCO₂ 40 ± 3 mmHg.",
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base/11.jpg",
+     "src": "files/slides/physics1-acid-base/11.webp",
      "lec": "Acid-base balance",
      "n": 11
     },
     {
-     "src": "files/slides/physics1-acid-base/12.jpg",
+     "src": "files/slides/physics1-acid-base/12.webp",
      "lec": "Acid-base balance",
      "n": 12
     }
@@ -19619,7 +19619,7 @@ SINA.lectures["physics1-acid-base"] = {
    "why": "pH = 6.1 + log [24/(0.03 × 40)] = 6.1 + log 20 = 6.1 + 1.30 ≈ 7.40.",
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base/12.jpg",
+     "src": "files/slides/physics1-acid-base/12.webp",
      "lec": "Acid-base balance",
      "n": 12
     }
@@ -19654,7 +19654,7 @@ SINA.lectures["physics1-acid-base"] = {
    "why": "pH = 6.1 + log [24/(0.03 × 80)] = 6.1 + log 10 = 7.10: acidosis from CO₂ retention.",
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base/12.jpg",
+     "src": "files/slides/physics1-acid-base/12.webp",
      "lec": "Acid-base balance",
      "n": 12
     }
@@ -19689,12 +19689,12 @@ SINA.lectures["physics1-acid-base"] = {
    "why": "[HCO₃⁻] = 0.03 × 40 × 10^(7.10 − 6.1) = 1.2 × 10 = 12 mmol/L.",
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base/26.jpg",
+     "src": "files/slides/physics1-acid-base/26.webp",
      "lec": "Acid-base balance",
      "n": 26
     },
     {
-     "src": "files/slides/physics1-acid-base/11.jpg",
+     "src": "files/slides/physics1-acid-base/11.webp",
      "lec": "Acid-base balance",
      "n": 11
     }
@@ -19729,7 +19729,7 @@ SINA.lectures["physics1-acid-base"] = {
    "why": "With a ratio of 1, log 1 = 0 and pH = pKa = 6.82; the physiological ratio of 4 gives about 7.4.",
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base/13.jpg",
+     "src": "files/slides/physics1-acid-base/13.webp",
      "lec": "Acid-base balance",
      "n": 13
     }
@@ -19768,12 +19768,12 @@ SINA.lectures["physics1-acid-base"] = {
    "why": "Closed buffers: phosphate, proteins and haemoglobin, where the total [A] + [B] stays constant.",
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base/13.jpg",
+     "src": "files/slides/physics1-acid-base/13.webp",
      "lec": "Acid-base balance",
      "n": 13
     },
     {
-     "src": "files/slides/physics1-acid-base/14.jpg",
+     "src": "files/slides/physics1-acid-base/14.webp",
      "lec": "Acid-base balance",
      "n": 14
     }
@@ -19808,7 +19808,7 @@ SINA.lectures["physics1-acid-base"] = {
    "why": "Haemoglobin is the most important erythrocyte buffer: HbH ⇌ Hb⁻ + H⁺, which is why blood buffers more than plasma.",
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base/14.jpg",
+     "src": "files/slides/physics1-acid-base/14.webp",
      "lec": "Acid-base balance",
      "n": 14
     }
@@ -19843,12 +19843,12 @@ SINA.lectures["physics1-acid-base"] = {
    "why": "Buffers act immediately, ventilation within a few minutes, and the kidney slowly, in hours to days, finalising the regulation.",
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base/18.jpg",
+     "src": "files/slides/physics1-acid-base/18.webp",
      "lec": "Acid-base balance",
      "n": 18
     },
     {
-     "src": "files/slides/physics1-acid-base/21.jpg",
+     "src": "files/slides/physics1-acid-base/21.webp",
      "lec": "Acid-base balance",
      "n": 21
     }
@@ -19883,7 +19883,7 @@ SINA.lectures["physics1-acid-base"] = {
    "why": "Central and peripheral chemoreceptors raise ventilation when PaCO₂ rises and reduce it when PaCO₂ falls.",
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base/18.jpg",
+     "src": "files/slides/physics1-acid-base/18.webp",
      "lec": "Acid-base balance",
      "n": 18
     }
@@ -19939,7 +19939,7 @@ SINA.lectures["physics1-acid-base"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base/19.jpg",
+     "src": "files/slides/physics1-acid-base/19.webp",
      "lec": "Acid-base balance",
      "n": 19
     }
@@ -19957,7 +19957,7 @@ SINA.lectures["physics1-acid-base"] = {
    "why": "Normal PCO₂ is 40 ± 3 mmHg; above 43 is hypercapnia, below 37 hypocapnia.",
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base/22.jpg",
+     "src": "files/slides/physics1-acid-base/22.webp",
      "lec": "Acid-base balance",
      "n": 22
     }
@@ -20009,7 +20009,7 @@ SINA.lectures["physics1-acid-base"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base/23.jpg",
+     "src": "files/slides/physics1-acid-base/23.webp",
      "lec": "Acid-base balance",
      "n": 23
     }
@@ -20044,7 +20044,7 @@ SINA.lectures["physics1-acid-base"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base/24.jpg",
+     "src": "files/slides/physics1-acid-base/24.webp",
      "lec": "Acid-base balance",
      "n": 24
     }
@@ -20062,12 +20062,12 @@ SINA.lectures["physics1-acid-base"] = {
    "why": "Low pH with PCO₂ above 43 mmHg and normal HCO₃⁻: an excess of volatile acid.",
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base/22.jpg",
+     "src": "files/slides/physics1-acid-base/22.webp",
      "lec": "Acid-base balance",
      "n": 22
     },
     {
-     "src": "files/slides/physics1-acid-base/32.jpg",
+     "src": "files/slides/physics1-acid-base/32.webp",
      "lec": "Acid-base balance",
      "n": 32
     }
@@ -20102,7 +20102,7 @@ SINA.lectures["physics1-acid-base"] = {
    "why": "Low pH with HCO₃⁻ below 24 mmol/L is metabolic acidosis; the low PCO₂ is hyperventilation, the short-term respiratory compensation.",
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base/34.jpg",
+     "src": "files/slides/physics1-acid-base/34.webp",
      "lec": "Acid-base balance",
      "n": 34
     }
@@ -20165,7 +20165,7 @@ SINA.lectures["physics1-acid-base"] = {
    "why": "High pH with HCO₃⁻ above 28 mmol/L is metabolic alkalosis; the raised PCO₂ is hypoventilation, which stays partial because it could cause hypoxia.",
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base/36.jpg",
+     "src": "files/slides/physics1-acid-base/36.webp",
      "lec": "Acid-base balance",
      "n": 36
     }
@@ -20200,7 +20200,7 @@ SINA.lectures["physics1-acid-base"] = {
    "why": "Hypoventilation, secondary to neurological or respiratory disorders, retains CO₂ and raises volatile acid.",
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base/32.jpg",
+     "src": "files/slides/physics1-acid-base/32.webp",
      "lec": "Acid-base balance",
      "n": 32
     }
@@ -20239,7 +20239,7 @@ SINA.lectures["physics1-acid-base"] = {
    "why": "Metabolic acidosis: excess H⁺ input, excess HCO₃⁻ elimination such as diarrhoea, or poor H⁺ elimination such as renal failure.",
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base/34.jpg",
+     "src": "files/slides/physics1-acid-base/34.webp",
      "lec": "Acid-base balance",
      "n": 34
     }
@@ -20274,7 +20274,7 @@ SINA.lectures["physics1-acid-base"] = {
    "why": "The kidney reabsorbs bicarbonate and eliminates H⁺, progressively raising HCO₃⁻.",
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base/32.jpg",
+     "src": "files/slides/physics1-acid-base/32.webp",
      "lec": "Acid-base balance",
      "n": 32
     }
@@ -20309,7 +20309,7 @@ SINA.lectures["physics1-acid-base"] = {
    "why": "The lungs compensate alkalosis by hypoventilating, but this lowers PaO₂, which limits it.",
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base/36.jpg",
+     "src": "files/slides/physics1-acid-base/36.webp",
      "lec": "Acid-base balance",
      "n": 36
     }
@@ -20361,7 +20361,7 @@ SINA.lectures["physics1-acid-base"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base/27.jpg",
+     "src": "files/slides/physics1-acid-base/27.webp",
      "lec": "Acid-base balance",
      "n": 27
     }
@@ -20396,7 +20396,7 @@ SINA.lectures["physics1-acid-base"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base/31.jpg",
+     "src": "files/slides/physics1-acid-base/31.webp",
      "lec": "Acid-base balance",
      "n": 31
     }
@@ -20595,7 +20595,7 @@ SINA.lectures["physics1-acid-base"] = {
    },
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base/32.jpg",
+     "src": "files/slides/physics1-acid-base/32.webp",
      "lec": "Acid-base balance",
      "n": 32
     }
@@ -20726,7 +20726,7 @@ SINA.lectures["physics1-acid-base"] = {
    },
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base/19.jpg",
+     "src": "files/slides/physics1-acid-base/19.webp",
      "lec": "Acid-base balance",
      "n": 19
     }
@@ -20954,7 +20954,7 @@ SINA.lectures["physics1-convection"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physics1-convection/04.jpg",
+     "src": "files/slides/physics1-convection/04.webp",
      "lec": "Convection",
      "n": 4
     }
@@ -20984,7 +20984,7 @@ SINA.lectures["physics1-convection"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physics1-convection/05.jpg",
+     "src": "files/slides/physics1-convection/05.webp",
      "lec": "Convection",
      "n": 5
     }
@@ -21014,12 +21014,12 @@ SINA.lectures["physics1-convection"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physics1-convection/06.jpg",
+     "src": "files/slides/physics1-convection/06.webp",
      "lec": "Convection",
      "n": 6
     },
     {
-     "src": "files/slides/physics1-convection/07.jpg",
+     "src": "files/slides/physics1-convection/07.webp",
      "lec": "Convection",
      "n": 7
     }
@@ -21049,12 +21049,12 @@ SINA.lectures["physics1-convection"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physics1-convection/08.jpg",
+     "src": "files/slides/physics1-convection/08.webp",
      "lec": "Convection",
      "n": 8
     },
     {
-     "src": "files/slides/physics1-convection/09.jpg",
+     "src": "files/slides/physics1-convection/09.webp",
      "lec": "Convection",
      "n": 9
     }
@@ -21084,7 +21084,7 @@ SINA.lectures["physics1-convection"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physics1-convection/10.jpg",
+     "src": "files/slides/physics1-convection/10.webp",
      "lec": "Convection",
      "n": 10
     }
@@ -21114,7 +21114,7 @@ SINA.lectures["physics1-convection"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physics1-convection/12.jpg",
+     "src": "files/slides/physics1-convection/12.webp",
      "lec": "Convection",
      "n": 12
     }
@@ -21144,7 +21144,7 @@ SINA.lectures["physics1-convection"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physics1-convection/13.jpg",
+     "src": "files/slides/physics1-convection/13.webp",
      "lec": "Convection",
      "n": 13
     }
@@ -21174,12 +21174,12 @@ SINA.lectures["physics1-convection"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physics1-convection/14.jpg",
+     "src": "files/slides/physics1-convection/14.webp",
      "lec": "Convection",
      "n": 14
     },
     {
-     "src": "files/slides/physics1-convection/18.jpg",
+     "src": "files/slides/physics1-convection/18.webp",
      "lec": "Convection",
      "n": 18
     }
@@ -21209,12 +21209,12 @@ SINA.lectures["physics1-convection"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physics1-convection/17.jpg",
+     "src": "files/slides/physics1-convection/17.webp",
      "lec": "Convection",
      "n": 17
     },
     {
-     "src": "files/slides/physics1-convection/18.jpg",
+     "src": "files/slides/physics1-convection/18.webp",
      "lec": "Convection",
      "n": 18
     }
@@ -21244,12 +21244,12 @@ SINA.lectures["physics1-convection"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physics1-convection/21.jpg",
+     "src": "files/slides/physics1-convection/21.webp",
      "lec": "Convection",
      "n": 21
     },
     {
-     "src": "files/slides/physics1-convection/22.jpg",
+     "src": "files/slides/physics1-convection/22.webp",
      "lec": "Convection",
      "n": 22
     }
@@ -21279,7 +21279,7 @@ SINA.lectures["physics1-convection"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physics1-convection/22.jpg",
+     "src": "files/slides/physics1-convection/22.webp",
      "lec": "Convection",
      "n": 22
     }
@@ -21309,12 +21309,12 @@ SINA.lectures["physics1-convection"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physics1-convection/24.jpg",
+     "src": "files/slides/physics1-convection/24.webp",
      "lec": "Convection",
      "n": 24
     },
     {
-     "src": "files/slides/physics1-convection/25.jpg",
+     "src": "files/slides/physics1-convection/25.webp",
      "lec": "Convection",
      "n": 25
     }
@@ -21344,7 +21344,7 @@ SINA.lectures["physics1-convection"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physics1-convection/23.jpg",
+     "src": "files/slides/physics1-convection/23.webp",
      "lec": "Convection",
      "n": 23
     }
@@ -21374,7 +21374,7 @@ SINA.lectures["physics1-convection"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physics1-convection/25.jpg",
+     "src": "files/slides/physics1-convection/25.webp",
      "lec": "Convection",
      "n": 25
     }
@@ -21404,7 +21404,7 @@ SINA.lectures["physics1-convection"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physics1-convection/28.jpg",
+     "src": "files/slides/physics1-convection/28.webp",
      "lec": "Convection",
      "n": 28
     }
@@ -21434,7 +21434,7 @@ SINA.lectures["physics1-convection"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physics1-convection/29.jpg",
+     "src": "files/slides/physics1-convection/29.webp",
      "lec": "Convection",
      "n": 29
     }
@@ -21559,7 +21559,7 @@ SINA.lectures["physics1-bioelectric"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physics1-bioelectric/05.jpg",
+     "src": "files/slides/physics1-bioelectric/05.webp",
      "lec": "Bioelectric potentials",
      "n": 5
     }
@@ -21589,7 +21589,7 @@ SINA.lectures["physics1-bioelectric"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physics1-bioelectric/06.jpg",
+     "src": "files/slides/physics1-bioelectric/06.webp",
      "lec": "Bioelectric potentials",
      "n": 6
     }
@@ -21619,7 +21619,7 @@ SINA.lectures["physics1-bioelectric"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physics1-bioelectric/07.jpg",
+     "src": "files/slides/physics1-bioelectric/07.webp",
      "lec": "Bioelectric potentials",
      "n": 7
     }
@@ -21649,12 +21649,12 @@ SINA.lectures["physics1-bioelectric"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physics1-bioelectric/10.jpg",
+     "src": "files/slides/physics1-bioelectric/10.webp",
      "lec": "Bioelectric potentials",
      "n": 10
     },
     {
-     "src": "files/slides/physics1-bioelectric/13.jpg",
+     "src": "files/slides/physics1-bioelectric/13.webp",
      "lec": "Bioelectric potentials",
      "n": 13
     }
@@ -21684,7 +21684,7 @@ SINA.lectures["physics1-bioelectric"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physics1-bioelectric/11.jpg",
+     "src": "files/slides/physics1-bioelectric/11.webp",
      "lec": "Bioelectric potentials",
      "n": 11
     }
@@ -21714,17 +21714,17 @@ SINA.lectures["physics1-bioelectric"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physics1-bioelectric/10.jpg",
+     "src": "files/slides/physics1-bioelectric/10.webp",
      "lec": "Bioelectric potentials",
      "n": 10
     },
     {
-     "src": "files/slides/physics1-bioelectric/12.jpg",
+     "src": "files/slides/physics1-bioelectric/12.webp",
      "lec": "Bioelectric potentials",
      "n": 12
     },
     {
-     "src": "files/slides/physics1-bioelectric/13.jpg",
+     "src": "files/slides/physics1-bioelectric/13.webp",
      "lec": "Bioelectric potentials",
      "n": 13
     }
@@ -21754,12 +21754,12 @@ SINA.lectures["physics1-bioelectric"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physics1-bioelectric/09.jpg",
+     "src": "files/slides/physics1-bioelectric/09.webp",
      "lec": "Bioelectric potentials",
      "n": 9
     },
     {
-     "src": "files/slides/physics1-bioelectric/15.jpg",
+     "src": "files/slides/physics1-bioelectric/15.webp",
      "lec": "Bioelectric potentials",
      "n": 15
     }
@@ -21789,7 +21789,7 @@ SINA.lectures["physics1-bioelectric"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physics1-bioelectric/15.jpg",
+     "src": "files/slides/physics1-bioelectric/15.webp",
      "lec": "Bioelectric potentials",
      "n": 15
     }
@@ -21819,12 +21819,12 @@ SINA.lectures["physics1-bioelectric"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physics1-bioelectric/09.jpg",
+     "src": "files/slides/physics1-bioelectric/09.webp",
      "lec": "Bioelectric potentials",
      "n": 9
     },
     {
-     "src": "files/slides/physics1-bioelectric/15.jpg",
+     "src": "files/slides/physics1-bioelectric/15.webp",
      "lec": "Bioelectric potentials",
      "n": 15
     }
@@ -21854,7 +21854,7 @@ SINA.lectures["physics1-bioelectric"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physics1-bioelectric/20.jpg",
+     "src": "files/slides/physics1-bioelectric/20.webp",
      "lec": "Bioelectric potentials",
      "n": 20
     }
@@ -21884,12 +21884,12 @@ SINA.lectures["physics1-bioelectric"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physics1-bioelectric/18.jpg",
+     "src": "files/slides/physics1-bioelectric/18.webp",
      "lec": "Bioelectric potentials",
      "n": 18
     },
     {
-     "src": "files/slides/physics1-bioelectric/20.jpg",
+     "src": "files/slides/physics1-bioelectric/20.webp",
      "lec": "Bioelectric potentials",
      "n": 20
     }
@@ -21986,12 +21986,12 @@ SINA.lectures["physics1-exercises"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physics1-exercises/02.jpg",
+     "src": "files/slides/physics1-exercises/02.webp",
      "lec": "Physics exercises",
      "n": 2
     },
     {
-     "src": "files/slides/physics1-exercises/03.jpg",
+     "src": "files/slides/physics1-exercises/03.webp",
      "lec": "Physics exercises",
      "n": 3
     }
@@ -22021,12 +22021,12 @@ SINA.lectures["physics1-exercises"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physics1-exercises/04.jpg",
+     "src": "files/slides/physics1-exercises/04.webp",
      "lec": "Physics exercises",
      "n": 4
     },
     {
-     "src": "files/slides/physics1-exercises/05.jpg",
+     "src": "files/slides/physics1-exercises/05.webp",
      "lec": "Physics exercises",
      "n": 5
     }
@@ -22056,17 +22056,17 @@ SINA.lectures["physics1-exercises"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physics1-exercises/06.jpg",
+     "src": "files/slides/physics1-exercises/06.webp",
      "lec": "Physics exercises",
      "n": 6
     },
     {
-     "src": "files/slides/physics1-exercises/07.jpg",
+     "src": "files/slides/physics1-exercises/07.webp",
      "lec": "Physics exercises",
      "n": 7
     },
     {
-     "src": "files/slides/physics1-exercises/08.jpg",
+     "src": "files/slides/physics1-exercises/08.webp",
      "lec": "Physics exercises",
      "n": 8
     }
@@ -22096,12 +22096,12 @@ SINA.lectures["physics1-exercises"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physics1-exercises/08.jpg",
+     "src": "files/slides/physics1-exercises/08.webp",
      "lec": "Physics exercises",
      "n": 8
     },
     {
-     "src": "files/slides/physics1-exercises/09.jpg",
+     "src": "files/slides/physics1-exercises/09.webp",
      "lec": "Physics exercises",
      "n": 9
     }
@@ -22131,7 +22131,7 @@ SINA.lectures["physics1-exercises"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physics1-exercises/10.jpg",
+     "src": "files/slides/physics1-exercises/10.webp",
      "lec": "Physics exercises",
      "n": 10
     }
@@ -22161,12 +22161,12 @@ SINA.lectures["physics1-exercises"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physics1-exercises/10.jpg",
+     "src": "files/slides/physics1-exercises/10.webp",
      "lec": "Physics exercises",
      "n": 10
     },
     {
-     "src": "files/slides/physics1-exercises/11.jpg",
+     "src": "files/slides/physics1-exercises/11.webp",
      "lec": "Physics exercises",
      "n": 11
     }
@@ -22256,7 +22256,7 @@ SINA.lectures["physics1-acid-base-exercises"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base-exercises/03.jpg",
+     "src": "files/slides/physics1-acid-base-exercises/03.webp",
      "lec": "Acid-base exercises",
      "n": 3
     }
@@ -22286,7 +22286,7 @@ SINA.lectures["physics1-acid-base-exercises"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base-exercises/03.jpg",
+     "src": "files/slides/physics1-acid-base-exercises/03.webp",
      "lec": "Acid-base exercises",
      "n": 3
     }
@@ -22316,7 +22316,7 @@ SINA.lectures["physics1-acid-base-exercises"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base-exercises/03.jpg",
+     "src": "files/slides/physics1-acid-base-exercises/03.webp",
      "lec": "Acid-base exercises",
      "n": 3
     }
@@ -22346,7 +22346,7 @@ SINA.lectures["physics1-acid-base-exercises"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base-exercises/04.jpg",
+     "src": "files/slides/physics1-acid-base-exercises/04.webp",
      "lec": "Acid-base exercises",
      "n": 4
     }
@@ -22376,12 +22376,12 @@ SINA.lectures["physics1-acid-base-exercises"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base-exercises/05.jpg",
+     "src": "files/slides/physics1-acid-base-exercises/05.webp",
      "lec": "Acid-base exercises",
      "n": 5
     },
     {
-     "src": "files/slides/physics1-acid-base-exercises/06.jpg",
+     "src": "files/slides/physics1-acid-base-exercises/06.webp",
      "lec": "Acid-base exercises",
      "n": 6
     }
@@ -22411,7 +22411,7 @@ SINA.lectures["physics1-acid-base-exercises"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physics1-acid-base-exercises/07.jpg",
+     "src": "files/slides/physics1-acid-base-exercises/07.webp",
      "lec": "Acid-base exercises",
      "n": 7
     }

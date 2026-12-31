@@ -33,12 +33,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-intro-neuro/26.jpg",
+      "src": "files/slides/physio-intro-neuro/26.webp",
       "lec": "Introduction to neurophysiology",
       "n": 26
      },
      {
-      "src": "files/slides/physio-intro-neuro/28.jpg",
+      "src": "files/slides/physio-intro-neuro/28.webp",
       "lec": "Introduction to neurophysiology",
       "n": 28
      }
@@ -62,7 +62,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-intro-neuro/28.jpg",
+      "src": "files/slides/physio-intro-neuro/28.webp",
       "lec": "Introduction to neurophysiology",
       "n": 28
      }
@@ -86,12 +86,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-intro-neuro/27.jpg",
+      "src": "files/slides/physio-intro-neuro/27.webp",
       "lec": "Introduction to neurophysiology",
       "n": 27
      },
      {
-      "src": "files/slides/physio-intro-neuro/28.jpg",
+      "src": "files/slides/physio-intro-neuro/28.webp",
       "lec": "Introduction to neurophysiology",
       "n": 28
      }
@@ -115,7 +115,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-intro-neuro/29.jpg",
+      "src": "files/slides/physio-intro-neuro/29.webp",
       "lec": "Introduction to neurophysiology",
       "n": 29
      }
@@ -158,12 +158,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-neurons/72.jpg",
+      "src": "files/slides/physio-neurons/72.webp",
       "lec": "Neurons and electrical communication",
       "n": 72
      },
      {
-      "src": "files/slides/physio-neurons/70.jpg",
+      "src": "files/slides/physio-neurons/70.webp",
       "lec": "Neurons and electrical communication",
       "n": 70
      }
@@ -187,22 +187,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-neurons/51.jpg",
+      "src": "files/slides/physio-neurons/51.webp",
       "lec": "Neurons and electrical communication",
       "n": 51
      },
      {
-      "src": "files/slides/physio-neurons/71.jpg",
+      "src": "files/slides/physio-neurons/71.webp",
       "lec": "Neurons and electrical communication",
       "n": 71
      },
      {
-      "src": "files/slides/physio-neurons/48.jpg",
+      "src": "files/slides/physio-neurons/48.webp",
       "lec": "Neurons and electrical communication",
       "n": 48
      },
      {
-      "src": "files/slides/physio-neurons/70.jpg",
+      "src": "files/slides/physio-neurons/70.webp",
       "lec": "Neurons and electrical communication",
       "n": 70
      }
@@ -226,7 +226,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-neurons/89.jpg",
+      "src": "files/slides/physio-neurons/89.webp",
       "lec": "Neurons and electrical communication",
       "n": 89
      }
@@ -250,12 +250,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-neurons/81.jpg",
+      "src": "files/slides/physio-neurons/81.webp",
       "lec": "Neurons and electrical communication",
       "n": 81
      },
      {
-      "src": "files/slides/physio-neurons/78.jpg",
+      "src": "files/slides/physio-neurons/78.webp",
       "lec": "Neurons and electrical communication",
       "n": 78
      }
@@ -279,17 +279,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-myotatic/17.jpg",
+      "src": "files/slides/physio-myotatic/17.webp",
       "lec": "The myotatic reflexes",
       "n": 17
      },
      {
-      "src": "files/slides/physio-myotatic/47.jpg",
+      "src": "files/slides/physio-myotatic/47.webp",
       "lec": "The myotatic reflexes",
       "n": 47
      },
      {
-      "src": "files/slides/physio-myotatic/28.jpg",
+      "src": "files/slides/physio-myotatic/28.webp",
       "lec": "The myotatic reflexes",
       "n": 28
      }
@@ -331,12 +331,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-myotatic/17.jpg",
+      "src": "files/slides/physio-myotatic/17.webp",
       "lec": "The myotatic reflexes",
       "n": 17
      },
      {
-      "src": "files/slides/physio-myotatic/47.jpg",
+      "src": "files/slides/physio-myotatic/47.webp",
       "lec": "The myotatic reflexes",
       "n": 47
      }
@@ -360,12 +360,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-myotatic/21.jpg",
+      "src": "files/slides/physio-myotatic/21.webp",
       "lec": "The myotatic reflexes",
       "n": 21
      },
      {
-      "src": "files/slides/physio-myotatic/47.jpg",
+      "src": "files/slides/physio-myotatic/47.webp",
       "lec": "The myotatic reflexes",
       "n": 47
      }
@@ -389,22 +389,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-myotatic/49.jpg",
+      "src": "files/slides/physio-myotatic/49.webp",
       "lec": "The myotatic reflexes",
       "n": 49
      },
      {
-      "src": "files/slides/physio-myotatic/51.jpg",
+      "src": "files/slides/physio-myotatic/51.webp",
       "lec": "The myotatic reflexes",
       "n": 51
      },
      {
-      "src": "files/slides/physio-myotatic/28.jpg",
+      "src": "files/slides/physio-myotatic/28.webp",
       "lec": "The myotatic reflexes",
       "n": 28
      },
      {
-      "src": "files/slides/physio-myotatic/47.jpg",
+      "src": "files/slides/physio-myotatic/47.webp",
       "lec": "The myotatic reflexes",
       "n": 47
      }
@@ -428,17 +428,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-myotatic/28.jpg",
+      "src": "files/slides/physio-myotatic/28.webp",
       "lec": "The myotatic reflexes",
       "n": 28
      },
      {
-      "src": "files/slides/physio-myotatic/29.jpg",
+      "src": "files/slides/physio-myotatic/29.webp",
       "lec": "The myotatic reflexes",
       "n": 29
      },
      {
-      "src": "files/slides/physio-myotatic/42.jpg",
+      "src": "files/slides/physio-myotatic/42.webp",
       "lec": "The myotatic reflexes",
       "n": 42
      }
@@ -462,12 +462,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-myotatic/47.jpg",
+      "src": "files/slides/physio-myotatic/47.webp",
       "lec": "The myotatic reflexes",
       "n": 47
      },
      {
-      "src": "files/slides/physio-myotatic/53.jpg",
+      "src": "files/slides/physio-myotatic/53.webp",
       "lec": "The myotatic reflexes",
       "n": 53
      }
@@ -510,12 +510,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-muscle-1/27.jpg",
+      "src": "files/slides/physio-muscle-1/27.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 27
      },
      {
-      "src": "files/slides/physio-muscle-1/19.jpg",
+      "src": "files/slides/physio-muscle-1/19.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 19
      }
@@ -539,22 +539,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-muscle-2/37.jpg",
+      "src": "files/slides/physio-muscle-2/37.webp",
       "lec": "Muscle physiology, part II",
       "n": 84
      },
      {
-      "src": "files/slides/physio-muscle-2/11.jpg",
+      "src": "files/slides/physio-muscle-2/11.webp",
       "lec": "Muscle physiology, part II",
       "n": 58
      },
      {
-      "src": "files/slides/physio-muscle-1/49.jpg",
+      "src": "files/slides/physio-muscle-1/49.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 49
      },
      {
-      "src": "files/slides/physio-muscle-1/32.jpg",
+      "src": "files/slides/physio-muscle-1/32.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 32
      }
@@ -578,27 +578,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-muscle-1/45.jpg",
+      "src": "files/slides/physio-muscle-1/45.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 45
      },
      {
-      "src": "files/slides/physio-muscle-1/46.jpg",
+      "src": "files/slides/physio-muscle-1/46.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 46
      },
      {
-      "src": "files/slides/physio-muscle-1/49.jpg",
+      "src": "files/slides/physio-muscle-1/49.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 49
      },
      {
-      "src": "files/slides/physio-muscle-1/27.jpg",
+      "src": "files/slides/physio-muscle-1/27.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 27
      },
      {
-      "src": "files/slides/physio-muscle-1/05.jpg",
+      "src": "files/slides/physio-muscle-1/05.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 5
      }
@@ -622,7 +622,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-muscle-2/37.jpg",
+      "src": "files/slides/physio-muscle-2/37.webp",
       "lec": "Muscle physiology, part II",
       "n": 84
      }
@@ -646,22 +646,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-muscle-1/39.jpg",
+      "src": "files/slides/physio-muscle-1/39.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 39
      },
      {
-      "src": "files/slides/physio-muscle-1/32.jpg",
+      "src": "files/slides/physio-muscle-1/32.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 32
      },
      {
-      "src": "files/slides/physio-muscle-1/36.jpg",
+      "src": "files/slides/physio-muscle-1/36.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 36
      },
      {
-      "src": "files/slides/physio-muscle-1/22.jpg",
+      "src": "files/slides/physio-muscle-1/22.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 22
      }
@@ -704,17 +704,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-stress/10.jpg",
+      "src": "files/slides/physio-stress/10.webp",
       "lec": "Physiology of stress",
       "n": 10
      },
      {
-      "src": "files/slides/physio-stress/11.jpg",
+      "src": "files/slides/physio-stress/11.webp",
       "lec": "Physiology of stress",
       "n": 11
      },
      {
-      "src": "files/slides/physio-stress/13.jpg",
+      "src": "files/slides/physio-stress/13.webp",
       "lec": "Physiology of stress",
       "n": 13
      }
@@ -738,17 +738,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-intro-neuro/40.jpg",
+      "src": "files/slides/physio-intro-neuro/40.webp",
       "lec": "Introduction to neurophysiology",
       "n": 40
      },
      {
-      "src": "files/slides/physio-stress/15.jpg",
+      "src": "files/slides/physio-stress/15.webp",
       "lec": "Physiology of stress",
       "n": 15
      },
      {
-      "src": "files/slides/physio-stress/17.jpg",
+      "src": "files/slides/physio-stress/17.webp",
       "lec": "Physiology of stress",
       "n": 17
      }
@@ -772,12 +772,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-stress/15.jpg",
+      "src": "files/slides/physio-stress/15.webp",
       "lec": "Physiology of stress",
       "n": 15
      },
      {
-      "src": "files/slides/physio-stress/36.jpg",
+      "src": "files/slides/physio-stress/36.webp",
       "lec": "Physiology of stress",
       "n": 36
      }
@@ -801,17 +801,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-stress/18.jpg",
+      "src": "files/slides/physio-stress/18.webp",
       "lec": "Physiology of stress",
       "n": 18
      },
      {
-      "src": "files/slides/physio-stress/23.jpg",
+      "src": "files/slides/physio-stress/23.webp",
       "lec": "Physiology of stress",
       "n": 23
      },
      {
-      "src": "files/slides/physio-stress/17.jpg",
+      "src": "files/slides/physio-stress/17.webp",
       "lec": "Physiology of stress",
       "n": 17
      }
@@ -835,12 +835,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-stress/05.jpg",
+      "src": "files/slides/physio-stress/05.webp",
       "lec": "Physiology of stress",
       "n": 5
      },
      {
-      "src": "files/slides/physio-stress/27.jpg",
+      "src": "files/slides/physio-stress/27.webp",
       "lec": "Physiology of stress",
       "n": 27
      }
@@ -882,22 +882,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-vision/13.jpg",
+      "src": "files/slides/physio-vision/13.webp",
       "lec": "Physiology of vision, 2025-2026 slides",
       "n": 13
      },
      {
-      "src": "files/slides/physio-vision/14.jpg",
+      "src": "files/slides/physio-vision/14.webp",
       "lec": "Physiology of vision, 2025-2026 slides",
       "n": 14
      },
      {
-      "src": "files/slides/physio-vision/15.jpg",
+      "src": "files/slides/physio-vision/15.webp",
       "lec": "Physiology of vision, 2025-2026 slides",
       "n": 15
      },
      {
-      "src": "files/slides/physio-vision/25.jpg",
+      "src": "files/slides/physio-vision/25.webp",
       "lec": "Physiology of vision, 2025-2026 slides",
       "n": 25
      }
@@ -921,12 +921,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-vision/12.jpg",
+      "src": "files/slides/physio-vision/12.webp",
       "lec": "Physiology of vision, 2025-2026 slides",
       "n": 12
      },
      {
-      "src": "files/slides/physio-vision/23.jpg",
+      "src": "files/slides/physio-vision/23.webp",
       "lec": "Physiology of vision, 2025-2026 slides",
       "n": 23
      }
@@ -950,12 +950,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-vision/14.jpg",
+      "src": "files/slides/physio-vision/14.webp",
       "lec": "Physiology of vision, 2025-2026 slides",
       "n": 14
      },
      {
-      "src": "files/slides/physio-vision/09.jpg",
+      "src": "files/slides/physio-vision/09.webp",
       "lec": "Physiology of vision, 2025-2026 slides",
       "n": 9
      }
@@ -979,7 +979,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-vision/23.jpg",
+      "src": "files/slides/physio-vision/23.webp",
       "lec": "Physiology of vision, 2025-2026 slides",
       "n": 23
      }
@@ -1003,12 +1003,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-vision/24.jpg",
+      "src": "files/slides/physio-vision/24.webp",
       "lec": "Physiology of vision, 2025-2026 slides",
       "n": 24
      },
      {
-      "src": "files/slides/physio-vision/23.jpg",
+      "src": "files/slides/physio-vision/23.webp",
       "lec": "Physiology of vision, 2025-2026 slides",
       "n": 23
      }
@@ -1051,22 +1051,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-hearing/05.jpg",
+      "src": "files/slides/physio-hearing/05.webp",
       "lec": "Physiology of hearing",
       "n": 5
      },
      {
-      "src": "files/slides/physio-hearing/06.jpg",
+      "src": "files/slides/physio-hearing/06.webp",
       "lec": "Physiology of hearing",
       "n": 6
      },
      {
-      "src": "files/slides/physio-hearing/08.jpg",
+      "src": "files/slides/physio-hearing/08.webp",
       "lec": "Physiology of hearing",
       "n": 8
      },
      {
-      "src": "files/slides/physio-hearing/11.jpg",
+      "src": "files/slides/physio-hearing/11.webp",
       "lec": "Physiology of hearing",
       "n": 11
      }
@@ -1090,22 +1090,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-hearing/07.jpg",
+      "src": "files/slides/physio-hearing/07.webp",
       "lec": "Physiology of hearing",
       "n": 7
      },
      {
-      "src": "files/slides/physio-hearing/05.jpg",
+      "src": "files/slides/physio-hearing/05.webp",
       "lec": "Physiology of hearing",
       "n": 5
      },
      {
-      "src": "files/slides/physio-hearing/11.jpg",
+      "src": "files/slides/physio-hearing/11.webp",
       "lec": "Physiology of hearing",
       "n": 11
      },
      {
-      "src": "files/slides/physio-hearing/12.jpg",
+      "src": "files/slides/physio-hearing/12.webp",
       "lec": "Physiology of hearing",
       "n": 12
      }
@@ -1129,12 +1129,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-hearing/11.jpg",
+      "src": "files/slides/physio-hearing/11.webp",
       "lec": "Physiology of hearing",
       "n": 11
      },
      {
-      "src": "files/slides/physio-hearing/08.jpg",
+      "src": "files/slides/physio-hearing/08.webp",
       "lec": "Physiology of hearing",
       "n": 8
      }
@@ -1158,17 +1158,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-hearing/12.jpg",
+      "src": "files/slides/physio-hearing/12.webp",
       "lec": "Physiology of hearing",
       "n": 12
      },
      {
-      "src": "files/slides/physio-hearing/13.jpg",
+      "src": "files/slides/physio-hearing/13.webp",
       "lec": "Physiology of hearing",
       "n": 13
      },
      {
-      "src": "files/slides/physio-hearing/07.jpg",
+      "src": "files/slides/physio-hearing/07.webp",
       "lec": "Physiology of hearing",
       "n": 7
      }
@@ -1192,7 +1192,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-vision/09.jpg",
+      "src": "files/slides/physio-vision/09.webp",
       "lec": "Physiology of vision, 2025-2026 slides",
       "n": 9
      }
@@ -1234,17 +1234,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-taste-smell/23.jpg",
+      "src": "files/slides/physio-taste-smell/23.webp",
       "lec": "Taste and olfaction",
       "n": 22
      },
      {
-      "src": "files/slides/physio-taste-smell/19.jpg",
+      "src": "files/slides/physio-taste-smell/19.webp",
       "lec": "Taste and olfaction",
       "n": 18
      },
      {
-      "src": "files/slides/physio-taste-smell/17.jpg",
+      "src": "files/slides/physio-taste-smell/17.webp",
       "lec": "Taste and olfaction",
       "n": 16
      }
@@ -1268,17 +1268,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-taste-smell/14.jpg",
+      "src": "files/slides/physio-taste-smell/14.webp",
       "lec": "Taste and olfaction",
       "n": 13
      },
      {
-      "src": "files/slides/physio-taste-smell/15.jpg",
+      "src": "files/slides/physio-taste-smell/15.webp",
       "lec": "Taste and olfaction",
       "n": 14
      },
      {
-      "src": "files/slides/physio-taste-smell/09.jpg",
+      "src": "files/slides/physio-taste-smell/09.webp",
       "lec": "Taste and olfaction",
       "n": 8
      }
@@ -1302,17 +1302,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-taste-smell/19.jpg",
+      "src": "files/slides/physio-taste-smell/19.webp",
       "lec": "Taste and olfaction",
       "n": 18
      },
      {
-      "src": "files/slides/physio-taste-smell/17.jpg",
+      "src": "files/slides/physio-taste-smell/17.webp",
       "lec": "Taste and olfaction",
       "n": 16
      },
      {
-      "src": "files/slides/physio-taste-smell/25.jpg",
+      "src": "files/slides/physio-taste-smell/25.webp",
       "lec": "Taste and olfaction",
       "n": 24
      }
@@ -1336,12 +1336,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-taste-smell/21.jpg",
+      "src": "files/slides/physio-taste-smell/21.webp",
       "lec": "Taste and olfaction",
       "n": 20
      },
      {
-      "src": "files/slides/physio-taste-smell/12.jpg",
+      "src": "files/slides/physio-taste-smell/12.webp",
       "lec": "Taste and olfaction",
       "n": 11
      }
@@ -1365,7 +1365,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-taste-smell/22.jpg",
+      "src": "files/slides/physio-taste-smell/22.webp",
       "lec": "Taste and olfaction",
       "n": 21
      }

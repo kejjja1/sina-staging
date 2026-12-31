@@ -33,22 +33,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-intro/15.jpg",
+      "src": "files/slides/physio-renal-intro/15.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 15
      },
      {
-      "src": "files/slides/physio-renal-intro/16.jpg",
+      "src": "files/slides/physio-renal-intro/16.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 16
      },
      {
-      "src": "files/slides/physio-renal-intro/09.jpg",
+      "src": "files/slides/physio-renal-intro/09.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 9
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/25.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/25.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 25
      }
@@ -72,12 +72,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-intro/06.jpg",
+      "src": "files/slides/physio-renal-intro/06.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 6
      },
      {
-      "src": "files/slides/physio-renal-intro/05.jpg",
+      "src": "files/slides/physio-renal-intro/05.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 5
      }
@@ -101,17 +101,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-intro/16.jpg",
+      "src": "files/slides/physio-renal-intro/16.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 16
      },
      {
-      "src": "files/slides/physio-renal-intro/15.jpg",
+      "src": "files/slides/physio-renal-intro/15.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 15
      },
      {
-      "src": "files/slides/physio-renal-intro/09.jpg",
+      "src": "files/slides/physio-renal-intro/09.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 9
      }
@@ -135,17 +135,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-intro/16.jpg",
+      "src": "files/slides/physio-renal-intro/16.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 16
      },
      {
-      "src": "files/slides/physio-renal-intro/15.jpg",
+      "src": "files/slides/physio-renal-intro/15.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 15
      },
      {
-      "src": "files/slides/physio-renal-intro/09.jpg",
+      "src": "files/slides/physio-renal-intro/09.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 9
      }
@@ -169,22 +169,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-intro/17.jpg",
+      "src": "files/slides/physio-renal-intro/17.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 17
      },
      {
-      "src": "files/slides/physio-renal-intro/09.jpg",
+      "src": "files/slides/physio-renal-intro/09.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 9
      },
      {
-      "src": "files/slides/physio-renal-intro/06.jpg",
+      "src": "files/slides/physio-renal-intro/06.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 6
      },
      {
-      "src": "files/slides/physio-renal-onsite/09.jpg",
+      "src": "files/slides/physio-renal-onsite/09.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 9
      }
@@ -228,17 +228,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-nephron/20.jpg",
+      "src": "files/slides/physio-renal-nephron/20.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 20
      },
      {
-      "src": "files/slides/physio-renal-reabs/17.jpg",
+      "src": "files/slides/physio-renal-reabs/17.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 17
      },
      {
-      "src": "files/slides/physio-renal-reabs/37.jpg",
+      "src": "files/slides/physio-renal-reabs/37.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 37
      }
@@ -262,17 +262,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-nephron/23.jpg",
+      "src": "files/slides/physio-renal-nephron/23.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 23
      },
      {
-      "src": "files/slides/physio-renal-nephron/21.jpg",
+      "src": "files/slides/physio-renal-nephron/21.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 21
      },
      {
-      "src": "files/slides/physio-renal-onsite/15.jpg",
+      "src": "files/slides/physio-renal-onsite/15.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 15
      }
@@ -296,27 +296,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-reabs/16.jpg",
+      "src": "files/slides/physio-renal-reabs/16.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 16
      },
      {
-      "src": "files/slides/physio-renal-nephron/23.jpg",
+      "src": "files/slides/physio-renal-nephron/23.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 23
      },
      {
-      "src": "files/slides/physio-renal-reabs/37.jpg",
+      "src": "files/slides/physio-renal-reabs/37.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 37
      },
      {
-      "src": "files/slides/physio-renal-reabs/39.jpg",
+      "src": "files/slides/physio-renal-reabs/39.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 39
      },
      {
-      "src": "files/slides/physio-renal-nephron/13.jpg",
+      "src": "files/slides/physio-renal-nephron/13.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 13
      }
@@ -340,17 +340,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-onsite/15.jpg",
+      "src": "files/slides/physio-renal-onsite/15.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 15
      },
      {
-      "src": "files/slides/physio-renal-nephron/23.jpg",
+      "src": "files/slides/physio-renal-nephron/23.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 23
      },
      {
-      "src": "files/slides/physio-renal-nephron/20.jpg",
+      "src": "files/slides/physio-renal-nephron/20.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 20
      }
@@ -374,12 +374,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-onsite/15.jpg",
+      "src": "files/slides/physio-renal-onsite/15.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 15
      },
      {
-      "src": "files/slides/physio-renal-nephron/17.jpg",
+      "src": "files/slides/physio-renal-nephron/17.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 17
      }
@@ -423,22 +423,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-reabs/14.jpg",
+      "src": "files/slides/physio-renal-reabs/14.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 14
      },
      {
-      "src": "files/slides/physio-renal-nephron/09.jpg",
+      "src": "files/slides/physio-renal-nephron/09.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 9
      },
      {
-      "src": "files/slides/physio-renal-nephron/20.jpg",
+      "src": "files/slides/physio-renal-nephron/20.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 20
      },
      {
-      "src": "files/slides/physio-bioen-atp/18.jpg",
+      "src": "files/slides/physio-bioen-atp/18.webp",
       "lec": "Bioenergetics 4: ATP as energy source",
       "n": 18
      }
@@ -462,12 +462,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-reabs/13.jpg",
+      "src": "files/slides/physio-renal-reabs/13.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 13
      },
      {
-      "src": "files/slides/physio-renal-reabs/14.jpg",
+      "src": "files/slides/physio-renal-reabs/14.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 14
      }
@@ -491,17 +491,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-atp/18.jpg",
+      "src": "files/slides/physio-bioen-atp/18.webp",
       "lec": "Bioenergetics 4: ATP as energy source",
       "n": 18
      },
      {
-      "src": "files/slides/physio-renal-reabs/10.jpg",
+      "src": "files/slides/physio-renal-reabs/10.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 10
      },
      {
-      "src": "files/slides/physio-renal-reabs/14.jpg",
+      "src": "files/slides/physio-renal-reabs/14.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 14
      }
@@ -525,27 +525,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-reabs/15.jpg",
+      "src": "files/slides/physio-renal-reabs/15.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 15
      },
      {
-      "src": "files/slides/physio-bioen-atp/18.jpg",
+      "src": "files/slides/physio-bioen-atp/18.webp",
       "lec": "Bioenergetics 4: ATP as energy source",
       "n": 18
      },
      {
-      "src": "files/slides/physio-renal-reabs/39.jpg",
+      "src": "files/slides/physio-renal-reabs/39.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 39
      },
      {
-      "src": "files/slides/physio-renal-reabs/37.jpg",
+      "src": "files/slides/physio-renal-reabs/37.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 37
      },
      {
-      "src": "files/slides/physio-renal-nephron/20.jpg",
+      "src": "files/slides/physio-renal-nephron/20.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 20
      }
@@ -569,17 +569,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-atp/18.jpg",
+      "src": "files/slides/physio-bioen-atp/18.webp",
       "lec": "Bioenergetics 4: ATP as energy source",
       "n": 18
      },
      {
-      "src": "files/slides/physio-renal-reabs/14.jpg",
+      "src": "files/slides/physio-renal-reabs/14.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 14
      },
      {
-      "src": "files/slides/physio-bioen-balance/16.jpg",
+      "src": "files/slides/physio-bioen-balance/16.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 16
      }
@@ -622,22 +622,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-onsite/07.jpg",
+      "src": "files/slides/physio-renal-onsite/07.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 7
      },
      {
-      "src": "files/slides/physio-renal-onsite/05.jpg",
+      "src": "files/slides/physio-renal-onsite/05.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 5
      },
      {
-      "src": "files/slides/physio-renal-onsite/18.jpg",
+      "src": "files/slides/physio-renal-onsite/18.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 18
      },
      {
-      "src": "files/slides/physio-renal-onsite/19.jpg",
+      "src": "files/slides/physio-renal-onsite/19.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 19
      }
@@ -661,22 +661,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-onsite/18.jpg",
+      "src": "files/slides/physio-renal-onsite/18.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 18
      },
      {
-      "src": "files/slides/physio-renal-onsite/07.jpg",
+      "src": "files/slides/physio-renal-onsite/07.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 7
      },
      {
-      "src": "files/slides/physio-renal-onsite/11.jpg",
+      "src": "files/slides/physio-renal-onsite/11.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-renal/05.jpg",
+      "src": "files/slides/biochem-renal/05.webp",
       "lec": "Renal biochemical exploration",
       "n": 5
      }
@@ -700,22 +700,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-onsite/09.jpg",
+      "src": "files/slides/physio-renal-onsite/09.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 9
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/25.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/25.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 25
      },
      {
-      "src": "files/slides/physio-renal-onsite/19.jpg",
+      "src": "files/slides/physio-renal-onsite/19.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 19
      },
      {
-      "src": "files/slides/physio-renal-onsite/10.jpg",
+      "src": "files/slides/physio-renal-onsite/10.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 10
      }
@@ -739,22 +739,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-gfr-reg/25.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/25.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 25
      },
      {
-      "src": "files/slides/physio-renal-onsite/11.jpg",
+      "src": "files/slides/physio-renal-onsite/11.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 11
      },
      {
-      "src": "files/slides/physio-renal-onsite/13.jpg",
+      "src": "files/slides/physio-renal-onsite/13.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 13
      },
      {
-      "src": "files/slides/physio-renal-onsite/10.jpg",
+      "src": "files/slides/physio-renal-onsite/10.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 10
      }
@@ -778,17 +778,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-onsite/09.jpg",
+      "src": "files/slides/physio-renal-onsite/09.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 9
      },
      {
-      "src": "files/slides/physio-renal-onsite/10.jpg",
+      "src": "files/slides/physio-renal-onsite/10.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 10
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/25.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/25.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 25
      }
@@ -832,12 +832,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-intro/15.jpg",
+      "src": "files/slides/physio-bioen-intro/15.webp",
       "lec": "Bioenergetics 1: introduction",
       "n": 15
      },
      {
-      "src": "files/slides/physio-bioen-intro/14.jpg",
+      "src": "files/slides/physio-bioen-intro/14.webp",
       "lec": "Bioenergetics 1: introduction",
       "n": 14
      }
@@ -861,17 +861,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-onsite/44.jpg",
+      "src": "files/slides/physio-bioen-onsite/44.webp",
       "lec": "Bioenergetics 7: on-site revision (appetite and nutrients)",
       "n": 44
      },
      {
-      "src": "files/slides/physio-bioen-intro/14.jpg",
+      "src": "files/slides/physio-bioen-intro/14.webp",
       "lec": "Bioenergetics 1: introduction",
       "n": 14
      },
      {
-      "src": "files/slides/physio-bioen-intro/07.jpg",
+      "src": "files/slides/physio-bioen-intro/07.webp",
       "lec": "Bioenergetics 1: introduction",
       "n": 7
      }
@@ -895,22 +895,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-lipids/03.jpg",
+      "src": "files/slides/physio-bioen-lipids/03.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 3
      },
      {
-      "src": "files/slides/physio-bioen-lipids/04.jpg",
+      "src": "files/slides/physio-bioen-lipids/04.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 4
      },
      {
-      "src": "files/slides/physio-bioen-lipids/13.jpg",
+      "src": "files/slides/physio-bioen-lipids/13.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 13
      },
      {
-      "src": "files/slides/physio-bioen-intro/15.jpg",
+      "src": "files/slides/physio-bioen-intro/15.webp",
       "lec": "Bioenergetics 1: introduction",
       "n": 15
      }
@@ -934,27 +934,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-intro/04.jpg",
+      "src": "files/slides/physio-bioen-intro/04.webp",
       "lec": "Bioenergetics 1: introduction",
       "n": 4
      },
      {
-      "src": "files/slides/physio-bioen-intro/08.jpg",
+      "src": "files/slides/physio-bioen-intro/08.webp",
       "lec": "Bioenergetics 1: introduction",
       "n": 8
      },
      {
-      "src": "files/slides/physio-bioen-intro/11.jpg",
+      "src": "files/slides/physio-bioen-intro/11.webp",
       "lec": "Bioenergetics 1: introduction",
       "n": 11
      },
      {
-      "src": "files/slides/physio-bioen-regulation/36.jpg",
+      "src": "files/slides/physio-bioen-regulation/36.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 36
      },
      {
-      "src": "files/slides/physio-bioen-regulation/13.jpg",
+      "src": "files/slides/physio-bioen-regulation/13.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 13
      }
@@ -978,12 +978,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-intro/15.jpg",
+      "src": "files/slides/physio-bioen-intro/15.webp",
       "lec": "Bioenergetics 1: introduction",
       "n": 15
      },
      {
-      "src": "files/slides/physio-bioen-intro/17.jpg",
+      "src": "files/slides/physio-bioen-intro/17.webp",
       "lec": "Bioenergetics 1: introduction",
       "n": 17
      }
@@ -1025,17 +1025,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-regulation/40.jpg",
+      "src": "files/slides/physio-bioen-regulation/40.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 40
      },
      {
-      "src": "files/slides/physio-bioen-regulation/37.jpg",
+      "src": "files/slides/physio-bioen-regulation/37.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 37
      },
      {
-      "src": "files/slides/physio-bioen-regulation/10.jpg",
+      "src": "files/slides/physio-bioen-regulation/10.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 10
      }
@@ -1059,17 +1059,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-regulation/32.jpg",
+      "src": "files/slides/physio-bioen-regulation/32.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 32
      },
      {
-      "src": "files/slides/physio-bioen-regulation/40.jpg",
+      "src": "files/slides/physio-bioen-regulation/40.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 40
      },
      {
-      "src": "files/slides/physio-bioen-regulation/17.jpg",
+      "src": "files/slides/physio-bioen-regulation/17.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 17
      }
@@ -1093,12 +1093,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-regulation/40.jpg",
+      "src": "files/slides/physio-bioen-regulation/40.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 40
      },
      {
-      "src": "files/slides/physio-bioen-regulation/36.jpg",
+      "src": "files/slides/physio-bioen-regulation/36.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 36
      }
@@ -1122,22 +1122,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-regulation/39.jpg",
+      "src": "files/slides/physio-bioen-regulation/39.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 39
      },
      {
-      "src": "files/slides/physio-bioen-regulation/37.jpg",
+      "src": "files/slides/physio-bioen-regulation/37.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 37
      },
      {
-      "src": "files/slides/physio-bioen-regulation/40.jpg",
+      "src": "files/slides/physio-bioen-regulation/40.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 40
      },
      {
-      "src": "files/slides/physio-bioen-regulation/36.jpg",
+      "src": "files/slides/physio-bioen-regulation/36.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 36
      }
@@ -1161,22 +1161,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-regulation/08.jpg",
+      "src": "files/slides/physio-bioen-regulation/08.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 8
      },
      {
-      "src": "files/slides/physio-bioen-regulation/09.jpg",
+      "src": "files/slides/physio-bioen-regulation/09.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 9
      },
      {
-      "src": "files/slides/physio-bioen-regulation/06.jpg",
+      "src": "files/slides/physio-bioen-regulation/06.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 6
      },
      {
-      "src": "files/slides/physio-bioen-lipids/03.jpg",
+      "src": "files/slides/physio-bioen-lipids/03.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 3
      }
@@ -1218,12 +1218,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-lipids/07.jpg",
+      "src": "files/slides/physio-bioen-lipids/07.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 7
      },
      {
-      "src": "files/slides/physio-bioen-lipids/14.jpg",
+      "src": "files/slides/physio-bioen-lipids/14.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 14
      }
@@ -1247,12 +1247,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-lipids/03.jpg",
+      "src": "files/slides/physio-bioen-lipids/03.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 3
      },
      {
-      "src": "files/slides/physio-bioen-lipids/13.jpg",
+      "src": "files/slides/physio-bioen-lipids/13.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 13
      }
@@ -1276,12 +1276,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-lipids/14.jpg",
+      "src": "files/slides/physio-bioen-lipids/14.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 14
      },
      {
-      "src": "files/slides/physio-bioen-lipids/10.jpg",
+      "src": "files/slides/physio-bioen-lipids/10.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 10
      }
@@ -1305,12 +1305,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-lipids/14.jpg",
+      "src": "files/slides/physio-bioen-lipids/14.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 14
      },
      {
-      "src": "files/slides/physio-bioen-lipids/10.jpg",
+      "src": "files/slides/physio-bioen-lipids/10.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 10
      }
@@ -1334,12 +1334,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-lipids/02.jpg",
+      "src": "files/slides/physio-bioen-lipids/02.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 2
      },
      {
-      "src": "files/slides/physio-bioen-lipids/03.jpg",
+      "src": "files/slides/physio-bioen-lipids/03.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 3
      }
@@ -1382,17 +1382,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-atp/20.jpg",
+      "src": "files/slides/physio-bioen-atp/20.webp",
       "lec": "Bioenergetics 4: ATP as energy source",
       "n": 20
      },
      {
-      "src": "files/slides/physio-bioen-atp/15.jpg",
+      "src": "files/slides/physio-bioen-atp/15.webp",
       "lec": "Bioenergetics 4: ATP as energy source",
       "n": 15
      },
      {
-      "src": "files/slides/physio-bioen-atp/19.jpg",
+      "src": "files/slides/physio-bioen-atp/19.webp",
       "lec": "Bioenergetics 4: ATP as energy source",
       "n": 19
      }
@@ -1416,22 +1416,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-atp/14.jpg",
+      "src": "files/slides/physio-bioen-atp/14.webp",
       "lec": "Bioenergetics 4: ATP as energy source",
       "n": 14
      },
      {
-      "src": "files/slides/physio-bioen-atp/15.jpg",
+      "src": "files/slides/physio-bioen-atp/15.webp",
       "lec": "Bioenergetics 4: ATP as energy source",
       "n": 15
      },
      {
-      "src": "files/slides/physio-bioen-atp/19.jpg",
+      "src": "files/slides/physio-bioen-atp/19.webp",
       "lec": "Bioenergetics 4: ATP as energy source",
       "n": 19
      },
      {
-      "src": "files/slides/physio-bioen-atp/13.jpg",
+      "src": "files/slides/physio-bioen-atp/13.webp",
       "lec": "Bioenergetics 4: ATP as energy source",
       "n": 13
      }
@@ -1455,12 +1455,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-atp/20.jpg",
+      "src": "files/slides/physio-bioen-atp/20.webp",
       "lec": "Bioenergetics 4: ATP as energy source",
       "n": 20
      },
      {
-      "src": "files/slides/physio-bioen-atp/19.jpg",
+      "src": "files/slides/physio-bioen-atp/19.webp",
       "lec": "Bioenergetics 4: ATP as energy source",
       "n": 19
      }
@@ -1484,12 +1484,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-intro/05.jpg",
+      "src": "files/slides/physio-renal-intro/05.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 5
      },
      {
-      "src": "files/slides/physio-renal-intro/06.jpg",
+      "src": "files/slides/physio-renal-intro/06.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 6
      }
@@ -1513,7 +1513,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-atp/13.jpg",
+      "src": "files/slides/physio-bioen-atp/13.webp",
       "lec": "Bioenergetics 4: ATP as energy source",
       "n": 13
      }
@@ -1556,22 +1556,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-balance/03.jpg",
+      "src": "files/slides/physio-bioen-balance/03.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 3
      },
      {
-      "src": "files/slides/physio-bioen-balance/02.jpg",
+      "src": "files/slides/physio-bioen-balance/02.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 2
      },
      {
-      "src": "files/slides/physio-bioen-balance/05.jpg",
+      "src": "files/slides/physio-bioen-balance/05.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 5
      },
      {
-      "src": "files/slides/physio-bioen-balance/04.jpg",
+      "src": "files/slides/physio-bioen-balance/04.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 4
      }
@@ -1595,12 +1595,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-balance/05.jpg",
+      "src": "files/slides/physio-bioen-balance/05.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 5
      },
      {
-      "src": "files/slides/physio-bioen-regulation/14.jpg",
+      "src": "files/slides/physio-bioen-regulation/14.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 14
      }
@@ -1624,17 +1624,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-regulation/35.jpg",
+      "src": "files/slides/physio-bioen-regulation/35.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 35
      },
      {
-      "src": "files/slides/physio-bioen-balance/02.jpg",
+      "src": "files/slides/physio-bioen-balance/02.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 2
      },
      {
-      "src": "files/slides/physio-bioen-balance/03.jpg",
+      "src": "files/slides/physio-bioen-balance/03.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 3
      }
@@ -1658,12 +1658,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-balance/05.jpg",
+      "src": "files/slides/physio-bioen-balance/05.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 5
      },
      {
-      "src": "files/slides/physio-bioen-balance/04.jpg",
+      "src": "files/slides/physio-bioen-balance/04.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 4
      }
@@ -1687,22 +1687,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-balance/07.jpg",
+      "src": "files/slides/physio-bioen-balance/07.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 7
      },
      {
-      "src": "files/slides/physio-bioen-balance/08.jpg",
+      "src": "files/slides/physio-bioen-balance/08.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 8
      },
      {
-      "src": "files/slides/physio-bioen-balance/03.jpg",
+      "src": "files/slides/physio-bioen-balance/03.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 3
      },
      {
-      "src": "files/slides/physio-bioen-balance/14.jpg",
+      "src": "files/slides/physio-bioen-balance/14.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 14
      }
@@ -1745,27 +1745,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-balance/24.jpg",
+      "src": "files/slides/physio-bioen-balance/24.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 24
      },
      {
-      "src": "files/slides/physio-bioen-onsite/26.jpg",
+      "src": "files/slides/physio-bioen-onsite/26.webp",
       "lec": "Bioenergetics 7: on-site revision (appetite and nutrients)",
       "n": 26
      },
      {
-      "src": "files/slides/physio-bioen-balance/14.jpg",
+      "src": "files/slides/physio-bioen-balance/14.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 14
      },
      {
-      "src": "files/slides/physio-bioen-balance/18.jpg",
+      "src": "files/slides/physio-bioen-balance/18.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 18
      },
      {
-      "src": "files/slides/physio-bioen-balance/32.jpg",
+      "src": "files/slides/physio-bioen-balance/32.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 32
      }
@@ -1789,22 +1789,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-balance/32.jpg",
+      "src": "files/slides/physio-bioen-balance/32.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 32
      },
      {
-      "src": "files/slides/physio-bioen-balance/27.jpg",
+      "src": "files/slides/physio-bioen-balance/27.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 27
      },
      {
-      "src": "files/slides/physio-bioen-onsite/08.jpg",
+      "src": "files/slides/physio-bioen-onsite/08.webp",
       "lec": "Bioenergetics 7: on-site revision (appetite and nutrients)",
       "n": 8
      },
      {
-      "src": "files/slides/physio-bioen-onsite/26.jpg",
+      "src": "files/slides/physio-bioen-onsite/26.webp",
       "lec": "Bioenergetics 7: on-site revision (appetite and nutrients)",
       "n": 26
      }
@@ -1828,22 +1828,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-balance/32.jpg",
+      "src": "files/slides/physio-bioen-balance/32.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 32
      },
      {
-      "src": "files/slides/physio-bioen-onsite/08.jpg",
+      "src": "files/slides/physio-bioen-onsite/08.webp",
       "lec": "Bioenergetics 7: on-site revision (appetite and nutrients)",
       "n": 8
      },
      {
-      "src": "files/slides/physio-bioen-onsite/20.jpg",
+      "src": "files/slides/physio-bioen-onsite/20.webp",
       "lec": "Bioenergetics 7: on-site revision (appetite and nutrients)",
       "n": 20
      },
      {
-      "src": "files/slides/physio-bioen-balance/23.jpg",
+      "src": "files/slides/physio-bioen-balance/23.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 23
      }
@@ -1867,17 +1867,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-onsite/30.jpg",
+      "src": "files/slides/physio-bioen-onsite/30.webp",
       "lec": "Bioenergetics 7: on-site revision (appetite and nutrients)",
       "n": 30
      },
      {
-      "src": "files/slides/physio-bioen-balance/32.jpg",
+      "src": "files/slides/physio-bioen-balance/32.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 32
      },
      {
-      "src": "files/slides/physio-bioen-balance/16.jpg",
+      "src": "files/slides/physio-bioen-balance/16.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 16
      }
@@ -1901,27 +1901,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-onsite/26.jpg",
+      "src": "files/slides/physio-bioen-onsite/26.webp",
       "lec": "Bioenergetics 7: on-site revision (appetite and nutrients)",
       "n": 26
      },
      {
-      "src": "files/slides/physio-bioen-balance/25.jpg",
+      "src": "files/slides/physio-bioen-balance/25.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 25
      },
      {
-      "src": "files/slides/physio-bioen-balance/32.jpg",
+      "src": "files/slides/physio-bioen-balance/32.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 32
      },
      {
-      "src": "files/slides/physio-bioen-balance/14.jpg",
+      "src": "files/slides/physio-bioen-balance/14.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 14
      },
      {
-      "src": "files/slides/physio-bioen-onsite/18.jpg",
+      "src": "files/slides/physio-bioen-onsite/18.webp",
       "lec": "Bioenergetics 7: on-site revision (appetite and nutrients)",
       "n": 18
      }

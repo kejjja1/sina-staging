@@ -26,12 +26,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-case-gi-bleeding/28.jpg",
+      "src": "files/slides/fa-case-gi-bleeding/28.webp",
       "lec": "Case study: massive upper GI bleeding",
       "n": 28
      },
      {
-      "src": "files/slides/fa-case-gi-bleeding/27.jpg",
+      "src": "files/slides/fa-case-gi-bleeding/27.webp",
       "lec": "Case study: massive upper GI bleeding",
       "n": 27
      }
@@ -73,12 +73,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-case-gi-bleeding/28.jpg",
+      "src": "files/slides/fa-case-gi-bleeding/28.webp",
       "lec": "Case study: massive upper GI bleeding",
       "n": 28
      },
      {
-      "src": "files/slides/fa-case-gi-bleeding/27.jpg",
+      "src": "files/slides/fa-case-gi-bleeding/27.webp",
       "lec": "Case study: massive upper GI bleeding",
       "n": 27
      }
@@ -120,17 +120,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-case-gi-bleeding/27.jpg",
+      "src": "files/slides/fa-case-gi-bleeding/27.webp",
       "lec": "Case study: massive upper GI bleeding",
       "n": 27
      },
      {
-      "src": "files/slides/fa-case-gi-bleeding/12.jpg",
+      "src": "files/slides/fa-case-gi-bleeding/12.webp",
       "lec": "Case study: massive upper GI bleeding",
       "n": 12
      },
      {
-      "src": "files/slides/fa-case-gi-bleeding/20.jpg",
+      "src": "files/slides/fa-case-gi-bleeding/20.webp",
       "lec": "Case study: massive upper GI bleeding",
       "n": 20
      }
@@ -172,27 +172,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-case-gi-bleeding/20.jpg",
+      "src": "files/slides/fa-case-gi-bleeding/20.webp",
       "lec": "Case study: massive upper GI bleeding",
       "n": 20
      },
      {
-      "src": "files/slides/fa-case-gi-bleeding/21.jpg",
+      "src": "files/slides/fa-case-gi-bleeding/21.webp",
       "lec": "Case study: massive upper GI bleeding",
       "n": 21
      },
      {
-      "src": "files/slides/fa-case-gi-bleeding/17.jpg",
+      "src": "files/slides/fa-case-gi-bleeding/17.webp",
       "lec": "Case study: massive upper GI bleeding",
       "n": 17
      },
      {
-      "src": "files/slides/fa-case-gi-bleeding/10.jpg",
+      "src": "files/slides/fa-case-gi-bleeding/10.webp",
       "lec": "Case study: massive upper GI bleeding",
       "n": 10
      },
      {
-      "src": "files/slides/fa-case-gi-bleeding/11.jpg",
+      "src": "files/slides/fa-case-gi-bleeding/11.webp",
       "lec": "Case study: massive upper GI bleeding",
       "n": 11
      }
@@ -234,22 +234,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-case-gi-bleeding/25.jpg",
+      "src": "files/slides/fa-case-gi-bleeding/25.webp",
       "lec": "Case study: massive upper GI bleeding",
       "n": 25
      },
      {
-      "src": "files/slides/fa-case-gi-bleeding/05.jpg",
+      "src": "files/slides/fa-case-gi-bleeding/05.webp",
       "lec": "Case study: massive upper GI bleeding",
       "n": 5
      },
      {
-      "src": "files/slides/fa-digestive/19.jpg",
+      "src": "files/slides/fa-digestive/19.webp",
       "lec": "Digestive and nutrition function",
       "n": 19
      },
      {
-      "src": "files/slides/fa-renal/34.jpg",
+      "src": "files/slides/fa-renal/34.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 34
      }
@@ -285,17 +285,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-case-dyspnea/34.jpg",
+      "src": "files/slides/fa-case-dyspnea/34.webp",
       "lec": "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)",
       "n": 34
      },
      {
-      "src": "files/slides/fa-case-dyspnea/35.jpg",
+      "src": "files/slides/fa-case-dyspnea/35.webp",
       "lec": "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)",
       "n": 35
      },
      {
-      "src": "files/slides/fa-case-dyspnea/44.jpg",
+      "src": "files/slides/fa-case-dyspnea/44.webp",
       "lec": "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)",
       "n": 44
      }
@@ -337,22 +337,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-case-dyspnea/39.jpg",
+      "src": "files/slides/fa-case-dyspnea/39.webp",
       "lec": "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)",
       "n": 39
      },
      {
-      "src": "files/slides/fa-case-dyspnea/41.jpg",
+      "src": "files/slides/fa-case-dyspnea/41.webp",
       "lec": "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)",
       "n": 41
      },
      {
-      "src": "files/slides/fa-respiratory/38.jpg",
+      "src": "files/slides/fa-respiratory/38.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 38
      },
      {
-      "src": "files/slides/fa-respiratory/42.jpg",
+      "src": "files/slides/fa-respiratory/42.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 42
      }
@@ -394,22 +394,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-case-dyspnea/29.jpg",
+      "src": "files/slides/fa-case-dyspnea/29.webp",
       "lec": "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)",
       "n": 29
      },
      {
-      "src": "files/slides/fa-case-dyspnea/39.jpg",
+      "src": "files/slides/fa-case-dyspnea/39.webp",
       "lec": "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)",
       "n": 39
      },
      {
-      "src": "files/slides/fa-case-dyspnea/11.jpg",
+      "src": "files/slides/fa-case-dyspnea/11.webp",
       "lec": "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)",
       "n": 11
      },
      {
-      "src": "files/slides/fa-case-dyspnea/12.jpg",
+      "src": "files/slides/fa-case-dyspnea/12.webp",
       "lec": "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)",
       "n": 12
      }
@@ -451,22 +451,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-case-dyspnea/59.jpg",
+      "src": "files/slides/fa-case-dyspnea/59.webp",
       "lec": "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)",
       "n": 59
      },
      {
-      "src": "files/slides/fa-endocrine/35.jpg",
+      "src": "files/slides/fa-endocrine/35.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 35
      },
      {
-      "src": "files/slides/fa-case-dyspnea/34.jpg",
+      "src": "files/slides/fa-case-dyspnea/34.webp",
       "lec": "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)",
       "n": 34
      },
      {
-      "src": "files/slides/fa-neural-26/31.jpg",
+      "src": "files/slides/fa-neural-26/31.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 31
      }
@@ -508,12 +508,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-case-dyspnea/22.jpg",
+      "src": "files/slides/fa-case-dyspnea/22.webp",
       "lec": "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)",
       "n": 22
      },
      {
-      "src": "files/slides/fa-case-dyspnea/09.jpg",
+      "src": "files/slides/fa-case-dyspnea/09.webp",
       "lec": "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)",
       "n": 9
      }
@@ -549,27 +549,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-neural-26/29.jpg",
+      "src": "files/slides/fa-neural-26/29.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 29
      },
      {
-      "src": "files/slides/fa-neural-26/30.jpg",
+      "src": "files/slides/fa-neural-26/30.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 30
      },
      {
-      "src": "files/slides/fa-neural-26/31.jpg",
+      "src": "files/slides/fa-neural-26/31.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 31
      },
      {
-      "src": "files/slides/fa-neural-26/33.jpg",
+      "src": "files/slides/fa-neural-26/33.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 33
      },
      {
-      "src": "files/slides/fa-neural-26/43.jpg",
+      "src": "files/slides/fa-neural-26/43.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 43
      }
@@ -611,22 +611,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-neural-26/40.jpg",
+      "src": "files/slides/fa-neural-26/40.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 40
      },
      {
-      "src": "files/slides/fa-neural-26/17.jpg",
+      "src": "files/slides/fa-neural-26/17.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 17
      },
      {
-      "src": "files/slides/fa-neural-26/42.jpg",
+      "src": "files/slides/fa-neural-26/42.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 42
      },
      {
-      "src": "files/slides/fa-neural-26/43.jpg",
+      "src": "files/slides/fa-neural-26/43.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 43
      }
@@ -668,27 +668,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-neural-26/46.jpg",
+      "src": "files/slides/fa-neural-26/46.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 46
      },
      {
-      "src": "files/slides/fa-neural-26/44.jpg",
+      "src": "files/slides/fa-neural-26/44.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 44
      },
      {
-      "src": "files/slides/fa-neural-26/18.jpg",
+      "src": "files/slides/fa-neural-26/18.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 18
      },
      {
-      "src": "files/slides/fa-neural-26/40.jpg",
+      "src": "files/slides/fa-neural-26/40.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 40
      },
      {
-      "src": "files/slides/fa-neural-26/42.jpg",
+      "src": "files/slides/fa-neural-26/42.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 42
      }
@@ -730,22 +730,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-neural-26/39.jpg",
+      "src": "files/slides/fa-neural-26/39.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 39
      },
      {
-      "src": "files/slides/fa-neural-26/33.jpg",
+      "src": "files/slides/fa-neural-26/33.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 33
      },
      {
-      "src": "files/slides/fa-neural-26/40.jpg",
+      "src": "files/slides/fa-neural-26/40.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 40
      },
      {
-      "src": "files/slides/fa-neural-26/19.jpg",
+      "src": "files/slides/fa-neural-26/19.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 19
      }
@@ -781,17 +781,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-cardiovascular-26/32.jpg",
+      "src": "files/slides/fa-cardiovascular-26/32.webp",
       "lec": "Cardiovascular function: shock",
       "n": 32
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/33.jpg",
+      "src": "files/slides/fa-cardiovascular-26/33.webp",
       "lec": "Cardiovascular function: shock",
       "n": 33
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/31.jpg",
+      "src": "files/slides/fa-cardiovascular-26/31.webp",
       "lec": "Cardiovascular function: shock",
       "n": 31
      }
@@ -833,17 +833,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-cardiovascular-26/38.jpg",
+      "src": "files/slides/fa-cardiovascular-26/38.webp",
       "lec": "Cardiovascular function: shock",
       "n": 38
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/40.jpg",
+      "src": "files/slides/fa-cardiovascular-26/40.webp",
       "lec": "Cardiovascular function: shock",
       "n": 40
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/41.jpg",
+      "src": "files/slides/fa-cardiovascular-26/41.webp",
       "lec": "Cardiovascular function: shock",
       "n": 41
      }
@@ -885,22 +885,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-cardiovascular-26/34.jpg",
+      "src": "files/slides/fa-cardiovascular-26/34.webp",
       "lec": "Cardiovascular function: shock",
       "n": 34
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/41.jpg",
+      "src": "files/slides/fa-cardiovascular-26/41.webp",
       "lec": "Cardiovascular function: shock",
       "n": 41
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/31.jpg",
+      "src": "files/slides/fa-cardiovascular-26/31.webp",
       "lec": "Cardiovascular function: shock",
       "n": 31
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/36.jpg",
+      "src": "files/slides/fa-cardiovascular-26/36.webp",
       "lec": "Cardiovascular function: shock",
       "n": 36
      }
@@ -942,27 +942,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-cardiovascular-26/38.jpg",
+      "src": "files/slides/fa-cardiovascular-26/38.webp",
       "lec": "Cardiovascular function: shock",
       "n": 38
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/41.jpg",
+      "src": "files/slides/fa-cardiovascular-26/41.webp",
       "lec": "Cardiovascular function: shock",
       "n": 41
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/31.jpg",
+      "src": "files/slides/fa-cardiovascular-26/31.webp",
       "lec": "Cardiovascular function: shock",
       "n": 31
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/34.jpg",
+      "src": "files/slides/fa-cardiovascular-26/34.webp",
       "lec": "Cardiovascular function: shock",
       "n": 34
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/36.jpg",
+      "src": "files/slides/fa-cardiovascular-26/36.webp",
       "lec": "Cardiovascular function: shock",
       "n": 36
      }
@@ -1004,22 +1004,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-bleeding/06.jpg",
+      "src": "files/slides/fa-bleeding/06.webp",
       "lec": "Bleeding",
       "n": 6
      },
      {
-      "src": "files/slides/fa-bleeding/02.jpg",
+      "src": "files/slides/fa-bleeding/02.webp",
       "lec": "Bleeding",
       "n": 2
      },
      {
-      "src": "files/slides/fa-bleeding/08.jpg",
+      "src": "files/slides/fa-bleeding/08.webp",
       "lec": "Bleeding",
       "n": 8
      },
      {
-      "src": "files/slides/fa-protection/08.jpg",
+      "src": "files/slides/fa-protection/08.webp",
       "lec": "Protection and alert",
       "n": 8
      }
@@ -1055,12 +1055,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-trauma-burns/26.jpg",
+      "src": "files/slides/fa-trauma-burns/26.webp",
       "lec": "Trauma injuries and burns",
       "n": 26
      },
      {
-      "src": "files/slides/fa-trauma-burns/25.jpg",
+      "src": "files/slides/fa-trauma-burns/25.webp",
       "lec": "Trauma injuries and burns",
       "n": 25
      }
@@ -1102,12 +1102,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-trauma-burns/27.jpg",
+      "src": "files/slides/fa-trauma-burns/27.webp",
       "lec": "Trauma injuries and burns",
       "n": 27
      },
      {
-      "src": "files/slides/fa-trauma-burns/25.jpg",
+      "src": "files/slides/fa-trauma-burns/25.webp",
       "lec": "Trauma injuries and burns",
       "n": 25
      }
@@ -1143,17 +1143,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-protection/26.jpg",
+      "src": "files/slides/fa-protection/26.webp",
       "lec": "Protection and alert",
       "n": 26
      },
      {
-      "src": "files/slides/fa-protection/24.jpg",
+      "src": "files/slides/fa-protection/24.webp",
       "lec": "Protection and alert",
       "n": 24
      },
      {
-      "src": "files/slides/fa-respiratory/65.jpg",
+      "src": "files/slides/fa-respiratory/65.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 65
      }
@@ -1195,22 +1195,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-renal/53.jpg",
+      "src": "files/slides/fa-renal/53.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 53
      },
      {
-      "src": "files/slides/fa-renal/55.jpg",
+      "src": "files/slides/fa-renal/55.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 55
      },
      {
-      "src": "files/slides/fa-renal/54.jpg",
+      "src": "files/slides/fa-renal/54.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 54
      },
      {
-      "src": "files/slides/fa-renal/51.jpg",
+      "src": "files/slides/fa-renal/51.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 51
      }
@@ -1252,27 +1252,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-renal/36.jpg",
+      "src": "files/slides/fa-renal/36.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 36
      },
      {
-      "src": "files/slides/fa-renal/32.jpg",
+      "src": "files/slides/fa-renal/32.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 32
      },
      {
-      "src": "files/slides/fa-renal/38.jpg",
+      "src": "files/slides/fa-renal/38.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 38
      },
      {
-      "src": "files/slides/fa-renal/34.jpg",
+      "src": "files/slides/fa-renal/34.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 34
      },
      {
-      "src": "files/slides/fa-renal/48.jpg",
+      "src": "files/slides/fa-renal/48.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 48
      }
@@ -1314,17 +1314,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-renal/40.jpg",
+      "src": "files/slides/fa-renal/40.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 40
      },
      {
-      "src": "files/slides/fa-renal/52.jpg",
+      "src": "files/slides/fa-renal/52.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 52
      },
      {
-      "src": "files/slides/fa-case-dyspnea/19.jpg",
+      "src": "files/slides/fa-case-dyspnea/19.webp",
       "lec": "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)",
       "n": 19
      }
@@ -1366,32 +1366,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-renal/51.jpg",
+      "src": "files/slides/fa-renal/51.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 51
      },
      {
-      "src": "files/slides/fa-renal/50.jpg",
+      "src": "files/slides/fa-renal/50.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 50
      },
      {
-      "src": "files/slides/fa-renal/52.jpg",
+      "src": "files/slides/fa-renal/52.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 52
      },
      {
-      "src": "files/slides/fa-renal/47.jpg",
+      "src": "files/slides/fa-renal/47.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 47
      },
      {
-      "src": "files/slides/fa-renal/31.jpg",
+      "src": "files/slides/fa-renal/31.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 31
      },
      {
-      "src": "files/slides/fa-renal/34.jpg",
+      "src": "files/slides/fa-renal/34.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 34
      }
@@ -1427,17 +1427,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-endocrine/42.jpg",
+      "src": "files/slides/fa-endocrine/42.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 42
      },
      {
-      "src": "files/slides/fa-endocrine/40.jpg",
+      "src": "files/slides/fa-endocrine/40.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 40
      },
      {
-      "src": "files/slides/fa-endocrine/41.jpg",
+      "src": "files/slides/fa-endocrine/41.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 41
      }
@@ -1479,22 +1479,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-endocrine/29.jpg",
+      "src": "files/slides/fa-endocrine/29.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 29
      },
      {
-      "src": "files/slides/fa-endocrine/31.jpg",
+      "src": "files/slides/fa-endocrine/31.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 31
      },
      {
-      "src": "files/slides/fa-case-dyspnea/55.jpg",
+      "src": "files/slides/fa-case-dyspnea/55.webp",
       "lec": "Case studies: acute dyspnoea (asthma, pulmonary oedema, DKA)",
       "n": 55
      },
      {
-      "src": "files/slides/fa-endocrine/30.jpg",
+      "src": "files/slides/fa-endocrine/30.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 30
      }
@@ -1536,22 +1536,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-immune/31.jpg",
+      "src": "files/slides/fa-immune/31.webp",
       "lec": "Immune function",
       "n": 31
      },
      {
-      "src": "files/slides/fa-immune/32.jpg",
+      "src": "files/slides/fa-immune/32.webp",
       "lec": "Immune function",
       "n": 32
      },
      {
-      "src": "files/slides/fa-immune/29.jpg",
+      "src": "files/slides/fa-immune/29.webp",
       "lec": "Immune function",
       "n": 29
      },
      {
-      "src": "files/slides/fa-immune/30.jpg",
+      "src": "files/slides/fa-immune/30.webp",
       "lec": "Immune function",
       "n": 30
      }
@@ -1593,22 +1593,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-immune/39.jpg",
+      "src": "files/slides/fa-immune/39.webp",
       "lec": "Immune function",
       "n": 39
      },
      {
-      "src": "files/slides/fa-immune/36.jpg",
+      "src": "files/slides/fa-immune/36.webp",
       "lec": "Immune function",
       "n": 36
      },
      {
-      "src": "files/slides/fa-immune/38.jpg",
+      "src": "files/slides/fa-immune/38.webp",
       "lec": "Immune function",
       "n": 38
      },
      {
-      "src": "files/slides/fa-immune/34.jpg",
+      "src": "files/slides/fa-immune/34.webp",
       "lec": "Immune function",
       "n": 34
      }
@@ -1650,12 +1650,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-immune/43.jpg",
+      "src": "files/slides/fa-immune/43.webp",
       "lec": "Immune function",
       "n": 43
      },
      {
-      "src": "files/slides/fa-immune/42.jpg",
+      "src": "files/slides/fa-immune/42.webp",
       "lec": "Immune function",
       "n": 42
      }
@@ -1697,22 +1697,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-immune/30.jpg",
+      "src": "files/slides/fa-immune/30.webp",
       "lec": "Immune function",
       "n": 30
      },
      {
-      "src": "files/slides/fa-immune/11.jpg",
+      "src": "files/slides/fa-immune/11.webp",
       "lec": "Immune function",
       "n": 11
      },
      {
-      "src": "files/slides/fa-immune/28.jpg",
+      "src": "files/slides/fa-immune/28.webp",
       "lec": "Immune function",
       "n": 28
      },
      {
-      "src": "files/slides/fa-immune/34.jpg",
+      "src": "files/slides/fa-immune/34.webp",
       "lec": "Immune function",
       "n": 34
      }
@@ -1748,12 +1748,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-digestive/46.jpg",
+      "src": "files/slides/fa-digestive/46.webp",
       "lec": "Digestive and nutrition function",
       "n": 46
      },
      {
-      "src": "files/slides/fa-digestive/39.jpg",
+      "src": "files/slides/fa-digestive/39.webp",
       "lec": "Digestive and nutrition function",
       "n": 39
      }
@@ -1795,17 +1795,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-digestive/37.jpg",
+      "src": "files/slides/fa-digestive/37.webp",
       "lec": "Digestive and nutrition function",
       "n": 37
      },
      {
-      "src": "files/slides/fa-digestive/35.jpg",
+      "src": "files/slides/fa-digestive/35.webp",
       "lec": "Digestive and nutrition function",
       "n": 35
      },
      {
-      "src": "files/slides/fa-digestive/46.jpg",
+      "src": "files/slides/fa-digestive/46.webp",
       "lec": "Digestive and nutrition function",
       "n": 46
      }
@@ -1847,22 +1847,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-respiratory/03.jpg",
+      "src": "files/slides/fa-respiratory/03.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 3
      },
      {
-      "src": "files/slides/fa-respiratory/11.jpg",
+      "src": "files/slides/fa-respiratory/11.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 11
      },
      {
-      "src": "files/slides/fa-respiratory/30.jpg",
+      "src": "files/slides/fa-respiratory/30.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 30
      },
      {
-      "src": "files/slides/fa-respiratory/59.jpg",
+      "src": "files/slides/fa-respiratory/59.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 59
      }
@@ -1904,17 +1904,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-respiratory/42.jpg",
+      "src": "files/slides/fa-respiratory/42.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 42
      },
      {
-      "src": "files/slides/fa-respiratory/52.jpg",
+      "src": "files/slides/fa-respiratory/52.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 52
      },
      {
-      "src": "files/slides/fa-respiratory/44.jpg",
+      "src": "files/slides/fa-respiratory/44.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 44
      }
@@ -1956,22 +1956,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-respiratory/32.jpg",
+      "src": "files/slides/fa-respiratory/32.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 32
      },
      {
-      "src": "files/slides/fa-respiratory/33.jpg",
+      "src": "files/slides/fa-respiratory/33.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 33
      },
      {
-      "src": "files/slides/fa-respiratory/34.jpg",
+      "src": "files/slides/fa-respiratory/34.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 34
      },
      {
-      "src": "files/slides/fa-respiratory/41.jpg",
+      "src": "files/slides/fa-respiratory/41.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 41
      }

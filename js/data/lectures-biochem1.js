@@ -201,7 +201,7 @@ SINA.lectures["biochem1-amino-acids"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/05.jpg",
+     "src": "files/slides/biochem1-amino-acids/05.webp",
      "lec": "Introduction to biochemistry and",
      "n": 5
     }
@@ -236,12 +236,12 @@ SINA.lectures["biochem1-amino-acids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/11.jpg",
+     "src": "files/slides/biochem1-amino-acids/11.webp",
      "lec": "Introduction to biochemistry and",
      "n": 11
     },
     {
-     "src": "files/slides/biochem1-amino-acids/14.jpg",
+     "src": "files/slides/biochem1-amino-acids/14.webp",
      "lec": "Introduction to biochemistry and",
      "n": 14
     }
@@ -277,7 +277,7 @@ SINA.lectures["biochem1-amino-acids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/14.jpg",
+     "src": "files/slides/biochem1-amino-acids/14.webp",
      "lec": "Introduction to biochemistry and",
      "n": 14
     }
@@ -313,12 +313,12 @@ SINA.lectures["biochem1-amino-acids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/15.jpg",
+     "src": "files/slides/biochem1-amino-acids/15.webp",
      "lec": "Introduction to biochemistry and",
      "n": 15
     },
     {
-     "src": "files/slides/biochem1-amino-acids/32.jpg",
+     "src": "files/slides/biochem1-amino-acids/32.webp",
      "lec": "Introduction to biochemistry and",
      "n": 32
     }
@@ -359,7 +359,7 @@ SINA.lectures["biochem1-amino-acids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/15.jpg",
+     "src": "files/slides/biochem1-amino-acids/15.webp",
      "lec": "Introduction to biochemistry and",
      "n": 15
     }
@@ -395,7 +395,7 @@ SINA.lectures["biochem1-amino-acids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/16.jpg",
+     "src": "files/slides/biochem1-amino-acids/16.webp",
      "lec": "Introduction to biochemistry and",
      "n": 16
     }
@@ -431,7 +431,7 @@ SINA.lectures["biochem1-amino-acids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/16.jpg",
+     "src": "files/slides/biochem1-amino-acids/16.webp",
      "lec": "Introduction to biochemistry and",
      "n": 16
     }
@@ -467,7 +467,7 @@ SINA.lectures["biochem1-amino-acids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/19.jpg",
+     "src": "files/slides/biochem1-amino-acids/19.webp",
      "lec": "Introduction to biochemistry and",
      "n": 19
     }
@@ -503,7 +503,7 @@ SINA.lectures["biochem1-amino-acids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/19.jpg",
+     "src": "files/slides/biochem1-amino-acids/19.webp",
      "lec": "Introduction to biochemistry and",
      "n": 19
     }
@@ -539,7 +539,7 @@ SINA.lectures["biochem1-amino-acids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/20.jpg",
+     "src": "files/slides/biochem1-amino-acids/20.webp",
      "lec": "Introduction to biochemistry and",
      "n": 20
     }
@@ -575,7 +575,7 @@ SINA.lectures["biochem1-amino-acids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/21.jpg",
+     "src": "files/slides/biochem1-amino-acids/21.webp",
      "lec": "Introduction to biochemistry and",
      "n": 21
     }
@@ -611,7 +611,7 @@ SINA.lectures["biochem1-amino-acids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/21.jpg",
+     "src": "files/slides/biochem1-amino-acids/21.webp",
      "lec": "Introduction to biochemistry and",
      "n": 21
     }
@@ -647,7 +647,7 @@ SINA.lectures["biochem1-amino-acids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/24.jpg",
+     "src": "files/slides/biochem1-amino-acids/24.webp",
      "lec": "Introduction to biochemistry and",
      "n": 24
     }
@@ -719,7 +719,7 @@ SINA.lectures["biochem1-amino-acids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/32.jpg",
+     "src": "files/slides/biochem1-amino-acids/32.webp",
      "lec": "Introduction to biochemistry and",
      "n": 32
     }
@@ -755,7 +755,7 @@ SINA.lectures["biochem1-amino-acids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/34.jpg",
+     "src": "files/slides/biochem1-amino-acids/34.webp",
      "lec": "Introduction to biochemistry and",
      "n": 34
     }
@@ -821,7 +821,7 @@ SINA.lectures["biochem1-amino-acids"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/38.jpg",
+     "src": "files/slides/biochem1-amino-acids/38.webp",
      "lec": "Introduction to biochemistry and",
      "n": 38
     }
@@ -865,7 +865,7 @@ SINA.lectures["biochem1-amino-acids"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/38.jpg",
+     "src": "files/slides/biochem1-amino-acids/38.webp",
      "lec": "Introduction to biochemistry and",
      "n": 38
     }
@@ -900,7 +900,7 @@ SINA.lectures["biochem1-amino-acids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/39.jpg",
+     "src": "files/slides/biochem1-amino-acids/39.webp",
      "lec": "Introduction to biochemistry and",
      "n": 39
     }
@@ -936,7 +936,7 @@ SINA.lectures["biochem1-amino-acids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/39.jpg",
+     "src": "files/slides/biochem1-amino-acids/39.webp",
      "lec": "Introduction to biochemistry and",
      "n": 39
     }
@@ -972,7 +972,7 @@ SINA.lectures["biochem1-amino-acids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/39.jpg",
+     "src": "files/slides/biochem1-amino-acids/39.webp",
      "lec": "Introduction to biochemistry and",
      "n": 39
     }
@@ -1017,7 +1017,7 @@ SINA.lectures["biochem1-amino-acids"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/40.jpg",
+     "src": "files/slides/biochem1-amino-acids/40.webp",
      "lec": "Introduction to biochemistry and",
      "n": 40
     }
@@ -1052,7 +1052,7 @@ SINA.lectures["biochem1-amino-acids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/43.jpg",
+     "src": "files/slides/biochem1-amino-acids/43.webp",
      "lec": "Introduction to biochemistry and",
      "n": 43
     }
@@ -1094,7 +1094,7 @@ SINA.lectures["biochem1-amino-acids"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/45.jpg",
+     "src": "files/slides/biochem1-amino-acids/45.webp",
      "lec": "Introduction to biochemistry and",
      "n": 45
     }
@@ -1135,7 +1135,7 @@ SINA.lectures["biochem1-amino-acids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/24.jpg",
+     "src": "files/slides/biochem1-amino-acids/24.webp",
      "lec": "Introduction to biochemistry and",
      "n": 24
     }
@@ -1183,7 +1183,7 @@ SINA.lectures["biochem1-amino-acids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/15.jpg",
+     "src": "files/slides/biochem1-amino-acids/15.webp",
      "lec": "Introduction to biochemistry and",
      "n": 15
     }
@@ -1233,12 +1233,12 @@ SINA.lectures["biochem1-amino-acids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/24.jpg",
+     "src": "files/slides/biochem1-amino-acids/24.webp",
      "lec": "Introduction to biochemistry and",
      "n": 24
     },
     {
-     "src": "files/slides/biochem1-amino-acids/32.jpg",
+     "src": "files/slides/biochem1-amino-acids/32.webp",
      "lec": "Introduction to biochemistry and",
      "n": 32
     }
@@ -1285,7 +1285,7 @@ SINA.lectures["biochem1-amino-acids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/32.jpg",
+     "src": "files/slides/biochem1-amino-acids/32.webp",
      "lec": "Introduction to biochemistry and",
      "n": 32
     }
@@ -1329,7 +1329,7 @@ SINA.lectures["biochem1-amino-acids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/19.jpg",
+     "src": "files/slides/biochem1-amino-acids/19.webp",
      "lec": "Introduction to biochemistry and",
      "n": 19
     }
@@ -1370,7 +1370,7 @@ SINA.lectures["biochem1-amino-acids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/20.jpg",
+     "src": "files/slides/biochem1-amino-acids/20.webp",
      "lec": "Introduction to biochemistry and",
      "n": 20
     }
@@ -1417,7 +1417,7 @@ SINA.lectures["biochem1-amino-acids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/24.jpg",
+     "src": "files/slides/biochem1-amino-acids/24.webp",
      "lec": "Introduction to biochemistry and",
      "n": 24
     }
@@ -1460,7 +1460,7 @@ SINA.lectures["biochem1-amino-acids"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/19.jpg",
+     "src": "files/slides/biochem1-amino-acids/19.webp",
      "lec": "Introduction to biochemistry and amino acids",
      "n": 19
     }
@@ -1608,7 +1608,7 @@ SINA.lectures["biochem1-amino-acids"] = {
     "Valine is an α-amino acid with a branched side chain.",
     ""
    ],
-   "img": "files/papers1/y1-biochem-q01.jpg",
+   "img": "files/papers1/y1-biochem-q01.webp",
    "tags": [
     "gamma-amino acid"
    ],
@@ -1644,7 +1644,7 @@ SINA.lectures["biochem1-amino-acids"] = {
     "",
     ""
    ],
-   "img": "files/papers1/y1-biochem-q02.jpg",
+   "img": "files/papers1/y1-biochem-q02.webp",
    "tags": [
     "side chain properties"
    ],
@@ -1775,7 +1775,7 @@ SINA.lectures["biochem1-amino-acids"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/15.jpg",
+     "src": "files/slides/biochem1-amino-acids/15.webp",
      "lec": "Introduction to biochemistry and",
      "n": 15
     }
@@ -2185,7 +2185,7 @@ SINA.lectures["biochem1-proteins"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-proteins/04.jpg",
+     "src": "files/slides/biochem1-proteins/04.webp",
      "lec": "Peptides and proteins",
      "n": 4
     }
@@ -2221,7 +2221,7 @@ SINA.lectures["biochem1-proteins"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-proteins/04.jpg",
+     "src": "files/slides/biochem1-proteins/04.webp",
      "lec": "Peptides and proteins",
      "n": 4
     }
@@ -2257,7 +2257,7 @@ SINA.lectures["biochem1-proteins"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-proteins/06.jpg",
+     "src": "files/slides/biochem1-proteins/06.webp",
      "lec": "Peptides and proteins",
      "n": 6
     }
@@ -2293,7 +2293,7 @@ SINA.lectures["biochem1-proteins"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-proteins/08.jpg",
+     "src": "files/slides/biochem1-proteins/08.webp",
      "lec": "Peptides and proteins",
      "n": 8
     }
@@ -2337,7 +2337,7 @@ SINA.lectures["biochem1-proteins"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-proteins/07.jpg",
+     "src": "files/slides/biochem1-proteins/07.webp",
      "lec": "Peptides and proteins",
      "n": 7
     }
@@ -2373,7 +2373,7 @@ SINA.lectures["biochem1-proteins"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-proteins/16.jpg",
+     "src": "files/slides/biochem1-proteins/16.webp",
      "lec": "Peptides and proteins",
      "n": 16
     }
@@ -2418,7 +2418,7 @@ SINA.lectures["biochem1-proteins"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-proteins/06.jpg",
+     "src": "files/slides/biochem1-proteins/06.webp",
      "lec": "Peptides and proteins",
      "n": 6
     }
@@ -2465,7 +2465,7 @@ SINA.lectures["biochem1-proteins"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-proteins/06.jpg",
+     "src": "files/slides/biochem1-proteins/06.webp",
      "lec": "Peptides and proteins",
      "n": 6
     }
@@ -2514,7 +2514,7 @@ SINA.lectures["biochem1-proteins"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-proteins/13.jpg",
+     "src": "files/slides/biochem1-proteins/13.webp",
      "lec": "Peptides and proteins",
      "n": 13
     }
@@ -2558,7 +2558,7 @@ SINA.lectures["biochem1-proteins"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-proteins/14.jpg",
+     "src": "files/slides/biochem1-proteins/14.webp",
      "lec": "Peptides and proteins",
      "n": 14
     }
@@ -2595,7 +2595,7 @@ SINA.lectures["biochem1-proteins"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-proteins/19.jpg",
+     "src": "files/slides/biochem1-proteins/19.webp",
      "lec": "Peptides and proteins",
      "n": 19
     }
@@ -2630,7 +2630,7 @@ SINA.lectures["biochem1-proteins"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-proteins/21.jpg",
+     "src": "files/slides/biochem1-proteins/21.webp",
      "lec": "Peptides and proteins",
      "n": 21
     }
@@ -2674,7 +2674,7 @@ SINA.lectures["biochem1-proteins"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-proteins/21.jpg",
+     "src": "files/slides/biochem1-proteins/21.webp",
      "lec": "Peptides and proteins",
      "n": 21
     }
@@ -2718,7 +2718,7 @@ SINA.lectures["biochem1-proteins"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-proteins/23.jpg",
+     "src": "files/slides/biochem1-proteins/23.webp",
      "lec": "Peptides and proteins",
      "n": 23
     }
@@ -2754,7 +2754,7 @@ SINA.lectures["biochem1-proteins"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-proteins/23.jpg",
+     "src": "files/slides/biochem1-proteins/23.webp",
      "lec": "Peptides and proteins",
      "n": 23
     }
@@ -2799,7 +2799,7 @@ SINA.lectures["biochem1-proteins"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-proteins/22.jpg",
+     "src": "files/slides/biochem1-proteins/22.webp",
      "lec": "Peptides and proteins",
      "n": 22
     }
@@ -2841,7 +2841,7 @@ SINA.lectures["biochem1-proteins"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-proteins/06.jpg",
+     "src": "files/slides/biochem1-proteins/06.webp",
      "lec": "Peptides and proteins",
      "n": 6
     }
@@ -2888,7 +2888,7 @@ SINA.lectures["biochem1-proteins"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-proteins/13.jpg",
+     "src": "files/slides/biochem1-proteins/13.webp",
      "lec": "Peptides and proteins",
      "n": 13
     }
@@ -2936,12 +2936,12 @@ SINA.lectures["biochem1-proteins"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-proteins/08.jpg",
+     "src": "files/slides/biochem1-proteins/08.webp",
      "lec": "Peptides and proteins",
      "n": 8
     },
     {
-     "src": "files/slides/biochem1-proteins/23.jpg",
+     "src": "files/slides/biochem1-proteins/23.webp",
      "lec": "Peptides and proteins",
      "n": 23
     }
@@ -2989,7 +2989,7 @@ SINA.lectures["biochem1-proteins"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-proteins/14.jpg",
+     "src": "files/slides/biochem1-proteins/14.webp",
      "lec": "Peptides and proteins",
      "n": 14
     }
@@ -3042,7 +3042,7 @@ SINA.lectures["biochem1-proteins"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-proteins/05.jpg",
+     "src": "files/slides/biochem1-proteins/05.webp",
      "lec": "Peptides and proteins",
      "n": 5
     }
@@ -3083,7 +3083,7 @@ SINA.lectures["biochem1-proteins"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-proteins/06.jpg",
+     "src": "files/slides/biochem1-proteins/06.webp",
      "lec": "Peptides and proteins",
      "n": 6
     }
@@ -3131,12 +3131,12 @@ SINA.lectures["biochem1-proteins"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-proteins/08.jpg",
+     "src": "files/slides/biochem1-proteins/08.webp",
      "lec": "Peptides and proteins",
      "n": 8
     },
     {
-     "src": "files/slides/biochem1-proteins/21.jpg",
+     "src": "files/slides/biochem1-proteins/21.webp",
      "lec": "Peptides and proteins",
      "n": 21
     }
@@ -3209,7 +3209,7 @@ SINA.lectures["biochem1-proteins"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-proteins/13.jpg",
+     "src": "files/slides/biochem1-proteins/13.webp",
      "lec": "Peptides and proteins",
      "n": 13
     }
@@ -3367,7 +3367,7 @@ SINA.lectures["biochem1-proteins"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biochem1-proteins/22.jpg",
+     "src": "files/slides/biochem1-proteins/22.webp",
      "lec": "Peptides and proteins",
      "n": 22
     }
@@ -3493,7 +3493,7 @@ SINA.lectures["biochem1-proteins"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biochem1-proteins/23.jpg",
+     "src": "files/slides/biochem1-proteins/23.webp",
      "lec": "Peptides and proteins",
      "n": 23
     }
@@ -3866,12 +3866,12 @@ SINA.lectures["biochem1-enzymes"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-enzymes/03.jpg",
+     "src": "files/slides/biochem1-enzymes/03.webp",
      "lec": "Enzymes and coenzymes",
      "n": 3
     },
     {
-     "src": "files/slides/biochem1-enzymes/04.jpg",
+     "src": "files/slides/biochem1-enzymes/04.webp",
      "lec": "Enzymes and coenzymes",
      "n": 4
     }
@@ -3915,7 +3915,7 @@ SINA.lectures["biochem1-enzymes"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-enzymes/04.jpg",
+     "src": "files/slides/biochem1-enzymes/04.webp",
      "lec": "Enzymes and coenzymes",
      "n": 4
     }
@@ -3951,7 +3951,7 @@ SINA.lectures["biochem1-enzymes"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-enzymes/03.jpg",
+     "src": "files/slides/biochem1-enzymes/03.webp",
      "lec": "Enzymes and coenzymes",
      "n": 3
     }
@@ -3987,7 +3987,7 @@ SINA.lectures["biochem1-enzymes"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-enzymes/06.jpg",
+     "src": "files/slides/biochem1-enzymes/06.webp",
      "lec": "Enzymes and coenzymes",
      "n": 6
     }
@@ -4032,7 +4032,7 @@ SINA.lectures["biochem1-enzymes"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-enzymes/08.jpg",
+     "src": "files/slides/biochem1-enzymes/08.webp",
      "lec": "Enzymes and coenzymes",
      "n": 8
     }
@@ -4067,7 +4067,7 @@ SINA.lectures["biochem1-enzymes"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-enzymes/09.jpg",
+     "src": "files/slides/biochem1-enzymes/09.webp",
      "lec": "Enzymes and coenzymes",
      "n": 9
     }
@@ -4111,7 +4111,7 @@ SINA.lectures["biochem1-enzymes"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-enzymes/09.jpg",
+     "src": "files/slides/biochem1-enzymes/09.webp",
      "lec": "Enzymes and coenzymes",
      "n": 9
     }
@@ -4181,7 +4181,7 @@ SINA.lectures["biochem1-enzymes"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-enzymes/15.jpg",
+     "src": "files/slides/biochem1-enzymes/15.webp",
      "lec": "Enzymes and coenzymes",
      "n": 15
     }
@@ -4225,7 +4225,7 @@ SINA.lectures["biochem1-enzymes"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-enzymes/16.jpg",
+     "src": "files/slides/biochem1-enzymes/16.webp",
      "lec": "Enzymes and coenzymes",
      "n": 16
     }
@@ -4261,7 +4261,7 @@ SINA.lectures["biochem1-enzymes"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-enzymes/15.jpg",
+     "src": "files/slides/biochem1-enzymes/15.webp",
      "lec": "Enzymes and coenzymes",
      "n": 15
     }
@@ -4326,7 +4326,7 @@ SINA.lectures["biochem1-enzymes"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-enzymes/18.jpg",
+     "src": "files/slides/biochem1-enzymes/18.webp",
      "lec": "Enzymes and coenzymes",
      "n": 18
     }
@@ -4362,7 +4362,7 @@ SINA.lectures["biochem1-enzymes"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-enzymes/18.jpg",
+     "src": "files/slides/biochem1-enzymes/18.webp",
      "lec": "Enzymes and coenzymes",
      "n": 18
     }
@@ -4406,7 +4406,7 @@ SINA.lectures["biochem1-enzymes"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-enzymes/18.jpg",
+     "src": "files/slides/biochem1-enzymes/18.webp",
      "lec": "Enzymes and coenzymes",
      "n": 18
     }
@@ -4450,7 +4450,7 @@ SINA.lectures["biochem1-enzymes"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-enzymes/22.jpg",
+     "src": "files/slides/biochem1-enzymes/22.webp",
      "lec": "Enzymes and coenzymes",
      "n": 22
     }
@@ -4486,7 +4486,7 @@ SINA.lectures["biochem1-enzymes"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-enzymes/21.jpg",
+     "src": "files/slides/biochem1-enzymes/21.webp",
      "lec": "Enzymes and coenzymes",
      "n": 21
     }
@@ -4529,7 +4529,7 @@ SINA.lectures["biochem1-enzymes"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-enzymes/21.jpg",
+     "src": "files/slides/biochem1-enzymes/21.webp",
      "lec": "Enzymes and coenzymes",
      "n": 21
     }
@@ -4573,7 +4573,7 @@ SINA.lectures["biochem1-enzymes"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-enzymes/22.jpg",
+     "src": "files/slides/biochem1-enzymes/22.webp",
      "lec": "Enzymes and coenzymes",
      "n": 22
     }
@@ -4609,7 +4609,7 @@ SINA.lectures["biochem1-enzymes"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-enzymes/23.jpg",
+     "src": "files/slides/biochem1-enzymes/23.webp",
      "lec": "Enzymes and coenzymes",
      "n": 23
     }
@@ -4645,7 +4645,7 @@ SINA.lectures["biochem1-enzymes"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-enzymes/23.jpg",
+     "src": "files/slides/biochem1-enzymes/23.webp",
      "lec": "Enzymes and coenzymes",
      "n": 23
     }
@@ -4681,7 +4681,7 @@ SINA.lectures["biochem1-enzymes"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-enzymes/23.jpg",
+     "src": "files/slides/biochem1-enzymes/23.webp",
      "lec": "Enzymes and coenzymes",
      "n": 23
     }
@@ -4717,7 +4717,7 @@ SINA.lectures["biochem1-enzymes"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-enzymes/23.jpg",
+     "src": "files/slides/biochem1-enzymes/23.webp",
      "lec": "Enzymes and coenzymes",
      "n": 23
     }
@@ -4811,22 +4811,22 @@ SINA.lectures["biochem1-enzymes"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biochem1-enzymes/03.jpg",
+     "src": "files/slides/biochem1-enzymes/03.webp",
      "lec": "Enzymes and coenzymes",
      "n": 3
     },
     {
-     "src": "files/slides/biochem1-enzymes/04.jpg",
+     "src": "files/slides/biochem1-enzymes/04.webp",
      "lec": "Enzymes and coenzymes",
      "n": 4
     },
     {
-     "src": "files/slides/biochem1-enzymes/08.jpg",
+     "src": "files/slides/biochem1-enzymes/08.webp",
      "lec": "Enzymes and coenzymes",
      "n": 8
     },
     {
-     "src": "files/slides/biochem1-enzymes/10.jpg",
+     "src": "files/slides/biochem1-enzymes/10.webp",
      "lec": "Enzymes and coenzymes",
      "n": 10
     }
@@ -4893,7 +4893,7 @@ SINA.lectures["biochem1-enzymes"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-enzymes/09.jpg",
+     "src": "files/slides/biochem1-enzymes/09.webp",
      "lec": "Enzymes and coenzymes",
      "n": 9
     }
@@ -5040,7 +5040,7 @@ SINA.lectures["biochem1-enzymes"] = {
     "The correction does not mark covalent catalysis, although acetyl-imidazole is a covalent intermediate.",
     "One statement above is the marked answer."
    ],
-   "img": "files/papers1/y1-biochem-q08.jpg",
+   "img": "files/papers1/y1-biochem-q08.webp",
    "tags": [
     "types of catalysis"
    ],
@@ -5612,7 +5612,7 @@ SINA.lectures["biochem1-carbohydrates"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-carbohydrates/06.jpg",
+     "src": "files/slides/biochem1-carbohydrates/06.webp",
      "lec": "Carbohydrates: structure and",
      "n": 6
     }
@@ -5648,7 +5648,7 @@ SINA.lectures["biochem1-carbohydrates"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-carbohydrates/06.jpg",
+     "src": "files/slides/biochem1-carbohydrates/06.webp",
      "lec": "Carbohydrates: structure and",
      "n": 6
     }
@@ -5693,7 +5693,7 @@ SINA.lectures["biochem1-carbohydrates"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-carbohydrates/10.jpg",
+     "src": "files/slides/biochem1-carbohydrates/10.webp",
      "lec": "Carbohydrates: structure and",
      "n": 10
     }
@@ -5728,7 +5728,7 @@ SINA.lectures["biochem1-carbohydrates"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-carbohydrates/16.jpg",
+     "src": "files/slides/biochem1-carbohydrates/16.webp",
      "lec": "Carbohydrates: structure and",
      "n": 16
     }
@@ -5764,7 +5764,7 @@ SINA.lectures["biochem1-carbohydrates"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-carbohydrates/26.jpg",
+     "src": "files/slides/biochem1-carbohydrates/26.webp",
      "lec": "Carbohydrates: structure and",
      "n": 26
     }
@@ -5800,7 +5800,7 @@ SINA.lectures["biochem1-carbohydrates"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-carbohydrates/12.jpg",
+     "src": "files/slides/biochem1-carbohydrates/12.webp",
      "lec": "Carbohydrates: structure and",
      "n": 12
     }
@@ -5845,12 +5845,12 @@ SINA.lectures["biochem1-carbohydrates"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-carbohydrates/16.jpg",
+     "src": "files/slides/biochem1-carbohydrates/16.webp",
      "lec": "Carbohydrates: structure and",
      "n": 16
     },
     {
-     "src": "files/slides/biochem1-carbohydrates/21.jpg",
+     "src": "files/slides/biochem1-carbohydrates/21.webp",
      "lec": "Carbohydrates: structure and",
      "n": 21
     }
@@ -5896,7 +5896,7 @@ SINA.lectures["biochem1-carbohydrates"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-carbohydrates/19.jpg",
+     "src": "files/slides/biochem1-carbohydrates/19.webp",
      "lec": "Carbohydrates: structure and",
      "n": 19
     }
@@ -5931,7 +5931,7 @@ SINA.lectures["biochem1-carbohydrates"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-carbohydrates/21.jpg",
+     "src": "files/slides/biochem1-carbohydrates/21.webp",
      "lec": "Carbohydrates: structure and",
      "n": 21
     }
@@ -5976,7 +5976,7 @@ SINA.lectures["biochem1-carbohydrates"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-carbohydrates/21.jpg",
+     "src": "files/slides/biochem1-carbohydrates/21.webp",
      "lec": "Carbohydrates: structure and",
      "n": 21
     }
@@ -6017,7 +6017,7 @@ SINA.lectures["biochem1-carbohydrates"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-carbohydrates/13.jpg",
+     "src": "files/slides/biochem1-carbohydrates/13.webp",
      "lec": "Carbohydrates: structure and",
      "n": 13
     }
@@ -6053,7 +6053,7 @@ SINA.lectures["biochem1-carbohydrates"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-carbohydrates/28.jpg",
+     "src": "files/slides/biochem1-carbohydrates/28.webp",
      "lec": "Carbohydrates: structure and",
      "n": 28
     }
@@ -6089,7 +6089,7 @@ SINA.lectures["biochem1-carbohydrates"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-carbohydrates/28.jpg",
+     "src": "files/slides/biochem1-carbohydrates/28.webp",
      "lec": "Carbohydrates: structure and",
      "n": 28
     }
@@ -6125,12 +6125,12 @@ SINA.lectures["biochem1-carbohydrates"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-carbohydrates/26.jpg",
+     "src": "files/slides/biochem1-carbohydrates/26.webp",
      "lec": "Carbohydrates: structure and",
      "n": 26
     },
     {
-     "src": "files/slides/biochem1-carbohydrates/27.jpg",
+     "src": "files/slides/biochem1-carbohydrates/27.webp",
      "lec": "Carbohydrates: structure and",
      "n": 27
     }
@@ -6171,7 +6171,7 @@ SINA.lectures["biochem1-carbohydrates"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-carbohydrates/27.jpg",
+     "src": "files/slides/biochem1-carbohydrates/27.webp",
      "lec": "Carbohydrates: structure and",
      "n": 27
     }
@@ -6208,7 +6208,7 @@ SINA.lectures["biochem1-carbohydrates"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-carbohydrates/31.jpg",
+     "src": "files/slides/biochem1-carbohydrates/31.webp",
      "lec": "Carbohydrates: structure and",
      "n": 31
     }
@@ -6243,7 +6243,7 @@ SINA.lectures["biochem1-carbohydrates"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-carbohydrates/29.jpg",
+     "src": "files/slides/biochem1-carbohydrates/29.webp",
      "lec": "Carbohydrates: structure and",
      "n": 29
     }
@@ -6280,7 +6280,7 @@ SINA.lectures["biochem1-carbohydrates"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-carbohydrates/34.jpg",
+     "src": "files/slides/biochem1-carbohydrates/34.webp",
      "lec": "Carbohydrates: structure and",
      "n": 34
     }
@@ -6320,7 +6320,7 @@ SINA.lectures["biochem1-carbohydrates"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-carbohydrates/37.jpg",
+     "src": "files/slides/biochem1-carbohydrates/37.webp",
      "lec": "Carbohydrates: structure and",
      "n": 37
     }
@@ -6355,7 +6355,7 @@ SINA.lectures["biochem1-carbohydrates"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-carbohydrates/40.jpg",
+     "src": "files/slides/biochem1-carbohydrates/40.webp",
      "lec": "Carbohydrates: structure and",
      "n": 40
     }
@@ -6399,7 +6399,7 @@ SINA.lectures["biochem1-carbohydrates"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-carbohydrates/39.jpg",
+     "src": "files/slides/biochem1-carbohydrates/39.webp",
      "lec": "Carbohydrates: structure and",
      "n": 39
     }
@@ -6443,7 +6443,7 @@ SINA.lectures["biochem1-carbohydrates"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-carbohydrates/38.jpg",
+     "src": "files/slides/biochem1-carbohydrates/38.webp",
      "lec": "Carbohydrates: structure and",
      "n": 38
     }
@@ -6486,7 +6486,7 @@ SINA.lectures["biochem1-carbohydrates"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-carbohydrates/43.jpg",
+     "src": "files/slides/biochem1-carbohydrates/43.webp",
      "lec": "Carbohydrates: structure and",
      "n": 43
     }
@@ -6522,12 +6522,12 @@ SINA.lectures["biochem1-carbohydrates"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-carbohydrates/39.jpg",
+     "src": "files/slides/biochem1-carbohydrates/39.webp",
      "lec": "Carbohydrates: structure and",
      "n": 39
     },
     {
-     "src": "files/slides/biochem1-carbohydrates/43.jpg",
+     "src": "files/slides/biochem1-carbohydrates/43.webp",
      "lec": "Carbohydrates: structure and",
      "n": 43
     }
@@ -6569,12 +6569,12 @@ SINA.lectures["biochem1-carbohydrates"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-carbohydrates/39.jpg",
+     "src": "files/slides/biochem1-carbohydrates/39.webp",
      "lec": "Carbohydrates: structure and",
      "n": 39
     },
     {
-     "src": "files/slides/biochem1-carbohydrates/43.jpg",
+     "src": "files/slides/biochem1-carbohydrates/43.webp",
      "lec": "Carbohydrates: structure and",
      "n": 43
     }
@@ -6623,7 +6623,7 @@ SINA.lectures["biochem1-carbohydrates"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-carbohydrates/45.jpg",
+     "src": "files/slides/biochem1-carbohydrates/45.webp",
      "lec": "Carbohydrates: structure and",
      "n": 45
     }
@@ -6659,7 +6659,7 @@ SINA.lectures["biochem1-carbohydrates"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-carbohydrates/45.jpg",
+     "src": "files/slides/biochem1-carbohydrates/45.webp",
      "lec": "Carbohydrates: structure and",
      "n": 45
     }
@@ -6695,7 +6695,7 @@ SINA.lectures["biochem1-carbohydrates"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-carbohydrates/45.jpg",
+     "src": "files/slides/biochem1-carbohydrates/45.webp",
      "lec": "Carbohydrates: structure and",
      "n": 45
     }
@@ -6969,7 +6969,7 @@ SINA.lectures["biochem1-carbohydrates"] = {
     "In the α anomer of a D sugar the anomeric OH points down.",
     ""
    ],
-   "img": "files/papers1/y1-biochem-q11.jpg",
+   "img": "files/papers1/y1-biochem-q11.webp",
    "tags": [
     "Haworth structures"
    ],
@@ -7043,7 +7043,7 @@ SINA.lectures["biochem1-carbohydrates"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biochem1-carbohydrates/27.jpg",
+     "src": "files/slides/biochem1-carbohydrates/27.webp",
      "lec": "Carbohydrates: structure and",
      "n": 27
     }
@@ -7583,7 +7583,7 @@ SINA.lectures["biochem1-lipids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/05.jpg",
+     "src": "files/slides/biochem1-lipids/05.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 5
     }
@@ -7620,7 +7620,7 @@ SINA.lectures["biochem1-lipids"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/07.jpg",
+     "src": "files/slides/biochem1-lipids/07.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 7
     }
@@ -7655,7 +7655,7 @@ SINA.lectures["biochem1-lipids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/12.jpg",
+     "src": "files/slides/biochem1-lipids/12.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 12
     }
@@ -7700,7 +7700,7 @@ SINA.lectures["biochem1-lipids"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/09.jpg",
+     "src": "files/slides/biochem1-lipids/09.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 9
     }
@@ -7743,7 +7743,7 @@ SINA.lectures["biochem1-lipids"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/16.jpg",
+     "src": "files/slides/biochem1-lipids/16.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 16
     }
@@ -7786,12 +7786,12 @@ SINA.lectures["biochem1-lipids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/21.jpg",
+     "src": "files/slides/biochem1-lipids/21.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 21
     },
     {
-     "src": "files/slides/biochem1-lipids/22.jpg",
+     "src": "files/slides/biochem1-lipids/22.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 22
     }
@@ -7827,12 +7827,12 @@ SINA.lectures["biochem1-lipids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/21.jpg",
+     "src": "files/slides/biochem1-lipids/21.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 21
     },
     {
-     "src": "files/slides/biochem1-lipids/22.jpg",
+     "src": "files/slides/biochem1-lipids/22.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 22
     }
@@ -7868,7 +7868,7 @@ SINA.lectures["biochem1-lipids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/22.jpg",
+     "src": "files/slides/biochem1-lipids/22.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 22
     }
@@ -7904,7 +7904,7 @@ SINA.lectures["biochem1-lipids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/18.jpg",
+     "src": "files/slides/biochem1-lipids/18.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 18
     }
@@ -7948,7 +7948,7 @@ SINA.lectures["biochem1-lipids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/23.jpg",
+     "src": "files/slides/biochem1-lipids/23.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 23
     }
@@ -7984,7 +7984,7 @@ SINA.lectures["biochem1-lipids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/23.jpg",
+     "src": "files/slides/biochem1-lipids/23.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 23
     }
@@ -8034,7 +8034,7 @@ SINA.lectures["biochem1-lipids"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/25.jpg",
+     "src": "files/slides/biochem1-lipids/25.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 25
     }
@@ -8069,7 +8069,7 @@ SINA.lectures["biochem1-lipids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/26.jpg",
+     "src": "files/slides/biochem1-lipids/26.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 26
     }
@@ -8114,7 +8114,7 @@ SINA.lectures["biochem1-lipids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/26.jpg",
+     "src": "files/slides/biochem1-lipids/26.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 26
     }
@@ -8156,7 +8156,7 @@ SINA.lectures["biochem1-lipids"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/28.jpg",
+     "src": "files/slides/biochem1-lipids/28.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 28
     }
@@ -8199,7 +8199,7 @@ SINA.lectures["biochem1-lipids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/31.jpg",
+     "src": "files/slides/biochem1-lipids/31.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 31
     }
@@ -8249,7 +8249,7 @@ SINA.lectures["biochem1-lipids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/26.jpg",
+     "src": "files/slides/biochem1-lipids/26.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 26
     }
@@ -8299,7 +8299,7 @@ SINA.lectures["biochem1-lipids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/35.jpg",
+     "src": "files/slides/biochem1-lipids/35.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 35
     }
@@ -8340,7 +8340,7 @@ SINA.lectures["biochem1-lipids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/31.jpg",
+     "src": "files/slides/biochem1-lipids/31.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 31
     }
@@ -8376,12 +8376,12 @@ SINA.lectures["biochem1-lipids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/31.jpg",
+     "src": "files/slides/biochem1-lipids/31.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 31
     },
     {
-     "src": "files/slides/biochem1-lipids/35.jpg",
+     "src": "files/slides/biochem1-lipids/35.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 35
     }
@@ -8425,7 +8425,7 @@ SINA.lectures["biochem1-lipids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/35.jpg",
+     "src": "files/slides/biochem1-lipids/35.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 35
     }
@@ -8503,7 +8503,7 @@ SINA.lectures["biochem1-lipids"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/36.jpg",
+     "src": "files/slides/biochem1-lipids/36.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 36
     }
@@ -8547,7 +8547,7 @@ SINA.lectures["biochem1-lipids"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/36.jpg",
+     "src": "files/slides/biochem1-lipids/36.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 36
     }
@@ -8582,7 +8582,7 @@ SINA.lectures["biochem1-lipids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/38.jpg",
+     "src": "files/slides/biochem1-lipids/38.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 38
     }
@@ -8618,7 +8618,7 @@ SINA.lectures["biochem1-lipids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/38.jpg",
+     "src": "files/slides/biochem1-lipids/38.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 38
     }
@@ -8662,7 +8662,7 @@ SINA.lectures["biochem1-lipids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/38.jpg",
+     "src": "files/slides/biochem1-lipids/38.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 38
     }
@@ -8707,7 +8707,7 @@ SINA.lectures["biochem1-lipids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/40.jpg",
+     "src": "files/slides/biochem1-lipids/40.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 40
     }
@@ -8750,7 +8750,7 @@ SINA.lectures["biochem1-lipids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/40.jpg",
+     "src": "files/slides/biochem1-lipids/40.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 40
     }
@@ -8786,7 +8786,7 @@ SINA.lectures["biochem1-lipids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/40.jpg",
+     "src": "files/slides/biochem1-lipids/40.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 40
     }
@@ -8825,7 +8825,7 @@ SINA.lectures["biochem1-lipids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/35.jpg",
+     "src": "files/slides/biochem1-lipids/35.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 35
     }
@@ -8875,7 +8875,7 @@ SINA.lectures["biochem1-lipids"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/46.jpg",
+     "src": "files/slides/biochem1-lipids/46.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 46
     }
@@ -8919,7 +8919,7 @@ SINA.lectures["biochem1-lipids"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/47.jpg",
+     "src": "files/slides/biochem1-lipids/47.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 47
     }
@@ -9157,7 +9157,7 @@ SINA.lectures["biochem1-lipids"] = {
     "Sphingolipids are built on sphingosine, not glycerol.",
     ""
    ],
-   "img": "files/papers1/y1-biochem-q12.jpg",
+   "img": "files/papers1/y1-biochem-q12.webp",
    "tags": [
     "lipid families"
    ],
@@ -9232,7 +9232,7 @@ SINA.lectures["biochem1-lipids"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biochem1-lipids/36.jpg",
+     "src": "files/slides/biochem1-lipids/36.webp",
      "lec": "Lipids: structure, classes and lipoproteins",
      "n": 36
     }
@@ -9712,7 +9712,7 @@ SINA.lectures["biochem1-nucleotides"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-nucleotides/03.jpg",
+     "src": "files/slides/biochem1-nucleotides/03.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 3
     }
@@ -9747,7 +9747,7 @@ SINA.lectures["biochem1-nucleotides"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-nucleotides/06.jpg",
+     "src": "files/slides/biochem1-nucleotides/06.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 6
     }
@@ -9791,7 +9791,7 @@ SINA.lectures["biochem1-nucleotides"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-nucleotides/15.jpg",
+     "src": "files/slides/biochem1-nucleotides/15.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 15
     }
@@ -9827,7 +9827,7 @@ SINA.lectures["biochem1-nucleotides"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-nucleotides/15.jpg",
+     "src": "files/slides/biochem1-nucleotides/15.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 15
     }
@@ -9871,7 +9871,7 @@ SINA.lectures["biochem1-nucleotides"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-nucleotides/07.jpg",
+     "src": "files/slides/biochem1-nucleotides/07.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 7
     }
@@ -9907,7 +9907,7 @@ SINA.lectures["biochem1-nucleotides"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-nucleotides/07.jpg",
+     "src": "files/slides/biochem1-nucleotides/07.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 7
     }
@@ -9943,12 +9943,12 @@ SINA.lectures["biochem1-nucleotides"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-nucleotides/08.jpg",
+     "src": "files/slides/biochem1-nucleotides/08.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 8
     },
     {
-     "src": "files/slides/biochem1-nucleotides/09.jpg",
+     "src": "files/slides/biochem1-nucleotides/09.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 9
     }
@@ -9984,7 +9984,7 @@ SINA.lectures["biochem1-nucleotides"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-nucleotides/08.jpg",
+     "src": "files/slides/biochem1-nucleotides/08.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 8
     }
@@ -10020,12 +10020,12 @@ SINA.lectures["biochem1-nucleotides"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-nucleotides/08.jpg",
+     "src": "files/slides/biochem1-nucleotides/08.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 8
     },
     {
-     "src": "files/slides/biochem1-nucleotides/19.jpg",
+     "src": "files/slides/biochem1-nucleotides/19.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 19
     }
@@ -10074,7 +10074,7 @@ SINA.lectures["biochem1-nucleotides"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-nucleotides/10.jpg",
+     "src": "files/slides/biochem1-nucleotides/10.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 10
     }
@@ -10117,7 +10117,7 @@ SINA.lectures["biochem1-nucleotides"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-nucleotides/12.jpg",
+     "src": "files/slides/biochem1-nucleotides/12.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 12
     }
@@ -10153,7 +10153,7 @@ SINA.lectures["biochem1-nucleotides"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-nucleotides/12.jpg",
+     "src": "files/slides/biochem1-nucleotides/12.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 12
     }
@@ -10189,7 +10189,7 @@ SINA.lectures["biochem1-nucleotides"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-nucleotides/12.jpg",
+     "src": "files/slides/biochem1-nucleotides/12.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 12
     }
@@ -10226,7 +10226,7 @@ SINA.lectures["biochem1-nucleotides"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-nucleotides/13.jpg",
+     "src": "files/slides/biochem1-nucleotides/13.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 13
     }
@@ -10262,7 +10262,7 @@ SINA.lectures["biochem1-nucleotides"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-nucleotides/13.jpg",
+     "src": "files/slides/biochem1-nucleotides/13.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 13
     }
@@ -10297,7 +10297,7 @@ SINA.lectures["biochem1-nucleotides"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-nucleotides/18.jpg",
+     "src": "files/slides/biochem1-nucleotides/18.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 18
     }
@@ -10333,7 +10333,7 @@ SINA.lectures["biochem1-nucleotides"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-nucleotides/18.jpg",
+     "src": "files/slides/biochem1-nucleotides/18.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 18
     }
@@ -10377,12 +10377,12 @@ SINA.lectures["biochem1-nucleotides"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-nucleotides/16.jpg",
+     "src": "files/slides/biochem1-nucleotides/16.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 16
     },
     {
-     "src": "files/slides/biochem1-nucleotides/19.jpg",
+     "src": "files/slides/biochem1-nucleotides/19.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 19
     }
@@ -10425,27 +10425,27 @@ SINA.lectures["biochem1-nucleotides"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-nucleotides/08.jpg",
+     "src": "files/slides/biochem1-nucleotides/08.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 8
     },
     {
-     "src": "files/slides/biochem1-nucleotides/15.jpg",
+     "src": "files/slides/biochem1-nucleotides/15.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 15
     },
     {
-     "src": "files/slides/biochem1-nucleotides/19.jpg",
+     "src": "files/slides/biochem1-nucleotides/19.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 19
     },
     {
-     "src": "files/slides/biochem1-nucleotides/21.jpg",
+     "src": "files/slides/biochem1-nucleotides/21.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 21
     },
     {
-     "src": "files/slides/biochem1-nucleotides/23.jpg",
+     "src": "files/slides/biochem1-nucleotides/23.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 23
     }
@@ -10494,7 +10494,7 @@ SINA.lectures["biochem1-nucleotides"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-nucleotides/21.jpg",
+     "src": "files/slides/biochem1-nucleotides/21.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 21
     }
@@ -10530,7 +10530,7 @@ SINA.lectures["biochem1-nucleotides"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-nucleotides/21.jpg",
+     "src": "files/slides/biochem1-nucleotides/21.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 21
     }
@@ -10566,7 +10566,7 @@ SINA.lectures["biochem1-nucleotides"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-nucleotides/21.jpg",
+     "src": "files/slides/biochem1-nucleotides/21.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 21
     }
@@ -10602,7 +10602,7 @@ SINA.lectures["biochem1-nucleotides"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-nucleotides/23.jpg",
+     "src": "files/slides/biochem1-nucleotides/23.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 23
     }
@@ -10639,7 +10639,7 @@ SINA.lectures["biochem1-nucleotides"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-nucleotides/22.jpg",
+     "src": "files/slides/biochem1-nucleotides/22.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 22
     }
@@ -10766,7 +10766,7 @@ SINA.lectures["biochem1-nucleotides"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-nucleotides/21.jpg",
+     "src": "files/slides/biochem1-nucleotides/21.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 21
     }
@@ -10979,7 +10979,7 @@ SINA.lectures["biochem1-nucleotides"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biochem1-nucleotides/07.jpg",
+     "src": "files/slides/biochem1-nucleotides/07.webp",
      "lec": "Nucleotides and nucleic acids",
      "n": 7
     }
@@ -11377,7 +11377,7 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/08.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/08.webp",
      "lec": "Carbohydrate metabolism",
      "n": 8
     }
@@ -11426,7 +11426,7 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/33.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/33.webp",
      "lec": "Carbohydrate metabolism",
      "n": 33
     }
@@ -11476,7 +11476,7 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/11.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/11.webp",
      "lec": "Carbohydrate metabolism",
      "n": 11
     }
@@ -11525,7 +11525,7 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/14.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/14.webp",
      "lec": "Carbohydrate metabolism",
      "n": 14
     }
@@ -11569,7 +11569,7 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/14.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/14.webp",
      "lec": "Carbohydrate metabolism",
      "n": 14
     }
@@ -11636,7 +11636,7 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/16.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/16.webp",
      "lec": "Carbohydrate metabolism",
      "n": 16
     }
@@ -11672,7 +11672,7 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/29.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/29.webp",
      "lec": "Carbohydrate metabolism",
      "n": 29
     }
@@ -11707,7 +11707,7 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/29.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/29.webp",
      "lec": "Carbohydrate metabolism",
      "n": 29
     }
@@ -11762,7 +11762,7 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/15.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/15.webp",
      "lec": "Carbohydrate metabolism",
      "n": 15
     }
@@ -11923,12 +11923,12 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/21.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/21.webp",
      "lec": "Carbohydrate metabolism",
      "n": 21
     },
     {
-     "src": "files/slides/biochem1-carb-metabolism/23.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/23.webp",
      "lec": "Carbohydrate metabolism",
      "n": 23
     }
@@ -11977,7 +11977,7 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/21.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/21.webp",
      "lec": "Carbohydrate metabolism",
      "n": 21
     }
@@ -12013,7 +12013,7 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/21.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/21.webp",
      "lec": "Carbohydrate metabolism",
      "n": 21
     }
@@ -12057,7 +12057,7 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/23.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/23.webp",
      "lec": "Carbohydrate metabolism",
      "n": 23
     }
@@ -12101,7 +12101,7 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/21.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/21.webp",
      "lec": "Carbohydrate metabolism",
      "n": 21
     }
@@ -12148,7 +12148,7 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/29.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/29.webp",
      "lec": "Carbohydrate metabolism",
      "n": 29
     }
@@ -12196,7 +12196,7 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/29.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/29.webp",
      "lec": "Carbohydrate metabolism",
      "n": 29
     }
@@ -12242,7 +12242,7 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/29.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/29.webp",
      "lec": "Carbohydrate metabolism",
      "n": 29
     }
@@ -12289,7 +12289,7 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/29.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/29.webp",
      "lec": "Carbohydrate metabolism",
      "n": 29
     }
@@ -12325,12 +12325,12 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/29.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/29.webp",
      "lec": "Carbohydrate metabolism",
      "n": 29
     },
     {
-     "src": "files/slides/biochem1-carb-metabolism/30.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/30.webp",
      "lec": "Carbohydrate metabolism",
      "n": 30
     }
@@ -12366,7 +12366,7 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/30.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/30.webp",
      "lec": "Carbohydrate metabolism",
      "n": 30
     }
@@ -12410,7 +12410,7 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/32.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/32.webp",
      "lec": "Carbohydrate metabolism",
      "n": 32
     }
@@ -12454,7 +12454,7 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/33.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/33.webp",
      "lec": "Carbohydrate metabolism",
      "n": 33
     }
@@ -12490,7 +12490,7 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/33.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/33.webp",
      "lec": "Carbohydrate metabolism",
      "n": 33
     }
@@ -12526,7 +12526,7 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/34.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/34.webp",
      "lec": "Carbohydrate metabolism",
      "n": 34
     }
@@ -12570,7 +12570,7 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/34.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/34.webp",
      "lec": "Carbohydrate metabolism",
      "n": 34
     }
@@ -12620,7 +12620,7 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/39.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/39.webp",
      "lec": "Carbohydrate metabolism",
      "n": 39
     }
@@ -12666,7 +12666,7 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/37.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/37.webp",
      "lec": "Carbohydrate metabolism",
      "n": 37
     }
@@ -12709,7 +12709,7 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/37.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/37.webp",
      "lec": "Carbohydrate metabolism",
      "n": 37
     }
@@ -12787,12 +12787,12 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/14.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/14.webp",
      "lec": "Carbohydrate metabolism",
      "n": 14
     },
     {
-     "src": "files/slides/biochem1-carb-metabolism/40.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/40.webp",
      "lec": "Carbohydrate metabolism",
      "n": 40
     }
@@ -12836,7 +12836,7 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/40.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/40.webp",
      "lec": "Carbohydrate metabolism",
      "n": 40
     }
@@ -12883,7 +12883,7 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/40.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/40.webp",
      "lec": "Carbohydrate metabolism",
      "n": 40
     }
@@ -12933,7 +12933,7 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/40.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/40.webp",
      "lec": "Carbohydrate metabolism",
      "n": 40
     }
@@ -13077,7 +13077,7 @@ SINA.lectures["biochem1-carb-metabolism"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biochem1-carb-metabolism/34.jpg",
+     "src": "files/slides/biochem1-carb-metabolism/34.webp",
      "lec": "Carbohydrate metabolism",
      "n": 34
     }
@@ -13597,7 +13597,7 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/04.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/04.webp",
      "lec": "Lipid metabolism",
      "n": 4
     }
@@ -13641,7 +13641,7 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/06.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/06.webp",
      "lec": "Lipid metabolism",
      "n": 6
     }
@@ -13676,7 +13676,7 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/06.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/06.webp",
      "lec": "Lipid metabolism",
      "n": 6
     }
@@ -13725,12 +13725,12 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/04.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/04.webp",
      "lec": "Lipid metabolism",
      "n": 4
     },
     {
-     "src": "files/slides/biochem1-lipid-metabolism/30.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/30.webp",
      "lec": "Lipid metabolism",
      "n": 30
     }
@@ -13838,7 +13838,7 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/12.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/12.webp",
      "lec": "Lipid metabolism",
      "n": 12
     }
@@ -13911,7 +13911,7 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/12.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/12.webp",
      "lec": "Lipid metabolism",
      "n": 12
     }
@@ -13961,7 +13961,7 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/14.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/14.webp",
      "lec": "Lipid metabolism",
      "n": 14
     }
@@ -14000,7 +14000,7 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/14.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/14.webp",
      "lec": "Lipid metabolism",
      "n": 14
     }
@@ -14105,7 +14105,7 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/18.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/18.webp",
      "lec": "Lipid metabolism",
      "n": 18
     }
@@ -14143,7 +14143,7 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/16.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/16.webp",
      "lec": "Lipid metabolism",
      "n": 16
     }
@@ -14182,7 +14182,7 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/16.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/16.webp",
      "lec": "Lipid metabolism",
      "n": 16
     }
@@ -14221,7 +14221,7 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/17.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/17.webp",
      "lec": "Lipid metabolism",
      "n": 17
     }
@@ -14269,7 +14269,7 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/21.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/21.webp",
      "lec": "Lipid metabolism",
      "n": 21
     }
@@ -14323,12 +14323,12 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/21.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/21.webp",
      "lec": "Lipid metabolism",
      "n": 21
     },
     {
-     "src": "files/slides/biochem1-lipid-metabolism/22.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/22.webp",
      "lec": "Lipid metabolism",
      "n": 22
     }
@@ -14375,7 +14375,7 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/22.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/22.webp",
      "lec": "Lipid metabolism",
      "n": 22
     }
@@ -14420,7 +14420,7 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/23.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/23.webp",
      "lec": "Lipid metabolism",
      "n": 23
     }
@@ -14463,7 +14463,7 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/22.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/22.webp",
      "lec": "Lipid metabolism",
      "n": 22
     }
@@ -14503,7 +14503,7 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/21.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/21.webp",
      "lec": "Lipid metabolism",
      "n": 21
     }
@@ -14542,12 +14542,12 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/21.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/21.webp",
      "lec": "Lipid metabolism",
      "n": 21
     },
     {
-     "src": "files/slides/biochem1-lipid-metabolism/33.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/33.webp",
      "lec": "Lipid metabolism",
      "n": 33
     }
@@ -14591,17 +14591,17 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/21.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/21.webp",
      "lec": "Lipid metabolism",
      "n": 21
     },
     {
-     "src": "files/slides/biochem1-lipid-metabolism/26.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/26.webp",
      "lec": "Lipid metabolism",
      "n": 26
     },
     {
-     "src": "files/slides/biochem1-lipid-metabolism/33.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/33.webp",
      "lec": "Lipid metabolism",
      "n": 33
     }
@@ -14651,7 +14651,7 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/26.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/26.webp",
      "lec": "Lipid metabolism",
      "n": 26
     }
@@ -14694,7 +14694,7 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/26.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/26.webp",
      "lec": "Lipid metabolism",
      "n": 26
     }
@@ -14744,7 +14744,7 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/26.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/26.webp",
      "lec": "Lipid metabolism",
      "n": 26
     }
@@ -14803,7 +14803,7 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/27.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/27.webp",
      "lec": "Lipid metabolism",
      "n": 27
     }
@@ -14842,7 +14842,7 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/28.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/28.webp",
      "lec": "Lipid metabolism",
      "n": 28
     }
@@ -14887,7 +14887,7 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/29.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/29.webp",
      "lec": "Lipid metabolism",
      "n": 29
     }
@@ -14925,7 +14925,7 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/31.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/31.webp",
      "lec": "Lipid metabolism",
      "n": 31
     }
@@ -14964,7 +14964,7 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/33.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/33.webp",
      "lec": "Lipid metabolism",
      "n": 33
     }
@@ -15007,12 +15007,12 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/33.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/33.webp",
      "lec": "Lipid metabolism",
      "n": 33
     },
     {
-     "src": "files/slides/biochem1-lipid-metabolism/34.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/34.webp",
      "lec": "Lipid metabolism",
      "n": 34
     }
@@ -15066,7 +15066,7 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/34.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/34.webp",
      "lec": "Lipid metabolism",
      "n": 34
     }
@@ -15108,7 +15108,7 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/35.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/35.webp",
      "lec": "Lipid metabolism",
      "n": 35
     }
@@ -15157,7 +15157,7 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/35.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/35.webp",
      "lec": "Lipid metabolism",
      "n": 35
     }
@@ -15345,7 +15345,7 @@ SINA.lectures["biochem1-lipid-metabolism"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biochem1-lipid-metabolism/16.jpg",
+     "src": "files/slides/biochem1-lipid-metabolism/16.webp",
      "lec": "Lipid metabolism",
      "n": 16
     }
@@ -15753,7 +15753,7 @@ SINA.lectures["biochem1-aa-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-aa-metabolism/04.jpg",
+     "src": "files/slides/biochem1-aa-metabolism/04.webp",
      "lec": "Amino acid metabolism",
      "n": 4
     }
@@ -15793,7 +15793,7 @@ SINA.lectures["biochem1-aa-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-aa-metabolism/04.jpg",
+     "src": "files/slides/biochem1-aa-metabolism/04.webp",
      "lec": "Amino acid metabolism",
      "n": 4
     }
@@ -15892,7 +15892,7 @@ SINA.lectures["biochem1-aa-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-aa-metabolism/05.jpg",
+     "src": "files/slides/biochem1-aa-metabolism/05.webp",
      "lec": "Amino acid metabolism",
      "n": 5
     }
@@ -15936,12 +15936,12 @@ SINA.lectures["biochem1-aa-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-aa-metabolism/05.jpg",
+     "src": "files/slides/biochem1-aa-metabolism/05.webp",
      "lec": "Amino acid metabolism",
      "n": 5
     },
     {
-     "src": "files/slides/biochem1-aa-metabolism/08.jpg",
+     "src": "files/slides/biochem1-aa-metabolism/08.webp",
      "lec": "Amino acid metabolism",
      "n": 8
     }
@@ -15978,7 +15978,7 @@ SINA.lectures["biochem1-aa-metabolism"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-aa-metabolism/06.jpg",
+     "src": "files/slides/biochem1-aa-metabolism/06.webp",
      "lec": "Amino acid metabolism",
      "n": 6
     }
@@ -16021,7 +16021,7 @@ SINA.lectures["biochem1-aa-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-aa-metabolism/07.jpg",
+     "src": "files/slides/biochem1-aa-metabolism/07.webp",
      "lec": "Amino acid metabolism",
      "n": 7
     }
@@ -16065,7 +16065,7 @@ SINA.lectures["biochem1-aa-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-aa-metabolism/08.jpg",
+     "src": "files/slides/biochem1-aa-metabolism/08.webp",
      "lec": "Amino acid metabolism",
      "n": 8
     }
@@ -16140,12 +16140,12 @@ SINA.lectures["biochem1-aa-metabolism"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-aa-metabolism/10.jpg",
+     "src": "files/slides/biochem1-aa-metabolism/10.webp",
      "lec": "Amino acid metabolism and the urea cycle",
      "n": 10
     },
     {
-     "src": "files/slides/biochem1-aa-metabolism/11.jpg",
+     "src": "files/slides/biochem1-aa-metabolism/11.webp",
      "lec": "Amino acid metabolism and the urea cycle",
      "n": 11
     }
@@ -16181,12 +16181,12 @@ SINA.lectures["biochem1-aa-metabolism"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-aa-metabolism/10.jpg",
+     "src": "files/slides/biochem1-aa-metabolism/10.webp",
      "lec": "Amino acid metabolism and the urea cycle",
      "n": 10
     },
     {
-     "src": "files/slides/biochem1-aa-metabolism/11.jpg",
+     "src": "files/slides/biochem1-aa-metabolism/11.webp",
      "lec": "Amino acid metabolism and the urea cycle",
      "n": 11
     }
@@ -16254,7 +16254,7 @@ SINA.lectures["biochem1-aa-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-aa-metabolism/13.jpg",
+     "src": "files/slides/biochem1-aa-metabolism/13.webp",
      "lec": "Amino acid metabolism",
      "n": 13
     }
@@ -16298,7 +16298,7 @@ SINA.lectures["biochem1-aa-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-aa-metabolism/13.jpg",
+     "src": "files/slides/biochem1-aa-metabolism/13.webp",
      "lec": "Amino acid metabolism",
      "n": 13
     }
@@ -16334,7 +16334,7 @@ SINA.lectures["biochem1-aa-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-aa-metabolism/13.jpg",
+     "src": "files/slides/biochem1-aa-metabolism/13.webp",
      "lec": "Amino acid metabolism",
      "n": 13
     }
@@ -16404,7 +16404,7 @@ SINA.lectures["biochem1-aa-metabolism"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/41.jpg",
+     "src": "files/slides/biochem1-amino-acids/41.webp",
      "lec": "Introduction to biochemistry and",
      "n": 41
     }
@@ -16517,7 +16517,7 @@ SINA.lectures["biochem1-aa-metabolism"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-aa-metabolism/15.jpg",
+     "src": "files/slides/biochem1-aa-metabolism/15.webp",
      "lec": "Amino acid metabolism",
      "n": 15
     }
@@ -16561,7 +16561,7 @@ SINA.lectures["biochem1-aa-metabolism"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/biochem1-aa-metabolism/15.jpg",
+     "src": "files/slides/biochem1-aa-metabolism/15.webp",
      "lec": "Amino acid metabolism",
      "n": 15
     }
@@ -16634,7 +16634,7 @@ SINA.lectures["biochem1-aa-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-aa-metabolism/16.jpg",
+     "src": "files/slides/biochem1-aa-metabolism/16.webp",
      "lec": "Amino acid metabolism",
      "n": 16
     }
@@ -16670,7 +16670,7 @@ SINA.lectures["biochem1-aa-metabolism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/biochem1-aa-metabolism/16.jpg",
+     "src": "files/slides/biochem1-aa-metabolism/16.webp",
      "lec": "Amino acid metabolism",
      "n": 16
     }
@@ -16802,7 +16802,7 @@ SINA.lectures["biochem1-aa-metabolism"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biochem1-aa-metabolism/07.jpg",
+     "src": "files/slides/biochem1-aa-metabolism/07.webp",
      "lec": "Amino acid metabolism",
      "n": 7
     }
@@ -16866,7 +16866,7 @@ SINA.lectures["biochem1-aa-metabolism"] = {
    },
    "slides": [
     {
-     "src": "files/slides/biochem1-amino-acids/39.jpg",
+     "src": "files/slides/biochem1-amino-acids/39.webp",
      "lec": "Introduction to biochemistry and",
      "n": 39
     }
@@ -17072,7 +17072,7 @@ SINA.lectures["biochem1-mcq-tutorials"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/biochem1-mcq-tutorials/01.jpg",
+     "src": "files/slides/biochem1-mcq-tutorials/01.webp",
      "lec": "Biochemistry MCQ tutorials",
      "n": 1
     }
@@ -17102,7 +17102,7 @@ SINA.lectures["biochem1-mcq-tutorials"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/biochem1-mcq-tutorials/01.jpg",
+     "src": "files/slides/biochem1-mcq-tutorials/01.webp",
      "lec": "Biochemistry MCQ tutorials",
      "n": 1
     }
@@ -17132,7 +17132,7 @@ SINA.lectures["biochem1-mcq-tutorials"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/biochem1-mcq-tutorials/01.jpg",
+     "src": "files/slides/biochem1-mcq-tutorials/01.webp",
      "lec": "Biochemistry MCQ tutorials",
      "n": 1
     }
@@ -17162,7 +17162,7 @@ SINA.lectures["biochem1-mcq-tutorials"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/biochem1-mcq-tutorials/01.jpg",
+     "src": "files/slides/biochem1-mcq-tutorials/01.webp",
      "lec": "Biochemistry MCQ tutorials",
      "n": 1
     }
@@ -17192,7 +17192,7 @@ SINA.lectures["biochem1-mcq-tutorials"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/biochem1-mcq-tutorials/02.jpg",
+     "src": "files/slides/biochem1-mcq-tutorials/02.webp",
      "lec": "Biochemistry MCQ tutorials",
      "n": 2
     }
@@ -17222,7 +17222,7 @@ SINA.lectures["biochem1-mcq-tutorials"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/biochem1-mcq-tutorials/02.jpg",
+     "src": "files/slides/biochem1-mcq-tutorials/02.webp",
      "lec": "Biochemistry MCQ tutorials",
      "n": 2
     }
@@ -17252,7 +17252,7 @@ SINA.lectures["biochem1-mcq-tutorials"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/biochem1-mcq-tutorials/02.jpg",
+     "src": "files/slides/biochem1-mcq-tutorials/02.webp",
      "lec": "Biochemistry MCQ tutorials",
      "n": 2
     }
@@ -17282,7 +17282,7 @@ SINA.lectures["biochem1-mcq-tutorials"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/biochem1-mcq-tutorials/02.jpg",
+     "src": "files/slides/biochem1-mcq-tutorials/02.webp",
      "lec": "Biochemistry MCQ tutorials",
      "n": 2
     }
@@ -17312,7 +17312,7 @@ SINA.lectures["biochem1-mcq-tutorials"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/biochem1-mcq-tutorials/03.jpg",
+     "src": "files/slides/biochem1-mcq-tutorials/03.webp",
      "lec": "Biochemistry MCQ tutorials",
      "n": 3
     }
@@ -17342,7 +17342,7 @@ SINA.lectures["biochem1-mcq-tutorials"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/biochem1-mcq-tutorials/03.jpg",
+     "src": "files/slides/biochem1-mcq-tutorials/03.webp",
      "lec": "Biochemistry MCQ tutorials",
      "n": 3
     }
@@ -17372,12 +17372,12 @@ SINA.lectures["biochem1-mcq-tutorials"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/biochem1-mcq-tutorials/03.jpg",
+     "src": "files/slides/biochem1-mcq-tutorials/03.webp",
      "lec": "Biochemistry MCQ tutorials",
      "n": 3
     },
     {
-     "src": "files/slides/biochem1-mcq-tutorials/04.jpg",
+     "src": "files/slides/biochem1-mcq-tutorials/04.webp",
      "lec": "Biochemistry MCQ tutorials",
      "n": 4
     }
@@ -17407,7 +17407,7 @@ SINA.lectures["biochem1-mcq-tutorials"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/biochem1-mcq-tutorials/03.jpg",
+     "src": "files/slides/biochem1-mcq-tutorials/03.webp",
      "lec": "Biochemistry MCQ tutorials",
      "n": 3
     }
@@ -17437,7 +17437,7 @@ SINA.lectures["biochem1-mcq-tutorials"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/biochem1-mcq-tutorials/04.jpg",
+     "src": "files/slides/biochem1-mcq-tutorials/04.webp",
      "lec": "Biochemistry MCQ tutorials",
      "n": 4
     }
@@ -17467,7 +17467,7 @@ SINA.lectures["biochem1-mcq-tutorials"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/biochem1-mcq-tutorials/04.jpg",
+     "src": "files/slides/biochem1-mcq-tutorials/04.webp",
      "lec": "Biochemistry MCQ tutorials",
      "n": 4
     }
@@ -17497,7 +17497,7 @@ SINA.lectures["biochem1-mcq-tutorials"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/biochem1-mcq-tutorials/04.jpg",
+     "src": "files/slides/biochem1-mcq-tutorials/04.webp",
      "lec": "Biochemistry MCQ tutorials",
      "n": 4
     }
@@ -17527,7 +17527,7 @@ SINA.lectures["biochem1-mcq-tutorials"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/biochem1-mcq-tutorials/05.jpg",
+     "src": "files/slides/biochem1-mcq-tutorials/05.webp",
      "lec": "Biochemistry MCQ tutorials",
      "n": 5
     }
@@ -17557,7 +17557,7 @@ SINA.lectures["biochem1-mcq-tutorials"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/biochem1-mcq-tutorials/06.jpg",
+     "src": "files/slides/biochem1-mcq-tutorials/06.webp",
      "lec": "Biochemistry MCQ tutorials",
      "n": 6
     }
@@ -17587,7 +17587,7 @@ SINA.lectures["biochem1-mcq-tutorials"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/biochem1-mcq-tutorials/07.jpg",
+     "src": "files/slides/biochem1-mcq-tutorials/07.webp",
      "lec": "Biochemistry MCQ tutorials",
      "n": 7
     }
@@ -17617,7 +17617,7 @@ SINA.lectures["biochem1-mcq-tutorials"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/biochem1-mcq-tutorials/07.jpg",
+     "src": "files/slides/biochem1-mcq-tutorials/07.webp",
      "lec": "Biochemistry MCQ tutorials",
      "n": 7
     }
@@ -17647,7 +17647,7 @@ SINA.lectures["biochem1-mcq-tutorials"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/biochem1-mcq-tutorials/07.jpg",
+     "src": "files/slides/biochem1-mcq-tutorials/07.webp",
      "lec": "Biochemistry MCQ tutorials",
      "n": 7
     }
@@ -17677,7 +17677,7 @@ SINA.lectures["biochem1-mcq-tutorials"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/biochem1-mcq-tutorials/09.jpg",
+     "src": "files/slides/biochem1-mcq-tutorials/09.webp",
      "lec": "Biochemistry MCQ tutorials",
      "n": 9
     }
@@ -17707,7 +17707,7 @@ SINA.lectures["biochem1-mcq-tutorials"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/biochem1-mcq-tutorials/09.jpg",
+     "src": "files/slides/biochem1-mcq-tutorials/09.webp",
      "lec": "Biochemistry MCQ tutorials",
      "n": 9
     }
@@ -17737,7 +17737,7 @@ SINA.lectures["biochem1-mcq-tutorials"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/biochem1-mcq-tutorials/11.jpg",
+     "src": "files/slides/biochem1-mcq-tutorials/11.webp",
      "lec": "Biochemistry MCQ tutorials",
      "n": 11
     }

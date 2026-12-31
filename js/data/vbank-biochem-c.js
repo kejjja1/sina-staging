@@ -26,27 +26,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-lipids/30.jpg",
+      "src": "files/slides/biochem-lipids/30.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 30
      },
      {
-      "src": "files/slides/biochem-lipids/17.jpg",
+      "src": "files/slides/biochem-lipids/17.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-lipids/19.jpg",
+      "src": "files/slides/biochem-lipids/19.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 19
      },
      {
-      "src": "files/slides/biochem-lipids/21.jpg",
+      "src": "files/slides/biochem-lipids/21.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 21
      },
      {
-      "src": "files/slides/biochem-lipids/09.jpg",
+      "src": "files/slides/biochem-lipids/09.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 9
      }
@@ -88,17 +88,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-lipids/29.jpg",
+      "src": "files/slides/biochem-lipids/29.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 29
      },
      {
-      "src": "files/slides/biochem-lipids/26.jpg",
+      "src": "files/slides/biochem-lipids/26.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 26
      },
      {
-      "src": "files/slides/biochem-lipids/07.jpg",
+      "src": "files/slides/biochem-lipids/07.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 7
      }
@@ -140,32 +140,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-lipids/21.jpg",
+      "src": "files/slides/biochem-lipids/21.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 21
      },
      {
-      "src": "files/slides/biochem-lipids/09.jpg",
+      "src": "files/slides/biochem-lipids/09.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 9
      },
      {
-      "src": "files/slides/biochem-lipids/11.jpg",
+      "src": "files/slides/biochem-lipids/11.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-lipids/16.jpg",
+      "src": "files/slides/biochem-lipids/16.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 16
      },
      {
-      "src": "files/slides/biochem-lipids/17.jpg",
+      "src": "files/slides/biochem-lipids/17.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-lipids/26.jpg",
+      "src": "files/slides/biochem-lipids/26.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 26
      }
@@ -207,12 +207,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-lipids/27.jpg",
+      "src": "files/slides/biochem-lipids/27.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 27
      },
      {
-      "src": "files/slides/biochem-lipids/26.jpg",
+      "src": "files/slides/biochem-lipids/26.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 26
      }
@@ -254,12 +254,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-lipids/25.jpg",
+      "src": "files/slides/biochem-lipids/25.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 25
      },
      {
-      "src": "files/slides/biochem-lipids/16.jpg",
+      "src": "files/slides/biochem-lipids/16.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 16
      }
@@ -301,7 +301,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-lipids/24.jpg",
+      "src": "files/slides/biochem-lipids/24.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 24
      }
@@ -337,22 +337,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-iron/27.jpg",
+      "src": "files/slides/biochem-iron/27.webp",
       "lec": "Iron balance",
       "n": 27
      },
      {
-      "src": "files/slides/biochem-iron/26.jpg",
+      "src": "files/slides/biochem-iron/26.webp",
       "lec": "Iron balance",
       "n": 26
      },
      {
-      "src": "files/slides/biochem-iron/22.jpg",
+      "src": "files/slides/biochem-iron/22.webp",
       "lec": "Iron balance",
       "n": 22
      },
      {
-      "src": "files/slides/biochem-iron/25.jpg",
+      "src": "files/slides/biochem-iron/25.webp",
       "lec": "Iron balance",
       "n": 25
      }
@@ -394,27 +394,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-iron/09.jpg",
+      "src": "files/slides/biochem-iron/09.webp",
       "lec": "Iron balance",
       "n": 9
      },
      {
-      "src": "files/slides/biochem-iron/11.jpg",
+      "src": "files/slides/biochem-iron/11.webp",
       "lec": "Iron balance",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-iron/23.jpg",
+      "src": "files/slides/biochem-iron/23.webp",
       "lec": "Iron balance",
       "n": 23
      },
      {
-      "src": "files/slides/biochem-iron/25.jpg",
+      "src": "files/slides/biochem-iron/25.webp",
       "lec": "Iron balance",
       "n": 25
      },
      {
-      "src": "files/slides/biochem-iron/27.jpg",
+      "src": "files/slides/biochem-iron/27.webp",
       "lec": "Iron balance",
       "n": 27
      }
@@ -456,32 +456,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-iron/32.jpg",
+      "src": "files/slides/biochem-iron/32.webp",
       "lec": "Iron balance",
       "n": 32
      },
      {
-      "src": "files/slides/biochem-iron/21.jpg",
+      "src": "files/slides/biochem-iron/21.webp",
       "lec": "Iron balance",
       "n": 21
      },
      {
-      "src": "files/slides/biochem-iron/24.jpg",
+      "src": "files/slides/biochem-iron/24.webp",
       "lec": "Iron balance",
       "n": 24
      },
      {
-      "src": "files/slides/biochem-iron/22.jpg",
+      "src": "files/slides/biochem-iron/22.webp",
       "lec": "Iron balance",
       "n": 22
      },
      {
-      "src": "files/slides/biochem-iron/27.jpg",
+      "src": "files/slides/biochem-iron/27.webp",
       "lec": "Iron balance",
       "n": 27
      },
      {
-      "src": "files/slides/biochem-iron/18.jpg",
+      "src": "files/slides/biochem-iron/18.webp",
       "lec": "Iron balance",
       "n": 18
      }
@@ -517,27 +517,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-iron/31.jpg",
+      "src": "files/slides/biochem-iron/31.webp",
       "lec": "Iron balance",
       "n": 31
      },
      {
-      "src": "files/slides/biochem-iron/06.jpg",
+      "src": "files/slides/biochem-iron/06.webp",
       "lec": "Iron balance",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-iron/11.jpg",
+      "src": "files/slides/biochem-iron/11.webp",
       "lec": "Iron balance",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-iron/23.jpg",
+      "src": "files/slides/biochem-iron/23.webp",
       "lec": "Iron balance",
       "n": 23
      },
      {
-      "src": "files/slides/biochem-iron/14.jpg",
+      "src": "files/slides/biochem-iron/14.webp",
       "lec": "Iron balance",
       "n": 14
      }
@@ -579,27 +579,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-iron/30.jpg",
+      "src": "files/slides/biochem-iron/30.webp",
       "lec": "Iron balance",
       "n": 30
      },
      {
-      "src": "files/slides/biochem-iron/29.jpg",
+      "src": "files/slides/biochem-iron/29.webp",
       "lec": "Iron balance",
       "n": 29
      },
      {
-      "src": "files/slides/biochem-iron/12.jpg",
+      "src": "files/slides/biochem-iron/12.webp",
       "lec": "Iron balance",
       "n": 12
      },
      {
-      "src": "files/slides/biochem-iron/14.jpg",
+      "src": "files/slides/biochem-iron/14.webp",
       "lec": "Iron balance",
       "n": 14
      },
      {
-      "src": "files/slides/biochem-iron/23.jpg",
+      "src": "files/slides/biochem-iron/23.webp",
       "lec": "Iron balance",
       "n": 23
      }
@@ -641,42 +641,42 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-iron/31.jpg",
+      "src": "files/slides/biochem-iron/31.webp",
       "lec": "Iron balance",
       "n": 31
      },
      {
-      "src": "files/slides/biochem-iron/29.jpg",
+      "src": "files/slides/biochem-iron/29.webp",
       "lec": "Iron balance",
       "n": 29
      },
      {
-      "src": "files/slides/biochem-iron/30.jpg",
+      "src": "files/slides/biochem-iron/30.webp",
       "lec": "Iron balance",
       "n": 30
      },
      {
-      "src": "files/slides/biochem-iron/32.jpg",
+      "src": "files/slides/biochem-iron/32.webp",
       "lec": "Iron balance",
       "n": 32
      },
      {
-      "src": "files/slides/biochem-iron/24.jpg",
+      "src": "files/slides/biochem-iron/24.webp",
       "lec": "Iron balance",
       "n": 24
      },
      {
-      "src": "files/slides/biochem-iron/18.jpg",
+      "src": "files/slides/biochem-iron/18.webp",
       "lec": "Iron balance",
       "n": 18
      },
      {
-      "src": "files/slides/biochem-iron/22.jpg",
+      "src": "files/slides/biochem-iron/22.webp",
       "lec": "Iron balance",
       "n": 22
      },
      {
-      "src": "files/slides/biochem-iron/21.jpg",
+      "src": "files/slides/biochem-iron/21.webp",
       "lec": "Iron balance",
       "n": 21
      }
@@ -718,17 +718,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-water/19.jpg",
+      "src": "files/slides/biochem-water/19.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 19
      },
      {
-      "src": "files/slides/biochem-water/27.jpg",
+      "src": "files/slides/biochem-water/27.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 27
      },
      {
-      "src": "files/slides/biochem-water/21.jpg",
+      "src": "files/slides/biochem-water/21.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 21
      }
@@ -770,27 +770,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-water/21.jpg",
+      "src": "files/slides/biochem-water/21.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 21
      },
      {
-      "src": "files/slides/biochem-water/30.jpg",
+      "src": "files/slides/biochem-water/30.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 30
      },
      {
-      "src": "files/slides/biochem-water/14.jpg",
+      "src": "files/slides/biochem-water/14.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 14
      },
      {
-      "src": "files/slides/biochem-water/17.jpg",
+      "src": "files/slides/biochem-water/17.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-water/29.jpg",
+      "src": "files/slides/biochem-water/29.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 29
      }
@@ -832,17 +832,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-water/21.jpg",
+      "src": "files/slides/biochem-water/21.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 21
      },
      {
-      "src": "files/slides/biochem-water/14.jpg",
+      "src": "files/slides/biochem-water/14.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 14
      },
      {
-      "src": "files/slides/biochem-water/27.jpg",
+      "src": "files/slides/biochem-water/27.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 27
      }
@@ -884,22 +884,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-water/21.jpg",
+      "src": "files/slides/biochem-water/21.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 21
      },
      {
-      "src": "files/slides/biochem-water/27.jpg",
+      "src": "files/slides/biochem-water/27.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 27
      },
      {
-      "src": "files/slides/biochem-water/17.jpg",
+      "src": "files/slides/biochem-water/17.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-water/14.jpg",
+      "src": "files/slides/biochem-water/14.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 14
      }
@@ -941,27 +941,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-water/30.jpg",
+      "src": "files/slides/biochem-water/30.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 30
      },
      {
-      "src": "files/slides/biochem-water/15.jpg",
+      "src": "files/slides/biochem-water/15.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 15
      },
      {
-      "src": "files/slides/biochem-water/16.jpg",
+      "src": "files/slides/biochem-water/16.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 16
      },
      {
-      "src": "files/slides/biochem-water/05.jpg",
+      "src": "files/slides/biochem-water/05.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 5
      },
      {
-      "src": "files/slides/biochem-water/20.jpg",
+      "src": "files/slides/biochem-water/20.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 20
      }
@@ -997,22 +997,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-water/29.jpg",
+      "src": "files/slides/biochem-water/29.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 29
      },
      {
-      "src": "files/slides/biochem-water/30.jpg",
+      "src": "files/slides/biochem-water/30.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 30
      },
      {
-      "src": "files/slides/biochem-water/21.jpg",
+      "src": "files/slides/biochem-water/21.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 21
      },
      {
-      "src": "files/slides/biochem-water/20.jpg",
+      "src": "files/slides/biochem-water/20.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 20
      }
@@ -1054,17 +1054,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-acid-base/24.jpg",
+      "src": "files/slides/biochem-acid-base/24.webp",
       "lec": "Acid-base balance",
       "n": 24
      },
      {
-      "src": "files/slides/biochem-acid-base/25.jpg",
+      "src": "files/slides/biochem-acid-base/25.webp",
       "lec": "Acid-base balance",
       "n": 25
      },
      {
-      "src": "files/slides/biochem-acid-base/23.jpg",
+      "src": "files/slides/biochem-acid-base/23.webp",
       "lec": "Acid-base balance",
       "n": 23
      }
@@ -1106,22 +1106,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-acid-base/25.jpg",
+      "src": "files/slides/biochem-acid-base/25.webp",
       "lec": "Acid-base balance",
       "n": 25
      },
      {
-      "src": "files/slides/biochem-acid-base/24.jpg",
+      "src": "files/slides/biochem-acid-base/24.webp",
       "lec": "Acid-base balance",
       "n": 24
      },
      {
-      "src": "files/slides/biochem-acid-base/13.jpg",
+      "src": "files/slides/biochem-acid-base/13.webp",
       "lec": "Acid-base balance",
       "n": 13
      },
      {
-      "src": "files/slides/biochem-water/25.jpg",
+      "src": "files/slides/biochem-water/25.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 25
      }
@@ -1163,22 +1163,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-acid-base/25.jpg",
+      "src": "files/slides/biochem-acid-base/25.webp",
       "lec": "Acid-base balance",
       "n": 25
      },
      {
-      "src": "files/slides/biochem-acid-base/15.jpg",
+      "src": "files/slides/biochem-acid-base/15.webp",
       "lec": "Acid-base balance",
       "n": 15
      },
      {
-      "src": "files/slides/biochem-acid-base/23.jpg",
+      "src": "files/slides/biochem-acid-base/23.webp",
       "lec": "Acid-base balance",
       "n": 23
      },
      {
-      "src": "files/slides/biochem-acid-base/21.jpg",
+      "src": "files/slides/biochem-acid-base/21.webp",
       "lec": "Acid-base balance",
       "n": 21
      }
@@ -1220,22 +1220,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-acid-base/25.jpg",
+      "src": "files/slides/biochem-acid-base/25.webp",
       "lec": "Acid-base balance",
       "n": 25
      },
      {
-      "src": "files/slides/biochem-acid-base/15.jpg",
+      "src": "files/slides/biochem-acid-base/15.webp",
       "lec": "Acid-base balance",
       "n": 15
      },
      {
-      "src": "files/slides/biochem-acid-base/10.jpg",
+      "src": "files/slides/biochem-acid-base/10.webp",
       "lec": "Acid-base balance",
       "n": 10
      },
      {
-      "src": "files/slides/biochem-acid-base/23.jpg",
+      "src": "files/slides/biochem-acid-base/23.webp",
       "lec": "Acid-base balance",
       "n": 23
      }
@@ -1277,17 +1277,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-acid-base/25.jpg",
+      "src": "files/slides/biochem-acid-base/25.webp",
       "lec": "Acid-base balance",
       "n": 25
      },
      {
-      "src": "files/slides/biochem-acid-base/13.jpg",
+      "src": "files/slides/biochem-acid-base/13.webp",
       "lec": "Acid-base balance",
       "n": 13
      },
      {
-      "src": "files/slides/biochem-acid-base/23.jpg",
+      "src": "files/slides/biochem-acid-base/23.webp",
       "lec": "Acid-base balance",
       "n": 23
      }
@@ -1329,12 +1329,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-acid-base/23.jpg",
+      "src": "files/slides/biochem-acid-base/23.webp",
       "lec": "Acid-base balance",
       "n": 23
      },
      {
-      "src": "files/slides/biochem-acid-base/21.jpg",
+      "src": "files/slides/biochem-acid-base/21.webp",
       "lec": "Acid-base balance",
       "n": 21
      }

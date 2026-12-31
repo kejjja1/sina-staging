@@ -185,12 +185,12 @@ SINA.lectures["bacterio1-structure"] = {
    "why": "Antibiotic target.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-structure/15.jpg",
+     "src": "files/slides/bacterio1-structure/15.webp",
      "lec": "Bacterial structure, nutrition and",
      "n": 15
     },
     {
-     "src": "files/slides/bacterio1-structure/18.jpg",
+     "src": "files/slides/bacterio1-structure/18.webp",
      "lec": "Bacterial structure, nutrition and",
      "n": 18
     }
@@ -208,12 +208,12 @@ SINA.lectures["bacterio1-structure"] = {
    "why": "DNA is in a nucleoid.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-structure/14.jpg",
+     "src": "files/slides/bacterio1-structure/14.webp",
      "lec": "Bacterial structure, nutrition and",
      "n": 14
     },
     {
-     "src": "files/slides/bacterio1-structure/17.jpg",
+     "src": "files/slides/bacterio1-structure/17.webp",
      "lec": "Bacterial structure, nutrition and",
      "n": 17
     }
@@ -231,7 +231,7 @@ SINA.lectures["bacterio1-structure"] = {
    "why": "Exponential growth.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-structure/61.jpg",
+     "src": "files/slides/bacterio1-structure/61.webp",
      "lec": "Bacterial structure, nutrition and",
      "n": 61
     }
@@ -249,12 +249,12 @@ SINA.lectures["bacterio1-structure"] = {
    "why": "Virulence factor.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-structure/19.jpg",
+     "src": "files/slides/bacterio1-structure/19.webp",
      "lec": "Bacterial structure, nutrition and",
      "n": 19
     },
     {
-     "src": "files/slides/bacterio1-structure/20.jpg",
+     "src": "files/slides/bacterio1-structure/20.webp",
      "lec": "Bacterial structure, nutrition and",
      "n": 20
     }
@@ -272,12 +272,12 @@ SINA.lectures["bacterio1-structure"] = {
    "why": "Purified capsule.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-structure/19.jpg",
+     "src": "files/slides/bacterio1-structure/19.webp",
      "lec": "Bacterial structure, nutrition and",
      "n": 19
     },
     {
-     "src": "files/slides/bacterio1-structure/20.jpg",
+     "src": "files/slides/bacterio1-structure/20.webp",
      "lec": "Bacterial structure, nutrition and",
      "n": 20
     }
@@ -295,7 +295,7 @@ SINA.lectures["bacterio1-structure"] = {
    "why": "Toxic when released.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-structure/17.jpg",
+     "src": "files/slides/bacterio1-structure/17.webp",
      "lec": "Bacterial structure, nutrition and",
      "n": 17
     }
@@ -313,7 +313,7 @@ SINA.lectures["bacterio1-structure"] = {
    "why": "Thick peptidoglycan.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-structure/21.jpg",
+     "src": "files/slides/bacterio1-structure/21.webp",
      "lec": "Bacterial structure, nutrition and",
      "n": 21
     }
@@ -331,7 +331,7 @@ SINA.lectures["bacterio1-structure"] = {
    "why": "Block peptidoglycan cross-linking.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-structure/21.jpg",
+     "src": "files/slides/bacterio1-structure/21.webp",
      "lec": "Bacterial structure, nutrition and",
      "n": 21
     }
@@ -349,7 +349,7 @@ SINA.lectures["bacterio1-structure"] = {
    "why": "Conjugation.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-structure/26.jpg",
+     "src": "files/slides/bacterio1-structure/26.webp",
      "lec": "Bacterial structure, nutrition and",
      "n": 26
     }
@@ -367,12 +367,12 @@ SINA.lectures["bacterio1-structure"] = {
    "why": "Resist heat and drying.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-structure/27.jpg",
+     "src": "files/slides/bacterio1-structure/27.webp",
      "lec": "Bacterial structure, nutrition and",
      "n": 27
     },
     {
-     "src": "files/slides/bacterio1-structure/33.jpg",
+     "src": "files/slides/bacterio1-structure/33.webp",
      "lec": "Bacterial structure, nutrition and",
      "n": 33
     }
@@ -390,7 +390,7 @@ SINA.lectures["bacterio1-structure"] = {
    "why": "Toxic oxygen radicals.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-structure/42.jpg",
+     "src": "files/slides/bacterio1-structure/42.webp",
      "lec": "Bacterial structure, nutrition and",
      "n": 42
     }
@@ -408,7 +408,7 @@ SINA.lectures["bacterio1-structure"] = {
    "why": "Gram-negatives; lactose.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-structure/57.jpg",
+     "src": "files/slides/bacterio1-structure/57.webp",
      "lec": "Bacterial structure, nutrition and",
      "n": 57
     }
@@ -426,12 +426,12 @@ SINA.lectures["bacterio1-structure"] = {
    "why": "Heated blood.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-structure/56.jpg",
+     "src": "files/slides/bacterio1-structure/56.webp",
      "lec": "Bacterial structure, nutrition and",
      "n": 56
     },
     {
-     "src": "files/slides/bacterio1-structure/58.jpg",
+     "src": "files/slides/bacterio1-structure/58.webp",
      "lec": "Bacterial structure, nutrition and",
      "n": 58
     }
@@ -449,7 +449,7 @@ SINA.lectures["bacterio1-structure"] = {
    "why": "≤ 0.5% agar.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-structure/51.jpg",
+     "src": "files/slides/bacterio1-structure/51.webp",
      "lec": "Bacterial structure, nutrition and",
      "n": 51
     }
@@ -467,7 +467,7 @@ SINA.lectures["bacterio1-structure"] = {
    "why": "Log phase.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-structure/62.jpg",
+     "src": "files/slides/bacterio1-structure/62.webp",
      "lec": "Bacterial structure, nutrition and",
      "n": 62
     }
@@ -486,7 +486,7 @@ SINA.lectures["bacterio1-structure"] = {
    "why": "The arrow points to: Gram-positive wall. Thick peptidoglycan with teichoic and lipoteichoic acids and no outer membrane.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-structure/21.jpg",
+     "src": "files/slides/bacterio1-structure/21.webp",
      "lec": "Bacterial structure, nutrition and metabolism",
      "n": 21
     }
@@ -505,7 +505,7 @@ SINA.lectures["bacterio1-structure"] = {
    "why": "The arrow points to: Gram-negative wall. Thin peptidoglycan in a periplasmic space, covered by an outer membrane with lipopolysaccharide (endotoxin) and porins.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-structure/21.jpg",
+     "src": "files/slides/bacterio1-structure/21.webp",
      "lec": "Bacterial structure, nutrition and metabolism",
      "n": 21
     }
@@ -826,7 +826,7 @@ SINA.lectures["bacterio1-genetics"] = {
    "why": "1-100 kb.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-genetics/04.jpg",
+     "src": "files/slides/bacterio1-genetics/04.webp",
      "lec": "Bacterial genetics",
      "n": 4
     }
@@ -844,7 +844,7 @@ SINA.lectures["bacterio1-genetics"] = {
    "why": "Conjugative plasmids.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-genetics/06.jpg",
+     "src": "files/slides/bacterio1-genetics/06.webp",
      "lec": "Bacterial genetics",
      "n": 6
     }
@@ -862,7 +862,7 @@ SINA.lectures["bacterio1-genetics"] = {
    "why": "Co-transfer.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-genetics/06.jpg",
+     "src": "files/slides/bacterio1-genetics/06.webp",
      "lec": "Bacterial genetics",
      "n": 6
     }
@@ -880,12 +880,12 @@ SINA.lectures["bacterio1-genetics"] = {
    "why": "Move by recombination.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-genetics/04.jpg",
+     "src": "files/slides/bacterio1-genetics/04.webp",
      "lec": "Bacterial genetics",
      "n": 4
     },
     {
-     "src": "files/slides/bacterio1-genetics/07.jpg",
+     "src": "files/slides/bacterio1-genetics/07.webp",
      "lec": "Bacterial genetics",
      "n": 7
     }
@@ -903,7 +903,7 @@ SINA.lectures["bacterio1-genetics"] = {
    "why": "No enzyme of their own.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-genetics/08.jpg",
+     "src": "files/slides/bacterio1-genetics/08.webp",
      "lec": "Bacterial genetics",
      "n": 8
     }
@@ -921,12 +921,12 @@ SINA.lectures["bacterio1-genetics"] = {
    "why": "Regulation only.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-genetics/10.jpg",
+     "src": "files/slides/bacterio1-genetics/10.webp",
      "lec": "Bacterial genetics",
      "n": 10
     },
     {
-     "src": "files/slides/bacterio1-genetics/12.jpg",
+     "src": "files/slides/bacterio1-genetics/12.webp",
      "lec": "Bacterial genetics",
      "n": 12
     }
@@ -944,7 +944,7 @@ SINA.lectures["bacterio1-genetics"] = {
    "why": "Rarity.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-genetics/12.jpg",
+     "src": "files/slides/bacterio1-genetics/12.webp",
      "lec": "Bacterial genetics",
      "n": 12
     }
@@ -962,7 +962,7 @@ SINA.lectures["bacterio1-genetics"] = {
    "why": "Selection.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-genetics/13.jpg",
+     "src": "files/slides/bacterio1-genetics/13.webp",
      "lec": "Bacterial genetics",
      "n": 13
     }
@@ -980,7 +980,7 @@ SINA.lectures["bacterio1-genetics"] = {
    "why": "Two resistances rarely coexist.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-genetics/12.jpg",
+     "src": "files/slides/bacterio1-genetics/12.webp",
      "lec": "Bacterial genetics",
      "n": 12
     }
@@ -998,12 +998,12 @@ SINA.lectures["bacterio1-genetics"] = {
    "why": "S. pneumoniae in mice.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-genetics/16.jpg",
+     "src": "files/slides/bacterio1-genetics/16.webp",
      "lec": "Bacterial genetics",
      "n": 16
     },
     {
-     "src": "files/slides/bacterio1-genetics/17.jpg",
+     "src": "files/slides/bacterio1-genetics/17.webp",
      "lec": "Bacterial genetics",
      "n": 17
     }
@@ -1021,7 +1021,7 @@ SINA.lectures["bacterio1-genetics"] = {
    "why": "Take up naked DNA.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-genetics/16.jpg",
+     "src": "files/slides/bacterio1-genetics/16.webp",
      "lec": "Bacterial genetics",
      "n": 16
     }
@@ -1039,7 +1039,7 @@ SINA.lectures["bacterio1-genetics"] = {
    "why": "Virus of bacteria.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-genetics/20.jpg",
+     "src": "files/slides/bacterio1-genetics/20.webp",
      "lec": "Bacterial genetics",
      "n": 20
     }
@@ -1057,7 +1057,7 @@ SINA.lectures["bacterio1-genetics"] = {
    "why": "Commonest in nature.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-genetics/23.jpg",
+     "src": "files/slides/bacterio1-genetics/23.webp",
      "lec": "Bacterial genetics",
      "n": 23
     }
@@ -1075,7 +1075,7 @@ SINA.lectures["bacterio1-genetics"] = {
    "why": "High-frequency recombination.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-genetics/23.jpg",
+     "src": "files/slides/bacterio1-genetics/23.webp",
      "lec": "Bacterial genetics",
      "n": 23
     }
@@ -1093,12 +1093,12 @@ SINA.lectures["bacterio1-genetics"] = {
    "why": "Also Neisseria, Haemophilus.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-genetics/16.jpg",
+     "src": "files/slides/bacterio1-genetics/16.webp",
      "lec": "Bacterial genetics",
      "n": 16
     },
     {
-     "src": "files/slides/bacterio1-genetics/18.jpg",
+     "src": "files/slides/bacterio1-genetics/18.webp",
      "lec": "Bacterial genetics",
      "n": 18
     }
@@ -1451,7 +1451,7 @@ SINA.lectures["bacterio1-host"] = {
    "why": "E.g. lactobacilli.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-host/06.jpg",
+     "src": "files/slides/bacterio1-host/06.webp",
      "lec": "Host-pathogen interactions",
      "n": 6
     }
@@ -1469,7 +1469,7 @@ SINA.lectures["bacterio1-host"] = {
    "why": "Harmless in normal conditions.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-host/07.jpg",
+     "src": "files/slides/bacterio1-host/07.webp",
      "lec": "Host-pathogen interactions",
      "n": 7
     }
@@ -1487,7 +1487,7 @@ SINA.lectures["bacterio1-host"] = {
    "why": "Superficial, temporary.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-host/11.jpg",
+     "src": "files/slides/bacterio1-host/11.webp",
      "lec": "Host-pathogen interactions",
      "n": 11
     }
@@ -1505,7 +1505,7 @@ SINA.lectures["bacterio1-host"] = {
    "why": "Also bladder, liver, spleen.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-host/13.jpg",
+     "src": "files/slides/bacterio1-host/13.webp",
      "lec": "Host-pathogen interactions",
      "n": 13
     }
@@ -1523,7 +1523,7 @@ SINA.lectures["bacterio1-host"] = {
    "why": "Quantitative.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-host/15.jpg",
+     "src": "files/slides/bacterio1-host/15.webp",
      "lec": "Host-pathogen interactions",
      "n": 15
     }
@@ -1541,7 +1541,7 @@ SINA.lectures["bacterio1-host"] = {
    "why": "Prevents opsonisation.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-host/19.jpg",
+     "src": "files/slides/bacterio1-host/19.webp",
      "lec": "Host-pathogen interactions",
      "n": 19
     }
@@ -1559,7 +1559,7 @@ SINA.lectures["bacterio1-host"] = {
    "why": "Also Legionella.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-host/18.jpg",
+     "src": "files/slides/bacterio1-host/18.webp",
      "lec": "Host-pathogen interactions",
      "n": 18
     }
@@ -1577,7 +1577,7 @@ SINA.lectures["bacterio1-host"] = {
    "why": "Causes UTIs.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-host/20.jpg",
+     "src": "files/slides/bacterio1-host/20.webp",
      "lec": "Host-pathogen interactions",
      "n": 20
     }
@@ -1595,7 +1595,7 @@ SINA.lectures["bacterio1-host"] = {
    "why": "Mucosal pathogens.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-host/21.jpg",
+     "src": "files/slides/bacterio1-host/21.webp",
      "lec": "Host-pathogen interactions",
      "n": 21
     }
@@ -1613,7 +1613,7 @@ SINA.lectures["bacterio1-host"] = {
    "why": "Formalin-treated.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-host/25.jpg",
+     "src": "files/slides/bacterio1-host/25.webp",
      "lec": "Host-pathogen interactions",
      "n": 25
     }
@@ -1631,12 +1631,12 @@ SINA.lectures["bacterio1-host"] = {
    "why": "LPS.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-host/26.jpg",
+     "src": "files/slides/bacterio1-host/26.webp",
      "lec": "Host-pathogen interactions",
      "n": 26
     },
     {
-     "src": "files/slides/bacterio1-host/27.jpg",
+     "src": "files/slides/bacterio1-host/27.webp",
      "lec": "Host-pathogen interactions",
      "n": 27
     }
@@ -1654,7 +1654,7 @@ SINA.lectures["bacterio1-host"] = {
    "why": "On monocytes and macrophages.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-host/26.jpg",
+     "src": "files/slides/bacterio1-host/26.webp",
      "lec": "Host-pathogen interactions",
      "n": 26
     }
@@ -1672,7 +1672,7 @@ SINA.lectures["bacterio1-host"] = {
    "why": "Healthcare-associated.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-host/38.jpg",
+     "src": "files/slides/bacterio1-host/38.webp",
      "lec": "Host-pathogen interactions",
      "n": 38
     }
@@ -1690,7 +1690,7 @@ SINA.lectures["bacterio1-host"] = {
    "why": "Against tuberculosis.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-host/36.jpg",
+     "src": "files/slides/bacterio1-host/36.webp",
      "lec": "Host-pathogen interactions",
      "n": 36
     }
@@ -1708,7 +1708,7 @@ SINA.lectures["bacterio1-host"] = {
    "why": "WHO definition.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-host/45.jpg",
+     "src": "files/slides/bacterio1-host/45.webp",
      "lec": "Host-pathogen interactions",
      "n": 45
     }
@@ -1727,7 +1727,7 @@ SINA.lectures["bacterio1-host"] = {
    "why": "The arrow points to: Adhesins. Surface structures that attach bacteria to host cells, such as type 1 pili of E. coli on bladder epithelium or protein F of streptococci binding fibronectin.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-host/20.jpg",
+     "src": "files/slides/bacterio1-host/20.webp",
      "lec": "Host-pathogen interactions",
      "n": 20
     }
@@ -2110,12 +2110,12 @@ SINA.lectures["bacterio1-antibiotics"] = {
    "why": "Harms bacteria, not host.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-antibiotics/07.jpg",
+     "src": "files/slides/bacterio1-antibiotics/07.webp",
      "lec": "Antibiotics",
      "n": 7
     },
     {
-     "src": "files/slides/bacterio1-antibiotics/08.jpg",
+     "src": "files/slides/bacterio1-antibiotics/08.webp",
      "lec": "Antibiotics",
      "n": 8
     }
@@ -2133,7 +2133,7 @@ SINA.lectures["bacterio1-antibiotics"] = {
    "why": "Block peptidoglycan.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-antibiotics/51.jpg",
+     "src": "files/slides/bacterio1-antibiotics/51.webp",
      "lec": "Antibiotics",
      "n": 51
     }
@@ -2151,7 +2151,7 @@ SINA.lectures["bacterio1-antibiotics"] = {
    "why": "Low-affinity PBP.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-antibiotics/26.jpg",
+     "src": "files/slides/bacterio1-antibiotics/26.webp",
      "lec": "Antibiotics",
      "n": 26
     }
@@ -2169,7 +2169,7 @@ SINA.lectures["bacterio1-antibiotics"] = {
    "why": "Suicide inhibitor.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-antibiotics/29.jpg",
+     "src": "files/slides/bacterio1-antibiotics/29.webp",
      "lec": "Antibiotics",
      "n": 29
     }
@@ -2187,7 +2187,7 @@ SINA.lectures["bacterio1-antibiotics"] = {
    "why": "Natural resistance.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-antibiotics/31.jpg",
+     "src": "files/slides/bacterio1-antibiotics/31.webp",
      "lec": "Antibiotics",
      "n": 31
     }
@@ -2205,7 +2205,7 @@ SINA.lectures["bacterio1-antibiotics"] = {
    "why": "Reserve drugs.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-antibiotics/33.jpg",
+     "src": "files/slides/bacterio1-antibiotics/33.webp",
      "lec": "Antibiotics",
      "n": 33
     }
@@ -2223,12 +2223,12 @@ SINA.lectures["bacterio1-antibiotics"] = {
    "why": "Too large for porins.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-antibiotics/20.jpg",
+     "src": "files/slides/bacterio1-antibiotics/20.webp",
      "lec": "Antibiotics",
      "n": 20
     },
     {
-     "src": "files/slides/bacterio1-antibiotics/35.jpg",
+     "src": "files/slides/bacterio1-antibiotics/35.webp",
      "lec": "Antibiotics",
      "n": 35
     }
@@ -2246,7 +2246,7 @@ SINA.lectures["bacterio1-antibiotics"] = {
    "why": "Misreading.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-antibiotics/51.jpg",
+     "src": "files/slides/bacterio1-antibiotics/51.webp",
      "lec": "Antibiotics",
      "n": 51
     }
@@ -2264,7 +2264,7 @@ SINA.lectures["bacterio1-antibiotics"] = {
    "why": "Monitor levels.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-antibiotics/37.jpg",
+     "src": "files/slides/bacterio1-antibiotics/37.webp",
      "lec": "Antibiotics",
      "n": 37
     }
@@ -2282,12 +2282,12 @@ SINA.lectures["bacterio1-antibiotics"] = {
    "why": "Atypical bacteria.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-antibiotics/38.jpg",
+     "src": "files/slides/bacterio1-antibiotics/38.webp",
      "lec": "Antibiotics",
      "n": 38
     },
     {
-     "src": "files/slides/bacterio1-antibiotics/51.jpg",
+     "src": "files/slides/bacterio1-antibiotics/51.webp",
      "lec": "Antibiotics",
      "n": 51
     }
@@ -2305,7 +2305,7 @@ SINA.lectures["bacterio1-antibiotics"] = {
    "why": "Also Brucella, Rickettsia.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-antibiotics/39.jpg",
+     "src": "files/slides/bacterio1-antibiotics/39.webp",
      "lec": "Antibiotics",
      "n": 39
     }
@@ -2323,7 +2323,7 @@ SINA.lectures["bacterio1-antibiotics"] = {
    "why": "Limits its use.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-antibiotics/40.jpg",
+     "src": "files/slides/bacterio1-antibiotics/40.webp",
      "lec": "Antibiotics",
      "n": 40
     }
@@ -2341,7 +2341,7 @@ SINA.lectures["bacterio1-antibiotics"] = {
    "why": "E.g. ciprofloxacin.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-antibiotics/51.jpg",
+     "src": "files/slides/bacterio1-antibiotics/51.webp",
      "lec": "Antibiotics",
      "n": 51
     }
@@ -2359,7 +2359,7 @@ SINA.lectures["bacterio1-antibiotics"] = {
    "why": "Mutations are specific.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-antibiotics/44.jpg",
+     "src": "files/slides/bacterio1-antibiotics/44.webp",
      "lec": "Antibiotics",
      "n": 44
     }
@@ -2377,7 +2377,7 @@ SINA.lectures["bacterio1-antibiotics"] = {
    "why": "Enterococcal endocarditis.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-antibiotics/18.jpg",
+     "src": "files/slides/bacterio1-antibiotics/18.webp",
      "lec": "Antibiotics",
      "n": 18
     }
@@ -2408,7 +2408,7 @@ SINA.lectures["bacterio1-antibiotics"] = {
    "why": "The arrow points to: 30S ribosomal subunit. Aminoglycosides (bactericidal, cause misreading) and tetracyclines (bacteriostatic) bind the small subunit.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-antibiotics/51.jpg",
+     "src": "files/slides/bacterio1-antibiotics/51.webp",
      "lec": "Antibiotics",
      "n": 51
     }
@@ -2439,7 +2439,7 @@ SINA.lectures["bacterio1-antibiotics"] = {
    "why": "The arrow points to: Cell membrane. Polymyxins (colistin) disrupt the Gram-negative membranes; daptomycin acts on Gram-positive membranes.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-antibiotics/51.jpg",
+     "src": "files/slides/bacterio1-antibiotics/51.webp",
      "lec": "Antibiotics",
      "n": 51
     }
@@ -2804,12 +2804,12 @@ SINA.lectures["bacterio1-pyogenes"] = {
    "why": "First step.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-pyogenes/10.jpg",
+     "src": "files/slides/bacterio1-pyogenes/10.webp",
      "lec": "Streptococcus pyogenes",
      "n": 10
     },
     {
-     "src": "files/slides/bacterio1-pyogenes/32.jpg",
+     "src": "files/slides/bacterio1-pyogenes/32.webp",
      "lec": "Streptococcus pyogenes",
      "n": 32
     }
@@ -2827,7 +2827,7 @@ SINA.lectures["bacterio1-pyogenes"] = {
    "why": "Letters A, B, C...",
    "slides": [
     {
-     "src": "files/slides/bacterio1-pyogenes/05.jpg",
+     "src": "files/slides/bacterio1-pyogenes/05.webp",
      "lec": "Streptococcus pyogenes",
      "n": 5
     }
@@ -2845,7 +2845,7 @@ SINA.lectures["bacterio1-pyogenes"] = {
    "why": "Green zone.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-pyogenes/07.jpg",
+     "src": "files/slides/bacterio1-pyogenes/07.webp",
      "lec": "Streptococcus pyogenes",
      "n": 7
     }
@@ -2874,7 +2874,7 @@ SINA.lectures["bacterio1-pyogenes"] = {
    "why": "Screening disc.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-pyogenes/32.jpg",
+     "src": "files/slides/bacterio1-pyogenes/32.webp",
      "lec": "Streptococcus pyogenes",
      "n": 32
     }
@@ -2892,12 +2892,12 @@ SINA.lectures["bacterio1-pyogenes"] = {
    "why": "Group B.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-pyogenes/10.jpg",
+     "src": "files/slides/bacterio1-pyogenes/10.webp",
      "lec": "Streptococcus pyogenes",
      "n": 10
     },
     {
-     "src": "files/slides/bacterio1-pyogenes/26.jpg",
+     "src": "files/slides/bacterio1-pyogenes/26.webp",
      "lec": "Streptococcus pyogenes",
      "n": 26
     }
@@ -2915,7 +2915,7 @@ SINA.lectures["bacterio1-pyogenes"] = {
    "why": "Also basis of emm typing.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-pyogenes/28.jpg",
+     "src": "files/slides/bacterio1-pyogenes/28.webp",
      "lec": "Streptococcus pyogenes",
      "n": 28
     }
@@ -2933,12 +2933,12 @@ SINA.lectures["bacterio1-pyogenes"] = {
    "why": "Sandpaper rash.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-pyogenes/14.jpg",
+     "src": "files/slides/bacterio1-pyogenes/14.webp",
      "lec": "Streptococcus pyogenes",
      "n": 14
     },
     {
-     "src": "files/slides/bacterio1-pyogenes/15.jpg",
+     "src": "files/slides/bacterio1-pyogenes/15.webp",
      "lec": "Streptococcus pyogenes",
      "n": 15
     }
@@ -2956,7 +2956,7 @@ SINA.lectures["bacterio1-pyogenes"] = {
    "why": "Cytokine storm.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-pyogenes/14.jpg",
+     "src": "files/slides/bacterio1-pyogenes/14.webp",
      "lec": "Streptococcus pyogenes",
      "n": 14
     }
@@ -2974,7 +2974,7 @@ SINA.lectures["bacterio1-pyogenes"] = {
    "why": "Molecular mimicry.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-pyogenes/18.jpg",
+     "src": "files/slides/bacterio1-pyogenes/18.webp",
      "lec": "Streptococcus pyogenes",
      "n": 18
     }
@@ -2992,7 +2992,7 @@ SINA.lectures["bacterio1-pyogenes"] = {
    "why": "After throat or skin infection.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-pyogenes/18.jpg",
+     "src": "files/slides/bacterio1-pyogenes/18.webp",
      "lec": "Streptococcus pyogenes",
      "n": 18
     }
@@ -3010,7 +3010,7 @@ SINA.lectures["bacterio1-pyogenes"] = {
    "why": "No resistance.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-pyogenes/29.jpg",
+     "src": "files/slides/bacterio1-pyogenes/29.webp",
      "lec": "Streptococcus pyogenes",
      "n": 29
     }
@@ -3028,7 +3028,7 @@ SINA.lectures["bacterio1-pyogenes"] = {
    "why": "Full eradication.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-pyogenes/29.jpg",
+     "src": "files/slides/bacterio1-pyogenes/29.webp",
      "lec": "Streptococcus pyogenes",
      "n": 29
     }
@@ -3046,7 +3046,7 @@ SINA.lectures["bacterio1-pyogenes"] = {
    "why": "Inhibits protein synthesis.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-pyogenes/12.jpg",
+     "src": "files/slides/bacterio1-pyogenes/12.webp",
      "lec": "Streptococcus pyogenes",
      "n": 12
     }
@@ -3064,7 +3064,7 @@ SINA.lectures["bacterio1-pyogenes"] = {
    "why": "Point of care.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-pyogenes/27.jpg",
+     "src": "files/slides/bacterio1-pyogenes/27.webp",
      "lec": "Streptococcus pyogenes",
      "n": 27
     }
@@ -3455,7 +3455,7 @@ SINA.lectures["bacterio1-pneumoniae"] = {
    "why": "Sometimes short chains.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-pneumoniae/06.jpg",
+     "src": "files/slides/bacterio1-pneumoniae/06.webp",
      "lec": "Streptococcus pneumoniae",
      "n": 6
     }
@@ -3473,7 +3473,7 @@ SINA.lectures["bacterio1-pneumoniae"] = {
    "why": "Green zone.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-pneumoniae/12.jpg",
+     "src": "files/slides/bacterio1-pneumoniae/12.webp",
      "lec": "Streptococcus pneumoniae",
      "n": 12
     }
@@ -3491,7 +3491,7 @@ SINA.lectures["bacterio1-pneumoniae"] = {
    "why": "Also bile solubility.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-pneumoniae/06.jpg",
+     "src": "files/slides/bacterio1-pneumoniae/06.webp",
      "lec": "Streptococcus pneumoniae",
      "n": 6
     }
@@ -3509,7 +3509,7 @@ SINA.lectures["bacterio1-pneumoniae"] = {
    "why": "LytA.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-pneumoniae/16.jpg",
+     "src": "files/slides/bacterio1-pneumoniae/16.webp",
      "lec": "Streptococcus pneumoniae",
      "n": 16
     }
@@ -3527,7 +3527,7 @@ SINA.lectures["bacterio1-pneumoniae"] = {
    "why": "Main virulence factor.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-pneumoniae/08.jpg",
+     "src": "files/slides/bacterio1-pneumoniae/08.webp",
      "lec": "Streptococcus pneumoniae",
      "n": 8
     }
@@ -3545,7 +3545,7 @@ SINA.lectures["bacterio1-pneumoniae"] = {
    "why": "Capsular types.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-pneumoniae/07.jpg",
+     "src": "files/slides/bacterio1-pneumoniae/07.webp",
      "lec": "Streptococcus pneumoniae",
      "n": 7
     }
@@ -3563,7 +3563,7 @@ SINA.lectures["bacterio1-pneumoniae"] = {
    "why": "Cell wall antigen.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-pneumoniae/07.jpg",
+     "src": "files/slides/bacterio1-pneumoniae/07.webp",
      "lec": "Streptococcus pneumoniae",
      "n": 7
     }
@@ -3581,7 +3581,7 @@ SINA.lectures["bacterio1-pneumoniae"] = {
    "why": "Lyses host cells.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-pneumoniae/09.jpg",
+     "src": "files/slides/bacterio1-pneumoniae/09.webp",
      "lec": "Streptococcus pneumoniae",
      "n": 9
     }
@@ -3610,7 +3610,7 @@ SINA.lectures["bacterio1-pneumoniae"] = {
    "why": "Capnophilic.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-pneumoniae/12.jpg",
+     "src": "files/slides/bacterio1-pneumoniae/12.webp",
      "lec": "Streptococcus pneumoniae",
      "n": 12
     }
@@ -3628,12 +3628,12 @@ SINA.lectures["bacterio1-pneumoniae"] = {
    "why": "Works after antibiotics.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-pneumoniae/14.jpg",
+     "src": "files/slides/bacterio1-pneumoniae/14.webp",
      "lec": "Streptococcus pneumoniae",
      "n": 14
     },
     {
-     "src": "files/slides/bacterio1-pneumoniae/07.jpg",
+     "src": "files/slides/bacterio1-pneumoniae/07.webp",
      "lec": "Streptococcus pneumoniae",
      "n": 7
     }
@@ -3651,7 +3651,7 @@ SINA.lectures["bacterio1-pneumoniae"] = {
    "why": "Autolysin gene.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-pneumoniae/16.jpg",
+     "src": "files/slides/bacterio1-pneumoniae/16.webp",
      "lec": "Streptococcus pneumoniae",
      "n": 16
     }
@@ -3669,7 +3669,7 @@ SINA.lectures["bacterio1-pneumoniae"] = {
    "why": "Until susceptibility known.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-pneumoniae/17.jpg",
+     "src": "files/slides/bacterio1-pneumoniae/17.webp",
      "lec": "Streptococcus pneumoniae",
      "n": 17
     }
@@ -3698,7 +3698,7 @@ SINA.lectures["bacterio1-pneumoniae"] = {
    "why": "Carrier protein.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-pneumoniae/18.jpg",
+     "src": "files/slides/bacterio1-pneumoniae/18.webp",
      "lec": "Streptococcus pneumoniae",
      "n": 18
     }
@@ -3765,7 +3765,7 @@ SINA.lectures["bacterio1-pneumoniae"] = {
    "why": "The arrow points to: Virulence factors. The polysaccharide capsule blocks C3b binding (antiphagocytic, >90 serotypes); pneumolysin lyses cells; autolysin releases it; IgA protease, neuraminidase and surface proteins aid colonisation.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-pneumoniae/08.jpg",
+     "src": "files/slides/bacterio1-pneumoniae/08.webp",
      "lec": "Streptococcus pneumoniae",
      "n": 8
     }
@@ -4077,12 +4077,12 @@ SINA.lectures["bacterio1-haemophilus"] = {
    "why": "Small, variable shapes.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-haemophilus/08.jpg",
+     "src": "files/slides/bacterio1-haemophilus/08.webp",
      "lec": "Haemophilus influenzae type b",
      "n": 8
     },
     {
-     "src": "files/slides/bacterio1-haemophilus/16.jpg",
+     "src": "files/slides/bacterio1-haemophilus/16.webp",
      "lec": "Haemophilus influenzae type b",
      "n": 16
     }
@@ -4111,7 +4111,7 @@ SINA.lectures["bacterio1-haemophilus"] = {
    "why": "Heat-labile.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-haemophilus/17.jpg",
+     "src": "files/slides/bacterio1-haemophilus/17.webp",
      "lec": "Haemophilus influenzae type b",
      "n": 17
     }
@@ -4129,7 +4129,7 @@ SINA.lectures["bacterio1-haemophilus"] = {
    "why": "X and V released.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-haemophilus/17.jpg",
+     "src": "files/slides/bacterio1-haemophilus/17.webp",
      "lec": "Haemophilus influenzae type b",
      "n": 17
     }
@@ -4147,7 +4147,7 @@ SINA.lectures["bacterio1-haemophilus"] = {
    "why": "Source of V factor.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-haemophilus/18.jpg",
+     "src": "files/slides/bacterio1-haemophilus/18.webp",
      "lec": "Haemophilus influenzae type b",
      "n": 18
     }
@@ -4165,7 +4165,7 @@ SINA.lectures["bacterio1-haemophilus"] = {
    "why": "PRP.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-haemophilus/23.jpg",
+     "src": "files/slides/bacterio1-haemophilus/23.webp",
      "lec": "Haemophilus influenzae type b",
      "n": 23
     }
@@ -4183,7 +4183,7 @@ SINA.lectures["bacterio1-haemophilus"] = {
    "why": "Before vaccination.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-haemophilus/13.jpg",
+     "src": "files/slides/bacterio1-haemophilus/13.webp",
      "lec": "Haemophilus influenzae type b",
      "n": 13
     }
@@ -4201,7 +4201,7 @@ SINA.lectures["bacterio1-haemophilus"] = {
    "why": "Airway emergency.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-haemophilus/22.jpg",
+     "src": "files/slides/bacterio1-haemophilus/22.webp",
      "lec": "Haemophilus influenzae type b",
      "n": 22
     }
@@ -4219,7 +4219,7 @@ SINA.lectures["bacterio1-haemophilus"] = {
    "why": "Non-invasive.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-haemophilus/13.jpg",
+     "src": "files/slides/bacterio1-haemophilus/13.webp",
      "lec": "Haemophilus influenzae type b",
      "n": 13
     }
@@ -4237,7 +4237,7 @@ SINA.lectures["bacterio1-haemophilus"] = {
    "why": "Cold-sensitive.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-haemophilus/15.jpg",
+     "src": "files/slides/bacterio1-haemophilus/15.webp",
      "lec": "Haemophilus influenzae type b",
      "n": 15
     }
@@ -4255,7 +4255,7 @@ SINA.lectures["bacterio1-haemophilus"] = {
    "why": "Direct diagnosis only.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-haemophilus/14.jpg",
+     "src": "files/slides/bacterio1-haemophilus/14.webp",
      "lec": "Haemophilus influenzae type b",
      "n": 14
     }
@@ -4273,12 +4273,12 @@ SINA.lectures["bacterio1-haemophilus"] = {
    "why": "IV third-generation cephalosporin.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-haemophilus/21.jpg",
+     "src": "files/slides/bacterio1-haemophilus/21.webp",
      "lec": "Haemophilus influenzae type b",
      "n": 21
     },
     {
-     "src": "files/slides/bacterio1-haemophilus/22.jpg",
+     "src": "files/slides/bacterio1-haemophilus/22.webp",
      "lec": "Haemophilus influenzae type b",
      "n": 22
     }
@@ -4296,12 +4296,12 @@ SINA.lectures["bacterio1-haemophilus"] = {
    "why": "Penicillinase.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-haemophilus/21.jpg",
+     "src": "files/slides/bacterio1-haemophilus/21.webp",
      "lec": "Haemophilus influenzae type b",
      "n": 21
     },
     {
-     "src": "files/slides/bacterio1-haemophilus/22.jpg",
+     "src": "files/slides/bacterio1-haemophilus/22.webp",
      "lec": "Haemophilus influenzae type b",
      "n": 22
     }
@@ -4319,7 +4319,7 @@ SINA.lectures["bacterio1-haemophilus"] = {
    "why": "Household and daycare.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-haemophilus/22.jpg",
+     "src": "files/slides/bacterio1-haemophilus/22.webp",
      "lec": "Haemophilus influenzae type b",
      "n": 22
     }
@@ -4337,7 +4337,7 @@ SINA.lectures["bacterio1-haemophilus"] = {
    "why": "T-dependent response.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-haemophilus/23.jpg",
+     "src": "files/slides/bacterio1-haemophilus/23.webp",
      "lec": "Haemophilus influenzae type b",
      "n": 23
     }
@@ -4380,7 +4380,7 @@ SINA.lectures["bacterio1-haemophilus"] = {
    "why": "The arrow points to: Chocolate agar. Blood agar heated to lyse red cells, releasing X and V factors and inactivating the NADases: the standard medium for Haemophilus, incubated in 5-10% CO₂.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-haemophilus/08.jpg",
+     "src": "files/slides/bacterio1-haemophilus/08.webp",
      "lec": "Haemophilus influenzae type b",
      "n": 8
     }
@@ -4411,7 +4411,7 @@ SINA.lectures["bacterio1-haemophilus"] = {
    "why": "The arrow points to: Plain blood agar. Intact red cells keep V factor locked in and NADases destroy free NAD, so H. influenzae fails to grow; MacConkey lacks both factors.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-haemophilus/08.jpg",
+     "src": "files/slides/bacterio1-haemophilus/08.webp",
      "lec": "Haemophilus influenzae type b",
      "n": 8
     }
@@ -4723,12 +4723,12 @@ SINA.lectures["bacterio1-mycobacteria"] = {
    "why": "Lipid-rich wall.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-mycobacteria/04.jpg",
+     "src": "files/slides/bacterio1-mycobacteria/04.webp",
      "lec": "Mycobacteria and tuberculosis",
      "n": 4
     },
     {
-     "src": "files/slides/bacterio1-mycobacteria/19.jpg",
+     "src": "files/slides/bacterio1-mycobacteria/19.webp",
      "lec": "Mycobacteria and tuberculosis",
      "n": 19
     }
@@ -4746,7 +4746,7 @@ SINA.lectures["bacterio1-mycobacteria"] = {
    "why": "Red bacilli.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-mycobacteria/19.jpg",
+     "src": "files/slides/bacterio1-mycobacteria/19.webp",
      "lec": "Mycobacteria and tuberculosis",
      "n": 19
     }
@@ -4764,7 +4764,7 @@ SINA.lectures["bacterio1-mycobacteria"] = {
    "why": "Favours lung apices.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-mycobacteria/08.jpg",
+     "src": "files/slides/bacterio1-mycobacteria/08.webp",
      "lec": "Mycobacteria and tuberculosis",
      "n": 8
     }
@@ -4782,12 +4782,12 @@ SINA.lectures["bacterio1-mycobacteria"] = {
    "why": "Egg-based.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-mycobacteria/08.jpg",
+     "src": "files/slides/bacterio1-mycobacteria/08.webp",
      "lec": "Mycobacteria and tuberculosis",
      "n": 8
     },
     {
-     "src": "files/slides/bacterio1-mycobacteria/19.jpg",
+     "src": "files/slides/bacterio1-mycobacteria/19.webp",
      "lec": "Mycobacteria and tuberculosis",
      "n": 19
     }
@@ -4805,7 +4805,7 @@ SINA.lectures["bacterio1-mycobacteria"] = {
    "why": "Slow growth.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-mycobacteria/19.jpg",
+     "src": "files/slides/bacterio1-mycobacteria/19.webp",
      "lec": "Mycobacteria and tuberculosis",
      "n": 19
     }
@@ -4823,7 +4823,7 @@ SINA.lectures["bacterio1-mycobacteria"] = {
    "why": "Droplet nuclei.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-mycobacteria/04.jpg",
+     "src": "files/slides/bacterio1-mycobacteria/04.webp",
      "lec": "Mycobacteria and tuberculosis",
      "n": 4
     }
@@ -4852,7 +4852,7 @@ SINA.lectures["bacterio1-mycobacteria"] = {
    "why": "PDIM, with PGL.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-mycobacteria/11.jpg",
+     "src": "files/slides/bacterio1-mycobacteria/11.webp",
      "lec": "Mycobacteria and tuberculosis",
      "n": 11
     }
@@ -4870,7 +4870,7 @@ SINA.lectures["bacterio1-mycobacteria"] = {
    "why": "Maximises yield.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-mycobacteria/15.jpg",
+     "src": "files/slides/bacterio1-mycobacteria/15.webp",
      "lec": "Mycobacteria and tuberculosis",
      "n": 15
     }
@@ -4888,7 +4888,7 @@ SINA.lectures["bacterio1-mycobacteria"] = {
    "why": "rpoB mutations.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-mycobacteria/20.jpg",
+     "src": "files/slides/bacterio1-mycobacteria/20.webp",
      "lec": "Mycobacteria and tuberculosis",
      "n": 20
     }
@@ -4906,7 +4906,7 @@ SINA.lectures["bacterio1-mycobacteria"] = {
    "why": "6 months.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-mycobacteria/21.jpg",
+     "src": "files/slides/bacterio1-mycobacteria/21.webp",
      "lec": "Mycobacteria and tuberculosis",
      "n": 21
     }
@@ -4924,7 +4924,7 @@ SINA.lectures["bacterio1-mycobacteria"] = {
    "why": "Specific mutations.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-mycobacteria/20.jpg",
+     "src": "files/slides/bacterio1-mycobacteria/20.webp",
      "lec": "Mycobacteria and tuberculosis",
      "n": 20
     }
@@ -4942,7 +4942,7 @@ SINA.lectures["bacterio1-mycobacteria"] = {
    "why": "Also the tuberculin skin test.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-mycobacteria/14.jpg",
+     "src": "files/slides/bacterio1-mycobacteria/14.webp",
      "lec": "Mycobacteria and tuberculosis",
      "n": 14
     }
@@ -4960,7 +4960,7 @@ SINA.lectures["bacterio1-mycobacteria"] = {
    "why": "Specialised protocols.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-mycobacteria/21.jpg",
+     "src": "files/slides/bacterio1-mycobacteria/21.webp",
      "lec": "Mycobacteria and tuberculosis",
      "n": 21
     }
@@ -4978,7 +4978,7 @@ SINA.lectures["bacterio1-mycobacteria"] = {
    "why": "National immunisation plan.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-mycobacteria/22.jpg",
+     "src": "files/slides/bacterio1-mycobacteria/22.webp",
      "lec": "Mycobacteria and tuberculosis",
      "n": 22
     }
@@ -5350,17 +5350,17 @@ SINA.lectures["bacterio1-chlamydia"] = {
    "why": "Needs host ATP.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-chlamydia/05.jpg",
+     "src": "files/slides/bacterio1-chlamydia/05.webp",
      "lec": "Chlamydia pneumoniae",
      "n": 5
     },
     {
-     "src": "files/slides/bacterio1-chlamydia/07.jpg",
+     "src": "files/slides/bacterio1-chlamydia/07.webp",
      "lec": "Chlamydia pneumoniae",
      "n": 7
     },
     {
-     "src": "files/slides/bacterio1-chlamydia/04.jpg",
+     "src": "files/slides/bacterio1-chlamydia/04.webp",
      "lec": "Chlamydia pneumoniae",
      "n": 4
     }
@@ -5378,7 +5378,7 @@ SINA.lectures["bacterio1-chlamydia"] = {
    "why": "Metabolically inactive.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-chlamydia/05.jpg",
+     "src": "files/slides/bacterio1-chlamydia/05.webp",
      "lec": "Chlamydia pneumoniae",
      "n": 5
     }
@@ -5396,12 +5396,12 @@ SINA.lectures["bacterio1-chlamydia"] = {
    "why": "Binary fission.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-chlamydia/04.jpg",
+     "src": "files/slides/bacterio1-chlamydia/04.webp",
      "lec": "Chlamydia pneumoniae",
      "n": 4
     },
     {
-     "src": "files/slides/bacterio1-chlamydia/05.jpg",
+     "src": "files/slides/bacterio1-chlamydia/05.webp",
      "lec": "Chlamydia pneumoniae",
      "n": 5
     }
@@ -5419,7 +5419,7 @@ SINA.lectures["bacterio1-chlamydia"] = {
    "why": "Limited own ATP.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-chlamydia/05.jpg",
+     "src": "files/slides/bacterio1-chlamydia/05.webp",
      "lec": "Chlamydia pneumoniae",
      "n": 5
     }
@@ -5437,7 +5437,7 @@ SINA.lectures["bacterio1-chlamydia"] = {
    "why": "No target.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-chlamydia/05.jpg",
+     "src": "files/slides/bacterio1-chlamydia/05.webp",
      "lec": "Chlamydia pneumoniae",
      "n": 5
     }
@@ -5455,7 +5455,7 @@ SINA.lectures["bacterio1-chlamydia"] = {
    "why": "C. psittaci is avian.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-chlamydia/05.jpg",
+     "src": "files/slides/bacterio1-chlamydia/05.webp",
      "lec": "Chlamydia pneumoniae",
      "n": 5
     }
@@ -5473,7 +5473,7 @@ SINA.lectures["bacterio1-chlamydia"] = {
    "why": "Also aspirates.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-chlamydia/12.jpg",
+     "src": "files/slides/bacterio1-chlamydia/12.webp",
      "lec": "Chlamydia pneumoniae",
      "n": 12
     }
@@ -5491,7 +5491,7 @@ SINA.lectures["bacterio1-chlamydia"] = {
    "why": "IgG at 6-8 weeks.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-chlamydia/15.jpg",
+     "src": "files/slides/bacterio1-chlamydia/15.webp",
      "lec": "Chlamydia pneumoniae",
      "n": 15
     }
@@ -5509,7 +5509,7 @@ SINA.lectures["bacterio1-chlamydia"] = {
    "why": "Azithromycin, clarithromycin.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-chlamydia/16.jpg",
+     "src": "files/slides/bacterio1-chlamydia/16.webp",
      "lec": "Chlamydia pneumoniae",
      "n": 16
     }
@@ -5527,7 +5527,7 @@ SINA.lectures["bacterio1-chlamydia"] = {
    "why": "Controversial link.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-chlamydia/04.jpg",
+     "src": "files/slides/bacterio1-chlamydia/04.webp",
      "lec": "Chlamydia pneumoniae",
      "n": 4
     }
@@ -5545,7 +5545,7 @@ SINA.lectures["bacterio1-chlamydia"] = {
    "why": "70-90%.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-chlamydia/10.jpg",
+     "src": "files/slides/bacterio1-chlamydia/10.webp",
      "lec": "Chlamydia pneumoniae",
      "n": 10
     }
@@ -5563,7 +5563,7 @@ SINA.lectures["bacterio1-chlamydia"] = {
    "why": "Protected inclusion.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-chlamydia/08.jpg",
+     "src": "files/slides/bacterio1-chlamydia/08.webp",
      "lec": "Chlamydia pneumoniae",
      "n": 8
     }
@@ -5581,12 +5581,12 @@ SINA.lectures["bacterio1-chlamydia"] = {
    "why": "Enlarged non-dividing RBs.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-chlamydia/05.jpg",
+     "src": "files/slides/bacterio1-chlamydia/05.webp",
      "lec": "Chlamydia pneumoniae",
      "n": 5
     },
     {
-     "src": "files/slides/bacterio1-chlamydia/06.jpg",
+     "src": "files/slides/bacterio1-chlamydia/06.webp",
      "lec": "Chlamydia pneumoniae",
      "n": 6
     }
@@ -5604,7 +5604,7 @@ SINA.lectures["bacterio1-chlamydia"] = {
    "why": "Intracellular cycle.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-chlamydia/16.jpg",
+     "src": "files/slides/bacterio1-chlamydia/16.webp",
      "lec": "Chlamydia pneumoniae",
      "n": 16
     }
@@ -5622,7 +5622,7 @@ SINA.lectures["bacterio1-chlamydia"] = {
    "why": "Hygiene measures only.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-chlamydia/17.jpg",
+     "src": "files/slides/bacterio1-chlamydia/17.webp",
      "lec": "Chlamydia pneumoniae",
      "n": 17
     }
@@ -5641,7 +5641,7 @@ SINA.lectures["bacterio1-chlamydia"] = {
    "why": "The arrow points to: Elementary body. The small, metabolically inactive, infectious form that survives outside cells and attaches to host cells.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-chlamydia/05.jpg",
+     "src": "files/slides/bacterio1-chlamydia/05.webp",
      "lec": "Chlamydia pneumoniae",
      "n": 5
     }
@@ -5979,7 +5979,7 @@ SINA.lectures["bacterio1-bordetella"] = {
    "why": "Single or pairs.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-bordetella/05.jpg",
+     "src": "files/slides/bacterio1-bordetella/05.webp",
      "lec": "Bordetella pertussis",
      "n": 5
     }
@@ -5997,7 +5997,7 @@ SINA.lectures["bacterio1-bordetella"] = {
    "why": "Nasopharynx to bronchi.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-bordetella/04.jpg",
+     "src": "files/slides/bacterio1-bordetella/04.webp",
      "lec": "Bordetella pertussis",
      "n": 4
     }
@@ -6015,12 +6015,12 @@ SINA.lectures["bacterio1-bordetella"] = {
    "why": "Looks like a cold.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-bordetella/11.jpg",
+     "src": "files/slides/bacterio1-bordetella/11.webp",
      "lec": "Bordetella pertussis",
      "n": 11
     },
     {
-     "src": "files/slides/bacterio1-bordetella/17.jpg",
+     "src": "files/slides/bacterio1-bordetella/17.webp",
      "lec": "Bordetella pertussis",
      "n": 17
     }
@@ -6038,7 +6038,7 @@ SINA.lectures["bacterio1-bordetella"] = {
    "why": "After coughing fits.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-bordetella/11.jpg",
+     "src": "files/slides/bacterio1-bordetella/11.webp",
      "lec": "Bordetella pertussis",
      "n": 11
     }
@@ -6056,12 +6056,12 @@ SINA.lectures["bacterio1-bordetella"] = {
    "why": "Due to pertussis toxin.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-bordetella/06.jpg",
+     "src": "files/slides/bacterio1-bordetella/06.webp",
      "lec": "Bordetella pertussis",
      "n": 6
     },
     {
-     "src": "files/slides/bacterio1-bordetella/12.jpg",
+     "src": "files/slides/bacterio1-bordetella/12.webp",
      "lec": "Bordetella pertussis",
      "n": 12
     }
@@ -6079,7 +6079,7 @@ SINA.lectures["bacterio1-bordetella"] = {
    "why": "Impaired clearance.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-bordetella/04.jpg",
+     "src": "files/slides/bacterio1-bordetella/04.webp",
      "lec": "Bordetella pertussis",
      "n": 4
     }
@@ -6097,7 +6097,7 @@ SINA.lectures["bacterio1-bordetella"] = {
    "why": "Also pertactin, fimbriae.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-bordetella/06.jpg",
+     "src": "files/slides/bacterio1-bordetella/06.webp",
      "lec": "Bordetella pertussis",
      "n": 6
     }
@@ -6115,7 +6115,7 @@ SINA.lectures["bacterio1-bordetella"] = {
    "why": "Dacron or flocked.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-bordetella/12.jpg",
+     "src": "files/slides/bacterio1-bordetella/12.webp",
      "lec": "Bordetella pertussis",
      "n": 12
     }
@@ -6133,7 +6133,7 @@ SINA.lectures["bacterio1-bordetella"] = {
    "why": "Early and after antibiotics.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-bordetella/17.jpg",
+     "src": "files/slides/bacterio1-bordetella/17.webp",
      "lec": "Bordetella pertussis",
      "n": 17
     }
@@ -6151,7 +6151,7 @@ SINA.lectures["bacterio1-bordetella"] = {
    "why": "Charcoal-horse blood.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-bordetella/13.jpg",
+     "src": "files/slides/bacterio1-bordetella/13.webp",
      "lec": "Bordetella pertussis",
      "n": 13
     }
@@ -6169,7 +6169,7 @@ SINA.lectures["bacterio1-bordetella"] = {
    "why": "Small, shiny.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-bordetella/14.jpg",
+     "src": "files/slides/bacterio1-bordetella/14.webp",
      "lec": "Bordetella pertussis",
      "n": 14
     }
@@ -6187,7 +6187,7 @@ SINA.lectures["bacterio1-bordetella"] = {
    "why": "Hard to interpret after vaccination.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-bordetella/19.jpg",
+     "src": "files/slides/bacterio1-bordetella/19.webp",
      "lec": "Bordetella pertussis",
      "n": 19
     }
@@ -6205,7 +6205,7 @@ SINA.lectures["bacterio1-bordetella"] = {
    "why": "Azithromycin.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-bordetella/21.jpg",
+     "src": "files/slides/bacterio1-bordetella/21.webp",
      "lec": "Bordetella pertussis",
      "n": 21
     }
@@ -6223,7 +6223,7 @@ SINA.lectures["bacterio1-bordetella"] = {
    "why": "TMP-SMX.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-bordetella/21.jpg",
+     "src": "files/slides/bacterio1-bordetella/21.webp",
      "lec": "Bordetella pertussis",
      "n": 21
     }
@@ -6241,7 +6241,7 @@ SINA.lectures["bacterio1-bordetella"] = {
    "why": "Boosters 18 months, 5 years.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-bordetella/22.jpg",
+     "src": "files/slides/bacterio1-bordetella/22.webp",
      "lec": "Bordetella pertussis",
      "n": 22
     }
@@ -6260,7 +6260,7 @@ SINA.lectures["bacterio1-bordetella"] = {
    "why": "The arrow points to: Catarrhal stage. One to two weeks of coryza, low fever and a mild worsening cough; bacteria are most abundant and transmission is highest.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-bordetella/11.jpg",
+     "src": "files/slides/bacterio1-bordetella/11.webp",
      "lec": "Bordetella pertussis",
      "n": 11
     }
@@ -6279,7 +6279,7 @@ SINA.lectures["bacterio1-bordetella"] = {
    "why": "The arrow points to: Paroxysmal stage. Two to six weeks or more of rapid repeated coughs ending in an inspiratory whoop, post-tussive vomiting, exhaustion and, in infants, apnoea; worse at night.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-bordetella/11.jpg",
+     "src": "files/slides/bacterio1-bordetella/11.webp",
      "lec": "Bordetella pertussis",
      "n": 11
     }
@@ -6298,7 +6298,7 @@ SINA.lectures["bacterio1-bordetella"] = {
    "why": "The arrow points to: Convalescent stage. Gradual recovery over weeks to months as the cough becomes less frequent and milder.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-bordetella/11.jpg",
+     "src": "files/slides/bacterio1-bordetella/11.webp",
      "lec": "Bordetella pertussis",
      "n": 11
     }
@@ -6317,7 +6317,7 @@ SINA.lectures["bacterio1-bordetella"] = {
    "why": "The arrow points to: Diagnosis by stage. PCR on a posterior nasopharyngeal swab is first line, most sensitive early; culture is the gold standard but slow and insensitive; serology is only retrospective.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-bordetella/11.jpg",
+     "src": "files/slides/bacterio1-bordetella/11.webp",
      "lec": "Bordetella pertussis",
      "n": 11
     }
@@ -6621,7 +6621,7 @@ SINA.lectures["bacterio1-mycoplasma"] = {
    "why": "Class Mollicutes.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-mycoplasma/03.jpg",
+     "src": "files/slides/bacterio1-mycoplasma/03.webp",
      "lec": "Mycoplasma",
      "n": 3
     }
@@ -6639,7 +6639,7 @@ SINA.lectures["bacterio1-mycoplasma"] = {
    "why": "Cholesterol from host.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-mycoplasma/04.jpg",
+     "src": "files/slides/bacterio1-mycoplasma/04.webp",
      "lec": "Mycoplasma",
      "n": 4
     }
@@ -6657,7 +6657,7 @@ SINA.lectures["bacterio1-mycoplasma"] = {
    "why": "0.3-0.85 µm.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-mycoplasma/04.jpg",
+     "src": "files/slides/bacterio1-mycoplasma/04.webp",
      "lec": "Mycoplasma",
      "n": 4
     }
@@ -6675,7 +6675,7 @@ SINA.lectures["bacterio1-mycoplasma"] = {
    "why": "No wall.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-mycoplasma/15.jpg",
+     "src": "files/slides/bacterio1-mycoplasma/15.webp",
      "lec": "Mycoplasma",
      "n": 15
     }
@@ -6693,7 +6693,7 @@ SINA.lectures["bacterio1-mycoplasma"] = {
    "why": "Gradual onset.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-mycoplasma/06.jpg",
+     "src": "files/slides/bacterio1-mycoplasma/06.webp",
      "lec": "Mycoplasma",
      "n": 6
     }
@@ -6711,7 +6711,7 @@ SINA.lectures["bacterio1-mycoplasma"] = {
    "why": "Anti-RBC IgM.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-mycoplasma/06.jpg",
+     "src": "files/slides/bacterio1-mycoplasma/06.webp",
      "lec": "Mycoplasma",
      "n": 6
     }
@@ -6729,7 +6729,7 @@ SINA.lectures["bacterio1-mycoplasma"] = {
    "why": "Also PID.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-mycoplasma/06.jpg",
+     "src": "files/slides/bacterio1-mycoplasma/06.webp",
      "lec": "Mycoplasma",
      "n": 6
     }
@@ -6747,7 +6747,7 @@ SINA.lectures["bacterio1-mycoplasma"] = {
    "why": "Urogenital.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-mycoplasma/06.jpg",
+     "src": "files/slides/bacterio1-mycoplasma/06.webp",
      "lec": "Mycoplasma",
      "n": 6
     }
@@ -6765,7 +6765,7 @@ SINA.lectures["bacterio1-mycoplasma"] = {
    "why": "Throat or nasopharynx.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-mycoplasma/09.jpg",
+     "src": "files/slides/bacterio1-mycoplasma/09.webp",
      "lec": "Mycoplasma",
      "n": 9
     }
@@ -6783,12 +6783,12 @@ SINA.lectures["bacterio1-mycoplasma"] = {
    "why": "Special media.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-mycoplasma/11.jpg",
+     "src": "files/slides/bacterio1-mycoplasma/11.webp",
      "lec": "Mycoplasma",
      "n": 11
     },
     {
-     "src": "files/slides/bacterio1-mycoplasma/12.jpg",
+     "src": "files/slides/bacterio1-mycoplasma/12.webp",
      "lec": "Mycoplasma",
      "n": 12
     }
@@ -6806,12 +6806,12 @@ SINA.lectures["bacterio1-mycoplasma"] = {
    "why": "Also PPLO, Hayflick.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-mycoplasma/04.jpg",
+     "src": "files/slides/bacterio1-mycoplasma/04.webp",
      "lec": "Mycoplasma",
      "n": 4
     },
     {
-     "src": "files/slides/bacterio1-mycoplasma/11.jpg",
+     "src": "files/slides/bacterio1-mycoplasma/11.webp",
      "lec": "Mycoplasma",
      "n": 11
     }
@@ -6829,7 +6829,7 @@ SINA.lectures["bacterio1-mycoplasma"] = {
    "why": "Rising titres.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-mycoplasma/13.jpg",
+     "src": "files/slides/bacterio1-mycoplasma/13.webp",
      "lec": "Mycoplasma",
      "n": 13
     }
@@ -6847,12 +6847,12 @@ SINA.lectures["bacterio1-mycoplasma"] = {
    "why": "Community-acquired respiratory distress syndrome toxin.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-mycoplasma/05.jpg",
+     "src": "files/slides/bacterio1-mycoplasma/05.webp",
      "lec": "Mycoplasma",
      "n": 5
     },
     {
-     "src": "files/slides/bacterio1-mycoplasma/08.jpg",
+     "src": "files/slides/bacterio1-mycoplasma/08.webp",
      "lec": "Mycoplasma",
      "n": 8
     }
@@ -6870,7 +6870,7 @@ SINA.lectures["bacterio1-mycoplasma"] = {
    "why": "Adhesins at one pole.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-mycoplasma/08.jpg",
+     "src": "files/slides/bacterio1-mycoplasma/08.webp",
      "lec": "Mycoplasma",
      "n": 8
     }
@@ -6888,12 +6888,12 @@ SINA.lectures["bacterio1-mycoplasma"] = {
    "why": "Macrolide.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-mycoplasma/15.jpg",
+     "src": "files/slides/bacterio1-mycoplasma/15.webp",
      "lec": "Mycoplasma",
      "n": 15
     },
     {
-     "src": "files/slides/bacterio1-mycoplasma/16.jpg",
+     "src": "files/slides/bacterio1-mycoplasma/16.webp",
      "lec": "Mycoplasma",
      "n": 16
     }
@@ -7260,12 +7260,12 @@ SINA.lectures["bacterio1-enterobacteria-1"] = {
    "why": "Key screening test.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-enterobacteria-1/41.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-1/41.webp",
      "lec": "Enterobacteriaceae I: E. coli and",
      "n": 41
     },
     {
-     "src": "files/slides/bacterio1-enterobacteria-1/69.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-1/69.webp",
      "lec": "Enterobacteriaceae I: E. coli and",
      "n": 69
     }
@@ -7283,7 +7283,7 @@ SINA.lectures["bacterio1-enterobacteria-1"] = {
    "why": "O = somatic, K = capsular.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-enterobacteria-1/15.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-1/15.webp",
      "lec": "Enterobacteriaceae I: E. coli and",
      "n": 15
     }
@@ -7301,7 +7301,7 @@ SINA.lectures["bacterio1-enterobacteria-1"] = {
    "why": "Metallic sheen on EMB.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-enterobacteria-1/10.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-1/10.webp",
      "lec": "Enterobacteriaceae I: E. coli and",
      "n": 10
     }
@@ -7319,7 +7319,7 @@ SINA.lectures["bacterio1-enterobacteria-1"] = {
    "why": "About 90%.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-enterobacteria-1/20.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-1/20.webp",
      "lec": "Enterobacteriaceae I: E. coli and",
      "n": 20
     }
@@ -7337,7 +7337,7 @@ SINA.lectures["bacterio1-enterobacteria-1"] = {
    "why": "Anti-phagocytic.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-enterobacteria-1/34.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-1/34.webp",
      "lec": "Enterobacteriaceae I: E. coli and",
      "n": 34
     }
@@ -7355,7 +7355,7 @@ SINA.lectures["bacterio1-enterobacteria-1"] = {
    "why": "Watery, non-inflammatory.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-enterobacteria-1/28.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-1/28.webp",
      "lec": "Enterobacteriaceae I: E. coli and",
      "n": 28
     }
@@ -7373,7 +7373,7 @@ SINA.lectures["bacterio1-enterobacteria-1"] = {
    "why": "Dysentery.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-enterobacteria-1/29.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-1/29.webp",
      "lec": "Enterobacteriaceae I: E. coli and",
      "n": 29
     }
@@ -7391,7 +7391,7 @@ SINA.lectures["bacterio1-enterobacteria-1"] = {
    "why": "Shiga toxins, O157:H7.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-enterobacteria-1/30.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-1/30.webp",
      "lec": "Enterobacteriaceae I: E. coli and",
      "n": 30
     }
@@ -7409,7 +7409,7 @@ SINA.lectures["bacterio1-enterobacteria-1"] = {
    "why": "Or nitrofurantoin.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-enterobacteria-1/37.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-1/37.webp",
      "lec": "Enterobacteriaceae I: E. coli and",
      "n": 37
     }
@@ -7427,12 +7427,12 @@ SINA.lectures["bacterio1-enterobacteria-1"] = {
    "why": "± aminoglycoside.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-enterobacteria-1/37.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-1/37.webp",
      "lec": "Enterobacteriaceae I: E. coli and",
      "n": 37
     },
     {
-     "src": "files/slides/bacterio1-enterobacteria-1/73.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-1/73.webp",
      "lec": "Enterobacteriaceae I: E. coli and",
      "n": 73
     }
@@ -7450,12 +7450,12 @@ SINA.lectures["bacterio1-enterobacteria-1"] = {
    "why": "Capsule.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-enterobacteria-1/13.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-1/13.webp",
      "lec": "Enterobacteriaceae I: E. coli and",
      "n": 13
     },
     {
-     "src": "files/slides/bacterio1-enterobacteria-1/34.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-1/34.webp",
      "lec": "Enterobacteriaceae I: E. coli and",
      "n": 34
     }
@@ -7473,7 +7473,7 @@ SINA.lectures["bacterio1-enterobacteria-1"] = {
    "why": "Unlike K. aerogenes.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-enterobacteria-1/69.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-1/69.webp",
      "lec": "Enterobacteriaceae I: E. coli and",
      "n": 69
     }
@@ -7491,7 +7491,7 @@ SINA.lectures["bacterio1-enterobacteria-1"] = {
    "why": "Chromosomal penicillinase.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-enterobacteria-1/73.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-1/73.webp",
      "lec": "Enterobacteriaceae I: E. coli and",
      "n": 73
     }
@@ -7509,7 +7509,7 @@ SINA.lectures["bacterio1-enterobacteria-1"] = {
    "why": "Eye, lung.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-enterobacteria-1/47.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-1/47.webp",
      "lec": "Enterobacteriaceae I: E. coli and",
      "n": 47
     }
@@ -7527,12 +7527,12 @@ SINA.lectures["bacterio1-enterobacteria-1"] = {
    "why": "WHO 5 moments.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-enterobacteria-1/50.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-1/50.webp",
      "lec": "Enterobacteriaceae I: E. coli and",
      "n": 50
     },
     {
-     "src": "files/slides/bacterio1-enterobacteria-1/74.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-1/74.webp",
      "lec": "Enterobacteriaceae I: E. coli and",
      "n": 74
     }
@@ -7575,7 +7575,7 @@ SINA.lectures["bacterio1-enterobacteria-1"] = {
    "why": "The arrow points to: Enteroinvasive E. coli. Closely related to Shigella: invades colonic cells via M cells with invasion plasmid antigens, spreads cell to cell, causing dysentery with fever and leucocytes in stools.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-enterobacteria-1/29.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-1/29.webp",
      "lec": "Enterobacteriaceae I: E. coli and Klebsiella",
      "n": 29
     }
@@ -7884,7 +7884,7 @@ SINA.lectures["bacterio1-enterobacteria-2"] = {
    "why": "H₂S production.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-enterobacteria-2/10.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-2/10.webp",
      "lec": "Enterobacteriaceae II: Salmonella,",
      "n": 10
     }
@@ -7902,12 +7902,12 @@ SINA.lectures["bacterio1-enterobacteria-2"] = {
    "why": "Pale colonies.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-enterobacteria-2/10.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-2/10.webp",
      "lec": "Enterobacteriaceae II: Salmonella,",
      "n": 10
     },
     {
-     "src": "files/slides/bacterio1-enterobacteria-2/69.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-2/69.webp",
      "lec": "Enterobacteriaceae II: Salmonella,",
      "n": 69
     }
@@ -7925,7 +7925,7 @@ SINA.lectures["bacterio1-enterobacteria-2"] = {
    "why": "Strict human pathogen.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-enterobacteria-2/58.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-2/58.webp",
      "lec": "Enterobacteriaceae II: Salmonella,",
      "n": 58
     }
@@ -7943,7 +7943,7 @@ SINA.lectures["bacterio1-enterobacteria-2"] = {
    "why": "Zoonotic.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-enterobacteria-2/58.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-2/58.webp",
      "lec": "Enterobacteriaceae II: Salmonella,",
      "n": 58
     }
@@ -7961,12 +7961,12 @@ SINA.lectures["bacterio1-enterobacteria-2"] = {
    "why": "Systemic disease.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-enterobacteria-2/29.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-2/29.webp",
      "lec": "Enterobacteriaceae II: Salmonella,",
      "n": 29
     },
     {
-     "src": "files/slides/bacterio1-enterobacteria-2/58.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-2/58.webp",
      "lec": "Enterobacteriaceae II: Salmonella,",
      "n": 58
     }
@@ -7984,7 +7984,7 @@ SINA.lectures["bacterio1-enterobacteria-2"] = {
    "why": "Keep shedding.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-enterobacteria-2/58.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-2/58.webp",
      "lec": "Enterobacteriaceae II: Salmonella,",
      "n": 58
     }
@@ -8002,7 +8002,7 @@ SINA.lectures["bacterio1-enterobacteria-2"] = {
    "why": "80-90% positive.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-enterobacteria-2/63.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-2/63.webp",
      "lec": "Enterobacteriaceae II: Salmonella,",
      "n": 63
     }
@@ -8020,12 +8020,12 @@ SINA.lectures["bacterio1-enterobacteria-2"] = {
    "why": "Also haemorrhage.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-enterobacteria-2/58.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-2/58.webp",
      "lec": "Enterobacteriaceae II: Salmonella,",
      "n": 58
     },
     {
-     "src": "files/slides/bacterio1-enterobacteria-2/59.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-2/59.webp",
      "lec": "Enterobacteriaceae II: Salmonella,",
      "n": 59
     }
@@ -8043,7 +8043,7 @@ SINA.lectures["bacterio1-enterobacteria-2"] = {
    "why": "4 capsules.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-enterobacteria-2/65.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-2/65.webp",
      "lec": "Enterobacteriaceae II: Salmonella,",
      "n": 65
     }
@@ -8061,12 +8061,12 @@ SINA.lectures["bacterio1-enterobacteria-2"] = {
    "why": "Also C1G/C2G.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-enterobacteria-2/72.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-2/72.webp",
      "lec": "Enterobacteriaceae II: Salmonella,",
      "n": 72
     },
     {
-     "src": "files/slides/bacterio1-enterobacteria-2/73.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-2/73.webp",
      "lec": "Enterobacteriaceae II: Salmonella,",
      "n": 73
     }
@@ -8084,7 +8084,7 @@ SINA.lectures["bacterio1-enterobacteria-2"] = {
    "why": "Genetic closeness.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-enterobacteria-2/70.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-2/70.webp",
      "lec": "Enterobacteriaceae II: Salmonella,",
      "n": 70
     }
@@ -8102,12 +8102,12 @@ SINA.lectures["bacterio1-enterobacteria-2"] = {
    "why": "High motility.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-enterobacteria-2/76.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-2/76.webp",
      "lec": "Enterobacteriaceae II: Salmonella,",
      "n": 76
     },
     {
-     "src": "files/slides/bacterio1-enterobacteria-2/10.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-2/10.webp",
      "lec": "Enterobacteriaceae II: Salmonella,",
      "n": 10
     }
@@ -8125,12 +8125,12 @@ SINA.lectures["bacterio1-enterobacteria-2"] = {
    "why": "Struvite.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-enterobacteria-2/79.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-2/79.webp",
      "lec": "Enterobacteriaceae II: Salmonella,",
      "n": 79
     },
     {
-     "src": "files/slides/bacterio1-enterobacteria-2/82.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-2/82.webp",
      "lec": "Enterobacteriaceae II: Salmonella,",
      "n": 82
     }
@@ -8148,12 +8148,12 @@ SINA.lectures["bacterio1-enterobacteria-2"] = {
    "why": "Alkaline urine.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-enterobacteria-2/79.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-2/79.webp",
      "lec": "Enterobacteriaceae II: Salmonella,",
      "n": 79
     },
     {
-     "src": "files/slides/bacterio1-enterobacteria-2/82.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-2/82.webp",
      "lec": "Enterobacteriaceae II: Salmonella,",
      "n": 82
     }
@@ -8171,12 +8171,12 @@ SINA.lectures["bacterio1-enterobacteria-2"] = {
    "why": "Also tetracyclines.",
    "slides": [
     {
-     "src": "files/slides/bacterio1-enterobacteria-2/48.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-2/48.webp",
      "lec": "Enterobacteriaceae II: Salmonella,",
      "n": 48
     },
     {
-     "src": "files/slides/bacterio1-enterobacteria-2/73.jpg",
+     "src": "files/slides/bacterio1-enterobacteria-2/73.webp",
      "lec": "Enterobacteriaceae II: Salmonella,",
      "n": 73
     }

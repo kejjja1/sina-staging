@@ -224,12 +224,12 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/09.jpg",
+     "src": "files/slides/chem1-matter/09.webp",
      "lec": "Structure of matter",
      "n": 9
     },
     {
-     "src": "files/slides/chem1-matter/06.jpg",
+     "src": "files/slides/chem1-matter/06.webp",
      "lec": "Structure of matter",
      "n": 6
     }
@@ -276,7 +276,7 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/09.jpg",
+     "src": "files/slides/chem1-matter/09.webp",
      "lec": "Structure of matter",
      "n": 9
     }
@@ -324,12 +324,12 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/05.jpg",
+     "src": "files/slides/chem1-matter/05.webp",
      "lec": "Structure of matter",
      "n": 5
     },
     {
-     "src": "files/slides/chem1-matter/07.jpg",
+     "src": "files/slides/chem1-matter/07.webp",
      "lec": "Structure of matter",
      "n": 7
     }
@@ -377,7 +377,7 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/09.jpg",
+     "src": "files/slides/chem1-matter/09.webp",
      "lec": "Structure of matter",
      "n": 9
     }
@@ -424,12 +424,12 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/11.jpg",
+     "src": "files/slides/chem1-matter/11.webp",
      "lec": "Structure of matter",
      "n": 11
     },
     {
-     "src": "files/slides/chem1-matter/09.jpg",
+     "src": "files/slides/chem1-matter/09.webp",
      "lec": "Structure of matter",
      "n": 9
     }
@@ -476,7 +476,7 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/09.jpg",
+     "src": "files/slides/chem1-matter/09.webp",
      "lec": "Structure of matter",
      "n": 9
     }
@@ -517,7 +517,7 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/09.jpg",
+     "src": "files/slides/chem1-matter/09.webp",
      "lec": "Structure of matter",
      "n": 9
     }
@@ -558,7 +558,7 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/11.jpg",
+     "src": "files/slides/chem1-matter/11.webp",
      "lec": "Structure of matter",
      "n": 11
     }
@@ -605,7 +605,7 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/11.jpg",
+     "src": "files/slides/chem1-matter/11.webp",
      "lec": "Structure of matter",
      "n": 11
     }
@@ -652,7 +652,7 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/17.jpg",
+     "src": "files/slides/chem1-matter/17.webp",
      "lec": "Structure of matter",
      "n": 17
     }
@@ -694,7 +694,7 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/07.jpg",
+     "src": "files/slides/chem1-matter/07.webp",
      "lec": "Structure of matter",
      "n": 7
     }
@@ -731,7 +731,7 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/08.jpg",
+     "src": "files/slides/chem1-matter/08.webp",
      "lec": "Structure of matter",
      "n": 8
     }
@@ -768,7 +768,7 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/08.jpg",
+     "src": "files/slides/chem1-matter/08.webp",
      "lec": "Structure of matter",
      "n": 8
     }
@@ -805,7 +805,7 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/09.jpg",
+     "src": "files/slides/chem1-matter/09.webp",
      "lec": "Structure of matter",
      "n": 9
     }
@@ -842,7 +842,7 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/09.jpg",
+     "src": "files/slides/chem1-matter/09.webp",
      "lec": "Structure of matter",
      "n": 9
     }
@@ -879,7 +879,7 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/17.jpg",
+     "src": "files/slides/chem1-matter/17.webp",
      "lec": "Structure of matter",
      "n": 17
     }
@@ -920,7 +920,7 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/04.jpg",
+     "src": "files/slides/chem1-matter/04.webp",
      "lec": "Structure of matter",
      "n": 4
     }
@@ -956,7 +956,7 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/04.jpg",
+     "src": "files/slides/chem1-matter/04.webp",
      "lec": "Structure of matter",
      "n": 4
     }
@@ -996,12 +996,12 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/06.jpg",
+     "src": "files/slides/chem1-matter/06.webp",
      "lec": "Structure of matter",
      "n": 6
     },
     {
-     "src": "files/slides/chem1-matter/04.jpg",
+     "src": "files/slides/chem1-matter/04.webp",
      "lec": "Structure of matter",
      "n": 4
     }
@@ -1037,7 +1037,7 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/09.jpg",
+     "src": "files/slides/chem1-matter/09.webp",
      "lec": "Structure of matter",
      "n": 9
     }
@@ -1077,7 +1077,7 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/08.jpg",
+     "src": "files/slides/chem1-matter/08.webp",
      "lec": "Structure of matter",
      "n": 8
     }
@@ -1113,7 +1113,7 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/09.jpg",
+     "src": "files/slides/chem1-matter/09.webp",
      "lec": "Structure of matter",
      "n": 9
     }
@@ -1149,7 +1149,7 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/09.jpg",
+     "src": "files/slides/chem1-matter/09.webp",
      "lec": "Structure of matter",
      "n": 9
     }
@@ -1185,12 +1185,12 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/11.jpg",
+     "src": "files/slides/chem1-matter/11.webp",
      "lec": "Structure of matter",
      "n": 11
     },
     {
-     "src": "files/slides/chem1-matter/09.jpg",
+     "src": "files/slides/chem1-matter/09.webp",
      "lec": "Structure of matter",
      "n": 9
     }
@@ -1226,7 +1226,7 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/11.jpg",
+     "src": "files/slides/chem1-matter/11.webp",
      "lec": "Structure of matter",
      "n": 11
     }
@@ -1262,7 +1262,7 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/12.jpg",
+     "src": "files/slides/chem1-matter/12.webp",
      "lec": "Structure of matter",
      "n": 12
     }
@@ -1303,7 +1303,7 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/12.jpg",
+     "src": "files/slides/chem1-matter/12.webp",
      "lec": "Structure of matter",
      "n": 12
     }
@@ -1339,7 +1339,7 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/13.jpg",
+     "src": "files/slides/chem1-matter/13.webp",
      "lec": "Structure of matter",
      "n": 13
     }
@@ -1375,7 +1375,7 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/14.jpg",
+     "src": "files/slides/chem1-matter/14.webp",
      "lec": "Structure of matter",
      "n": 14
     }
@@ -1411,7 +1411,7 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/14.jpg",
+     "src": "files/slides/chem1-matter/14.webp",
      "lec": "Structure of matter",
      "n": 14
     }
@@ -1447,7 +1447,7 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/12.jpg",
+     "src": "files/slides/chem1-matter/12.webp",
      "lec": "Structure of matter",
      "n": 12
     }
@@ -1487,7 +1487,7 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/17.jpg",
+     "src": "files/slides/chem1-matter/17.webp",
      "lec": "Structure of matter",
      "n": 17
     }
@@ -1523,7 +1523,7 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/17.jpg",
+     "src": "files/slides/chem1-matter/17.webp",
      "lec": "Structure of matter",
      "n": 17
     }
@@ -1559,7 +1559,7 @@ SINA.lectures["chem1-matter"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-matter/17.jpg",
+     "src": "files/slides/chem1-matter/17.webp",
      "lec": "Structure of matter",
      "n": 17
     }
@@ -1942,7 +1942,7 @@ SINA.lectures["chem1-bohr"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-bohr/13.jpg",
+     "src": "files/slides/chem1-bohr/13.webp",
      "lec": "Rutherford and Bohr models",
      "n": 13
     }
@@ -1989,7 +1989,7 @@ SINA.lectures["chem1-bohr"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-bohr/10.jpg",
+     "src": "files/slides/chem1-bohr/10.webp",
      "lec": "Rutherford and Bohr models",
      "n": 10
     }
@@ -2036,12 +2036,12 @@ SINA.lectures["chem1-bohr"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-bohr/09.jpg",
+     "src": "files/slides/chem1-bohr/09.webp",
      "lec": "Rutherford and Bohr models",
      "n": 9
     },
     {
-     "src": "files/slides/chem1-bohr/10.jpg",
+     "src": "files/slides/chem1-bohr/10.webp",
      "lec": "Rutherford and Bohr models",
      "n": 10
     }
@@ -2082,7 +2082,7 @@ SINA.lectures["chem1-bohr"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-bohr/09.jpg",
+     "src": "files/slides/chem1-bohr/09.webp",
      "lec": "Rutherford and Bohr models",
      "n": 9
     }
@@ -2124,7 +2124,7 @@ SINA.lectures["chem1-bohr"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-bohr/13.jpg",
+     "src": "files/slides/chem1-bohr/13.webp",
      "lec": "Rutherford and Bohr models",
      "n": 13
     }
@@ -2281,7 +2281,7 @@ SINA.lectures["chem1-bohr"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-bohr/09.jpg",
+     "src": "files/slides/chem1-bohr/09.webp",
      "lec": "Rutherford and Bohr models",
      "n": 9
     }
@@ -2322,7 +2322,7 @@ SINA.lectures["chem1-bohr"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-bohr/06.jpg",
+     "src": "files/slides/chem1-bohr/06.webp",
      "lec": "Rutherford and Bohr models",
      "n": 6
     }
@@ -2358,7 +2358,7 @@ SINA.lectures["chem1-bohr"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-bohr/07.jpg",
+     "src": "files/slides/chem1-bohr/07.webp",
      "lec": "Rutherford and Bohr models",
      "n": 7
     }
@@ -2394,7 +2394,7 @@ SINA.lectures["chem1-bohr"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-bohr/07.jpg",
+     "src": "files/slides/chem1-bohr/07.webp",
      "lec": "Rutherford and Bohr models",
      "n": 7
     }
@@ -2431,7 +2431,7 @@ SINA.lectures["chem1-bohr"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-bohr/07.jpg",
+     "src": "files/slides/chem1-bohr/07.webp",
      "lec": "Models of the atom: Rutherford, quantum theory and Bohr",
      "n": 7
     }
@@ -2467,7 +2467,7 @@ SINA.lectures["chem1-bohr"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-bohr/08.jpg",
+     "src": "files/slides/chem1-bohr/08.webp",
      "lec": "Rutherford and Bohr models",
      "n": 8
     }
@@ -2502,7 +2502,7 @@ SINA.lectures["chem1-bohr"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-bohr/09.jpg",
+     "src": "files/slides/chem1-bohr/09.webp",
      "lec": "Rutherford and Bohr models",
      "n": 9
     }
@@ -2542,7 +2542,7 @@ SINA.lectures["chem1-bohr"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-bohr/11.jpg",
+     "src": "files/slides/chem1-bohr/11.webp",
      "lec": "Rutherford and Bohr models",
      "n": 11
     }
@@ -2578,7 +2578,7 @@ SINA.lectures["chem1-bohr"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-bohr/11.jpg",
+     "src": "files/slides/chem1-bohr/11.webp",
      "lec": "Rutherford and Bohr models",
      "n": 11
     }
@@ -2614,7 +2614,7 @@ SINA.lectures["chem1-bohr"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-bohr/13.jpg",
+     "src": "files/slides/chem1-bohr/13.webp",
      "lec": "Rutherford and Bohr models",
      "n": 13
     }
@@ -2650,7 +2650,7 @@ SINA.lectures["chem1-bohr"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-bohr/14.jpg",
+     "src": "files/slides/chem1-bohr/14.webp",
      "lec": "Rutherford and Bohr models",
      "n": 14
     }
@@ -2690,7 +2690,7 @@ SINA.lectures["chem1-bohr"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-bohr/13.jpg",
+     "src": "files/slides/chem1-bohr/13.webp",
      "lec": "Rutherford and Bohr models",
      "n": 13
     }
@@ -2756,7 +2756,7 @@ SINA.lectures["chem1-bohr"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-bohr/13.jpg",
+     "src": "files/slides/chem1-bohr/13.webp",
      "lec": "Models of the atom: Rutherford, quantum theory and Bohr",
      "n": 13
     }
@@ -2792,7 +2792,7 @@ SINA.lectures["chem1-bohr"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-bohr/13.jpg",
+     "src": "files/slides/chem1-bohr/13.webp",
      "lec": "Rutherford and Bohr models",
      "n": 13
     }
@@ -2832,7 +2832,7 @@ SINA.lectures["chem1-bohr"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-bohr/09.jpg",
+     "src": "files/slides/chem1-bohr/09.webp",
      "lec": "Rutherford and Bohr models",
      "n": 9
     }
@@ -2867,7 +2867,7 @@ SINA.lectures["chem1-bohr"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-bohr/09.jpg",
+     "src": "files/slides/chem1-bohr/09.webp",
      "lec": "Rutherford and Bohr models",
      "n": 9
     }
@@ -2907,7 +2907,7 @@ SINA.lectures["chem1-bohr"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-bohr/18.jpg",
+     "src": "files/slides/chem1-bohr/18.webp",
      "lec": "Rutherford and Bohr models",
      "n": 18
     }
@@ -2943,7 +2943,7 @@ SINA.lectures["chem1-bohr"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-bohr/18.jpg",
+     "src": "files/slides/chem1-bohr/18.webp",
      "lec": "Rutherford and Bohr models",
      "n": 18
     }
@@ -2979,7 +2979,7 @@ SINA.lectures["chem1-bohr"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-bohr/18.jpg",
+     "src": "files/slides/chem1-bohr/18.webp",
      "lec": "Rutherford and Bohr models",
      "n": 18
     }
@@ -3390,7 +3390,7 @@ SINA.lectures["chem1-quantum"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-quantum/14.jpg",
+     "src": "files/slides/chem1-quantum/14.webp",
      "lec": "Quantum mechanics and quantum numbers",
      "n": 14
     }
@@ -3431,12 +3431,12 @@ SINA.lectures["chem1-quantum"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-quantum/17.jpg",
+     "src": "files/slides/chem1-quantum/17.webp",
      "lec": "Quantum mechanics and quantum numbers",
      "n": 17
     },
     {
-     "src": "files/slides/chem1-quantum/14.jpg",
+     "src": "files/slides/chem1-quantum/14.webp",
      "lec": "Quantum mechanics and quantum numbers",
      "n": 14
     }
@@ -3477,7 +3477,7 @@ SINA.lectures["chem1-quantum"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-quantum/09.jpg",
+     "src": "files/slides/chem1-quantum/09.webp",
      "lec": "Quantum mechanics and quantum numbers",
      "n": 9
     }
@@ -3518,7 +3518,7 @@ SINA.lectures["chem1-quantum"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-quantum/09.jpg",
+     "src": "files/slides/chem1-quantum/09.webp",
      "lec": "Quantum mechanics and quantum numbers",
      "n": 9
     }
@@ -3560,7 +3560,7 @@ SINA.lectures["chem1-quantum"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-quantum/06.jpg",
+     "src": "files/slides/chem1-quantum/06.webp",
      "lec": "Quantum mechanics and quantum numbers",
      "n": 6
     }
@@ -3597,7 +3597,7 @@ SINA.lectures["chem1-quantum"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-quantum/09.jpg",
+     "src": "files/slides/chem1-quantum/09.webp",
      "lec": "Quantum mechanics and quantum numbers",
      "n": 9
     }
@@ -3634,7 +3634,7 @@ SINA.lectures["chem1-quantum"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-quantum/13.jpg",
+     "src": "files/slides/chem1-quantum/13.webp",
      "lec": "Quantum mechanics and quantum numbers",
      "n": 13
     }
@@ -3671,7 +3671,7 @@ SINA.lectures["chem1-quantum"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-quantum/15.jpg",
+     "src": "files/slides/chem1-quantum/15.webp",
      "lec": "Quantum mechanics and quantum numbers",
      "n": 15
     }
@@ -3708,7 +3708,7 @@ SINA.lectures["chem1-quantum"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-quantum/04.jpg",
+     "src": "files/slides/chem1-quantum/04.webp",
      "lec": "Quantum mechanics and quantum numbers",
      "n": 4
     }
@@ -3774,7 +3774,7 @@ SINA.lectures["chem1-quantum"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-quantum/02.jpg",
+     "src": "files/slides/chem1-quantum/02.webp",
      "lec": "Quantum mechanics and quantum numbers",
      "n": 2
     }
@@ -3814,7 +3814,7 @@ SINA.lectures["chem1-quantum"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-quantum/02.jpg",
+     "src": "files/slides/chem1-quantum/02.webp",
      "lec": "Quantum mechanics and quantum numbers",
      "n": 2
     }
@@ -3850,7 +3850,7 @@ SINA.lectures["chem1-quantum"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-quantum/02.jpg",
+     "src": "files/slides/chem1-quantum/02.webp",
      "lec": "Quantum mechanics and quantum numbers",
      "n": 2
     }
@@ -3891,12 +3891,12 @@ SINA.lectures["chem1-quantum"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-quantum/02.jpg",
+     "src": "files/slides/chem1-quantum/02.webp",
      "lec": "Quantum mechanics and quantum numbers",
      "n": 2
     },
     {
-     "src": "files/slides/chem1-quantum/03.jpg",
+     "src": "files/slides/chem1-quantum/03.webp",
      "lec": "Quantum mechanics and quantum numbers",
      "n": 3
     }
@@ -3932,7 +3932,7 @@ SINA.lectures["chem1-quantum"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-quantum/04.jpg",
+     "src": "files/slides/chem1-quantum/04.webp",
      "lec": "Quantum mechanics and quantum numbers",
      "n": 4
     }
@@ -3972,12 +3972,12 @@ SINA.lectures["chem1-quantum"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-quantum/06.jpg",
+     "src": "files/slides/chem1-quantum/06.webp",
      "lec": "Quantum mechanics and quantum numbers",
      "n": 6
     },
     {
-     "src": "files/slides/chem1-quantum/07.jpg",
+     "src": "files/slides/chem1-quantum/07.webp",
      "lec": "Quantum mechanics and quantum numbers",
      "n": 7
     }
@@ -4013,12 +4013,12 @@ SINA.lectures["chem1-quantum"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-quantum/09.jpg",
+     "src": "files/slides/chem1-quantum/09.webp",
      "lec": "Quantum mechanics and quantum numbers",
      "n": 9
     },
     {
-     "src": "files/slides/chem1-quantum/17.jpg",
+     "src": "files/slides/chem1-quantum/17.webp",
      "lec": "Quantum mechanics and quantum numbers",
      "n": 17
     }
@@ -4058,7 +4058,7 @@ SINA.lectures["chem1-quantum"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-quantum/09.jpg",
+     "src": "files/slides/chem1-quantum/09.webp",
      "lec": "Quantum mechanics and quantum numbers",
      "n": 9
     }
@@ -4094,7 +4094,7 @@ SINA.lectures["chem1-quantum"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-quantum/13.jpg",
+     "src": "files/slides/chem1-quantum/13.webp",
      "lec": "Quantum mechanics and quantum numbers",
      "n": 13
     }
@@ -4130,7 +4130,7 @@ SINA.lectures["chem1-quantum"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-quantum/17.jpg",
+     "src": "files/slides/chem1-quantum/17.webp",
      "lec": "Quantum mechanics and quantum numbers",
      "n": 17
     }
@@ -4166,7 +4166,7 @@ SINA.lectures["chem1-quantum"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-quantum/17.jpg",
+     "src": "files/slides/chem1-quantum/17.webp",
      "lec": "Quantum mechanics and quantum numbers",
      "n": 17
     }
@@ -4209,17 +4209,17 @@ SINA.lectures["chem1-quantum"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-quantum/09.jpg",
+     "src": "files/slides/chem1-quantum/09.webp",
      "lec": "Quantum mechanics and quantum numbers",
      "n": 9
     },
     {
-     "src": "files/slides/chem1-quantum/13.jpg",
+     "src": "files/slides/chem1-quantum/13.webp",
      "lec": "Quantum mechanics and quantum numbers",
      "n": 13
     },
     {
-     "src": "files/slides/chem1-quantum/15.jpg",
+     "src": "files/slides/chem1-quantum/15.webp",
      "lec": "Quantum mechanics and quantum numbers",
      "n": 15
     }
@@ -4259,7 +4259,7 @@ SINA.lectures["chem1-quantum"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-quantum/15.jpg",
+     "src": "files/slides/chem1-quantum/15.webp",
      "lec": "Quantum mechanics and quantum numbers",
      "n": 15
     }
@@ -4295,7 +4295,7 @@ SINA.lectures["chem1-quantum"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-quantum/15.jpg",
+     "src": "files/slides/chem1-quantum/15.webp",
      "lec": "Quantum mechanics and quantum numbers",
      "n": 15
     }
@@ -4331,7 +4331,7 @@ SINA.lectures["chem1-quantum"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-quantum/09.jpg",
+     "src": "files/slides/chem1-quantum/09.webp",
      "lec": "Quantum mechanics and quantum numbers",
      "n": 9
     }
@@ -4367,7 +4367,7 @@ SINA.lectures["chem1-quantum"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-quantum/07.jpg",
+     "src": "files/slides/chem1-quantum/07.webp",
      "lec": "Quantum mechanics and quantum numbers",
      "n": 7
     }
@@ -4801,12 +4801,12 @@ SINA.lectures["chem1-configuration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-configuration/15.jpg",
+     "src": "files/slides/chem1-configuration/15.webp",
      "lec": "Atomic orbitals and electron configuration",
      "n": 15
     },
     {
-     "src": "files/slides/chem1-configuration/17.jpg",
+     "src": "files/slides/chem1-configuration/17.webp",
      "lec": "Atomic orbitals and electron configuration",
      "n": 17
     }
@@ -4847,12 +4847,12 @@ SINA.lectures["chem1-configuration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-configuration/15.jpg",
+     "src": "files/slides/chem1-configuration/15.webp",
      "lec": "Atomic orbitals and electron configuration",
      "n": 15
     },
     {
-     "src": "files/slides/chem1-configuration/17.jpg",
+     "src": "files/slides/chem1-configuration/17.webp",
      "lec": "Atomic orbitals and electron configuration",
      "n": 17
     }
@@ -4893,7 +4893,7 @@ SINA.lectures["chem1-configuration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-configuration/15.jpg",
+     "src": "files/slides/chem1-configuration/15.webp",
      "lec": "Atomic orbitals and electron configuration",
      "n": 15
     }
@@ -4934,12 +4934,12 @@ SINA.lectures["chem1-configuration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-configuration/15.jpg",
+     "src": "files/slides/chem1-configuration/15.webp",
      "lec": "Atomic orbitals and electron configuration",
      "n": 15
     },
     {
-     "src": "files/slides/chem1-configuration/17.jpg",
+     "src": "files/slides/chem1-configuration/17.webp",
      "lec": "Atomic orbitals and electron configuration",
      "n": 17
     }
@@ -4980,7 +4980,7 @@ SINA.lectures["chem1-configuration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-configuration/14.jpg",
+     "src": "files/slides/chem1-configuration/14.webp",
      "lec": "Atomic orbitals and electron configuration",
      "n": 14
     }
@@ -5022,7 +5022,7 @@ SINA.lectures["chem1-configuration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-configuration/17.jpg",
+     "src": "files/slides/chem1-configuration/17.webp",
      "lec": "Atomic orbitals and electron configuration",
      "n": 17
     }
@@ -5059,7 +5059,7 @@ SINA.lectures["chem1-configuration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-configuration/17.jpg",
+     "src": "files/slides/chem1-configuration/17.webp",
      "lec": "Atomic orbitals and electron configuration",
      "n": 17
     }
@@ -5096,7 +5096,7 @@ SINA.lectures["chem1-configuration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-configuration/15.jpg",
+     "src": "files/slides/chem1-configuration/15.webp",
      "lec": "Atomic orbitals and electron configuration",
      "n": 15
     }
@@ -5133,7 +5133,7 @@ SINA.lectures["chem1-configuration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-configuration/18.jpg",
+     "src": "files/slides/chem1-configuration/18.webp",
      "lec": "Atomic orbitals and electron configuration",
      "n": 18
     }
@@ -5170,7 +5170,7 @@ SINA.lectures["chem1-configuration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-configuration/18.jpg",
+     "src": "files/slides/chem1-configuration/18.webp",
      "lec": "Atomic orbitals and electron configuration",
      "n": 18
     }
@@ -5207,7 +5207,7 @@ SINA.lectures["chem1-configuration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-configuration/17.jpg",
+     "src": "files/slides/chem1-configuration/17.webp",
      "lec": "Atomic orbitals and electron configuration",
      "n": 17
     }
@@ -5310,12 +5310,12 @@ SINA.lectures["chem1-configuration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-configuration/05.jpg",
+     "src": "files/slides/chem1-configuration/05.webp",
      "lec": "Atomic orbitals and electron configuration",
      "n": 5
     },
     {
-     "src": "files/slides/chem1-configuration/08.jpg",
+     "src": "files/slides/chem1-configuration/08.webp",
      "lec": "Atomic orbitals and electron configuration",
      "n": 8
     }
@@ -5385,7 +5385,7 @@ SINA.lectures["chem1-configuration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-configuration/14.jpg",
+     "src": "files/slides/chem1-configuration/14.webp",
      "lec": "Atomic orbitals and electron configuration",
      "n": 14
     }
@@ -5421,7 +5421,7 @@ SINA.lectures["chem1-configuration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-configuration/12.jpg",
+     "src": "files/slides/chem1-configuration/12.webp",
      "lec": "Atomic orbitals and electron configuration",
      "n": 12
     }
@@ -5515,7 +5515,7 @@ SINA.lectures["chem1-configuration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-configuration/15.jpg",
+     "src": "files/slides/chem1-configuration/15.webp",
      "lec": "Atomic orbitals and electron configuration",
      "n": 15
     }
@@ -5551,7 +5551,7 @@ SINA.lectures["chem1-configuration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-configuration/15.jpg",
+     "src": "files/slides/chem1-configuration/15.webp",
      "lec": "Atomic orbitals and electron configuration",
      "n": 15
     }
@@ -5587,7 +5587,7 @@ SINA.lectures["chem1-configuration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-configuration/17.jpg",
+     "src": "files/slides/chem1-configuration/17.webp",
      "lec": "Atomic orbitals and electron configuration",
      "n": 17
     }
@@ -5627,7 +5627,7 @@ SINA.lectures["chem1-configuration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-configuration/17.jpg",
+     "src": "files/slides/chem1-configuration/17.webp",
      "lec": "Atomic orbitals and electron configuration",
      "n": 17
     }
@@ -5667,7 +5667,7 @@ SINA.lectures["chem1-configuration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-configuration/18.jpg",
+     "src": "files/slides/chem1-configuration/18.webp",
      "lec": "Atomic orbitals and electron configuration",
      "n": 18
     }
@@ -5703,7 +5703,7 @@ SINA.lectures["chem1-configuration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-configuration/18.jpg",
+     "src": "files/slides/chem1-configuration/18.webp",
      "lec": "Atomic orbitals and electron configuration",
      "n": 18
     }
@@ -5739,12 +5739,12 @@ SINA.lectures["chem1-configuration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-configuration/15.jpg",
+     "src": "files/slides/chem1-configuration/15.webp",
      "lec": "Atomic orbitals and electron configuration",
      "n": 15
     },
     {
-     "src": "files/slides/chem1-configuration/18.jpg",
+     "src": "files/slides/chem1-configuration/18.webp",
      "lec": "Atomic orbitals and electron configuration",
      "n": 18
     }
@@ -5838,12 +5838,12 @@ SINA.lectures["chem1-configuration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-configuration/15.jpg",
+     "src": "files/slides/chem1-configuration/15.webp",
      "lec": "Atomic orbitals and electron configuration",
      "n": 15
     },
     {
-     "src": "files/slides/chem1-configuration/17.jpg",
+     "src": "files/slides/chem1-configuration/17.webp",
      "lec": "Atomic orbitals and electron configuration",
      "n": 17
     }
@@ -5884,7 +5884,7 @@ SINA.lectures["chem1-configuration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-configuration/10.jpg",
+     "src": "files/slides/chem1-configuration/10.webp",
      "lec": "Atomic orbitals and electron configuration",
      "n": 10
     }
@@ -5920,7 +5920,7 @@ SINA.lectures["chem1-configuration"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-configuration/08.jpg",
+     "src": "files/slides/chem1-configuration/08.webp",
      "lec": "Atomic orbitals and electron configuration",
      "n": 8
     }
@@ -6492,7 +6492,7 @@ SINA.lectures["chem1-periodic"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/chem1-periodic/32.jpg",
+     "src": "files/slides/chem1-periodic/32.webp",
      "lec": "The periodic table",
      "n": 32
     }
@@ -6533,7 +6533,7 @@ SINA.lectures["chem1-periodic"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/chem1-periodic/25.jpg",
+     "src": "files/slides/chem1-periodic/25.webp",
      "lec": "The periodic table",
      "n": 25
     }
@@ -6574,7 +6574,7 @@ SINA.lectures["chem1-periodic"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/chem1-periodic/12.jpg",
+     "src": "files/slides/chem1-periodic/12.webp",
      "lec": "The periodic table",
      "n": 12
     }
@@ -6615,7 +6615,7 @@ SINA.lectures["chem1-periodic"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/chem1-periodic/32.jpg",
+     "src": "files/slides/chem1-periodic/32.webp",
      "lec": "The periodic table",
      "n": 32
     }
@@ -6656,7 +6656,7 @@ SINA.lectures["chem1-periodic"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/chem1-periodic/12.jpg",
+     "src": "files/slides/chem1-periodic/12.webp",
      "lec": "The periodic table",
      "n": 12
     }
@@ -6697,7 +6697,7 @@ SINA.lectures["chem1-periodic"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/chem1-periodic/08.jpg",
+     "src": "files/slides/chem1-periodic/08.webp",
      "lec": "The periodic table",
      "n": 8
     }
@@ -6738,12 +6738,12 @@ SINA.lectures["chem1-periodic"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/chem1-periodic/25.jpg",
+     "src": "files/slides/chem1-periodic/25.webp",
      "lec": "The periodic table",
      "n": 25
     },
     {
-     "src": "files/slides/chem1-periodic/24.jpg",
+     "src": "files/slides/chem1-periodic/24.webp",
      "lec": "The periodic table",
      "n": 24
     }
@@ -6784,7 +6784,7 @@ SINA.lectures["chem1-periodic"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/chem1-periodic/04.jpg",
+     "src": "files/slides/chem1-periodic/04.webp",
      "lec": "The periodic table",
      "n": 4
     }
@@ -6825,12 +6825,12 @@ SINA.lectures["chem1-periodic"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/chem1-periodic/06.jpg",
+     "src": "files/slides/chem1-periodic/06.webp",
      "lec": "The periodic table",
      "n": 6
     },
     {
-     "src": "files/slides/chem1-periodic/08.jpg",
+     "src": "files/slides/chem1-periodic/08.webp",
      "lec": "The periodic table",
      "n": 8
     }
@@ -6866,7 +6866,7 @@ SINA.lectures["chem1-periodic"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/chem1-periodic/08.jpg",
+     "src": "files/slides/chem1-periodic/08.webp",
      "lec": "The periodic table",
      "n": 8
     }
@@ -6906,7 +6906,7 @@ SINA.lectures["chem1-periodic"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/chem1-periodic/10.jpg",
+     "src": "files/slides/chem1-periodic/10.webp",
      "lec": "The periodic table",
      "n": 10
     }
@@ -6942,7 +6942,7 @@ SINA.lectures["chem1-periodic"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/chem1-periodic/13.jpg",
+     "src": "files/slides/chem1-periodic/13.webp",
      "lec": "The periodic table",
      "n": 13
     }
@@ -6979,7 +6979,7 @@ SINA.lectures["chem1-periodic"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-periodic/13.jpg",
+     "src": "files/slides/chem1-periodic/13.webp",
      "lec": "The periodic table",
      "n": 13
     }
@@ -7015,7 +7015,7 @@ SINA.lectures["chem1-periodic"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-periodic/12.jpg",
+     "src": "files/slides/chem1-periodic/12.webp",
      "lec": "The periodic table",
      "n": 12
     }
@@ -7051,7 +7051,7 @@ SINA.lectures["chem1-periodic"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-periodic/13.jpg",
+     "src": "files/slides/chem1-periodic/13.webp",
      "lec": "The periodic table",
      "n": 13
     }
@@ -7088,7 +7088,7 @@ SINA.lectures["chem1-periodic"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-periodic/31.jpg",
+     "src": "files/slides/chem1-periodic/31.webp",
      "lec": "The periodic table",
      "n": 31
     }
@@ -7127,7 +7127,7 @@ SINA.lectures["chem1-periodic"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/chem1-periodic/17.jpg",
+     "src": "files/slides/chem1-periodic/17.webp",
      "lec": "The periodic table",
      "n": 17
     }
@@ -7167,7 +7167,7 @@ SINA.lectures["chem1-periodic"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/chem1-periodic/20.jpg",
+     "src": "files/slides/chem1-periodic/20.webp",
      "lec": "The periodic table",
      "n": 20
     }
@@ -7208,7 +7208,7 @@ SINA.lectures["chem1-periodic"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-periodic/21.jpg",
+     "src": "files/slides/chem1-periodic/21.webp",
      "lec": "The periodic table",
      "n": 21
     }
@@ -7244,7 +7244,7 @@ SINA.lectures["chem1-periodic"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-periodic/21.jpg",
+     "src": "files/slides/chem1-periodic/21.webp",
      "lec": "The periodic table",
      "n": 21
     }
@@ -7280,7 +7280,7 @@ SINA.lectures["chem1-periodic"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-periodic/49.jpg",
+     "src": "files/slides/chem1-periodic/49.webp",
      "lec": "The periodic table",
      "n": 49
     }
@@ -7320,7 +7320,7 @@ SINA.lectures["chem1-periodic"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/chem1-periodic/24.jpg",
+     "src": "files/slides/chem1-periodic/24.webp",
      "lec": "The periodic table",
      "n": 24
     }
@@ -7360,7 +7360,7 @@ SINA.lectures["chem1-periodic"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/chem1-periodic/25.jpg",
+     "src": "files/slides/chem1-periodic/25.webp",
      "lec": "The periodic table",
      "n": 25
     }
@@ -7400,7 +7400,7 @@ SINA.lectures["chem1-periodic"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/chem1-periodic/32.jpg",
+     "src": "files/slides/chem1-periodic/32.webp",
      "lec": "The periodic table",
      "n": 32
     }
@@ -7441,7 +7441,7 @@ SINA.lectures["chem1-periodic"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/chem1-periodic/32.jpg",
+     "src": "files/slides/chem1-periodic/32.webp",
      "lec": "The periodic table",
      "n": 32
     }
@@ -7478,7 +7478,7 @@ SINA.lectures["chem1-periodic"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-bonds/17.jpg",
+     "src": "files/slides/chem1-bonds/17.webp",
      "lec": "Chemical bonds",
      "n": 17
     }
@@ -7985,7 +7985,7 @@ SINA.lectures["chem1-bonds"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-bonds/45.jpg",
+     "src": "files/slides/chem1-bonds/45.webp",
      "lec": "Chemical bonds",
      "n": 45
     }
@@ -8022,7 +8022,7 @@ SINA.lectures["chem1-bonds"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-bonds/43.jpg",
+     "src": "files/slides/chem1-bonds/43.webp",
      "lec": "Chemical bonds",
      "n": 43
     }
@@ -8059,7 +8059,7 @@ SINA.lectures["chem1-bonds"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-bonds/50.jpg",
+     "src": "files/slides/chem1-bonds/50.webp",
      "lec": "Chemical bonds",
      "n": 50
     }
@@ -8198,7 +8198,7 @@ SINA.lectures["chem1-bonds"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-bonds/39.jpg",
+     "src": "files/slides/chem1-bonds/39.webp",
      "lec": "Chemical bonds",
      "n": 39
     }
@@ -8239,7 +8239,7 @@ SINA.lectures["chem1-bonds"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-bonds/43.jpg",
+     "src": "files/slides/chem1-bonds/43.webp",
      "lec": "Chemical bonds",
      "n": 43
     }
@@ -8280,7 +8280,7 @@ SINA.lectures["chem1-bonds"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-bonds/42.jpg",
+     "src": "files/slides/chem1-bonds/42.webp",
      "lec": "Chemical bonds",
      "n": 42
     }
@@ -8321,7 +8321,7 @@ SINA.lectures["chem1-bonds"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-bonds/41.jpg",
+     "src": "files/slides/chem1-bonds/41.webp",
      "lec": "Chemical bonds",
      "n": 41
     }
@@ -8362,7 +8362,7 @@ SINA.lectures["chem1-bonds"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-bonds/45.jpg",
+     "src": "files/slides/chem1-bonds/45.webp",
      "lec": "Chemical bonds",
      "n": 45
     }
@@ -8402,7 +8402,7 @@ SINA.lectures["chem1-bonds"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-bonds/36.jpg",
+     "src": "files/slides/chem1-bonds/36.webp",
      "lec": "Chemical bonds",
      "n": 36
     }
@@ -8438,7 +8438,7 @@ SINA.lectures["chem1-bonds"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-bonds/37.jpg",
+     "src": "files/slides/chem1-bonds/37.webp",
      "lec": "Chemical bonds",
      "n": 37
     }
@@ -8474,7 +8474,7 @@ SINA.lectures["chem1-bonds"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-bonds/37.jpg",
+     "src": "files/slides/chem1-bonds/37.webp",
      "lec": "Chemical bonds",
      "n": 37
     }
@@ -8514,7 +8514,7 @@ SINA.lectures["chem1-bonds"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-bonds/39.jpg",
+     "src": "files/slides/chem1-bonds/39.webp",
      "lec": "Chemical bonds",
      "n": 39
     }
@@ -8550,7 +8550,7 @@ SINA.lectures["chem1-bonds"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-bonds/43.jpg",
+     "src": "files/slides/chem1-bonds/43.webp",
      "lec": "Chemical bonds",
      "n": 43
     }
@@ -8590,7 +8590,7 @@ SINA.lectures["chem1-bonds"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-bonds/43.jpg",
+     "src": "files/slides/chem1-bonds/43.webp",
      "lec": "Chemical bonds",
      "n": 43
     }
@@ -8630,7 +8630,7 @@ SINA.lectures["chem1-bonds"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-bonds/45.jpg",
+     "src": "files/slides/chem1-bonds/45.webp",
      "lec": "Chemical bonds",
      "n": 45
     }
@@ -8670,7 +8670,7 @@ SINA.lectures["chem1-bonds"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-bonds/42.jpg",
+     "src": "files/slides/chem1-bonds/42.webp",
      "lec": "Chemical bonds",
      "n": 42
     }
@@ -8706,7 +8706,7 @@ SINA.lectures["chem1-bonds"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-bonds/47.jpg",
+     "src": "files/slides/chem1-bonds/47.webp",
      "lec": "Chemical bonds",
      "n": 47
     }
@@ -8771,7 +8771,7 @@ SINA.lectures["chem1-bonds"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-bonds/48.jpg",
+     "src": "files/slides/chem1-bonds/48.webp",
      "lec": "Chemical bonds",
      "n": 48
     }
@@ -8811,7 +8811,7 @@ SINA.lectures["chem1-bonds"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-bonds/49.jpg",
+     "src": "files/slides/chem1-bonds/49.webp",
      "lec": "Chemical bonds",
      "n": 49
     }
@@ -8847,7 +8847,7 @@ SINA.lectures["chem1-bonds"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-bonds/50.jpg",
+     "src": "files/slides/chem1-bonds/50.webp",
      "lec": "Chemical bonds",
      "n": 50
     }
@@ -8887,7 +8887,7 @@ SINA.lectures["chem1-bonds"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-bonds/50.jpg",
+     "src": "files/slides/chem1-bonds/50.webp",
      "lec": "Chemical bonds",
      "n": 50
     }
@@ -8923,7 +8923,7 @@ SINA.lectures["chem1-bonds"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-bonds/52.jpg",
+     "src": "files/slides/chem1-bonds/52.webp",
      "lec": "Chemical bonds",
      "n": 52
     }
@@ -8963,7 +8963,7 @@ SINA.lectures["chem1-bonds"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-bonds/53.jpg",
+     "src": "files/slides/chem1-bonds/53.webp",
      "lec": "Chemical bonds",
      "n": 53
     }
@@ -9028,7 +9028,7 @@ SINA.lectures["chem1-bonds"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-bonds/57.jpg",
+     "src": "files/slides/chem1-bonds/57.webp",
      "lec": "Chemical bonds",
      "n": 57
     }
@@ -9093,7 +9093,7 @@ SINA.lectures["chem1-bonds"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-bonds/53.jpg",
+     "src": "files/slides/chem1-bonds/53.webp",
      "lec": "Chemical bonds",
      "n": 53
     }
@@ -9602,7 +9602,7 @@ SINA.lectures["chem1-solutions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-solutions/15.jpg",
+     "src": "files/slides/chem1-solutions/15.webp",
      "lec": "Chemistry in solutions",
      "n": 15
     }
@@ -9728,7 +9728,7 @@ SINA.lectures["chem1-solutions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-solutions/04.jpg",
+     "src": "files/slides/chem1-solutions/04.webp",
      "lec": "Chemistry in solutions",
      "n": 4
     }
@@ -9764,7 +9764,7 @@ SINA.lectures["chem1-solutions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-solutions/06.jpg",
+     "src": "files/slides/chem1-solutions/06.webp",
      "lec": "Chemistry in solutions",
      "n": 6
     }
@@ -9800,7 +9800,7 @@ SINA.lectures["chem1-solutions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-solutions/07.jpg",
+     "src": "files/slides/chem1-solutions/07.webp",
      "lec": "Chemistry in solutions",
      "n": 7
     }
@@ -9840,7 +9840,7 @@ SINA.lectures["chem1-solutions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-solutions/09.jpg",
+     "src": "files/slides/chem1-solutions/09.webp",
      "lec": "Chemistry in solutions",
      "n": 9
     }
@@ -9992,7 +9992,7 @@ SINA.lectures["chem1-solutions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-solutions/15.jpg",
+     "src": "files/slides/chem1-solutions/15.webp",
      "lec": "Chemistry in solutions",
      "n": 15
     }
@@ -10061,7 +10061,7 @@ SINA.lectures["chem1-solutions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-solutions/14.jpg",
+     "src": "files/slides/chem1-solutions/14.webp",
      "lec": "Chemistry in solutions",
      "n": 14
     }
@@ -10097,7 +10097,7 @@ SINA.lectures["chem1-solutions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-solutions/15.jpg",
+     "src": "files/slides/chem1-solutions/15.webp",
      "lec": "Chemistry in solutions",
      "n": 15
     }
@@ -10133,7 +10133,7 @@ SINA.lectures["chem1-solutions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-solutions/14.jpg",
+     "src": "files/slides/chem1-solutions/14.webp",
      "lec": "Chemistry in solutions",
      "n": 14
     }
@@ -10235,7 +10235,7 @@ SINA.lectures["chem1-solutions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-solutions/18.jpg",
+     "src": "files/slides/chem1-solutions/18.webp",
      "lec": "Chemistry in solutions",
      "n": 18
     }
@@ -10271,7 +10271,7 @@ SINA.lectures["chem1-solutions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-solutions/20.jpg",
+     "src": "files/slides/chem1-solutions/20.webp",
      "lec": "Chemistry in solutions",
      "n": 20
     }
@@ -10307,7 +10307,7 @@ SINA.lectures["chem1-solutions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-solutions/21.jpg",
+     "src": "files/slides/chem1-solutions/21.webp",
      "lec": "Chemistry in solutions",
      "n": 21
     }
@@ -10347,7 +10347,7 @@ SINA.lectures["chem1-solutions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-solutions/22.jpg",
+     "src": "files/slides/chem1-solutions/22.webp",
      "lec": "Chemistry in solutions",
      "n": 22
     }
@@ -10387,7 +10387,7 @@ SINA.lectures["chem1-solutions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-solutions/24.jpg",
+     "src": "files/slides/chem1-solutions/24.webp",
      "lec": "Chemistry in solutions",
      "n": 24
     }
@@ -10423,7 +10423,7 @@ SINA.lectures["chem1-solutions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-solutions/25.jpg",
+     "src": "files/slides/chem1-solutions/25.webp",
      "lec": "Chemistry in solutions",
      "n": 25
     }
@@ -10459,7 +10459,7 @@ SINA.lectures["chem1-solutions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-solutions/32.jpg",
+     "src": "files/slides/chem1-solutions/32.webp",
      "lec": "Chemistry in solutions",
      "n": 32
     }
@@ -10524,7 +10524,7 @@ SINA.lectures["chem1-solutions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-solutions/40.jpg",
+     "src": "files/slides/chem1-solutions/40.webp",
      "lec": "Chemistry in solutions",
      "n": 40
     }
@@ -10560,7 +10560,7 @@ SINA.lectures["chem1-solutions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-solutions/51.jpg",
+     "src": "files/slides/chem1-solutions/51.webp",
      "lec": "Chemistry in solutions",
      "n": 51
     }
@@ -10625,7 +10625,7 @@ SINA.lectures["chem1-solutions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-solutions/37.jpg",
+     "src": "files/slides/chem1-solutions/37.webp",
      "lec": "Chemistry in solutions",
      "n": 37
     }
@@ -10661,7 +10661,7 @@ SINA.lectures["chem1-solutions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-solutions/37.jpg",
+     "src": "files/slides/chem1-solutions/37.webp",
      "lec": "Chemistry in solutions",
      "n": 37
     }
@@ -10701,7 +10701,7 @@ SINA.lectures["chem1-solutions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-solutions/40.jpg",
+     "src": "files/slides/chem1-solutions/40.webp",
      "lec": "Chemistry in solutions",
      "n": 40
     }
@@ -10770,7 +10770,7 @@ SINA.lectures["chem1-solutions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-solutions/25.jpg",
+     "src": "files/slides/chem1-solutions/25.webp",
      "lec": "Chemistry in solutions",
      "n": 25
     }
@@ -10839,7 +10839,7 @@ SINA.lectures["chem1-solutions"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/chem1-solutions/57.jpg",
+     "src": "files/slides/chem1-solutions/57.webp",
      "lec": "Chemistry in solutions",
      "n": 57
     }
@@ -11148,7 +11148,7 @@ SINA.lectures["chem1-org-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-intro/04.jpg",
+     "src": "files/slides/chem1-org-intro/04.webp",
      "lec": "Introduction: carbon, hybridization and formulas",
      "n": 4
     }
@@ -11189,7 +11189,7 @@ SINA.lectures["chem1-org-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-intro/04.jpg",
+     "src": "files/slides/chem1-org-intro/04.webp",
      "lec": "Introduction: carbon, hybridization and formulas",
      "n": 4
     }
@@ -11230,7 +11230,7 @@ SINA.lectures["chem1-org-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-intro/11.jpg",
+     "src": "files/slides/chem1-org-intro/11.webp",
      "lec": "Introduction: carbon, hybridization and formulas",
      "n": 11
     }
@@ -11284,7 +11284,7 @@ SINA.lectures["chem1-org-intro"] = {
       "why": "Head-on overlap along the axis gives σ; π needs sideways overlap of p orbitals (slide 13).",
       "slides": [
        {
-        "src": "files/slides/chem1-org-intro/13.jpg",
+        "src": "files/slides/chem1-org-intro/13.webp",
         "lec": "Introduction: carbon, hybridization and formulas",
         "n": 13
        }
@@ -11294,7 +11294,7 @@ SINA.lectures["chem1-org-intro"] = {
    },
    "slides": [
     {
-     "src": "files/slides/chem1-org-intro/13.jpg",
+     "src": "files/slides/chem1-org-intro/13.webp",
      "lec": "Introduction: carbon, hybridization and formulas",
      "n": 13
     }
@@ -11336,7 +11336,7 @@ SINA.lectures["chem1-org-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-intro/14.jpg",
+     "src": "files/slides/chem1-org-intro/14.webp",
      "lec": "Introduction: carbon, hybridization and formulas",
      "n": 14
     }
@@ -11378,7 +11378,7 @@ SINA.lectures["chem1-org-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-intro/15.jpg",
+     "src": "files/slides/chem1-org-intro/15.webp",
      "lec": "Introduction: carbon, hybridization and formulas",
      "n": 15
     }
@@ -11420,7 +11420,7 @@ SINA.lectures["chem1-org-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-intro/16.jpg",
+     "src": "files/slides/chem1-org-intro/16.webp",
      "lec": "Introduction: carbon, hybridization and formulas",
      "n": 16
     }
@@ -11462,7 +11462,7 @@ SINA.lectures["chem1-org-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-intro/17.jpg",
+     "src": "files/slides/chem1-org-intro/17.webp",
      "lec": "Introduction: carbon, hybridization and formulas",
      "n": 17
     }
@@ -11504,17 +11504,17 @@ SINA.lectures["chem1-org-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-intro/14.jpg",
+     "src": "files/slides/chem1-org-intro/14.webp",
      "lec": "Introduction: carbon, hybridization and formulas",
      "n": 14
     },
     {
-     "src": "files/slides/chem1-org-intro/15.jpg",
+     "src": "files/slides/chem1-org-intro/15.webp",
      "lec": "Introduction: carbon, hybridization and formulas",
      "n": 15
     },
     {
-     "src": "files/slides/chem1-org-intro/16.jpg",
+     "src": "files/slides/chem1-org-intro/16.webp",
      "lec": "Introduction: carbon, hybridization and formulas",
      "n": 16
     }
@@ -11556,7 +11556,7 @@ SINA.lectures["chem1-org-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-intro/16.jpg",
+     "src": "files/slides/chem1-org-intro/16.webp",
      "lec": "Introduction: carbon, hybridization and formulas",
      "n": 16
     }
@@ -11598,7 +11598,7 @@ SINA.lectures["chem1-org-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-intro/14.jpg",
+     "src": "files/slides/chem1-org-intro/14.webp",
      "lec": "Introduction: carbon, hybridization and formulas",
      "n": 14
     }
@@ -11640,7 +11640,7 @@ SINA.lectures["chem1-org-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-intro/17.jpg",
+     "src": "files/slides/chem1-org-intro/17.webp",
      "lec": "Introduction: carbon, hybridization and formulas",
      "n": 17
     }
@@ -11681,7 +11681,7 @@ SINA.lectures["chem1-org-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-intro/18.jpg",
+     "src": "files/slides/chem1-org-intro/18.webp",
      "lec": "Introduction: carbon, hybridization and formulas",
      "n": 18
     }
@@ -11722,7 +11722,7 @@ SINA.lectures["chem1-org-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-intro/18.jpg",
+     "src": "files/slides/chem1-org-intro/18.webp",
      "lec": "Introduction: carbon, hybridization and formulas",
      "n": 18
     }
@@ -11764,7 +11764,7 @@ SINA.lectures["chem1-org-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-intro/19.jpg",
+     "src": "files/slides/chem1-org-intro/19.webp",
      "lec": "Introduction: carbon, hybridization and formulas",
      "n": 19
     }
@@ -11806,7 +11806,7 @@ SINA.lectures["chem1-org-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-intro/19.jpg",
+     "src": "files/slides/chem1-org-intro/19.webp",
      "lec": "Introduction: carbon, hybridization and formulas",
      "n": 19
     }
@@ -11847,7 +11847,7 @@ SINA.lectures["chem1-org-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-intro/21.jpg",
+     "src": "files/slides/chem1-org-intro/21.webp",
      "lec": "Introduction: carbon, hybridization and formulas",
      "n": 21
     }
@@ -11889,7 +11889,7 @@ SINA.lectures["chem1-org-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-intro/22.jpg",
+     "src": "files/slides/chem1-org-intro/22.webp",
      "lec": "Introduction: carbon, hybridization and formulas",
      "n": 22
     }
@@ -11931,7 +11931,7 @@ SINA.lectures["chem1-org-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-intro/22.jpg",
+     "src": "files/slides/chem1-org-intro/22.webp",
      "lec": "Introduction: carbon, hybridization and formulas",
      "n": 22
     }
@@ -11973,7 +11973,7 @@ SINA.lectures["chem1-org-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-intro/23.jpg",
+     "src": "files/slides/chem1-org-intro/23.webp",
      "lec": "Introduction: carbon, hybridization and formulas",
      "n": 23
     }
@@ -12014,7 +12014,7 @@ SINA.lectures["chem1-org-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-intro/24.jpg",
+     "src": "files/slides/chem1-org-intro/24.webp",
      "lec": "Introduction: carbon, hybridization and formulas",
      "n": 24
     }
@@ -12055,7 +12055,7 @@ SINA.lectures["chem1-org-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-intro/28.jpg",
+     "src": "files/slides/chem1-org-intro/28.webp",
      "lec": "Introduction: carbon, hybridization and formulas",
      "n": 28
     }
@@ -12096,7 +12096,7 @@ SINA.lectures["chem1-org-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-intro/31.jpg",
+     "src": "files/slides/chem1-org-intro/31.webp",
      "lec": "Introduction: carbon, hybridization and formulas",
      "n": 31
     }
@@ -12137,7 +12137,7 @@ SINA.lectures["chem1-org-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-intro/29.jpg",
+     "src": "files/slides/chem1-org-intro/29.webp",
      "lec": "Introduction: carbon, hybridization and formulas",
      "n": 29
     }
@@ -12178,7 +12178,7 @@ SINA.lectures["chem1-org-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-intro/22.jpg",
+     "src": "files/slides/chem1-org-intro/22.webp",
      "lec": "Introduction: carbon, hybridization and formulas",
      "n": 22
     }
@@ -12413,7 +12413,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-nomenclature/02.jpg",
+     "src": "files/slides/chem1-org-nomenclature/02.webp",
      "lec": "IUPAC nomenclature",
      "n": 2
     }
@@ -12455,7 +12455,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-nomenclature/02.jpg",
+     "src": "files/slides/chem1-org-nomenclature/02.webp",
      "lec": "IUPAC nomenclature",
      "n": 2
     }
@@ -12496,7 +12496,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-nomenclature/04.jpg",
+     "src": "files/slides/chem1-org-nomenclature/04.webp",
      "lec": "IUPAC nomenclature",
      "n": 4
     }
@@ -12537,7 +12537,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-nomenclature/05.jpg",
+     "src": "files/slides/chem1-org-nomenclature/05.webp",
      "lec": "IUPAC nomenclature",
      "n": 5
     }
@@ -12579,7 +12579,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-nomenclature/05.jpg",
+     "src": "files/slides/chem1-org-nomenclature/05.webp",
      "lec": "IUPAC nomenclature",
      "n": 5
     }
@@ -12621,7 +12621,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-nomenclature/04.jpg",
+     "src": "files/slides/chem1-org-nomenclature/04.webp",
      "lec": "IUPAC nomenclature",
      "n": 4
     }
@@ -12662,7 +12662,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-nomenclature/09.jpg",
+     "src": "files/slides/chem1-org-nomenclature/09.webp",
      "lec": "IUPAC nomenclature",
      "n": 9
     }
@@ -12716,7 +12716,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
       "why": "Multipliers such as di- are ignored, so dimethyl is filed under m (slide 9).",
       "slides": [
        {
-        "src": "files/slides/chem1-org-nomenclature/09.jpg",
+        "src": "files/slides/chem1-org-nomenclature/09.webp",
         "lec": "IUPAC nomenclature",
         "n": 9
        }
@@ -12726,12 +12726,12 @@ SINA.lectures["chem1-org-nomenclature"] = {
    },
    "slides": [
     {
-     "src": "files/slides/chem1-org-nomenclature/08.jpg",
+     "src": "files/slides/chem1-org-nomenclature/08.webp",
      "lec": "IUPAC nomenclature",
      "n": 8
     },
     {
-     "src": "files/slides/chem1-org-nomenclature/09.jpg",
+     "src": "files/slides/chem1-org-nomenclature/09.webp",
      "lec": "IUPAC nomenclature",
      "n": 9
     }
@@ -12772,7 +12772,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-nomenclature/09.jpg",
+     "src": "files/slides/chem1-org-nomenclature/09.webp",
      "lec": "IUPAC nomenclature",
      "n": 9
     }
@@ -12826,7 +12826,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
       "why": "No main function is present, so the unsaturation gets the lowest locant before the substituent (Tutorial 1 solution slide 13).",
       "slides": [
        {
-        "src": "files/slides/chem1-org-tutorial-1/13.jpg",
+        "src": "files/slides/chem1-org-tutorial-1/13.webp",
         "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
         "n": 13
        }
@@ -12844,7 +12844,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
       "why": "The double bond outranks the methyl substituent for the lowest locant, so C1 is the CH₂= end (Tutorial 1 solution slide 13).",
       "slides": [
        {
-        "src": "files/slides/chem1-org-tutorial-1/13.jpg",
+        "src": "files/slides/chem1-org-tutorial-1/13.webp",
         "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
         "n": 13
        }
@@ -12854,12 +12854,12 @@ SINA.lectures["chem1-org-nomenclature"] = {
    },
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-1/13.jpg",
+     "src": "files/slides/chem1-org-tutorial-1/13.webp",
      "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
      "n": 13
     },
     {
-     "src": "files/slides/chem1-org-tutorial-1/18.jpg",
+     "src": "files/slides/chem1-org-tutorial-1/18.webp",
      "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
      "n": 18
     }
@@ -12901,7 +12901,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-nomenclature/10.jpg",
+     "src": "files/slides/chem1-org-nomenclature/10.webp",
      "lec": "IUPAC nomenclature",
      "n": 10
     }
@@ -12942,7 +12942,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-nomenclature/14.jpg",
+     "src": "files/slides/chem1-org-nomenclature/14.webp",
      "lec": "IUPAC nomenclature",
      "n": 14
     }
@@ -12984,7 +12984,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-nomenclature/15.jpg",
+     "src": "files/slides/chem1-org-nomenclature/15.webp",
      "lec": "IUPAC nomenclature",
      "n": 15
     }
@@ -13026,7 +13026,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-nomenclature/16.jpg",
+     "src": "files/slides/chem1-org-nomenclature/16.webp",
      "lec": "IUPAC nomenclature",
      "n": 16
     }
@@ -13068,7 +13068,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-nomenclature/16.jpg",
+     "src": "files/slides/chem1-org-nomenclature/16.webp",
      "lec": "IUPAC nomenclature",
      "n": 16
     }
@@ -13110,12 +13110,12 @@ SINA.lectures["chem1-org-nomenclature"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-nomenclature/14.jpg",
+     "src": "files/slides/chem1-org-nomenclature/14.webp",
      "lec": "IUPAC nomenclature",
      "n": 14
     },
     {
-     "src": "files/slides/chem1-org-nomenclature/15.jpg",
+     "src": "files/slides/chem1-org-nomenclature/15.webp",
      "lec": "IUPAC nomenclature",
      "n": 15
     }
@@ -13156,7 +13156,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-nomenclature/19.jpg",
+     "src": "files/slides/chem1-org-nomenclature/19.webp",
      "lec": "IUPAC nomenclature",
      "n": 19
     }
@@ -13198,7 +13198,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-nomenclature/19.jpg",
+     "src": "files/slides/chem1-org-nomenclature/19.webp",
      "lec": "IUPAC nomenclature",
      "n": 19
     }
@@ -13240,7 +13240,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-nomenclature/20.jpg",
+     "src": "files/slides/chem1-org-nomenclature/20.webp",
      "lec": "IUPAC nomenclature",
      "n": 20
     }
@@ -13281,7 +13281,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-nomenclature/20.jpg",
+     "src": "files/slides/chem1-org-nomenclature/20.webp",
      "lec": "IUPAC nomenclature",
      "n": 20
     }
@@ -13323,12 +13323,12 @@ SINA.lectures["chem1-org-nomenclature"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-nomenclature/26.jpg",
+     "src": "files/slides/chem1-org-nomenclature/26.webp",
      "lec": "IUPAC nomenclature",
      "n": 26
     },
     {
-     "src": "files/slides/chem1-org-nomenclature/27.jpg",
+     "src": "files/slides/chem1-org-nomenclature/27.webp",
      "lec": "IUPAC nomenclature",
      "n": 27
     }
@@ -13370,7 +13370,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-nomenclature/26.jpg",
+     "src": "files/slides/chem1-org-nomenclature/26.webp",
      "lec": "IUPAC nomenclature",
      "n": 26
     }
@@ -13412,7 +13412,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-nomenclature/30.jpg",
+     "src": "files/slides/chem1-org-nomenclature/30.webp",
      "lec": "IUPAC nomenclature",
      "n": 30
     }
@@ -13453,7 +13453,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-nomenclature/31.jpg",
+     "src": "files/slides/chem1-org-nomenclature/31.webp",
      "lec": "IUPAC nomenclature",
      "n": 31
     }
@@ -13507,7 +13507,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
       "why": "The first word is the alkyl from the alcohol, the second the -oate from the acid (slide 31).",
       "slides": [
        {
-        "src": "files/slides/chem1-org-nomenclature/31.jpg",
+        "src": "files/slides/chem1-org-nomenclature/31.webp",
         "lec": "IUPAC nomenclature",
         "n": 31
        }
@@ -13517,7 +13517,7 @@ SINA.lectures["chem1-org-nomenclature"] = {
    },
    "slides": [
     {
-     "src": "files/slides/chem1-org-nomenclature/31.jpg",
+     "src": "files/slides/chem1-org-nomenclature/31.webp",
      "lec": "IUPAC nomenclature",
      "n": 31
     }
@@ -13737,7 +13737,7 @@ SINA.lectures["chem1-org-isomerism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/02.jpg",
+     "src": "files/slides/chem1-org-isomerism/02.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 2
     }
@@ -13779,7 +13779,7 @@ SINA.lectures["chem1-org-isomerism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/08.jpg",
+     "src": "files/slides/chem1-org-isomerism/08.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 8
     }
@@ -13820,7 +13820,7 @@ SINA.lectures["chem1-org-isomerism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/06.jpg",
+     "src": "files/slides/chem1-org-isomerism/06.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 6
     }
@@ -13861,7 +13861,7 @@ SINA.lectures["chem1-org-isomerism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/07.jpg",
+     "src": "files/slides/chem1-org-isomerism/07.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 7
     }
@@ -13903,7 +13903,7 @@ SINA.lectures["chem1-org-isomerism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/06.jpg",
+     "src": "files/slides/chem1-org-isomerism/06.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 6
     }
@@ -13944,7 +13944,7 @@ SINA.lectures["chem1-org-isomerism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/12.jpg",
+     "src": "files/slides/chem1-org-isomerism/12.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 12
     }
@@ -13985,7 +13985,7 @@ SINA.lectures["chem1-org-isomerism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/10.jpg",
+     "src": "files/slides/chem1-org-isomerism/10.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 10
     }
@@ -14027,7 +14027,7 @@ SINA.lectures["chem1-org-isomerism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/10.jpg",
+     "src": "files/slides/chem1-org-isomerism/10.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 10
     }
@@ -14069,7 +14069,7 @@ SINA.lectures["chem1-org-isomerism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/10.jpg",
+     "src": "files/slides/chem1-org-isomerism/10.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 10
     }
@@ -14111,7 +14111,7 @@ SINA.lectures["chem1-org-isomerism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/10.jpg",
+     "src": "files/slides/chem1-org-isomerism/10.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 10
     }
@@ -14153,7 +14153,7 @@ SINA.lectures["chem1-org-isomerism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/10.jpg",
+     "src": "files/slides/chem1-org-isomerism/10.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 10
     }
@@ -14194,7 +14194,7 @@ SINA.lectures["chem1-org-isomerism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/10.jpg",
+     "src": "files/slides/chem1-org-isomerism/10.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 10
     }
@@ -14236,7 +14236,7 @@ SINA.lectures["chem1-org-isomerism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/10.jpg",
+     "src": "files/slides/chem1-org-isomerism/10.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 10
     }
@@ -14290,7 +14290,7 @@ SINA.lectures["chem1-org-isomerism"] = {
       "why": "In I = ½[(2x + 2) − y − n + t] the nitrogen count t is added (slide 10).",
       "slides": [
        {
-        "src": "files/slides/chem1-org-isomerism/10.jpg",
+        "src": "files/slides/chem1-org-isomerism/10.webp",
         "lec": "Isomerism, projections and conformations",
         "n": 10
        }
@@ -14300,7 +14300,7 @@ SINA.lectures["chem1-org-isomerism"] = {
    },
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/10.jpg",
+     "src": "files/slides/chem1-org-isomerism/10.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 10
     }
@@ -14341,7 +14341,7 @@ SINA.lectures["chem1-org-isomerism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/09.jpg",
+     "src": "files/slides/chem1-org-isomerism/09.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 9
     }
@@ -14416,7 +14416,7 @@ SINA.lectures["chem1-org-isomerism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/14.jpg",
+     "src": "files/slides/chem1-org-isomerism/14.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 14
     }
@@ -14458,12 +14458,12 @@ SINA.lectures["chem1-org-isomerism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/15.jpg",
+     "src": "files/slides/chem1-org-isomerism/15.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 15
     },
     {
-     "src": "files/slides/chem1-org-isomerism/18.jpg",
+     "src": "files/slides/chem1-org-isomerism/18.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 18
     }
@@ -14505,12 +14505,12 @@ SINA.lectures["chem1-org-isomerism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/19.jpg",
+     "src": "files/slides/chem1-org-isomerism/19.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 19
     },
     {
-     "src": "files/slides/chem1-org-isomerism/20.jpg",
+     "src": "files/slides/chem1-org-isomerism/20.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 20
     }
@@ -14552,12 +14552,12 @@ SINA.lectures["chem1-org-isomerism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/21.jpg",
+     "src": "files/slides/chem1-org-isomerism/21.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 21
     },
     {
-     "src": "files/slides/chem1-org-isomerism/22.jpg",
+     "src": "files/slides/chem1-org-isomerism/22.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 22
     }
@@ -14599,7 +14599,7 @@ SINA.lectures["chem1-org-isomerism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/22.jpg",
+     "src": "files/slides/chem1-org-isomerism/22.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 22
     }
@@ -14641,7 +14641,7 @@ SINA.lectures["chem1-org-isomerism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/23.jpg",
+     "src": "files/slides/chem1-org-isomerism/23.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 23
     }
@@ -14683,12 +14683,12 @@ SINA.lectures["chem1-org-isomerism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/27.jpg",
+     "src": "files/slides/chem1-org-isomerism/27.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 27
     },
     {
-     "src": "files/slides/chem1-org-isomerism/28.jpg",
+     "src": "files/slides/chem1-org-isomerism/28.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 28
     }
@@ -14730,7 +14730,7 @@ SINA.lectures["chem1-org-isomerism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/26.jpg",
+     "src": "files/slides/chem1-org-isomerism/26.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 26
     }
@@ -14771,7 +14771,7 @@ SINA.lectures["chem1-org-isomerism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/32.jpg",
+     "src": "files/slides/chem1-org-isomerism/32.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 32
     }
@@ -14825,7 +14825,7 @@ SINA.lectures["chem1-org-isomerism"] = {
       "why": "The reference is the last chiral carbon, C5; C6 is CH₂OH and not chiral (slide 33).",
       "slides": [
        {
-        "src": "files/slides/chem1-org-isomerism/33.jpg",
+        "src": "files/slides/chem1-org-isomerism/33.webp",
         "lec": "Isomerism, projections and conformations",
         "n": 33
        }
@@ -14835,7 +14835,7 @@ SINA.lectures["chem1-org-isomerism"] = {
    },
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/33.jpg",
+     "src": "files/slides/chem1-org-isomerism/33.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 33
     }
@@ -14877,7 +14877,7 @@ SINA.lectures["chem1-org-isomerism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/33.jpg",
+     "src": "files/slides/chem1-org-isomerism/33.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 33
     }
@@ -14919,7 +14919,7 @@ SINA.lectures["chem1-org-isomerism"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/34.jpg",
+     "src": "files/slides/chem1-org-isomerism/34.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 34
     }
@@ -15162,7 +15162,7 @@ SINA.lectures["chem1-org-stereochemistry"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-stereochemistry/37.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/37.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 37
     }
@@ -15204,7 +15204,7 @@ SINA.lectures["chem1-org-stereochemistry"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-stereochemistry/38.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/38.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 38
     }
@@ -15258,7 +15258,7 @@ SINA.lectures["chem1-org-stereochemistry"] = {
       "why": "Each carbon carries two different groups, CH₃ and H, so (Z)- and (E)-but-2-ene both exist (slide 38).",
       "slides": [
        {
-        "src": "files/slides/chem1-org-stereochemistry/38.jpg",
+        "src": "files/slides/chem1-org-stereochemistry/38.webp",
         "lec": "Stereochemistry: E/Z, chirality and R/S",
         "n": 38
        }
@@ -15268,7 +15268,7 @@ SINA.lectures["chem1-org-stereochemistry"] = {
    },
    "slides": [
     {
-     "src": "files/slides/chem1-org-stereochemistry/38.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/38.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 38
     }
@@ -15322,7 +15322,7 @@ SINA.lectures["chem1-org-stereochemistry"] = {
       "why": "Cl (Z = 17) beats F (Z = 9): CIP uses atomic number, not electronegativity (slide 39).",
       "slides": [
        {
-        "src": "files/slides/chem1-org-stereochemistry/39.jpg",
+        "src": "files/slides/chem1-org-stereochemistry/39.webp",
         "lec": "Stereochemistry: E/Z, chirality and R/S",
         "n": 39
        }
@@ -15332,7 +15332,7 @@ SINA.lectures["chem1-org-stereochemistry"] = {
    },
    "slides": [
     {
-     "src": "files/slides/chem1-org-stereochemistry/39.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/39.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 39
     }
@@ -15374,7 +15374,7 @@ SINA.lectures["chem1-org-stereochemistry"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-stereochemistry/39.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/39.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 39
     }
@@ -15416,7 +15416,7 @@ SINA.lectures["chem1-org-stereochemistry"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-stereochemistry/39.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/39.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 39
     }
@@ -15457,7 +15457,7 @@ SINA.lectures["chem1-org-stereochemistry"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-stereochemistry/39.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/39.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 39
     }
@@ -15498,7 +15498,7 @@ SINA.lectures["chem1-org-stereochemistry"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-stereochemistry/39.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/39.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 39
     }
@@ -15540,7 +15540,7 @@ SINA.lectures["chem1-org-stereochemistry"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-stereochemistry/42.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/42.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 42
     }
@@ -15582,7 +15582,7 @@ SINA.lectures["chem1-org-stereochemistry"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-stereochemistry/39.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/39.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 39
     }
@@ -15624,7 +15624,7 @@ SINA.lectures["chem1-org-stereochemistry"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-stereochemistry/42.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/42.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 42
     }
@@ -15666,7 +15666,7 @@ SINA.lectures["chem1-org-stereochemistry"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-stereochemistry/45.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/45.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 45
     }
@@ -15708,7 +15708,7 @@ SINA.lectures["chem1-org-stereochemistry"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-stereochemistry/47.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/47.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 47
     }
@@ -15749,7 +15749,7 @@ SINA.lectures["chem1-org-stereochemistry"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-stereochemistry/49.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/49.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 49
     }
@@ -15790,7 +15790,7 @@ SINA.lectures["chem1-org-stereochemistry"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-stereochemistry/55.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/55.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 55
     }
@@ -15831,7 +15831,7 @@ SINA.lectures["chem1-org-stereochemistry"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-stereochemistry/55.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/55.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 55
     }
@@ -15873,12 +15873,12 @@ SINA.lectures["chem1-org-stereochemistry"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-stereochemistry/50.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/50.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 50
     },
     {
-     "src": "files/slides/chem1-org-stereochemistry/51.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/51.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 51
     }
@@ -15920,12 +15920,12 @@ SINA.lectures["chem1-org-stereochemistry"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-stereochemistry/51.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/51.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 51
     },
     {
-     "src": "files/slides/chem1-org-stereochemistry/52.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/52.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 52
     }
@@ -15966,7 +15966,7 @@ SINA.lectures["chem1-org-stereochemistry"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-stereochemistry/52.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/52.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 52
     }
@@ -16008,7 +16008,7 @@ SINA.lectures["chem1-org-stereochemistry"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-stereochemistry/58.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/58.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 58
     }
@@ -16049,7 +16049,7 @@ SINA.lectures["chem1-org-stereochemistry"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-stereochemistry/59.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/59.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 59
     }
@@ -16103,7 +16103,7 @@ SINA.lectures["chem1-org-stereochemistry"] = {
       "why": "Horizontal bonds point toward you, so reverse the reading: counterclockwise becomes R (slide 72).",
       "slides": [
        {
-        "src": "files/slides/chem1-org-stereochemistry/72.jpg",
+        "src": "files/slides/chem1-org-stereochemistry/72.webp",
         "lec": "Stereochemistry: E/Z, chirality and R/S",
         "n": 72
        }
@@ -16113,17 +16113,17 @@ SINA.lectures["chem1-org-stereochemistry"] = {
    },
    "slides": [
     {
-     "src": "files/slides/chem1-org-stereochemistry/60.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/60.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 60
     },
     {
-     "src": "files/slides/chem1-org-stereochemistry/61.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/61.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 61
     },
     {
-     "src": "files/slides/chem1-org-stereochemistry/62.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/62.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 62
     }
@@ -16165,7 +16165,7 @@ SINA.lectures["chem1-org-stereochemistry"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-stereochemistry/57.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/57.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 57
     }
@@ -16206,7 +16206,7 @@ SINA.lectures["chem1-org-stereochemistry"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-stereochemistry/67.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/67.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 67
     }
@@ -16248,7 +16248,7 @@ SINA.lectures["chem1-org-stereochemistry"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-stereochemistry/68.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/68.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 68
     }
@@ -16290,7 +16290,7 @@ SINA.lectures["chem1-org-stereochemistry"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-stereochemistry/68.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/68.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 68
     }
@@ -16343,7 +16343,7 @@ SINA.lectures["chem1-org-stereochemistry"] = {
       "why": "A racemate is a 50:50 mixture of enantiomers; a meso form is one achiral molecule with stereocentres (slide 69; Tutorial 4 solution slide 5).",
       "slides": [
        {
-        "src": "files/slides/chem1-org-stereochemistry/69.jpg",
+        "src": "files/slides/chem1-org-stereochemistry/69.webp",
         "lec": "Stereochemistry: E/Z, chirality and R/S",
         "n": 69
        }
@@ -16353,7 +16353,7 @@ SINA.lectures["chem1-org-stereochemistry"] = {
    },
    "slides": [
     {
-     "src": "files/slides/chem1-org-stereochemistry/69.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/69.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 69
     }
@@ -16395,7 +16395,7 @@ SINA.lectures["chem1-org-stereochemistry"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-stereochemistry/75.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/75.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 75
     }
@@ -16436,7 +16436,7 @@ SINA.lectures["chem1-org-stereochemistry"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-stereochemistry/78.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/78.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 78
     }
@@ -16477,12 +16477,12 @@ SINA.lectures["chem1-org-stereochemistry"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-stereochemistry/79.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/79.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 79
     },
     {
-     "src": "files/slides/chem1-org-stereochemistry/80.jpg",
+     "src": "files/slides/chem1-org-stereochemistry/80.webp",
      "lec": "Stereochemistry: E/Z, chirality and R/S",
      "n": 80
     }
@@ -16726,7 +16726,7 @@ SINA.lectures["chem1-org-effects-reactions"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-effects-reactions/02.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/02.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 2
     }
@@ -16767,7 +16767,7 @@ SINA.lectures["chem1-org-effects-reactions"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-effects-reactions/02.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/02.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 2
     }
@@ -16808,7 +16808,7 @@ SINA.lectures["chem1-org-effects-reactions"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-effects-reactions/02.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/02.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 2
     }
@@ -16849,7 +16849,7 @@ SINA.lectures["chem1-org-effects-reactions"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-effects-reactions/04.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/04.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 4
     }
@@ -16891,7 +16891,7 @@ SINA.lectures["chem1-org-effects-reactions"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-effects-reactions/04.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/04.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 4
     }
@@ -16945,7 +16945,7 @@ SINA.lectures["chem1-org-effects-reactions"] = {
       "why": "CIP ranks by atomic number, I > Br > Cl > F; the inductive effect follows electronegativity (slide 8).",
       "slides": [
        {
-        "src": "files/slides/chem1-org-effects-reactions/08.jpg",
+        "src": "files/slides/chem1-org-effects-reactions/08.webp",
         "lec": "Electronic effects and reaction mechanisms",
         "n": 8
        }
@@ -16955,7 +16955,7 @@ SINA.lectures["chem1-org-effects-reactions"] = {
    },
    "slides": [
     {
-     "src": "files/slides/chem1-org-effects-reactions/08.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/08.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 8
     }
@@ -16996,12 +16996,12 @@ SINA.lectures["chem1-org-effects-reactions"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-effects-reactions/06.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/06.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 6
     },
     {
-     "src": "files/slides/chem1-org-effects-reactions/08.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/08.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 8
     }
@@ -17043,7 +17043,7 @@ SINA.lectures["chem1-org-effects-reactions"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-effects-reactions/11.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/11.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 11
     }
@@ -17097,12 +17097,12 @@ SINA.lectures["chem1-org-effects-reactions"] = {
       "why": "+I donation stabilizes a positive centre and destabilizes a negative one (slides 11 and 12).",
       "slides": [
        {
-        "src": "files/slides/chem1-org-effects-reactions/11.jpg",
+        "src": "files/slides/chem1-org-effects-reactions/11.webp",
         "lec": "Electronic effects and reaction mechanisms",
         "n": 11
        },
        {
-        "src": "files/slides/chem1-org-effects-reactions/12.jpg",
+        "src": "files/slides/chem1-org-effects-reactions/12.webp",
         "lec": "Electronic effects and reaction mechanisms",
         "n": 12
        }
@@ -17112,7 +17112,7 @@ SINA.lectures["chem1-org-effects-reactions"] = {
    },
    "slides": [
     {
-     "src": "files/slides/chem1-org-effects-reactions/12.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/12.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 12
     }
@@ -17154,7 +17154,7 @@ SINA.lectures["chem1-org-effects-reactions"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-effects-reactions/13.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/13.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 13
     }
@@ -17196,7 +17196,7 @@ SINA.lectures["chem1-org-effects-reactions"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-effects-reactions/13.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/13.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 13
     }
@@ -17238,7 +17238,7 @@ SINA.lectures["chem1-org-effects-reactions"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-3/16.jpg",
+     "src": "files/slides/chem1-org-tutorial-3/16.webp",
      "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
      "n": 16
     }
@@ -17280,7 +17280,7 @@ SINA.lectures["chem1-org-effects-reactions"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-effects-reactions/15.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/15.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 15
     }
@@ -17322,7 +17322,7 @@ SINA.lectures["chem1-org-effects-reactions"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-effects-reactions/16.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/16.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 16
     }
@@ -17365,7 +17365,7 @@ SINA.lectures["chem1-org-effects-reactions"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-effects-reactions/27.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/27.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 27
     }
@@ -17419,7 +17419,7 @@ SINA.lectures["chem1-org-effects-reactions"] = {
       "why": "Crowding around nitrogen makes tertiary amines slightly less basic than expected (slide 28).",
       "slides": [
        {
-        "src": "files/slides/chem1-org-effects-reactions/28.jpg",
+        "src": "files/slides/chem1-org-effects-reactions/28.webp",
         "lec": "Electronic effects and reaction mechanisms",
         "n": 28
        }
@@ -17429,7 +17429,7 @@ SINA.lectures["chem1-org-effects-reactions"] = {
    },
    "slides": [
     {
-     "src": "files/slides/chem1-org-effects-reactions/28.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/28.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 28
     }
@@ -17471,7 +17471,7 @@ SINA.lectures["chem1-org-effects-reactions"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-effects-reactions/17.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/17.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 17
     }
@@ -17513,12 +17513,12 @@ SINA.lectures["chem1-org-effects-reactions"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-effects-reactions/18.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/18.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 18
     },
     {
-     "src": "files/slides/chem1-org-effects-reactions/20.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/20.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 20
     }
@@ -17559,12 +17559,12 @@ SINA.lectures["chem1-org-effects-reactions"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-effects-reactions/19.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/19.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 19
     },
     {
-     "src": "files/slides/chem1-org-effects-reactions/20.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/20.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 20
     }
@@ -17606,7 +17606,7 @@ SINA.lectures["chem1-org-effects-reactions"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-effects-reactions/27.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/27.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 27
     }
@@ -17648,7 +17648,7 @@ SINA.lectures["chem1-org-effects-reactions"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-effects-reactions/30.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/30.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 30
     }
@@ -17701,12 +17701,12 @@ SINA.lectures["chem1-org-effects-reactions"] = {
       "why": "Tautomers are distinct compounds that exchange a proton; limiting forms are one molecule drawn several ways (slides 20 and 24).",
       "slides": [
        {
-        "src": "files/slides/chem1-org-effects-reactions/20.jpg",
+        "src": "files/slides/chem1-org-effects-reactions/20.webp",
         "lec": "Electronic effects and reaction mechanisms",
         "n": 20
        },
        {
-        "src": "files/slides/chem1-org-effects-reactions/24.jpg",
+        "src": "files/slides/chem1-org-effects-reactions/24.webp",
         "lec": "Electronic effects and reaction mechanisms",
         "n": 24
        }
@@ -17716,7 +17716,7 @@ SINA.lectures["chem1-org-effects-reactions"] = {
    },
    "slides": [
     {
-     "src": "files/slides/chem1-org-effects-reactions/24.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/24.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 24
     }
@@ -17757,7 +17757,7 @@ SINA.lectures["chem1-org-effects-reactions"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-effects-reactions/32.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/32.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 32
     }
@@ -17798,7 +17798,7 @@ SINA.lectures["chem1-org-effects-reactions"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-effects-reactions/33.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/33.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 33
     }
@@ -17839,7 +17839,7 @@ SINA.lectures["chem1-org-effects-reactions"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-effects-reactions/39.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/39.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 39
     }
@@ -17880,12 +17880,12 @@ SINA.lectures["chem1-org-effects-reactions"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-effects-reactions/43.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/43.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 43
     },
     {
-     "src": "files/slides/chem1-org-effects-reactions/45.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/45.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 45
     }
@@ -17926,7 +17926,7 @@ SINA.lectures["chem1-org-effects-reactions"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-effects-reactions/41.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/41.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 41
     }
@@ -17967,7 +17967,7 @@ SINA.lectures["chem1-org-effects-reactions"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-effects-reactions/42.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/42.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 42
     }
@@ -18009,7 +18009,7 @@ SINA.lectures["chem1-org-effects-reactions"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-effects-reactions/37.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/37.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 37
     }
@@ -18050,7 +18050,7 @@ SINA.lectures["chem1-org-effects-reactions"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-effects-reactions/48.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/48.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 48
     }
@@ -18091,7 +18091,7 @@ SINA.lectures["chem1-org-effects-reactions"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-effects-reactions/36.jpg",
+     "src": "files/slides/chem1-org-effects-reactions/36.webp",
      "lec": "Electronic effects and reaction mechanisms",
      "n": 36
     }
@@ -18341,7 +18341,7 @@ SINA.lectures["chem1-org-tutorial-1"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-1/08.jpg",
+     "src": "files/slides/chem1-org-tutorial-1/08.webp",
      "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
      "n": 8
     }
@@ -18383,12 +18383,12 @@ SINA.lectures["chem1-org-tutorial-1"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-1/06.jpg",
+     "src": "files/slides/chem1-org-tutorial-1/06.webp",
      "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
      "n": 6
     },
     {
-     "src": "files/slides/chem1-org-tutorial-1/08.jpg",
+     "src": "files/slides/chem1-org-tutorial-1/08.webp",
      "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
      "n": 8
     }
@@ -18430,7 +18430,7 @@ SINA.lectures["chem1-org-tutorial-1"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-1/08.jpg",
+     "src": "files/slides/chem1-org-tutorial-1/08.webp",
      "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
      "n": 8
     }
@@ -18472,7 +18472,7 @@ SINA.lectures["chem1-org-tutorial-1"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-1/10.jpg",
+     "src": "files/slides/chem1-org-tutorial-1/10.webp",
      "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
      "n": 10
     }
@@ -18514,7 +18514,7 @@ SINA.lectures["chem1-org-tutorial-1"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-1/10.jpg",
+     "src": "files/slides/chem1-org-tutorial-1/10.webp",
      "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
      "n": 10
     }
@@ -18556,7 +18556,7 @@ SINA.lectures["chem1-org-tutorial-1"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-1/12.jpg",
+     "src": "files/slides/chem1-org-tutorial-1/12.webp",
      "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
      "n": 12
     }
@@ -18598,7 +18598,7 @@ SINA.lectures["chem1-org-tutorial-1"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-1/11.jpg",
+     "src": "files/slides/chem1-org-tutorial-1/11.webp",
      "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
      "n": 11
     }
@@ -18640,7 +18640,7 @@ SINA.lectures["chem1-org-tutorial-1"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-1/12.jpg",
+     "src": "files/slides/chem1-org-tutorial-1/12.webp",
      "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
      "n": 12
     }
@@ -18682,7 +18682,7 @@ SINA.lectures["chem1-org-tutorial-1"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-1/18.jpg",
+     "src": "files/slides/chem1-org-tutorial-1/18.webp",
      "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
      "n": 18
     }
@@ -18724,7 +18724,7 @@ SINA.lectures["chem1-org-tutorial-1"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-1/19.jpg",
+     "src": "files/slides/chem1-org-tutorial-1/19.webp",
      "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
      "n": 19
     }
@@ -18766,12 +18766,12 @@ SINA.lectures["chem1-org-tutorial-1"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-1/17.jpg",
+     "src": "files/slides/chem1-org-tutorial-1/17.webp",
      "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
      "n": 17
     },
     {
-     "src": "files/slides/chem1-org-tutorial-1/20.jpg",
+     "src": "files/slides/chem1-org-tutorial-1/20.webp",
      "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
      "n": 20
     }
@@ -18813,7 +18813,7 @@ SINA.lectures["chem1-org-tutorial-1"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-1/21.jpg",
+     "src": "files/slides/chem1-org-tutorial-1/21.webp",
      "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
      "n": 21
     }
@@ -18867,7 +18867,7 @@ SINA.lectures["chem1-org-tutorial-1"] = {
       "why": "62.1 × 58 / 1200 = 3.0015, so three carbons (solution slide 22).",
       "slides": [
        {
-        "src": "files/slides/chem1-org-tutorial-1/22.jpg",
+        "src": "files/slides/chem1-org-tutorial-1/22.webp",
         "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
         "n": 22
        }
@@ -18877,7 +18877,7 @@ SINA.lectures["chem1-org-tutorial-1"] = {
    },
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-1/22.jpg",
+     "src": "files/slides/chem1-org-tutorial-1/22.webp",
      "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
      "n": 22
     }
@@ -18919,7 +18919,7 @@ SINA.lectures["chem1-org-tutorial-1"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-1/24.jpg",
+     "src": "files/slides/chem1-org-tutorial-1/24.webp",
      "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
      "n": 24
     }
@@ -18961,7 +18961,7 @@ SINA.lectures["chem1-org-tutorial-1"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-1/25.jpg",
+     "src": "files/slides/chem1-org-tutorial-1/25.webp",
      "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
      "n": 25
     }
@@ -19002,7 +19002,7 @@ SINA.lectures["chem1-org-tutorial-1"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-1/26.jpg",
+     "src": "files/slides/chem1-org-tutorial-1/26.webp",
      "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
      "n": 26
     }
@@ -19043,7 +19043,7 @@ SINA.lectures["chem1-org-tutorial-1"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-1/26.jpg",
+     "src": "files/slides/chem1-org-tutorial-1/26.webp",
      "lec": "Tutorial 1: hybridization, functional groups, names and isomers solutions",
      "n": 26
     }
@@ -19353,7 +19353,7 @@ SINA.lectures["chem1-org-tutorial-2"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/69.jpg",
+     "src": "files/slides/chem1-org-isomerism/69.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 69
     }
@@ -19500,7 +19500,7 @@ SINA.lectures["chem1-org-tutorial-2"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/50.jpg",
+     "src": "files/slides/chem1-org-isomerism/50.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 50
     }
@@ -19542,7 +19542,7 @@ SINA.lectures["chem1-org-tutorial-2"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/68.jpg",
+     "src": "files/slides/chem1-org-isomerism/68.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 68
     }
@@ -19668,7 +19668,7 @@ SINA.lectures["chem1-org-tutorial-2"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/39.jpg",
+     "src": "files/slides/chem1-org-isomerism/39.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 39
     }
@@ -19744,7 +19744,7 @@ SINA.lectures["chem1-org-tutorial-2"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/34.jpg",
+     "src": "files/slides/chem1-org-isomerism/34.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 34
     }
@@ -19786,7 +19786,7 @@ SINA.lectures["chem1-org-tutorial-2"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-isomerism/34.jpg",
+     "src": "files/slides/chem1-org-isomerism/34.webp",
      "lec": "Isomerism, projections and conformations",
      "n": 34
     }
@@ -20042,7 +20042,7 @@ SINA.lectures["chem1-org-tutorial-3"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-3/07.jpg",
+     "src": "files/slides/chem1-org-tutorial-3/07.webp",
      "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
      "n": 7
     }
@@ -20083,7 +20083,7 @@ SINA.lectures["chem1-org-tutorial-3"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-3/05.jpg",
+     "src": "files/slides/chem1-org-tutorial-3/05.webp",
      "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
      "n": 5
     }
@@ -20125,7 +20125,7 @@ SINA.lectures["chem1-org-tutorial-3"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-3/11.jpg",
+     "src": "files/slides/chem1-org-tutorial-3/11.webp",
      "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
      "n": 11
     }
@@ -20167,7 +20167,7 @@ SINA.lectures["chem1-org-tutorial-3"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-3/11.jpg",
+     "src": "files/slides/chem1-org-tutorial-3/11.webp",
      "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
      "n": 11
     }
@@ -20209,7 +20209,7 @@ SINA.lectures["chem1-org-tutorial-3"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-3/12.jpg",
+     "src": "files/slides/chem1-org-tutorial-3/12.webp",
      "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
      "n": 12
     }
@@ -20251,7 +20251,7 @@ SINA.lectures["chem1-org-tutorial-3"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-3/13.jpg",
+     "src": "files/slides/chem1-org-tutorial-3/13.webp",
      "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
      "n": 13
     }
@@ -20293,7 +20293,7 @@ SINA.lectures["chem1-org-tutorial-3"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-3/13.jpg",
+     "src": "files/slides/chem1-org-tutorial-3/13.webp",
      "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
      "n": 13
     }
@@ -20335,7 +20335,7 @@ SINA.lectures["chem1-org-tutorial-3"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-3/14.jpg",
+     "src": "files/slides/chem1-org-tutorial-3/14.webp",
      "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
      "n": 14
     }
@@ -20377,7 +20377,7 @@ SINA.lectures["chem1-org-tutorial-3"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-3/16.jpg",
+     "src": "files/slides/chem1-org-tutorial-3/16.webp",
      "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
      "n": 16
     }
@@ -20419,7 +20419,7 @@ SINA.lectures["chem1-org-tutorial-3"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-3/19.jpg",
+     "src": "files/slides/chem1-org-tutorial-3/19.webp",
      "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
      "n": 19
     }
@@ -20461,7 +20461,7 @@ SINA.lectures["chem1-org-tutorial-3"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-3/19.jpg",
+     "src": "files/slides/chem1-org-tutorial-3/19.webp",
      "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
      "n": 19
     }
@@ -20503,7 +20503,7 @@ SINA.lectures["chem1-org-tutorial-3"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-3/20.jpg",
+     "src": "files/slides/chem1-org-tutorial-3/20.webp",
      "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
      "n": 20
     }
@@ -20544,7 +20544,7 @@ SINA.lectures["chem1-org-tutorial-3"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-3/21.jpg",
+     "src": "files/slides/chem1-org-tutorial-3/21.webp",
      "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
      "n": 21
     }
@@ -20586,7 +20586,7 @@ SINA.lectures["chem1-org-tutorial-3"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-3/22.jpg",
+     "src": "files/slides/chem1-org-tutorial-3/22.webp",
      "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
      "n": 22
     }
@@ -20628,7 +20628,7 @@ SINA.lectures["chem1-org-tutorial-3"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-3/25.jpg",
+     "src": "files/slides/chem1-org-tutorial-3/25.webp",
      "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
      "n": 25
     }
@@ -20670,7 +20670,7 @@ SINA.lectures["chem1-org-tutorial-3"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-3/26.jpg",
+     "src": "files/slides/chem1-org-tutorial-3/26.webp",
      "lec": "Tutorial 3: electronic effects, acidity and basicity solutions",
      "n": 26
     }
@@ -20839,7 +20839,7 @@ SINA.lectures["chem1-org-tutorial-4"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-4/03.jpg",
+     "src": "files/slides/chem1-org-tutorial-4/03.webp",
      "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
      "n": 3
     }
@@ -20893,7 +20893,7 @@ SINA.lectures["chem1-org-tutorial-4"] = {
       "why": "The secondary carbocation on C2 is stabilized by two +I alkyl groups, so H⁺ goes to C1 (solution slide 3).",
       "slides": [
        {
-        "src": "files/slides/chem1-org-tutorial-4/03.jpg",
+        "src": "files/slides/chem1-org-tutorial-4/03.webp",
         "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
         "n": 3
        }
@@ -20903,7 +20903,7 @@ SINA.lectures["chem1-org-tutorial-4"] = {
    },
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-4/03.jpg",
+     "src": "files/slides/chem1-org-tutorial-4/03.webp",
      "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
      "n": 3
     }
@@ -20945,7 +20945,7 @@ SINA.lectures["chem1-org-tutorial-4"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-4/03.jpg",
+     "src": "files/slides/chem1-org-tutorial-4/03.webp",
      "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
      "n": 3
     }
@@ -20987,7 +20987,7 @@ SINA.lectures["chem1-org-tutorial-4"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-4/04.jpg",
+     "src": "files/slides/chem1-org-tutorial-4/04.webp",
      "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
      "n": 4
     }
@@ -21028,7 +21028,7 @@ SINA.lectures["chem1-org-tutorial-4"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-4/04.jpg",
+     "src": "files/slides/chem1-org-tutorial-4/04.webp",
      "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
      "n": 4
     }
@@ -21070,7 +21070,7 @@ SINA.lectures["chem1-org-tutorial-4"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-4/05.jpg",
+     "src": "files/slides/chem1-org-tutorial-4/05.webp",
      "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
      "n": 5
     }
@@ -21111,7 +21111,7 @@ SINA.lectures["chem1-org-tutorial-4"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-4/05.jpg",
+     "src": "files/slides/chem1-org-tutorial-4/05.webp",
      "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
      "n": 5
     }
@@ -21153,7 +21153,7 @@ SINA.lectures["chem1-org-tutorial-4"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-4/06.jpg",
+     "src": "files/slides/chem1-org-tutorial-4/06.webp",
      "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
      "n": 6
     }
@@ -21195,7 +21195,7 @@ SINA.lectures["chem1-org-tutorial-4"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-4/06.jpg",
+     "src": "files/slides/chem1-org-tutorial-4/06.webp",
      "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
      "n": 6
     }
@@ -21237,7 +21237,7 @@ SINA.lectures["chem1-org-tutorial-4"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-4/07.jpg",
+     "src": "files/slides/chem1-org-tutorial-4/07.webp",
      "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
      "n": 7
     }
@@ -21291,7 +21291,7 @@ SINA.lectures["chem1-org-tutorial-4"] = {
       "why": "Primary carbocations are too unstable for SN1; a primary halide with a strong nucleophile reacts SN2 (solution slide 7).",
       "slides": [
        {
-        "src": "files/slides/chem1-org-tutorial-4/07.jpg",
+        "src": "files/slides/chem1-org-tutorial-4/07.webp",
         "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
         "n": 7
        }
@@ -21301,7 +21301,7 @@ SINA.lectures["chem1-org-tutorial-4"] = {
    },
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-4/07.jpg",
+     "src": "files/slides/chem1-org-tutorial-4/07.webp",
      "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
      "n": 7
     }
@@ -21343,7 +21343,7 @@ SINA.lectures["chem1-org-tutorial-4"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-4/08.jpg",
+     "src": "files/slides/chem1-org-tutorial-4/08.webp",
      "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
      "n": 8
     }
@@ -21385,7 +21385,7 @@ SINA.lectures["chem1-org-tutorial-4"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-4/09.jpg",
+     "src": "files/slides/chem1-org-tutorial-4/09.webp",
      "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
      "n": 9
     }
@@ -21427,7 +21427,7 @@ SINA.lectures["chem1-org-tutorial-4"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-4/09.jpg",
+     "src": "files/slides/chem1-org-tutorial-4/09.webp",
      "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
      "n": 9
     }
@@ -21481,7 +21481,7 @@ SINA.lectures["chem1-org-tutorial-4"] = {
       "why": "Cold dilute KMnO₄ stops at the cis diol; only hot concentrated KMnO₄ cuts the chain (solution slides 10 and 11).",
       "slides": [
        {
-        "src": "files/slides/chem1-org-tutorial-4/10.jpg",
+        "src": "files/slides/chem1-org-tutorial-4/10.webp",
         "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
         "n": 10
        }
@@ -21491,7 +21491,7 @@ SINA.lectures["chem1-org-tutorial-4"] = {
    },
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-4/10.jpg",
+     "src": "files/slides/chem1-org-tutorial-4/10.webp",
      "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
      "n": 10
     }
@@ -21532,7 +21532,7 @@ SINA.lectures["chem1-org-tutorial-4"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/chem1-org-tutorial-4/10.jpg",
+     "src": "files/slides/chem1-org-tutorial-4/10.webp",
      "lec": "Tutorial 4: reactions of alkenes and alkynes solutions",
      "n": 10
     }
@@ -22441,7 +22441,7 @@ SINA.lectures["chem1-gen-tutorial-1"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-1/04.jpg",
+     "src": "files/slides/chem1-gen-tutorial-1/04.webp",
      "lec": "General chemistry tutorial 1",
      "n": 4
     }
@@ -22471,7 +22471,7 @@ SINA.lectures["chem1-gen-tutorial-1"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-1/14.jpg",
+     "src": "files/slides/chem1-gen-tutorial-1/14.webp",
      "lec": "General chemistry tutorial 1",
      "n": 14
     }
@@ -22501,12 +22501,12 @@ SINA.lectures["chem1-gen-tutorial-1"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-1/07.jpg",
+     "src": "files/slides/chem1-gen-tutorial-1/07.webp",
      "lec": "General chemistry tutorial 1",
      "n": 7
     },
     {
-     "src": "files/slides/chem1-gen-tutorial-1/09.jpg",
+     "src": "files/slides/chem1-gen-tutorial-1/09.webp",
      "lec": "General chemistry tutorial 1",
      "n": 9
     }
@@ -22536,7 +22536,7 @@ SINA.lectures["chem1-gen-tutorial-1"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-1/10.jpg",
+     "src": "files/slides/chem1-gen-tutorial-1/10.webp",
      "lec": "General chemistry tutorial 1",
      "n": 10
     }
@@ -22566,12 +22566,12 @@ SINA.lectures["chem1-gen-tutorial-1"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-1/14.jpg",
+     "src": "files/slides/chem1-gen-tutorial-1/14.webp",
      "lec": "General chemistry tutorial 1",
      "n": 14
     },
     {
-     "src": "files/slides/chem1-gen-tutorial-1/15.jpg",
+     "src": "files/slides/chem1-gen-tutorial-1/15.webp",
      "lec": "General chemistry tutorial 1",
      "n": 15
     }
@@ -22601,7 +22601,7 @@ SINA.lectures["chem1-gen-tutorial-1"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-1/16.jpg",
+     "src": "files/slides/chem1-gen-tutorial-1/16.webp",
      "lec": "General chemistry tutorial 1",
      "n": 16
     }
@@ -22631,7 +22631,7 @@ SINA.lectures["chem1-gen-tutorial-1"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-1/20.jpg",
+     "src": "files/slides/chem1-gen-tutorial-1/20.webp",
      "lec": "General chemistry tutorial 1",
      "n": 20
     }
@@ -22661,7 +22661,7 @@ SINA.lectures["chem1-gen-tutorial-1"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-1/22.jpg",
+     "src": "files/slides/chem1-gen-tutorial-1/22.webp",
      "lec": "General chemistry tutorial 1",
      "n": 22
     }
@@ -22691,7 +22691,7 @@ SINA.lectures["chem1-gen-tutorial-1"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-1/24.jpg",
+     "src": "files/slides/chem1-gen-tutorial-1/24.webp",
      "lec": "General chemistry tutorial 1",
      "n": 24
     }
@@ -22721,7 +22721,7 @@ SINA.lectures["chem1-gen-tutorial-1"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-1/26.jpg",
+     "src": "files/slides/chem1-gen-tutorial-1/26.webp",
      "lec": "General chemistry tutorial 1",
      "n": 26
     }
@@ -22829,12 +22829,12 @@ SINA.lectures["chem1-gen-tutorial-2"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-2/11.jpg",
+     "src": "files/slides/chem1-gen-tutorial-2/11.webp",
      "lec": "General chemistry tutorial 2",
      "n": 11
     },
     {
-     "src": "files/slides/chem1-gen-tutorial-2/14.jpg",
+     "src": "files/slides/chem1-gen-tutorial-2/14.webp",
      "lec": "General chemistry tutorial 2",
      "n": 14
     }
@@ -22864,12 +22864,12 @@ SINA.lectures["chem1-gen-tutorial-2"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-2/12.jpg",
+     "src": "files/slides/chem1-gen-tutorial-2/12.webp",
      "lec": "General chemistry tutorial 2",
      "n": 12
     },
     {
-     "src": "files/slides/chem1-gen-tutorial-2/13.jpg",
+     "src": "files/slides/chem1-gen-tutorial-2/13.webp",
      "lec": "General chemistry tutorial 2",
      "n": 13
     }
@@ -22899,12 +22899,12 @@ SINA.lectures["chem1-gen-tutorial-2"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-2/14.jpg",
+     "src": "files/slides/chem1-gen-tutorial-2/14.webp",
      "lec": "General chemistry tutorial 2",
      "n": 14
     },
     {
-     "src": "files/slides/chem1-gen-tutorial-2/16.jpg",
+     "src": "files/slides/chem1-gen-tutorial-2/16.webp",
      "lec": "General chemistry tutorial 2",
      "n": 16
     }
@@ -22934,12 +22934,12 @@ SINA.lectures["chem1-gen-tutorial-2"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-2/03.jpg",
+     "src": "files/slides/chem1-gen-tutorial-2/03.webp",
      "lec": "General chemistry tutorial 2",
      "n": 3
     },
     {
-     "src": "files/slides/chem1-gen-tutorial-2/11.jpg",
+     "src": "files/slides/chem1-gen-tutorial-2/11.webp",
      "lec": "General chemistry tutorial 2",
      "n": 11
     }
@@ -22969,7 +22969,7 @@ SINA.lectures["chem1-gen-tutorial-2"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-2/19.jpg",
+     "src": "files/slides/chem1-gen-tutorial-2/19.webp",
      "lec": "General chemistry tutorial 2",
      "n": 19
     }
@@ -22999,12 +22999,12 @@ SINA.lectures["chem1-gen-tutorial-2"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-2/19.jpg",
+     "src": "files/slides/chem1-gen-tutorial-2/19.webp",
      "lec": "General chemistry tutorial 2",
      "n": 19
     },
     {
-     "src": "files/slides/chem1-gen-tutorial-2/20.jpg",
+     "src": "files/slides/chem1-gen-tutorial-2/20.webp",
      "lec": "General chemistry tutorial 2",
      "n": 20
     }
@@ -23034,7 +23034,7 @@ SINA.lectures["chem1-gen-tutorial-2"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-2/22.jpg",
+     "src": "files/slides/chem1-gen-tutorial-2/22.webp",
      "lec": "General chemistry tutorial 2",
      "n": 22
     }
@@ -23064,7 +23064,7 @@ SINA.lectures["chem1-gen-tutorial-2"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-2/10.jpg",
+     "src": "files/slides/chem1-gen-tutorial-2/10.webp",
      "lec": "General chemistry tutorial 2",
      "n": 10
     }
@@ -23094,7 +23094,7 @@ SINA.lectures["chem1-gen-tutorial-2"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-2/24.jpg",
+     "src": "files/slides/chem1-gen-tutorial-2/24.webp",
      "lec": "General chemistry tutorial 2",
      "n": 24
     }
@@ -23124,7 +23124,7 @@ SINA.lectures["chem1-gen-tutorial-2"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-2/25.jpg",
+     "src": "files/slides/chem1-gen-tutorial-2/25.webp",
      "lec": "General chemistry tutorial 2",
      "n": 25
     }
@@ -23154,7 +23154,7 @@ SINA.lectures["chem1-gen-tutorial-2"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-2/26.jpg",
+     "src": "files/slides/chem1-gen-tutorial-2/26.webp",
      "lec": "General chemistry tutorial 2",
      "n": 26
     }
@@ -23272,7 +23272,7 @@ SINA.lectures["chem1-gen-tutorial-3"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-3/03.jpg",
+     "src": "files/slides/chem1-gen-tutorial-3/03.webp",
      "lec": "General chemistry tutorial 3",
      "n": 3
     }
@@ -23302,7 +23302,7 @@ SINA.lectures["chem1-gen-tutorial-3"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-3/03.jpg",
+     "src": "files/slides/chem1-gen-tutorial-3/03.webp",
      "lec": "General chemistry tutorial 3",
      "n": 3
     }
@@ -23332,12 +23332,12 @@ SINA.lectures["chem1-gen-tutorial-3"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-3/02.jpg",
+     "src": "files/slides/chem1-gen-tutorial-3/02.webp",
      "lec": "General chemistry tutorial 3",
      "n": 2
     },
     {
-     "src": "files/slides/chem1-gen-tutorial-3/03.jpg",
+     "src": "files/slides/chem1-gen-tutorial-3/03.webp",
      "lec": "General chemistry tutorial 3",
      "n": 3
     }
@@ -23367,7 +23367,7 @@ SINA.lectures["chem1-gen-tutorial-3"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-3/05.jpg",
+     "src": "files/slides/chem1-gen-tutorial-3/05.webp",
      "lec": "General chemistry tutorial 3",
      "n": 5
     }
@@ -23397,7 +23397,7 @@ SINA.lectures["chem1-gen-tutorial-3"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-3/05.jpg",
+     "src": "files/slides/chem1-gen-tutorial-3/05.webp",
      "lec": "General chemistry tutorial 3",
      "n": 5
     }
@@ -23427,12 +23427,12 @@ SINA.lectures["chem1-gen-tutorial-3"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-3/06.jpg",
+     "src": "files/slides/chem1-gen-tutorial-3/06.webp",
      "lec": "General chemistry tutorial 3",
      "n": 6
     },
     {
-     "src": "files/slides/chem1-gen-tutorial-3/08.jpg",
+     "src": "files/slides/chem1-gen-tutorial-3/08.webp",
      "lec": "General chemistry tutorial 3",
      "n": 8
     }
@@ -23462,12 +23462,12 @@ SINA.lectures["chem1-gen-tutorial-3"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-3/11.jpg",
+     "src": "files/slides/chem1-gen-tutorial-3/11.webp",
      "lec": "General chemistry tutorial 3",
      "n": 11
     },
     {
-     "src": "files/slides/chem1-gen-tutorial-3/12.jpg",
+     "src": "files/slides/chem1-gen-tutorial-3/12.webp",
      "lec": "General chemistry tutorial 3",
      "n": 12
     }
@@ -23497,12 +23497,12 @@ SINA.lectures["chem1-gen-tutorial-3"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-3/14.jpg",
+     "src": "files/slides/chem1-gen-tutorial-3/14.webp",
      "lec": "General chemistry tutorial 3",
      "n": 14
     },
     {
-     "src": "files/slides/chem1-gen-tutorial-3/15.jpg",
+     "src": "files/slides/chem1-gen-tutorial-3/15.webp",
      "lec": "General chemistry tutorial 3",
      "n": 15
     }
@@ -23532,12 +23532,12 @@ SINA.lectures["chem1-gen-tutorial-3"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-3/10.jpg",
+     "src": "files/slides/chem1-gen-tutorial-3/10.webp",
      "lec": "General chemistry tutorial 3",
      "n": 10
     },
     {
-     "src": "files/slides/chem1-gen-tutorial-3/15.jpg",
+     "src": "files/slides/chem1-gen-tutorial-3/15.webp",
      "lec": "General chemistry tutorial 3",
      "n": 15
     }
@@ -23567,7 +23567,7 @@ SINA.lectures["chem1-gen-tutorial-3"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-3/17.jpg",
+     "src": "files/slides/chem1-gen-tutorial-3/17.webp",
      "lec": "General chemistry tutorial 3",
      "n": 17
     }
@@ -23597,7 +23597,7 @@ SINA.lectures["chem1-gen-tutorial-3"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-3/17.jpg",
+     "src": "files/slides/chem1-gen-tutorial-3/17.webp",
      "lec": "General chemistry tutorial 3",
      "n": 17
     }
@@ -23627,7 +23627,7 @@ SINA.lectures["chem1-gen-tutorial-3"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/chem1-gen-tutorial-3/17.jpg",
+     "src": "files/slides/chem1-gen-tutorial-3/17.webp",
      "lec": "General chemistry tutorial 3",
      "n": 17
     }

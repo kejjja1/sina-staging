@@ -128,12 +128,12 @@ SINA.lectures["hemato1-intro"] = {
    "why": "Haematology.",
    "slides": [
     {
-     "src": "files/slides/hemato1-intro/08.jpg",
+     "src": "files/slides/hemato1-intro/08.webp",
      "lec": "Introduction to haematology",
      "n": 8
     },
     {
-     "src": "files/slides/hemato1-intro/10.jpg",
+     "src": "files/slides/hemato1-intro/10.webp",
      "lec": "Introduction to haematology",
      "n": 10
     }
@@ -151,7 +151,7 @@ SINA.lectures["hemato1-intro"] = {
    "why": "Blood, phlegm, black and yellow bile.",
    "slides": [
     {
-     "src": "files/slides/hemato1-intro/14.jpg",
+     "src": "files/slides/hemato1-intro/14.webp",
      "lec": "Introduction to haematology",
      "n": 14
     }
@@ -169,7 +169,7 @@ SINA.lectures["hemato1-intro"] = {
    "why": "17th century.",
    "slides": [
     {
-     "src": "files/slides/hemato1-intro/16.jpg",
+     "src": "files/slides/hemato1-intro/16.webp",
      "lec": "Introduction to haematology",
      "n": 16
     }
@@ -187,7 +187,7 @@ SINA.lectures["hemato1-intro"] = {
    "why": "Castle, early 20th century.",
    "slides": [
     {
-     "src": "files/slides/hemato1-intro/17.jpg",
+     "src": "files/slides/hemato1-intro/17.webp",
      "lec": "Introduction to haematology",
      "n": 17
     }
@@ -205,7 +205,7 @@ SINA.lectures["hemato1-intro"] = {
    "why": "About 5.6 L in a 70 kg man.",
    "slides": [
     {
-     "src": "files/slides/hemato1-intro/18.jpg",
+     "src": "files/slides/hemato1-intro/18.webp",
      "lec": "Introduction to haematology",
      "n": 18
     }
@@ -223,7 +223,7 @@ SINA.lectures["hemato1-intro"] = {
    "why": "Slightly alkaline.",
    "slides": [
     {
-     "src": "files/slides/hemato1-intro/18.jpg",
+     "src": "files/slides/hemato1-intro/18.webp",
      "lec": "Introduction to haematology",
      "n": 18
     }
@@ -241,7 +241,7 @@ SINA.lectures["hemato1-intro"] = {
    "why": "Due to red cells and proteins.",
    "slides": [
     {
-     "src": "files/slides/hemato1-intro/18.jpg",
+     "src": "files/slides/hemato1-intro/18.webp",
      "lec": "Introduction to haematology",
      "n": 18
     }
@@ -259,7 +259,7 @@ SINA.lectures["hemato1-intro"] = {
    "why": "Cells ~45%.",
    "slides": [
     {
-     "src": "files/slides/hemato1-intro/18.jpg",
+     "src": "files/slides/hemato1-intro/18.webp",
      "lec": "Introduction to haematology",
      "n": 18
     }
@@ -277,7 +277,7 @@ SINA.lectures["hemato1-intro"] = {
    "why": "With coagulation factors.",
    "slides": [
     {
-     "src": "files/slides/hemato1-intro/07.jpg",
+     "src": "files/slides/hemato1-intro/07.webp",
      "lec": "Introduction to haematology",
      "n": 7
     }
@@ -295,7 +295,7 @@ SINA.lectures["hemato1-intro"] = {
    "why": "Isotonic to cells.",
    "slides": [
     {
-     "src": "files/slides/hemato1-intro/18.jpg",
+     "src": "files/slides/hemato1-intro/18.webp",
      "lec": "Introduction to haematology",
      "n": 18
     }
@@ -609,7 +609,7 @@ SINA.lectures["hemato1-haematopoiesis"] = {
    "why": "Most regenerative tissue.",
    "slides": [
     {
-     "src": "files/slides/hemato1-haematopoiesis/04.jpg",
+     "src": "files/slides/hemato1-haematopoiesis/04.webp",
      "lec": "Haematopoiesis",
      "n": 4
     }
@@ -627,7 +627,7 @@ SINA.lectures["hemato1-haematopoiesis"] = {
    "why": "Platelets 7-10 days.",
    "slides": [
     {
-     "src": "files/slides/hemato1-haematopoiesis/03.jpg",
+     "src": "files/slides/hemato1-haematopoiesis/03.webp",
      "lec": "Haematopoiesis",
      "n": 3
     }
@@ -645,7 +645,7 @@ SINA.lectures["hemato1-haematopoiesis"] = {
    "why": "In the yolk sac.",
    "slides": [
     {
-     "src": "files/slides/hemato1-haematopoiesis/07.jpg",
+     "src": "files/slides/hemato1-haematopoiesis/07.webp",
      "lec": "Haematopoiesis",
      "n": 7
     }
@@ -663,12 +663,12 @@ SINA.lectures["hemato1-haematopoiesis"] = {
    "why": "Plus placenta.",
    "slides": [
     {
-     "src": "files/slides/hemato1-haematopoiesis/07.jpg",
+     "src": "files/slides/hemato1-haematopoiesis/07.webp",
      "lec": "Haematopoiesis",
      "n": 7
     },
     {
-     "src": "files/slides/hemato1-haematopoiesis/09.jpg",
+     "src": "files/slides/hemato1-haematopoiesis/09.webp",
      "lec": "Haematopoiesis",
      "n": 9
     }
@@ -686,7 +686,7 @@ SINA.lectures["hemato1-haematopoiesis"] = {
    "why": "Flat bones, vertebrae.",
    "slides": [
     {
-     "src": "files/slides/hemato1-haematopoiesis/08.jpg",
+     "src": "files/slides/hemato1-haematopoiesis/08.webp",
      "lec": "Haematopoiesis",
      "n": 8
     }
@@ -704,7 +704,7 @@ SINA.lectures["hemato1-haematopoiesis"] = {
    "why": "Return to fetal sites.",
    "slides": [
     {
-     "src": "files/slides/hemato1-haematopoiesis/09.jpg",
+     "src": "files/slides/hemato1-haematopoiesis/09.webp",
      "lec": "Haematopoiesis",
      "n": 9
     }
@@ -722,7 +722,7 @@ SINA.lectures["hemato1-haematopoiesis"] = {
    "why": "Also multipotency.",
    "slides": [
     {
-     "src": "files/slides/hemato1-haematopoiesis/12.jpg",
+     "src": "files/slides/hemato1-haematopoiesis/12.webp",
      "lec": "Haematopoiesis",
      "n": 12
     }
@@ -740,7 +740,7 @@ SINA.lectures["hemato1-haematopoiesis"] = {
    "why": "CMP and CLP.",
    "slides": [
     {
-     "src": "files/slides/hemato1-haematopoiesis/13.jpg",
+     "src": "files/slides/hemato1-haematopoiesis/13.webp",
      "lec": "Haematopoiesis",
      "n": 13
     }
@@ -758,7 +758,7 @@ SINA.lectures["hemato1-haematopoiesis"] = {
    "why": "E.g. proerythroblast.",
    "slides": [
     {
-     "src": "files/slides/hemato1-haematopoiesis/18.jpg",
+     "src": "files/slides/hemato1-haematopoiesis/18.webp",
      "lec": "Haematopoiesis",
      "n": 18
     }
@@ -776,7 +776,7 @@ SINA.lectures["hemato1-haematopoiesis"] = {
    "why": "Surface antigens.",
    "slides": [
     {
-     "src": "files/slides/hemato1-haematopoiesis/23.jpg",
+     "src": "files/slides/hemato1-haematopoiesis/23.webp",
      "lec": "Haematopoiesis",
      "n": 23
     }
@@ -794,12 +794,12 @@ SINA.lectures["hemato1-haematopoiesis"] = {
    "why": "Erythropoietin.",
    "slides": [
     {
-     "src": "files/slides/hemato1-haematopoiesis/27.jpg",
+     "src": "files/slides/hemato1-haematopoiesis/27.webp",
      "lec": "Haematopoiesis",
      "n": 27
     },
     {
-     "src": "files/slides/hemato1-haematopoiesis/40.jpg",
+     "src": "files/slides/hemato1-haematopoiesis/40.webp",
      "lec": "Haematopoiesis",
      "n": 40
     }
@@ -817,7 +817,7 @@ SINA.lectures["hemato1-haematopoiesis"] = {
    "why": "Megakaryopoiesis.",
    "slides": [
     {
-     "src": "files/slides/hemato1-haematopoiesis/41.jpg",
+     "src": "files/slides/hemato1-haematopoiesis/41.webp",
      "lec": "Haematopoiesis",
      "n": 41
     }
@@ -835,7 +835,7 @@ SINA.lectures["hemato1-haematopoiesis"] = {
    "why": "Also IL-3, GM-CSF.",
    "slides": [
     {
-     "src": "files/slides/hemato1-haematopoiesis/26.jpg",
+     "src": "files/slides/hemato1-haematopoiesis/26.webp",
      "lec": "Haematopoiesis",
      "n": 26
     }
@@ -853,7 +853,7 @@ SINA.lectures["hemato1-haematopoiesis"] = {
    "why": "Automated.",
    "slides": [
     {
-     "src": "files/slides/hemato1-haematopoiesis/30.jpg",
+     "src": "files/slides/hemato1-haematopoiesis/30.webp",
      "lec": "Haematopoiesis",
      "n": 30
     }
@@ -872,7 +872,7 @@ SINA.lectures["hemato1-haematopoiesis"] = {
    "why": "The arrow points to: Haematopoietic stem cell. Multipotent, self-renewing, low mitotic activity; looks like a large lymphocyte; identified only by surface markers (CD).",
    "slides": [
     {
-     "src": "files/slides/hemato1-haematopoiesis/12.jpg",
+     "src": "files/slides/hemato1-haematopoiesis/12.webp",
      "lec": "Haematopoiesis",
      "n": 12
     }
@@ -891,7 +891,7 @@ SINA.lectures["hemato1-haematopoiesis"] = {
    "why": "The arrow points to: Progenitors. Common myeloid (CMP) and common lymphoid (CLP) progenitors, then MEP, GMP and CFUs; committed, highly mitotic, less self-renewal.",
    "slides": [
     {
-     "src": "files/slides/hemato1-haematopoiesis/13.jpg",
+     "src": "files/slides/hemato1-haematopoiesis/13.webp",
      "lec": "Haematopoiesis",
      "n": 13
     }
@@ -922,7 +922,7 @@ SINA.lectures["hemato1-haematopoiesis"] = {
    "why": "The arrow points to: Mature cells. Red cells (120 days), platelets (7-10 days), white cells (days in blood).",
    "slides": [
     {
-     "src": "files/slides/hemato1-haematopoiesis/03.jpg",
+     "src": "files/slides/hemato1-haematopoiesis/03.webp",
      "lec": "Haematopoiesis",
      "n": 3
     }
@@ -1242,7 +1242,7 @@ SINA.lectures["hemato1-rbc"] = {
    "why": "Most abundant cell.",
    "slides": [
     {
-     "src": "files/slides/hemato1-rbc/02.jpg",
+     "src": "files/slides/hemato1-rbc/02.webp",
      "lec": "Red blood cells and erythropoiesis",
      "n": 2
     }
@@ -1260,7 +1260,7 @@ SINA.lectures["hemato1-rbc"] = {
    "why": "No synthesis either.",
    "slides": [
     {
-     "src": "files/slides/hemato1-rbc/02.jpg",
+     "src": "files/slides/hemato1-rbc/02.webp",
      "lec": "Red blood cells and erythropoiesis",
      "n": 2
     }
@@ -1278,7 +1278,7 @@ SINA.lectures["hemato1-rbc"] = {
    "why": "Mean corpuscular volume.",
    "slides": [
     {
-     "src": "files/slides/hemato1-rbc/06.jpg",
+     "src": "files/slides/hemato1-rbc/06.webp",
      "lec": "Red blood cells and erythropoiesis",
      "n": 6
     }
@@ -1296,12 +1296,12 @@ SINA.lectures["hemato1-rbc"] = {
    "why": "Also ankyrin, actin, 4.1.",
    "slides": [
     {
-     "src": "files/slides/hemato1-rbc/10.jpg",
+     "src": "files/slides/hemato1-rbc/10.webp",
      "lec": "Red blood cells and erythropoiesis",
      "n": 10
     },
     {
-     "src": "files/slides/hemato1-rbc/11.jpg",
+     "src": "files/slides/hemato1-rbc/11.webp",
      "lec": "Red blood cells and erythropoiesis",
      "n": 11
     }
@@ -1319,7 +1319,7 @@ SINA.lectures["hemato1-rbc"] = {
    "why": "Integral proteins.",
    "slides": [
     {
-     "src": "files/slides/hemato1-rbc/11.jpg",
+     "src": "files/slides/hemato1-rbc/11.webp",
      "lec": "Red blood cells and erythropoiesis",
      "n": 11
     }
@@ -1337,7 +1337,7 @@ SINA.lectures["hemato1-rbc"] = {
    "why": "One per haem.",
    "slides": [
     {
-     "src": "files/slides/hemato1-rbc/19.jpg",
+     "src": "files/slides/hemato1-rbc/19.webp",
      "lec": "Red blood cells and erythropoiesis",
      "n": 19
     }
@@ -1355,7 +1355,7 @@ SINA.lectures["hemato1-rbc"] = {
    "why": "HbF is α₂γ₂.",
    "slides": [
     {
-     "src": "files/slides/hemato1-rbc/34.jpg",
+     "src": "files/slides/hemato1-rbc/34.webp",
      "lec": "Red blood cells and erythropoiesis",
      "n": 34
     }
@@ -1373,12 +1373,12 @@ SINA.lectures["hemato1-rbc"] = {
    "why": "α cluster on 16.",
    "slides": [
     {
-     "src": "files/slides/hemato1-rbc/24.jpg",
+     "src": "files/slides/hemato1-rbc/24.webp",
      "lec": "Red blood cells and erythropoiesis",
      "n": 24
     },
     {
-     "src": "files/slides/hemato1-rbc/84.jpg",
+     "src": "files/slides/hemato1-rbc/84.webp",
      "lec": "Red blood cells and erythropoiesis",
      "n": 84
     }
@@ -1396,7 +1396,7 @@ SINA.lectures["hemato1-rbc"] = {
    "why": "When γ chains switch off.",
    "slides": [
     {
-     "src": "files/slides/hemato1-rbc/25.jpg",
+     "src": "files/slides/hemato1-rbc/25.webp",
      "lec": "Red blood cells and erythropoiesis",
      "n": 25
     }
@@ -1414,12 +1414,12 @@ SINA.lectures["hemato1-rbc"] = {
    "why": "Cannot bind O₂.",
    "slides": [
     {
-     "src": "files/slides/hemato1-rbc/26.jpg",
+     "src": "files/slides/hemato1-rbc/26.webp",
      "lec": "Red blood cells and erythropoiesis",
      "n": 26
     },
     {
-     "src": "files/slides/hemato1-rbc/92.jpg",
+     "src": "files/slides/hemato1-rbc/92.webp",
      "lec": "Red blood cells and erythropoiesis",
      "n": 92
     }
@@ -1437,7 +1437,7 @@ SINA.lectures["hemato1-rbc"] = {
    "why": "Men: 13 g/dL.",
    "slides": [
     {
-     "src": "files/slides/hemato1-rbc/33.jpg",
+     "src": "files/slides/hemato1-rbc/33.webp",
      "lec": "Red blood cells and erythropoiesis",
      "n": 33
     }
@@ -1455,7 +1455,7 @@ SINA.lectures["hemato1-rbc"] = {
    "why": "Produces ATP.",
    "slides": [
     {
-     "src": "files/slides/hemato1-rbc/40.jpg",
+     "src": "files/slides/hemato1-rbc/40.webp",
      "lec": "Red blood cells and erythropoiesis",
      "n": 40
     }
@@ -1473,12 +1473,12 @@ SINA.lectures["hemato1-rbc"] = {
    "why": "Regenerates glutathione.",
    "slides": [
     {
-     "src": "files/slides/hemato1-rbc/42.jpg",
+     "src": "files/slides/hemato1-rbc/42.webp",
      "lec": "Red blood cells and erythropoiesis",
      "n": 42
     },
     {
-     "src": "files/slides/hemato1-rbc/43.jpg",
+     "src": "files/slides/hemato1-rbc/43.webp",
      "lec": "Red blood cells and erythropoiesis",
      "n": 43
     }
@@ -1496,12 +1496,12 @@ SINA.lectures["hemato1-rbc"] = {
    "why": "In response to hypoxia.",
    "slides": [
     {
-     "src": "files/slides/hemato1-rbc/59.jpg",
+     "src": "files/slides/hemato1-rbc/59.webp",
      "lec": "Red blood cells and erythropoiesis",
      "n": 59
     },
     {
-     "src": "files/slides/hemato1-rbc/91.jpg",
+     "src": "files/slides/hemato1-rbc/91.webp",
      "lec": "Red blood cells and erythropoiesis",
      "n": 91
     }
@@ -1519,12 +1519,12 @@ SINA.lectures["hemato1-rbc"] = {
    "why": "Physiological haemolysis.",
    "slides": [
     {
-     "src": "files/slides/hemato1-rbc/67.jpg",
+     "src": "files/slides/hemato1-rbc/67.webp",
      "lec": "Red blood cells and erythropoiesis",
      "n": 67
     },
     {
-     "src": "files/slides/hemato1-rbc/68.jpg",
+     "src": "files/slides/hemato1-rbc/68.webp",
      "lec": "Red blood cells and erythropoiesis",
      "n": 68
     }
@@ -1935,7 +1935,7 @@ SINA.lectures["hemato1-iron"] = {
    "why": "Stable amount.",
    "slides": [
     {
-     "src": "files/slides/hemato1-iron/02.jpg",
+     "src": "files/slides/hemato1-iron/02.webp",
      "lec": "Iron metabolism",
      "n": 2
     }
@@ -1953,7 +1953,7 @@ SINA.lectures["hemato1-iron"] = {
    "why": "60-75%.",
    "slides": [
     {
-     "src": "files/slides/hemato1-iron/06.jpg",
+     "src": "files/slides/hemato1-iron/06.webp",
      "lec": "Iron metabolism",
      "n": 6
     }
@@ -1971,7 +1971,7 @@ SINA.lectures["hemato1-iron"] = {
    "why": "About 10% of intake.",
    "slides": [
     {
-     "src": "files/slides/hemato1-iron/09.jpg",
+     "src": "files/slides/hemato1-iron/09.webp",
      "lec": "Iron metabolism",
      "n": 9
     }
@@ -1989,12 +1989,12 @@ SINA.lectures["hemato1-iron"] = {
    "why": "About 20%.",
    "slides": [
     {
-     "src": "files/slides/hemato1-iron/03.jpg",
+     "src": "files/slides/hemato1-iron/03.webp",
      "lec": "Iron metabolism",
      "n": 3
     },
     {
-     "src": "files/slides/hemato1-iron/30.jpg",
+     "src": "files/slides/hemato1-iron/30.webp",
      "lec": "Iron metabolism",
      "n": 30
     }
@@ -2012,7 +2012,7 @@ SINA.lectures["hemato1-iron"] = {
    "why": "Tannins reduce it.",
    "slides": [
     {
-     "src": "files/slides/hemato1-iron/13.jpg",
+     "src": "files/slides/hemato1-iron/13.webp",
      "lec": "Iron metabolism",
      "n": 13
     }
@@ -2030,7 +2030,7 @@ SINA.lectures["hemato1-iron"] = {
    "why": "And proximal jejunum.",
    "slides": [
     {
-     "src": "files/slides/hemato1-iron/11.jpg",
+     "src": "files/slides/hemato1-iron/11.webp",
      "lec": "Iron metabolism",
      "n": 11
     }
@@ -2048,12 +2048,12 @@ SINA.lectures["hemato1-iron"] = {
    "why": "After reduction by DcytB.",
    "slides": [
     {
-     "src": "files/slides/hemato1-iron/13.jpg",
+     "src": "files/slides/hemato1-iron/13.webp",
      "lec": "Iron metabolism",
      "n": 13
     },
     {
-     "src": "files/slides/hemato1-iron/15.jpg",
+     "src": "files/slides/hemato1-iron/15.webp",
      "lec": "Iron metabolism",
      "n": 15
     }
@@ -2071,7 +2071,7 @@ SINA.lectures["hemato1-iron"] = {
    "why": "Main regulation point.",
    "slides": [
     {
-     "src": "files/slides/hemato1-iron/15.jpg",
+     "src": "files/slides/hemato1-iron/15.webp",
      "lec": "Iron metabolism",
      "n": 15
     }
@@ -2089,7 +2089,7 @@ SINA.lectures["hemato1-iron"] = {
    "why": "Two per molecule.",
    "slides": [
     {
-     "src": "files/slides/hemato1-iron/32.jpg",
+     "src": "files/slides/hemato1-iron/32.webp",
      "lec": "Iron metabolism",
      "n": 32
     }
@@ -2107,12 +2107,12 @@ SINA.lectures["hemato1-iron"] = {
    "why": "Reduces iron entry to blood.",
    "slides": [
     {
-     "src": "files/slides/hemato1-iron/14.jpg",
+     "src": "files/slides/hemato1-iron/14.webp",
      "lec": "Iron metabolism",
      "n": 14
     },
     {
-     "src": "files/slides/hemato1-iron/32.jpg",
+     "src": "files/slides/hemato1-iron/32.webp",
      "lec": "Iron metabolism",
      "n": 32
     }
@@ -2130,12 +2130,12 @@ SINA.lectures["hemato1-iron"] = {
    "why": "Anaemia of inflammation.",
    "slides": [
     {
-     "src": "files/slides/hemato1-iron/33.jpg",
+     "src": "files/slides/hemato1-iron/33.webp",
      "lec": "Iron metabolism",
      "n": 33
     },
     {
-     "src": "files/slides/hemato1-iron/49.jpg",
+     "src": "files/slides/hemato1-iron/49.webp",
      "lec": "Iron metabolism",
      "n": 49
     }
@@ -2153,12 +2153,12 @@ SINA.lectures["hemato1-iron"] = {
    "why": "But rises in inflammation.",
    "slides": [
     {
-     "src": "files/slides/hemato1-iron/42.jpg",
+     "src": "files/slides/hemato1-iron/42.webp",
      "lec": "Iron metabolism",
      "n": 42
     },
     {
-     "src": "files/slides/hemato1-iron/45.jpg",
+     "src": "files/slides/hemato1-iron/45.webp",
      "lec": "Iron metabolism",
      "n": 45
     }
@@ -2176,7 +2176,7 @@ SINA.lectures["hemato1-iron"] = {
    "why": "Prussian blue.",
    "slides": [
     {
-     "src": "files/slides/hemato1-intro/06.jpg",
+     "src": "files/slides/hemato1-intro/06.webp",
      "lec": "Introduction to haematology",
      "n": 6
     }
@@ -2195,7 +2195,7 @@ SINA.lectures["hemato1-iron"] = {
    "why": "The arrow points to: Dietary iron. Haem iron (meat, Fe²⁺, ~20% absorbed) and non-haem iron (vegetables, Fe³⁺, 1-4% absorbed).",
    "slides": [
     {
-     "src": "files/slides/hemato1-iron/09.jpg",
+     "src": "files/slides/hemato1-iron/09.webp",
      "lec": "Iron metabolism",
      "n": 9
     }
@@ -2582,7 +2582,7 @@ SINA.lectures["hemato1-b9-b12"] = {
    "why": "Not RNA.",
    "slides": [
     {
-     "src": "files/slides/hemato1-b9-b12/05.jpg",
+     "src": "files/slides/hemato1-b9-b12/05.webp",
      "lec": "Vitamin B9 and B12 metabolism",
      "n": 5
     }
@@ -2600,12 +2600,12 @@ SINA.lectures["hemato1-b9-b12"] = {
    "why": "Nucleo-cytoplasmic asynchrony.",
    "slides": [
     {
-     "src": "files/slides/hemato1-b9-b12/05.jpg",
+     "src": "files/slides/hemato1-b9-b12/05.webp",
      "lec": "Vitamin B9 and B12 metabolism",
      "n": 5
     },
     {
-     "src": "files/slides/hemato1-b9-b12/06.jpg",
+     "src": "files/slides/hemato1-b9-b12/06.webp",
      "lec": "Vitamin B9 and B12 metabolism",
      "n": 6
     }
@@ -2623,12 +2623,12 @@ SINA.lectures["hemato1-b9-b12"] = {
    "why": "Heat-labile.",
    "slides": [
     {
-     "src": "files/slides/hemato1-b9-b12/10.jpg",
+     "src": "files/slides/hemato1-b9-b12/10.webp",
      "lec": "Vitamin B9 and B12 metabolism",
      "n": 10
     },
     {
-     "src": "files/slides/hemato1-b9-b12/11.jpg",
+     "src": "files/slides/hemato1-b9-b12/11.webp",
      "lec": "Vitamin B9 and B12 metabolism",
      "n": 11
     }
@@ -2646,7 +2646,7 @@ SINA.lectures["hemato1-b9-b12"] = {
    "why": "Adults 330 µg.",
    "slides": [
     {
-     "src": "files/slides/hemato1-b9-b12/10.jpg",
+     "src": "files/slides/hemato1-b9-b12/10.webp",
      "lec": "Vitamin B9 and B12 metabolism",
      "n": 10
     }
@@ -2664,7 +2664,7 @@ SINA.lectures["hemato1-b9-b12"] = {
    "why": "Spina bifida.",
    "slides": [
     {
-     "src": "files/slides/hemato1-b9-b12/20.jpg",
+     "src": "files/slides/hemato1-b9-b12/20.webp",
      "lec": "Vitamin B9 and B12 metabolism",
      "n": 20
     }
@@ -2682,7 +2682,7 @@ SINA.lectures["hemato1-b9-b12"] = {
    "why": "B12 in the terminal ileum.",
    "slides": [
     {
-     "src": "files/slides/hemato1-b9-b12/33.jpg",
+     "src": "files/slides/hemato1-b9-b12/33.webp",
      "lec": "Vitamin B9 and B12 metabolism",
      "n": 33
     }
@@ -2700,7 +2700,7 @@ SINA.lectures["hemato1-b9-b12"] = {
    "why": "Inactive form.",
    "slides": [
     {
-     "src": "files/slides/hemato1-b9-b12/09.jpg",
+     "src": "files/slides/hemato1-b9-b12/09.webp",
      "lec": "Vitamin B9 and B12 metabolism",
      "n": 9
     }
@@ -2718,12 +2718,12 @@ SINA.lectures["hemato1-b9-b12"] = {
    "why": "Converts homocysteine to methionine.",
    "slides": [
     {
-     "src": "files/slides/hemato1-b9-b12/04.jpg",
+     "src": "files/slides/hemato1-b9-b12/04.webp",
      "lec": "Vitamin B9 and B12 metabolism",
      "n": 4
     },
     {
-     "src": "files/slides/hemato1-b9-b12/27.jpg",
+     "src": "files/slides/hemato1-b9-b12/27.webp",
      "lec": "Vitamin B9 and B12 metabolism",
      "n": 27
     }
@@ -2741,12 +2741,12 @@ SINA.lectures["hemato1-b9-b12"] = {
    "why": "Corrin ring.",
    "slides": [
     {
-     "src": "files/slides/hemato1-b9-b12/09.jpg",
+     "src": "files/slides/hemato1-b9-b12/09.webp",
      "lec": "Vitamin B9 and B12 metabolism",
      "n": 9
     },
     {
-     "src": "files/slides/hemato1-b9-b12/26.jpg",
+     "src": "files/slides/hemato1-b9-b12/26.webp",
      "lec": "Vitamin B9 and B12 metabolism",
      "n": 26
     }
@@ -2764,12 +2764,12 @@ SINA.lectures["hemato1-b9-b12"] = {
    "why": "Needed for B12 absorption.",
    "slides": [
     {
-     "src": "files/slides/hemato1-b9-b12/33.jpg",
+     "src": "files/slides/hemato1-b9-b12/33.webp",
      "lec": "Vitamin B9 and B12 metabolism",
      "n": 33
     },
     {
-     "src": "files/slides/hemato1-b9-b12/34.jpg",
+     "src": "files/slides/hemato1-b9-b12/34.webp",
      "lec": "Vitamin B9 and B12 metabolism",
      "n": 34
     }
@@ -2787,7 +2787,7 @@ SINA.lectures["hemato1-b9-b12"] = {
    "why": "Bound to intrinsic factor.",
    "slides": [
     {
-     "src": "files/slides/hemato1-b9-b12/33.jpg",
+     "src": "files/slides/hemato1-b9-b12/33.webp",
      "lec": "Vitamin B9 and B12 metabolism",
      "n": 33
     }
@@ -2805,7 +2805,7 @@ SINA.lectures["hemato1-b9-b12"] = {
    "why": "Stores last years.",
    "slides": [
     {
-     "src": "files/slides/hemato1-b9-b12/11.jpg",
+     "src": "files/slides/hemato1-b9-b12/11.webp",
      "lec": "Vitamin B9 and B12 metabolism",
      "n": 11
     }
@@ -2823,7 +2823,7 @@ SINA.lectures["hemato1-b9-b12"] = {
    "why": "Anti-IF / anti-parietal cell.",
    "slides": [
     {
-     "src": "files/slides/hemato1-b9-b12/39.jpg",
+     "src": "files/slides/hemato1-b9-b12/39.webp",
      "lec": "Vitamin B9 and B12 metabolism",
      "n": 39
     }
@@ -2841,12 +2841,12 @@ SINA.lectures["hemato1-b9-b12"] = {
    "why": "Subacute combined degeneration.",
    "slides": [
     {
-     "src": "files/slides/hemato1-b9-b12/20.jpg",
+     "src": "files/slides/hemato1-b9-b12/20.webp",
      "lec": "Vitamin B9 and B12 metabolism",
      "n": 20
     },
     {
-     "src": "files/slides/hemato1-b9-b12/36.jpg",
+     "src": "files/slides/hemato1-b9-b12/36.webp",
      "lec": "Vitamin B9 and B12 metabolism",
      "n": 36
     }
@@ -2901,7 +2901,7 @@ SINA.lectures["hemato1-b9-b12"] = {
    "why": "The arrow points to: Homocysteine. Accumulates when B12 or folate is lacking.",
    "slides": [
     {
-     "src": "files/slides/hemato1-b9-b12/36.jpg",
+     "src": "files/slides/hemato1-b9-b12/36.webp",
      "lec": "Vitamin B9 and B12 metabolism",
      "n": 36
     }
@@ -3194,7 +3194,7 @@ SINA.lectures["hemato1-cbc"] = {
    "why": "Lavender top.",
    "slides": [
     {
-     "src": "files/slides/hemato1-cbc/05.jpg",
+     "src": "files/slides/hemato1-cbc/05.webp",
      "lec": "The complete blood count",
      "n": 5
     }
@@ -3212,7 +3212,7 @@ SINA.lectures["hemato1-cbc"] = {
    "why": "Pre-analytical rules.",
    "slides": [
     {
-     "src": "files/slides/hemato1-cbc/05.jpg",
+     "src": "files/slides/hemato1-cbc/05.webp",
      "lec": "The complete blood count",
      "n": 5
     }
@@ -3230,7 +3230,7 @@ SINA.lectures["hemato1-cbc"] = {
    "why": "MGG stain.",
    "slides": [
     {
-     "src": "files/slides/hemato1-cbc/07.jpg",
+     "src": "files/slides/hemato1-cbc/07.webp",
      "lec": "The complete blood count",
      "n": 7
     }
@@ -3248,7 +3248,7 @@ SINA.lectures["hemato1-cbc"] = {
    "why": "Women: 12 g/dL.",
    "slides": [
     {
-     "src": "files/slides/hemato1-cbc/15.jpg",
+     "src": "files/slides/hemato1-cbc/15.webp",
      "lec": "The complete blood count",
      "n": 15
     }
@@ -3266,7 +3266,7 @@ SINA.lectures["hemato1-cbc"] = {
    "why": "Mean corpuscular volume.",
    "slides": [
     {
-     "src": "files/slides/hemato1-cbc/18.jpg",
+     "src": "files/slides/hemato1-cbc/18.webp",
      "lec": "The complete blood count",
      "n": 18
     }
@@ -3284,7 +3284,7 @@ SINA.lectures["hemato1-cbc"] = {
    "why": "B12/folate.",
    "slides": [
     {
-     "src": "files/slides/hemato1-cbc/20.jpg",
+     "src": "files/slides/hemato1-cbc/20.webp",
      "lec": "The complete blood count",
      "n": 20
     }
@@ -3302,7 +3302,7 @@ SINA.lectures["hemato1-cbc"] = {
    "why": "MCH < 27 pg.",
    "slides": [
     {
-     "src": "files/slides/hemato1-cbc/19.jpg",
+     "src": "files/slides/hemato1-cbc/19.webp",
      "lec": "The complete blood count",
      "n": 19
     }
@@ -3320,7 +3320,7 @@ SINA.lectures["hemato1-cbc"] = {
    "why": "Variable size.",
    "slides": [
     {
-     "src": "files/slides/hemato1-cbc/21.jpg",
+     "src": "files/slides/hemato1-cbc/21.webp",
      "lec": "The complete blood count",
      "n": 21
     }
@@ -3338,7 +3338,7 @@ SINA.lectures["hemato1-cbc"] = {
    "why": "E.g. sickle cells.",
    "slides": [
     {
-     "src": "files/slides/hemato1-cbc/27.jpg",
+     "src": "files/slides/hemato1-cbc/27.webp",
      "lec": "The complete blood count",
      "n": 27
     }
@@ -3356,7 +3356,7 @@ SINA.lectures["hemato1-cbc"] = {
    "why": "Leukopenia < 4.",
    "slides": [
     {
-     "src": "files/slides/hemato1-cbc/38.jpg",
+     "src": "files/slides/hemato1-cbc/38.webp",
      "lec": "The complete blood count",
      "n": 38
     }
@@ -3374,7 +3374,7 @@ SINA.lectures["hemato1-cbc"] = {
    "why": "Neutropenia < 1.5.",
    "slides": [
     {
-     "src": "files/slides/hemato1-cbc/40.jpg",
+     "src": "files/slides/hemato1-cbc/40.webp",
      "lec": "The complete blood count",
      "n": 40
     }
@@ -3392,12 +3392,12 @@ SINA.lectures["hemato1-cbc"] = {
    "why": "% × total count.",
    "slides": [
     {
-     "src": "files/slides/hemato1-cbc/13.jpg",
+     "src": "files/slides/hemato1-cbc/13.webp",
      "lec": "The complete blood count",
      "n": 13
     },
     {
-     "src": "files/slides/hemato1-cbc/38.jpg",
+     "src": "files/slides/hemato1-cbc/38.webp",
      "lec": "The complete blood count",
      "n": 38
     }
@@ -3415,7 +3415,7 @@ SINA.lectures["hemato1-cbc"] = {
    "why": "Basophilia > 0.1.",
    "slides": [
     {
-     "src": "files/slides/hemato1-cbc/40.jpg",
+     "src": "files/slides/hemato1-cbc/40.webp",
      "lec": "The complete blood count",
      "n": 40
     }
@@ -3433,7 +3433,7 @@ SINA.lectures["hemato1-cbc"] = {
    "why": "Thrombocytopenia < 150.",
    "slides": [
     {
-     "src": "files/slides/hemato1-cbc/48.jpg",
+     "src": "files/slides/hemato1-cbc/48.webp",
      "lec": "The complete blood count",
      "n": 48
     }
@@ -3451,12 +3451,12 @@ SINA.lectures["hemato1-cbc"] = {
    "why": "Haemodilution.",
    "slides": [
     {
-     "src": "files/slides/hemato1-cbc/11.jpg",
+     "src": "files/slides/hemato1-cbc/11.webp",
      "lec": "The complete blood count",
      "n": 11
     },
     {
-     "src": "files/slides/hemato1-cbc/33.jpg",
+     "src": "files/slides/hemato1-cbc/33.webp",
      "lec": "The complete blood count",
      "n": 33
     }
@@ -3783,7 +3783,7 @@ SINA.lectures["hemato1-anaemias"] = {
    "why": "Men: 13 g/dL.",
    "slides": [
     {
-     "src": "files/slides/hemato1-anaemias/03.jpg",
+     "src": "files/slides/hemato1-anaemias/03.webp",
      "lec": "Anaemias",
      "n": 3
     }
@@ -3801,7 +3801,7 @@ SINA.lectures["hemato1-anaemias"] = {
    "why": "Tissue hypoxia.",
    "slides": [
     {
-     "src": "files/slides/hemato1-anaemias/10.jpg",
+     "src": "files/slides/hemato1-anaemias/10.webp",
      "lec": "Anaemias",
      "n": 10
     }
@@ -3819,7 +3819,7 @@ SINA.lectures["hemato1-anaemias"] = {
    "why": "Regenerative or not.",
    "slides": [
     {
-     "src": "files/slides/hemato1-anaemias/11.jpg",
+     "src": "files/slides/hemato1-anaemias/11.webp",
      "lec": "Anaemias",
      "n": 11
     }
@@ -3837,7 +3837,7 @@ SINA.lectures["hemato1-anaemias"] = {
    "why": "Plus Coombs test.",
    "slides": [
     {
-     "src": "files/slides/hemato1-anaemias/12.jpg",
+     "src": "files/slides/hemato1-anaemias/12.webp",
      "lec": "Anaemias",
      "n": 12
     }
@@ -3855,7 +3855,7 @@ SINA.lectures["hemato1-anaemias"] = {
    "why": "Hypochromic.",
    "slides": [
     {
-     "src": "files/slides/hemato1-anaemias/13.jpg",
+     "src": "files/slides/hemato1-anaemias/13.webp",
      "lec": "Anaemias",
      "n": 13
     }
@@ -3873,12 +3873,12 @@ SINA.lectures["hemato1-anaemias"] = {
    "why": "Also iron deficiency.",
    "slides": [
     {
-     "src": "files/slides/hemato1-anaemias/13.jpg",
+     "src": "files/slides/hemato1-anaemias/13.webp",
      "lec": "Anaemias",
      "n": 13
     },
     {
-     "src": "files/slides/hemato1-anaemias/16.jpg",
+     "src": "files/slides/hemato1-anaemias/16.webp",
      "lec": "Anaemias",
      "n": 16
     }
@@ -3896,12 +3896,12 @@ SINA.lectures["hemato1-anaemias"] = {
    "why": "MCV > 100.",
    "slides": [
     {
-     "src": "files/slides/hemato1-anaemias/13.jpg",
+     "src": "files/slides/hemato1-anaemias/13.webp",
      "lec": "Anaemias",
      "n": 13
     },
     {
-     "src": "files/slides/hemato1-anaemias/51.jpg",
+     "src": "files/slides/hemato1-anaemias/51.webp",
      "lec": "Anaemias",
      "n": 51
     }
@@ -3919,7 +3919,7 @@ SINA.lectures["hemato1-anaemias"] = {
    "why": "About 30% affected.",
    "slides": [
     {
-     "src": "files/slides/hemato1-anaemias/17.jpg",
+     "src": "files/slides/hemato1-anaemias/17.webp",
      "lec": "Anaemias",
      "n": 17
     }
@@ -3937,7 +3937,7 @@ SINA.lectures["hemato1-anaemias"] = {
    "why": "Microcytic, hypochromic.",
    "slides": [
     {
-     "src": "files/slides/hemato1-anaemias/16.jpg",
+     "src": "files/slides/hemato1-anaemias/16.webp",
      "lec": "Anaemias",
      "n": 16
     }
@@ -3955,7 +3955,7 @@ SINA.lectures["hemato1-anaemias"] = {
    "why": "Classic in iron deficiency.",
    "slides": [
     {
-     "src": "files/slides/hemato1-anaemias/21.jpg",
+     "src": "files/slides/hemato1-anaemias/21.webp",
      "lec": "Anaemias",
      "n": 21
     }
@@ -3973,7 +3973,7 @@ SINA.lectures["hemato1-anaemias"] = {
    "why": "Or 60-100 mg on alternate days.",
    "slides": [
     {
-     "src": "files/slides/hemato1-anaemias/32.jpg",
+     "src": "files/slides/hemato1-anaemias/32.webp",
      "lec": "Anaemias",
      "n": 32
     }
@@ -3991,7 +3991,7 @@ SINA.lectures["hemato1-anaemias"] = {
    "why": "Avoid coffee, PPIs.",
    "slides": [
     {
-     "src": "files/slides/hemato1-anaemias/35.jpg",
+     "src": "files/slides/hemato1-anaemias/35.webp",
      "lec": "Anaemias",
      "n": 35
     }
@@ -4009,7 +4009,7 @@ SINA.lectures["hemato1-anaemias"] = {
    "why": "To refill stores.",
    "slides": [
     {
-     "src": "files/slides/hemato1-anaemias/34.jpg",
+     "src": "files/slides/hemato1-anaemias/34.webp",
      "lec": "Anaemias",
      "n": 34
     }
@@ -4027,12 +4027,12 @@ SINA.lectures["hemato1-anaemias"] = {
    "why": "B12 stores last 2-4 years.",
    "slides": [
     {
-     "src": "files/slides/hemato1-anaemias/45.jpg",
+     "src": "files/slides/hemato1-anaemias/45.webp",
      "lec": "Anaemias",
      "n": 45
     },
     {
-     "src": "files/slides/hemato1-anaemias/46.jpg",
+     "src": "files/slides/hemato1-anaemias/46.webp",
      "lec": "Anaemias",
      "n": 46
     }
@@ -4050,7 +4050,7 @@ SINA.lectures["hemato1-anaemias"] = {
    "why": "Autoimmune gastric atrophy.",
    "slides": [
     {
-     "src": "files/slides/hemato1-anaemias/46.jpg",
+     "src": "files/slides/hemato1-anaemias/46.webp",
      "lec": "Anaemias",
      "n": 46
     }
@@ -4081,7 +4081,7 @@ SINA.lectures["hemato1-anaemias"] = {
    "why": "The arrow points to: Microcytic, hypochromic. Low MCV, MCH and MCHC; iron deficiency is by far the most common cause; ferritin distinguishes it.",
    "slides": [
     {
-     "src": "files/slides/hemato1-anaemias/16.jpg",
+     "src": "files/slides/hemato1-anaemias/16.webp",
      "lec": "Anaemias",
      "n": 16
     }
@@ -4400,12 +4400,12 @@ SINA.lectures["hemato1-wbc-1"] = {
    "why": "Lymphocytes are lymphoid.",
    "slides": [
     {
-     "src": "files/slides/hemato1-wbc-1/03.jpg",
+     "src": "files/slides/hemato1-wbc-1/03.webp",
      "lec": "White blood cells, part I: granulocytes",
      "n": 3
     },
     {
-     "src": "files/slides/hemato1-wbc-1/06.jpg",
+     "src": "files/slides/hemato1-wbc-1/06.webp",
      "lec": "White blood cells, part I: granulocytes",
      "n": 6
     }
@@ -4423,7 +4423,7 @@ SINA.lectures["hemato1-wbc-1"] = {
    "why": "Use absolute values.",
    "slides": [
     {
-     "src": "files/slides/hemato1-wbc-1/15.jpg",
+     "src": "files/slides/hemato1-wbc-1/15.webp",
      "lec": "White blood cells, part I: granulocytes",
      "n": 15
     }
@@ -4441,12 +4441,12 @@ SINA.lectures["hemato1-wbc-1"] = {
    "why": "Leukocytosis > 10,000.",
    "slides": [
     {
-     "src": "files/slides/hemato1-wbc-1/03.jpg",
+     "src": "files/slides/hemato1-wbc-1/03.webp",
      "lec": "White blood cells, part I: granulocytes",
      "n": 3
     },
     {
-     "src": "files/slides/hemato1-wbc-1/16.jpg",
+     "src": "files/slides/hemato1-wbc-1/16.webp",
      "lec": "White blood cells, part I: granulocytes",
      "n": 16
     }
@@ -4464,12 +4464,12 @@ SINA.lectures["hemato1-wbc-1"] = {
    "why": "Also IL-3, GM-CSF.",
    "slides": [
     {
-     "src": "files/slides/hemato1-wbc-1/36.jpg",
+     "src": "files/slides/hemato1-wbc-1/36.webp",
      "lec": "White blood cells, part I: granulocytes",
      "n": 36
     },
     {
-     "src": "files/slides/hemato1-wbc-1/74.jpg",
+     "src": "files/slides/hemato1-wbc-1/74.webp",
      "lec": "White blood cells, part I: granulocytes",
      "n": 74
     }
@@ -4487,7 +4487,7 @@ SINA.lectures["hemato1-wbc-1"] = {
    "why": "Granulocyte-macrophage.",
    "slides": [
     {
-     "src": "files/slides/hemato1-wbc-1/21.jpg",
+     "src": "files/slides/hemato1-wbc-1/21.webp",
      "lec": "White blood cells, part I: granulocytes",
      "n": 21
     }
@@ -4505,7 +4505,7 @@ SINA.lectures["hemato1-wbc-1"] = {
    "why": "High infection risk.",
    "slides": [
     {
-     "src": "files/slides/hemato1-wbc-1/41.jpg",
+     "src": "files/slides/hemato1-wbc-1/41.webp",
      "lec": "White blood cells, part I: granulocytes",
      "n": 41
     }
@@ -4523,12 +4523,12 @@ SINA.lectures["hemato1-wbc-1"] = {
    "why": "No neutrophils to make pus.",
    "slides": [
     {
-     "src": "files/slides/hemato1-wbc-1/42.jpg",
+     "src": "files/slides/hemato1-wbc-1/42.webp",
      "lec": "White blood cells, part I: granulocytes",
      "n": 42
     },
     {
-     "src": "files/slides/hemato1-wbc-1/43.jpg",
+     "src": "files/slides/hemato1-wbc-1/43.webp",
      "lec": "White blood cells, part I: granulocytes",
      "n": 43
     }
@@ -4546,7 +4546,7 @@ SINA.lectures["hemato1-wbc-1"] = {
    "why": "Normalises after exercise.",
    "slides": [
     {
-     "src": "files/slides/hemato1-wbc-1/52.jpg",
+     "src": "files/slides/hemato1-wbc-1/52.webp",
      "lec": "White blood cells, part I: granulocytes",
      "n": 52
     }
@@ -4564,12 +4564,12 @@ SINA.lectures["hemato1-wbc-1"] = {
    "why": "B12 or folate deficiency.",
    "slides": [
     {
-     "src": "files/slides/hemato1-wbc-1/28.jpg",
+     "src": "files/slides/hemato1-wbc-1/28.webp",
      "lec": "White blood cells, part I: granulocytes",
      "n": 28
     },
     {
-     "src": "files/slides/hemato1-wbc-1/49.jpg",
+     "src": "files/slides/hemato1-wbc-1/49.webp",
      "lec": "White blood cells, part I: granulocytes",
      "n": 49
     }
@@ -4587,7 +4587,7 @@ SINA.lectures["hemato1-wbc-1"] = {
    "why": "With raised CRP and PCT.",
    "slides": [
     {
-     "src": "files/slides/hemato1-wbc-1/56.jpg",
+     "src": "files/slides/hemato1-wbc-1/56.webp",
      "lec": "White blood cells, part I: granulocytes",
      "n": 56
     }
@@ -4605,12 +4605,12 @@ SINA.lectures["hemato1-wbc-1"] = {
    "why": "Plus IL-3, GM-CSF.",
    "slides": [
     {
-     "src": "files/slides/hemato1-wbc-1/66.jpg",
+     "src": "files/slides/hemato1-wbc-1/66.webp",
      "lec": "White blood cells, part I: granulocytes",
      "n": 66
     },
     {
-     "src": "files/slides/hemato1-wbc-1/74.jpg",
+     "src": "files/slides/hemato1-wbc-1/74.webp",
      "lec": "White blood cells, part I: granulocytes",
      "n": 74
     }
@@ -4628,12 +4628,12 @@ SINA.lectures["hemato1-wbc-1"] = {
    "why": "Also allergy.",
    "slides": [
     {
-     "src": "files/slides/hemato1-wbc-1/68.jpg",
+     "src": "files/slides/hemato1-wbc-1/68.webp",
      "lec": "White blood cells, part I: granulocytes",
      "n": 68
     },
     {
-     "src": "files/slides/hemato1-wbc-1/75.jpg",
+     "src": "files/slides/hemato1-wbc-1/75.webp",
      "lec": "White blood cells, part I: granulocytes",
      "n": 75
     }
@@ -4651,7 +4651,7 @@ SINA.lectures["hemato1-wbc-1"] = {
    "why": "Organ damage (heart, lung).",
    "slides": [
     {
-     "src": "files/slides/hemato1-wbc-1/68.jpg",
+     "src": "files/slides/hemato1-wbc-1/68.webp",
      "lec": "White blood cells, part I: granulocytes",
      "n": 68
     }
@@ -4669,7 +4669,7 @@ SINA.lectures["hemato1-wbc-1"] = {
    "why": "Also serotonin, peroxidase.",
    "slides": [
     {
-     "src": "files/slides/hemato1-wbc-1/71.jpg",
+     "src": "files/slides/hemato1-wbc-1/71.webp",
      "lec": "White blood cells, part I: granulocytes",
      "n": 71
     }
@@ -4712,7 +4712,7 @@ SINA.lectures["hemato1-wbc-1"] = {
    "why": "The arrow points to: Moderate neutropenia. Moderate risk of infection.",
    "slides": [
     {
-     "src": "files/slides/hemato1-wbc-1/41.jpg",
+     "src": "files/slides/hemato1-wbc-1/41.webp",
      "lec": "White blood cells, part I: granulocytes",
      "n": 41
     }
@@ -4731,7 +4731,7 @@ SINA.lectures["hemato1-wbc-1"] = {
    "why": "The arrow points to: Severe neutropenia. High risk: fever above 39-40 °C, chills, necrotic tonsillitis without pus, lung and skin infections: an emergency.",
    "slides": [
     {
-     "src": "files/slides/hemato1-wbc-1/42.jpg",
+     "src": "files/slides/hemato1-wbc-1/42.webp",
      "lec": "White blood cells, part I: granulocytes",
      "n": 42
     }
@@ -5030,7 +5030,7 @@ SINA.lectures["hemato1-wbc-2"] = {
    "why": "12-20 µm.",
    "slides": [
     {
-     "src": "files/slides/hemato1-wbc-2/06.jpg",
+     "src": "files/slides/hemato1-wbc-2/06.webp",
      "lec": "White blood cells, part II: monocytes",
      "n": 6
     }
@@ -5048,7 +5048,7 @@ SINA.lectures["hemato1-wbc-2"] = {
    "why": "With brain-like folds.",
    "slides": [
     {
-     "src": "files/slides/hemato1-wbc-2/06.jpg",
+     "src": "files/slides/hemato1-wbc-2/06.webp",
      "lec": "White blood cells, part II: monocytes",
      "n": 6
     }
@@ -5066,12 +5066,12 @@ SINA.lectures["hemato1-wbc-2"] = {
    "why": "Then enter tissues.",
    "slides": [
     {
-     "src": "files/slides/hemato1-wbc-2/08.jpg",
+     "src": "files/slides/hemato1-wbc-2/08.webp",
      "lec": "White blood cells, part II: monocytes",
      "n": 8
     },
     {
-     "src": "files/slides/hemato1-wbc-2/37.jpg",
+     "src": "files/slides/hemato1-wbc-2/37.webp",
      "lec": "White blood cells, part II: monocytes",
      "n": 37
     }
@@ -5089,12 +5089,12 @@ SINA.lectures["hemato1-wbc-2"] = {
    "why": "Also GM-CSF, IL-3.",
    "slides": [
     {
-     "src": "files/slides/hemato1-wbc-2/12.jpg",
+     "src": "files/slides/hemato1-wbc-2/12.webp",
      "lec": "White blood cells, part II: monocytes",
      "n": 12
     },
     {
-     "src": "files/slides/hemato1-wbc-2/19.jpg",
+     "src": "files/slides/hemato1-wbc-2/19.webp",
      "lec": "White blood cells, part II: monocytes",
      "n": 19
     }
@@ -5112,7 +5112,7 @@ SINA.lectures["hemato1-wbc-2"] = {
    "why": "Microglia in CNS; osteoclasts in bone.",
    "slides": [
     {
-     "src": "files/slides/hemato1-wbc-2/14.jpg",
+     "src": "files/slides/hemato1-wbc-2/14.webp",
      "lec": "White blood cells, part II: monocytes",
      "n": 14
     }
@@ -5130,7 +5130,7 @@ SINA.lectures["hemato1-wbc-2"] = {
    "why": "Scavengers.",
    "slides": [
     {
-     "src": "files/slides/hemato1-wbc-2/19.jpg",
+     "src": "files/slides/hemato1-wbc-2/19.webp",
      "lec": "White blood cells, part II: monocytes",
      "n": 19
     }
@@ -5148,7 +5148,7 @@ SINA.lectures["hemato1-wbc-2"] = {
    "why": "Monocytopenia < 200.",
    "slides": [
     {
-     "src": "files/slides/hemato1-wbc-2/23.jpg",
+     "src": "files/slides/hemato1-wbc-2/23.webp",
      "lec": "White blood cells, part II: monocytes",
      "n": 23
     }
@@ -5166,7 +5166,7 @@ SINA.lectures["hemato1-wbc-2"] = {
    "why": "β-glucosidase deficiency.",
    "slides": [
     {
-     "src": "files/slides/hemato1-wbc-2/24.jpg",
+     "src": "files/slides/hemato1-wbc-2/24.webp",
      "lec": "White blood cells, part II: monocytes",
      "n": 24
     }
@@ -5184,7 +5184,7 @@ SINA.lectures["hemato1-wbc-2"] = {
    "why": "They look alike.",
    "slides": [
     {
-     "src": "files/slides/hemato1-wbc-2/29.jpg",
+     "src": "files/slides/hemato1-wbc-2/29.webp",
      "lec": "White blood cells, part II: monocytes",
      "n": 29
     }
@@ -5202,7 +5202,7 @@ SINA.lectures["hemato1-wbc-2"] = {
    "why": "About 3% of lymphocytes.",
    "slides": [
     {
-     "src": "files/slides/hemato1-wbc-2/32.jpg",
+     "src": "files/slides/hemato1-wbc-2/32.webp",
      "lec": "White blood cells, part II: monocytes",
      "n": 32
     }
@@ -5220,12 +5220,12 @@ SINA.lectures["hemato1-wbc-2"] = {
    "why": "After antigen recognition.",
    "slides": [
     {
-     "src": "files/slides/hemato1-wbc-2/33.jpg",
+     "src": "files/slides/hemato1-wbc-2/33.webp",
      "lec": "White blood cells, part II: monocytes",
      "n": 33
     },
     {
-     "src": "files/slides/hemato1-wbc-2/34.jpg",
+     "src": "files/slides/hemato1-wbc-2/34.webp",
      "lec": "White blood cells, part II: monocytes",
      "n": 34
     }
@@ -5243,12 +5243,12 @@ SINA.lectures["hemato1-wbc-2"] = {
    "why": "E.g. EBV.",
    "slides": [
     {
-     "src": "files/slides/hemato1-wbc-2/42.jpg",
+     "src": "files/slides/hemato1-wbc-2/42.webp",
      "lec": "White blood cells, part II: monocytes",
      "n": 42
     },
     {
-     "src": "files/slides/hemato1-wbc-2/44.jpg",
+     "src": "files/slides/hemato1-wbc-2/44.webp",
      "lec": "White blood cells, part II: monocytes",
      "n": 44
     }
@@ -5266,7 +5266,7 @@ SINA.lectures["hemato1-wbc-2"] = {
    "why": "Anti-VCA antibodies.",
    "slides": [
     {
-     "src": "files/slides/hemato1-wbc-2/44.jpg",
+     "src": "files/slides/hemato1-wbc-2/44.webp",
      "lec": "White blood cells, part II: monocytes",
      "n": 44
     }
@@ -5284,7 +5284,7 @@ SINA.lectures["hemato1-wbc-2"] = {
    "why": "Whooping cough.",
    "slides": [
     {
-     "src": "files/slides/hemato1-wbc-2/45.jpg",
+     "src": "files/slides/hemato1-wbc-2/45.webp",
      "lec": "White blood cells, part II: monocytes",
      "n": 45
     }
@@ -5302,7 +5302,7 @@ SINA.lectures["hemato1-wbc-2"] = {
    "why": "Median age 70.",
    "slides": [
     {
-     "src": "files/slides/hemato1-wbc-2/47.jpg",
+     "src": "files/slides/hemato1-wbc-2/47.webp",
      "lec": "White blood cells, part II: monocytes",
      "n": 47
     }
@@ -5671,7 +5671,7 @@ SINA.lectures["hemato1-haemostasis"] = {
    "why": "Then the platelet plug.",
    "slides": [
     {
-     "src": "files/slides/hemato1-haemostasis/01.jpg",
+     "src": "files/slides/hemato1-haemostasis/01.webp",
      "lec": "Introduction to haemostasis",
      "n": 1
     }
@@ -5689,7 +5689,7 @@ SINA.lectures["hemato1-haemostasis"] = {
    "why": "Secondary = coagulation.",
    "slides": [
     {
-     "src": "files/slides/hemato1-haemostasis/03.jpg",
+     "src": "files/slides/hemato1-haemostasis/03.webp",
      "lec": "Introduction to haemostasis",
      "n": 3
     }
@@ -5707,7 +5707,7 @@ SINA.lectures["hemato1-haemostasis"] = {
    "why": "Coagulation cascade.",
    "slides": [
     {
-     "src": "files/slides/hemato1-haemostasis/07.jpg",
+     "src": "files/slides/hemato1-haemostasis/07.webp",
      "lec": "Introduction to haemostasis",
      "n": 7
     }
@@ -5725,12 +5725,12 @@ SINA.lectures["hemato1-haemostasis"] = {
    "why": "Also prothrombin mutation, protein C deficiency.",
    "slides": [
     {
-     "src": "files/slides/hemato1-haemostasis/03.jpg",
+     "src": "files/slides/hemato1-haemostasis/03.webp",
      "lec": "Introduction to haemostasis",
      "n": 3
     },
     {
-     "src": "files/slides/hemato1-haemostasis/06.jpg",
+     "src": "files/slides/hemato1-haemostasis/06.webp",
      "lec": "Introduction to haemostasis",
      "n": 6
     }
@@ -5748,7 +5748,7 @@ SINA.lectures["hemato1-haemostasis"] = {
    "why": "Anucleate.",
    "slides": [
     {
-     "src": "files/slides/hemato1-haemostasis/02.jpg",
+     "src": "files/slides/hemato1-haemostasis/02.webp",
      "lec": "Introduction to haemostasis",
      "n": 2
     }
@@ -5766,7 +5766,7 @@ SINA.lectures["hemato1-haemostasis"] = {
    "why": "Makes large polyploid megakaryocytes.",
    "slides": [
     {
-     "src": "files/slides/hemato1-haemostasis/02.jpg",
+     "src": "files/slides/hemato1-haemostasis/02.webp",
      "lec": "Introduction to haemostasis",
      "n": 2
     }
@@ -5784,7 +5784,7 @@ SINA.lectures["hemato1-haemostasis"] = {
    "why": "By fragmentation.",
    "slides": [
     {
-     "src": "files/slides/hemato1-haemostasis/02.jpg",
+     "src": "files/slides/hemato1-haemostasis/02.webp",
      "lec": "Introduction to haemostasis",
      "n": 2
     }
@@ -5802,12 +5802,12 @@ SINA.lectures["hemato1-haemostasis"] = {
    "why": "Made by the liver.",
    "slides": [
     {
-     "src": "files/slides/hemato1-haemostasis/02.jpg",
+     "src": "files/slides/hemato1-haemostasis/02.webp",
      "lec": "Introduction to haemostasis",
      "n": 2
     },
     {
-     "src": "files/slides/hemato1-haemostasis/03.jpg",
+     "src": "files/slides/hemato1-haemostasis/03.webp",
      "lec": "Introduction to haemostasis",
      "n": 3
     }
@@ -5825,12 +5825,12 @@ SINA.lectures["hemato1-haemostasis"] = {
    "why": "α-granules: VWF, fibrinogen.",
    "slides": [
     {
-     "src": "files/slides/hemato1-haemostasis/02.jpg",
+     "src": "files/slides/hemato1-haemostasis/02.webp",
      "lec": "Introduction to haemostasis",
      "n": 2
     },
     {
-     "src": "files/slides/hemato1-haemostasis/03.jpg",
+     "src": "files/slides/hemato1-haemostasis/03.webp",
      "lec": "Introduction to haemostasis",
      "n": 3
     }
@@ -5848,7 +5848,7 @@ SINA.lectures["hemato1-haemostasis"] = {
    "why": "And bridges platelets to collagen.",
    "slides": [
     {
-     "src": "files/slides/hemato1-haemostasis/03.jpg",
+     "src": "files/slides/hemato1-haemostasis/03.webp",
      "lec": "Introduction to haemostasis",
      "n": 3
     }
@@ -5866,12 +5866,12 @@ SINA.lectures["hemato1-haemostasis"] = {
    "why": "Heparan sulfate, inhibitors.",
    "slides": [
     {
-     "src": "files/slides/hemato1-haemostasis/02.jpg",
+     "src": "files/slides/hemato1-haemostasis/02.webp",
      "lec": "Introduction to haemostasis",
      "n": 2
     },
     {
-     "src": "files/slides/hemato1-haemostasis/08.jpg",
+     "src": "files/slides/hemato1-haemostasis/08.webp",
      "lec": "Introduction to haemostasis",
      "n": 8
     }
@@ -5889,7 +5889,7 @@ SINA.lectures["hemato1-haemostasis"] = {
    "why": "Two thirds circulate.",
    "slides": [
     {
-     "src": "files/slides/hemato1-haemostasis/pg07.jpg",
+     "src": "files/slides/hemato1-haemostasis/pg07.webp",
      "lec": "Introduction to haemostasis",
      "n": 7
     }
@@ -6264,7 +6264,7 @@ SINA.lectures["hemato1-primary"] = {
    "why": "Clot then dissolution.",
    "slides": [
     {
-     "src": "files/slides/hemato1-primary/06.jpg",
+     "src": "files/slides/hemato1-primary/06.webp",
      "lec": "Primary haemostasis",
      "n": 6
     }
@@ -6282,7 +6282,7 @@ SINA.lectures["hemato1-primary"] = {
    "why": "Reinforced by coagulation.",
    "slides": [
     {
-     "src": "files/slides/hemato1-primary/21.jpg",
+     "src": "files/slides/hemato1-primary/21.webp",
      "lec": "Primary haemostasis",
      "n": 21
     }
@@ -6300,7 +6300,7 @@ SINA.lectures["hemato1-primary"] = {
    "why": "VWF bridges to collagen.",
    "slides": [
     {
-     "src": "files/slides/hemato1-primary/42.jpg",
+     "src": "files/slides/hemato1-primary/42.webp",
      "lec": "Primary haemostasis",
      "n": 42
     }
@@ -6318,12 +6318,12 @@ SINA.lectures["hemato1-primary"] = {
    "why": "Fibrinogen bridges platelets.",
    "slides": [
     {
-     "src": "files/slides/hemato1-primary/42.jpg",
+     "src": "files/slides/hemato1-primary/42.webp",
      "lec": "Primary haemostasis",
      "n": 42
     },
     {
-     "src": "files/slides/hemato1-primary/53.jpg",
+     "src": "files/slides/hemato1-primary/53.webp",
      "lec": "Primary haemostasis",
      "n": 53
     }
@@ -6341,7 +6341,7 @@ SINA.lectures["hemato1-primary"] = {
    "why": "4-5 per platelet.",
    "slides": [
     {
-     "src": "files/slides/hemato1-primary/37.jpg",
+     "src": "files/slides/hemato1-primary/37.webp",
      "lec": "Primary haemostasis",
      "n": 37
     }
@@ -6359,7 +6359,7 @@ SINA.lectures["hemato1-primary"] = {
    "why": "Anti-haemophilic factor A.",
    "slides": [
     {
-     "src": "files/slides/hemato1-primary/42.jpg",
+     "src": "files/slides/hemato1-primary/42.webp",
      "lec": "Primary haemostasis",
      "n": 42
     }
@@ -6377,12 +6377,12 @@ SINA.lectures["hemato1-primary"] = {
    "why": "Prostacyclin, heparan sulfate.",
    "slides": [
     {
-     "src": "files/slides/hemato1-primary/40.jpg",
+     "src": "files/slides/hemato1-primary/40.webp",
      "lec": "Primary haemostasis",
      "n": 40
     },
     {
-     "src": "files/slides/hemato1-primary/41.jpg",
+     "src": "files/slides/hemato1-primary/41.webp",
      "lec": "Primary haemostasis",
      "n": 41
     }
@@ -6400,12 +6400,12 @@ SINA.lectures["hemato1-primary"] = {
    "why": "Increases surface area.",
    "slides": [
     {
-     "src": "files/slides/hemato1-primary/47.jpg",
+     "src": "files/slides/hemato1-primary/47.webp",
      "lec": "Primary haemostasis",
      "n": 47
     },
     {
-     "src": "files/slides/hemato1-primary/48.jpg",
+     "src": "files/slides/hemato1-primary/48.webp",
      "lec": "Primary haemostasis",
      "n": 48
     }
@@ -6423,7 +6423,7 @@ SINA.lectures["hemato1-primary"] = {
    "why": "From arachidonic acid.",
    "slides": [
     {
-     "src": "files/slides/hemato1-primary/50.jpg",
+     "src": "files/slides/hemato1-primary/50.webp",
      "lec": "Primary haemostasis",
      "n": 50
     }
@@ -6441,7 +6441,7 @@ SINA.lectures["hemato1-primary"] = {
    "why": "Irreversible COX-1 acetylation.",
    "slides": [
     {
-     "src": "files/slides/hemato1-primary/49.jpg",
+     "src": "files/slides/hemato1-primary/49.webp",
      "lec": "Primary haemostasis",
      "n": 49
     }
@@ -6459,12 +6459,12 @@ SINA.lectures["hemato1-primary"] = {
    "why": "Links to secondary haemostasis.",
    "slides": [
     {
-     "src": "files/slides/hemato1-primary/23.jpg",
+     "src": "files/slides/hemato1-primary/23.webp",
      "lec": "Primary haemostasis",
      "n": 23
     },
     {
-     "src": "files/slides/hemato1-primary/51.jpg",
+     "src": "files/slides/hemato1-primary/51.webp",
      "lec": "Primary haemostasis",
      "n": 51
     }
@@ -6482,7 +6482,7 @@ SINA.lectures["hemato1-primary"] = {
    "why": "Aggregation defect.",
    "slides": [
     {
-     "src": "files/slides/hemato1-primary/68.jpg",
+     "src": "files/slides/hemato1-primary/68.webp",
      "lec": "Primary haemostasis",
      "n": 68
     }
@@ -6500,7 +6500,7 @@ SINA.lectures["hemato1-primary"] = {
    "why": "Adhesion defect.",
    "slides": [
     {
-     "src": "files/slides/hemato1-primary/68.jpg",
+     "src": "files/slides/hemato1-primary/68.webp",
      "lec": "Primary haemostasis",
      "n": 68
     }
@@ -6518,7 +6518,7 @@ SINA.lectures["hemato1-primary"] = {
    "why": "Also attracts white cells.",
    "slides": [
     {
-     "src": "files/slides/hemato1-primary/48.jpg",
+     "src": "files/slides/hemato1-primary/48.webp",
      "lec": "Primary haemostasis",
      "n": 48
     }
@@ -6573,7 +6573,7 @@ SINA.lectures["hemato1-primary"] = {
    "why": "The arrow points to: Aspirin. Acetylates COX-1 permanently; anucleate platelets cannot replace it, so the effect lasts their lifespan.",
    "slides": [
     {
-     "src": "files/slides/hemato1-primary/49.jpg",
+     "src": "files/slides/hemato1-primary/49.webp",
      "lec": "Primary haemostasis",
      "n": 49
     }
@@ -6893,12 +6893,12 @@ SINA.lectures["hemato1-coagulation"] = {
    "why": "Fibrin stabilises the plug.",
    "slides": [
     {
-     "src": "files/slides/hemato1-coagulation/17.jpg",
+     "src": "files/slides/hemato1-coagulation/17.webp",
      "lec": "Coagulation (secondary haemostasis)",
      "n": 17
     },
     {
-     "src": "files/slides/hemato1-coagulation/26.jpg",
+     "src": "files/slides/hemato1-coagulation/26.webp",
      "lec": "Coagulation (secondary haemostasis)",
      "n": 26
     }
@@ -6916,7 +6916,7 @@ SINA.lectures["hemato1-coagulation"] = {
    "why": "Lost in stored blood.",
    "slides": [
     {
-     "src": "files/slides/hemato1-coagulation/13.jpg",
+     "src": "files/slides/hemato1-coagulation/13.webp",
      "lec": "Coagulation (secondary haemostasis)",
      "n": 13
     }
@@ -6934,12 +6934,12 @@ SINA.lectures["hemato1-coagulation"] = {
    "why": "Extrinsic pathway.",
    "slides": [
     {
-     "src": "files/slides/hemato1-coagulation/12.jpg",
+     "src": "files/slides/hemato1-coagulation/12.webp",
      "lec": "Coagulation (secondary haemostasis)",
      "n": 12
     },
     {
-     "src": "files/slides/hemato1-coagulation/14.jpg",
+     "src": "files/slides/hemato1-coagulation/14.webp",
      "lec": "Coagulation (secondary haemostasis)",
      "n": 14
     }
@@ -6957,12 +6957,12 @@ SINA.lectures["hemato1-coagulation"] = {
    "why": "Plus proteins C and S.",
    "slides": [
     {
-     "src": "files/slides/hemato1-coagulation/15.jpg",
+     "src": "files/slides/hemato1-coagulation/15.webp",
      "lec": "Coagulation (secondary haemostasis)",
      "n": 15
     },
     {
-     "src": "files/slides/hemato1-coagulation/71.jpg",
+     "src": "files/slides/hemato1-coagulation/71.webp",
      "lec": "Coagulation (secondary haemostasis)",
      "n": 71
     }
@@ -6980,7 +6980,7 @@ SINA.lectures["hemato1-coagulation"] = {
    "why": "PIVKA released.",
    "slides": [
     {
-     "src": "files/slides/hemato1-coagulation/15.jpg",
+     "src": "files/slides/hemato1-coagulation/15.webp",
      "lec": "Coagulation (secondary haemostasis)",
      "n": 15
     }
@@ -6998,7 +6998,7 @@ SINA.lectures["hemato1-coagulation"] = {
    "why": "Activates factor X.",
    "slides": [
     {
-     "src": "files/slides/hemato1-coagulation/23.jpg",
+     "src": "files/slides/hemato1-coagulation/23.webp",
      "lec": "Coagulation (secondary haemostasis)",
      "n": 23
     }
@@ -7016,7 +7016,7 @@ SINA.lectures["hemato1-coagulation"] = {
    "why": "Xa + Va.",
    "slides": [
     {
-     "src": "files/slides/hemato1-coagulation/26.jpg",
+     "src": "files/slides/hemato1-coagulation/26.webp",
      "lec": "Coagulation (secondary haemostasis)",
      "n": 26
     }
@@ -7034,12 +7034,12 @@ SINA.lectures["hemato1-coagulation"] = {
    "why": "Fibrin-stabilising factor.",
    "slides": [
     {
-     "src": "files/slides/hemato1-coagulation/26.jpg",
+     "src": "files/slides/hemato1-coagulation/26.webp",
      "lec": "Coagulation (secondary haemostasis)",
      "n": 26
     },
     {
-     "src": "files/slides/hemato1-coagulation/33.jpg",
+     "src": "files/slides/hemato1-coagulation/33.webp",
      "lec": "Coagulation (secondary haemostasis)",
      "n": 33
     }
@@ -7057,7 +7057,7 @@ SINA.lectures["hemato1-coagulation"] = {
    "why": "Contact factors are not needed in vivo.",
    "slides": [
     {
-     "src": "files/slides/hemato1-coagulation/30.jpg",
+     "src": "files/slides/hemato1-coagulation/30.webp",
      "lec": "Coagulation (secondary haemostasis)",
      "n": 30
     }
@@ -7075,12 +7075,12 @@ SINA.lectures["hemato1-coagulation"] = {
    "why": "Haemophilia B: factor IX.",
    "slides": [
     {
-     "src": "files/slides/hemato1-coagulation/51.jpg",
+     "src": "files/slides/hemato1-coagulation/51.webp",
      "lec": "Coagulation (secondary haemostasis)",
      "n": 51
     },
     {
-     "src": "files/slides/hemato1-coagulation/55.jpg",
+     "src": "files/slides/hemato1-coagulation/55.webp",
      "lec": "Coagulation (secondary haemostasis)",
      "n": 55
     }
@@ -7098,7 +7098,7 @@ SINA.lectures["hemato1-coagulation"] = {
    "why": "Inactivates thrombin and Xa.",
    "slides": [
     {
-     "src": "files/slides/hemato1-coagulation/36.jpg",
+     "src": "files/slides/hemato1-coagulation/36.webp",
      "lec": "Coagulation (secondary haemostasis)",
      "n": 36
     }
@@ -7116,12 +7116,12 @@ SINA.lectures["hemato1-coagulation"] = {
    "why": "With protein S.",
    "slides": [
     {
-     "src": "files/slides/hemato1-coagulation/06.jpg",
+     "src": "files/slides/hemato1-coagulation/06.webp",
      "lec": "Coagulation (secondary haemostasis)",
      "n": 6
     },
     {
-     "src": "files/slides/hemato1-coagulation/07.jpg",
+     "src": "files/slides/hemato1-coagulation/07.webp",
      "lec": "Coagulation (secondary haemostasis)",
      "n": 7
     }
@@ -7139,7 +7139,7 @@ SINA.lectures["hemato1-coagulation"] = {
    "why": "Underfilling prolongs times.",
    "slides": [
     {
-     "src": "files/slides/hemato1-coagulation/42.jpg",
+     "src": "files/slides/hemato1-coagulation/42.webp",
      "lec": "Coagulation (secondary haemostasis)",
      "n": 42
     }
@@ -7157,12 +7157,12 @@ SINA.lectures["hemato1-coagulation"] = {
    "why": "Factors I, II, V, VII, X.",
    "slides": [
     {
-     "src": "files/slides/hemato1-coagulation/43.jpg",
+     "src": "files/slides/hemato1-coagulation/43.webp",
      "lec": "Coagulation (secondary haemostasis)",
      "n": 43
     },
     {
-     "src": "files/slides/hemato1-coagulation/54.jpg",
+     "src": "files/slides/hemato1-coagulation/54.webp",
      "lec": "Coagulation (secondary haemostasis)",
      "n": 54
     }
@@ -7180,7 +7180,7 @@ SINA.lectures["hemato1-coagulation"] = {
    "why": "Pre-analytical error.",
    "slides": [
     {
-     "src": "files/slides/hemato1-coagulation/42.jpg",
+     "src": "files/slides/hemato1-coagulation/42.webp",
      "lec": "Coagulation (secondary haemostasis)",
      "n": 42
     }
@@ -7547,7 +7547,7 @@ SINA.lectures["hemato1-platelets"] = {
    "why": "Often asymptomatic above 50,000.",
    "slides": [
     {
-     "src": "files/slides/hemato1-platelets/04.jpg",
+     "src": "files/slides/hemato1-platelets/04.webp",
      "lec": "Thrombocytopenia and thrombocytosis",
      "n": 4
     }
@@ -7565,12 +7565,12 @@ SINA.lectures["hemato1-platelets"] = {
    "why": "GI or intracranial.",
    "slides": [
     {
-     "src": "files/slides/hemato1-platelets/04.jpg",
+     "src": "files/slides/hemato1-platelets/04.webp",
      "lec": "Thrombocytopenia and thrombocytosis",
      "n": 4
     },
     {
-     "src": "files/slides/hemato1-platelets/05.jpg",
+     "src": "files/slides/hemato1-platelets/05.webp",
      "lec": "Thrombocytopenia and thrombocytosis",
      "n": 5
     }
@@ -7588,7 +7588,7 @@ SINA.lectures["hemato1-platelets"] = {
    "why": "Joints suggest factor deficiency.",
    "slides": [
     {
-     "src": "files/slides/hemato1-platelets/13.jpg",
+     "src": "files/slides/hemato1-platelets/13.webp",
      "lec": "Thrombocytopenia and thrombocytosis",
      "n": 13
     }
@@ -7606,7 +7606,7 @@ SINA.lectures["hemato1-platelets"] = {
    "why": "Antibodies destroy platelets.",
    "slides": [
     {
-     "src": "files/slides/hemato1-platelets/09.jpg",
+     "src": "files/slides/hemato1-platelets/09.webp",
      "lec": "Thrombocytopenia and thrombocytosis",
      "n": 9
     }
@@ -7624,7 +7624,7 @@ SINA.lectures["hemato1-platelets"] = {
    "why": "Platelets trapped in the spleen.",
    "slides": [
     {
-     "src": "files/slides/hemato1-platelets/08.jpg",
+     "src": "files/slides/hemato1-platelets/08.webp",
      "lec": "Thrombocytopenia and thrombocytosis",
      "n": 8
     }
@@ -7642,7 +7642,7 @@ SINA.lectures["hemato1-platelets"] = {
    "why": "Consumption of platelets and factors.",
    "slides": [
     {
-     "src": "files/slides/hemato1-platelets/09.jpg",
+     "src": "files/slides/hemato1-platelets/09.webp",
      "lec": "Thrombocytopenia and thrombocytosis",
      "n": 9
     }
@@ -7660,12 +7660,12 @@ SINA.lectures["hemato1-platelets"] = {
    "why": "Smear + citrate tube.",
    "slides": [
     {
-     "src": "files/slides/hemato1-platelets/11.jpg",
+     "src": "files/slides/hemato1-platelets/11.webp",
      "lec": "Thrombocytopenia and thrombocytosis",
      "n": 11
     },
     {
-     "src": "files/slides/hemato1-platelets/14.jpg",
+     "src": "files/slides/hemato1-platelets/14.webp",
      "lec": "Thrombocytopenia and thrombocytosis",
      "n": 14
     }
@@ -7683,12 +7683,12 @@ SINA.lectures["hemato1-platelets"] = {
    "why": "Also B12/folate deficiency.",
    "slides": [
     {
-     "src": "files/slides/hemato1-platelets/09.jpg",
+     "src": "files/slides/hemato1-platelets/09.webp",
      "lec": "Thrombocytopenia and thrombocytosis",
      "n": 9
     },
     {
-     "src": "files/slides/hemato1-platelets/14.jpg",
+     "src": "files/slides/hemato1-platelets/14.webp",
      "lec": "Thrombocytopenia and thrombocytosis",
      "n": 14
     }
@@ -7706,7 +7706,7 @@ SINA.lectures["hemato1-platelets"] = {
    "why": "Fragmented red cells.",
    "slides": [
     {
-     "src": "files/slides/hemato1-platelets/15.jpg",
+     "src": "files/slides/hemato1-platelets/15.webp",
      "lec": "Thrombocytopenia and thrombocytosis",
      "n": 15
     }
@@ -7724,7 +7724,7 @@ SINA.lectures["hemato1-platelets"] = {
    "why": "Transfusion may be ineffective.",
    "slides": [
     {
-     "src": "files/slides/hemato1-platelets/17.jpg",
+     "src": "files/slides/hemato1-platelets/17.webp",
      "lec": "Thrombocytopenia and thrombocytosis",
      "n": 17
     }
@@ -7742,7 +7742,7 @@ SINA.lectures["hemato1-platelets"] = {
    "why": "Also eye surgery.",
    "slides": [
     {
-     "src": "files/slides/hemato1-platelets/19.jpg",
+     "src": "files/slides/hemato1-platelets/19.webp",
      "lec": "Thrombocytopenia and thrombocytosis",
      "n": 19
     }
@@ -7760,7 +7760,7 @@ SINA.lectures["hemato1-platelets"] = {
    "why": "< 20,000 if fever or bleeding.",
    "slides": [
     {
-     "src": "files/slides/hemato1-platelets/19.jpg",
+     "src": "files/slides/hemato1-platelets/19.webp",
      "lec": "Thrombocytopenia and thrombocytosis",
      "n": 19
     }
@@ -7778,12 +7778,12 @@ SINA.lectures["hemato1-platelets"] = {
    "why": "More than 80%.",
    "slides": [
     {
-     "src": "files/slides/hemato1-platelets/23.jpg",
+     "src": "files/slides/hemato1-platelets/23.webp",
      "lec": "Thrombocytopenia and thrombocytosis",
      "n": 23
     },
     {
-     "src": "files/slides/hemato1-platelets/28.jpg",
+     "src": "files/slides/hemato1-platelets/28.webp",
      "lec": "Thrombocytopenia and thrombocytosis",
      "n": 28
     }
@@ -7801,7 +7801,7 @@ SINA.lectures["hemato1-platelets"] = {
    "why": "Reactive thrombocytosis.",
    "slides": [
     {
-     "src": "files/slides/hemato1-platelets/25.jpg",
+     "src": "files/slides/hemato1-platelets/25.webp",
      "lec": "Thrombocytopenia and thrombocytosis",
      "n": 25
     }
@@ -7819,7 +7819,7 @@ SINA.lectures["hemato1-platelets"] = {
    "why": "Even if very high.",
    "slides": [
     {
-     "src": "files/slides/hemato1-platelets/27.jpg",
+     "src": "files/slides/hemato1-platelets/27.webp",
      "lec": "Thrombocytopenia and thrombocytosis",
      "n": 27
     }
@@ -7850,7 +7850,7 @@ SINA.lectures["hemato1-platelets"] = {
    "why": "The arrow points to: 20,000-50,000/µL. Risk with trauma or invasive procedures.",
    "slides": [
     {
-     "src": "files/slides/hemato1-platelets/05.jpg",
+     "src": "files/slides/hemato1-platelets/05.webp",
      "lec": "Thrombocytopenia and thrombocytosis",
      "n": 5
     }
@@ -8193,7 +8193,7 @@ SINA.lectures["hemato1-bleeding"] = {
    "why": "Often underdiagnosed.",
    "slides": [
     {
-     "src": "files/slides/hemato1-bleeding/03.jpg",
+     "src": "files/slides/hemato1-bleeding/03.webp",
      "lec": "Approach to the bleeding patient",
      "n": 3
     }
@@ -8211,12 +8211,12 @@ SINA.lectures["hemato1-bleeding"] = {
    "why": "Guides the laboratory work-up.",
    "slides": [
     {
-     "src": "files/slides/hemato1-bleeding/13.jpg",
+     "src": "files/slides/hemato1-bleeding/13.webp",
      "lec": "Approach to the bleeding patient",
      "n": 13
     },
     {
-     "src": "files/slides/hemato1-bleeding/17.jpg",
+     "src": "files/slides/hemato1-bleeding/17.webp",
      "lec": "Approach to the bleeding patient",
      "n": 17
     }
@@ -8234,7 +8234,7 @@ SINA.lectures["hemato1-bleeding"] = {
    "why": "Deep tissue bleeding.",
    "slides": [
     {
-     "src": "files/slides/hemato1-bleeding/04.jpg",
+     "src": "files/slides/hemato1-bleeding/04.webp",
      "lec": "Approach to the bleeding patient",
      "n": 4
     }
@@ -8252,12 +8252,12 @@ SINA.lectures["hemato1-bleeding"] = {
    "why": "Platelets or VWF.",
    "slides": [
     {
-     "src": "files/slides/hemato1-bleeding/04.jpg",
+     "src": "files/slides/hemato1-bleeding/04.webp",
      "lec": "Approach to the bleeding patient",
      "n": 4
     },
     {
-     "src": "files/slides/hemato1-bleeding/19.jpg",
+     "src": "files/slides/hemato1-bleeding/19.webp",
      "lec": "Approach to the bleeding patient",
      "n": 19
     }
@@ -8275,7 +8275,7 @@ SINA.lectures["hemato1-bleeding"] = {
    "why": "Lifelong symptoms.",
    "slides": [
     {
-     "src": "files/slides/hemato1-bleeding/05.jpg",
+     "src": "files/slides/hemato1-bleeding/05.webp",
      "lec": "Approach to the bleeding patient",
      "n": 5
     }
@@ -8293,7 +8293,7 @@ SINA.lectures["hemato1-bleeding"] = {
    "why": "Standardises bleeding history.",
    "slides": [
     {
-     "src": "files/slides/hemato1-bleeding/07.jpg",
+     "src": "files/slides/hemato1-bleeding/07.webp",
      "lec": "Approach to the bleeding patient",
      "n": 7
     }
@@ -8311,7 +8311,7 @@ SINA.lectures["hemato1-bleeding"] = {
    "why": "Before any test.",
    "slides": [
     {
-     "src": "files/slides/hemato1-bleeding/10.jpg",
+     "src": "files/slides/hemato1-bleeding/10.webp",
      "lec": "Approach to the bleeding patient",
      "n": 10
     }
@@ -8329,7 +8329,7 @@ SINA.lectures["hemato1-bleeding"] = {
    "why": "Also CBC, PT, fibrinogen, PFA-100.",
    "slides": [
     {
-     "src": "files/slides/hemato1-bleeding/14.jpg",
+     "src": "files/slides/hemato1-bleeding/14.webp",
      "lec": "Approach to the bleeding patient",
      "n": 14
     }
@@ -8347,7 +8347,7 @@ SINA.lectures["hemato1-bleeding"] = {
    "why": "Antifibrinolytic.",
    "slides": [
     {
-     "src": "files/slides/hemato1-bleeding/16.jpg",
+     "src": "files/slides/hemato1-bleeding/16.webp",
      "lec": "Approach to the bleeding patient",
      "n": 16
     }
@@ -8365,7 +8365,7 @@ SINA.lectures["hemato1-bleeding"] = {
    "why": "Most common inherited bleeding disorder.",
    "slides": [
     {
-     "src": "files/slides/hemato1-bleeding/19.jpg",
+     "src": "files/slides/hemato1-bleeding/19.webp",
      "lec": "Approach to the bleeding patient",
      "n": 19
     }
@@ -8383,7 +8383,7 @@ SINA.lectures["hemato1-bleeding"] = {
    "why": "Reduced VWF.",
    "slides": [
     {
-     "src": "files/slides/hemato1-bleeding/19.jpg",
+     "src": "files/slides/hemato1-bleeding/19.webp",
      "lec": "Approach to the bleeding patient",
      "n": 19
     }
@@ -8401,7 +8401,7 @@ SINA.lectures["hemato1-bleeding"] = {
    "why": "Absent VWF.",
    "slides": [
     {
-     "src": "files/slides/hemato1-bleeding/19.jpg",
+     "src": "files/slides/hemato1-bleeding/19.webp",
      "lec": "Approach to the bleeding patient",
      "n": 19
     }
@@ -8419,12 +8419,12 @@ SINA.lectures["hemato1-bleeding"] = {
    "why": "They worsen bleeding.",
    "slides": [
     {
-     "src": "files/slides/hemato1-bleeding/05.jpg",
+     "src": "files/slides/hemato1-bleeding/05.webp",
      "lec": "Approach to the bleeding patient",
      "n": 5
     },
     {
-     "src": "files/slides/hemato1-bleeding/21.jpg",
+     "src": "files/slides/hemato1-bleeding/21.webp",
      "lec": "Approach to the bleeding patient",
      "n": 21
     }
@@ -8802,12 +8802,12 @@ SINA.lectures["hemato1-transfusion"] = {
    "why": "Regular antibody against the absent antigen.",
    "slides": [
     {
-     "src": "files/slides/hemato1-transfusion/09.jpg",
+     "src": "files/slides/hemato1-transfusion/09.webp",
      "lec": "Blood groups and transfusion",
      "n": 9
     },
     {
-     "src": "files/slides/hemato1-transfusion/43.jpg",
+     "src": "files/slides/hemato1-transfusion/43.webp",
      "lec": "Blood groups and transfusion",
      "n": 43
     }
@@ -8825,7 +8825,7 @@ SINA.lectures["hemato1-transfusion"] = {
    "why": "They agglutinate; they do not cross the placenta.",
    "slides": [
     {
-     "src": "files/slides/hemato1-transfusion/20.jpg",
+     "src": "files/slides/hemato1-transfusion/20.webp",
      "lec": "Blood groups and transfusion",
      "n": 20
     }
@@ -8843,12 +8843,12 @@ SINA.lectures["hemato1-transfusion"] = {
    "why": "Made after exposure to D-positive cells.",
    "slides": [
     {
-     "src": "files/slides/hemato1-transfusion/08.jpg",
+     "src": "files/slides/hemato1-transfusion/08.webp",
      "lec": "Blood groups and transfusion",
      "n": 8
     },
     {
-     "src": "files/slides/hemato1-transfusion/29.jpg",
+     "src": "files/slides/hemato1-transfusion/29.webp",
      "lec": "Blood groups and transfusion",
      "n": 29
     }
@@ -8866,12 +8866,12 @@ SINA.lectures["hemato1-transfusion"] = {
    "why": "O red cells carry neither A nor B.",
    "slides": [
     {
-     "src": "files/slides/hemato1-transfusion/11.jpg",
+     "src": "files/slides/hemato1-transfusion/11.webp",
      "lec": "Blood groups and transfusion",
      "n": 11
     },
     {
-     "src": "files/slides/hemato1-transfusion/65.jpg",
+     "src": "files/slides/hemato1-transfusion/65.webp",
      "lec": "Blood groups and transfusion",
      "n": 65
     }
@@ -8889,7 +8889,7 @@ SINA.lectures["hemato1-transfusion"] = {
    "why": "AB plasma has no anti-A or anti-B.",
    "slides": [
     {
-     "src": "files/slides/hemato1-transfusion/65.jpg",
+     "src": "files/slides/hemato1-transfusion/65.webp",
      "lec": "Blood groups and transfusion",
      "n": 65
     }
@@ -8907,7 +8907,7 @@ SINA.lectures["hemato1-transfusion"] = {
    "why": "Patient red cells against anti-A and anti-B sera.",
    "slides": [
     {
-     "src": "files/slides/hemato1-transfusion/65.jpg",
+     "src": "files/slides/hemato1-transfusion/65.webp",
      "lec": "Blood groups and transfusion",
      "n": 65
     }
@@ -8925,7 +8925,7 @@ SINA.lectures["hemato1-transfusion"] = {
    "why": "It finds the plasma antibodies.",
    "slides": [
     {
-     "src": "files/slides/hemato1-transfusion/65.jpg",
+     "src": "files/slides/hemato1-transfusion/65.webp",
      "lec": "Blood groups and transfusion",
      "n": 65
     }
@@ -8943,12 +8943,12 @@ SINA.lectures["hemato1-transfusion"] = {
    "why": "9q34.",
    "slides": [
     {
-     "src": "files/slides/hemato1-transfusion/06.jpg",
+     "src": "files/slides/hemato1-transfusion/06.webp",
      "lec": "Blood groups and transfusion",
      "n": 6
     },
     {
-     "src": "files/slides/hemato1-transfusion/32.jpg",
+     "src": "files/slides/hemato1-transfusion/32.webp",
      "lec": "Blood groups and transfusion",
      "n": 32
     }
@@ -8966,12 +8966,12 @@ SINA.lectures["hemato1-transfusion"] = {
    "why": "K-negative patients get K-negative cells.",
    "slides": [
     {
-     "src": "files/slides/hemato1-transfusion/30.jpg",
+     "src": "files/slides/hemato1-transfusion/30.webp",
      "lec": "Blood groups and transfusion",
      "n": 30
     },
     {
-     "src": "files/slides/hemato1-transfusion/67.jpg",
+     "src": "files/slides/hemato1-transfusion/67.webp",
      "lec": "Blood groups and transfusion",
      "n": 67
     }
@@ -8989,7 +8989,7 @@ SINA.lectures["hemato1-transfusion"] = {
    "why": "15% are D negative.",
    "slides": [
     {
-     "src": "files/slides/hemato1-transfusion/22.jpg",
+     "src": "files/slides/hemato1-transfusion/22.webp",
      "lec": "Blood groups and transfusion",
      "n": 22
     }
@@ -9007,17 +9007,17 @@ SINA.lectures["hemato1-transfusion"] = {
    "why": "Platelets 5 days, plasma 1 year.",
    "slides": [
     {
-     "src": "files/slides/hemato1-transfusion/02.jpg",
+     "src": "files/slides/hemato1-transfusion/02.webp",
      "lec": "Blood groups and transfusion",
      "n": 2
     },
     {
-     "src": "files/slides/hemato1-transfusion/69.jpg",
+     "src": "files/slides/hemato1-transfusion/69.webp",
      "lec": "Blood groups and transfusion",
      "n": 69
     },
     {
-     "src": "files/slides/hemato1-transfusion/63.jpg",
+     "src": "files/slides/hemato1-transfusion/63.webp",
      "lec": "Blood groups and transfusion",
      "n": 63
     }
@@ -9035,7 +9035,7 @@ SINA.lectures["hemato1-transfusion"] = {
    "why": "Cold damages platelets.",
    "slides": [
     {
-     "src": "files/slides/hemato1-transfusion/69.jpg",
+     "src": "files/slides/hemato1-transfusion/69.webp",
      "lec": "Blood groups and transfusion",
      "n": 69
     }
@@ -9053,7 +9053,7 @@ SINA.lectures["hemato1-transfusion"] = {
    "why": "25-45 Gy inactivates donor lymphocytes.",
    "slides": [
     {
-     "src": "files/slides/hemato1-transfusion/63.jpg",
+     "src": "files/slides/hemato1-transfusion/63.webp",
      "lec": "Blood groups and transfusion",
      "n": 63
     }
@@ -9071,7 +9071,7 @@ SINA.lectures["hemato1-transfusion"] = {
    "why": "Removes plasma proteins.",
    "slides": [
     {
-     "src": "files/slides/hemato1-transfusion/65.jpg",
+     "src": "files/slides/hemato1-transfusion/65.webp",
      "lec": "Blood groups and transfusion",
      "n": 65
     }
@@ -9089,7 +9089,7 @@ SINA.lectures["hemato1-transfusion"] = {
    "why": "Avoid immunisation to D.",
    "slides": [
     {
-     "src": "files/slides/hemato1-transfusion/43.jpg",
+     "src": "files/slides/hemato1-transfusion/43.webp",
      "lec": "Blood groups and transfusion",
      "n": 43
     }
@@ -9156,7 +9156,7 @@ SINA.lectures["hemato1-transfusion"] = {
    "why": "The arrow points to: Fresh frozen plasma. 200-250 mL with fibrinogen and clotting factors, stored 1 year at -30 °C; used when coagulation factors are needed.",
    "slides": [
     {
-     "src": "files/slides/hemato1-transfusion/02.jpg",
+     "src": "files/slides/hemato1-transfusion/02.webp",
      "lec": "Blood groups and transfusion",
      "n": 2
     }
@@ -9480,7 +9480,7 @@ SINA.lectures["hemato1-splenomegaly"] = {
    "why": "A palpable spleen is abnormal.",
    "slides": [
     {
-     "src": "files/slides/hemato1-splenomegaly/06.jpg",
+     "src": "files/slides/hemato1-splenomegaly/06.webp",
      "lec": "Splenomegaly",
      "n": 6
     }
@@ -9498,7 +9498,7 @@ SINA.lectures["hemato1-splenomegaly"] = {
    "why": "Around 12 × 7 cm.",
    "slides": [
     {
-     "src": "files/slides/hemato1-splenomegaly/07.jpg",
+     "src": "files/slides/hemato1-splenomegaly/07.webp",
      "lec": "Splenomegaly",
      "n": 7
     }
@@ -9516,7 +9516,7 @@ SINA.lectures["hemato1-splenomegaly"] = {
    "why": "Behind the stomach.",
    "slides": [
     {
-     "src": "files/slides/hemato1-splenomegaly/07.jpg",
+     "src": "files/slides/hemato1-splenomegaly/07.webp",
      "lec": "Splenomegaly",
      "n": 7
     }
@@ -9534,7 +9534,7 @@ SINA.lectures["hemato1-splenomegaly"] = {
    "why": "Kidneys ballot; the spleen has notches.",
    "slides": [
     {
-     "src": "files/slides/hemato1-splenomegaly/18.jpg",
+     "src": "files/slides/hemato1-splenomegaly/18.webp",
      "lec": "Splenomegaly",
      "n": 18
     }
@@ -9552,7 +9552,7 @@ SINA.lectures["hemato1-splenomegaly"] = {
    "why": "Hence thrombocytopenia with a big spleen.",
    "slides": [
     {
-     "src": "files/slides/hemato1-splenomegaly/10.jpg",
+     "src": "files/slides/hemato1-splenomegaly/10.webp",
      "lec": "Splenomegaly",
      "n": 10
     }
@@ -9570,7 +9570,7 @@ SINA.lectures["hemato1-splenomegaly"] = {
    "why": "Destruction and pooling.",
    "slides": [
     {
-     "src": "files/slides/hemato1-splenomegaly/11.jpg",
+     "src": "files/slides/hemato1-splenomegaly/11.webp",
      "lec": "Splenomegaly",
      "n": 11
     }
@@ -9588,7 +9588,7 @@ SINA.lectures["hemato1-splenomegaly"] = {
    "why": "It compensates for peripheral loss.",
    "slides": [
     {
-     "src": "files/slides/hemato1-splenomegaly/13.jpg",
+     "src": "files/slides/hemato1-splenomegaly/13.webp",
      "lec": "Splenomegaly",
      "n": 13
     }
@@ -9606,12 +9606,12 @@ SINA.lectures["hemato1-splenomegaly"] = {
    "why": "The gallbladder is on the right.",
    "slides": [
     {
-     "src": "files/slides/hemato1-splenomegaly/20.jpg",
+     "src": "files/slides/hemato1-splenomegaly/20.webp",
      "lec": "Splenomegaly",
      "n": 20
     },
     {
-     "src": "files/slides/hemato1-splenomegaly/21.jpg",
+     "src": "files/slides/hemato1-splenomegaly/21.webp",
      "lec": "Splenomegaly",
      "n": 21
     }
@@ -9629,7 +9629,7 @@ SINA.lectures["hemato1-splenomegaly"] = {
    "why": "First-line work-up.",
    "slides": [
     {
-     "src": "files/slides/hemato1-splenomegaly/25.jpg",
+     "src": "files/slides/hemato1-splenomegaly/25.webp",
      "lec": "Splenomegaly",
      "n": 25
     }
@@ -9647,7 +9647,7 @@ SINA.lectures["hemato1-splenomegaly"] = {
    "why": "Haemoglobinopathy.",
    "slides": [
     {
-     "src": "files/slides/hemato1-splenomegaly/24.jpg",
+     "src": "files/slides/hemato1-splenomegaly/24.webp",
      "lec": "Splenomegaly",
      "n": 24
     }
@@ -9665,12 +9665,12 @@ SINA.lectures["hemato1-splenomegaly"] = {
    "why": "Congestive splenomegaly.",
    "slides": [
     {
-     "src": "files/slides/hemato1-splenomegaly/22.jpg",
+     "src": "files/slides/hemato1-splenomegaly/22.webp",
      "lec": "Splenomegaly",
      "n": 22
     },
     {
-     "src": "files/slides/hemato1-splenomegaly/32.jpg",
+     "src": "files/slides/hemato1-splenomegaly/32.webp",
      "lec": "Splenomegaly",
      "n": 32
     }
@@ -9688,7 +9688,7 @@ SINA.lectures["hemato1-splenomegaly"] = {
    "why": "EBV.",
    "slides": [
     {
-     "src": "files/slides/hemato1-splenomegaly/26.jpg",
+     "src": "files/slides/hemato1-splenomegaly/26.webp",
      "lec": "Splenomegaly",
      "n": 26
     }
@@ -9706,7 +9706,7 @@ SINA.lectures["hemato1-splenomegaly"] = {
    "why": "Hepatic vein obstruction.",
    "slides": [
     {
-     "src": "files/slides/hemato1-splenomegaly/32.jpg",
+     "src": "files/slides/hemato1-splenomegaly/32.webp",
      "lec": "Splenomegaly",
      "n": 32
     }
@@ -9724,7 +9724,7 @@ SINA.lectures["hemato1-splenomegaly"] = {
    "why": "Storage disease.",
    "slides": [
     {
-     "src": "files/slides/hemato1-splenomegaly/35.jpg",
+     "src": "files/slides/hemato1-splenomegaly/35.webp",
      "lec": "Splenomegaly",
      "n": 35
     }
@@ -9742,7 +9742,7 @@ SINA.lectures["hemato1-splenomegaly"] = {
    "why": "Immune dysregulation.",
    "slides": [
     {
-     "src": "files/slides/hemato1-splenomegaly/36.jpg",
+     "src": "files/slides/hemato1-splenomegaly/36.webp",
      "lec": "Splenomegaly",
      "n": 36
     }
@@ -9785,7 +9785,7 @@ SINA.lectures["hemato1-splenomegaly"] = {
    "why": "The arrow points to: Congestion. Raised pressure in the portal or splenic vein: cirrhosis, portal or hepatic vein thrombosis (Budd-Chiari), right heart failure.",
    "slides": [
     {
-     "src": "files/slides/hemato1-splenomegaly/32.jpg",
+     "src": "files/slides/hemato1-splenomegaly/32.webp",
      "lec": "Splenomegaly",
      "n": 32
     }
@@ -10144,12 +10144,12 @@ SINA.lectures["hemato1-lymphadenopathy"] = {
    "why": "Inguinal nodes up to 2 cm can be normal.",
    "slides": [
     {
-     "src": "files/slides/hemato1-lymphadenopathy/03.jpg",
+     "src": "files/slides/hemato1-lymphadenopathy/03.webp",
      "lec": "Lymphadenopathy",
      "n": 3
     },
     {
-     "src": "files/slides/hemato1-lymphadenopathy/08.jpg",
+     "src": "files/slides/hemato1-lymphadenopathy/08.webp",
      "lec": "Lymphadenopathy",
      "n": 8
     }
@@ -10167,7 +10167,7 @@ SINA.lectures["hemato1-lymphadenopathy"] = {
    "why": "Suggests a systemic cause.",
    "slides": [
     {
-     "src": "files/slides/hemato1-lymphadenopathy/02.jpg",
+     "src": "files/slides/hemato1-lymphadenopathy/02.webp",
      "lec": "Lymphadenopathy",
      "n": 2
     }
@@ -10185,7 +10185,7 @@ SINA.lectures["hemato1-lymphadenopathy"] = {
    "why": "Most are benign.",
    "slides": [
     {
-     "src": "files/slides/hemato1-lymphadenopathy/02.jpg",
+     "src": "files/slides/hemato1-lymphadenopathy/02.webp",
      "lec": "Lymphadenopathy",
      "n": 2
     }
@@ -10203,7 +10203,7 @@ SINA.lectures["hemato1-lymphadenopathy"] = {
    "why": "Examine the breast.",
    "slides": [
     {
-     "src": "files/slides/hemato1-lymphadenopathy/10.jpg",
+     "src": "files/slides/hemato1-lymphadenopathy/10.webp",
      "lec": "Lymphadenopathy",
      "n": 10
     }
@@ -10221,7 +10221,7 @@ SINA.lectures["hemato1-lymphadenopathy"] = {
    "why": "Right side: lung, mediastinum.",
    "slides": [
     {
-     "src": "files/slides/hemato1-lymphadenopathy/34.jpg",
+     "src": "files/slides/hemato1-lymphadenopathy/34.webp",
      "lec": "Lymphadenopathy",
      "n": 34
     }
@@ -10239,7 +10239,7 @@ SINA.lectures["hemato1-lymphadenopathy"] = {
    "why": "Caseation drains to the skin.",
    "slides": [
     {
-     "src": "files/slides/hemato1-lymphadenopathy/21.jpg",
+     "src": "files/slides/hemato1-lymphadenopathy/21.webp",
      "lec": "Lymphadenopathy",
      "n": 21
     }
@@ -10257,7 +10257,7 @@ SINA.lectures["hemato1-lymphadenopathy"] = {
    "why": "Face and neck swelling, distended veins.",
    "slides": [
     {
-     "src": "files/slides/hemato1-lymphadenopathy/15.jpg",
+     "src": "files/slides/hemato1-lymphadenopathy/15.webp",
      "lec": "Lymphadenopathy",
      "n": 15
     }
@@ -10275,12 +10275,12 @@ SINA.lectures["hemato1-lymphadenopathy"] = {
    "why": "Also hard, fixed, > 4-6 weeks.",
    "slides": [
     {
-     "src": "files/slides/hemato1-lymphadenopathy/30.jpg",
+     "src": "files/slides/hemato1-lymphadenopathy/30.webp",
      "lec": "Lymphadenopathy",
      "n": 30
     },
     {
-     "src": "files/slides/hemato1-lymphadenopathy/31.jpg",
+     "src": "files/slides/hemato1-lymphadenopathy/31.webp",
      "lec": "Lymphadenopathy",
      "n": 31
     }
@@ -10298,12 +10298,12 @@ SINA.lectures["hemato1-lymphadenopathy"] = {
    "why": "Thyroid follows the larynx.",
    "slides": [
     {
-     "src": "files/slides/hemato1-lymphadenopathy/24.jpg",
+     "src": "files/slides/hemato1-lymphadenopathy/24.webp",
      "lec": "Lymphadenopathy",
      "n": 24
     },
     {
-     "src": "files/slides/hemato1-lymphadenopathy/26.jpg",
+     "src": "files/slides/hemato1-lymphadenopathy/26.webp",
      "lec": "Lymphadenopathy",
      "n": 26
     }
@@ -10321,7 +10321,7 @@ SINA.lectures["hemato1-lymphadenopathy"] = {
    "why": "Cough impulse, reducibility.",
    "slides": [
     {
-     "src": "files/slides/hemato1-lymphadenopathy/26.jpg",
+     "src": "files/slides/hemato1-lymphadenopathy/26.webp",
      "lec": "Lymphadenopathy",
      "n": 26
     }
@@ -10339,7 +10339,7 @@ SINA.lectures["hemato1-lymphadenopathy"] = {
    "why": "Anticonvulsant pseudolymphoma.",
    "slides": [
     {
-     "src": "files/slides/hemato1-lymphadenopathy/35.jpg",
+     "src": "files/slides/hemato1-lymphadenopathy/35.webp",
      "lec": "Lymphadenopathy",
      "n": 35
     }
@@ -10357,7 +10357,7 @@ SINA.lectures["hemato1-lymphadenopathy"] = {
    "why": "EBV.",
    "slides": [
     {
-     "src": "files/slides/hemato1-lymphadenopathy/28.jpg",
+     "src": "files/slides/hemato1-lymphadenopathy/28.webp",
      "lec": "Lymphadenopathy",
      "n": 28
     }
@@ -10375,7 +10375,7 @@ SINA.lectures["hemato1-lymphadenopathy"] = {
    "why": "In adults, widen the search.",
    "slides": [
     {
-     "src": "files/slides/hemato1-lymphadenopathy/20.jpg",
+     "src": "files/slides/hemato1-lymphadenopathy/20.webp",
      "lec": "Lymphadenopathy",
      "n": 20
     }
@@ -10393,7 +10393,7 @@ SINA.lectures["hemato1-lymphadenopathy"] = {
    "why": "Loco-regional cancer.",
    "slides": [
     {
-     "src": "files/slides/hemato1-lymphadenopathy/11.jpg",
+     "src": "files/slides/hemato1-lymphadenopathy/11.webp",
      "lec": "Lymphadenopathy",
      "n": 11
     }
@@ -10411,12 +10411,12 @@ SINA.lectures["hemato1-lymphadenopathy"] = {
    "why": "Melanoma spreads to regional nodes.",
    "slides": [
     {
-     "src": "files/slides/hemato1-lymphadenopathy/10.jpg",
+     "src": "files/slides/hemato1-lymphadenopathy/10.webp",
      "lec": "Lymphadenopathy",
      "n": 10
     },
     {
-     "src": "files/slides/hemato1-lymphadenopathy/11.jpg",
+     "src": "files/slides/hemato1-lymphadenopathy/11.webp",
      "lec": "Lymphadenopathy",
      "n": 11
     }
@@ -10678,7 +10678,7 @@ SINA.lectures["hemato1-fibrinolysis"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/hemato1-fibrinolysis/03.jpg",
+     "src": "files/slides/hemato1-fibrinolysis/03.webp",
      "lec": "Fibrinolysis",
      "n": 3
     }
@@ -10708,12 +10708,12 @@ SINA.lectures["hemato1-fibrinolysis"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/hemato1-fibrinolysis/04.jpg",
+     "src": "files/slides/hemato1-fibrinolysis/04.webp",
      "lec": "Fibrinolysis",
      "n": 4
     },
     {
-     "src": "files/slides/hemato1-fibrinolysis/05.jpg",
+     "src": "files/slides/hemato1-fibrinolysis/05.webp",
      "lec": "Fibrinolysis",
      "n": 5
     }
@@ -10743,7 +10743,7 @@ SINA.lectures["hemato1-fibrinolysis"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/hemato1-fibrinolysis/05.jpg",
+     "src": "files/slides/hemato1-fibrinolysis/05.webp",
      "lec": "Fibrinolysis",
      "n": 5
     }
@@ -10773,7 +10773,7 @@ SINA.lectures["hemato1-fibrinolysis"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/hemato1-fibrinolysis/05.jpg",
+     "src": "files/slides/hemato1-fibrinolysis/05.webp",
      "lec": "Fibrinolysis",
      "n": 5
     }
@@ -10808,7 +10808,7 @@ SINA.lectures["hemato1-fibrinolysis"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/hemato1-fibrinolysis/06.jpg",
+     "src": "files/slides/hemato1-fibrinolysis/06.webp",
      "lec": "Fibrinolysis",
      "n": 6
     }
@@ -10838,7 +10838,7 @@ SINA.lectures["hemato1-fibrinolysis"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/hemato1-fibrinolysis/06.jpg",
+     "src": "files/slides/hemato1-fibrinolysis/06.webp",
      "lec": "Fibrinolysis",
      "n": 6
     }
@@ -10868,7 +10868,7 @@ SINA.lectures["hemato1-fibrinolysis"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/hemato1-fibrinolysis/06.jpg",
+     "src": "files/slides/hemato1-fibrinolysis/06.webp",
      "lec": "Fibrinolysis",
      "n": 6
     }
@@ -10898,7 +10898,7 @@ SINA.lectures["hemato1-fibrinolysis"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/hemato1-fibrinolysis/05.jpg",
+     "src": "files/slides/hemato1-fibrinolysis/05.webp",
      "lec": "Fibrinolysis",
      "n": 5
     }
@@ -10928,7 +10928,7 @@ SINA.lectures["hemato1-fibrinolysis"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/hemato1-fibrinolysis/07.jpg",
+     "src": "files/slides/hemato1-fibrinolysis/07.webp",
      "lec": "Fibrinolysis",
      "n": 7
     }
@@ -10958,7 +10958,7 @@ SINA.lectures["hemato1-fibrinolysis"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/hemato1-fibrinolysis/07.jpg",
+     "src": "files/slides/hemato1-fibrinolysis/07.webp",
      "lec": "Fibrinolysis",
      "n": 7
     }
@@ -10988,7 +10988,7 @@ SINA.lectures["hemato1-fibrinolysis"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/hemato1-fibrinolysis/07.jpg",
+     "src": "files/slides/hemato1-fibrinolysis/07.webp",
      "lec": "Fibrinolysis",
      "n": 7
     }
@@ -11018,7 +11018,7 @@ SINA.lectures["hemato1-fibrinolysis"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/hemato1-fibrinolysis/08.jpg",
+     "src": "files/slides/hemato1-fibrinolysis/08.webp",
      "lec": "Fibrinolysis",
      "n": 8
     }
@@ -11048,7 +11048,7 @@ SINA.lectures["hemato1-fibrinolysis"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/hemato1-fibrinolysis/09.jpg",
+     "src": "files/slides/hemato1-fibrinolysis/09.webp",
      "lec": "Fibrinolysis",
      "n": 9
     }
@@ -11078,7 +11078,7 @@ SINA.lectures["hemato1-fibrinolysis"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/hemato1-fibrinolysis/09.jpg",
+     "src": "files/slides/hemato1-fibrinolysis/09.webp",
      "lec": "Fibrinolysis",
      "n": 9
     }
@@ -11108,7 +11108,7 @@ SINA.lectures["hemato1-fibrinolysis"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/hemato1-fibrinolysis/09.jpg",
+     "src": "files/slides/hemato1-fibrinolysis/09.webp",
      "lec": "Fibrinolysis",
      "n": 9
     }

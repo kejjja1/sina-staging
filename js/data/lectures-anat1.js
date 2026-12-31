@@ -248,7 +248,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/07.jpg",
+     "src": "files/slides/anat1-upper-skeleton/07.webp",
      "lec": "The skeleton of the upper limb",
      "n": 7
     }
@@ -297,7 +297,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/07.jpg",
+     "src": "files/slides/anat1-upper-skeleton/07.webp",
      "lec": "The skeleton of the upper limb",
      "n": 7
     }
@@ -346,7 +346,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/05.jpg",
+     "src": "files/slides/anat1-upper-skeleton/05.webp",
      "lec": "The skeleton of the upper limb",
      "n": 5
     }
@@ -395,17 +395,17 @@ SINA.lectures["anat1-upper-skeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/05.jpg",
+     "src": "files/slides/anat1-upper-skeleton/05.webp",
      "lec": "The skeleton of the upper limb",
      "n": 5
     },
     {
-     "src": "files/slides/anat1-upper-skeleton/06.jpg",
+     "src": "files/slides/anat1-upper-skeleton/06.webp",
      "lec": "The skeleton of the upper limb",
      "n": 6
     },
     {
-     "src": "files/slides/anat1-upper-skeleton/07.jpg",
+     "src": "files/slides/anat1-upper-skeleton/07.webp",
      "lec": "The skeleton of the upper limb",
      "n": 7
     }
@@ -456,7 +456,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/04.jpg",
+     "src": "files/slides/anat1-upper-skeleton/04.webp",
      "lec": "The skeleton of the upper limb",
      "n": 4
     }
@@ -504,7 +504,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/01.jpg",
+     "src": "files/slides/anat1-upper-skeleton/01.webp",
      "lec": "The skeleton of the upper limb",
      "n": 1
     }
@@ -553,7 +553,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/06.jpg",
+     "src": "files/slides/anat1-upper-skeleton/06.webp",
      "lec": "The skeleton of the upper limb",
      "n": 6
     }
@@ -601,12 +601,12 @@ SINA.lectures["anat1-upper-skeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/01.jpg",
+     "src": "files/slides/anat1-upper-skeleton/01.webp",
      "lec": "The skeleton of the upper limb",
      "n": 1
     },
     {
-     "src": "files/slides/anat1-upper-skeleton/02.jpg",
+     "src": "files/slides/anat1-upper-skeleton/02.webp",
      "lec": "The skeleton of the upper limb",
      "n": 2
     }
@@ -650,7 +650,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/02.jpg",
+     "src": "files/slides/anat1-upper-skeleton/02.webp",
      "lec": "The skeleton of the upper limb",
      "n": 2
     }
@@ -686,12 +686,12 @@ SINA.lectures["anat1-upper-skeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/02.jpg",
+     "src": "files/slides/anat1-upper-skeleton/02.webp",
      "lec": "The skeleton of the upper limb",
      "n": 2
     },
     {
-     "src": "files/slides/anat1-upper-skeleton/03.jpg",
+     "src": "files/slides/anat1-upper-skeleton/03.webp",
      "lec": "The skeleton of the upper limb",
      "n": 3
     }
@@ -734,7 +734,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/03.jpg",
+     "src": "files/slides/anat1-upper-skeleton/03.webp",
      "lec": "The skeleton of the upper limb",
      "n": 3
     }
@@ -771,7 +771,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/03.jpg",
+     "src": "files/slides/anat1-upper-skeleton/03.webp",
      "lec": "The skeleton of the upper limb",
      "n": 3
     }
@@ -807,7 +807,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/04.jpg",
+     "src": "files/slides/anat1-upper-skeleton/04.webp",
      "lec": "The skeleton of the upper limb",
      "n": 4
     }
@@ -843,7 +843,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/04.jpg",
+     "src": "files/slides/anat1-upper-skeleton/04.webp",
      "lec": "The skeleton of the upper limb",
      "n": 4
     }
@@ -886,7 +886,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/04.jpg",
+     "src": "files/slides/anat1-upper-skeleton/04.webp",
      "lec": "The skeleton of the upper limb",
      "n": 4
     }
@@ -929,12 +929,12 @@ SINA.lectures["anat1-upper-skeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/04.jpg",
+     "src": "files/slides/anat1-upper-skeleton/04.webp",
      "lec": "The skeleton of the upper limb",
      "n": 4
     },
     {
-     "src": "files/slides/anat1-upper-skeleton/05.jpg",
+     "src": "files/slides/anat1-upper-skeleton/05.webp",
      "lec": "The skeleton of the upper limb",
      "n": 5
     }
@@ -978,7 +978,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/06.jpg",
+     "src": "files/slides/anat1-upper-skeleton/06.webp",
      "lec": "The skeleton of the upper limb",
      "n": 6
     }
@@ -1022,7 +1022,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/06.jpg",
+     "src": "files/slides/anat1-upper-skeleton/06.webp",
      "lec": "The skeleton of the upper limb",
      "n": 6
     }
@@ -1058,7 +1058,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/07.jpg",
+     "src": "files/slides/anat1-upper-skeleton/07.webp",
      "lec": "The skeleton of the upper limb",
      "n": 7
     }
@@ -1102,7 +1102,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/07.jpg",
+     "src": "files/slides/anat1-upper-skeleton/07.webp",
      "lec": "The skeleton of the upper limb",
      "n": 7
     }
@@ -1147,7 +1147,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/07.jpg",
+     "src": "files/slides/anat1-upper-skeleton/07.webp",
      "lec": "The skeleton of the upper limb",
      "n": 7
     }
@@ -1184,7 +1184,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/01.jpg",
+     "src": "files/slides/anat1-upper-skeleton/01.webp",
      "lec": "The skeleton of the upper limb",
      "n": 1
     }
@@ -1251,7 +1251,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/01.jpg",
+     "src": "files/slides/anat1-upper-skeleton/01.webp",
      "lec": "The skeleton of the upper limb",
      "n": 1
     }
@@ -1325,7 +1325,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    "multi": true,
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/02.jpg",
+     "src": "files/slides/anat1-upper-skeleton/02.webp",
      "lec": "The skeleton of the upper limb",
      "n": 2
     }
@@ -1368,7 +1368,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    "multi": true,
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/04.jpg",
+     "src": "files/slides/anat1-upper-skeleton/04.webp",
      "lec": "The skeleton of the upper limb",
      "n": 4
     }
@@ -1403,7 +1403,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    "answer": 0,
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/03.jpg",
+     "src": "files/slides/anat1-upper-skeleton/03.webp",
      "lec": "The skeleton of the upper limb",
      "n": 3
     }
@@ -1447,7 +1447,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    "multi": true,
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/06.jpg",
+     "src": "files/slides/anat1-upper-skeleton/06.webp",
      "lec": "The skeleton of the upper limb",
      "n": 6
     }
@@ -1482,7 +1482,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    "answer": 1,
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/06.jpg",
+     "src": "files/slides/anat1-upper-skeleton/06.webp",
      "lec": "The skeleton of the upper limb",
      "n": 6
     }
@@ -1526,7 +1526,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    "multi": true,
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/07.jpg",
+     "src": "files/slides/anat1-upper-skeleton/07.webp",
      "lec": "The skeleton of the upper limb",
      "n": 7
     }
@@ -1568,7 +1568,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    "multi": true,
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/06.jpg",
+     "src": "files/slides/anat1-upper-skeleton/06.webp",
      "lec": "The skeleton of the upper limb",
      "n": 6
     }
@@ -1603,7 +1603,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    "answer": 0,
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/07.jpg",
+     "src": "files/slides/anat1-upper-skeleton/07.webp",
      "lec": "The skeleton of the upper limb",
      "n": 7
     }
@@ -1638,7 +1638,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    "answer": 3,
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/04.jpg",
+     "src": "files/slides/anat1-upper-skeleton/04.webp",
      "lec": "The skeleton of the upper limb",
      "n": 4
     }
@@ -1680,7 +1680,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    "multi": true,
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/02.jpg",
+     "src": "files/slides/anat1-upper-skeleton/02.webp",
      "lec": "The skeleton of the upper limb",
      "n": 2
     }
@@ -1715,7 +1715,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    "answer": 2,
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/03.jpg",
+     "src": "files/slides/anat1-upper-skeleton/03.webp",
      "lec": "The skeleton of the upper limb",
      "n": 3
     }
@@ -1750,7 +1750,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    "answer": 0,
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/03.jpg",
+     "src": "files/slides/anat1-upper-skeleton/03.webp",
      "lec": "The skeleton of the upper limb",
      "n": 3
     }
@@ -1785,7 +1785,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    "answer": 3,
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/04.jpg",
+     "src": "files/slides/anat1-upper-skeleton/04.webp",
      "lec": "The skeleton of the upper limb",
      "n": 4
     }
@@ -1824,7 +1824,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    "multi": true,
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/05.jpg",
+     "src": "files/slides/anat1-upper-skeleton/05.webp",
      "lec": "The skeleton of the upper limb",
      "n": 5
     }
@@ -1893,7 +1893,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/03.jpg",
+     "src": "files/slides/anat1-upper-skeleton/03.webp",
      "lec": "The skeleton of the upper limb",
      "n": 3
     }
@@ -1957,7 +1957,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/07.jpg",
+     "src": "files/slides/anat1-upper-skeleton/07.webp",
      "lec": "The skeleton of the upper limb",
      "n": 7
     }
@@ -2026,7 +2026,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/02.jpg",
+     "src": "files/slides/anat1-upper-skeleton/02.webp",
      "lec": "The skeleton of the upper limb",
      "n": 2
     }
@@ -2055,7 +2055,7 @@ SINA.lectures["anat1-upper-skeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-upper-skeleton/02.jpg",
+     "src": "files/slides/anat1-upper-skeleton/02.webp",
      "lec": "The skeleton of the upper limb",
      "n": 2
     }
@@ -2455,7 +2455,7 @@ SINA.lectures["anat1-shoulder"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-shoulder/05.jpg",
+     "src": "files/slides/anat1-shoulder/05.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 5
     }
@@ -2504,7 +2504,7 @@ SINA.lectures["anat1-shoulder"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-shoulder/03.jpg",
+     "src": "files/slides/anat1-shoulder/03.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 3
     }
@@ -2553,7 +2553,7 @@ SINA.lectures["anat1-shoulder"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-shoulder/01.jpg",
+     "src": "files/slides/anat1-shoulder/01.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 1
     }
@@ -2589,7 +2589,7 @@ SINA.lectures["anat1-shoulder"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-shoulder/02.jpg",
+     "src": "files/slides/anat1-shoulder/02.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 2
     }
@@ -2625,7 +2625,7 @@ SINA.lectures["anat1-shoulder"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-shoulder/02.jpg",
+     "src": "files/slides/anat1-shoulder/02.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 2
     }
@@ -2669,12 +2669,12 @@ SINA.lectures["anat1-shoulder"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-shoulder/04.jpg",
+     "src": "files/slides/anat1-shoulder/04.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 4
     },
     {
-     "src": "files/slides/anat1-shoulder/07.jpg",
+     "src": "files/slides/anat1-shoulder/07.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 7
     }
@@ -2718,7 +2718,7 @@ SINA.lectures["anat1-shoulder"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-shoulder/03.jpg",
+     "src": "files/slides/anat1-shoulder/03.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 3
     }
@@ -2762,12 +2762,12 @@ SINA.lectures["anat1-shoulder"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-shoulder/03.jpg",
+     "src": "files/slides/anat1-shoulder/03.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 3
     },
     {
-     "src": "files/slides/anat1-shoulder/04.jpg",
+     "src": "files/slides/anat1-shoulder/04.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 4
     }
@@ -2811,7 +2811,7 @@ SINA.lectures["anat1-shoulder"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-shoulder/05.jpg",
+     "src": "files/slides/anat1-shoulder/05.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 5
     }
@@ -2855,7 +2855,7 @@ SINA.lectures["anat1-shoulder"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-shoulder/05.jpg",
+     "src": "files/slides/anat1-shoulder/05.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 5
     }
@@ -2899,7 +2899,7 @@ SINA.lectures["anat1-shoulder"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-shoulder/04.jpg",
+     "src": "files/slides/anat1-shoulder/04.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 4
     }
@@ -2935,7 +2935,7 @@ SINA.lectures["anat1-shoulder"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-shoulder/05.jpg",
+     "src": "files/slides/anat1-shoulder/05.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 5
     }
@@ -2971,7 +2971,7 @@ SINA.lectures["anat1-shoulder"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-shoulder/05.jpg",
+     "src": "files/slides/anat1-shoulder/05.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 5
     }
@@ -3007,12 +3007,12 @@ SINA.lectures["anat1-shoulder"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-shoulder/06.jpg",
+     "src": "files/slides/anat1-shoulder/06.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 6
     },
     {
-     "src": "files/slides/anat1-shoulder/07.jpg",
+     "src": "files/slides/anat1-shoulder/07.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 7
     }
@@ -3056,7 +3056,7 @@ SINA.lectures["anat1-shoulder"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-shoulder/07.jpg",
+     "src": "files/slides/anat1-shoulder/07.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 7
     }
@@ -3100,7 +3100,7 @@ SINA.lectures["anat1-shoulder"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-shoulder/06.jpg",
+     "src": "files/slides/anat1-shoulder/06.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 6
     }
@@ -3143,7 +3143,7 @@ SINA.lectures["anat1-shoulder"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-shoulder/06.jpg",
+     "src": "files/slides/anat1-shoulder/06.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 6
     }
@@ -3187,7 +3187,7 @@ SINA.lectures["anat1-shoulder"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-shoulder/07.jpg",
+     "src": "files/slides/anat1-shoulder/07.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 7
     }
@@ -3225,7 +3225,7 @@ SINA.lectures["anat1-shoulder"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-shoulder/05.jpg",
+     "src": "files/slides/anat1-shoulder/05.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 5
     }
@@ -3262,7 +3262,7 @@ SINA.lectures["anat1-shoulder"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-shoulder/05.jpg",
+     "src": "files/slides/anat1-shoulder/05.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 5
     }
@@ -3299,7 +3299,7 @@ SINA.lectures["anat1-shoulder"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-shoulder/06.jpg",
+     "src": "files/slides/anat1-shoulder/06.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 6
     }
@@ -3341,7 +3341,7 @@ SINA.lectures["anat1-shoulder"] = {
    "multi": true,
    "slides": [
     {
-     "src": "files/slides/anat1-shoulder/06.jpg",
+     "src": "files/slides/anat1-shoulder/06.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 6
     }
@@ -3384,7 +3384,7 @@ SINA.lectures["anat1-shoulder"] = {
    "multi": true,
    "slides": [
     {
-     "src": "files/slides/anat1-shoulder/04.jpg",
+     "src": "files/slides/anat1-shoulder/04.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 4
     }
@@ -3427,7 +3427,7 @@ SINA.lectures["anat1-shoulder"] = {
    "multi": true,
    "slides": [
     {
-     "src": "files/slides/anat1-shoulder/04.jpg",
+     "src": "files/slides/anat1-shoulder/04.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 4
     }
@@ -3462,7 +3462,7 @@ SINA.lectures["anat1-shoulder"] = {
    "answer": 1,
    "slides": [
     {
-     "src": "files/slides/anat1-shoulder/06.jpg",
+     "src": "files/slides/anat1-shoulder/06.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 6
     }
@@ -3526,7 +3526,7 @@ SINA.lectures["anat1-shoulder"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-shoulder/05.jpg",
+     "src": "files/slides/anat1-shoulder/05.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 5
     }
@@ -3595,7 +3595,7 @@ SINA.lectures["anat1-shoulder"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-shoulder/06.jpg",
+     "src": "files/slides/anat1-shoulder/06.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 6
     }
@@ -3681,12 +3681,12 @@ SINA.lectures["anat1-shoulder"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-shoulder/04.jpg",
+     "src": "files/slides/anat1-shoulder/04.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 4
     },
     {
-     "src": "files/slides/anat1-shoulder/05.jpg",
+     "src": "files/slides/anat1-shoulder/05.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 5
     }
@@ -3720,7 +3720,7 @@ SINA.lectures["anat1-shoulder"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-shoulder/07.jpg",
+     "src": "files/slides/anat1-shoulder/07.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 7
     }
@@ -3754,7 +3754,7 @@ SINA.lectures["anat1-shoulder"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-shoulder/06.jpg",
+     "src": "files/slides/anat1-shoulder/06.webp",
      "lec": "The shoulder: pectoral region and axilla",
      "n": 6
     }
@@ -4146,7 +4146,7 @@ SINA.lectures["anat1-scapular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-scapular/02.jpg",
+     "src": "files/slides/anat1-scapular/02.webp",
      "lec": "The scapular region and deltoid",
      "n": 2
     }
@@ -4194,7 +4194,7 @@ SINA.lectures["anat1-scapular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-scapular/05.jpg",
+     "src": "files/slides/anat1-scapular/05.webp",
      "lec": "The scapular region and deltoid",
      "n": 5
     }
@@ -4247,7 +4247,7 @@ SINA.lectures["anat1-scapular"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-scapular/06.jpg",
+     "src": "files/slides/anat1-scapular/06.webp",
      "lec": "The scapular region and deltoid",
      "n": 6
     }
@@ -4291,12 +4291,12 @@ SINA.lectures["anat1-scapular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-scapular/04.jpg",
+     "src": "files/slides/anat1-scapular/04.webp",
      "lec": "The scapular region and deltoid",
      "n": 4
     },
     {
-     "src": "files/slides/anat1-scapular/05.jpg",
+     "src": "files/slides/anat1-scapular/05.webp",
      "lec": "The scapular region and deltoid",
      "n": 5
     }
@@ -4345,7 +4345,7 @@ SINA.lectures["anat1-scapular"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-scapular/01.jpg",
+     "src": "files/slides/anat1-scapular/01.webp",
      "lec": "The scapular region and deltoid",
      "n": 1
     }
@@ -4387,12 +4387,12 @@ SINA.lectures["anat1-scapular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-scapular/02.jpg",
+     "src": "files/slides/anat1-scapular/02.webp",
      "lec": "The scapular region and deltoid",
      "n": 2
     },
     {
-     "src": "files/slides/anat1-scapular/03.jpg",
+     "src": "files/slides/anat1-scapular/03.webp",
      "lec": "The scapular region and deltoid",
      "n": 3
     }
@@ -4436,7 +4436,7 @@ SINA.lectures["anat1-scapular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-scapular/02.jpg",
+     "src": "files/slides/anat1-scapular/02.webp",
      "lec": "The scapular region and deltoid",
      "n": 2
     }
@@ -4480,12 +4480,12 @@ SINA.lectures["anat1-scapular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-scapular/03.jpg",
+     "src": "files/slides/anat1-scapular/03.webp",
      "lec": "The scapular region and deltoid",
      "n": 3
     },
     {
-     "src": "files/slides/anat1-scapular/05.jpg",
+     "src": "files/slides/anat1-scapular/05.webp",
      "lec": "The scapular region and deltoid",
      "n": 5
     }
@@ -4528,12 +4528,12 @@ SINA.lectures["anat1-scapular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-scapular/04.jpg",
+     "src": "files/slides/anat1-scapular/04.webp",
      "lec": "The scapular region and deltoid",
      "n": 4
     },
     {
-     "src": "files/slides/anat1-scapular/05.jpg",
+     "src": "files/slides/anat1-scapular/05.webp",
      "lec": "The scapular region and deltoid",
      "n": 5
     }
@@ -4577,7 +4577,7 @@ SINA.lectures["anat1-scapular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-scapular/04.jpg",
+     "src": "files/slides/anat1-scapular/04.webp",
      "lec": "The scapular region and deltoid",
      "n": 4
     }
@@ -4621,7 +4621,7 @@ SINA.lectures["anat1-scapular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-scapular/04.jpg",
+     "src": "files/slides/anat1-scapular/04.webp",
      "lec": "The scapular region and deltoid",
      "n": 4
     }
@@ -4657,7 +4657,7 @@ SINA.lectures["anat1-scapular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-scapular/05.jpg",
+     "src": "files/slides/anat1-scapular/05.webp",
      "lec": "The scapular region and deltoid",
      "n": 5
     }
@@ -4701,7 +4701,7 @@ SINA.lectures["anat1-scapular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-scapular/05.jpg",
+     "src": "files/slides/anat1-scapular/05.webp",
      "lec": "The scapular region and deltoid",
      "n": 5
     }
@@ -4745,7 +4745,7 @@ SINA.lectures["anat1-scapular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-scapular/05.jpg",
+     "src": "files/slides/anat1-scapular/05.webp",
      "lec": "The scapular region and deltoid",
      "n": 5
     }
@@ -4781,7 +4781,7 @@ SINA.lectures["anat1-scapular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-scapular/06.jpg",
+     "src": "files/slides/anat1-scapular/06.webp",
      "lec": "The scapular region and deltoid",
      "n": 6
     }
@@ -4824,7 +4824,7 @@ SINA.lectures["anat1-scapular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-scapular/06.jpg",
+     "src": "files/slides/anat1-scapular/06.webp",
      "lec": "The scapular region and deltoid",
      "n": 6
     }
@@ -4860,7 +4860,7 @@ SINA.lectures["anat1-scapular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-scapular/06.jpg",
+     "src": "files/slides/anat1-scapular/06.webp",
      "lec": "The scapular region and deltoid",
      "n": 6
     }
@@ -4903,12 +4903,12 @@ SINA.lectures["anat1-scapular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-scapular/06.jpg",
+     "src": "files/slides/anat1-scapular/06.webp",
      "lec": "The scapular region and deltoid",
      "n": 6
     },
     {
-     "src": "files/slides/anat1-scapular/07.jpg",
+     "src": "files/slides/anat1-scapular/07.webp",
      "lec": "The scapular region and deltoid",
      "n": 7
     }
@@ -4951,12 +4951,12 @@ SINA.lectures["anat1-scapular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-scapular/06.jpg",
+     "src": "files/slides/anat1-scapular/06.webp",
      "lec": "The scapular region and deltoid",
      "n": 6
     },
     {
-     "src": "files/slides/anat1-scapular/07.jpg",
+     "src": "files/slides/anat1-scapular/07.webp",
      "lec": "The scapular region and deltoid",
      "n": 7
     }
@@ -4994,7 +4994,7 @@ SINA.lectures["anat1-scapular"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-scapular/06.jpg",
+     "src": "files/slides/anat1-scapular/06.webp",
      "lec": "The scapular region and deltoid",
      "n": 6
     }
@@ -5031,7 +5031,7 @@ SINA.lectures["anat1-scapular"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-scapular/06.jpg",
+     "src": "files/slides/anat1-scapular/06.webp",
      "lec": "The scapular region and deltoid",
      "n": 6
     }
@@ -5068,7 +5068,7 @@ SINA.lectures["anat1-scapular"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-scapular/06.jpg",
+     "src": "files/slides/anat1-scapular/06.webp",
      "lec": "The scapular region and deltoid",
      "n": 6
     }
@@ -5105,7 +5105,7 @@ SINA.lectures["anat1-scapular"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-scapular/06.jpg",
+     "src": "files/slides/anat1-scapular/06.webp",
      "lec": "The scapular region and deltoid",
      "n": 6
     }
@@ -5140,7 +5140,7 @@ SINA.lectures["anat1-scapular"] = {
    "answer": 0,
    "slides": [
     {
-     "src": "files/slides/anat1-scapular/06.jpg",
+     "src": "files/slides/anat1-scapular/06.webp",
      "lec": "The scapular region and deltoid",
      "n": 6
     }
@@ -5265,7 +5265,7 @@ SINA.lectures["anat1-scapular"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-scapular/05.jpg",
+     "src": "files/slides/anat1-scapular/05.webp",
      "lec": "The scapular region and deltoid",
      "n": 5
     }
@@ -5329,7 +5329,7 @@ SINA.lectures["anat1-scapular"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-scapular/06.jpg",
+     "src": "files/slides/anat1-scapular/06.webp",
      "lec": "The scapular region and deltoid",
      "n": 6
     }
@@ -5358,7 +5358,7 @@ SINA.lectures["anat1-scapular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-scapular/04.jpg",
+     "src": "files/slides/anat1-scapular/04.webp",
      "lec": "The scapular region and deltoid",
      "n": 4
     }
@@ -5392,12 +5392,12 @@ SINA.lectures["anat1-scapular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-scapular/06.jpg",
+     "src": "files/slides/anat1-scapular/06.webp",
      "lec": "The scapular region and deltoid",
      "n": 6
     },
     {
-     "src": "files/slides/anat1-scapular/07.jpg",
+     "src": "files/slides/anat1-scapular/07.webp",
      "lec": "The scapular region and deltoid",
      "n": 7
     }
@@ -5746,7 +5746,7 @@ SINA.lectures["anat1-arm"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-arm/01.jpg",
+     "src": "files/slides/anat1-arm/01.webp",
      "lec": "The arm: compartments and brachial canal",
      "n": 1
     }
@@ -5790,7 +5790,7 @@ SINA.lectures["anat1-arm"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-arm/01.jpg",
+     "src": "files/slides/anat1-arm/01.webp",
      "lec": "The arm: compartments and brachial canal",
      "n": 1
     }
@@ -5826,7 +5826,7 @@ SINA.lectures["anat1-arm"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-arm/03.jpg",
+     "src": "files/slides/anat1-arm/03.webp",
      "lec": "The arm: compartments and brachial canal",
      "n": 3
     }
@@ -5869,7 +5869,7 @@ SINA.lectures["anat1-arm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-arm/02.jpg",
+     "src": "files/slides/anat1-arm/02.webp",
      "lec": "The arm: compartments and brachial canal",
      "n": 2
     }
@@ -5905,7 +5905,7 @@ SINA.lectures["anat1-arm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-arm/02.jpg",
+     "src": "files/slides/anat1-arm/02.webp",
      "lec": "The arm: compartments and brachial canal",
      "n": 2
     }
@@ -5941,7 +5941,7 @@ SINA.lectures["anat1-arm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-arm/03.jpg",
+     "src": "files/slides/anat1-arm/03.webp",
      "lec": "The arm: compartments and brachial canal",
      "n": 3
     }
@@ -5976,7 +5976,7 @@ SINA.lectures["anat1-arm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-arm/01.jpg",
+     "src": "files/slides/anat1-arm/01.webp",
      "lec": "The arm: compartments and brachial canal",
      "n": 1
     }
@@ -6021,7 +6021,7 @@ SINA.lectures["anat1-arm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-arm/03.jpg",
+     "src": "files/slides/anat1-arm/03.webp",
      "lec": "The arm: compartments and brachial canal",
      "n": 3
     }
@@ -6057,7 +6057,7 @@ SINA.lectures["anat1-arm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-arm/04.jpg",
+     "src": "files/slides/anat1-arm/04.webp",
      "lec": "The arm: compartments and brachial canal",
      "n": 4
     }
@@ -6101,7 +6101,7 @@ SINA.lectures["anat1-arm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-arm/04.jpg",
+     "src": "files/slides/anat1-arm/04.webp",
      "lec": "The arm: compartments and brachial canal",
      "n": 4
     }
@@ -6137,7 +6137,7 @@ SINA.lectures["anat1-arm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-arm/04.jpg",
+     "src": "files/slides/anat1-arm/04.webp",
      "lec": "The arm: compartments and brachial canal",
      "n": 4
     }
@@ -6173,7 +6173,7 @@ SINA.lectures["anat1-arm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-arm/04.jpg",
+     "src": "files/slides/anat1-arm/04.webp",
      "lec": "The arm: compartments and brachial canal",
      "n": 4
     }
@@ -6217,12 +6217,12 @@ SINA.lectures["anat1-arm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-arm/04.jpg",
+     "src": "files/slides/anat1-arm/04.webp",
      "lec": "The arm: compartments and brachial canal",
      "n": 4
     },
     {
-     "src": "files/slides/anat1-arm/05.jpg",
+     "src": "files/slides/anat1-arm/05.webp",
      "lec": "The arm: compartments and brachial canal",
      "n": 5
     }
@@ -6258,7 +6258,7 @@ SINA.lectures["anat1-arm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-arm/05.jpg",
+     "src": "files/slides/anat1-arm/05.webp",
      "lec": "The arm: compartments and brachial canal",
      "n": 5
     }
@@ -6294,7 +6294,7 @@ SINA.lectures["anat1-arm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-arm/03.jpg",
+     "src": "files/slides/anat1-arm/03.webp",
      "lec": "The arm: compartments and brachial canal",
      "n": 3
     }
@@ -6330,12 +6330,12 @@ SINA.lectures["anat1-arm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-arm/02.jpg",
+     "src": "files/slides/anat1-arm/02.webp",
      "lec": "The arm: compartments and brachial canal",
      "n": 2
     },
     {
-     "src": "files/slides/anat1-arm/03.jpg",
+     "src": "files/slides/anat1-arm/03.webp",
      "lec": "The arm: compartments and brachial canal",
      "n": 3
     }
@@ -6521,7 +6521,7 @@ SINA.lectures["anat1-arm"] = {
    "answer": 2,
    "slides": [
     {
-     "src": "files/slides/anat1-arm/03.jpg",
+     "src": "files/slides/anat1-arm/03.webp",
      "lec": "The arm: compartments and brachial canal",
      "n": 3
     }
@@ -6726,12 +6726,12 @@ SINA.lectures["anat1-arm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-arm/05.jpg",
+     "src": "files/slides/anat1-arm/05.webp",
      "lec": "The arm: compartments and brachial canal",
      "n": 5
     },
     {
-     "src": "files/slides/anat1-arm/04.jpg",
+     "src": "files/slides/anat1-arm/04.webp",
      "lec": "The arm: compartments and brachial canal",
      "n": 4
     }
@@ -6765,12 +6765,12 @@ SINA.lectures["anat1-arm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-arm/02.jpg",
+     "src": "files/slides/anat1-arm/02.webp",
      "lec": "The arm: compartments and brachial canal",
      "n": 2
     },
     {
-     "src": "files/slides/anat1-arm/03.jpg",
+     "src": "files/slides/anat1-arm/03.webp",
      "lec": "The arm: compartments and brachial canal",
      "n": 3
     }
@@ -7122,7 +7122,7 @@ SINA.lectures["anat1-cubital-fold"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-cubital-fold/02.jpg",
+     "src": "files/slides/anat1-cubital-fold/02.webp",
      "lec": "The cubital fold (antecubital fossa)",
      "n": 2
     }
@@ -7163,7 +7163,7 @@ SINA.lectures["anat1-cubital-fold"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-cubital-fold/01.jpg",
+     "src": "files/slides/anat1-cubital-fold/01.webp",
      "lec": "The cubital fold (antecubital fossa)",
      "n": 1
     }
@@ -7199,7 +7199,7 @@ SINA.lectures["anat1-cubital-fold"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-cubital-fold/01.jpg",
+     "src": "files/slides/anat1-cubital-fold/01.webp",
      "lec": "The cubital fold (antecubital fossa)",
      "n": 1
     }
@@ -7243,7 +7243,7 @@ SINA.lectures["anat1-cubital-fold"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-cubital-fold/01.jpg",
+     "src": "files/slides/anat1-cubital-fold/01.webp",
      "lec": "The cubital fold (antecubital fossa)",
      "n": 1
     }
@@ -7286,7 +7286,7 @@ SINA.lectures["anat1-cubital-fold"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-cubital-fold/02.jpg",
+     "src": "files/slides/anat1-cubital-fold/02.webp",
      "lec": "The cubital fold (antecubital fossa)",
      "n": 2
     }
@@ -7322,7 +7322,7 @@ SINA.lectures["anat1-cubital-fold"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-cubital-fold/02.jpg",
+     "src": "files/slides/anat1-cubital-fold/02.webp",
      "lec": "The cubital fold (antecubital fossa)",
      "n": 2
     }
@@ -7358,7 +7358,7 @@ SINA.lectures["anat1-cubital-fold"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-cubital-fold/02.jpg",
+     "src": "files/slides/anat1-cubital-fold/02.webp",
      "lec": "The cubital fold (antecubital fossa)",
      "n": 2
     }
@@ -7402,7 +7402,7 @@ SINA.lectures["anat1-cubital-fold"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-cubital-fold/02.jpg",
+     "src": "files/slides/anat1-cubital-fold/02.webp",
      "lec": "The cubital fold (antecubital fossa)",
      "n": 2
     }
@@ -7438,7 +7438,7 @@ SINA.lectures["anat1-cubital-fold"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-cubital-fold/02.jpg",
+     "src": "files/slides/anat1-cubital-fold/02.webp",
      "lec": "The cubital fold (antecubital fossa)",
      "n": 2
     }
@@ -7474,12 +7474,12 @@ SINA.lectures["anat1-cubital-fold"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-cubital-fold/02.jpg",
+     "src": "files/slides/anat1-cubital-fold/02.webp",
      "lec": "The cubital fold (antecubital fossa)",
      "n": 2
     },
     {
-     "src": "files/slides/anat1-cubital-fold/03.jpg",
+     "src": "files/slides/anat1-cubital-fold/03.webp",
      "lec": "The cubital fold (antecubital fossa)",
      "n": 3
     }
@@ -7519,7 +7519,7 @@ SINA.lectures["anat1-cubital-fold"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-cubital-fold/03.jpg",
+     "src": "files/slides/anat1-cubital-fold/03.webp",
      "lec": "The cubital fold (antecubital fossa)",
      "n": 3
     }
@@ -7555,7 +7555,7 @@ SINA.lectures["anat1-cubital-fold"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-cubital-fold/03.jpg",
+     "src": "files/slides/anat1-cubital-fold/03.webp",
      "lec": "The cubital fold (antecubital fossa)",
      "n": 3
     }
@@ -7591,7 +7591,7 @@ SINA.lectures["anat1-cubital-fold"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-cubital-fold/03.jpg",
+     "src": "files/slides/anat1-cubital-fold/03.webp",
      "lec": "The cubital fold (antecubital fossa)",
      "n": 3
     }
@@ -7627,7 +7627,7 @@ SINA.lectures["anat1-cubital-fold"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-cubital-fold/03.jpg",
+     "src": "files/slides/anat1-cubital-fold/03.webp",
      "lec": "The cubital fold (antecubital fossa)",
      "n": 3
     }
@@ -7668,7 +7668,7 @@ SINA.lectures["anat1-cubital-fold"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-cubital-fold/03.jpg",
+     "src": "files/slides/anat1-cubital-fold/03.webp",
      "lec": "The cubital fold (antecubital fossa)",
      "n": 3
     }
@@ -7704,7 +7704,7 @@ SINA.lectures["anat1-cubital-fold"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-cubital-fold/03.jpg",
+     "src": "files/slides/anat1-cubital-fold/03.webp",
      "lec": "The cubital fold (antecubital fossa)",
      "n": 3
     }
@@ -7749,12 +7749,12 @@ SINA.lectures["anat1-cubital-fold"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-cubital-fold/03.jpg",
+     "src": "files/slides/anat1-cubital-fold/03.webp",
      "lec": "The cubital fold (antecubital fossa)",
      "n": 3
     },
     {
-     "src": "files/slides/anat1-cubital-fold/04.jpg",
+     "src": "files/slides/anat1-cubital-fold/04.webp",
      "lec": "The cubital fold (antecubital fossa)",
      "n": 4
     }
@@ -7912,7 +7912,7 @@ SINA.lectures["anat1-cubital-fold"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-cubital-fold/03.jpg",
+     "src": "files/slides/anat1-cubital-fold/03.webp",
      "lec": "The cubital fold (antecubital fossa)",
      "n": 3
     }
@@ -8134,7 +8134,7 @@ SINA.lectures["anat1-cubital-fold"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/anat1-cubital-fold/02.jpg",
+     "src": "files/slides/anat1-cubital-fold/02.webp",
      "lec": "The cubital fold (antecubital fossa)",
      "n": 2
     }
@@ -8474,7 +8474,7 @@ SINA.lectures["anat1-forearm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/05.jpg",
+     "src": "files/slides/anat1-forearm/05.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 5
     }
@@ -8522,7 +8522,7 @@ SINA.lectures["anat1-forearm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/05.jpg",
+     "src": "files/slides/anat1-forearm/05.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 5
     }
@@ -8563,7 +8563,7 @@ SINA.lectures["anat1-forearm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/01.jpg",
+     "src": "files/slides/anat1-forearm/01.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 1
     }
@@ -8607,7 +8607,7 @@ SINA.lectures["anat1-forearm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/01.jpg",
+     "src": "files/slides/anat1-forearm/01.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 1
     }
@@ -8650,7 +8650,7 @@ SINA.lectures["anat1-forearm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/04.jpg",
+     "src": "files/slides/anat1-forearm/04.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 4
     }
@@ -8686,7 +8686,7 @@ SINA.lectures["anat1-forearm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/02.jpg",
+     "src": "files/slides/anat1-forearm/02.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 2
     }
@@ -8722,7 +8722,7 @@ SINA.lectures["anat1-forearm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/02.jpg",
+     "src": "files/slides/anat1-forearm/02.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 2
     }
@@ -8765,12 +8765,12 @@ SINA.lectures["anat1-forearm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/04.jpg",
+     "src": "files/slides/anat1-forearm/04.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 4
     },
     {
-     "src": "files/slides/anat1-forearm/05.jpg",
+     "src": "files/slides/anat1-forearm/05.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 5
     }
@@ -8806,7 +8806,7 @@ SINA.lectures["anat1-forearm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/03.jpg",
+     "src": "files/slides/anat1-forearm/03.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 3
     }
@@ -8842,12 +8842,12 @@ SINA.lectures["anat1-forearm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/03.jpg",
+     "src": "files/slides/anat1-forearm/03.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 3
     },
     {
-     "src": "files/slides/anat1-forearm/05.jpg",
+     "src": "files/slides/anat1-forearm/05.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 5
     }
@@ -8883,7 +8883,7 @@ SINA.lectures["anat1-forearm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/04.jpg",
+     "src": "files/slides/anat1-forearm/04.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 4
     }
@@ -8919,7 +8919,7 @@ SINA.lectures["anat1-forearm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/05.jpg",
+     "src": "files/slides/anat1-forearm/05.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 5
     }
@@ -8963,7 +8963,7 @@ SINA.lectures["anat1-forearm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/06.jpg",
+     "src": "files/slides/anat1-forearm/06.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 6
     }
@@ -8999,7 +8999,7 @@ SINA.lectures["anat1-forearm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/06.jpg",
+     "src": "files/slides/anat1-forearm/06.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 6
     }
@@ -9035,7 +9035,7 @@ SINA.lectures["anat1-forearm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/08.jpg",
+     "src": "files/slides/anat1-forearm/08.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 8
     }
@@ -9071,7 +9071,7 @@ SINA.lectures["anat1-forearm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/08.jpg",
+     "src": "files/slides/anat1-forearm/08.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 8
     }
@@ -9115,7 +9115,7 @@ SINA.lectures["anat1-forearm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/08.jpg",
+     "src": "files/slides/anat1-forearm/08.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 8
     }
@@ -9152,7 +9152,7 @@ SINA.lectures["anat1-forearm"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/pg10.jpg",
+     "src": "files/slides/anat1-forearm/pg10.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 10
     }
@@ -9187,7 +9187,7 @@ SINA.lectures["anat1-forearm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/08.jpg",
+     "src": "files/slides/anat1-forearm/08.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 8
     }
@@ -9285,7 +9285,7 @@ SINA.lectures["anat1-forearm"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/01.jpg",
+     "src": "files/slides/anat1-forearm/01.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 1
     }
@@ -9322,7 +9322,7 @@ SINA.lectures["anat1-forearm"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/01.jpg",
+     "src": "files/slides/anat1-forearm/01.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 1
     }
@@ -9359,7 +9359,7 @@ SINA.lectures["anat1-forearm"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/01.jpg",
+     "src": "files/slides/anat1-forearm/01.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 1
     }
@@ -9394,7 +9394,7 @@ SINA.lectures["anat1-forearm"] = {
    "answer": 0,
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/02.jpg",
+     "src": "files/slides/anat1-forearm/02.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 2
     }
@@ -9465,7 +9465,7 @@ SINA.lectures["anat1-forearm"] = {
    "answer": 1,
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/08.jpg",
+     "src": "files/slides/anat1-forearm/08.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 8
     }
@@ -9500,7 +9500,7 @@ SINA.lectures["anat1-forearm"] = {
    "answer": 0,
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/08.jpg",
+     "src": "files/slides/anat1-forearm/08.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 8
     }
@@ -9571,7 +9571,7 @@ SINA.lectures["anat1-forearm"] = {
    "answer": 0,
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/08.jpg",
+     "src": "files/slides/anat1-forearm/08.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 8
     }
@@ -9606,7 +9606,7 @@ SINA.lectures["anat1-forearm"] = {
    "answer": 0,
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/02.jpg",
+     "src": "files/slides/anat1-forearm/02.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 2
     }
@@ -9641,7 +9641,7 @@ SINA.lectures["anat1-forearm"] = {
    "answer": 3,
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/02.jpg",
+     "src": "files/slides/anat1-forearm/02.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 2
     }
@@ -9676,7 +9676,7 @@ SINA.lectures["anat1-forearm"] = {
    "answer": 3,
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/03.jpg",
+     "src": "files/slides/anat1-forearm/03.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 3
     }
@@ -9711,7 +9711,7 @@ SINA.lectures["anat1-forearm"] = {
    "answer": 2,
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/05.jpg",
+     "src": "files/slides/anat1-forearm/05.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 5
     }
@@ -9754,7 +9754,7 @@ SINA.lectures["anat1-forearm"] = {
    "multi": true,
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/pg07.jpg",
+     "src": "files/slides/anat1-forearm/pg07.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 7
     }
@@ -9789,7 +9789,7 @@ SINA.lectures["anat1-forearm"] = {
    "answer": 0,
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/05.jpg",
+     "src": "files/slides/anat1-forearm/05.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 5
     }
@@ -9824,7 +9824,7 @@ SINA.lectures["anat1-forearm"] = {
    "answer": 2,
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/08.jpg",
+     "src": "files/slides/anat1-forearm/08.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 8
     }
@@ -9885,7 +9885,7 @@ SINA.lectures["anat1-forearm"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/04.jpg",
+     "src": "files/slides/anat1-forearm/04.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 4
     }
@@ -9953,7 +9953,7 @@ SINA.lectures["anat1-forearm"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/07.jpg",
+     "src": "files/slides/anat1-forearm/07.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 7
     }
@@ -10039,7 +10039,7 @@ SINA.lectures["anat1-forearm"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-forearm/08.jpg",
+     "src": "files/slides/anat1-forearm/08.webp",
      "lec": "Topographic anatomy of the forearm",
      "n": 8
     }
@@ -10406,7 +10406,7 @@ SINA.lectures["anat1-hand-muscles"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-hand-muscles/02.jpg",
+     "src": "files/slides/anat1-hand-muscles/02.webp",
      "lec": "Muscular compartments of the hand",
      "n": 2
     }
@@ -10451,7 +10451,7 @@ SINA.lectures["anat1-hand-muscles"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-hand-muscles/01.jpg",
+     "src": "files/slides/anat1-hand-muscles/01.webp",
      "lec": "Muscular compartments of the hand",
      "n": 1
     }
@@ -10487,7 +10487,7 @@ SINA.lectures["anat1-hand-muscles"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-hand-muscles/01.jpg",
+     "src": "files/slides/anat1-hand-muscles/01.webp",
      "lec": "Muscular compartments of the hand",
      "n": 1
     }
@@ -10531,7 +10531,7 @@ SINA.lectures["anat1-hand-muscles"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-hand-muscles/01.jpg",
+     "src": "files/slides/anat1-hand-muscles/01.webp",
      "lec": "Muscular compartments of the hand",
      "n": 1
     }
@@ -10566,7 +10566,7 @@ SINA.lectures["anat1-hand-muscles"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-hand-muscles/02.jpg",
+     "src": "files/slides/anat1-hand-muscles/02.webp",
      "lec": "Muscular compartments of the hand",
      "n": 2
     }
@@ -10602,7 +10602,7 @@ SINA.lectures["anat1-hand-muscles"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-hand-muscles/02.jpg",
+     "src": "files/slides/anat1-hand-muscles/02.webp",
      "lec": "Muscular compartments of the hand",
      "n": 2
     }
@@ -10638,7 +10638,7 @@ SINA.lectures["anat1-hand-muscles"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-hand-muscles/02.jpg",
+     "src": "files/slides/anat1-hand-muscles/02.webp",
      "lec": "Muscular compartments of the hand",
      "n": 2
     }
@@ -10681,7 +10681,7 @@ SINA.lectures["anat1-hand-muscles"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-hand-muscles/02.jpg",
+     "src": "files/slides/anat1-hand-muscles/02.webp",
      "lec": "Muscular compartments of the hand",
      "n": 2
     }
@@ -10718,7 +10718,7 @@ SINA.lectures["anat1-hand-muscles"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-hand-muscles/01.jpg",
+     "src": "files/slides/anat1-hand-muscles/01.webp",
      "lec": "Muscular compartments of the hand",
      "n": 1
     }
@@ -10753,7 +10753,7 @@ SINA.lectures["anat1-hand-muscles"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-hand-muscles/02.jpg",
+     "src": "files/slides/anat1-hand-muscles/02.webp",
      "lec": "Muscular compartments of the hand",
      "n": 2
     }
@@ -10939,7 +10939,7 @@ SINA.lectures["anat1-hand-muscles"] = {
    "answer": 2,
    "slides": [
     {
-     "src": "files/slides/anat1-hand-muscles/01.jpg",
+     "src": "files/slides/anat1-hand-muscles/01.webp",
      "lec": "Muscular compartments of the hand",
      "n": 1
     }
@@ -10981,7 +10981,7 @@ SINA.lectures["anat1-hand-muscles"] = {
    "multi": true,
    "slides": [
     {
-     "src": "files/slides/anat1-hand-muscles/02.jpg",
+     "src": "files/slides/anat1-hand-muscles/02.webp",
      "lec": "Muscular compartments of the hand",
      "n": 2
     }
@@ -11023,7 +11023,7 @@ SINA.lectures["anat1-hand-muscles"] = {
    "multi": true,
    "slides": [
     {
-     "src": "files/slides/anat1-hand-muscles/01.jpg",
+     "src": "files/slides/anat1-hand-muscles/01.webp",
      "lec": "Muscular compartments of the hand",
      "n": 1
     }
@@ -11086,7 +11086,7 @@ SINA.lectures["anat1-hand-muscles"] = {
    "answer": 1,
    "slides": [
     {
-     "src": "files/slides/anat1-hand-muscles/02.jpg",
+     "src": "files/slides/anat1-hand-muscles/02.webp",
      "lec": "Muscular compartments of the hand",
      "n": 2
     }
@@ -11121,7 +11121,7 @@ SINA.lectures["anat1-hand-muscles"] = {
    "answer": 2,
    "slides": [
     {
-     "src": "files/slides/anat1-hand-muscles/02.jpg",
+     "src": "files/slides/anat1-hand-muscles/02.webp",
      "lec": "Muscular compartments of the hand",
      "n": 2
     }
@@ -11156,7 +11156,7 @@ SINA.lectures["anat1-hand-muscles"] = {
    "answer": 3,
    "slides": [
     {
-     "src": "files/slides/anat1-hand-muscles/01.jpg",
+     "src": "files/slides/anat1-hand-muscles/01.webp",
      "lec": "Muscular compartments of the hand",
      "n": 1
     }
@@ -11221,7 +11221,7 @@ SINA.lectures["anat1-hand-muscles"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-hand-muscles/01.jpg",
+     "src": "files/slides/anat1-hand-muscles/01.webp",
      "lec": "Muscular compartments of the hand",
      "n": 1
     }
@@ -11285,7 +11285,7 @@ SINA.lectures["anat1-hand-muscles"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-hand-muscles/02.jpg",
+     "src": "files/slides/anat1-hand-muscles/02.webp",
      "lec": "Muscular compartments of the hand",
      "n": 2
     }
@@ -11354,7 +11354,7 @@ SINA.lectures["anat1-hand-muscles"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-hand-muscles/01.jpg",
+     "src": "files/slides/anat1-hand-muscles/01.webp",
      "lec": "Muscular compartments of the hand",
      "n": 1
     }
@@ -11718,7 +11718,7 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-hand-vessels-nerves/03.jpg",
+     "src": "files/slides/anat1-hand-vessels-nerves/03.webp",
      "lec": "Vascularisation and innervation of the hand",
      "n": 3
     }
@@ -11760,7 +11760,7 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-hand-vessels-nerves/04.jpg",
+     "src": "files/slides/anat1-hand-vessels-nerves/04.webp",
      "lec": "Vascularisation and innervation of the hand",
      "n": 4
     }
@@ -11803,7 +11803,7 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-hand-vessels-nerves/01.jpg",
+     "src": "files/slides/anat1-hand-vessels-nerves/01.webp",
      "lec": "Vascularisation and innervation of the hand",
      "n": 1
     }
@@ -11839,7 +11839,7 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-hand-vessels-nerves/01.jpg",
+     "src": "files/slides/anat1-hand-vessels-nerves/01.webp",
      "lec": "Vascularisation and innervation of the hand",
      "n": 1
     }
@@ -11883,7 +11883,7 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-hand-vessels-nerves/02.jpg",
+     "src": "files/slides/anat1-hand-vessels-nerves/02.webp",
      "lec": "Vascularisation and innervation of the hand",
      "n": 2
     }
@@ -11919,7 +11919,7 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-hand-vessels-nerves/03.jpg",
+     "src": "files/slides/anat1-hand-vessels-nerves/03.webp",
      "lec": "Vascularisation and innervation of the hand",
      "n": 3
     }
@@ -11963,7 +11963,7 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-hand-vessels-nerves/03.jpg",
+     "src": "files/slides/anat1-hand-vessels-nerves/03.webp",
      "lec": "Vascularisation and innervation of the hand",
      "n": 3
     }
@@ -11999,7 +11999,7 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-hand-vessels-nerves/03.jpg",
+     "src": "files/slides/anat1-hand-vessels-nerves/03.webp",
      "lec": "Vascularisation and innervation of the hand",
      "n": 3
     }
@@ -12035,7 +12035,7 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-hand-vessels-nerves/03.jpg",
+     "src": "files/slides/anat1-hand-vessels-nerves/03.webp",
      "lec": "Vascularisation and innervation of the hand",
      "n": 3
     }
@@ -12071,12 +12071,12 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-hand-vessels-nerves/03.jpg",
+     "src": "files/slides/anat1-hand-vessels-nerves/03.webp",
      "lec": "Vascularisation and innervation of the hand",
      "n": 3
     },
     {
-     "src": "files/slides/anat1-hand-vessels-nerves/04.jpg",
+     "src": "files/slides/anat1-hand-vessels-nerves/04.webp",
      "lec": "Vascularisation and innervation of the hand",
      "n": 4
     }
@@ -12120,7 +12120,7 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-hand-vessels-nerves/04.jpg",
+     "src": "files/slides/anat1-hand-vessels-nerves/04.webp",
      "lec": "Vascularisation and innervation of the hand",
      "n": 4
     }
@@ -12164,7 +12164,7 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-hand-vessels-nerves/04.jpg",
+     "src": "files/slides/anat1-hand-vessels-nerves/04.webp",
      "lec": "Vascularisation and innervation of the hand",
      "n": 4
     }
@@ -12207,7 +12207,7 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-hand-vessels-nerves/04.jpg",
+     "src": "files/slides/anat1-hand-vessels-nerves/04.webp",
      "lec": "Vascularisation and innervation of the hand",
      "n": 4
     }
@@ -12243,7 +12243,7 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-hand-vessels-nerves/04.jpg",
+     "src": "files/slides/anat1-hand-vessels-nerves/04.webp",
      "lec": "Vascularisation and innervation of the hand",
      "n": 4
     }
@@ -12341,7 +12341,7 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-hand-vessels-nerves/02.jpg",
+     "src": "files/slides/anat1-hand-vessels-nerves/02.webp",
      "lec": "Vascularisation and innervation of the hand",
      "n": 2
     }
@@ -12378,7 +12378,7 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-hand-vessels-nerves/02.jpg",
+     "src": "files/slides/anat1-hand-vessels-nerves/02.webp",
      "lec": "Vascularisation and innervation of the hand",
      "n": 2
     }
@@ -12415,7 +12415,7 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-hand-vessels-nerves/03.jpg",
+     "src": "files/slides/anat1-hand-vessels-nerves/03.webp",
      "lec": "Vascularisation and innervation of the hand",
      "n": 3
     }
@@ -12488,7 +12488,7 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
    "multi": true,
    "slides": [
     {
-     "src": "files/slides/anat1-hand-vessels-nerves/02.jpg",
+     "src": "files/slides/anat1-hand-vessels-nerves/02.webp",
      "lec": "Vascularisation and innervation of the hand",
      "n": 2
     }
@@ -12523,7 +12523,7 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
    "answer": 2,
    "slides": [
     {
-     "src": "files/slides/anat1-hand-vessels-nerves/01.jpg",
+     "src": "files/slides/anat1-hand-vessels-nerves/01.webp",
      "lec": "Vascularisation and innervation of the hand",
      "n": 1
     }
@@ -12566,7 +12566,7 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
    "multi": true,
    "slides": [
     {
-     "src": "files/slides/anat1-hand-vessels-nerves/04.jpg",
+     "src": "files/slides/anat1-hand-vessels-nerves/04.webp",
      "lec": "Vascularisation and innervation of the hand",
      "n": 4
     }
@@ -12601,7 +12601,7 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/anat1-hand-vessels-nerves/01.jpg",
+     "src": "files/slides/anat1-hand-vessels-nerves/01.webp",
      "lec": "Vascularisation and innervation of the hand",
      "n": 1
     }
@@ -12665,7 +12665,7 @@ SINA.lectures["anat1-hand-vessels-nerves"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-hand-vessels-nerves/04.jpg",
+     "src": "files/slides/anat1-hand-vessels-nerves/04.webp",
      "lec": "Vascularisation and innervation of the hand",
      "n": 4
     }
@@ -13133,7 +13133,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/06.jpg",
+     "src": "files/slides/anat1-thorax-overview/06.webp",
      "lec": "Thorax part 1: overview",
      "n": 6
     }
@@ -13170,12 +13170,12 @@ SINA.lectures["anat1-thorax-overview"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/06.jpg",
+     "src": "files/slides/anat1-thorax-overview/06.webp",
      "lec": "Thorax part 1: overview",
      "n": 6
     },
     {
-     "src": "files/slides/anat1-thorax-overview/41.jpg",
+     "src": "files/slides/anat1-thorax-overview/41.webp",
      "lec": "Thorax part 1: overview",
      "n": 41
     }
@@ -13211,12 +13211,12 @@ SINA.lectures["anat1-thorax-overview"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/06.jpg",
+     "src": "files/slides/anat1-thorax-overview/06.webp",
      "lec": "Thorax part 1: overview",
      "n": 6
     },
     {
-     "src": "files/slides/anat1-thorax-overview/25.jpg",
+     "src": "files/slides/anat1-thorax-overview/25.webp",
      "lec": "Thorax part 1: overview",
      "n": 25
     }
@@ -13260,12 +13260,12 @@ SINA.lectures["anat1-thorax-overview"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/41.jpg",
+     "src": "files/slides/anat1-thorax-overview/41.webp",
      "lec": "Thorax part 1: overview",
      "n": 41
     },
     {
-     "src": "files/slides/anat1-thorax-overview/58.jpg",
+     "src": "files/slides/anat1-thorax-overview/58.webp",
      "lec": "Thorax part 1: overview",
      "n": 58
     }
@@ -13301,7 +13301,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/07.jpg",
+     "src": "files/slides/anat1-thorax-overview/07.webp",
      "lec": "Thorax part 1: overview",
      "n": 7
     }
@@ -13346,7 +13346,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/08.jpg",
+     "src": "files/slides/anat1-thorax-overview/08.webp",
      "lec": "Thorax part 1: overview",
      "n": 8
     }
@@ -13388,7 +13388,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/58.jpg",
+     "src": "files/slides/anat1-thorax-overview/58.webp",
      "lec": "Thorax part 1: overview",
      "n": 58
     }
@@ -13424,12 +13424,12 @@ SINA.lectures["anat1-thorax-overview"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/22.jpg",
+     "src": "files/slides/anat1-thorax-overview/22.webp",
      "lec": "Thorax part 1: overview",
      "n": 22
     },
     {
-     "src": "files/slides/anat1-thorax-overview/58.jpg",
+     "src": "files/slides/anat1-thorax-overview/58.webp",
      "lec": "Thorax part 1: overview",
      "n": 58
     }
@@ -13473,7 +13473,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/22.jpg",
+     "src": "files/slides/anat1-thorax-overview/22.webp",
      "lec": "Thorax part 1: overview",
      "n": 22
     }
@@ -13509,7 +13509,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/22.jpg",
+     "src": "files/slides/anat1-thorax-overview/22.webp",
      "lec": "Thorax part 1: overview",
      "n": 22
     }
@@ -13553,7 +13553,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/22.jpg",
+     "src": "files/slides/anat1-thorax-overview/22.webp",
      "lec": "Thorax part 1: overview",
      "n": 22
     }
@@ -13594,7 +13594,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/21.jpg",
+     "src": "files/slides/anat1-thorax-overview/21.webp",
      "lec": "Thorax part 1: overview",
      "n": 21
     }
@@ -13639,7 +13639,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/19.jpg",
+     "src": "files/slides/anat1-thorax-overview/19.webp",
      "lec": "Thorax part 1: overview",
      "n": 19
     }
@@ -13683,7 +13683,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/17.jpg",
+     "src": "files/slides/anat1-thorax-overview/17.webp",
      "lec": "Thorax part 1: overview",
      "n": 17
     }
@@ -13718,7 +13718,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/17.jpg",
+     "src": "files/slides/anat1-thorax-overview/17.webp",
      "lec": "Thorax part 1: overview",
      "n": 17
     }
@@ -13761,7 +13761,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/10.jpg",
+     "src": "files/slides/anat1-thorax-overview/10.webp",
      "lec": "Thorax part 1: overview",
      "n": 10
     }
@@ -13797,7 +13797,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/30.jpg",
+     "src": "files/slides/anat1-thorax-overview/30.webp",
      "lec": "Thorax part 1: overview",
      "n": 30
     }
@@ -13842,7 +13842,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/30.jpg",
+     "src": "files/slides/anat1-thorax-overview/30.webp",
      "lec": "Thorax part 1: overview",
      "n": 30
     }
@@ -13877,7 +13877,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/30.jpg",
+     "src": "files/slides/anat1-thorax-overview/30.webp",
      "lec": "Thorax part 1: overview",
      "n": 30
     }
@@ -13913,12 +13913,12 @@ SINA.lectures["anat1-thorax-overview"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/13.jpg",
+     "src": "files/slides/anat1-thorax-overview/13.webp",
      "lec": "Thorax part 1: overview",
      "n": 13
     },
     {
-     "src": "files/slides/anat1-thorax-overview/30.jpg",
+     "src": "files/slides/anat1-thorax-overview/30.webp",
      "lec": "Thorax part 1: overview",
      "n": 30
     }
@@ -13961,7 +13961,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/10.jpg",
+     "src": "files/slides/anat1-thorax-overview/10.webp",
      "lec": "Thorax part 1: overview",
      "n": 10
     }
@@ -14002,7 +14002,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/50.jpg",
+     "src": "files/slides/anat1-thorax-overview/50.webp",
      "lec": "Thorax part 1: overview",
      "n": 50
     }
@@ -14038,7 +14038,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/24.jpg",
+     "src": "files/slides/anat1-thorax-overview/24.webp",
      "lec": "Thorax part 1: overview",
      "n": 24
     }
@@ -14073,7 +14073,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/26.jpg",
+     "src": "files/slides/anat1-thorax-overview/26.webp",
      "lec": "Thorax part 1: overview",
      "n": 26
     }
@@ -14117,7 +14117,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/59.jpg",
+     "src": "files/slides/anat1-thorax-overview/59.webp",
      "lec": "Thorax part 1: overview",
      "n": 59
     }
@@ -14153,7 +14153,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/28.jpg",
+     "src": "files/slides/anat1-thorax-overview/28.webp",
      "lec": "Thorax part 1: overview",
      "n": 28
     }
@@ -14196,7 +14196,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/28.jpg",
+     "src": "files/slides/anat1-thorax-overview/28.webp",
      "lec": "Thorax part 1: overview",
      "n": 28
     }
@@ -14241,7 +14241,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/27.jpg",
+     "src": "files/slides/anat1-thorax-overview/27.webp",
      "lec": "Thorax part 1: overview",
      "n": 27
     }
@@ -14281,7 +14281,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/29.jpg",
+     "src": "files/slides/anat1-thorax-overview/29.webp",
      "lec": "Thorax part 1: overview",
      "n": 29
     }
@@ -14356,7 +14356,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/50.jpg",
+     "src": "files/slides/anat1-thorax-overview/50.webp",
      "lec": "Thorax part 1: overview",
      "n": 50
     }
@@ -14392,7 +14392,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/44.jpg",
+     "src": "files/slides/anat1-respiratory/44.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 44
     }
@@ -14436,7 +14436,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/52.jpg",
+     "src": "files/slides/anat1-thorax-overview/52.webp",
      "lec": "Thorax part 1: overview",
      "n": 52
     }
@@ -14480,7 +14480,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/49.jpg",
+     "src": "files/slides/anat1-thorax-overview/49.webp",
      "lec": "Thorax part 1: overview",
      "n": 49
     }
@@ -14522,7 +14522,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/58.jpg",
+     "src": "files/slides/anat1-thorax-overview/58.webp",
      "lec": "Thorax part 1: overview",
      "n": 58
     }
@@ -14732,7 +14732,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/30.jpg",
+     "src": "files/slides/anat1-thorax-overview/30.webp",
      "lec": "Thorax part 1: overview",
      "n": 30
     }
@@ -14796,7 +14796,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/49.jpg",
+     "src": "files/slides/anat1-thorax-overview/49.webp",
      "lec": "Thorax part 1: overview",
      "n": 49
     }
@@ -14882,7 +14882,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/06.jpg",
+     "src": "files/slides/anat1-thorax-overview/06.webp",
      "lec": "Thorax part 1: overview",
      "n": 6
     }
@@ -14911,7 +14911,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/07.jpg",
+     "src": "files/slides/anat1-thorax-overview/07.webp",
      "lec": "Thorax part 1: overview",
      "n": 7
     }
@@ -14945,7 +14945,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/17.jpg",
+     "src": "files/slides/anat1-thorax-overview/17.webp",
      "lec": "Thorax part 1: overview",
      "n": 17
     }
@@ -14979,7 +14979,7 @@ SINA.lectures["anat1-thorax-overview"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-overview/22.jpg",
+     "src": "files/slides/anat1-thorax-overview/22.webp",
      "lec": "Thorax part 1: overview",
      "n": 22
     }
@@ -15372,7 +15372,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/15.jpg",
+     "src": "files/slides/anat1-thorax-osteology/15.webp",
      "lec": "Thorax part 2: osteology",
      "n": 15
     }
@@ -15421,7 +15421,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/15.jpg",
+     "src": "files/slides/anat1-thorax-osteology/15.webp",
      "lec": "Thorax part 2: osteology",
      "n": 15
     }
@@ -15462,7 +15462,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/15.jpg",
+     "src": "files/slides/anat1-thorax-osteology/15.webp",
      "lec": "Thorax part 2: osteology",
      "n": 15
     }
@@ -15506,12 +15506,12 @@ SINA.lectures["anat1-thorax-osteology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/06.jpg",
+     "src": "files/slides/anat1-thorax-osteology/06.webp",
      "lec": "Thorax part 2: osteology",
      "n": 6
     },
     {
-     "src": "files/slides/anat1-thorax-osteology/15.jpg",
+     "src": "files/slides/anat1-thorax-osteology/15.webp",
      "lec": "Thorax part 2: osteology",
      "n": 15
     }
@@ -15555,7 +15555,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/15.jpg",
+     "src": "files/slides/anat1-thorax-osteology/15.webp",
      "lec": "Thorax part 2: osteology",
      "n": 15
     }
@@ -15628,7 +15628,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/06.jpg",
+     "src": "files/slides/anat1-thorax-osteology/06.webp",
      "lec": "Thorax part 2: osteology",
      "n": 6
     }
@@ -15701,7 +15701,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/21.jpg",
+     "src": "files/slides/anat1-thorax-osteology/21.webp",
      "lec": "Thorax part 2: osteology",
      "n": 21
     }
@@ -15750,7 +15750,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/19.jpg",
+     "src": "files/slides/anat1-thorax-osteology/19.webp",
      "lec": "Thorax part 2: osteology",
      "n": 19
     }
@@ -15786,7 +15786,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/19.jpg",
+     "src": "files/slides/anat1-thorax-osteology/19.webp",
      "lec": "Thorax part 2: osteology",
      "n": 19
     }
@@ -15823,7 +15823,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/20.jpg",
+     "src": "files/slides/anat1-thorax-osteology/20.webp",
      "lec": "Thorax part 2: osteology",
      "n": 20
     }
@@ -15866,7 +15866,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/21.jpg",
+     "src": "files/slides/anat1-thorax-osteology/21.webp",
      "lec": "Thorax part 2: osteology",
      "n": 21
     }
@@ -15902,7 +15902,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/21.jpg",
+     "src": "files/slides/anat1-thorax-osteology/21.webp",
      "lec": "Thorax part 2: osteology",
      "n": 21
     }
@@ -15938,12 +15938,12 @@ SINA.lectures["anat1-thorax-osteology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/21.jpg",
+     "src": "files/slides/anat1-thorax-osteology/21.webp",
      "lec": "Thorax part 2: osteology",
      "n": 21
     },
     {
-     "src": "files/slides/anat1-thorax-osteology/25.jpg",
+     "src": "files/slides/anat1-thorax-osteology/25.webp",
      "lec": "Thorax part 2: osteology",
      "n": 25
     }
@@ -15987,7 +15987,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/22.jpg",
+     "src": "files/slides/anat1-thorax-osteology/22.webp",
      "lec": "Thorax part 2: osteology",
      "n": 22
     }
@@ -16023,7 +16023,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/22.jpg",
+     "src": "files/slides/anat1-thorax-osteology/22.webp",
      "lec": "Thorax part 2: osteology",
      "n": 22
     }
@@ -16059,12 +16059,12 @@ SINA.lectures["anat1-thorax-osteology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/21.jpg",
+     "src": "files/slides/anat1-thorax-osteology/21.webp",
      "lec": "Thorax part 2: osteology",
      "n": 21
     },
     {
-     "src": "files/slides/anat1-thorax-osteology/22.jpg",
+     "src": "files/slides/anat1-thorax-osteology/22.webp",
      "lec": "Thorax part 2: osteology",
      "n": 22
     }
@@ -16100,7 +16100,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/25.jpg",
+     "src": "files/slides/anat1-thorax-osteology/25.webp",
      "lec": "Thorax part 2: osteology",
      "n": 25
     }
@@ -16136,7 +16136,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/25.jpg",
+     "src": "files/slides/anat1-thorax-osteology/25.webp",
      "lec": "Thorax part 2: osteology",
      "n": 25
     }
@@ -16180,7 +16180,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/25.jpg",
+     "src": "files/slides/anat1-thorax-osteology/25.webp",
      "lec": "Thorax part 2: osteology",
      "n": 25
     }
@@ -16224,7 +16224,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/13.jpg",
+     "src": "files/slides/anat1-thorax-osteology/13.webp",
      "lec": "Thorax part 2: osteology",
      "n": 13
     }
@@ -16317,7 +16317,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/28.jpg",
+     "src": "files/slides/anat1-thorax-osteology/28.webp",
      "lec": "Thorax part 2: osteology",
      "n": 28
     }
@@ -16353,7 +16353,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/28.jpg",
+     "src": "files/slides/anat1-thorax-osteology/28.webp",
      "lec": "Thorax part 2: osteology",
      "n": 28
     }
@@ -16389,7 +16389,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/31.jpg",
+     "src": "files/slides/anat1-thorax-osteology/31.webp",
      "lec": "Thorax part 2: osteology",
      "n": 31
     }
@@ -16433,7 +16433,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/29.jpg",
+     "src": "files/slides/anat1-thorax-osteology/29.webp",
      "lec": "Thorax part 2: osteology",
      "n": 29
     }
@@ -16476,7 +16476,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/33.jpg",
+     "src": "files/slides/anat1-thorax-osteology/33.webp",
      "lec": "Thorax part 2: osteology",
      "n": 33
     }
@@ -16512,12 +16512,12 @@ SINA.lectures["anat1-thorax-osteology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/37.jpg",
+     "src": "files/slides/anat1-thorax-osteology/37.webp",
      "lec": "Thorax part 2: osteology",
      "n": 37
     },
     {
-     "src": "files/slides/anat1-thorax-osteology/21.jpg",
+     "src": "files/slides/anat1-thorax-osteology/21.webp",
      "lec": "Thorax part 2: osteology",
      "n": 21
     }
@@ -16553,12 +16553,12 @@ SINA.lectures["anat1-thorax-osteology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/33.jpg",
+     "src": "files/slides/anat1-thorax-osteology/33.webp",
      "lec": "Thorax part 2: osteology",
      "n": 33
     },
     {
-     "src": "files/slides/anat1-thorax-osteology/37.jpg",
+     "src": "files/slides/anat1-thorax-osteology/37.webp",
      "lec": "Thorax part 2: osteology",
      "n": 37
     }
@@ -16602,7 +16602,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/37.jpg",
+     "src": "files/slides/anat1-thorax-osteology/37.webp",
      "lec": "Thorax part 2: osteology",
      "n": 37
     }
@@ -16726,7 +16726,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/25.jpg",
+     "src": "files/slides/anat1-thorax-osteology/25.webp",
      "lec": "Thorax part 2: osteology",
      "n": 25
     }
@@ -16791,7 +16791,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/19.jpg",
+     "src": "files/slides/anat1-thorax-osteology/19.webp",
      "lec": "Thorax part 2: osteology",
      "n": 19
     }
@@ -16912,7 +16912,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/22.jpg",
+     "src": "files/slides/anat1-thorax-osteology/22.webp",
      "lec": "Thorax part 2: osteology",
      "n": 22
     }
@@ -16993,7 +16993,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/21.jpg",
+     "src": "files/slides/anat1-thorax-osteology/21.webp",
      "lec": "Thorax part 2: osteology",
      "n": 21
     }
@@ -17027,7 +17027,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/33.jpg",
+     "src": "files/slides/anat1-thorax-osteology/33.webp",
      "lec": "Thorax part 2: osteology",
      "n": 33
     }
@@ -17056,7 +17056,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/21.jpg",
+     "src": "files/slides/anat1-thorax-osteology/21.webp",
      "lec": "Thorax part 2: osteology",
      "n": 21
     }
@@ -17090,12 +17090,12 @@ SINA.lectures["anat1-thorax-osteology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/15.jpg",
+     "src": "files/slides/anat1-thorax-osteology/15.webp",
      "lec": "Thorax part 2: osteology",
      "n": 15
     },
     {
-     "src": "files/slides/anat1-thorax-osteology/06.jpg",
+     "src": "files/slides/anat1-thorax-osteology/06.webp",
      "lec": "Thorax part 2: osteology",
      "n": 6
     }
@@ -17129,7 +17129,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/15.jpg",
+     "src": "files/slides/anat1-thorax-osteology/15.webp",
      "lec": "Thorax part 2: osteology",
      "n": 15
     }
@@ -17163,7 +17163,7 @@ SINA.lectures["anat1-thorax-osteology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-osteology/22.jpg",
+     "src": "files/slides/anat1-thorax-osteology/22.webp",
      "lec": "Thorax part 2: osteology",
      "n": 22
     }
@@ -17549,12 +17549,12 @@ SINA.lectures["anat1-thorax-myology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/11.jpg",
+     "src": "files/slides/anat1-thorax-myology/11.webp",
      "lec": "Thorax part 3: myology",
      "n": 11
     },
     {
-     "src": "files/slides/anat1-thorax-myology/12.jpg",
+     "src": "files/slides/anat1-thorax-myology/12.webp",
      "lec": "Thorax part 3: myology",
      "n": 12
     }
@@ -17598,12 +17598,12 @@ SINA.lectures["anat1-thorax-myology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/05.jpg",
+     "src": "files/slides/anat1-thorax-myology/05.webp",
      "lec": "Thorax part 3: myology",
      "n": 5
     },
     {
-     "src": "files/slides/anat1-thorax-myology/07.jpg",
+     "src": "files/slides/anat1-thorax-myology/07.webp",
      "lec": "Thorax part 3: myology",
      "n": 7
     }
@@ -17639,7 +17639,7 @@ SINA.lectures["anat1-thorax-myology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/07.jpg",
+     "src": "files/slides/anat1-thorax-myology/07.webp",
      "lec": "Thorax part 3: myology",
      "n": 7
     }
@@ -17683,12 +17683,12 @@ SINA.lectures["anat1-thorax-myology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/05.jpg",
+     "src": "files/slides/anat1-thorax-myology/05.webp",
      "lec": "Thorax part 3: myology",
      "n": 5
     },
     {
-     "src": "files/slides/anat1-thorax-myology/07.jpg",
+     "src": "files/slides/anat1-thorax-myology/07.webp",
      "lec": "Thorax part 3: myology",
      "n": 7
     }
@@ -17726,12 +17726,12 @@ SINA.lectures["anat1-thorax-myology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/05.jpg",
+     "src": "files/slides/anat1-thorax-myology/05.webp",
      "lec": "Thorax part 3: myology",
      "n": 5
     },
     {
-     "src": "files/slides/anat1-thorax-myology/07.jpg",
+     "src": "files/slides/anat1-thorax-myology/07.webp",
      "lec": "Thorax part 3: myology",
      "n": 7
     }
@@ -17782,7 +17782,7 @@ SINA.lectures["anat1-thorax-myology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/07.jpg",
+     "src": "files/slides/anat1-thorax-myology/07.webp",
      "lec": "Thorax part 3: myology",
      "n": 7
     }
@@ -17826,7 +17826,7 @@ SINA.lectures["anat1-thorax-myology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/05.jpg",
+     "src": "files/slides/anat1-thorax-myology/05.webp",
      "lec": "Thorax part 3: myology",
      "n": 5
     }
@@ -17862,7 +17862,7 @@ SINA.lectures["anat1-thorax-myology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/26.jpg",
+     "src": "files/slides/anat1-thorax-myology/26.webp",
      "lec": "Thorax part 3: myology",
      "n": 26
     }
@@ -17898,7 +17898,7 @@ SINA.lectures["anat1-thorax-myology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/23.jpg",
+     "src": "files/slides/anat1-thorax-myology/23.webp",
      "lec": "Thorax part 3: myology",
      "n": 23
     }
@@ -17943,7 +17943,7 @@ SINA.lectures["anat1-thorax-myology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/10.jpg",
+     "src": "files/slides/anat1-thorax-myology/10.webp",
      "lec": "Thorax part 3: myology",
      "n": 10
     }
@@ -17979,7 +17979,7 @@ SINA.lectures["anat1-thorax-myology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/20.jpg",
+     "src": "files/slides/anat1-thorax-myology/20.webp",
      "lec": "Thorax part 3: myology",
      "n": 20
     }
@@ -18022,7 +18022,7 @@ SINA.lectures["anat1-thorax-myology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/11.jpg",
+     "src": "files/slides/anat1-thorax-myology/11.webp",
      "lec": "Thorax part 3: myology",
      "n": 11
     }
@@ -18058,7 +18058,7 @@ SINA.lectures["anat1-thorax-myology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/12.jpg",
+     "src": "files/slides/anat1-thorax-myology/12.webp",
      "lec": "Thorax part 3: myology",
      "n": 12
     }
@@ -18094,7 +18094,7 @@ SINA.lectures["anat1-thorax-myology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/12.jpg",
+     "src": "files/slides/anat1-thorax-myology/12.webp",
      "lec": "Thorax part 3: myology",
      "n": 12
     }
@@ -18137,12 +18137,12 @@ SINA.lectures["anat1-thorax-myology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/11.jpg",
+     "src": "files/slides/anat1-thorax-myology/11.webp",
      "lec": "Thorax part 3: myology",
      "n": 11
     },
     {
-     "src": "files/slides/anat1-thorax-myology/12.jpg",
+     "src": "files/slides/anat1-thorax-myology/12.webp",
      "lec": "Thorax part 3: myology",
      "n": 12
     }
@@ -18188,7 +18188,7 @@ SINA.lectures["anat1-thorax-myology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/23.jpg",
+     "src": "files/slides/anat1-thorax-myology/23.webp",
      "lec": "Thorax part 3: myology",
      "n": 23
     }
@@ -18229,7 +18229,7 @@ SINA.lectures["anat1-thorax-myology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/23.jpg",
+     "src": "files/slides/anat1-thorax-myology/23.webp",
      "lec": "Thorax part 3: myology",
      "n": 23
     }
@@ -18265,7 +18265,7 @@ SINA.lectures["anat1-thorax-myology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/23.jpg",
+     "src": "files/slides/anat1-thorax-myology/23.webp",
      "lec": "Thorax part 3: myology",
      "n": 23
     }
@@ -18301,7 +18301,7 @@ SINA.lectures["anat1-thorax-myology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/24.jpg",
+     "src": "files/slides/anat1-thorax-myology/24.webp",
      "lec": "Thorax part 3: myology",
      "n": 24
     }
@@ -18342,7 +18342,7 @@ SINA.lectures["anat1-thorax-myology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/24.jpg",
+     "src": "files/slides/anat1-thorax-myology/24.webp",
      "lec": "Thorax part 3: myology",
      "n": 24
     }
@@ -18386,7 +18386,7 @@ SINA.lectures["anat1-thorax-myology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/24.jpg",
+     "src": "files/slides/anat1-thorax-myology/24.webp",
      "lec": "Thorax part 3: myology",
      "n": 24
     }
@@ -18429,7 +18429,7 @@ SINA.lectures["anat1-thorax-myology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/25.jpg",
+     "src": "files/slides/anat1-thorax-myology/25.webp",
      "lec": "Thorax part 3: myology",
      "n": 25
     }
@@ -18472,7 +18472,7 @@ SINA.lectures["anat1-thorax-myology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/26.jpg",
+     "src": "files/slides/anat1-thorax-myology/26.webp",
      "lec": "Thorax part 3: myology",
      "n": 26
     }
@@ -18516,7 +18516,7 @@ SINA.lectures["anat1-thorax-myology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/27.jpg",
+     "src": "files/slides/anat1-thorax-myology/27.webp",
      "lec": "Thorax part 3: myology",
      "n": 27
     }
@@ -18552,7 +18552,7 @@ SINA.lectures["anat1-thorax-myology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/27.jpg",
+     "src": "files/slides/anat1-thorax-myology/27.webp",
      "lec": "Thorax part 3: myology",
      "n": 27
     }
@@ -18588,7 +18588,7 @@ SINA.lectures["anat1-thorax-myology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/27.jpg",
+     "src": "files/slides/anat1-thorax-myology/27.webp",
      "lec": "Thorax part 3: myology",
      "n": 27
     }
@@ -18630,7 +18630,7 @@ SINA.lectures["anat1-thorax-myology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/28.jpg",
+     "src": "files/slides/anat1-thorax-myology/28.webp",
      "lec": "Thorax part 3: myology",
      "n": 28
     }
@@ -18666,7 +18666,7 @@ SINA.lectures["anat1-thorax-myology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/28.jpg",
+     "src": "files/slides/anat1-thorax-myology/28.webp",
      "lec": "Thorax part 3: myology",
      "n": 28
     }
@@ -18704,7 +18704,7 @@ SINA.lectures["anat1-thorax-myology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/25.jpg",
+     "src": "files/slides/anat1-thorax-myology/25.webp",
      "lec": "Thorax part 3: myology",
      "n": 25
     }
@@ -18801,7 +18801,7 @@ SINA.lectures["anat1-thorax-myology"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/23.jpg",
+     "src": "files/slides/anat1-thorax-myology/23.webp",
      "lec": "Thorax part 3: myology",
      "n": 23
     }
@@ -18964,7 +18964,7 @@ SINA.lectures["anat1-thorax-myology"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/26.jpg",
+     "src": "files/slides/anat1-thorax-myology/26.webp",
      "lec": "Thorax part 3: myology",
      "n": 26
     }
@@ -19028,7 +19028,7 @@ SINA.lectures["anat1-thorax-myology"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/11.jpg",
+     "src": "files/slides/anat1-thorax-myology/11.webp",
      "lec": "Thorax part 3: myology",
      "n": 11
     }
@@ -19057,12 +19057,12 @@ SINA.lectures["anat1-thorax-myology"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-myology/05.jpg",
+     "src": "files/slides/anat1-thorax-myology/05.webp",
      "lec": "Thorax part 3: myology",
      "n": 5
     },
     {
-     "src": "files/slides/anat1-thorax-myology/07.jpg",
+     "src": "files/slides/anat1-thorax-myology/07.webp",
      "lec": "Thorax part 3: myology",
      "n": 7
     }
@@ -19436,7 +19436,7 @@ SINA.lectures["anat1-thorax-walls"] = {
    "why": "Small collections of smooth muscle at the base of the nipple can erect it during breastfeeding or sexual arousal. The nipple sits on the anterior surface of the breast, ringed by the hyperpigmented areola.",
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/26.jpg",
+     "src": "files/slides/anat1-thorax-walls/26.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 26
     }
@@ -19472,7 +19472,7 @@ SINA.lectures["anat1-thorax-walls"] = {
    "why": "The middle part of each rib sags below its two ends, so raising that part swings it outward and widens the thorax laterally, like a bucket handle.",
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/34.jpg",
+     "src": "files/slides/anat1-thorax-walls/34.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 34
     }
@@ -19514,7 +19514,7 @@ SINA.lectures["anat1-thorax-walls"] = {
    "why": "Most breast adenocarcinomas are lactiferous duct carcinomas that begin as painless masses, most commonly in the upper lateral quadrant, the part that drains to the axillary nodes.",
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/30.jpg",
+     "src": "files/slides/anat1-thorax-walls/30.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 30
     }
@@ -19552,7 +19552,7 @@ SINA.lectures["anat1-thorax-walls"] = {
    "why": "The musculophrenic artery, the lateral terminal branch of the internal thoracic artery, supplies the pericardium, the diaphragm and the muscles of the abdominal wall, besides the anterior intercostal arteries of spaces 7 to 9.",
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/16.jpg",
+     "src": "files/slides/anat1-thorax-walls/16.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 16
     }
@@ -19588,7 +19588,7 @@ SINA.lectures["anat1-thorax-walls"] = {
    "why": "The internal thoracic vein accompanies its artery on the inner surface of the rib cage just lateral to the sternum and empties into the brachiocephalic vein.",
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/19.jpg",
+     "src": "files/slides/anat1-thorax-walls/19.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 19
     }
@@ -19623,7 +19623,7 @@ SINA.lectures["anat1-thorax-walls"] = {
    "why": "The intercostal nerves come from the ventral rami of the first 11 thoracic spinal nerves, one per intercostal space; T12 has no space below it and runs under rib 12 as the subcostal nerve.",
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/13.jpg",
+     "src": "files/slides/anat1-thorax-walls/13.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 13
     }
@@ -19665,7 +19665,7 @@ SINA.lectures["anat1-thorax-walls"] = {
    "why": "Intercostal nerves are named by their spinal nerve: the right fifth comes from the ventral ramus of T5 and runs through the right fifth intercostal space, below rib 5, partly covered by that rib's costal groove.",
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/13.jpg",
+     "src": "files/slides/anat1-thorax-walls/13.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 13
     }
@@ -19703,7 +19703,7 @@ SINA.lectures["anat1-thorax-walls"] = {
    "why": "Each intercostal nerve gives anterior and lateral cutaneous branches, which are sensory, and muscular branches, which are motor.",
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/13.jpg",
+     "src": "files/slides/anat1-thorax-walls/13.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 13
     }
@@ -19745,12 +19745,12 @@ SINA.lectures["anat1-thorax-walls"] = {
    "why": "The internal thoracic artery branches from the subclavian artery and descends on the inner surface of the cage just lateral to the sternum, giving the anterior intercostal arteries of the upper spaces.",
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/15.jpg",
+     "src": "files/slides/anat1-thorax-walls/15.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 15
     },
     {
-     "src": "files/slides/anat1-thorax-walls/16.jpg",
+     "src": "files/slides/anat1-thorax-walls/16.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 16
     }
@@ -19788,12 +19788,12 @@ SINA.lectures["anat1-thorax-walls"] = {
    "why": "Only the first two posterior intercostal arteries come from the superior, or supreme, intercostal artery of the costocervical trunk; all the remaining ones arise from the thoracic aorta.",
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/15.jpg",
+     "src": "files/slides/anat1-thorax-walls/15.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 15
     },
     {
-     "src": "files/slides/anat1-thorax-walls/17.jpg",
+     "src": "files/slides/anat1-thorax-walls/17.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 17
     }
@@ -19829,12 +19829,12 @@ SINA.lectures["anat1-thorax-walls"] = {
    "why": "The internal thoracic artery gives the anterior intercostal arteries of the upper wall; its lateral terminal branch, the musculophrenic artery, follows the costal arch and gives two anterior intercostal arteries in each of spaces 7 to 9.",
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/15.jpg",
+     "src": "files/slides/anat1-thorax-walls/15.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 15
     },
     {
-     "src": "files/slides/anat1-thorax-walls/16.jpg",
+     "src": "files/slides/anat1-thorax-walls/16.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 16
     }
@@ -19876,7 +19876,7 @@ SINA.lectures["anat1-thorax-walls"] = {
    "why": "The musculophrenic artery is the lateral terminal branch: it follows the costal arch on the inner surface of the costal cartilages, perforates the diaphragm and ends near the 10th space, meeting the deep circumflex iliac artery. The superior epigastric artery is the medial branch: it descends on the deep surface of rectus abdominis in the rectus sheath to meet the inferior epigastric artery.",
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/16.jpg",
+     "src": "files/slides/anat1-thorax-walls/16.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 16
     }
@@ -19920,7 +19920,7 @@ SINA.lectures["anat1-thorax-walls"] = {
    "why": "The anterior perforating branches of the internal thoracic artery pierce the internal intercostal muscles of the upper spaces with the anterior cutaneous nerves, supply part of pectoralis major and the skin, and the second to fourth give the medial mammary branches.",
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/16.jpg",
+     "src": "files/slides/anat1-thorax-walls/16.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 16
     }
@@ -19960,7 +19960,7 @@ SINA.lectures["anat1-thorax-walls"] = {
    "why": "The subcostal artery is the last segmental branch of the thoracic aorta in series with the posterior intercostals; it travels anteriorly below the 12th rib.",
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/17.jpg",
+     "src": "files/slides/anat1-thorax-walls/17.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 17
     }
@@ -20002,12 +20002,12 @@ SINA.lectures["anat1-thorax-walls"] = {
    "why": "Posterior intercostal veins run with their arteries between the internal and innermost intercostals; the upper two drain into the brachiocephalic veins and the nine lowest into the azygos system, which ends in the superior vena cava.",
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/19.jpg",
+     "src": "files/slides/anat1-thorax-walls/19.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 19
     },
     {
-     "src": "files/slides/anat1-thorax-walls/21.jpg",
+     "src": "files/slides/anat1-thorax-walls/21.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 21
     }
@@ -20045,7 +20045,7 @@ SINA.lectures["anat1-thorax-walls"] = {
    "why": "Anterior intercostal veins accompany the anterior intercostal arteries between the internal and innermost intercostal muscles and are tributaries of the musculophrenic and internal thoracic veins.",
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/19.jpg",
+     "src": "files/slides/anat1-thorax-walls/19.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 19
     }
@@ -20088,7 +20088,7 @@ SINA.lectures["anat1-thorax-walls"] = {
    "why": "Parasternal, or internal thoracic, nodes lie along the internal thoracic artery; they receive lymph from the medial breast, intercostal spaces, diaphragm and supraumbilical abdominal wall and drain into the junction of the internal jugular and subclavian veins.",
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/22.jpg",
+     "src": "files/slides/anat1-thorax-walls/22.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 22
     }
@@ -20126,7 +20126,7 @@ SINA.lectures["anat1-thorax-walls"] = {
    "why": "The intercostal nodes lie near the heads of the ribs, receive lymph from the intercostal spaces and parietal pleura, and drain into the cisterna chyli or the thoracic duct.",
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/22.jpg",
+     "src": "files/slides/anat1-thorax-walls/22.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 22
     }
@@ -20162,7 +20162,7 @@ SINA.lectures["anat1-thorax-walls"] = {
    "why": "Phrenic nodes lie on the surface of the diaphragm, receive lymph from the pericardium, diaphragm and liver, and drain into the mediastinal nodes.",
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/22.jpg",
+     "src": "files/slides/anat1-thorax-walls/22.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 22
     }
@@ -20204,12 +20204,12 @@ SINA.lectures["anat1-thorax-walls"] = {
    "why": "The mammary gland lies within the superficial fascia, wrapped in fat that sets the breast's size and shape. The breast rests on the deep fascia of pectoralis major and serratus anterior, separated from it by the loose retromammary space; an axillary tail runs superolaterally along the inferior border of pectoralis major into the axilla. It spans from the sternum to the midaxillary line.",
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/23.jpg",
+     "src": "files/slides/anat1-thorax-walls/23.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 23
     },
     {
-     "src": "files/slides/anat1-thorax-walls/25.jpg",
+     "src": "files/slides/anat1-thorax-walls/25.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 25
     }
@@ -20253,7 +20253,7 @@ SINA.lectures["anat1-thorax-walls"] = {
    "why": "Each gland has 15 to 20 radial lobes, each drained by a lactiferous duct opening onto the nipple. Suspensory, or Cooper's, ligaments separate the lobes and attach between the dermis and the deep layer of the superficial fascia to support the breast. In pregnancy the areolar sebaceous glands enlarge into tubercles as the areola darkens.",
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/25.jpg",
+     "src": "files/slides/anat1-thorax-walls/25.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 25
     }
@@ -20310,7 +20310,7 @@ SINA.lectures["anat1-thorax-walls"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/22.jpg",
+     "src": "files/slides/anat1-thorax-walls/22.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 22
     }
@@ -20354,7 +20354,7 @@ SINA.lectures["anat1-thorax-walls"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/22.jpg",
+     "src": "files/slides/anat1-thorax-walls/22.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 22
     }
@@ -20373,7 +20373,7 @@ SINA.lectures["anat1-thorax-walls"] = {
    "why": "The lateral breast is drained by the lateral thoracic and intercostal veins, matching its arteries, the lateral thoracic and the posterior intercostal mammary branches; the medial breast drains to the internal thoracic veins.",
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/29.jpg",
+     "src": "files/slides/anat1-thorax-walls/29.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 29
     }
@@ -20434,7 +20434,7 @@ SINA.lectures["anat1-thorax-walls"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/30.jpg",
+     "src": "files/slides/anat1-thorax-walls/30.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 30
     }
@@ -20459,12 +20459,12 @@ SINA.lectures["anat1-thorax-walls"] = {
    "why": "The slides do not classify the gland; standard anatomy: the mammary gland is an exocrine gland of the skin, a modified apocrine sweat gland, and the breast is a secondary sex characteristic. On the slides the breast is secretory glandular tissue in the superficial fascia, surrounded by adipose tissue that sets its size and shape.",
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/23.jpg",
+     "src": "files/slides/anat1-thorax-walls/23.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 23
     },
     {
-     "src": "files/slides/anat1-thorax-walls/25.jpg",
+     "src": "files/slides/anat1-thorax-walls/25.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 25
     }
@@ -20513,7 +20513,7 @@ SINA.lectures["anat1-thorax-walls"] = {
    "why": "The slides place the mammary gland over ribs 2 to 6, from the sternum to the midaxillary line, in the pectoral region of the anterior thoracic wall. Its roughly hemispherical shape and the nipple over the 4th intercostal space are standard anatomy beyond the slides.",
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/23.jpg",
+     "src": "files/slides/anat1-thorax-walls/23.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 23
     }
@@ -20562,7 +20562,7 @@ SINA.lectures["anat1-thorax-walls"] = {
    "why": "The slides stop at lobes and ducts; the histology is standard: the functional unit is the terminal duct lobular unit, small glands lined by cuboidal epithelial cells with an outer myoepithelial layer in a vascular stroma. Lobules group into the 15 to 20 lobes, each drained by a lactiferous duct to the nipple.",
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/25.jpg",
+     "src": "files/slides/anat1-thorax-walls/25.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 25
     }
@@ -20611,7 +20611,7 @@ SINA.lectures["anat1-thorax-walls"] = {
    "why": "The medial breast gets perforating branches of the internal thoracic, or internal mammary, artery; the lateral breast gets the lateral thoracic artery, a branch of the axillary artery, and mammary branches of the 2nd to 5th posterior intercostal arteries.",
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/16.jpg",
+     "src": "files/slides/anat1-thorax-walls/16.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 16
     }
@@ -20686,7 +20686,7 @@ SINA.lectures["anat1-thorax-walls"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/29.jpg",
+     "src": "files/slides/anat1-thorax-walls/29.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 29
     }
@@ -20965,7 +20965,7 @@ SINA.lectures["anat1-thorax-walls"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/22.jpg",
+     "src": "files/slides/anat1-thorax-walls/22.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 22
     }
@@ -21029,7 +21029,7 @@ SINA.lectures["anat1-thorax-walls"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/25.jpg",
+     "src": "files/slides/anat1-thorax-walls/25.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 25
     }
@@ -21093,7 +21093,7 @@ SINA.lectures["anat1-thorax-walls"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-thorax-walls/15.jpg",
+     "src": "files/slides/anat1-thorax-walls/15.webp",
      "lec": "Thorax part 4: thoracic walls and breast",
      "n": 15
     }
@@ -21568,7 +21568,7 @@ SINA.lectures["anat1-heart"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-heart/pg08.jpg",
+     "src": "files/slides/anat1-heart/pg08.webp",
      "lec": "Thorax part 5: the heart",
      "n": 8
     }
@@ -21592,12 +21592,12 @@ SINA.lectures["anat1-heart"] = {
    "why": "The base is the flat posterior surface of the cone, formed mainly by the left atrium, which receives the pulmonary veins. It faces the T6-T9 vertebral bodies, with the pericardium, oesophagus and aorta in between.",
    "slides": [
     {
-     "src": "files/slides/anat1-heart/09.jpg",
+     "src": "files/slides/anat1-heart/09.webp",
      "lec": "Thorax part 5: the heart",
      "n": 9
     },
     {
-     "src": "files/slides/anat1-heart/20.jpg",
+     "src": "files/slides/anat1-heart/20.webp",
      "lec": "Thorax part 5: the heart",
      "n": 20
     }
@@ -21635,7 +21635,7 @@ SINA.lectures["anat1-heart"] = {
    "why": "Seen from the front, the inferior border is the right ventricle. The left border is the left ventricle with the left auricle, and the right border is the SVC, right atrium and IVC.",
    "slides": [
     {
-     "src": "files/slides/anat1-heart/10.jpg",
+     "src": "files/slides/anat1-heart/10.webp",
      "lec": "Thorax part 5: the heart",
      "n": 10
     }
@@ -21671,7 +21671,7 @@ SINA.lectures["anat1-heart"] = {
    "why": "The right border is a vertical line of venous inflow: the superior vena cava above, the right atrium, and the inferior vena cava below. The right ventricle forms the inferior border.",
    "slides": [
     {
-     "src": "files/slides/anat1-heart/10.jpg",
+     "src": "files/slides/anat1-heart/10.webp",
      "lec": "Thorax part 5: the heart",
      "n": 10
     }
@@ -21713,7 +21713,7 @@ SINA.lectures["anat1-heart"] = {
    "why": "The crista terminalis is the vertical internal ridge of the right atrium. Outside, it matches the sulcus terminalis, which marks where the embryonic sinus venosus joined the atrium. It divides the rough part with pectinate muscles from the smooth sinus venarum.",
    "slides": [
     {
-     "src": "files/slides/anat1-heart/17.jpg",
+     "src": "files/slides/anat1-heart/17.webp",
      "lec": "Thorax part 5: the heart",
      "n": 17
     }
@@ -21757,7 +21757,7 @@ SINA.lectures["anat1-heart"] = {
    "why": "The coronary, or AV, sulcus rings the heart between atria and ventricles and holds the right coronary artery, the left coronary with its circumflex branch, and the coronary sinus. The interventricular grooves hold the LAD in front and the posterior interventricular artery behind.",
    "slides": [
     {
-     "src": "files/slides/anat1-heart/12.jpg",
+     "src": "files/slides/anat1-heart/12.webp",
      "lec": "Thorax part 5: the heart",
      "n": 12
     }
@@ -21795,12 +21795,12 @@ SINA.lectures["anat1-heart"] = {
    "why": "Each interventricular groove carries an artery with the vein that runs beside it: in front, the LAD with the great cardiac vein, which rises from the apex to the coronary sinus; behind, the posterior interventricular artery with the middle cardiac vein.",
    "slides": [
     {
-     "src": "files/slides/anat1-heart/12.jpg",
+     "src": "files/slides/anat1-heart/12.webp",
      "lec": "Thorax part 5: the heart",
      "n": 12
     },
     {
-     "src": "files/slides/anat1-heart/28.jpg",
+     "src": "files/slides/anat1-heart/28.webp",
      "lec": "Thorax part 5: the heart",
      "n": 28
     }
@@ -21855,7 +21855,7 @@ SINA.lectures["anat1-heart"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-heart/pg14.jpg",
+     "src": "files/slides/anat1-heart/pg14.webp",
      "lec": "Thorax part 5: the heart",
      "n": 14
     }
@@ -21873,7 +21873,7 @@ SINA.lectures["anat1-heart"] = {
    "why": "The transverse sinus passes behind the ascending aorta and pulmonary trunk and in front of the left atrium and pulmonary veins. The oblique sinus lies behind the heart, bounded by the serous reflection around the pulmonary veins and IVC.",
    "slides": [
     {
-     "src": "files/slides/anat1-heart/15.jpg",
+     "src": "files/slides/anat1-heart/15.webp",
      "lec": "Thorax part 5: the heart",
      "n": 15
     }
@@ -21915,7 +21915,7 @@ SINA.lectures["anat1-heart"] = {
    "why": "Both pericardial sinuses are subdivisions of the pericardial sac. The oblique sinus is the recess behind the heart enclosed by the serous reflection around the right and left pulmonary veins and the IVC; the transverse sinus is the passage behind the aorta and pulmonary trunk.",
    "slides": [
     {
-     "src": "files/slides/anat1-heart/15.jpg",
+     "src": "files/slides/anat1-heart/15.webp",
      "lec": "Thorax part 5: the heart",
      "n": 15
     }
@@ -21958,12 +21958,12 @@ SINA.lectures["anat1-heart"] = {
    "why": "The right atrium receives deoxygenated blood from the systemic circulation through the SVC and IVC and from the heart wall through the coronary sinus, and pumps it through the tricuspid valve into the right ventricle.",
    "slides": [
     {
-     "src": "files/slides/anat1-heart/17.jpg",
+     "src": "files/slides/anat1-heart/17.webp",
      "lec": "Thorax part 5: the heart",
      "n": 17
     },
     {
-     "src": "files/slides/anat1-heart/09.jpg",
+     "src": "files/slides/anat1-heart/09.webp",
      "lec": "Thorax part 5: the heart",
      "n": 9
     }
@@ -22037,7 +22037,7 @@ SINA.lectures["anat1-heart"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-heart/pg18.jpg",
+     "src": "files/slides/anat1-heart/pg18.webp",
      "lec": "Thorax part 5: the heart",
      "n": 18
     }
@@ -22061,12 +22061,12 @@ SINA.lectures["anat1-heart"] = {
    "why": "The moderator band, or septomarginal trabecula, is a large muscular ridge in the right ventricle, and it carries the right bundle branch. Chordae tendineae, not the band, tie the papillary muscles to the cusps of the tricuspid valve.",
    "slides": [
     {
-     "src": "files/slides/anat1-heart/19.jpg",
+     "src": "files/slides/anat1-heart/19.webp",
      "lec": "Thorax part 5: the heart",
      "n": 19
     },
     {
-     "src": "files/slides/anat1-heart/34.jpg",
+     "src": "files/slides/anat1-heart/34.webp",
      "lec": "Thorax part 5: the heart",
      "n": 34
     }
@@ -22104,12 +22104,12 @@ SINA.lectures["anat1-heart"] = {
    "why": "Fibrous chordae tendineae run from the papillary muscles to the cusps of the AV valves. When the ventricles contract they hold the cusps so the leaflets do not prolapse into the atria.",
    "slides": [
     {
-     "src": "files/slides/anat1-heart/19.jpg",
+     "src": "files/slides/anat1-heart/19.webp",
      "lec": "Thorax part 5: the heart",
      "n": 19
     },
     {
-     "src": "files/slides/anat1-heart/36.jpg",
+     "src": "files/slides/anat1-heart/36.webp",
      "lec": "Thorax part 5: the heart",
      "n": 36
     }
@@ -22151,12 +22151,12 @@ SINA.lectures["anat1-heart"] = {
    "why": "The left ventricle lies anterior to the left atrium, so the left atrium sits at the back of the heart against the oesophagus. It receives oxygenated blood from four pulmonary veins, two left and two right, and empties into the left ventricle through the mitral, or bicuspid, valve.",
    "slides": [
     {
-     "src": "files/slides/anat1-heart/20.jpg",
+     "src": "files/slides/anat1-heart/20.webp",
      "lec": "Thorax part 5: the heart",
      "n": 20
     },
     {
-     "src": "files/slides/anat1-heart/09.jpg",
+     "src": "files/slides/anat1-heart/09.webp",
      "lec": "Thorax part 5: the heart",
      "n": 9
     }
@@ -22198,17 +22198,17 @@ SINA.lectures["anat1-heart"] = {
    "why": "The left ventricle receives oxygenated blood from the left atrium through the mitral valve and in systole pumps it into the aorta through the aortic valve. The right ventricle forms most of the anterior surface. The posterior surface is the base of the heart, formed mainly by the left atrium, with the left ventricle in front of it.",
    "slides": [
     {
-     "src": "files/slides/anat1-heart/09.jpg",
+     "src": "files/slides/anat1-heart/09.webp",
      "lec": "Thorax part 5: the heart",
      "n": 9
     },
     {
-     "src": "files/slides/anat1-heart/20.jpg",
+     "src": "files/slides/anat1-heart/20.webp",
      "lec": "Thorax part 5: the heart",
      "n": 20
     },
     {
-     "src": "files/slides/anat1-heart/21.jpg",
+     "src": "files/slides/anat1-heart/21.webp",
      "lec": "Thorax part 5: the heart",
      "n": 21
     }
@@ -22257,7 +22257,7 @@ SINA.lectures["anat1-heart"] = {
    "why": "The left ventricle is longer and more conical than the right, and its wall is much thicker because it must generate higher pressure to drive blood to the organs, muscles and skin. The right ventricle forms the greater part of the anterior surface.",
    "slides": [
     {
-     "src": "files/slides/anat1-heart/21.jpg",
+     "src": "files/slides/anat1-heart/21.webp",
      "lec": "Thorax part 5: the heart",
      "n": 21
     }
@@ -22302,12 +22302,12 @@ SINA.lectures["anat1-heart"] = {
    "why": "There are two coronary arteries, right and left. Both arise from the aorta just above the cusps of the aortic valve and run on the epicardium in the cardiac sulci and interventricular grooves. The left supplies most of the left ventricle, the left atrium, the bundle of His and the anterior part of the interventricular septum. The printed key of the exam left out the right and left statement; it was wrong there, since the lecture describes exactly these two arteries and gives the circumflex as a branch of the left.",
    "slides": [
     {
-     "src": "files/slides/anat1-heart/25.jpg",
+     "src": "files/slides/anat1-heart/25.webp",
      "lec": "Thorax part 5: the heart",
      "n": 25
     },
     {
-     "src": "files/slides/anat1-heart/27.jpg",
+     "src": "files/slides/anat1-heart/27.webp",
      "lec": "Thorax part 5: the heart",
      "n": 27
     }
@@ -22356,7 +22356,7 @@ SINA.lectures["anat1-heart"] = {
    "why": "The left coronary artery arises above the left aortic cusp and is shorter than the right, yet its two branches, the LAD and the circumflex, supply the larger area of myocardium. The right coronary runs in the right AV groove and usually supplies the SA and AV nodes.",
    "slides": [
     {
-     "src": "files/slides/anat1-heart/25.jpg",
+     "src": "files/slides/anat1-heart/25.webp",
      "lec": "Thorax part 5: the heart",
      "n": 25
     }
@@ -22423,7 +22423,7 @@ SINA.lectures["anat1-heart"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-heart/25.jpg",
+     "src": "files/slides/anat1-heart/25.webp",
      "lec": "Thorax part 5: the heart",
      "n": 25
     }
@@ -22447,7 +22447,7 @@ SINA.lectures["anat1-heart"] = {
    "why": "The posterior descending, or posterior interventricular, artery runs in the posterior interventricular groove and supplies the inferior wall, the posterior interventricular septum and the posteromedial papillary muscle. The right marginal artery supplies the right ventricular wall and the circumflex the posterolateral left ventricle.",
    "slides": [
     {
-     "src": "files/slides/anat1-heart/27.jpg",
+     "src": "files/slides/anat1-heart/27.webp",
      "lec": "Thorax part 5: the heart",
      "n": 27
     }
@@ -22485,7 +22485,7 @@ SINA.lectures["anat1-heart"] = {
    "why": "Dominance depends only on which coronary artery gives the posterior interventricular artery, which supplies the posterior septum and part of the left ventricle. The right coronary is usually dominant, even though the left supplies the larger area.",
    "slides": [
     {
-     "src": "files/slides/anat1-heart/27.jpg",
+     "src": "files/slides/anat1-heart/27.webp",
      "lec": "Thorax part 5: the heart",
      "n": 27
     }
@@ -22527,7 +22527,7 @@ SINA.lectures["anat1-heart"] = {
    "why": "The right coronary supplies the right atrium and ventricle, the SA node through the SA nodal artery, and the AV node; in a right-dominant heart it also gives the posterior descending artery to the posterior septum and posteromedial papillary muscle. The anterior septum and anterolateral papillary muscle are LAD territory.",
    "slides": [
     {
-     "src": "files/slides/anat1-heart/27.jpg",
+     "src": "files/slides/anat1-heart/27.webp",
      "lec": "Thorax part 5: the heart",
      "n": 27
     }
@@ -22571,7 +22571,7 @@ SINA.lectures["anat1-heart"] = {
    "why": "The LAD, or anterior interventricular artery, supplies the anterior left ventricle: the anterolateral myocardium, the apex, the anterior interventricular septum and the anterolateral papillary muscle. The circumflex supplies the posterolateral left ventricle, and the right coronary artery the right ventricle.",
    "slides": [
     {
-     "src": "files/slides/anat1-heart/25.jpg",
+     "src": "files/slides/anat1-heart/25.webp",
      "lec": "Thorax part 5: the heart",
      "n": 25
     }
@@ -22609,7 +22609,7 @@ SINA.lectures["anat1-heart"] = {
    "why": "The coronary sinus collects the great, middle and small cardiac veins and returns their blood to the right atrium. The anterior cardiac veins drain the front of the right ventricle, cross the coronary groove and open straight into the right atrium.",
    "slides": [
     {
-     "src": "files/slides/anat1-heart/28.jpg",
+     "src": "files/slides/anat1-heart/28.webp",
      "lec": "Thorax part 5: the heart",
      "n": 28
     }
@@ -22671,7 +22671,7 @@ SINA.lectures["anat1-heart"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-heart/pg32.jpg",
+     "src": "files/slides/anat1-heart/pg32.webp",
      "lec": "Thorax part 5: the heart",
      "n": 32
     }
@@ -22689,7 +22689,7 @@ SINA.lectures["anat1-heart"] = {
    "why": "The SA node, the pacemaker, is a group of self-depolarising cardiac muscle cells at the superior end of the crista terminalis, where the right atrium meets the SVC. The AV node lies in the interatrial septum just above the opening of the coronary sinus.",
    "slides": [
     {
-     "src": "files/slides/anat1-heart/34.jpg",
+     "src": "files/slides/anat1-heart/34.webp",
      "lec": "Thorax part 5: the heart",
      "n": 34
     }
@@ -22731,7 +22731,7 @@ SINA.lectures["anat1-heart"] = {
    "why": "The impulse passes from the SA node over the atria to the AV node, then into the AV bundle, which descends through the fibrous skeleton and splits into right and left bundle branches for the two ventricles. This divergent path makes ventricular contraction begin at the apex; conduction ends near the aortic and pulmonary valves.",
    "slides": [
     {
-     "src": "files/slides/anat1-heart/34.jpg",
+     "src": "files/slides/anat1-heart/34.webp",
      "lec": "Thorax part 5: the heart",
      "n": 34
     }
@@ -22769,7 +22769,7 @@ SINA.lectures["anat1-heart"] = {
    "why": "When the ventricles contract, blood is forced against the AV valve cusps and closes them, giving 'lub'; the chordae tendineae and papillary muscles stop the cusps prolapsing. 'Dub' comes later, when the ventricles relax and the semilunar valves close.",
    "slides": [
     {
-     "src": "files/slides/anat1-heart/36.jpg",
+     "src": "files/slides/anat1-heart/36.webp",
      "lec": "Thorax part 5: the heart",
      "n": 36
     }
@@ -22824,7 +22824,7 @@ SINA.lectures["anat1-heart"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-heart/17.jpg",
+     "src": "files/slides/anat1-heart/17.webp",
      "lec": "Thorax part 5: the heart",
      "n": 17
     }
@@ -22861,7 +22861,7 @@ SINA.lectures["anat1-heart"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-heart/19.jpg",
+     "src": "files/slides/anat1-heart/19.webp",
      "lec": "Thorax part 5: the heart",
      "n": 19
     }
@@ -23137,7 +23137,7 @@ SINA.lectures["anat1-heart"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-heart/14.jpg",
+     "src": "files/slides/anat1-heart/14.webp",
      "lec": "Thorax part 5: the heart",
      "n": 14
     }
@@ -23201,7 +23201,7 @@ SINA.lectures["anat1-heart"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-heart/26.jpg",
+     "src": "files/slides/anat1-heart/26.webp",
      "lec": "Thorax part 5: the heart",
      "n": 26
     }
@@ -23624,12 +23624,12 @@ SINA.lectures["anat1-aorta"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-aorta/02.jpg",
+     "src": "files/slides/anat1-aorta/02.webp",
      "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
      "n": 2
     },
     {
-     "src": "files/slides/anat1-aorta/07.jpg",
+     "src": "files/slides/anat1-aorta/07.webp",
      "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
      "n": 7
     }
@@ -23678,12 +23678,12 @@ SINA.lectures["anat1-aorta"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-aorta/07.jpg",
+     "src": "files/slides/anat1-aorta/07.webp",
      "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
      "n": 7
     },
     {
-     "src": "files/slides/anat1-aorta/09.jpg",
+     "src": "files/slides/anat1-aorta/09.webp",
      "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
      "n": 9
     }
@@ -23732,12 +23732,12 @@ SINA.lectures["anat1-aorta"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-aorta/05.jpg",
+     "src": "files/slides/anat1-aorta/05.webp",
      "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
      "n": 5
     },
     {
-     "src": "files/slides/anat1-aorta/11.jpg",
+     "src": "files/slides/anat1-aorta/11.webp",
      "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
      "n": 11
     }
@@ -23787,7 +23787,7 @@ SINA.lectures["anat1-aorta"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-aorta/02.jpg",
+     "src": "files/slides/anat1-aorta/02.webp",
      "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
      "n": 2
     }
@@ -23836,7 +23836,7 @@ SINA.lectures["anat1-aorta"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-aorta/02.jpg",
+     "src": "files/slides/anat1-aorta/02.webp",
      "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
      "n": 2
     }
@@ -23880,7 +23880,7 @@ SINA.lectures["anat1-aorta"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-aorta/02.jpg",
+     "src": "files/slides/anat1-aorta/02.webp",
      "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
      "n": 2
     }
@@ -23924,7 +23924,7 @@ SINA.lectures["anat1-aorta"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-aorta/04.jpg",
+     "src": "files/slides/anat1-aorta/04.webp",
      "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
      "n": 4
     }
@@ -23960,7 +23960,7 @@ SINA.lectures["anat1-aorta"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-aorta/05.jpg",
+     "src": "files/slides/anat1-aorta/05.webp",
      "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
      "n": 5
     }
@@ -24004,7 +24004,7 @@ SINA.lectures["anat1-aorta"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-aorta/07.jpg",
+     "src": "files/slides/anat1-aorta/07.webp",
      "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
      "n": 7
     }
@@ -24040,7 +24040,7 @@ SINA.lectures["anat1-aorta"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-aorta/07.jpg",
+     "src": "files/slides/anat1-aorta/07.webp",
      "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
      "n": 7
     }
@@ -24084,7 +24084,7 @@ SINA.lectures["anat1-aorta"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-aorta/07.jpg",
+     "src": "files/slides/anat1-aorta/07.webp",
      "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
      "n": 7
     }
@@ -24128,7 +24128,7 @@ SINA.lectures["anat1-aorta"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-aorta/09.jpg",
+     "src": "files/slides/anat1-aorta/09.webp",
      "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
      "n": 9
     }
@@ -24172,12 +24172,12 @@ SINA.lectures["anat1-aorta"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-aorta/09.jpg",
+     "src": "files/slides/anat1-aorta/09.webp",
      "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
      "n": 9
     },
     {
-     "src": "files/slides/anat1-aorta/11.jpg",
+     "src": "files/slides/anat1-aorta/11.webp",
      "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
      "n": 11
     }
@@ -24221,12 +24221,12 @@ SINA.lectures["anat1-aorta"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-aorta/11.jpg",
+     "src": "files/slides/anat1-aorta/11.webp",
      "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
      "n": 11
     },
     {
-     "src": "files/slides/anat1-aorta/12.jpg",
+     "src": "files/slides/anat1-aorta/12.webp",
      "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
      "n": 12
     }
@@ -24324,7 +24324,7 @@ SINA.lectures["anat1-aorta"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-aorta/09.jpg",
+     "src": "files/slides/anat1-aorta/09.webp",
      "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
      "n": 9
     }
@@ -24448,7 +24448,7 @@ SINA.lectures["anat1-aorta"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-aorta/09.jpg",
+     "src": "files/slides/anat1-aorta/09.webp",
      "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
      "n": 9
     }
@@ -24516,7 +24516,7 @@ SINA.lectures["anat1-aorta"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-aorta/07.jpg",
+     "src": "files/slides/anat1-aorta/07.webp",
      "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
      "n": 7
     }
@@ -24580,7 +24580,7 @@ SINA.lectures["anat1-aorta"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-aorta/07.jpg",
+     "src": "files/slides/anat1-aorta/07.webp",
      "lec": "Thorax parts 6-7: great vessels and superior mediastinum",
      "n": 7
     }
@@ -24988,7 +24988,7 @@ SINA.lectures["anat1-respiratory"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/08.jpg",
+     "src": "files/slides/anat1-respiratory/08.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 8
     }
@@ -25038,7 +25038,7 @@ SINA.lectures["anat1-respiratory"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/25.jpg",
+     "src": "files/slides/anat1-respiratory/25.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 25
     }
@@ -25088,12 +25088,12 @@ SINA.lectures["anat1-respiratory"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/09.jpg",
+     "src": "files/slides/anat1-respiratory/09.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 9
     },
     {
-     "src": "files/slides/anat1-respiratory/11.jpg",
+     "src": "files/slides/anat1-respiratory/11.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 11
     }
@@ -25144,12 +25144,12 @@ SINA.lectures["anat1-respiratory"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/10.jpg",
+     "src": "files/slides/anat1-respiratory/10.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 10
     },
     {
-     "src": "files/slides/anat1-respiratory/14.jpg",
+     "src": "files/slides/anat1-respiratory/14.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 14
     }
@@ -25223,7 +25223,7 @@ SINA.lectures["anat1-respiratory"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/11.jpg",
+     "src": "files/slides/anat1-respiratory/11.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 11
     }
@@ -25272,7 +25272,7 @@ SINA.lectures["anat1-respiratory"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/24.jpg",
+     "src": "files/slides/anat1-respiratory/24.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 24
     }
@@ -25311,12 +25311,12 @@ SINA.lectures["anat1-respiratory"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/25.jpg",
+     "src": "files/slides/anat1-respiratory/25.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 25
     },
     {
-     "src": "files/slides/anat1-respiratory/07.jpg",
+     "src": "files/slides/anat1-respiratory/07.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 7
     }
@@ -25356,12 +25356,12 @@ SINA.lectures["anat1-respiratory"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/10.jpg",
+     "src": "files/slides/anat1-respiratory/10.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 10
     },
     {
-     "src": "files/slides/anat1-respiratory/25.jpg",
+     "src": "files/slides/anat1-respiratory/25.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 25
     }
@@ -25397,7 +25397,7 @@ SINA.lectures["anat1-respiratory"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/07.jpg",
+     "src": "files/slides/anat1-respiratory/07.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 7
     }
@@ -25429,7 +25429,7 @@ SINA.lectures["anat1-respiratory"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/08.jpg",
+     "src": "files/slides/anat1-respiratory/08.webp",
      "lec": "Thorax part 8: lungs and respiratory system",
      "n": 8
     }
@@ -25464,7 +25464,7 @@ SINA.lectures["anat1-respiratory"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/08.jpg",
+     "src": "files/slides/anat1-respiratory/08.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 8
     }
@@ -25501,7 +25501,7 @@ SINA.lectures["anat1-respiratory"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/18.jpg",
+     "src": "files/slides/anat1-respiratory/18.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 18
     }
@@ -25537,7 +25537,7 @@ SINA.lectures["anat1-respiratory"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/19.jpg",
+     "src": "files/slides/anat1-respiratory/19.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 19
     }
@@ -25576,7 +25576,7 @@ SINA.lectures["anat1-respiratory"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/08.jpg",
+     "src": "files/slides/anat1-respiratory/08.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 8
     }
@@ -25621,7 +25621,7 @@ SINA.lectures["anat1-respiratory"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/20.jpg",
+     "src": "files/slides/anat1-respiratory/20.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 20
     }
@@ -25681,7 +25681,7 @@ SINA.lectures["anat1-respiratory"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/20.jpg",
+     "src": "files/slides/anat1-respiratory/20.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 20
     }
@@ -25716,7 +25716,7 @@ SINA.lectures["anat1-respiratory"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/05.jpg",
+     "src": "files/slides/anat1-respiratory/05.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 5
     }
@@ -25757,7 +25757,7 @@ SINA.lectures["anat1-respiratory"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/12.jpg",
+     "src": "files/slides/anat1-respiratory/12.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 12
     }
@@ -25801,7 +25801,7 @@ SINA.lectures["anat1-respiratory"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/17.jpg",
+     "src": "files/slides/anat1-respiratory/17.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 17
     }
@@ -25836,7 +25836,7 @@ SINA.lectures["anat1-respiratory"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/09.jpg",
+     "src": "files/slides/anat1-respiratory/09.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 9
     }
@@ -25900,12 +25900,12 @@ SINA.lectures["anat1-respiratory"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/09.jpg",
+     "src": "files/slides/anat1-respiratory/09.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 9
     },
     {
-     "src": "files/slides/anat1-respiratory/10.jpg",
+     "src": "files/slides/anat1-respiratory/10.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 10
     }
@@ -25945,7 +25945,7 @@ SINA.lectures["anat1-respiratory"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/09.jpg",
+     "src": "files/slides/anat1-respiratory/09.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 9
     }
@@ -25981,12 +25981,12 @@ SINA.lectures["anat1-respiratory"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/14.jpg",
+     "src": "files/slides/anat1-respiratory/14.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 14
     },
     {
-     "src": "files/slides/anat1-respiratory/09.jpg",
+     "src": "files/slides/anat1-respiratory/09.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 9
     }
@@ -26022,7 +26022,7 @@ SINA.lectures["anat1-respiratory"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/14.jpg",
+     "src": "files/slides/anat1-respiratory/14.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 14
     }
@@ -26062,7 +26062,7 @@ SINA.lectures["anat1-respiratory"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/14.jpg",
+     "src": "files/slides/anat1-respiratory/14.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 14
     }
@@ -26094,7 +26094,7 @@ SINA.lectures["anat1-respiratory"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/09.jpg",
+     "src": "files/slides/anat1-respiratory/09.webp",
      "lec": "Thorax part 8: lungs and respiratory system",
      "n": 9
     }
@@ -26129,7 +26129,7 @@ SINA.lectures["anat1-respiratory"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/14.jpg",
+     "src": "files/slides/anat1-respiratory/14.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 14
     }
@@ -26166,7 +26166,7 @@ SINA.lectures["anat1-respiratory"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/23.jpg",
+     "src": "files/slides/anat1-respiratory/23.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 23
     }
@@ -26205,7 +26205,7 @@ SINA.lectures["anat1-respiratory"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/25.jpg",
+     "src": "files/slides/anat1-respiratory/25.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 25
     }
@@ -26242,7 +26242,7 @@ SINA.lectures["anat1-respiratory"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/25.jpg",
+     "src": "files/slides/anat1-respiratory/25.webp",
      "lec": "Thorax part 8: lungs and respiratory system",
      "n": 25
     }
@@ -26286,7 +26286,7 @@ SINA.lectures["anat1-respiratory"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/39.jpg",
+     "src": "files/slides/anat1-respiratory/39.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 39
     }
@@ -26317,7 +26317,7 @@ SINA.lectures["anat1-respiratory"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/08.jpg",
+     "src": "files/slides/anat1-respiratory/08.webp",
      "lec": "Thorax part 8: lungs and respiratory system",
      "n": 8
     }
@@ -26353,7 +26353,7 @@ SINA.lectures["anat1-respiratory"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/40.jpg",
+     "src": "files/slides/anat1-respiratory/40.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 40
     }
@@ -26389,7 +26389,7 @@ SINA.lectures["anat1-respiratory"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/42.jpg",
+     "src": "files/slides/anat1-respiratory/42.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 42
     }
@@ -26425,7 +26425,7 @@ SINA.lectures["anat1-respiratory"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/42.jpg",
+     "src": "files/slides/anat1-respiratory/42.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 42
     }
@@ -26465,7 +26465,7 @@ SINA.lectures["anat1-respiratory"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/46.jpg",
+     "src": "files/slides/anat1-respiratory/46.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 46
     }
@@ -26529,7 +26529,7 @@ SINA.lectures["anat1-respiratory"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/42.jpg",
+     "src": "files/slides/anat1-respiratory/42.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 42
     }
@@ -26593,7 +26593,7 @@ SINA.lectures["anat1-respiratory"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/20.jpg",
+     "src": "files/slides/anat1-respiratory/20.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 20
     }
@@ -26657,7 +26657,7 @@ SINA.lectures["anat1-respiratory"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-respiratory/46.jpg",
+     "src": "files/slides/anat1-respiratory/46.webp",
      "lec": "Thorax part 8: lungs and respiratory",
      "n": 46
     }
@@ -27050,7 +27050,7 @@ SINA.lectures["anat1-intro"] = {
    "why": "Anatomy comes from the Greek anatome, 'cutting up'; its Latin equivalent is dissection. The subject itself is the study of the body's structure and is also called morphology, the science of form.",
    "slides": [
     {
-     "src": "files/slides/anat1-intro/04.jpg",
+     "src": "files/slides/anat1-intro/04.webp",
      "lec": "Introduction to anatomy",
      "n": 4
     }
@@ -27092,7 +27092,7 @@ SINA.lectures["anat1-intro"] = {
    "why": "Anatomy, or morphology, studies the structure of the body from the macroscopic to the microscopic level, including form, topography and the function of organs. It is the basic science of physiology, clinical practice, surgery and medical imaging.",
    "slides": [
     {
-     "src": "files/slides/anat1-intro/04.jpg",
+     "src": "files/slides/anat1-intro/04.webp",
      "lec": "Introduction to anatomy",
      "n": 4
     }
@@ -27136,7 +27136,7 @@ SINA.lectures["anat1-intro"] = {
    "why": "The hierarchy runs chemical, cellular, tissue, organ, organ system, organism. Atoms form macromolecules; the cell is the smallest living thing; a tissue is a group of cells sharing a function, of four types; an organ such as the lung, liver or brain is made of more than one tissue; organs form systems.",
    "slides": [
     {
-     "src": "files/slides/anat1-intro/07.jpg",
+     "src": "files/slides/anat1-intro/07.webp",
      "lec": "Introduction to anatomy",
      "n": 7
     }
@@ -27211,7 +27211,7 @@ SINA.lectures["anat1-intro"] = {
    "why": "Regional anatomy divides the body surface into regions for description and orientation, and studies each region as a group; the lecture calls it the basic study of surgery, since operations are done region by region.",
    "slides": [
     {
-     "src": "files/slides/anat1-intro/10.jpg",
+     "src": "files/slides/anat1-intro/10.webp",
      "lec": "Introduction to anatomy",
      "n": 10
     }
@@ -27377,7 +27377,7 @@ SINA.lectures["anat1-intro"] = {
    "why": "X-rays pass easily through air and fatty tissue, which are radiotransparent and look dark; bone, calcium stones and heavy metals absorb most of the X-rays and are radiopaque.",
    "slides": [
     {
-     "src": "files/slides/anat1-intro/17.jpg",
+     "src": "files/slides/anat1-intro/17.webp",
      "lec": "Introduction to anatomy",
      "n": 17
     }
@@ -27452,7 +27452,7 @@ SINA.lectures["anat1-intro"] = {
    "why": "By international consensus the Nomina Anatomica was replaced by the Terminologia Anatomica, today's official anatomical vocabulary, which uses both Latin and Greek terms.",
    "slides": [
     {
-     "src": "files/slides/anat1-intro/20.jpg",
+     "src": "files/slides/anat1-intro/20.webp",
      "lec": "Introduction to anatomy",
      "n": 20
     }
@@ -27538,7 +27538,7 @@ SINA.lectures["anat1-intro"] = {
    "why": "The anatomical position is the reference for every directional term: standing erect, feet flat, toes and eyes forward, palms facing anteriorly with the thumbs pointing away from the body.",
    "slides": [
     {
-     "src": "files/slides/anat1-intro/21.jpg",
+     "src": "files/slides/anat1-intro/21.webp",
      "lec": "Introduction to anatomy",
      "n": 21
     }
@@ -27582,7 +27582,7 @@ SINA.lectures["anat1-intro"] = {
    "why": "Supine is lying horizontal face up, the dorsal surface on the table; prone is lying face down, the dorsal surface up. Both are clinical positions; the reference for description remains the standing anatomical position.",
    "slides": [
     {
-     "src": "files/slides/anat1-intro/24.jpg",
+     "src": "files/slides/anat1-intro/24.webp",
      "lec": "Introduction to anatomy",
      "n": 24
     }
@@ -27723,7 +27723,7 @@ SINA.lectures["anat1-intro"] = {
    "why": "Proximal and distal are used only for the limbs: proximal is near the root of the limb, at the shoulder or hip, and distal is away from it. Elsewhere superior and inferior are used.",
    "slides": [
     {
-     "src": "files/slides/anat1-intro/33.jpg",
+     "src": "files/slides/anat1-intro/33.webp",
      "lec": "Introduction to anatomy",
      "n": 33
     }
@@ -27759,7 +27759,7 @@ SINA.lectures["anat1-intro"] = {
    "why": "An element near the root of the limb, the shoulder for the upper limb and the hip for the lower limb, is proximal; one farther away is distal.",
    "slides": [
     {
-     "src": "files/slides/anat1-intro/33.jpg",
+     "src": "files/slides/anat1-intro/33.webp",
      "lec": "Introduction to anatomy",
      "n": 33
     }
@@ -27853,7 +27853,7 @@ SINA.lectures["anat1-intro"] = {
    "why": "The longitudinal axis of the hand passes through the 3rd, middle finger and the axis of the foot through the 2nd toe; medial and lateral in the fingers and toes are judged from these axes.",
    "slides": [
     {
-     "src": "files/slides/anat1-intro/63.jpg",
+     "src": "files/slides/anat1-intro/63.webp",
      "lec": "Introduction to anatomy",
      "n": 63
     }
@@ -27926,12 +27926,12 @@ SINA.lectures["anat1-intro"] = {
    "why": "The median or midsagittal plane cuts the body into two symmetrical right and left halves; a parasagittal plane, parallel to it, gives unequal right and left parts.",
    "slides": [
     {
-     "src": "files/slides/anat1-intro/45.jpg",
+     "src": "files/slides/anat1-intro/45.webp",
      "lec": "Introduction to anatomy",
      "n": 45
     },
     {
-     "src": "files/slides/anat1-intro/47.jpg",
+     "src": "files/slides/anat1-intro/47.webp",
      "lec": "Introduction to anatomy",
      "n": 47
     }
@@ -28002,7 +28002,7 @@ SINA.lectures["anat1-intro"] = {
    "why": "Each axis runs perpendicular to one plane: the left-right axis carries flexion and extension in the sagittal plane, as at the hip and knee; the anteroposterior axis, front to back, carries abduction and adduction in the frontal plane; the vertical axis, head to toes, carries rotation in the transverse plane.",
    "slides": [
     {
-     "src": "files/slides/anat1-intro/66.jpg",
+     "src": "files/slides/anat1-intro/66.webp",
      "lec": "Introduction to anatomy",
      "n": 66
     }
@@ -28040,7 +28040,7 @@ SINA.lectures["anat1-intro"] = {
    "why": "Moving the arm away from the midline is shoulder abduction, which occurs about an anteroposterior axis, the axis perpendicular to the frontal plane in which the arm moves.",
    "slides": [
     {
-     "src": "files/slides/anat1-intro/66.jpg",
+     "src": "files/slides/anat1-intro/66.webp",
      "lec": "Introduction to anatomy",
      "n": 66
     }
@@ -28119,7 +28119,7 @@ SINA.lectures["anat1-intro"] = {
    "why": "Pronation turns the palm downward, so from the anatomical position it comes to face posteriorly; supination turns the palm upward, bringing it to face anteriorly as in the anatomical position.",
    "slides": [
     {
-     "src": "files/slides/anat1-intro/73.jpg",
+     "src": "files/slides/anat1-intro/73.webp",
      "lec": "Introduction to anatomy",
      "n": 73
     }
@@ -28301,7 +28301,7 @@ SINA.lectures["anat1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-intro/49.jpg",
+     "src": "files/slides/anat1-intro/49.webp",
      "lec": "Introduction to anatomy",
      "n": 49
     }
@@ -28398,7 +28398,7 @@ SINA.lectures["anat1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/anat1-intro/66.jpg",
+     "src": "files/slides/anat1-intro/66.webp",
      "lec": "Introduction to anatomy",
      "n": 66
     }
@@ -28889,7 +28889,7 @@ SINA.lectures["anat1-surface-joints"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/01.jpg",
+     "src": "files/slides/anat1-surface-joints/01.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 1
     }
@@ -28925,7 +28925,7 @@ SINA.lectures["anat1-surface-joints"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/01.jpg",
+     "src": "files/slides/anat1-surface-joints/01.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 1
     }
@@ -28961,7 +28961,7 @@ SINA.lectures["anat1-surface-joints"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/01.jpg",
+     "src": "files/slides/anat1-surface-joints/01.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 1
     }
@@ -28996,7 +28996,7 @@ SINA.lectures["anat1-surface-joints"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/03.jpg",
+     "src": "files/slides/anat1-surface-joints/03.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 3
     }
@@ -29033,7 +29033,7 @@ SINA.lectures["anat1-surface-joints"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/01.jpg",
+     "src": "files/slides/anat1-surface-joints/01.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 1
     }
@@ -29071,7 +29071,7 @@ SINA.lectures["anat1-surface-joints"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/04.jpg",
+     "src": "files/slides/anat1-surface-joints/04.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 4
     }
@@ -29121,7 +29121,7 @@ SINA.lectures["anat1-surface-joints"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/02.jpg",
+     "src": "files/slides/anat1-surface-joints/02.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 2
     }
@@ -29157,7 +29157,7 @@ SINA.lectures["anat1-surface-joints"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/03.jpg",
+     "src": "files/slides/anat1-surface-joints/03.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 3
     }
@@ -29193,7 +29193,7 @@ SINA.lectures["anat1-surface-joints"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/03.jpg",
+     "src": "files/slides/anat1-surface-joints/03.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 3
     }
@@ -29237,7 +29237,7 @@ SINA.lectures["anat1-surface-joints"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/03.jpg",
+     "src": "files/slides/anat1-surface-joints/03.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 3
     }
@@ -29273,7 +29273,7 @@ SINA.lectures["anat1-surface-joints"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/03.jpg",
+     "src": "files/slides/anat1-surface-joints/03.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 3
     }
@@ -29317,7 +29317,7 @@ SINA.lectures["anat1-surface-joints"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/04.jpg",
+     "src": "files/slides/anat1-surface-joints/04.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 4
     }
@@ -29361,7 +29361,7 @@ SINA.lectures["anat1-surface-joints"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/04.jpg",
+     "src": "files/slides/anat1-surface-joints/04.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 4
     }
@@ -29405,7 +29405,7 @@ SINA.lectures["anat1-surface-joints"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/05.jpg",
+     "src": "files/slides/anat1-surface-joints/05.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 5
     }
@@ -29441,7 +29441,7 @@ SINA.lectures["anat1-surface-joints"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/05.jpg",
+     "src": "files/slides/anat1-surface-joints/05.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 5
     }
@@ -29485,17 +29485,17 @@ SINA.lectures["anat1-surface-joints"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/05.jpg",
+     "src": "files/slides/anat1-surface-joints/05.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 5
     },
     {
-     "src": "files/slides/anat1-surface-joints/07.jpg",
+     "src": "files/slides/anat1-surface-joints/07.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 7
     },
     {
-     "src": "files/slides/anat1-surface-joints/08.jpg",
+     "src": "files/slides/anat1-surface-joints/08.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 8
     }
@@ -29538,7 +29538,7 @@ SINA.lectures["anat1-surface-joints"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/06.jpg",
+     "src": "files/slides/anat1-surface-joints/06.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 6
     }
@@ -29574,7 +29574,7 @@ SINA.lectures["anat1-surface-joints"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/06.jpg",
+     "src": "files/slides/anat1-surface-joints/06.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 6
     }
@@ -29617,7 +29617,7 @@ SINA.lectures["anat1-surface-joints"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/06.jpg",
+     "src": "files/slides/anat1-surface-joints/06.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 6
     }
@@ -29661,7 +29661,7 @@ SINA.lectures["anat1-surface-joints"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/06.jpg",
+     "src": "files/slides/anat1-surface-joints/06.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 6
     }
@@ -29697,7 +29697,7 @@ SINA.lectures["anat1-surface-joints"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/06.jpg",
+     "src": "files/slides/anat1-surface-joints/06.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 6
     }
@@ -29733,7 +29733,7 @@ SINA.lectures["anat1-surface-joints"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/07.jpg",
+     "src": "files/slides/anat1-surface-joints/07.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 7
     }
@@ -29769,7 +29769,7 @@ SINA.lectures["anat1-surface-joints"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/07.jpg",
+     "src": "files/slides/anat1-surface-joints/07.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 7
     }
@@ -29813,7 +29813,7 @@ SINA.lectures["anat1-surface-joints"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/07.jpg",
+     "src": "files/slides/anat1-surface-joints/07.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 7
     }
@@ -29849,7 +29849,7 @@ SINA.lectures["anat1-surface-joints"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/07.jpg",
+     "src": "files/slides/anat1-surface-joints/07.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 7
     }
@@ -29885,7 +29885,7 @@ SINA.lectures["anat1-surface-joints"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/07.jpg",
+     "src": "files/slides/anat1-surface-joints/07.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 7
     }
@@ -29921,7 +29921,7 @@ SINA.lectures["anat1-surface-joints"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/08.jpg",
+     "src": "files/slides/anat1-surface-joints/08.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 8
     }
@@ -29957,7 +29957,7 @@ SINA.lectures["anat1-surface-joints"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/08.jpg",
+     "src": "files/slides/anat1-surface-joints/08.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 8
     }
@@ -30146,7 +30146,7 @@ SINA.lectures["anat1-surface-joints"] = {
    "answer": 1,
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/07.jpg",
+     "src": "files/slides/anat1-surface-joints/07.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 7
     }
@@ -30329,7 +30329,7 @@ SINA.lectures["anat1-surface-joints"] = {
    "answer": 0,
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/03.jpg",
+     "src": "files/slides/anat1-surface-joints/03.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 3
     }
@@ -30393,7 +30393,7 @@ SINA.lectures["anat1-surface-joints"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/02.jpg",
+     "src": "files/slides/anat1-surface-joints/02.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 2
     }
@@ -30457,7 +30457,7 @@ SINA.lectures["anat1-surface-joints"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/06.jpg",
+     "src": "files/slides/anat1-surface-joints/06.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 6
     }
@@ -30526,7 +30526,7 @@ SINA.lectures["anat1-surface-joints"] = {
    },
    "slides": [
     {
-     "src": "files/slides/anat1-surface-joints/07.jpg",
+     "src": "files/slides/anat1-surface-joints/07.webp",
      "lec": "Surface anatomy and joints of the upper limb",
      "n": 7
     }

@@ -206,7 +206,7 @@ SINA.lectures["embryo1-gametogenesis"] = {
    "why": "23 chromosomes.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gametogenesis/05.jpg",
+     "src": "files/slides/embryo1-gametogenesis/05.webp",
      "lec": "Gametogenesis",
      "n": 5
     }
@@ -224,12 +224,12 @@ SINA.lectures["embryo1-gametogenesis"] = {
    "why": "Between non-sister chromatids of homologues.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gametogenesis/07.jpg",
+     "src": "files/slides/embryo1-gametogenesis/07.webp",
      "lec": "Gametogenesis",
      "n": 7
     },
     {
-     "src": "files/slides/embryo1-gametogenesis/08.jpg",
+     "src": "files/slides/embryo1-gametogenesis/08.webp",
      "lec": "Gametogenesis",
      "n": 8
     }
@@ -247,12 +247,12 @@ SINA.lectures["embryo1-gametogenesis"] = {
    "why": "Meiosis I is reductional.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gametogenesis/08.jpg",
+     "src": "files/slides/embryo1-gametogenesis/08.webp",
      "lec": "Gametogenesis",
      "n": 8
     },
     {
-     "src": "files/slides/embryo1-gametogenesis/09.jpg",
+     "src": "files/slides/embryo1-gametogenesis/09.webp",
      "lec": "Gametogenesis",
      "n": 9
     }
@@ -270,7 +270,7 @@ SINA.lectures["embryo1-gametogenesis"] = {
    "why": "Oogonia multiply before birth instead.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gametogenesis/23.jpg",
+     "src": "files/slides/embryo1-gametogenesis/23.webp",
      "lec": "Gametogenesis",
      "n": 23
     }
@@ -288,7 +288,7 @@ SINA.lectures["embryo1-gametogenesis"] = {
    "why": "Maturation and storage.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gametogenesis/12.jpg",
+     "src": "files/slides/embryo1-gametogenesis/12.webp",
      "lec": "Gametogenesis",
      "n": 12
     }
@@ -306,7 +306,7 @@ SINA.lectures["embryo1-gametogenesis"] = {
    "why": "DNA replicated before meiosis I.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gametogenesis/16.jpg",
+     "src": "files/slides/embryo1-gametogenesis/16.webp",
      "lec": "Gametogenesis",
      "n": 16
     }
@@ -324,7 +324,7 @@ SINA.lectures["embryo1-gametogenesis"] = {
    "why": "Spermatid to spermatozoon.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gametogenesis/18.jpg",
+     "src": "files/slides/embryo1-gametogenesis/18.webp",
      "lec": "Gametogenesis",
      "n": 18
     }
@@ -342,7 +342,7 @@ SINA.lectures["embryo1-gametogenesis"] = {
    "why": "Sertoli cells support spermatogenesis.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gametogenesis/20.jpg",
+     "src": "files/slides/embryo1-gametogenesis/20.webp",
      "lec": "Gametogenesis",
      "n": 20
     }
@@ -360,12 +360,12 @@ SINA.lectures["embryo1-gametogenesis"] = {
    "why": "From fetal life until just before ovulation.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gametogenesis/23.jpg",
+     "src": "files/slides/embryo1-gametogenesis/23.webp",
      "lec": "Gametogenesis",
      "n": 23
     },
     {
-     "src": "files/slides/embryo1-gametogenesis/24.jpg",
+     "src": "files/slides/embryo1-gametogenesis/24.webp",
      "lec": "Gametogenesis",
      "n": 24
     }
@@ -383,7 +383,7 @@ SINA.lectures["embryo1-gametogenesis"] = {
    "why": "Meiosis II completes at fertilisation.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gametogenesis/24.jpg",
+     "src": "files/slides/embryo1-gametogenesis/24.webp",
      "lec": "Gametogenesis",
      "n": 24
     }
@@ -401,7 +401,7 @@ SINA.lectures["embryo1-gametogenesis"] = {
    "why": "Ready to ovulate.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gametogenesis/24.jpg",
+     "src": "files/slides/embryo1-gametogenesis/24.webp",
      "lec": "Gametogenesis",
      "n": 24
     }
@@ -419,7 +419,7 @@ SINA.lectures["embryo1-gametogenesis"] = {
    "why": "Asymmetric divisions.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gametogenesis/30.jpg",
+     "src": "files/slides/embryo1-gametogenesis/30.webp",
      "lec": "Gametogenesis",
      "n": 30
     }
@@ -437,7 +437,7 @@ SINA.lectures["embryo1-gametogenesis"] = {
    "why": "Uterus and tubes, 5-7 hours.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gametogenesis/40.jpg",
+     "src": "files/slides/embryo1-gametogenesis/40.webp",
      "lec": "Gametogenesis",
      "n": 40
     }
@@ -455,7 +455,7 @@ SINA.lectures["embryo1-gametogenesis"] = {
    "why": "Exocytosis of acrosomal enzymes.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gametogenesis/43.jpg",
+     "src": "files/slides/embryo1-gametogenesis/43.webp",
      "lec": "Gametogenesis",
      "n": 43
     }
@@ -473,7 +473,7 @@ SINA.lectures["embryo1-gametogenesis"] = {
    "why": "Ampulla of the tube.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gametogenesis/21.jpg",
+     "src": "files/slides/embryo1-gametogenesis/21.webp",
      "lec": "Gametogenesis",
      "n": 21
     }
@@ -492,7 +492,7 @@ SINA.lectures["embryo1-gametogenesis"] = {
    "why": "The arrow points to: Spermatogonia. Stem cells by the basal lamina of the seminiferous tubule; type A keep dividing, type B go on to become primary spermatocytes.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gametogenesis/16.jpg",
+     "src": "files/slides/embryo1-gametogenesis/16.webp",
      "lec": "Gametogenesis",
      "n": 16
     }
@@ -511,7 +511,7 @@ SINA.lectures["embryo1-gametogenesis"] = {
    "why": "The arrow points to: Primary spermatocyte. Largest germ cell (2n chromosomes, 4N DNA); a long prophase I (about 22 days) then meiosis I gives two short-lived secondary spermatocytes.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gametogenesis/16.jpg",
+     "src": "files/slides/embryo1-gametogenesis/16.webp",
      "lec": "Gametogenesis",
      "n": 16
     }
@@ -530,7 +530,7 @@ SINA.lectures["embryo1-gametogenesis"] = {
    "why": "The arrow points to: Spermatids and spermiogenesis. Meiosis II gives four haploid spermatids that transform, without division, into spermatozoa: acrosome, condensed nucleus, flagellum, loss of cytoplasm.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gametogenesis/18.jpg",
+     "src": "files/slides/embryo1-gametogenesis/18.webp",
      "lec": "Gametogenesis",
      "n": 18
     }
@@ -881,7 +881,7 @@ SINA.lectures["embryo1-implantation"] = {
    "why": "Blastocoel.",
    "slides": [
     {
-     "src": "files/slides/embryo1-implantation/32.jpg",
+     "src": "files/slides/embryo1-implantation/32.webp",
      "lec": "Fertilisation to implantation",
      "n": 32
     }
@@ -899,7 +899,7 @@ SINA.lectures["embryo1-implantation"] = {
    "why": "It disappears before implantation.",
    "slides": [
     {
-     "src": "files/slides/embryo1-implantation/33.jpg",
+     "src": "files/slides/embryo1-implantation/33.webp",
      "lec": "Fertilisation to implantation",
      "n": 33
     }
@@ -917,7 +917,7 @@ SINA.lectures["embryo1-implantation"] = {
    "why": "Cells then join the syncytium.",
    "slides": [
     {
-     "src": "files/slides/embryo1-implantation/34.jpg",
+     "src": "files/slides/embryo1-implantation/34.webp",
      "lec": "Fertilisation to implantation",
      "n": 34
     }
@@ -935,7 +935,7 @@ SINA.lectures["embryo1-implantation"] = {
    "why": "Maintains the corpus luteum.",
    "slides": [
     {
-     "src": "files/slides/embryo1-implantation/18.jpg",
+     "src": "files/slides/embryo1-implantation/18.webp",
      "lec": "Fertilisation to implantation",
      "n": 18
     }
@@ -953,7 +953,7 @@ SINA.lectures["embryo1-implantation"] = {
    "why": "Endometrial response to implantation.",
    "slides": [
     {
-     "src": "files/slides/embryo1-implantation/11.jpg",
+     "src": "files/slides/embryo1-implantation/11.webp",
      "lec": "Fertilisation to implantation",
      "n": 11
     }
@@ -971,7 +971,7 @@ SINA.lectures["embryo1-implantation"] = {
    "why": "Amniotic fluid.",
    "slides": [
     {
-     "src": "files/slides/embryo1-implantation/37.jpg",
+     "src": "files/slides/embryo1-implantation/37.webp",
      "lec": "Fertilisation to implantation",
      "n": 37
     }
@@ -989,12 +989,12 @@ SINA.lectures["embryo1-implantation"] = {
    "why": "Maintains the decidua.",
    "slides": [
     {
-     "src": "files/slides/embryo1-implantation/11.jpg",
+     "src": "files/slides/embryo1-implantation/11.webp",
      "lec": "Fertilisation to implantation",
      "n": 11
     },
     {
-     "src": "files/slides/embryo1-implantation/38.jpg",
+     "src": "files/slides/embryo1-implantation/38.webp",
      "lec": "Fertilisation to implantation",
      "n": 38
     }
@@ -1012,7 +1012,7 @@ SINA.lectures["embryo1-implantation"] = {
    "why": "Plus diploid number and cleavage.",
    "slides": [
     {
-     "src": "files/slides/embryo1-implantation/07.jpg",
+     "src": "files/slides/embryo1-implantation/07.webp",
      "lec": "Fertilisation to implantation",
      "n": 7
     }
@@ -1030,7 +1030,7 @@ SINA.lectures["embryo1-implantation"] = {
    "why": "Block to polyspermy.",
    "slides": [
     {
-     "src": "files/slides/embryo1-implantation/08.jpg",
+     "src": "files/slides/embryo1-implantation/08.webp",
      "lec": "Fertilisation to implantation",
      "n": 8
     }
@@ -1048,7 +1048,7 @@ SINA.lectures["embryo1-implantation"] = {
    "why": "Week 2.",
    "slides": [
     {
-     "src": "files/slides/embryo1-implantation/21.jpg",
+     "src": "files/slides/embryo1-implantation/21.webp",
      "lec": "Fertilisation to implantation",
      "n": 21
     }
@@ -1066,7 +1066,7 @@ SINA.lectures["embryo1-implantation"] = {
    "why": "End of week 2.",
    "slides": [
     {
-     "src": "files/slides/embryo1-implantation/24.jpg",
+     "src": "files/slides/embryo1-implantation/24.webp",
      "lec": "Fertilisation to implantation",
      "n": 24
     }
@@ -1084,12 +1084,12 @@ SINA.lectures["embryo1-implantation"] = {
    "why": "Future umbilical cord.",
    "slides": [
     {
-     "src": "files/slides/embryo1-implantation/09.jpg",
+     "src": "files/slides/embryo1-implantation/09.webp",
      "lec": "Fertilisation to implantation",
      "n": 9
     },
     {
-     "src": "files/slides/embryo1-implantation/27.jpg",
+     "src": "files/slides/embryo1-implantation/27.webp",
      "lec": "Fertilisation to implantation",
      "n": 27
     }
@@ -1107,7 +1107,7 @@ SINA.lectures["embryo1-implantation"] = {
    "why": "Ampulla especially.",
    "slides": [
     {
-     "src": "files/slides/embryo1-implantation/38.jpg",
+     "src": "files/slides/embryo1-implantation/38.webp",
      "lec": "Fertilisation to implantation",
      "n": 38
     }
@@ -1125,7 +1125,7 @@ SINA.lectures["embryo1-implantation"] = {
    "why": "Completed in week 2.",
    "slides": [
     {
-     "src": "files/slides/embryo1-implantation/17.jpg",
+     "src": "files/slides/embryo1-implantation/17.webp",
      "lec": "Fertilisation to implantation",
      "n": 17
     }
@@ -1143,7 +1143,7 @@ SINA.lectures["embryo1-implantation"] = {
    "why": "hCG rises more slowly.",
    "slides": [
     {
-     "src": "files/slides/embryo1-implantation/18.jpg",
+     "src": "files/slides/embryo1-implantation/18.webp",
      "lec": "Fertilisation to implantation",
      "n": 18
     }
@@ -1549,12 +1549,12 @@ SINA.lectures["embryo1-gastrulation"] = {
    "why": "On the epiblast.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gastrulation/13.jpg",
+     "src": "files/slides/embryo1-gastrulation/13.webp",
      "lec": "Gastrulation and neurulation",
      "n": 13
     },
     {
-     "src": "files/slides/embryo1-gastrulation/15.jpg",
+     "src": "files/slides/embryo1-gastrulation/15.webp",
      "lec": "Gastrulation and neurulation",
      "n": 15
     }
@@ -1572,7 +1572,7 @@ SINA.lectures["embryo1-gastrulation"] = {
    "why": "Ectoderm, mesoderm, endoderm.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gastrulation/16.jpg",
+     "src": "files/slides/embryo1-gastrulation/16.webp",
      "lec": "Gastrulation and neurulation",
      "n": 16
     }
@@ -1590,7 +1590,7 @@ SINA.lectures["embryo1-gastrulation"] = {
    "why": "With the primitive pit.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gastrulation/15.jpg",
+     "src": "files/slides/embryo1-gastrulation/15.webp",
      "lec": "Gastrulation and neurulation",
      "n": 15
     }
@@ -1608,12 +1608,12 @@ SINA.lectures["embryo1-gastrulation"] = {
    "why": "Invaginated cells make the others.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gastrulation/16.jpg",
+     "src": "files/slides/embryo1-gastrulation/16.webp",
      "lec": "Gastrulation and neurulation",
      "n": 16
     },
     {
-     "src": "files/slides/embryo1-gastrulation/17.jpg",
+     "src": "files/slides/embryo1-gastrulation/17.webp",
      "lec": "Gastrulation and neurulation",
      "n": 17
     }
@@ -1631,7 +1631,7 @@ SINA.lectures["embryo1-gastrulation"] = {
    "why": "Also the cloacal membrane.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gastrulation/17.jpg",
+     "src": "files/slides/embryo1-gastrulation/17.webp",
      "lec": "Gastrulation and neurulation",
      "n": 17
     }
@@ -1649,7 +1649,7 @@ SINA.lectures["embryo1-gastrulation"] = {
    "why": "Remnant of the primitive streak.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gastrulation/21.jpg",
+     "src": "files/slides/embryo1-gastrulation/21.webp",
      "lec": "Gastrulation and neurulation",
      "n": 21
     }
@@ -1667,7 +1667,7 @@ SINA.lectures["embryo1-gastrulation"] = {
    "why": "Also the axial skeleton.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gastrulation/24.jpg",
+     "src": "files/slides/embryo1-gastrulation/24.webp",
      "lec": "Gastrulation and neurulation",
      "n": 24
     }
@@ -1685,7 +1685,7 @@ SINA.lectures["embryo1-gastrulation"] = {
    "why": "Of intervertebral discs.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gastrulation/33.jpg",
+     "src": "files/slides/embryo1-gastrulation/33.webp",
      "lec": "Gastrulation and neurulation",
      "n": 33
     }
@@ -1703,12 +1703,12 @@ SINA.lectures["embryo1-gastrulation"] = {
    "why": "Central nervous system.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gastrulation/28.jpg",
+     "src": "files/slides/embryo1-gastrulation/28.webp",
      "lec": "Gastrulation and neurulation",
      "n": 28
     },
     {
-     "src": "files/slides/embryo1-gastrulation/32.jpg",
+     "src": "files/slides/embryo1-gastrulation/32.webp",
      "lec": "Gastrulation and neurulation",
      "n": 32
     }
@@ -1726,7 +1726,7 @@ SINA.lectures["embryo1-gastrulation"] = {
    "why": "Chromaffin cells.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gastrulation/32.jpg",
+     "src": "files/slides/embryo1-gastrulation/32.webp",
      "lec": "Gastrulation and neurulation",
      "n": 32
     }
@@ -1744,12 +1744,12 @@ SINA.lectures["embryo1-gastrulation"] = {
    "why": "Migrating crest cells.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gastrulation/29.jpg",
+     "src": "files/slides/embryo1-gastrulation/29.webp",
      "lec": "Gastrulation and neurulation",
      "n": 29
     },
     {
-     "src": "files/slides/embryo1-gastrulation/32.jpg",
+     "src": "files/slides/embryo1-gastrulation/32.webp",
      "lec": "Gastrulation and neurulation",
      "n": 32
     }
@@ -1767,12 +1767,12 @@ SINA.lectures["embryo1-gastrulation"] = {
    "why": "Cranial neural tube.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gastrulation/31.jpg",
+     "src": "files/slides/embryo1-gastrulation/31.webp",
      "lec": "Gastrulation and neurulation",
      "n": 31
     },
     {
-     "src": "files/slides/embryo1-gastrulation/34.jpg",
+     "src": "files/slides/embryo1-gastrulation/34.webp",
      "lec": "Gastrulation and neurulation",
      "n": 34
     }
@@ -1790,7 +1790,7 @@ SINA.lectures["embryo1-gastrulation"] = {
    "why": "About half from chromosomal anomalies.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gastrulation/36.jpg",
+     "src": "files/slides/embryo1-gastrulation/36.webp",
      "lec": "Gastrulation and neurulation",
      "n": 36
     }
@@ -1808,7 +1808,7 @@ SINA.lectures["embryo1-gastrulation"] = {
    "why": "Then the fetal period.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gastrulation/11.jpg",
+     "src": "files/slides/embryo1-gastrulation/11.webp",
      "lec": "Gastrulation and neurulation",
      "n": 11
     }
@@ -1826,7 +1826,7 @@ SINA.lectures["embryo1-gastrulation"] = {
    "why": "Shh and PAX6.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gastrulation/14.jpg",
+     "src": "files/slides/embryo1-gastrulation/14.webp",
      "lec": "Gastrulation and neurulation",
      "n": 14
     }
@@ -1905,7 +1905,7 @@ SINA.lectures["embryo1-gastrulation"] = {
    "why": "The arrow points to: Neural crest. Cells at the edges of the folds migrate widely: spinal, cranial and autonomic ganglia, Schwann cells, meninges, melanocytes, adrenal medulla, facial bones, odontoblasts, heart septum.",
    "slides": [
     {
-     "src": "files/slides/embryo1-gastrulation/32.jpg",
+     "src": "files/slides/embryo1-gastrulation/32.webp",
      "lec": "Gastrulation and neurulation",
      "n": 32
     }
@@ -2224,7 +2224,7 @@ SINA.lectures["embryo1-folding"] = {
    "why": "Paraxial mesoderm.",
    "slides": [
     {
-     "src": "files/slides/embryo1-folding/12.jpg",
+     "src": "files/slides/embryo1-folding/12.webp",
      "lec": "Folding, somites and organogenesis",
      "n": 12
     }
@@ -2242,12 +2242,12 @@ SINA.lectures["embryo1-folding"] = {
    "why": "Weeks 4-5.",
    "slides": [
     {
-     "src": "files/slides/embryo1-folding/02.jpg",
+     "src": "files/slides/embryo1-folding/02.webp",
      "lec": "Folding, somites and organogenesis",
      "n": 2
     },
     {
-     "src": "files/slides/embryo1-folding/14.jpg",
+     "src": "files/slides/embryo1-folding/14.webp",
      "lec": "Folding, somites and organogenesis",
      "n": 14
     }
@@ -2265,7 +2265,7 @@ SINA.lectures["embryo1-folding"] = {
    "why": "Sclerotome, myotome, dermatome.",
    "slides": [
     {
-     "src": "files/slides/embryo1-folding/12.jpg",
+     "src": "files/slides/embryo1-folding/12.webp",
      "lec": "Folding, somites and organogenesis",
      "n": 12
     }
@@ -2283,7 +2283,7 @@ SINA.lectures["embryo1-folding"] = {
    "why": "Also spleen and blood.",
    "slides": [
     {
-     "src": "files/slides/embryo1-folding/10.jpg",
+     "src": "files/slides/embryo1-folding/10.webp",
      "lec": "Folding, somites and organogenesis",
      "n": 10
     }
@@ -2301,7 +2301,7 @@ SINA.lectures["embryo1-folding"] = {
    "why": "Future part of the diaphragm.",
    "slides": [
     {
-     "src": "files/slides/embryo1-folding/17.jpg",
+     "src": "files/slides/embryo1-folding/17.webp",
      "lec": "Folding, somites and organogenesis",
      "n": 17
     }
@@ -2319,7 +2319,7 @@ SINA.lectures["embryo1-folding"] = {
    "why": "Also forms the hindgut.",
    "slides": [
     {
-     "src": "files/slides/embryo1-folding/19.jpg",
+     "src": "files/slides/embryo1-folding/19.webp",
      "lec": "Folding, somites and organogenesis",
      "n": 19
     }
@@ -2337,7 +2337,7 @@ SINA.lectures["embryo1-folding"] = {
    "why": "Remnant: Meckel's diverticulum.",
    "slides": [
     {
-     "src": "files/slides/embryo1-folding/21.jpg",
+     "src": "files/slides/embryo1-folding/21.webp",
      "lec": "Folding, somites and organogenesis",
      "n": 21
     }
@@ -2355,12 +2355,12 @@ SINA.lectures["embryo1-folding"] = {
    "why": "Formed in lateral mesoderm.",
    "slides": [
     {
-     "src": "files/slides/embryo1-folding/11.jpg",
+     "src": "files/slides/embryo1-folding/11.webp",
      "lec": "Folding, somites and organogenesis",
      "n": 11
     },
     {
-     "src": "files/slides/embryo1-folding/12.jpg",
+     "src": "files/slides/embryo1-folding/12.webp",
      "lec": "Folding, somites and organogenesis",
      "n": 12
     }
@@ -2378,12 +2378,12 @@ SINA.lectures["embryo1-folding"] = {
    "why": "Weeks 3-8.",
    "slides": [
     {
-     "src": "files/slides/embryo1-folding/02.jpg",
+     "src": "files/slides/embryo1-folding/02.webp",
      "lec": "Folding, somites and organogenesis",
      "n": 2
     },
     {
-     "src": "files/slides/embryo1-folding/25.jpg",
+     "src": "files/slides/embryo1-folding/25.webp",
      "lec": "Folding, somites and organogenesis",
      "n": 25
     }
@@ -2401,12 +2401,12 @@ SINA.lectures["embryo1-folding"] = {
    "why": "Main fetal site.",
    "slides": [
     {
-     "src": "files/slides/embryo1-folding/30.jpg",
+     "src": "files/slides/embryo1-folding/30.webp",
      "lec": "Folding, somites and organogenesis",
      "n": 30
     },
     {
-     "src": "files/slides/embryo1-folding/31.jpg",
+     "src": "files/slides/embryo1-folding/31.webp",
      "lec": "Folding, somites and organogenesis",
      "n": 31
     }
@@ -2424,12 +2424,12 @@ SINA.lectures["embryo1-folding"] = {
    "why": "The gut returns by week 10.",
    "slides": [
     {
-     "src": "files/slides/embryo1-folding/31.jpg",
+     "src": "files/slides/embryo1-folding/31.webp",
      "lec": "Folding, somites and organogenesis",
      "n": 31
     },
     {
-     "src": "files/slides/embryo1-folding/35.jpg",
+     "src": "files/slides/embryo1-folding/35.webp",
      "lec": "Folding, somites and organogenesis",
      "n": 35
     }
@@ -2447,7 +2447,7 @@ SINA.lectures["embryo1-folding"] = {
    "why": "End of week 3 to week 4.",
    "slides": [
     {
-     "src": "files/slides/embryo1-folding/27.jpg",
+     "src": "files/slides/embryo1-folding/27.webp",
      "lec": "Folding, somites and organogenesis",
      "n": 27
     }
@@ -2465,12 +2465,12 @@ SINA.lectures["embryo1-folding"] = {
    "why": "Organogenesis.",
    "slides": [
     {
-     "src": "files/slides/embryo1-folding/02.jpg",
+     "src": "files/slides/embryo1-folding/02.webp",
      "lec": "Folding, somites and organogenesis",
      "n": 2
     },
     {
-     "src": "files/slides/embryo1-folding/25.jpg",
+     "src": "files/slides/embryo1-folding/25.webp",
      "lec": "Folding, somites and organogenesis",
      "n": 25
     }
@@ -2488,7 +2488,7 @@ SINA.lectures["embryo1-folding"] = {
    "why": "Plus heart and cognitive defects.",
    "slides": [
     {
-     "src": "files/slides/embryo1-folding/36.jpg",
+     "src": "files/slides/embryo1-folding/36.webp",
      "lec": "Folding, somites and organogenesis",
      "n": 36
     }
@@ -2506,12 +2506,12 @@ SINA.lectures["embryo1-folding"] = {
    "why": "Lateral folds.",
    "slides": [
     {
-     "src": "files/slides/embryo1-folding/11.jpg",
+     "src": "files/slides/embryo1-folding/11.webp",
      "lec": "Folding, somites and organogenesis",
      "n": 11
     },
     {
-     "src": "files/slides/embryo1-folding/12.jpg",
+     "src": "files/slides/embryo1-folding/12.webp",
      "lec": "Folding, somites and organogenesis",
      "n": 12
     }
@@ -2542,7 +2542,7 @@ SINA.lectures["embryo1-folding"] = {
    "why": "The arrow points to: Head fold. Brings the primordial heart, pericardial coelom and oropharyngeal membrane ventrally; the septum transversum ends up caudal to the heart; part of the yolk sac becomes the foregut.",
    "slides": [
     {
-     "src": "files/slides/embryo1-folding/17.jpg",
+     "src": "files/slides/embryo1-folding/17.webp",
      "lec": "Folding, somites and organogenesis",
      "n": 17
     }
@@ -2913,7 +2913,7 @@ SINA.lectures["embryo1-placenta"] = {
    "why": "They never form the embryo.",
    "slides": [
     {
-     "src": "files/slides/embryo1-placenta/05.jpg",
+     "src": "files/slides/embryo1-placenta/05.webp",
      "lec": "The placenta",
      "n": 5
     }
@@ -2931,12 +2931,12 @@ SINA.lectures["embryo1-placenta"] = {
    "why": "Bushy chorion.",
    "slides": [
     {
-     "src": "files/slides/embryo1-placenta/15.jpg",
+     "src": "files/slides/embryo1-placenta/15.webp",
      "lec": "The placenta",
      "n": 15
     },
     {
-     "src": "files/slides/embryo1-placenta/16.jpg",
+     "src": "files/slides/embryo1-placenta/16.webp",
      "lec": "The placenta",
      "n": 16
     }
@@ -2954,7 +2954,7 @@ SINA.lectures["embryo1-placenta"] = {
    "why": "Under the implantation site.",
    "slides": [
     {
-     "src": "files/slides/embryo1-placenta/16.jpg",
+     "src": "files/slides/embryo1-placenta/16.webp",
      "lec": "The placenta",
      "n": 16
     }
@@ -2972,12 +2972,12 @@ SINA.lectures["embryo1-placenta"] = {
    "why": "Starts in week 3.",
    "slides": [
     {
-     "src": "files/slides/embryo1-placenta/19.jpg",
+     "src": "files/slides/embryo1-placenta/19.webp",
      "lec": "The placenta",
      "n": 19
     },
     {
-     "src": "files/slides/embryo1-placenta/28.jpg",
+     "src": "files/slides/embryo1-placenta/28.webp",
      "lec": "The placenta",
      "n": 28
     }
@@ -2995,7 +2995,7 @@ SINA.lectures["embryo1-placenta"] = {
    "why": "Single vein.",
    "slides": [
     {
-     "src": "files/slides/embryo1-placenta/23.jpg",
+     "src": "files/slides/embryo1-placenta/23.webp",
      "lec": "The placenta",
      "n": 23
     }
@@ -3013,7 +3013,7 @@ SINA.lectures["embryo1-placenta"] = {
    "why": "Plus one vein.",
    "slides": [
     {
-     "src": "files/slides/embryo1-placenta/23.jpg",
+     "src": "files/slides/embryo1-placenta/23.webp",
      "lec": "The placenta",
      "n": 23
     }
@@ -3031,7 +3031,7 @@ SINA.lectures["embryo1-placenta"] = {
    "why": "80-100 of them.",
    "slides": [
     {
-     "src": "files/slides/embryo1-placenta/23.jpg",
+     "src": "files/slides/embryo1-placenta/23.webp",
      "lec": "The placenta",
      "n": 23
     }
@@ -3049,7 +3049,7 @@ SINA.lectures["embryo1-placenta"] = {
    "why": "Renewed 3-4 times a minute.",
    "slides": [
     {
-     "src": "files/slides/embryo1-placenta/23.jpg",
+     "src": "files/slides/embryo1-placenta/23.webp",
      "lec": "The placenta",
      "n": 23
     }
@@ -3067,7 +3067,7 @@ SINA.lectures["embryo1-placenta"] = {
    "why": "Mucoid connective tissue.",
    "slides": [
     {
-     "src": "files/slides/embryo1-placenta/25.jpg",
+     "src": "files/slides/embryo1-placenta/25.webp",
      "lec": "The placenta",
      "n": 25
     }
@@ -3085,7 +3085,7 @@ SINA.lectures["embryo1-placenta"] = {
    "why": "Also steroids.",
    "slides": [
     {
-     "src": "files/slides/embryo1-placenta/31.jpg",
+     "src": "files/slides/embryo1-placenta/31.webp",
      "lec": "The placenta",
      "n": 31
     }
@@ -3103,7 +3103,7 @@ SINA.lectures["embryo1-placenta"] = {
    "why": "Decidua is maternal.",
    "slides": [
     {
-     "src": "files/slides/embryo1-placenta/16.jpg",
+     "src": "files/slides/embryo1-placenta/16.webp",
      "lec": "The placenta",
      "n": 16
     }
@@ -3121,7 +3121,7 @@ SINA.lectures["embryo1-placenta"] = {
    "why": "Gestational trophoblastic tumour.",
    "slides": [
     {
-     "src": "files/slides/embryo1-placenta/13.jpg",
+     "src": "files/slides/embryo1-placenta/13.webp",
      "lec": "The placenta",
      "n": 13
     }
@@ -3139,12 +3139,12 @@ SINA.lectures["embryo1-placenta"] = {
    "why": "Placentas separate or fused.",
    "slides": [
     {
-     "src": "files/slides/embryo1-placenta/35.jpg",
+     "src": "files/slides/embryo1-placenta/35.webp",
      "lec": "The placenta",
      "n": 35
     },
     {
-     "src": "files/slides/embryo1-placenta/37.jpg",
+     "src": "files/slides/embryo1-placenta/37.webp",
      "lec": "The placenta",
      "n": 37
     }
@@ -3162,7 +3162,7 @@ SINA.lectures["embryo1-placenta"] = {
    "why": "About 65%.",
    "slides": [
     {
-     "src": "files/slides/embryo1-placenta/35.jpg",
+     "src": "files/slides/embryo1-placenta/35.webp",
      "lec": "The placenta",
      "n": 35
     }
@@ -3180,7 +3180,7 @@ SINA.lectures["embryo1-placenta"] = {
    "why": "Rh-negative mother, Rh-positive fetus.",
    "slides": [
     {
-     "src": "files/slides/embryo1-placenta/23.jpg",
+     "src": "files/slides/embryo1-placenta/23.webp",
      "lec": "The placenta",
      "n": 23
     }
@@ -3247,7 +3247,7 @@ SINA.lectures["embryo1-placenta"] = {
    "why": "The arrow points to: Intervillous space. Formed from fused syncytiotrophoblast lacunae; the mature placenta holds about 150 mL of maternal blood, replaced three to four times a minute.",
    "slides": [
     {
-     "src": "files/slides/embryo1-placenta/23.jpg",
+     "src": "files/slides/embryo1-placenta/23.webp",
      "lec": "The placenta",
      "n": 23
     }
@@ -3606,7 +3606,7 @@ SINA.lectures["embryo1-membranes"] = {
    "why": "30 mL at 10 weeks, 450 mL at 20.",
    "slides": [
     {
-     "src": "files/slides/embryo1-membranes/05.jpg",
+     "src": "files/slides/embryo1-membranes/05.webp",
      "lec": "Fetal membranes and fetal assessment",
      "n": 5
     }
@@ -3624,7 +3624,7 @@ SINA.lectures["embryo1-membranes"] = {
    "why": "Often GI or CNS anomalies.",
    "slides": [
     {
-     "src": "files/slides/embryo1-membranes/06.jpg",
+     "src": "files/slides/embryo1-membranes/06.webp",
      "lec": "Fetal membranes and fetal assessment",
      "n": 6
     }
@@ -3653,7 +3653,7 @@ SINA.lectures["embryo1-membranes"] = {
    "why": "Fluid is needed for lung growth.",
    "slides": [
     {
-     "src": "files/slides/embryo1-membranes/07.jpg",
+     "src": "files/slides/embryo1-membranes/07.webp",
      "lec": "Fetal membranes and fetal assessment",
      "n": 7
     }
@@ -3671,7 +3671,7 @@ SINA.lectures["embryo1-membranes"] = {
    "why": "Week 3, then migrate.",
    "slides": [
     {
-     "src": "files/slides/embryo1-membranes/08.jpg",
+     "src": "files/slides/embryo1-membranes/08.webp",
      "lec": "Fetal membranes and fetal assessment",
      "n": 8
     }
@@ -3689,7 +3689,7 @@ SINA.lectures["embryo1-membranes"] = {
    "why": "Via the urachus.",
    "slides": [
     {
-     "src": "files/slides/embryo1-membranes/09.jpg",
+     "src": "files/slides/embryo1-membranes/09.webp",
      "lec": "Fetal membranes and fetal assessment",
      "n": 9
     }
@@ -3707,12 +3707,12 @@ SINA.lectures["embryo1-membranes"] = {
    "why": "Head measurements come later.",
    "slides": [
     {
-     "src": "files/slides/embryo1-membranes/14.jpg",
+     "src": "files/slides/embryo1-membranes/14.webp",
      "lec": "Fetal membranes and fetal assessment",
      "n": 14
     },
     {
-     "src": "files/slides/embryo1-membranes/15.jpg",
+     "src": "files/slides/embryo1-membranes/15.webp",
      "lec": "Fetal membranes and fetal assessment",
      "n": 15
     }
@@ -3730,7 +3730,7 @@ SINA.lectures["embryo1-membranes"] = {
    "why": "Earlier than amniocentesis.",
    "slides": [
     {
-     "src": "files/slides/embryo1-membranes/19.jpg",
+     "src": "files/slides/embryo1-membranes/19.webp",
      "lec": "Fetal membranes and fetal assessment",
      "n": 19
     }
@@ -3748,7 +3748,7 @@ SINA.lectures["embryo1-membranes"] = {
    "why": "Chromosomes, AFP.",
    "slides": [
     {
-     "src": "files/slides/embryo1-membranes/16.jpg",
+     "src": "files/slides/embryo1-membranes/16.webp",
      "lec": "Fetal membranes and fetal assessment",
      "n": 16
     }
@@ -3766,7 +3766,7 @@ SINA.lectures["embryo1-membranes"] = {
    "why": "Also abdominal wall defects.",
    "slides": [
     {
-     "src": "files/slides/embryo1-membranes/17.jpg",
+     "src": "files/slides/embryo1-membranes/17.webp",
      "lec": "Fetal membranes and fetal assessment",
      "n": 17
     }
@@ -3784,7 +3784,7 @@ SINA.lectures["embryo1-membranes"] = {
    "why": "Chromosomal defects.",
    "slides": [
     {
-     "src": "files/slides/embryo1-membranes/17.jpg",
+     "src": "files/slides/embryo1-membranes/17.webp",
      "lec": "Fetal membranes and fetal assessment",
      "n": 17
     }
@@ -3802,7 +3802,7 @@ SINA.lectures["embryo1-membranes"] = {
    "why": "After 18 weeks.",
    "slides": [
     {
-     "src": "files/slides/embryo1-membranes/21.jpg",
+     "src": "files/slides/embryo1-membranes/21.webp",
      "lec": "Fetal membranes and fetal assessment",
      "n": 21
     }
@@ -3820,7 +3820,7 @@ SINA.lectures["embryo1-membranes"] = {
    "why": "Bilirubin pigments.",
    "slides": [
     {
-     "src": "files/slides/embryo1-membranes/22.jpg",
+     "src": "files/slides/embryo1-membranes/22.webp",
      "lec": "Fetal membranes and fetal assessment",
      "n": 22
     }
@@ -3838,7 +3838,7 @@ SINA.lectures["embryo1-membranes"] = {
    "why": "Cavity obliterated.",
    "slides": [
     {
-     "src": "files/slides/embryo1-membranes/03.jpg",
+     "src": "files/slides/embryo1-membranes/03.webp",
      "lec": "Fetal membranes and fetal assessment",
      "n": 3
     }
@@ -3869,7 +3869,7 @@ SINA.lectures["embryo1-membranes"] = {
    "why": "The arrow points to: Chorionic villus sampling. Biopsy of trophoblast at 10-12 weeks for karyotype and genetic tests; earlier results than amniocentesis but a slightly higher miscarriage risk.",
    "slides": [
     {
-     "src": "files/slides/embryo1-membranes/19.jpg",
+     "src": "files/slides/embryo1-membranes/19.webp",
      "lec": "Fetal membranes and fetal assessment",
      "n": 19
     }
@@ -3888,7 +3888,7 @@ SINA.lectures["embryo1-membranes"] = {
    "why": "The arrow points to: Amniocentesis. Amniotic fluid taken at 15-18 weeks for chromosomes, neural tube defects and genetic disorders; indications include maternal age, family or parental anomalies, previous spina bifida, inborn errors.",
    "slides": [
     {
-     "src": "files/slides/embryo1-membranes/16.jpg",
+     "src": "files/slides/embryo1-membranes/16.webp",
      "lec": "Fetal membranes and fetal assessment",
      "n": 16
     }
@@ -3907,7 +3907,7 @@ SINA.lectures["embryo1-membranes"] = {
    "why": "The arrow points to: Cordocentesis. Fetal blood drawn from the umbilical cord after 18 weeks for genetic, blood and infectious conditions.",
    "slides": [
     {
-     "src": "files/slides/embryo1-membranes/21.jpg",
+     "src": "files/slides/embryo1-membranes/21.webp",
      "lec": "Fetal membranes and fetal assessment",
      "n": 21
     }
@@ -3938,7 +3938,7 @@ SINA.lectures["embryo1-membranes"] = {
    "why": "The arrow points to: Alpha-fetoprotein. Fetal glycoprotein (liver, yolk sac, gut), peaking in fetal serum at ~14 weeks; high in open neural tube and abdominal wall defects, low in maternal serum in Down syndrome.",
    "slides": [
     {
-     "src": "files/slides/embryo1-membranes/17.jpg",
+     "src": "files/slides/embryo1-membranes/17.webp",
      "lec": "Fetal membranes and fetal assessment",
      "n": 17
     }
@@ -4279,7 +4279,7 @@ SINA.lectures["embryo1-fetal-period"] = {
    "why": "Week 10 of pregnancy.",
    "slides": [
     {
-     "src": "files/slides/embryo1-fetal-period/10.jpg",
+     "src": "files/slides/embryo1-fetal-period/10.webp",
      "lec": "The fetal period",
      "n": 10
     }
@@ -4297,7 +4297,7 @@ SINA.lectures["embryo1-fetal-period"] = {
    "why": "40 weeks from the last period.",
    "slides": [
     {
-     "src": "files/slides/embryo1-fetal-period/07.jpg",
+     "src": "files/slides/embryo1-fetal-period/07.webp",
      "lec": "The fetal period",
      "n": 7
     }
@@ -4315,7 +4315,7 @@ SINA.lectures["embryo1-fetal-period"] = {
    "why": "Weight gain in months 8-9.",
    "slides": [
     {
-     "src": "files/slides/embryo1-fetal-period/13.jpg",
+     "src": "files/slides/embryo1-fetal-period/13.webp",
      "lec": "The fetal period",
      "n": 13
     }
@@ -4333,12 +4333,12 @@ SINA.lectures["embryo1-fetal-period"] = {
    "why": "Half at month 3.",
    "slides": [
     {
-     "src": "files/slides/embryo1-fetal-period/13.jpg",
+     "src": "files/slides/embryo1-fetal-period/13.webp",
      "lec": "The fetal period",
      "n": 13
     },
     {
-     "src": "files/slides/embryo1-fetal-period/32.jpg",
+     "src": "files/slides/embryo1-fetal-period/32.webp",
      "lec": "The fetal period",
      "n": 32
     }
@@ -4356,7 +4356,7 @@ SINA.lectures["embryo1-fetal-period"] = {
    "why": "Fetal movements felt by the mother.",
    "slides": [
     {
-     "src": "files/slides/embryo1-fetal-period/16.jpg",
+     "src": "files/slides/embryo1-fetal-period/16.webp",
      "lec": "The fetal period",
      "n": 16
     }
@@ -4374,7 +4374,7 @@ SINA.lectures["embryo1-fetal-period"] = {
    "why": "Protects skin from the fluid.",
    "slides": [
     {
-     "src": "files/slides/embryo1-fetal-period/16.jpg",
+     "src": "files/slides/embryo1-fetal-period/16.webp",
      "lec": "The fetal period",
      "n": 16
     }
@@ -4392,7 +4392,7 @@ SINA.lectures["embryo1-fetal-period"] = {
    "why": "Thermogenesis.",
    "slides": [
     {
-     "src": "files/slides/embryo1-fetal-period/16.jpg",
+     "src": "files/slides/embryo1-fetal-period/16.webp",
      "lec": "The fetal period",
      "n": 16
     }
@@ -4410,7 +4410,7 @@ SINA.lectures["embryo1-fetal-period"] = {
    "why": "Type II pneumocytes.",
    "slides": [
     {
-     "src": "files/slides/embryo1-fetal-period/17.jpg",
+     "src": "files/slides/embryo1-fetal-period/17.webp",
      "lec": "The fetal period",
      "n": 17
     }
@@ -4428,7 +4428,7 @@ SINA.lectures["embryo1-fetal-period"] = {
    "why": "Lungs and CNS mature enough.",
    "slides": [
     {
-     "src": "files/slides/embryo1-fetal-period/18.jpg",
+     "src": "files/slides/embryo1-fetal-period/18.webp",
      "lec": "The fetal period",
      "n": 18
     }
@@ -4446,7 +4446,7 @@ SINA.lectures["embryo1-fetal-period"] = {
    "why": "Spleen active weeks 10-28.",
    "slides": [
     {
-     "src": "files/slides/embryo1-fetal-period/18.jpg",
+     "src": "files/slides/embryo1-fetal-period/18.webp",
      "lec": "The fetal period",
      "n": 18
     }
@@ -4464,7 +4464,7 @@ SINA.lectures["embryo1-fetal-period"] = {
    "why": "Post-term beyond 42.",
    "slides": [
     {
-     "src": "files/slides/embryo1-fetal-period/20.jpg",
+     "src": "files/slides/embryo1-fetal-period/20.webp",
      "lec": "The fetal period",
      "n": 20
     }
@@ -4482,7 +4482,7 @@ SINA.lectures["embryo1-fetal-period"] = {
    "why": "Normal 2500-4000 g.",
    "slides": [
     {
-     "src": "files/slides/embryo1-fetal-period/20.jpg",
+     "src": "files/slides/embryo1-fetal-period/20.webp",
      "lec": "The fetal period",
      "n": 20
     }
@@ -4500,7 +4500,7 @@ SINA.lectures["embryo1-fetal-period"] = {
    "why": "For gestational age.",
    "slides": [
     {
-     "src": "files/slides/embryo1-fetal-period/21.jpg",
+     "src": "files/slides/embryo1-fetal-period/21.webp",
      "lec": "The fetal period",
      "n": 21
     }
@@ -4518,7 +4518,7 @@ SINA.lectures["embryo1-fetal-period"] = {
    "why": "Also hypertension, twins, infection.",
    "slides": [
     {
-     "src": "files/slides/embryo1-fetal-period/22.jpg",
+     "src": "files/slides/embryo1-fetal-period/22.webp",
      "lec": "The fetal period",
      "n": 22
     }
@@ -4536,7 +4536,7 @@ SINA.lectures["embryo1-fetal-period"] = {
    "why": "Karyotype at 10-12 weeks.",
    "slides": [
     {
-     "src": "files/slides/embryo1-fetal-period/30.jpg",
+     "src": "files/slides/embryo1-fetal-period/30.webp",
      "lec": "The fetal period",
      "n": 30
     }
@@ -4579,7 +4579,7 @@ SINA.lectures["embryo1-fetal-period"] = {
    "why": "The arrow points to: Weeks 17-20. Quickening (movements felt by the mother), lanugo and eyebrows, skin covered by vernix caseosa, brown fat for heat production, testes begin to descend.",
    "slides": [
     {
-     "src": "files/slides/embryo1-fetal-period/16.jpg",
+     "src": "files/slides/embryo1-fetal-period/16.webp",
      "lec": "The fetal period",
      "n": 16
     }
@@ -4598,7 +4598,7 @@ SINA.lectures["embryo1-fetal-period"] = {
    "why": "The arrow points to: Weeks 21-25. Sucking and rapid eye movements, type II cells begin making surfactant; a baby born now can survive but with a high risk of neurodevelopmental disability.",
    "slides": [
     {
-     "src": "files/slides/embryo1-fetal-period/17.jpg",
+     "src": "files/slides/embryo1-fetal-period/17.webp",
      "lec": "The fetal period",
      "n": 17
     }
@@ -4617,7 +4617,7 @@ SINA.lectures["embryo1-fetal-period"] = {
    "why": "The arrow points to: Weeks 26-29. Viable: lungs and CNS can maintain breathing and temperature; the spleen hands blood production over to the bone marrow by about 28 weeks.",
    "slides": [
     {
-     "src": "files/slides/embryo1-fetal-period/18.jpg",
+     "src": "files/slides/embryo1-fetal-period/18.webp",
      "lec": "The fetal period",
      "n": 18
     }
@@ -4949,7 +4949,7 @@ SINA.lectures["embryo1-git"] = {
    "why": "Ectoderm meets endoderm.",
    "slides": [
     {
-     "src": "files/slides/embryo1-git/04.jpg",
+     "src": "files/slides/embryo1-git/04.webp",
      "lec": "Development of the digestive system",
      "n": 4
     }
@@ -4967,12 +4967,12 @@ SINA.lectures["embryo1-git"] = {
    "why": "About 90%.",
    "slides": [
     {
-     "src": "files/slides/embryo1-git/10.jpg",
+     "src": "files/slides/embryo1-git/10.webp",
      "lec": "Development of the digestive system",
      "n": 10
     },
     {
-     "src": "files/slides/embryo1-git/47.jpg",
+     "src": "files/slides/embryo1-git/47.webp",
      "lec": "Development of the digestive system",
      "n": 47
     }
@@ -4990,12 +4990,12 @@ SINA.lectures["embryo1-git"] = {
    "why": "The fetus cannot swallow.",
    "slides": [
     {
-     "src": "files/slides/embryo1-git/10.jpg",
+     "src": "files/slides/embryo1-git/10.webp",
      "lec": "Development of the digestive system",
      "n": 10
     },
     {
-     "src": "files/slides/embryo1-git/47.jpg",
+     "src": "files/slides/embryo1-git/47.webp",
      "lec": "Development of the digestive system",
      "n": 47
     }
@@ -5013,7 +5013,7 @@ SINA.lectures["embryo1-git"] = {
    "why": "Then the stomach rotates.",
    "slides": [
     {
-     "src": "files/slides/embryo1-git/12.jpg",
+     "src": "files/slides/embryo1-git/12.webp",
      "lec": "Development of the digestive system",
      "n": 12
     }
@@ -5031,7 +5031,7 @@ SINA.lectures["embryo1-git"] = {
    "why": "Left vagus comes to lie anteriorly.",
    "slides": [
     {
-     "src": "files/slides/embryo1-git/15.jpg",
+     "src": "files/slides/embryo1-git/15.webp",
      "lec": "Development of the digestive system",
      "n": 15
     }
@@ -5049,7 +5049,7 @@ SINA.lectures["embryo1-git"] = {
    "why": "Pulled right by the stomach's rotation.",
    "slides": [
     {
-     "src": "files/slides/embryo1-git/18.jpg",
+     "src": "files/slides/embryo1-git/18.webp",
      "lec": "Development of the digestive system",
      "n": 18
     }
@@ -5067,7 +5067,7 @@ SINA.lectures["embryo1-git"] = {
    "why": "Mesoderm gives Kupffer cells.",
    "slides": [
     {
-     "src": "files/slides/embryo1-git/26.jpg",
+     "src": "files/slides/embryo1-git/26.webp",
      "lec": "Development of the digestive system",
      "n": 26
     }
@@ -5085,7 +5085,7 @@ SINA.lectures["embryo1-git"] = {
    "why": "Meconium from the 4th month.",
    "slides": [
     {
-     "src": "files/slides/embryo1-git/27.jpg",
+     "src": "files/slides/embryo1-git/27.webp",
      "lec": "Development of the digestive system",
      "n": 27
     }
@@ -5103,12 +5103,12 @@ SINA.lectures["embryo1-git"] = {
    "why": "Mesodermal organ.",
    "slides": [
     {
-     "src": "files/slides/embryo1-git/25.jpg",
+     "src": "files/slides/embryo1-git/25.webp",
      "lec": "Development of the digestive system",
      "n": 25
     },
     {
-     "src": "files/slides/embryo1-git/28.jpg",
+     "src": "files/slides/embryo1-git/28.webp",
      "lec": "Development of the digestive system",
      "n": 28
     }
@@ -5126,7 +5126,7 @@ SINA.lectures["embryo1-git"] = {
    "why": "Caecum last.",
    "slides": [
     {
-     "src": "files/slides/embryo1-git/35.jpg",
+     "src": "files/slides/embryo1-git/35.webp",
      "lec": "Development of the digestive system",
      "n": 35
     }
@@ -5144,12 +5144,12 @@ SINA.lectures["embryo1-git"] = {
    "why": "Around the superior mesenteric artery.",
    "slides": [
     {
-     "src": "files/slides/embryo1-git/38.jpg",
+     "src": "files/slides/embryo1-git/38.webp",
      "lec": "Development of the digestive system",
      "n": 38
     },
     {
-     "src": "files/slides/embryo1-git/41.jpg",
+     "src": "files/slides/embryo1-git/41.webp",
      "lec": "Development of the digestive system",
      "n": 41
     }
@@ -5167,12 +5167,12 @@ SINA.lectures["embryo1-git"] = {
    "why": "Proximal part.",
    "slides": [
     {
-     "src": "files/slides/embryo1-git/33.jpg",
+     "src": "files/slides/embryo1-git/33.webp",
      "lec": "Development of the digestive system",
      "n": 33
     },
     {
-     "src": "files/slides/embryo1-git/34.jpg",
+     "src": "files/slides/embryo1-git/34.webp",
      "lec": "Development of the digestive system",
      "n": 34
     }
@@ -5190,12 +5190,12 @@ SINA.lectures["embryo1-git"] = {
    "why": "After the urorectal septum.",
    "slides": [
     {
-     "src": "files/slides/embryo1-git/44.jpg",
+     "src": "files/slides/embryo1-git/44.webp",
      "lec": "Development of the digestive system",
      "n": 44
     },
     {
-     "src": "files/slides/embryo1-git/45.jpg",
+     "src": "files/slides/embryo1-git/45.webp",
      "lec": "Development of the digestive system",
      "n": 45
     }
@@ -5213,7 +5213,7 @@ SINA.lectures["embryo1-git"] = {
    "why": "50% have other anomalies.",
    "slides": [
     {
-     "src": "files/slides/embryo1-git/48.jpg",
+     "src": "files/slides/embryo1-git/48.webp",
      "lec": "Development of the digestive system",
      "n": 48
     }
@@ -5231,7 +5231,7 @@ SINA.lectures["embryo1-git"] = {
    "why": "Absent ganglia in the colon.",
    "slides": [
     {
-     "src": "files/slides/embryo1-git/52.jpg",
+     "src": "files/slides/embryo1-git/52.webp",
      "lec": "Development of the digestive system",
      "n": 52
     }
@@ -5274,7 +5274,7 @@ SINA.lectures["embryo1-git"] = {
    "why": "The arrow points to: Midgut. From the distal duodenum to the proximal two-thirds of the transverse colon (jejunum, ileum, caecum, appendix, ascending colon); supplied by the superior mesenteric artery.",
    "slides": [
     {
-     "src": "files/slides/embryo1-git/33.jpg",
+     "src": "files/slides/embryo1-git/33.webp",
      "lec": "Development of the digestive system",
      "n": 33
     }
@@ -5493,7 +5493,7 @@ SINA.lectures["embryo1-heart"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/embryo1-heart/05.jpg",
+     "src": "files/slides/embryo1-heart/05.webp",
      "lec": "Heart development",
      "n": 5
     }
@@ -5523,7 +5523,7 @@ SINA.lectures["embryo1-heart"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/embryo1-heart/05.jpg",
+     "src": "files/slides/embryo1-heart/05.webp",
      "lec": "Heart development",
      "n": 5
     }
@@ -5553,12 +5553,12 @@ SINA.lectures["embryo1-heart"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/embryo1-heart/09.jpg",
+     "src": "files/slides/embryo1-heart/09.webp",
      "lec": "Heart development",
      "n": 9
     },
     {
-     "src": "files/slides/embryo1-heart/12.jpg",
+     "src": "files/slides/embryo1-heart/12.webp",
      "lec": "Heart development",
      "n": 12
     }
@@ -5588,12 +5588,12 @@ SINA.lectures["embryo1-heart"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/embryo1-heart/10.jpg",
+     "src": "files/slides/embryo1-heart/10.webp",
      "lec": "Heart development",
      "n": 10
     },
     {
-     "src": "files/slides/embryo1-heart/12.jpg",
+     "src": "files/slides/embryo1-heart/12.webp",
      "lec": "Heart development",
      "n": 12
     }
@@ -5623,7 +5623,7 @@ SINA.lectures["embryo1-heart"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/embryo1-heart/15.jpg",
+     "src": "files/slides/embryo1-heart/15.webp",
      "lec": "Heart development",
      "n": 15
     }
@@ -5653,12 +5653,12 @@ SINA.lectures["embryo1-heart"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/embryo1-heart/24.jpg",
+     "src": "files/slides/embryo1-heart/24.webp",
      "lec": "Heart development",
      "n": 24
     },
     {
-     "src": "files/slides/embryo1-heart/26.jpg",
+     "src": "files/slides/embryo1-heart/26.webp",
      "lec": "Heart development",
      "n": 26
     }
@@ -5688,12 +5688,12 @@ SINA.lectures["embryo1-heart"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/embryo1-heart/22.jpg",
+     "src": "files/slides/embryo1-heart/22.webp",
      "lec": "Heart development",
      "n": 22
     },
     {
-     "src": "files/slides/embryo1-heart/23.jpg",
+     "src": "files/slides/embryo1-heart/23.webp",
      "lec": "Heart development",
      "n": 23
     }
@@ -5723,12 +5723,12 @@ SINA.lectures["embryo1-heart"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/embryo1-heart/25.jpg",
+     "src": "files/slides/embryo1-heart/25.webp",
      "lec": "Heart development",
      "n": 25
     },
     {
-     "src": "files/slides/embryo1-heart/26.jpg",
+     "src": "files/slides/embryo1-heart/26.webp",
      "lec": "Heart development",
      "n": 26
     }
@@ -5758,12 +5758,12 @@ SINA.lectures["embryo1-heart"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/embryo1-heart/28.jpg",
+     "src": "files/slides/embryo1-heart/28.webp",
      "lec": "Heart development",
      "n": 28
     },
     {
-     "src": "files/slides/embryo1-heart/29.jpg",
+     "src": "files/slides/embryo1-heart/29.webp",
      "lec": "Heart development",
      "n": 29
     }
@@ -5793,22 +5793,22 @@ SINA.lectures["embryo1-heart"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/embryo1-heart/35.jpg",
+     "src": "files/slides/embryo1-heart/35.webp",
      "lec": "Heart development",
      "n": 35
     },
     {
-     "src": "files/slides/embryo1-heart/36.jpg",
+     "src": "files/slides/embryo1-heart/36.webp",
      "lec": "Heart development",
      "n": 36
     },
     {
-     "src": "files/slides/embryo1-heart/37.jpg",
+     "src": "files/slides/embryo1-heart/37.webp",
      "lec": "Heart development",
      "n": 37
     },
     {
-     "src": "files/slides/embryo1-heart/38.jpg",
+     "src": "files/slides/embryo1-heart/38.webp",
      "lec": "Heart development",
      "n": 38
     }
@@ -5838,7 +5838,7 @@ SINA.lectures["embryo1-heart"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/embryo1-heart/39.jpg",
+     "src": "files/slides/embryo1-heart/39.webp",
      "lec": "Heart development",
      "n": 39
     }
@@ -5868,7 +5868,7 @@ SINA.lectures["embryo1-heart"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/embryo1-heart/40.jpg",
+     "src": "files/slides/embryo1-heart/40.webp",
      "lec": "Heart development",
      "n": 40
     }
@@ -5898,12 +5898,12 @@ SINA.lectures["embryo1-heart"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/embryo1-heart/43.jpg",
+     "src": "files/slides/embryo1-heart/43.webp",
      "lec": "Heart development",
      "n": 43
     },
     {
-     "src": "files/slides/embryo1-heart/44.jpg",
+     "src": "files/slides/embryo1-heart/44.webp",
      "lec": "Heart development",
      "n": 44
     }
@@ -5933,7 +5933,7 @@ SINA.lectures["embryo1-heart"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/embryo1-heart/51.jpg",
+     "src": "files/slides/embryo1-heart/51.webp",
      "lec": "Heart development",
      "n": 51
     }
@@ -5963,12 +5963,12 @@ SINA.lectures["embryo1-heart"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/embryo1-heart/51.jpg",
+     "src": "files/slides/embryo1-heart/51.webp",
      "lec": "Heart development",
      "n": 51
     },
     {
-     "src": "files/slides/embryo1-heart/52.jpg",
+     "src": "files/slides/embryo1-heart/52.webp",
      "lec": "Heart development",
      "n": 52
     }
@@ -5998,7 +5998,7 @@ SINA.lectures["embryo1-heart"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/embryo1-heart/54.jpg",
+     "src": "files/slides/embryo1-heart/54.webp",
      "lec": "Heart development",
      "n": 54
     }
@@ -6028,7 +6028,7 @@ SINA.lectures["embryo1-heart"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/embryo1-heart/55.jpg",
+     "src": "files/slides/embryo1-heart/55.webp",
      "lec": "Heart development",
      "n": 55
     }
@@ -6058,12 +6058,12 @@ SINA.lectures["embryo1-heart"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/embryo1-heart/56.jpg",
+     "src": "files/slides/embryo1-heart/56.webp",
      "lec": "Heart development",
      "n": 56
     },
     {
-     "src": "files/slides/embryo1-heart/60.jpg",
+     "src": "files/slides/embryo1-heart/60.webp",
      "lec": "Heart development",
      "n": 60
     }
@@ -6093,7 +6093,7 @@ SINA.lectures["embryo1-heart"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/embryo1-heart/59.jpg",
+     "src": "files/slides/embryo1-heart/59.webp",
      "lec": "Heart development",
      "n": 59
     }
@@ -6123,7 +6123,7 @@ SINA.lectures["embryo1-heart"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/embryo1-heart/63.jpg",
+     "src": "files/slides/embryo1-heart/63.webp",
      "lec": "Heart development",
      "n": 63
     }
@@ -6153,12 +6153,12 @@ SINA.lectures["embryo1-heart"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/embryo1-heart/57.jpg",
+     "src": "files/slides/embryo1-heart/57.webp",
      "lec": "Heart development",
      "n": 57
     },
     {
-     "src": "files/slides/embryo1-heart/65.jpg",
+     "src": "files/slides/embryo1-heart/65.webp",
      "lec": "Heart development",
      "n": 65
     }
@@ -6188,7 +6188,7 @@ SINA.lectures["embryo1-heart"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/embryo1-heart/55.jpg",
+     "src": "files/slides/embryo1-heart/55.webp",
      "lec": "Heart development",
      "n": 55
     }

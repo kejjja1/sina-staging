@@ -27,22 +27,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-case-gi-bleeding/23.jpg",
+      "src": "files/slides/fa-case-gi-bleeding/23.webp",
       "lec": "Case study: massive upper GI bleeding",
       "n": 23
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/15.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/15.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 15
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/17.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/17.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 17
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/18.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/18.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 18
      }
@@ -85,17 +85,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-balance/04.jpg",
+      "src": "files/slides/physio-bioen-balance/04.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 4
      },
      {
-      "src": "files/slides/physio-bioen-balance/05.jpg",
+      "src": "files/slides/physio-bioen-balance/05.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 5
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/19.jpg",
+      "src": "files/slides/fa-cardiovascular-26/19.webp",
       "lec": "Cardiovascular function: shock",
       "n": 19
      }
@@ -138,37 +138,37 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-neural-26/29.jpg",
+      "src": "files/slides/fa-neural-26/29.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 29
      },
      {
-      "src": "files/slides/fa-neural-26/30.jpg",
+      "src": "files/slides/fa-neural-26/30.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 30
      },
      {
-      "src": "files/slides/fa-neural-26/34.jpg",
+      "src": "files/slides/fa-neural-26/34.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 34
      },
      {
-      "src": "files/slides/physio-pain/08.jpg",
+      "src": "files/slides/physio-pain/08.webp",
       "lec": "Physiology of pain",
       "n": 8
      },
      {
-      "src": "files/slides/physio-pain/09.jpg",
+      "src": "files/slides/physio-pain/09.webp",
       "lec": "Physiology of pain",
       "n": 9
      },
      {
-      "src": "files/slides/physio-pain/10.jpg",
+      "src": "files/slides/physio-pain/10.webp",
       "lec": "Physiology of pain",
       "n": 10
      },
      {
-      "src": "files/slides/physio-pain/23.jpg",
+      "src": "files/slides/physio-pain/23.webp",
       "lec": "Physiology of pain",
       "n": 23
      }
@@ -211,27 +211,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-renal/28.jpg",
+      "src": "files/slides/fa-renal/28.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 28
      },
      {
-      "src": "files/slides/fa-renal/54.jpg",
+      "src": "files/slides/fa-renal/54.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 54
      },
      {
-      "src": "files/slides/physio-neurons/48.jpg",
+      "src": "files/slides/physio-neurons/48.webp",
       "lec": "Neurons and electrical communication",
       "n": 48
      },
      {
-      "src": "files/slides/physio-neurons/51.jpg",
+      "src": "files/slides/physio-neurons/51.webp",
       "lec": "Neurons and electrical communication",
       "n": 51
      },
      {
-      "src": "files/slides/physio-neurons/52.jpg",
+      "src": "files/slides/physio-neurons/52.webp",
       "lec": "Neurons and electrical communication",
       "n": 52
      }
@@ -274,17 +274,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-endocrine/29.jpg",
+      "src": "files/slides/fa-endocrine/29.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 29
      },
      {
-      "src": "files/slides/fa-endocrine/31.jpg",
+      "src": "files/slides/fa-endocrine/31.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 31
      },
      {
-      "src": "files/slides/physio-bioen-atp/18.jpg",
+      "src": "files/slides/physio-bioen-atp/18.webp",
       "lec": "Bioenergetics 4: ATP as energy source",
       "n": 18
      }
@@ -327,22 +327,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-digestive/35.jpg",
+      "src": "files/slides/fa-digestive/35.webp",
       "lec": "Digestive and nutrition function",
       "n": 35
      },
      {
-      "src": "files/slides/fa-digestive/37.jpg",
+      "src": "files/slides/fa-digestive/37.webp",
       "lec": "Digestive and nutrition function",
       "n": 37
      },
      {
-      "src": "files/slides/physio-pain/08.jpg",
+      "src": "files/slides/physio-pain/08.webp",
       "lec": "Physiology of pain",
       "n": 8
      },
      {
-      "src": "files/slides/physio-pain/41.jpg",
+      "src": "files/slides/physio-pain/41.webp",
       "lec": "Physiology of pain",
       "n": 41
      }
@@ -385,27 +385,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-cardiovascular-26/32.jpg",
+      "src": "files/slides/fa-cardiovascular-26/32.webp",
       "lec": "Cardiovascular function: shock",
       "n": 32
      },
      {
-      "src": "files/slides/fa-cardiovascular-26/33.jpg",
+      "src": "files/slides/fa-cardiovascular-26/33.webp",
       "lec": "Cardiovascular function: shock",
       "n": 33
      },
      {
-      "src": "files/slides/physio-renal-onsite/07.jpg",
+      "src": "files/slides/physio-renal-onsite/07.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 7
      },
      {
-      "src": "files/slides/physio-renal-onsite/09.jpg",
+      "src": "files/slides/physio-renal-onsite/09.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 9
      },
      {
-      "src": "files/slides/physio-renal-onsite/11.jpg",
+      "src": "files/slides/physio-renal-onsite/11.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 11
      }

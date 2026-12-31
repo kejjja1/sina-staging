@@ -233,7 +233,7 @@ SINA.lectures["viro1-intro"] = {
    "why": "Landsteiner and Popper, 1909.",
    "slides": [
     {
-     "src": "files/slides/viro1-intro/04.jpg",
+     "src": "files/slides/viro1-intro/04.webp",
      "lec": "Introduction to medical virology",
      "n": 4
     }
@@ -251,7 +251,7 @@ SINA.lectures["viro1-intro"] = {
    "why": "Filterable.",
    "slides": [
     {
-     "src": "files/slides/viro1-intro/04.jpg",
+     "src": "files/slides/viro1-intro/04.webp",
      "lec": "Introduction to medical virology",
      "n": 4
     }
@@ -275,7 +275,7 @@ SINA.lectures["viro1-intro"] = {
    "why": "Viruses have no ribosomes and no energy-making system, so they must use a host cell.",
    "slides": [
     {
-     "src": "files/slides/viro1-intro/07.jpg",
+     "src": "files/slides/viro1-intro/07.webp",
      "lec": "Introduction to medical virology",
      "n": 7
     }
@@ -299,12 +299,12 @@ SINA.lectures["viro1-intro"] = {
    "why": "Every virus contains only one type of nucleic acid, DNA or RNA.",
    "slides": [
     {
-     "src": "files/slides/viro1-intro/11.jpg",
+     "src": "files/slides/viro1-intro/11.webp",
      "lec": "Introduction to medical virology",
      "n": 11
     },
     {
-     "src": "files/slides/viro1-intro/20.jpg",
+     "src": "files/slides/viro1-intro/20.webp",
      "lec": "Introduction to medical virology",
      "n": 20
     }
@@ -322,7 +322,7 @@ SINA.lectures["viro1-intro"] = {
    "why": "Protein subunits.",
    "slides": [
     {
-     "src": "files/slides/viro1-intro/11.jpg",
+     "src": "files/slides/viro1-intro/11.webp",
      "lec": "Introduction to medical virology",
      "n": 11
     }
@@ -340,12 +340,12 @@ SINA.lectures["viro1-intro"] = {
    "why": "Picornavirus family.",
    "slides": [
     {
-     "src": "files/slides/viro1-intro/17.jpg",
+     "src": "files/slides/viro1-intro/17.webp",
      "lec": "Introduction to medical virology",
      "n": 17
     },
     {
-     "src": "files/slides/viro1-intro/18.jpg",
+     "src": "files/slides/viro1-intro/18.webp",
      "lec": "Introduction to medical virology",
      "n": 18
     }
@@ -363,7 +363,7 @@ SINA.lectures["viro1-intro"] = {
    "why": "RNA with reverse transcription.",
    "slides": [
     {
-     "src": "files/slides/viro1-intro/20.jpg",
+     "src": "files/slides/viro1-intro/20.webp",
      "lec": "Introduction to medical virology",
      "n": 20
     }
@@ -381,7 +381,7 @@ SINA.lectures["viro1-intro"] = {
    "why": "DNA with reverse transcription.",
    "slides": [
     {
-     "src": "files/slides/viro1-intro/20.jpg",
+     "src": "files/slides/viro1-intro/20.webp",
      "lec": "Introduction to medical virology",
      "n": 20
     }
@@ -399,7 +399,7 @@ SINA.lectures["viro1-intro"] = {
    "why": "Susceptibility = receptor.",
    "slides": [
     {
-     "src": "files/slides/viro1-intro/24.jpg",
+     "src": "files/slides/viro1-intro/24.webp",
      "lec": "Introduction to medical virology",
      "n": 24
     }
@@ -417,7 +417,7 @@ SINA.lectures["viro1-intro"] = {
    "why": "Satellite virus.",
    "slides": [
     {
-     "src": "files/slides/viro1-intro/30.jpg",
+     "src": "files/slides/viro1-intro/30.webp",
      "lec": "Introduction to medical virology",
      "n": 30
     }
@@ -441,7 +441,7 @@ SINA.lectures["viro1-intro"] = {
    "why": "RNA polymerases make many copying errors, so RNA viruses exist as clouds of variants: quasispecies.",
    "slides": [
     {
-     "src": "files/slides/viro1-intro/29.jpg",
+     "src": "files/slides/viro1-intro/29.webp",
      "lec": "Introduction to medical virology",
      "n": 29
     }
@@ -465,7 +465,7 @@ SINA.lectures["viro1-intro"] = {
    "why": "HHV-8 causes Kaposi sarcoma.",
    "slides": [
     {
-     "src": "files/slides/viro1-intro/34.jpg",
+     "src": "files/slides/viro1-intro/34.webp",
      "lec": "Introduction to medical virology",
      "n": 34
     }
@@ -483,7 +483,7 @@ SINA.lectures["viro1-intro"] = {
    "why": "VLPs.",
    "slides": [
     {
-     "src": "files/slides/viro1-intro/35.jpg",
+     "src": "files/slides/viro1-intro/35.webp",
      "lec": "Introduction to medical virology",
      "n": 35
     }
@@ -501,7 +501,7 @@ SINA.lectures["viro1-intro"] = {
    "why": "Animal reservoir.",
    "slides": [
     {
-     "src": "files/slides/viro1-intro/32.jpg",
+     "src": "files/slides/viro1-intro/32.webp",
      "lec": "Introduction to medical virology",
      "n": 32
     }
@@ -519,7 +519,7 @@ SINA.lectures["viro1-intro"] = {
    "why": "Circular ssRNA.",
    "slides": [
     {
-     "src": "files/slides/viro1-intro/30.jpg",
+     "src": "files/slides/viro1-intro/30.webp",
      "lec": "Introduction to medical virology",
      "n": 30
     }
@@ -543,12 +543,12 @@ SINA.lectures["viro1-intro"] = {
    "why": "A virion contains DNA or RNA, never both.",
    "slides": [
     {
-     "src": "files/slides/viro1-intro/10.jpg",
+     "src": "files/slides/viro1-intro/10.webp",
      "lec": "Introduction to medical virology",
      "n": 10
     },
     {
-     "src": "files/slides/viro1-intro/11.jpg",
+     "src": "files/slides/viro1-intro/11.webp",
      "lec": "Introduction to medical virology",
      "n": 11
     }
@@ -979,7 +979,7 @@ SINA.lectures["viro1-diagnosis"] = {
    "why": "With cytopathic effect.",
    "slides": [
     {
-     "src": "files/slides/viro1-diagnosis/15.jpg",
+     "src": "files/slides/viro1-diagnosis/15.webp",
      "lec": "Laboratory diagnosis of viral infections",
      "n": 15
     }
@@ -997,7 +997,7 @@ SINA.lectures["viro1-diagnosis"] = {
    "why": "Freezing damages envelopes.",
    "slides": [
     {
-     "src": "files/slides/viro1-diagnosis/10.jpg",
+     "src": "files/slides/viro1-diagnosis/10.webp",
      "lec": "Laboratory diagnosis of viral infections",
      "n": 10
     }
@@ -1021,7 +1021,7 @@ SINA.lectures["viro1-diagnosis"] = {
    "why": "A cytopathic effect is the visible damage a virus causes to cells in culture.",
    "slides": [
     {
-     "src": "files/slides/viro1-diagnosis/15.jpg",
+     "src": "files/slides/viro1-diagnosis/15.webp",
      "lec": "Laboratory diagnosis of viral infections",
      "n": 15
     }
@@ -1039,7 +1039,7 @@ SINA.lectures["viro1-diagnosis"] = {
    "why": "Inverse relationship.",
    "slides": [
     {
-     "src": "files/slides/viro1-diagnosis/35.jpg",
+     "src": "files/slides/viro1-diagnosis/35.webp",
      "lec": "Laboratory diagnosis of viral infections",
      "n": 35
     }
@@ -1057,7 +1057,7 @@ SINA.lectures["viro1-diagnosis"] = {
    "why": "Also HIV p24.",
    "slides": [
     {
-     "src": "files/slides/viro1-diagnosis/28.jpg",
+     "src": "files/slides/viro1-diagnosis/28.webp",
      "lec": "Laboratory diagnosis of viral infections",
      "n": 28
     }
@@ -1081,7 +1081,7 @@ SINA.lectures["viro1-diagnosis"] = {
    "why": "IgM appears first and marks recent infection; IgG marks past infection or immunity.",
    "slides": [
     {
-     "src": "files/slides/viro1-diagnosis/44.jpg",
+     "src": "files/slides/viro1-diagnosis/44.webp",
      "lec": "Laboratory diagnosis of viral infections",
      "n": 44
     }
@@ -1105,7 +1105,7 @@ SINA.lectures["viro1-diagnosis"] = {
    "why": "Each PCR cycle: denaturation, annealing of primers, extension by the polymerase.",
    "slides": [
     {
-     "src": "files/slides/viro1-diagnosis/33.jpg",
+     "src": "files/slides/viro1-diagnosis/33.webp",
      "lec": "Laboratory diagnosis of viral infections",
      "n": 33
     }
@@ -1123,12 +1123,12 @@ SINA.lectures["viro1-diagnosis"] = {
    "why": "RT-PCR.",
    "slides": [
     {
-     "src": "files/slides/viro1-diagnosis/05.jpg",
+     "src": "files/slides/viro1-diagnosis/05.webp",
      "lec": "Laboratory diagnosis of viral infections",
      "n": 5
     },
     {
-     "src": "files/slides/viro1-diagnosis/17.jpg",
+     "src": "files/slides/viro1-diagnosis/17.webp",
      "lec": "Laboratory diagnosis of viral infections",
      "n": 17
     }
@@ -1152,7 +1152,7 @@ SINA.lectures["viro1-diagnosis"] = {
    "why": "Electron microscopy needs about 10⁵ to 10⁶ virions per mL.",
    "slides": [
     {
-     "src": "files/slides/viro1-diagnosis/18.jpg",
+     "src": "files/slides/viro1-diagnosis/18.webp",
      "lec": "Laboratory diagnosis of viral infections",
      "n": 18
     }
@@ -1176,12 +1176,12 @@ SINA.lectures["viro1-diagnosis"] = {
    "why": "Antigen detection needs no live virus, unlike culture.",
    "slides": [
     {
-     "src": "files/slides/viro1-diagnosis/17.jpg",
+     "src": "files/slides/viro1-diagnosis/17.webp",
      "lec": "Laboratory diagnosis of viral infections",
      "n": 17
     },
     {
-     "src": "files/slides/viro1-diagnosis/20.jpg",
+     "src": "files/slides/viro1-diagnosis/20.webp",
      "lec": "Laboratory diagnosis of viral infections",
      "n": 20
     }
@@ -1199,7 +1199,7 @@ SINA.lectures["viro1-diagnosis"] = {
    "why": "Also genotyping.",
    "slides": [
     {
-     "src": "files/slides/viro1-diagnosis/43.jpg",
+     "src": "files/slides/viro1-diagnosis/43.webp",
      "lec": "Laboratory diagnosis of viral infections",
      "n": 43
     }
@@ -1223,7 +1223,7 @@ SINA.lectures["viro1-diagnosis"] = {
    "why": "One-way workflow in molecular labs prevents contamination and false positives from amplified DNA.",
    "slides": [
     {
-     "src": "files/slides/viro1-diagnosis/30.jpg",
+     "src": "files/slides/viro1-diagnosis/30.webp",
      "lec": "Laboratory diagnosis of viral infections",
      "n": 30
     }
@@ -1241,7 +1241,7 @@ SINA.lectures["viro1-diagnosis"] = {
    "why": "Paired sera.",
    "slides": [
     {
-     "src": "files/slides/viro1-diagnosis/44.jpg",
+     "src": "files/slides/viro1-diagnosis/44.webp",
      "lec": "Laboratory diagnosis of viral infections",
      "n": 44
     }
@@ -1272,7 +1272,7 @@ SINA.lectures["viro1-diagnosis"] = {
    "why": "The arrow points to: Virus isolation. Cell culture is the historical gold standard: specimens are inoculated and cytopathic effect is observed over days to weeks.",
    "slides": [
     {
-     "src": "files/slides/viro1-diagnosis/15.jpg",
+     "src": "files/slides/viro1-diagnosis/15.webp",
      "lec": "Laboratory diagnosis of viral infections",
      "n": 15
     }
@@ -1315,7 +1315,7 @@ SINA.lectures["viro1-diagnosis"] = {
    "why": "The arrow points to: Real-time PCR. Fluorescence is read every cycle; the Ct (threshold cycle) is inversely proportional to the amount of target: low Ct = high viral load.",
    "slides": [
     {
-     "src": "files/slides/viro1-diagnosis/35.jpg",
+     "src": "files/slides/viro1-diagnosis/35.webp",
      "lec": "Laboratory diagnosis of viral infections",
      "n": 35
     }
@@ -1334,7 +1334,7 @@ SINA.lectures["viro1-diagnosis"] = {
    "why": "The arrow points to: Antibody classes. IgM appears after 7-14 days and indicates recent infection; IgG appears after 10-14 days and may persist for life.",
    "slides": [
     {
-     "src": "files/slides/viro1-diagnosis/44.jpg",
+     "src": "files/slides/viro1-diagnosis/44.webp",
      "lec": "Laboratory diagnosis of viral infections",
      "n": 44
     }
@@ -1691,12 +1691,12 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
    "why": "Influenza has a negative-sense single-stranded RNA genome in 8 segments, which allows reassortment.",
    "slides": [
     {
-     "src": "files/slides/viro1-orthomyxo-paramyxo/08.jpg",
+     "src": "files/slides/viro1-orthomyxo-paramyxo/08.webp",
      "lec": "Influenza, measles, RSV and",
      "n": 8
     },
     {
-     "src": "files/slides/viro1-orthomyxo-paramyxo/15.jpg",
+     "src": "files/slides/viro1-orthomyxo-paramyxo/15.webp",
      "lec": "Influenza, measles, RSV and",
      "n": 15
     }
@@ -1720,7 +1720,7 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
    "why": "Influenza A subtypes are named by the haemagglutinin and neuraminidase, as in H1N1.",
    "slides": [
     {
-     "src": "files/slides/viro1-orthomyxo-paramyxo/17.jpg",
+     "src": "files/slides/viro1-orthomyxo-paramyxo/17.webp",
      "lec": "Influenza, measles, RSV and",
      "n": 17
     }
@@ -1738,7 +1738,7 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
    "why": "Point mutations.",
    "slides": [
     {
-     "src": "files/slides/viro1-orthomyxo-paramyxo/20.jpg",
+     "src": "files/slides/viro1-orthomyxo-paramyxo/20.webp",
      "lec": "Influenza, measles, RSV and",
      "n": 20
     }
@@ -1762,7 +1762,7 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
    "why": "Pandemics come from antigenic shift: reassortment of segments gives a new HA or NA nobody is immune to.",
    "slides": [
     {
-     "src": "files/slides/viro1-orthomyxo-paramyxo/20.jpg",
+     "src": "files/slides/viro1-orthomyxo-paramyxo/20.webp",
      "lec": "Influenza, measles, RSV and",
      "n": 20
     }
@@ -1786,7 +1786,7 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
    "why": "The 1918 Spanish flu was H1N1.",
    "slides": [
     {
-     "src": "files/slides/viro1-orthomyxo-paramyxo/13.jpg",
+     "src": "files/slides/viro1-orthomyxo-paramyxo/13.webp",
      "lec": "Influenza, measles, RSV and",
      "n": 13
     }
@@ -1804,7 +1804,7 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
    "why": "Blocks release.",
    "slides": [
     {
-     "src": "files/slides/viro1-orthomyxo-paramyxo/29.jpg",
+     "src": "files/slides/viro1-orthomyxo-paramyxo/29.webp",
      "lec": "Influenza, measles, RSV and",
      "n": 29
     }
@@ -1828,7 +1828,7 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
    "why": "Aspirin in children with influenza or varicella can cause Reye's syndrome: acute encephalopathy and liver failure.",
    "slides": [
     {
-     "src": "files/slides/viro1-orthomyxo-paramyxo/29.jpg",
+     "src": "files/slides/viro1-orthomyxo-paramyxo/29.webp",
      "lec": "Influenza, measles, RSV and",
      "n": 29
     }
@@ -1852,12 +1852,12 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
    "why": "Influenza incubates for about 2 to 3 days.",
    "slides": [
     {
-     "src": "files/slides/viro1-orthomyxo-paramyxo/23.jpg",
+     "src": "files/slides/viro1-orthomyxo-paramyxo/23.webp",
      "lec": "Influenza, measles, RSV and",
      "n": 23
     },
     {
-     "src": "files/slides/viro1-orthomyxo-paramyxo/52.jpg",
+     "src": "files/slides/viro1-orthomyxo-paramyxo/52.webp",
      "lec": "Influenza, measles, RSV and",
      "n": 52
     }
@@ -1875,7 +1875,7 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
    "why": "Viral or bacterial.",
    "slides": [
     {
-     "src": "files/slides/viro1-orthomyxo-paramyxo/23.jpg",
+     "src": "files/slides/viro1-orthomyxo-paramyxo/23.webp",
      "lec": "Influenza, measles, RSV and",
      "n": 23
     }
@@ -1899,7 +1899,7 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
    "why": "Koplik spots, white spots on the buccal mucosa, are pathognomonic of measles.",
    "slides": [
     {
-     "src": "files/slides/viro1-orthomyxo-paramyxo/40.jpg",
+     "src": "files/slides/viro1-orthomyxo-paramyxo/40.webp",
      "lec": "Influenza, measles, RSV and",
      "n": 40
     }
@@ -1917,7 +1917,7 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
    "why": "Years later.",
    "slides": [
     {
-     "src": "files/slides/viro1-orthomyxo-paramyxo/42.jpg",
+     "src": "files/slides/viro1-orthomyxo-paramyxo/42.webp",
      "lec": "Influenza, measles, RSV and",
      "n": 42
     }
@@ -1935,12 +1935,12 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
    "why": "MMR.",
    "slides": [
     {
-     "src": "files/slides/viro1-orthomyxo-paramyxo/31.jpg",
+     "src": "files/slides/viro1-orthomyxo-paramyxo/31.webp",
      "lec": "Influenza, measles, RSV and",
      "n": 31
     },
     {
-     "src": "files/slides/viro1-orthomyxo-paramyxo/48.jpg",
+     "src": "files/slides/viro1-orthomyxo-paramyxo/48.webp",
      "lec": "Influenza, measles, RSV and",
      "n": 48
     }
@@ -1964,7 +1964,7 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
    "why": "RSV typically causes bronchiolitis in infants.",
    "slides": [
     {
-     "src": "files/slides/viro1-orthomyxo-paramyxo/57.jpg",
+     "src": "files/slides/viro1-orthomyxo-paramyxo/57.webp",
      "lec": "Influenza, measles, RSV and",
      "n": 57
     }
@@ -1988,12 +1988,12 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
    "why": "The lecture's rapid method for RSV is indirect immunofluorescence on respiratory secretions.",
    "slides": [
     {
-     "src": "files/slides/viro1-orthomyxo-paramyxo/53.jpg",
+     "src": "files/slides/viro1-orthomyxo-paramyxo/53.webp",
      "lec": "Influenza, measles, RSV and",
      "n": 53
     },
     {
-     "src": "files/slides/viro1-orthomyxo-paramyxo/58.jpg",
+     "src": "files/slides/viro1-orthomyxo-paramyxo/58.webp",
      "lec": "Influenza, measles, RSV and",
      "n": 58
     }
@@ -2017,7 +2017,7 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
    "why": "Parainfluenza types 1 and 2 classically cause croup, laryngotracheobronchitis.",
    "slides": [
     {
-     "src": "files/slides/viro1-orthomyxo-paramyxo/37.jpg",
+     "src": "files/slides/viro1-orthomyxo-paramyxo/37.webp",
      "lec": "Influenza, measles, RSV and",
      "n": 37
     }
@@ -2035,12 +2035,12 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
    "why": "Giant cells.",
    "slides": [
     {
-     "src": "files/slides/viro1-orthomyxo-paramyxo/35.jpg",
+     "src": "files/slides/viro1-orthomyxo-paramyxo/35.webp",
      "lec": "Influenza, measles, RSV and",
      "n": 35
     },
     {
-     "src": "files/slides/viro1-orthomyxo-paramyxo/46.jpg",
+     "src": "files/slides/viro1-orthomyxo-paramyxo/46.webp",
      "lec": "Influenza, measles, RSV and",
      "n": 46
     }
@@ -2064,7 +2064,7 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
    "why": "Measles has no animal reservoir, a single serotype and an effective vaccine, so it could be eradicated.",
    "slides": [
     {
-     "src": "files/slides/viro1-orthomyxo-paramyxo/48.jpg",
+     "src": "files/slides/viro1-orthomyxo-paramyxo/48.webp",
      "lec": "Influenza, measles, RSV and",
      "n": 48
     }
@@ -2112,7 +2112,7 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
    "why": "The arrow points to: Point mutations. The error-prone polymerase introduces mutations, mostly in the HA gene.",
    "slides": [
     {
-     "src": "files/slides/viro1-orthomyxo-paramyxo/20.jpg",
+     "src": "files/slides/viro1-orthomyxo-paramyxo/20.webp",
      "lec": "Influenza, measles, RSV and parainfluenza",
      "n": 20
     }
@@ -2143,7 +2143,7 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
    "why": "The arrow points to: Reassortment. When two strains infect the same cell (often in pigs), whole segments are exchanged.",
    "slides": [
     {
-     "src": "files/slides/viro1-orthomyxo-paramyxo/20.jpg",
+     "src": "files/slides/viro1-orthomyxo-paramyxo/20.webp",
      "lec": "Influenza, measles, RSV and parainfluenza",
      "n": 20
     }
@@ -2162,7 +2162,7 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
    "why": "The arrow points to: Antigenic shift. A new HA and/or NA subtype to which humans have no immunity: pandemics (1918, 1957, 1968, 2009).",
    "slides": [
     {
-     "src": "files/slides/viro1-orthomyxo-paramyxo/20.jpg",
+     "src": "files/slides/viro1-orthomyxo-paramyxo/20.webp",
      "lec": "Influenza, measles, RSV and parainfluenza",
      "n": 20
     }
@@ -2181,7 +2181,7 @@ SINA.lectures["viro1-orthomyxo-paramyxo"] = {
    "why": "The arrow points to: Annual vaccine. Composition is updated each year on WHO surveillance data, so vaccination must be repeated every autumn.",
    "slides": [
     {
-     "src": "files/slides/viro1-orthomyxo-paramyxo/31.jpg",
+     "src": "files/slides/viro1-orthomyxo-paramyxo/31.webp",
      "lec": "Influenza, measles, RSV and parainfluenza",
      "n": 31
     }
@@ -2577,7 +2577,7 @@ SINA.lectures["viro1-hepatitis"] = {
    "why": "HAV is a picornavirus (Hepatovirus); HBV is a hepadnavirus, HCV a flavivirus, HEV a hepevirus.",
    "slides": [
     {
-     "src": "files/slides/viro1-hepatitis/13.jpg",
+     "src": "files/slides/viro1-hepatitis/13.webp",
      "lec": "Viral hepatitis",
      "n": 13
     }
@@ -2618,7 +2618,7 @@ SINA.lectures["viro1-hepatitis"] = {
    "why": "Anti-HAV IgM marks acute hepatitis A; IgG marks past infection or vaccination.",
    "slides": [
     {
-     "src": "files/slides/viro1-hepatitis/19.jpg",
+     "src": "files/slides/viro1-hepatitis/19.webp",
      "lec": "Viral hepatitis",
      "n": 19
     }
@@ -2659,7 +2659,7 @@ SINA.lectures["viro1-hepatitis"] = {
    "why": "Hepatitis E can be fulminant in pregnant women, with high mortality.",
    "slides": [
     {
-     "src": "files/slides/viro1-hepatitis/41.jpg",
+     "src": "files/slides/viro1-hepatitis/41.webp",
      "lec": "Viral hepatitis",
      "n": 41
     }
@@ -2683,7 +2683,7 @@ SINA.lectures["viro1-hepatitis"] = {
    "why": "HBsAg persisting more than 6 months defines chronic hepatitis B.",
    "slides": [
     {
-     "src": "files/slides/viro1-hepatitis/42.jpg",
+     "src": "files/slides/viro1-hepatitis/42.webp",
      "lec": "Viral hepatitis",
      "n": 42
     }
@@ -2707,7 +2707,7 @@ SINA.lectures["viro1-hepatitis"] = {
    "why": "The vaccine contains HBsAg only, so vaccinated people make anti-HBs alone; anti-HBc appears only after real infection.",
    "slides": [
     {
-     "src": "files/slides/viro1-hepatitis/42.jpg",
+     "src": "files/slides/viro1-hepatitis/42.webp",
      "lec": "Viral hepatitis",
      "n": 42
     }
@@ -2731,7 +2731,7 @@ SINA.lectures["viro1-hepatitis"] = {
    "why": "Anti-HBc IgM is the marker of acute hepatitis B.",
    "slides": [
     {
-     "src": "files/slides/viro1-hepatitis/42.jpg",
+     "src": "files/slides/viro1-hepatitis/42.webp",
      "lec": "Viral hepatitis",
      "n": 42
     }
@@ -2755,7 +2755,7 @@ SINA.lectures["viro1-hepatitis"] = {
    "why": "HBeAg indicates active replication and high infectivity.",
    "slides": [
     {
-     "src": "files/slides/viro1-hepatitis/42.jpg",
+     "src": "files/slides/viro1-hepatitis/42.webp",
      "lec": "Viral hepatitis",
      "n": 42
     }
@@ -2773,12 +2773,12 @@ SINA.lectures["viro1-hepatitis"] = {
    "why": "80-95%.",
    "slides": [
     {
-     "src": "files/slides/viro1-hepatitis/38.jpg",
+     "src": "files/slides/viro1-hepatitis/38.webp",
      "lec": "Viral hepatitis",
      "n": 38
     },
     {
-     "src": "files/slides/viro1-hepatitis/57.jpg",
+     "src": "files/slides/viro1-hepatitis/57.webp",
      "lec": "Viral hepatitis",
      "n": 57
     }
@@ -2819,12 +2819,12 @@ SINA.lectures["viro1-hepatitis"] = {
    "why": "HDV is defective: it needs HBsAg from HBV for its envelope.",
    "slides": [
     {
-     "src": "files/slides/viro1-hepatitis/42.jpg",
+     "src": "files/slides/viro1-hepatitis/42.webp",
      "lec": "Viral hepatitis",
      "n": 42
     },
     {
-     "src": "files/slides/viro1-hepatitis/46.jpg",
+     "src": "files/slides/viro1-hepatitis/46.webp",
      "lec": "Viral hepatitis",
      "n": 46
     }
@@ -2848,7 +2848,7 @@ SINA.lectures["viro1-hepatitis"] = {
    "why": "Superinfection of a chronic HBV carrier usually becomes chronic HDV with severe liver disease, often cirrhosis.",
    "slides": [
     {
-     "src": "files/slides/viro1-hepatitis/52.jpg",
+     "src": "files/slides/viro1-hepatitis/52.webp",
      "lec": "Viral hepatitis",
      "n": 52
     }
@@ -2872,7 +2872,7 @@ SINA.lectures["viro1-hepatitis"] = {
    "why": "HCV belongs to the Flaviviridae.",
    "slides": [
     {
-     "src": "files/slides/viro1-hepatitis/57.jpg",
+     "src": "files/slides/viro1-hepatitis/57.webp",
      "lec": "Viral hepatitis",
      "n": 57
     }
@@ -2896,7 +2896,7 @@ SINA.lectures["viro1-hepatitis"] = {
    "why": "Anti-HCV with no detectable HCV RNA means a resolved infection, or a false-positive antibody test.",
    "slides": [
     {
-     "src": "files/slides/viro1-hepatitis/67.jpg",
+     "src": "files/slides/viro1-hepatitis/67.webp",
      "lec": "Viral hepatitis",
      "n": 67
     }
@@ -2920,12 +2920,12 @@ SINA.lectures["viro1-hepatitis"] = {
    "why": "Direct-acting antivirals cure more than 95% of HCV infections.",
    "slides": [
     {
-     "src": "files/slides/viro1-hepatitis/57.jpg",
+     "src": "files/slides/viro1-hepatitis/57.webp",
      "lec": "Viral hepatitis",
      "n": 57
     },
     {
-     "src": "files/slides/viro1-hepatitis/68.jpg",
+     "src": "files/slides/viro1-hepatitis/68.webp",
      "lec": "Viral hepatitis",
      "n": 68
     }
@@ -2949,7 +2949,7 @@ SINA.lectures["viro1-hepatitis"] = {
    "why": "There is no vaccine against HCV.",
    "slides": [
     {
-     "src": "files/slides/viro1-hepatitis/60.jpg",
+     "src": "files/slides/viro1-hepatitis/60.webp",
      "lec": "Viral hepatitis",
      "n": 60
     }
@@ -2973,7 +2973,7 @@ SINA.lectures["viro1-hepatitis"] = {
    "why": "Chronic HBV and HCV infections are major causes of hepatocellular carcinoma.",
    "slides": [
     {
-     "src": "files/slides/viro1-hepatitis/34.jpg",
+     "src": "files/slides/viro1-hepatitis/34.webp",
      "lec": "Viral hepatitis",
      "n": 34
     }
@@ -3004,7 +3004,7 @@ SINA.lectures["viro1-hepatitis"] = {
    "why": "The arrow points to: Anti-HBs. Neutralising antibody: recovery from infection, or the only marker after vaccination.",
    "slides": [
     {
-     "src": "files/slides/viro1-hepatitis/42.jpg",
+     "src": "files/slides/viro1-hepatitis/42.webp",
      "lec": "Viral hepatitis",
      "n": 42
     }
@@ -3023,7 +3023,7 @@ SINA.lectures["viro1-hepatitis"] = {
    "why": "The arrow points to: Anti-HBc IgM. Marker of acute (recent) infection; useful in the window period when HBsAg has gone and anti-HBs is not yet detectable.",
    "slides": [
     {
-     "src": "files/slides/viro1-hepatitis/42.jpg",
+     "src": "files/slides/viro1-hepatitis/42.webp",
      "lec": "Viral hepatitis",
      "n": 42
     }
@@ -3042,7 +3042,7 @@ SINA.lectures["viro1-hepatitis"] = {
    "why": "The arrow points to: Anti-HBc IgG. The main marker of contact with HBV, whether resolved or chronic; absent after vaccination alone.",
    "slides": [
     {
-     "src": "files/slides/viro1-hepatitis/42.jpg",
+     "src": "files/slides/viro1-hepatitis/42.webp",
      "lec": "Viral hepatitis",
      "n": 42
     }
@@ -3061,7 +3061,7 @@ SINA.lectures["viro1-hepatitis"] = {
    "why": "The arrow points to: HBeAg. Marker of active replication and usually high viral load (≥10,000 IU/mL); high infectivity.",
    "slides": [
     {
-     "src": "files/slides/viro1-hepatitis/42.jpg",
+     "src": "files/slides/viro1-hepatitis/42.webp",
      "lec": "Viral hepatitis",
      "n": 42
     }
@@ -3080,7 +3080,7 @@ SINA.lectures["viro1-hepatitis"] = {
    "why": "The arrow points to: Anti-HBe. Mutually exclusive with HBeAg; usually a low-replication phase (except with pre-core mutants).",
    "slides": [
     {
-     "src": "files/slides/viro1-hepatitis/42.jpg",
+     "src": "files/slides/viro1-hepatitis/42.webp",
      "lec": "Viral hepatitis",
      "n": 42
     }
@@ -3099,7 +3099,7 @@ SINA.lectures["viro1-hepatitis"] = {
    "why": "The arrow points to: HBV DNA. Most accurate measure of replication; used to decide and monitor treatment.",
    "slides": [
     {
-     "src": "files/slides/viro1-hepatitis/42.jpg",
+     "src": "files/slides/viro1-hepatitis/42.webp",
      "lec": "Viral hepatitis",
      "n": 42
     }
@@ -3502,12 +3502,12 @@ SINA.lectures["viro1-retroviruses"] = {
    "why": "Reverse transcriptase, which makes DNA from RNA, defines retroviruses.",
    "slides": [
     {
-     "src": "files/slides/viro1-retroviruses/05.jpg",
+     "src": "files/slides/viro1-retroviruses/05.webp",
      "lec": "Retroviruses: HIV and HTLV",
      "n": 5
     },
     {
-     "src": "files/slides/viro1-retroviruses/13.jpg",
+     "src": "files/slides/viro1-retroviruses/13.webp",
      "lec": "Retroviruses: HIV and HTLV",
      "n": 13
     }
@@ -3531,7 +3531,7 @@ SINA.lectures["viro1-retroviruses"] = {
    "why": "Retroviruses carry two copies of positive-sense single-stranded RNA.",
    "slides": [
     {
-     "src": "files/slides/viro1-retroviruses/05.jpg",
+     "src": "files/slides/viro1-retroviruses/05.webp",
      "lec": "Retroviruses: HIV and HTLV",
      "n": 5
     }
@@ -3555,7 +3555,7 @@ SINA.lectures["viro1-retroviruses"] = {
    "why": "gp120 binds CD4; gp41 then drives fusion.",
    "slides": [
     {
-     "src": "files/slides/viro1-retroviruses/13.jpg",
+     "src": "files/slides/viro1-retroviruses/13.webp",
      "lec": "Retroviruses: HIV and HTLV",
      "n": 13
     }
@@ -3579,12 +3579,12 @@ SINA.lectures["viro1-retroviruses"] = {
    "why": "HIV also needs a chemokine co-receptor: CCR5 or CXCR4.",
    "slides": [
     {
-     "src": "files/slides/viro1-retroviruses/05.jpg",
+     "src": "files/slides/viro1-retroviruses/05.webp",
      "lec": "Retroviruses: HIV and HTLV",
      "n": 5
     },
     {
-     "src": "files/slides/viro1-retroviruses/18.jpg",
+     "src": "files/slides/viro1-retroviruses/18.webp",
      "lec": "Retroviruses: HIV and HTLV",
      "n": 18
     }
@@ -3602,7 +3602,7 @@ SINA.lectures["viro1-retroviruses"] = {
    "why": "Capsid.",
    "slides": [
     {
-     "src": "files/slides/viro1-retroviruses/13.jpg",
+     "src": "files/slides/viro1-retroviruses/13.webp",
      "lec": "Retroviruses: HIV and HTLV",
      "n": 13
     }
@@ -3626,7 +3626,7 @@ SINA.lectures["viro1-retroviruses"] = {
    "why": "pol encodes the enzymes: reverse transcriptase, integrase and protease.",
    "slides": [
     {
-     "src": "files/slides/viro1-retroviruses/13.jpg",
+     "src": "files/slides/viro1-retroviruses/13.webp",
      "lec": "Retroviruses: HIV and HTLV",
      "n": 13
     }
@@ -3650,7 +3650,7 @@ SINA.lectures["viro1-retroviruses"] = {
    "why": "HIV-1 group M came from SIV of chimpanzees; HIV-2 came from sooty mangabeys.",
    "slides": [
     {
-     "src": "files/slides/viro1-retroviruses/10.jpg",
+     "src": "files/slides/viro1-retroviruses/10.webp",
      "lec": "Retroviruses: HIV and HTLV",
      "n": 10
     }
@@ -3674,12 +3674,12 @@ SINA.lectures["viro1-retroviruses"] = {
    "why": "HIV-2 is found mainly in West Africa; it is less transmissible and progresses more slowly.",
    "slides": [
     {
-     "src": "files/slides/viro1-retroviruses/11.jpg",
+     "src": "files/slides/viro1-retroviruses/11.webp",
      "lec": "Retroviruses: HIV and HTLV",
      "n": 11
     },
     {
-     "src": "files/slides/viro1-retroviruses/15.jpg",
+     "src": "files/slides/viro1-retroviruses/15.webp",
      "lec": "Retroviruses: HIV and HTLV",
      "n": 15
     }
@@ -3703,7 +3703,7 @@ SINA.lectures["viro1-retroviruses"] = {
    "why": "Without treatment, AIDS develops on average 8 to 10 years after infection.",
    "slides": [
     {
-     "src": "files/slides/viro1-retroviruses/21.jpg",
+     "src": "files/slides/viro1-retroviruses/21.webp",
      "lec": "Retroviruses: HIV and HTLV",
      "n": 21
     }
@@ -3727,7 +3727,7 @@ SINA.lectures["viro1-retroviruses"] = {
    "why": "AIDS is defined by a CD4 count below 200/mm³, or by an AIDS-defining illness.",
    "slides": [
     {
-     "src": "files/slides/viro1-retroviruses/22.jpg",
+     "src": "files/slides/viro1-retroviruses/22.webp",
      "lec": "Retroviruses: HIV and HTLV",
      "n": 22
     }
@@ -3745,7 +3745,7 @@ SINA.lectures["viro1-retroviruses"] = {
    "why": "Maternal IgG crosses the placenta.",
    "slides": [
     {
-     "src": "files/slides/viro1-retroviruses/28.jpg",
+     "src": "files/slides/viro1-retroviruses/28.webp",
      "lec": "Retroviruses: HIV and HTLV",
      "n": 28
     }
@@ -3769,7 +3769,7 @@ SINA.lectures["viro1-retroviruses"] = {
    "why": "Viral load, HIV RNA in plasma, is measured by real-time PCR.",
    "slides": [
     {
-     "src": "files/slides/viro1-retroviruses/29.jpg",
+     "src": "files/slides/viro1-retroviruses/29.webp",
      "lec": "Retroviruses: HIV and HTLV",
      "n": 29
     }
@@ -3793,7 +3793,7 @@ SINA.lectures["viro1-retroviruses"] = {
    "why": "Antiretroviral therapy is started early, whatever the CD4 count.",
    "slides": [
     {
-     "src": "files/slides/viro1-retroviruses/30.jpg",
+     "src": "files/slides/viro1-retroviruses/30.webp",
      "lec": "Retroviruses: HIV and HTLV",
      "n": 30
     }
@@ -3817,7 +3817,7 @@ SINA.lectures["viro1-retroviruses"] = {
    "why": "PrEP: pre-exposure prophylaxis, antiretrovirals taken before possible exposure.",
    "slides": [
     {
-     "src": "files/slides/viro1-retroviruses/32.jpg",
+     "src": "files/slides/viro1-retroviruses/32.webp",
      "lec": "Retroviruses: HIV and HTLV",
      "n": 32
     }
@@ -3835,7 +3835,7 @@ SINA.lectures["viro1-retroviruses"] = {
    "why": "And HAM/TSP.",
    "slides": [
     {
-     "src": "files/slides/viro1-retroviruses/38.jpg",
+     "src": "files/slides/viro1-retroviruses/38.webp",
      "lec": "Retroviruses: HIV and HTLV",
      "n": 38
     }
@@ -3859,7 +3859,7 @@ SINA.lectures["viro1-retroviruses"] = {
    "why": "HTLV-1 spreads notably through breast milk, as well as sex and blood.",
    "slides": [
     {
-     "src": "files/slides/viro1-retroviruses/38.jpg",
+     "src": "files/slides/viro1-retroviruses/38.webp",
      "lec": "Retroviruses: HIV and HTLV",
      "n": 38
     }
@@ -3877,7 +3877,7 @@ SINA.lectures["viro1-retroviruses"] = {
    "why": "Clinically latent, biologically active.",
    "slides": [
     {
-     "src": "files/slides/viro1-retroviruses/22.jpg",
+     "src": "files/slides/viro1-retroviruses/22.webp",
      "lec": "Retroviruses: HIV and HTLV",
      "n": 22
     }
@@ -4326,7 +4326,7 @@ SINA.lectures["viro1-herpesviruses"] = {
    "why": "Herpesviruses have a large double-stranded DNA genome.",
    "slides": [
     {
-     "src": "files/slides/viro1-herpesviruses/04.jpg",
+     "src": "files/slides/viro1-herpesviruses/04.webp",
      "lec": "Herpesviruses",
      "n": 4
     }
@@ -4350,12 +4350,12 @@ SINA.lectures["viro1-herpesviruses"] = {
    "why": "Every herpesvirus establishes lifelong latency and can reactivate.",
    "slides": [
     {
-     "src": "files/slides/viro1-herpesviruses/10.jpg",
+     "src": "files/slides/viro1-herpesviruses/10.webp",
      "lec": "Herpesviruses",
      "n": 10
     },
     {
-     "src": "files/slides/viro1-herpesviruses/19.jpg",
+     "src": "files/slides/viro1-herpesviruses/19.webp",
      "lec": "Herpesviruses",
      "n": 19
     }
@@ -4379,12 +4379,12 @@ SINA.lectures["viro1-herpesviruses"] = {
    "why": "After oral infection, HSV-1 travels up sensory nerves to the trigeminal ganglion.",
    "slides": [
     {
-     "src": "files/slides/viro1-herpesviruses/09.jpg",
+     "src": "files/slides/viro1-herpesviruses/09.webp",
      "lec": "Herpesviruses",
      "n": 9
     },
     {
-     "src": "files/slides/viro1-herpesviruses/10.jpg",
+     "src": "files/slides/viro1-herpesviruses/10.webp",
      "lec": "Herpesviruses",
      "n": 10
     }
@@ -4408,7 +4408,7 @@ SINA.lectures["viro1-herpesviruses"] = {
    "why": "Latent herpes DNA stays as a circular episome in the nucleus, not integrated.",
    "slides": [
     {
-     "src": "files/slides/viro1-herpesviruses/12.jpg",
+     "src": "files/slides/viro1-herpesviruses/12.webp",
      "lec": "Herpesviruses",
      "n": 12
     }
@@ -4432,7 +4432,7 @@ SINA.lectures["viro1-herpesviruses"] = {
    "why": "Antivirals act on replicating virus; latent virus does not replicate, so it cannot be cleared.",
    "slides": [
     {
-     "src": "files/slides/viro1-herpesviruses/11.jpg",
+     "src": "files/slides/viro1-herpesviruses/11.webp",
      "lec": "Herpesviruses",
      "n": 11
     }
@@ -4456,7 +4456,7 @@ SINA.lectures["viro1-herpesviruses"] = {
    "why": "HSV is the first cause of sporadic viral encephalitis.",
    "slides": [
     {
-     "src": "files/slides/viro1-herpesviruses/16.jpg",
+     "src": "files/slides/viro1-herpesviruses/16.webp",
      "lec": "Herpesviruses",
      "n": 16
     }
@@ -4480,7 +4480,7 @@ SINA.lectures["viro1-herpesviruses"] = {
    "why": "HSV encephalitis typically affects the temporal lobes.",
    "slides": [
     {
-     "src": "files/slides/viro1-herpesviruses/15.jpg",
+     "src": "files/slides/viro1-herpesviruses/15.webp",
      "lec": "Herpesviruses",
      "n": 15
     }
@@ -4504,7 +4504,7 @@ SINA.lectures["viro1-herpesviruses"] = {
    "why": "Neonatal herpes is usually caught during delivery, from the mother's genital tract.",
    "slides": [
     {
-     "src": "files/slides/viro1-herpesviruses/16.jpg",
+     "src": "files/slides/viro1-herpesviruses/16.webp",
      "lec": "Herpesviruses",
      "n": 16
     }
@@ -4528,7 +4528,7 @@ SINA.lectures["viro1-herpesviruses"] = {
    "why": "Shingles is reactivation of latent VZV, the varicella virus.",
    "slides": [
     {
-     "src": "files/slides/viro1-herpesviruses/19.jpg",
+     "src": "files/slides/viro1-herpesviruses/19.webp",
      "lec": "Herpesviruses",
      "n": 19
     }
@@ -4552,7 +4552,7 @@ SINA.lectures["viro1-herpesviruses"] = {
    "why": "Infectious mononucleosis is caused by EBV; CMV can cause a similar picture.",
    "slides": [
     {
-     "src": "files/slides/viro1-herpesviruses/20.jpg",
+     "src": "files/slides/viro1-herpesviruses/20.webp",
      "lec": "Herpesviruses",
      "n": 20
     }
@@ -4570,7 +4570,7 @@ SINA.lectures["viro1-herpesviruses"] = {
    "why": "And nasopharyngeal carcinoma.",
    "slides": [
     {
-     "src": "files/slides/viro1-herpesviruses/22.jpg",
+     "src": "files/slides/viro1-herpesviruses/22.webp",
      "lec": "Herpesviruses",
      "n": 22
     }
@@ -4594,7 +4594,7 @@ SINA.lectures["viro1-herpesviruses"] = {
    "why": "Ganciclovir is the drug of choice for CMV; aciclovir is for HSV and VZV.",
    "slides": [
     {
-     "src": "files/slides/viro1-herpesviruses/25.jpg",
+     "src": "files/slides/viro1-herpesviruses/25.webp",
      "lec": "Herpesviruses",
      "n": 25
     }
@@ -4618,12 +4618,12 @@ SINA.lectures["viro1-herpesviruses"] = {
    "why": "The varicella vaccine is live attenuated.",
    "slides": [
     {
-     "src": "files/slides/viro1-herpesviruses/26.jpg",
+     "src": "files/slides/viro1-herpesviruses/26.webp",
      "lec": "Herpesviruses",
      "n": 26
     },
     {
-     "src": "files/slides/viro1-herpesviruses/27.jpg",
+     "src": "files/slides/viro1-herpesviruses/27.webp",
      "lec": "Herpesviruses",
      "n": 27
     }
@@ -4647,7 +4647,7 @@ SINA.lectures["viro1-herpesviruses"] = {
    "why": "Shingrix is a recombinant subunit vaccine: glycoprotein E plus an adjuvant.",
    "slides": [
     {
-     "src": "files/slides/viro1-herpesviruses/28.jpg",
+     "src": "files/slides/viro1-herpesviruses/28.webp",
      "lec": "Herpesviruses",
      "n": 28
     }
@@ -4671,7 +4671,7 @@ SINA.lectures["viro1-herpesviruses"] = {
    "why": "PCR on the lesion is the preferred method: fast, sensitive and specific.",
    "slides": [
     {
-     "src": "files/slides/viro1-herpesviruses/24.jpg",
+     "src": "files/slides/viro1-herpesviruses/24.webp",
      "lec": "Herpesviruses",
      "n": 24
     }
@@ -4689,7 +4689,7 @@ SINA.lectures["viro1-herpesviruses"] = {
    "why": "β-herpesvirus.",
    "slides": [
     {
-     "src": "files/slides/viro1-herpesviruses/12.jpg",
+     "src": "files/slides/viro1-herpesviruses/12.webp",
      "lec": "Herpesviruses",
      "n": 12
     }
@@ -4708,7 +4708,7 @@ SINA.lectures["viro1-herpesviruses"] = {
    "why": "The arrow points to: Primary infection. Usually limited to skin and mucous membranes; HSV-1 mostly in childhood (oral), HSV-2 mostly sexual (genital).",
    "slides": [
     {
-     "src": "files/slides/viro1-herpesviruses/09.jpg",
+     "src": "files/slides/viro1-herpesviruses/09.webp",
      "lec": "Herpesviruses",
      "n": 9
     }
@@ -4739,7 +4739,7 @@ SINA.lectures["viro1-herpesviruses"] = {
    "why": "The arrow points to: Latency. The viral DNA persists for life as an episome in the neuron nucleus, without replication or protein expression, hidden from immunity.",
    "slides": [
     {
-     "src": "files/slides/viro1-herpesviruses/11.jpg",
+     "src": "files/slides/viro1-herpesviruses/11.webp",
      "lec": "Herpesviruses",
      "n": 11
     }
@@ -5142,7 +5142,7 @@ SINA.lectures["viro1-hpv"] = {
    "why": "HPV is a naked virus with a circular double-stranded DNA genome.",
    "slides": [
     {
-     "src": "files/slides/viro1-hpv/32.jpg",
+     "src": "files/slides/viro1-hpv/32.webp",
      "lec": "Human papillomavirus (HPV)",
      "n": 32
     }
@@ -5166,7 +5166,7 @@ SINA.lectures["viro1-hpv"] = {
    "why": "HPV 16 and 18 cause most cervical cancers.",
    "slides": [
     {
-     "src": "files/slides/viro1-hpv/45.jpg",
+     "src": "files/slides/viro1-hpv/45.webp",
      "lec": "Human papillomavirus (HPV)",
      "n": 45
     }
@@ -5190,7 +5190,7 @@ SINA.lectures["viro1-hpv"] = {
    "why": "Genital warts are mainly HPV 6 and 11, low-risk types.",
    "slides": [
     {
-     "src": "files/slides/viro1-hpv/45.jpg",
+     "src": "files/slides/viro1-hpv/45.webp",
      "lec": "Human papillomavirus (HPV)",
      "n": 45
     }
@@ -5231,7 +5231,7 @@ SINA.lectures["viro1-hpv"] = {
    "why": "Zur Hausen won the 2008 Nobel Prize for showing HPV causes cervical cancer.",
    "slides": [
     {
-     "src": "files/slides/viro1-hpv/31.jpg",
+     "src": "files/slides/viro1-hpv/31.webp",
      "lec": "Human papillomavirus (HPV)",
      "n": 31
     }
@@ -5255,12 +5255,12 @@ SINA.lectures["viro1-hpv"] = {
    "why": "HPV vaccines are virus-like particles of the L1 capsid protein, with no viral DNA.",
    "slides": [
     {
-     "src": "files/slides/viro1-hpv/28.jpg",
+     "src": "files/slides/viro1-hpv/28.webp",
      "lec": "Human papillomavirus (HPV)",
      "n": 28
     },
     {
-     "src": "files/slides/viro1-hpv/45.jpg",
+     "src": "files/slides/viro1-hpv/45.webp",
      "lec": "Human papillomavirus (HPV)",
      "n": 45
     }
@@ -5284,7 +5284,7 @@ SINA.lectures["viro1-hpv"] = {
    "why": "The nonavalent vaccine covers 6, 11, 16, 18, 31, 33, 45, 52 and 58.",
    "slides": [
     {
-     "src": "files/slides/viro1-hpv/45.jpg",
+     "src": "files/slides/viro1-hpv/45.webp",
      "lec": "Human papillomavirus (HPV)",
      "n": 45
     }
@@ -5308,7 +5308,7 @@ SINA.lectures["viro1-hpv"] = {
    "why": "Progression from infection to invasive cancer usually takes 7 to 30 years, which is why screening works.",
    "slides": [
     {
-     "src": "files/slides/viro1-hpv/42.jpg",
+     "src": "files/slides/viro1-hpv/42.webp",
      "lec": "Human papillomavirus (HPV)",
      "n": 42
     }
@@ -5332,7 +5332,7 @@ SINA.lectures["viro1-hpv"] = {
    "why": "HPV passed at birth can cause recurrent respiratory, laryngeal, papillomatosis.",
    "slides": [
     {
-     "src": "files/slides/viro1-hpv/38.jpg",
+     "src": "files/slides/viro1-hpv/38.webp",
      "lec": "Human papillomavirus (HPV)",
      "n": 38
     }
@@ -5356,7 +5356,7 @@ SINA.lectures["viro1-hpv"] = {
    "why": "The Pap smear examines cervical cells for abnormalities.",
    "slides": [
     {
-     "src": "files/slides/viro1-hpv/43.jpg",
+     "src": "files/slides/viro1-hpv/43.webp",
      "lec": "Human papillomavirus (HPV)",
      "n": 43
     }
@@ -5380,7 +5380,7 @@ SINA.lectures["viro1-hpv"] = {
    "why": "About half of CIN 1 lesions regress spontaneously.",
    "slides": [
     {
-     "src": "files/slides/viro1-hpv/42.jpg",
+     "src": "files/slides/viro1-hpv/42.webp",
      "lec": "Human papillomavirus (HPV)",
      "n": 42
     }
@@ -5398,7 +5398,7 @@ SINA.lectures["viro1-hpv"] = {
    "why": "Vaccines do not cover all types.",
    "slides": [
     {
-     "src": "files/slides/viro1-hpv/45.jpg",
+     "src": "files/slides/viro1-hpv/45.webp",
      "lec": "Human papillomavirus (HPV)",
      "n": 45
     }
@@ -5839,7 +5839,7 @@ SINA.lectures["viro1-rabies"] = {
    "why": "Genus Lyssavirus.",
    "slides": [
     {
-     "src": "files/slides/viro1-rabies/03.jpg",
+     "src": "files/slides/viro1-rabies/03.webp",
      "lec": "Rabies",
      "n": 3
     }
@@ -5863,7 +5863,7 @@ SINA.lectures["viro1-rabies"] = {
    "why": "The rabies virus, a rhabdovirus, is bullet-shaped and enveloped.",
    "slides": [
     {
-     "src": "files/slides/viro1-rabies/05.jpg",
+     "src": "files/slides/viro1-rabies/05.webp",
      "lec": "Rabies",
      "n": 5
     }
@@ -5881,7 +5881,7 @@ SINA.lectures["viro1-rabies"] = {
    "why": "~99%.",
    "slides": [
     {
-     "src": "files/slides/viro1-rabies/08.jpg",
+     "src": "files/slides/viro1-rabies/08.webp",
      "lec": "Rabies",
      "n": 8
     }
@@ -5905,7 +5905,7 @@ SINA.lectures["viro1-rabies"] = {
    "why": "Rabies usually incubates for 2 to 3 months, depending on the distance from the bite to the brain.",
    "slides": [
     {
-     "src": "files/slides/viro1-rabies/10.jpg",
+     "src": "files/slides/viro1-rabies/10.webp",
      "lec": "Rabies",
      "n": 10
     }
@@ -5929,7 +5929,7 @@ SINA.lectures["viro1-rabies"] = {
    "why": "An early sign is pain or tingling at the bite site, as the virus reaches the nerves.",
    "slides": [
     {
-     "src": "files/slides/viro1-rabies/10.jpg",
+     "src": "files/slides/viro1-rabies/10.webp",
      "lec": "Rabies",
      "n": 10
     }
@@ -5953,7 +5953,7 @@ SINA.lectures["viro1-rabies"] = {
    "why": "Hydrophobia, spasms on trying to drink, is typical of furious rabies.",
    "slides": [
     {
-     "src": "files/slides/viro1-rabies/11.jpg",
+     "src": "files/slides/viro1-rabies/11.webp",
      "lec": "Rabies",
      "n": 11
     }
@@ -5977,12 +5977,12 @@ SINA.lectures["viro1-rabies"] = {
    "why": "The first step is to wash the wound with soap and water for 15 minutes.",
    "slides": [
     {
-     "src": "files/slides/viro1-rabies/16.jpg",
+     "src": "files/slides/viro1-rabies/16.webp",
      "lec": "Rabies",
      "n": 16
     },
     {
-     "src": "files/slides/viro1-rabies/19.jpg",
+     "src": "files/slides/viro1-rabies/19.webp",
      "lec": "Rabies",
      "n": 19
     }
@@ -6006,7 +6006,7 @@ SINA.lectures["viro1-rabies"] = {
    "why": "A transdermal bite is WHO category III, the most severe.",
    "slides": [
     {
-     "src": "files/slides/viro1-rabies/19.jpg",
+     "src": "files/slides/viro1-rabies/19.webp",
      "lec": "Rabies",
      "n": 19
     }
@@ -6030,7 +6030,7 @@ SINA.lectures["viro1-rabies"] = {
    "why": "Category III needs both vaccine and rabies immunoglobulin.",
    "slides": [
     {
-     "src": "files/slides/viro1-rabies/19.jpg",
+     "src": "files/slides/viro1-rabies/19.webp",
      "lec": "Rabies",
      "n": 19
     }
@@ -6054,7 +6054,7 @@ SINA.lectures["viro1-rabies"] = {
    "why": "Essen schedule: vaccine on days 0, 3, 7, 14 and 28.",
    "slides": [
     {
-     "src": "files/slides/viro1-rabies/18.jpg",
+     "src": "files/slides/viro1-rabies/18.webp",
      "lec": "Rabies",
      "n": 18
     }
@@ -6072,7 +6072,7 @@ SINA.lectures["viro1-rabies"] = {
    "why": "Category I.",
    "slides": [
     {
-     "src": "files/slides/viro1-rabies/19.jpg",
+     "src": "files/slides/viro1-rabies/19.webp",
      "lec": "Rabies",
      "n": 19
     }
@@ -6096,7 +6096,7 @@ SINA.lectures["viro1-rabies"] = {
    "why": "Pasteur's first rabies vaccine went to Joseph Meister in 1885.",
    "slides": [
     {
-     "src": "files/slides/viro1-rabies/03.jpg",
+     "src": "files/slides/viro1-rabies/03.webp",
      "lec": "Rabies",
      "n": 3
     }
@@ -6120,7 +6120,7 @@ SINA.lectures["viro1-rabies"] = {
    "why": "In the Americas, where dog rabies is controlled, bats cause most human deaths.",
    "slides": [
     {
-     "src": "files/slides/viro1-rabies/12.jpg",
+     "src": "files/slides/viro1-rabies/12.webp",
      "lec": "Rabies",
      "n": 12
     }
@@ -6138,7 +6138,7 @@ SINA.lectures["viro1-rabies"] = {
    "why": "Antigen or RNA.",
    "slides": [
     {
-     "src": "files/slides/viro1-rabies/13.jpg",
+     "src": "files/slides/viro1-rabies/13.webp",
      "lec": "Rabies",
      "n": 13
     }
@@ -6169,7 +6169,7 @@ SINA.lectures["viro1-rabies"] = {
    "why": "The arrow points to: Category I. Touching or feeding the animal, licks on intact skin: no exposure.",
    "slides": [
     {
-     "src": "files/slides/viro1-rabies/19.jpg",
+     "src": "files/slides/viro1-rabies/19.webp",
      "lec": "Rabies",
      "n": 19
     }
@@ -6188,7 +6188,7 @@ SINA.lectures["viro1-rabies"] = {
    "why": "The arrow points to: Category II. Nibbling of uncovered skin, minor scratches or abrasions without bleeding: exposure.",
    "slides": [
     {
-     "src": "files/slides/viro1-rabies/19.jpg",
+     "src": "files/slides/viro1-rabies/19.webp",
      "lec": "Rabies",
      "n": 19
     }
@@ -6207,7 +6207,7 @@ SINA.lectures["viro1-rabies"] = {
    "why": "The arrow points to: Category III. Single or multiple transdermal bites or scratches, saliva on mucosa or broken skin, any direct contact with bats: severe exposure.",
    "slides": [
     {
-     "src": "files/slides/viro1-rabies/19.jpg",
+     "src": "files/slides/viro1-rabies/19.webp",
      "lec": "Rabies",
      "n": 19
     }
@@ -6226,7 +6226,7 @@ SINA.lectures["viro1-rabies"] = {
    "why": "The arrow points to: Washing only. Wash the exposed skin; no vaccine needed.",
    "slides": [
     {
-     "src": "files/slides/viro1-rabies/19.jpg",
+     "src": "files/slides/viro1-rabies/19.webp",
      "lec": "Rabies",
      "n": 19
     }
@@ -6607,7 +6607,7 @@ SINA.lectures["viro1-gastroenteritis"] = {
    "why": "Rotavirus is the leading cause of severe diarrhoea in children under 5.",
    "slides": [
     {
-     "src": "files/slides/viro1-gastroenteritis/13.jpg",
+     "src": "files/slides/viro1-gastroenteritis/13.webp",
      "lec": "Viral gastroenteritis",
      "n": 13
     }
@@ -6631,7 +6631,7 @@ SINA.lectures["viro1-gastroenteritis"] = {
    "why": "Norovirus is the leading cause of gastroenteritis outbreaks at all ages.",
    "slides": [
     {
-     "src": "files/slides/viro1-gastroenteritis/13.jpg",
+     "src": "files/slides/viro1-gastroenteritis/13.webp",
      "lec": "Viral gastroenteritis",
      "n": 13
     }
@@ -6655,7 +6655,7 @@ SINA.lectures["viro1-gastroenteritis"] = {
    "why": "Rotavirus has a double-stranded RNA genome in 11 segments.",
    "slides": [
     {
-     "src": "files/slides/viro1-gastroenteritis/11.jpg",
+     "src": "files/slides/viro1-gastroenteritis/11.webp",
      "lec": "Viral gastroenteritis",
      "n": 11
     }
@@ -6679,7 +6679,7 @@ SINA.lectures["viro1-gastroenteritis"] = {
    "why": "Rotavirus belongs to the Reoviridae.",
    "slides": [
     {
-     "src": "files/slides/viro1-gastroenteritis/07.jpg",
+     "src": "files/slides/viro1-gastroenteritis/07.webp",
      "lec": "Viral gastroenteritis",
      "n": 7
     }
@@ -6703,7 +6703,7 @@ SINA.lectures["viro1-gastroenteritis"] = {
    "why": "Norovirus belongs to the Caliciviridae.",
    "slides": [
     {
-     "src": "files/slides/viro1-gastroenteritis/07.jpg",
+     "src": "files/slides/viro1-gastroenteritis/07.webp",
      "lec": "Viral gastroenteritis",
      "n": 7
     }
@@ -6727,7 +6727,7 @@ SINA.lectures["viro1-gastroenteritis"] = {
    "why": "Enteric adenoviruses are serotypes 40 and 41.",
    "slides": [
     {
-     "src": "files/slides/viro1-gastroenteritis/07.jpg",
+     "src": "files/slides/viro1-gastroenteritis/07.webp",
      "lec": "Viral gastroenteritis",
      "n": 7
     }
@@ -6751,7 +6751,7 @@ SINA.lectures["viro1-gastroenteritis"] = {
    "why": "Neutralising antibodies target the outer capsid proteins VP7 and VP4.",
    "slides": [
     {
-     "src": "files/slides/viro1-gastroenteritis/11.jpg",
+     "src": "files/slides/viro1-gastroenteritis/11.webp",
      "lec": "Viral gastroenteritis",
      "n": 11
     }
@@ -6775,7 +6775,7 @@ SINA.lectures["viro1-gastroenteritis"] = {
    "why": "Norovirus is non-enveloped and resists many disinfectants; bleach, sodium hypochlorite, inactivates it.",
    "slides": [
     {
-     "src": "files/slides/viro1-gastroenteritis/17.jpg",
+     "src": "files/slides/viro1-gastroenteritis/17.webp",
      "lec": "Viral gastroenteritis",
      "n": 17
     }
@@ -6799,7 +6799,7 @@ SINA.lectures["viro1-gastroenteritis"] = {
    "why": "Treatment is rehydration, oral or intravenous.",
    "slides": [
     {
-     "src": "files/slides/viro1-gastroenteritis/25.jpg",
+     "src": "files/slides/viro1-gastroenteritis/25.webp",
      "lec": "Viral gastroenteritis",
      "n": 25
     }
@@ -6834,7 +6834,7 @@ SINA.lectures["viro1-gastroenteritis"] = {
    "why": "20 points.",
    "slides": [
     {
-     "src": "files/slides/viro1-gastroenteritis/12.jpg",
+     "src": "files/slides/viro1-gastroenteritis/12.webp",
      "lec": "Viral gastroenteritis",
      "n": 12
     }
@@ -6858,12 +6858,12 @@ SINA.lectures["viro1-gastroenteritis"] = {
    "why": "GII.4 is the dominant norovirus genotype worldwide.",
    "slides": [
     {
-     "src": "files/slides/viro1-gastroenteritis/07.jpg",
+     "src": "files/slides/viro1-gastroenteritis/07.webp",
      "lec": "Viral gastroenteritis",
      "n": 7
     },
     {
-     "src": "files/slides/viro1-gastroenteritis/23.jpg",
+     "src": "files/slides/viro1-gastroenteritis/23.webp",
      "lec": "Viral gastroenteritis",
      "n": 23
     }
@@ -6887,7 +6887,7 @@ SINA.lectures["viro1-gastroenteritis"] = {
    "why": "No reliable culture system and high genetic variability have held back a norovirus vaccine.",
    "slides": [
     {
-     "src": "files/slides/viro1-gastroenteritis/23.jpg",
+     "src": "files/slides/viro1-gastroenteritis/23.webp",
      "lec": "Viral gastroenteritis",
      "n": 23
     }
@@ -7312,7 +7312,7 @@ SINA.lectures["viro1-vaccines-antivirals"] = {
    "why": "Vaccine comes from vacca, cow: Jenner used cowpox to protect against smallpox in 1796.",
    "slides": [
     {
-     "src": "files/slides/viro1-vaccines-antivirals/03.jpg",
+     "src": "files/slides/viro1-vaccines-antivirals/03.webp",
      "lec": "Vaccines and antiviral therapy",
      "n": 3
     }
@@ -7336,7 +7336,7 @@ SINA.lectures["viro1-vaccines-antivirals"] = {
    "why": "Measles vaccine is live attenuated, part of MMR.",
    "slides": [
     {
-     "src": "files/slides/viro1-vaccines-antivirals/21.jpg",
+     "src": "files/slides/viro1-vaccines-antivirals/21.webp",
      "lec": "Vaccines and antiviral therapy",
      "n": 21
     }
@@ -7360,7 +7360,7 @@ SINA.lectures["viro1-vaccines-antivirals"] = {
    "why": "Live vaccines can replicate, so they are avoided in pregnancy and immunodeficiency.",
    "slides": [
     {
-     "src": "files/slides/viro1-vaccines-antivirals/21.jpg",
+     "src": "files/slides/viro1-vaccines-antivirals/21.webp",
      "lec": "Vaccines and antiviral therapy",
      "n": 21
     }
@@ -7384,7 +7384,7 @@ SINA.lectures["viro1-vaccines-antivirals"] = {
    "why": "The hepatitis B vaccine is recombinant HBsAg protein.",
    "slides": [
     {
-     "src": "files/slides/viro1-vaccines-antivirals/21.jpg",
+     "src": "files/slides/viro1-vaccines-antivirals/21.webp",
      "lec": "Vaccines and antiviral therapy",
      "n": 21
     }
@@ -7402,7 +7402,7 @@ SINA.lectures["viro1-vaccines-antivirals"] = {
    "why": "About 4 months.",
    "slides": [
     {
-     "src": "files/slides/viro1-vaccines-antivirals/16.jpg",
+     "src": "files/slides/viro1-vaccines-antivirals/16.webp",
      "lec": "Vaccines and antiviral therapy",
      "n": 16
     }
@@ -7426,7 +7426,7 @@ SINA.lectures["viro1-vaccines-antivirals"] = {
    "why": "Herd immunity: when enough people are immune, transmission stops and the unprotected are shielded.",
    "slides": [
     {
-     "src": "files/slides/viro1-vaccines-antivirals/20.jpg",
+     "src": "files/slides/viro1-vaccines-antivirals/20.webp",
      "lec": "Vaccines and antiviral therapy",
      "n": 20
     }
@@ -7450,7 +7450,7 @@ SINA.lectures["viro1-vaccines-antivirals"] = {
    "why": "Viruses replicate with the host cell's machinery, so blocking them without harming the cell is hard.",
    "slides": [
     {
-     "src": "files/slides/viro1-vaccines-antivirals/25.jpg",
+     "src": "files/slides/viro1-vaccines-antivirals/25.webp",
      "lec": "Vaccines and antiviral therapy",
      "n": 25
     }
@@ -7468,7 +7468,7 @@ SINA.lectures["viro1-vaccines-antivirals"] = {
    "why": "1983.",
    "slides": [
     {
-     "src": "files/slides/viro1-vaccines-antivirals/29.jpg",
+     "src": "files/slides/viro1-vaccines-antivirals/29.webp",
      "lec": "Vaccines and antiviral therapy",
      "n": 29
     }
@@ -7492,7 +7492,7 @@ SINA.lectures["viro1-vaccines-antivirals"] = {
    "why": "Zidovudine, AZT, was the first major reverse transcriptase inhibitor for HIV.",
    "slides": [
     {
-     "src": "files/slides/viro1-vaccines-antivirals/30.jpg",
+     "src": "files/slides/viro1-vaccines-antivirals/30.webp",
      "lec": "Vaccines and antiviral therapy",
      "n": 30
     }
@@ -7516,7 +7516,7 @@ SINA.lectures["viro1-vaccines-antivirals"] = {
    "why": "Oseltamivir inhibits neuraminidase, which blocks release of new virions.",
    "slides": [
     {
-     "src": "files/slides/viro1-vaccines-antivirals/31.jpg",
+     "src": "files/slides/viro1-vaccines-antivirals/31.webp",
      "lec": "Vaccines and antiviral therapy",
      "n": 31
     }
@@ -7540,7 +7540,7 @@ SINA.lectures["viro1-vaccines-antivirals"] = {
    "why": "Smallpox was declared eradicated in 1980.",
    "slides": [
     {
-     "src": "files/slides/viro1-vaccines-antivirals/22.jpg",
+     "src": "files/slides/viro1-vaccines-antivirals/22.webp",
      "lec": "Vaccines and antiviral therapy",
      "n": 22
     }
@@ -7564,7 +7564,7 @@ SINA.lectures["viro1-vaccines-antivirals"] = {
    "why": "Rhinoviruses have over 100 serotypes, so one vaccine cannot cover them.",
    "slides": [
     {
-     "src": "files/slides/viro1-vaccines-antivirals/22.jpg",
+     "src": "files/slides/viro1-vaccines-antivirals/22.webp",
      "lec": "Vaccines and antiviral therapy",
      "n": 22
     }
@@ -7588,7 +7588,7 @@ SINA.lectures["viro1-vaccines-antivirals"] = {
    "why": "mRNA vaccines make the host cells produce the antigen, which then triggers immunity.",
    "slides": [
     {
-     "src": "files/slides/viro1-vaccines-antivirals/21.jpg",
+     "src": "files/slides/viro1-vaccines-antivirals/21.webp",
      "lec": "Vaccines and antiviral therapy",
      "n": 21
     }
@@ -7606,7 +7606,7 @@ SINA.lectures["viro1-vaccines-antivirals"] = {
    "why": "Antibodies must already be high.",
    "slides": [
     {
-     "src": "files/slides/viro1-vaccines-antivirals/13.jpg",
+     "src": "files/slides/viro1-vaccines-antivirals/13.webp",
      "lec": "Vaccines and antiviral therapy",
      "n": 13
     }
@@ -7873,7 +7873,7 @@ SINA.lectures["viro1-coronaviridae"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/viro1-coronaviridae/08.jpg",
+     "src": "files/slides/viro1-coronaviridae/08.webp",
      "lec": "Coronaviridae",
      "n": 8
     }
@@ -7903,7 +7903,7 @@ SINA.lectures["viro1-coronaviridae"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/viro1-coronaviridae/05.jpg",
+     "src": "files/slides/viro1-coronaviridae/05.webp",
      "lec": "Coronaviridae",
      "n": 5
     }
@@ -7933,7 +7933,7 @@ SINA.lectures["viro1-coronaviridae"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/viro1-coronaviridae/22.jpg",
+     "src": "files/slides/viro1-coronaviridae/22.webp",
      "lec": "Coronaviridae",
      "n": 22
     }
@@ -7963,12 +7963,12 @@ SINA.lectures["viro1-coronaviridae"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/viro1-coronaviridae/07.jpg",
+     "src": "files/slides/viro1-coronaviridae/07.webp",
      "lec": "Coronaviridae",
      "n": 7
     },
     {
-     "src": "files/slides/viro1-coronaviridae/52.jpg",
+     "src": "files/slides/viro1-coronaviridae/52.webp",
      "lec": "Coronaviridae",
      "n": 52
     }
@@ -7998,7 +7998,7 @@ SINA.lectures["viro1-coronaviridae"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/viro1-coronaviridae/07.jpg",
+     "src": "files/slides/viro1-coronaviridae/07.webp",
      "lec": "Coronaviridae",
      "n": 7
     }
@@ -8028,7 +8028,7 @@ SINA.lectures["viro1-coronaviridae"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/viro1-coronaviridae/10.jpg",
+     "src": "files/slides/viro1-coronaviridae/10.webp",
      "lec": "Coronaviridae",
      "n": 10
     }
@@ -8058,7 +8058,7 @@ SINA.lectures["viro1-coronaviridae"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/viro1-coronaviridae/12.jpg",
+     "src": "files/slides/viro1-coronaviridae/12.webp",
      "lec": "Coronaviridae",
      "n": 12
     }
@@ -8088,7 +8088,7 @@ SINA.lectures["viro1-coronaviridae"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/viro1-coronaviridae/16.jpg",
+     "src": "files/slides/viro1-coronaviridae/16.webp",
      "lec": "Coronaviridae",
      "n": 16
     }
@@ -8118,7 +8118,7 @@ SINA.lectures["viro1-coronaviridae"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/viro1-coronaviridae/21.jpg",
+     "src": "files/slides/viro1-coronaviridae/21.webp",
      "lec": "Coronaviridae",
      "n": 21
     }
@@ -8148,7 +8148,7 @@ SINA.lectures["viro1-coronaviridae"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/viro1-coronaviridae/20.jpg",
+     "src": "files/slides/viro1-coronaviridae/20.webp",
      "lec": "Coronaviridae",
      "n": 20
     }
@@ -8178,12 +8178,12 @@ SINA.lectures["viro1-coronaviridae"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/viro1-coronaviridae/20.jpg",
+     "src": "files/slides/viro1-coronaviridae/20.webp",
      "lec": "Coronaviridae",
      "n": 20
     },
     {
-     "src": "files/slides/viro1-coronaviridae/28.jpg",
+     "src": "files/slides/viro1-coronaviridae/28.webp",
      "lec": "Coronaviridae",
      "n": 28
     }
@@ -8213,12 +8213,12 @@ SINA.lectures["viro1-coronaviridae"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/viro1-coronaviridae/31.jpg",
+     "src": "files/slides/viro1-coronaviridae/31.webp",
      "lec": "Coronaviridae",
      "n": 31
     },
     {
-     "src": "files/slides/viro1-coronaviridae/52.jpg",
+     "src": "files/slides/viro1-coronaviridae/52.webp",
      "lec": "Coronaviridae",
      "n": 52
     }
@@ -8248,7 +8248,7 @@ SINA.lectures["viro1-coronaviridae"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/viro1-coronaviridae/36.jpg",
+     "src": "files/slides/viro1-coronaviridae/36.webp",
      "lec": "Coronaviridae",
      "n": 36
     }
@@ -8278,7 +8278,7 @@ SINA.lectures["viro1-coronaviridae"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/viro1-coronaviridae/38.jpg",
+     "src": "files/slides/viro1-coronaviridae/38.webp",
      "lec": "Coronaviridae",
      "n": 38
     }
@@ -8308,7 +8308,7 @@ SINA.lectures["viro1-coronaviridae"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/viro1-coronaviridae/49.jpg",
+     "src": "files/slides/viro1-coronaviridae/49.webp",
      "lec": "Coronaviridae",
      "n": 49
     }
@@ -8338,12 +8338,12 @@ SINA.lectures["viro1-coronaviridae"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/viro1-coronaviridae/46.jpg",
+     "src": "files/slides/viro1-coronaviridae/46.webp",
      "lec": "Coronaviridae",
      "n": 46
     },
     {
-     "src": "files/slides/viro1-coronaviridae/47.jpg",
+     "src": "files/slides/viro1-coronaviridae/47.webp",
      "lec": "Coronaviridae",
      "n": 47
     }
@@ -8373,7 +8373,7 @@ SINA.lectures["viro1-coronaviridae"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/viro1-coronaviridae/50.jpg",
+     "src": "files/slides/viro1-coronaviridae/50.webp",
      "lec": "Coronaviridae",
      "n": 50
     }
@@ -8403,7 +8403,7 @@ SINA.lectures["viro1-coronaviridae"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/viro1-coronaviridae/51.jpg",
+     "src": "files/slides/viro1-coronaviridae/51.webp",
      "lec": "Coronaviridae",
      "n": 51
     }

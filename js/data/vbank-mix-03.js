@@ -27,17 +27,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-vomiting/29.jpg",
+      "src": "files/slides/semio-gi-vomiting/29.webp",
       "lec": "Nausea and vomiting",
       "n": 29
      },
      {
-      "src": "files/slides/physio-renal-acidbase/14.jpg",
+      "src": "files/slides/physio-renal-acidbase/14.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 14
      },
      {
-      "src": "files/slides/physio-renal-acidbase/07.jpg",
+      "src": "files/slides/physio-renal-acidbase/07.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 7
      }
@@ -80,22 +80,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-dysphagia/06.jpg",
+      "src": "files/slides/semio-gi-dysphagia/06.webp",
       "lec": "Dysphagia",
       "n": 6
      },
      {
-      "src": "files/slides/semio-gi-dysphagia/19.jpg",
+      "src": "files/slides/semio-gi-dysphagia/19.webp",
       "lec": "Dysphagia",
       "n": 19
      },
      {
-      "src": "files/slides/physio-muscle-workshop/36.jpg",
+      "src": "files/slides/physio-muscle-workshop/36.webp",
       "lec": "Muscle physiology workshop",
       "n": 36
      },
      {
-      "src": "files/slides/physio-muscle-2/68.jpg",
+      "src": "files/slides/physio-muscle-2/68.webp",
       "lec": "Muscle physiology, part II",
       "n": 68
      }
@@ -138,17 +138,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-diabetes/37.jpg",
+      "src": "files/slides/semio-endo-diabetes/37.webp",
       "lec": "Diabetes semiology",
       "n": 37
      },
      {
-      "src": "files/slides/physio-stress/15.jpg",
+      "src": "files/slides/physio-stress/15.webp",
       "lec": "Physiology of stress, 2025-2026 slides",
       "n": 15
      },
      {
-      "src": "files/slides/physio-stress/17.jpg",
+      "src": "files/slides/physio-stress/17.webp",
       "lec": "Physiology of stress, 2025-2026 slides",
       "n": 17
      }
@@ -191,17 +191,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-adrenal/61.jpg",
+      "src": "files/slides/semio-endo-adrenal/61.webp",
       "lec": "Adrenal semiology",
       "n": 61
      },
      {
-      "src": "files/slides/physio-taste-smell/12.jpg",
+      "src": "files/slides/physio-taste-smell/12.webp",
       "lec": "Taste and olfaction",
       "n": 12
      },
      {
-      "src": "files/slides/physio-taste-smell/16.jpg",
+      "src": "files/slides/physio-taste-smell/16.webp",
       "lec": "Taste and olfaction",
       "n": 16
      }
@@ -244,12 +244,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-ascites/09.jpg",
+      "src": "files/slides/semio-gi-ascites/09.webp",
       "lec": "Ascites",
       "n": 9
      },
      {
-      "src": "files/slides/physio-renal-onsite/20.jpg",
+      "src": "files/slides/physio-renal-onsite/20.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 20
      }
@@ -292,22 +292,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-diarrhoea/17.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/17.webp",
       "lec": "Diarrhoea",
       "n": 17
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/19.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/19.webp",
       "lec": "Diarrhoea",
       "n": 19
      },
      {
-      "src": "files/slides/physio-bioen-lipids/03.jpg",
+      "src": "files/slides/physio-bioen-lipids/03.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 3
      },
      {
-      "src": "files/slides/physio-bioen-lipids/14.jpg",
+      "src": "files/slides/physio-bioen-lipids/14.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 14
      }
@@ -350,22 +350,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-vomiting/07.jpg",
+      "src": "files/slides/semio-gi-vomiting/07.webp",
       "lec": "Nausea and vomiting",
       "n": 7
      },
      {
-      "src": "files/slides/semio-gi-vomiting/29.jpg",
+      "src": "files/slides/semio-gi-vomiting/29.webp",
       "lec": "Nausea and vomiting",
       "n": 29
      },
      {
-      "src": "files/slides/physio-vestibular/09.jpg",
+      "src": "files/slides/physio-vestibular/09.webp",
       "lec": "The vestibular system",
       "n": 9
      },
      {
-      "src": "files/slides/physio-vestibular/11.jpg",
+      "src": "files/slides/physio-vestibular/11.webp",
       "lec": "The vestibular system",
       "n": 11
      }

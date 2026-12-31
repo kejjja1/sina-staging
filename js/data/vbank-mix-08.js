@@ -27,27 +27,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ventricles/24.jpg",
+      "src": "files/slides/anat3-ventricles/24.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 24
      },
      {
-      "src": "files/slides/anat3-ventricles/28.jpg",
+      "src": "files/slides/anat3-ventricles/28.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 28
      },
      {
-      "src": "files/slides/anat3-ventricles/34.jpg",
+      "src": "files/slides/anat3-ventricles/34.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 34
      },
      {
-      "src": "files/slides/anat3-ventricles/48.jpg",
+      "src": "files/slides/anat3-ventricles/48.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 48
      },
      {
-      "src": "files/slides/fa-neural-26/37.jpg",
+      "src": "files/slides/fa-neural-26/37.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 37
      }
@@ -90,22 +90,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply-cns/16.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/16.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 16
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/40.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/40.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 40
      },
      {
-      "src": "files/slides/fa-neural-26/29.jpg",
+      "src": "files/slides/fa-neural-26/29.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 29
      },
      {
-      "src": "files/slides/fa-neural-26/30.jpg",
+      "src": "files/slides/fa-neural-26/30.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 30
      }
@@ -148,27 +148,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply-cns/23.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/23.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/24.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/24.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 24
      },
      {
-      "src": "files/slides/fa-respiratory/30.jpg",
+      "src": "files/slides/fa-respiratory/30.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 30
      },
      {
-      "src": "files/slides/fa-respiratory/44.jpg",
+      "src": "files/slides/fa-respiratory/44.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 44
      },
      {
-      "src": "files/slides/fa-respiratory/56.jpg",
+      "src": "files/slides/fa-respiratory/56.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 56
      }
@@ -211,22 +211,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/27.jpg",
+      "src": "files/slides/anat3-thyroid/27.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 27
      },
      {
-      "src": "files/slides/anat3-thyroid/28.jpg",
+      "src": "files/slides/anat3-thyroid/28.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 28
      },
      {
-      "src": "files/slides/fa-endocrine/40.jpg",
+      "src": "files/slides/fa-endocrine/40.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 40
      },
      {
-      "src": "files/slides/fa-endocrine/42.jpg",
+      "src": "files/slides/fa-endocrine/42.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 42
      }
@@ -269,27 +269,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/41.jpg",
+      "src": "files/slides/anat3-ear-1/41.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 41
      },
      {
-      "src": "files/slides/anat3-ear-1/43.jpg",
+      "src": "files/slides/anat3-ear-1/43.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 43
      },
      {
-      "src": "files/slides/fa-neural-26/29.jpg",
+      "src": "files/slides/fa-neural-26/29.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 29
      },
      {
-      "src": "files/slides/fa-neural-26/30.jpg",
+      "src": "files/slides/fa-neural-26/30.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 30
      },
      {
-      "src": "files/slides/fa-neural-26/34.jpg",
+      "src": "files/slides/fa-neural-26/34.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 34
      }
@@ -332,17 +332,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-skull-tutorial/12.jpg",
+      "src": "files/slides/anat3-skull-tutorial/12.webp",
       "lec": "Neuroanatomy tutorial: osteology of the skull",
       "n": 12
      },
      {
-      "src": "files/slides/fa-neural-26/17.jpg",
+      "src": "files/slides/fa-neural-26/17.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 17
      },
      {
-      "src": "files/slides/fa-neural-26/24.jpg",
+      "src": "files/slides/fa-neural-26/24.webp",
       "lec": "Neural function: intracranial pressure",
       "n": 24
      }

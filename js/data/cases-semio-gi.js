@@ -34,27 +34,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-vomiting/30.jpg",
+      "src": "files/slides/semio-gi-vomiting/30.webp",
       "lec": "Nausea and vomiting",
       "n": 30
      },
      {
-      "src": "files/slides/semio-gi-bleeding/16.jpg",
+      "src": "files/slides/semio-gi-bleeding/16.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 16
      },
      {
-      "src": "files/slides/semio-gi-bleeding/06.jpg",
+      "src": "files/slides/semio-gi-bleeding/06.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 6
      },
      {
-      "src": "files/slides/semio-gi-bleeding/13.jpg",
+      "src": "files/slides/semio-gi-bleeding/13.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 13
      },
      {
-      "src": "files/slides/semio-gi-bleeding/10.jpg",
+      "src": "files/slides/semio-gi-bleeding/10.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 10
      }
@@ -78,7 +78,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-bleeding/10.jpg",
+      "src": "files/slides/semio-gi-bleeding/10.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 10
      }
@@ -106,17 +106,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-vomiting/05.jpg",
+      "src": "files/slides/semio-gi-vomiting/05.webp",
       "lec": "Nausea and vomiting",
       "n": 5
      },
      {
-      "src": "files/slides/semio-gi-vomiting/07.jpg",
+      "src": "files/slides/semio-gi-vomiting/07.webp",
       "lec": "Nausea and vomiting",
       "n": 7
      },
      {
-      "src": "files/slides/semio-gi-vomiting/30.jpg",
+      "src": "files/slides/semio-gi-vomiting/30.webp",
       "lec": "Nausea and vomiting",
       "n": 30
      }
@@ -140,22 +140,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-vomiting/30.jpg",
+      "src": "files/slides/semio-gi-vomiting/30.webp",
       "lec": "Nausea and vomiting",
       "n": 30
      },
      {
-      "src": "files/slides/semio-gi-vomiting/31.jpg",
+      "src": "files/slides/semio-gi-vomiting/31.webp",
       "lec": "Nausea and vomiting",
       "n": 31
      },
      {
-      "src": "files/slides/semio-gi-bleeding/16.jpg",
+      "src": "files/slides/semio-gi-bleeding/16.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 16
      },
      {
-      "src": "files/slides/semio-gi-bleeding/04.jpg",
+      "src": "files/slides/semio-gi-bleeding/04.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 4
      }
@@ -179,22 +179,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-bleeding/11.jpg",
+      "src": "files/slides/semio-gi-bleeding/11.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 11
      },
      {
-      "src": "files/slides/semio-gi-bleeding/14.jpg",
+      "src": "files/slides/semio-gi-bleeding/14.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 14
      },
      {
-      "src": "files/slides/semio-gi-bleeding/10.jpg",
+      "src": "files/slides/semio-gi-bleeding/10.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 10
      },
      {
-      "src": "files/slides/semio-gi-bleeding/18.jpg",
+      "src": "files/slides/semio-gi-bleeding/18.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 18
      }
@@ -236,22 +236,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-bleeding/07.jpg",
+      "src": "files/slides/semio-gi-bleeding/07.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 7
      },
      {
-      "src": "files/slides/semio-gi-bleeding/08.jpg",
+      "src": "files/slides/semio-gi-bleeding/08.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 8
      },
      {
-      "src": "files/slides/semio-gi-bleeding/09.jpg",
+      "src": "files/slides/semio-gi-bleeding/09.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 9
      },
      {
-      "src": "files/slides/semio-gi-bleeding/04.jpg",
+      "src": "files/slides/semio-gi-bleeding/04.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 4
      }
@@ -275,12 +275,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-bleeding/10.jpg",
+      "src": "files/slides/semio-gi-bleeding/10.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 10
      },
      {
-      "src": "files/slides/semio-gi-bleeding/11.jpg",
+      "src": "files/slides/semio-gi-bleeding/11.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 11
      }
@@ -304,27 +304,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-bleeding/15.jpg",
+      "src": "files/slides/semio-gi-bleeding/15.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 15
      },
      {
-      "src": "files/slides/semio-gi-bleeding/14.jpg",
+      "src": "files/slides/semio-gi-bleeding/14.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 14
      },
      {
-      "src": "files/slides/semio-gi-bleeding/09.jpg",
+      "src": "files/slides/semio-gi-bleeding/09.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 9
      },
      {
-      "src": "files/slides/semio-gi-bleeding/13.jpg",
+      "src": "files/slides/semio-gi-bleeding/13.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 13
      },
      {
-      "src": "files/slides/semio-gi-bleeding/16.jpg",
+      "src": "files/slides/semio-gi-bleeding/16.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 16
      }
@@ -348,12 +348,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-bleeding/17.jpg",
+      "src": "files/slides/semio-gi-bleeding/17.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 17
      },
      {
-      "src": "files/slides/semio-gi-bleeding/21.jpg",
+      "src": "files/slides/semio-gi-bleeding/21.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 21
      }
@@ -377,17 +377,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-bleeding/18.jpg",
+      "src": "files/slides/semio-gi-bleeding/18.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 18
      },
      {
-      "src": "files/slides/semio-gi-bleeding/19.jpg",
+      "src": "files/slides/semio-gi-bleeding/19.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 19
      },
      {
-      "src": "files/slides/semio-gi-bleeding/16.jpg",
+      "src": "files/slides/semio-gi-bleeding/16.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 16
      }
@@ -429,22 +429,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-jaundice/22.jpg",
+      "src": "files/slides/semio-gi-jaundice/22.webp",
       "lec": "Jaundice",
       "n": 22
      },
      {
-      "src": "files/slides/semio-gi-jaundice/14.jpg",
+      "src": "files/slides/semio-gi-jaundice/14.webp",
       "lec": "Jaundice",
       "n": 14
      },
      {
-      "src": "files/slides/semio-gi-jaundice/16.jpg",
+      "src": "files/slides/semio-gi-jaundice/16.webp",
       "lec": "Jaundice",
       "n": 16
      },
      {
-      "src": "files/slides/semio-gi-jaundice/25.jpg",
+      "src": "files/slides/semio-gi-jaundice/25.webp",
       "lec": "Jaundice",
       "n": 25
      }
@@ -468,17 +468,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-jaundice/11.jpg",
+      "src": "files/slides/semio-gi-jaundice/11.webp",
       "lec": "Jaundice",
       "n": 11
      },
      {
-      "src": "files/slides/semio-gi-jaundice/14.jpg",
+      "src": "files/slides/semio-gi-jaundice/14.webp",
       "lec": "Jaundice",
       "n": 14
      },
      {
-      "src": "files/slides/biochem-hepatic/26.jpg",
+      "src": "files/slides/biochem-hepatic/26.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 26
      }
@@ -502,12 +502,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-jaundice/22.jpg",
+      "src": "files/slides/semio-gi-jaundice/22.webp",
       "lec": "Jaundice",
       "n": 22
      },
      {
-      "src": "files/slides/semio-gi-jaundice/21.jpg",
+      "src": "files/slides/semio-gi-jaundice/21.webp",
       "lec": "Jaundice",
       "n": 21
      }
@@ -533,27 +533,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-jaundice/16.jpg",
+      "src": "files/slides/semio-gi-jaundice/16.webp",
       "lec": "Jaundice",
       "n": 16
      },
      {
-      "src": "files/slides/semio-gi-jaundice/14.jpg",
+      "src": "files/slides/semio-gi-jaundice/14.webp",
       "lec": "Jaundice",
       "n": 14
      },
      {
-      "src": "files/slides/semio-gi-jaundice/15.jpg",
+      "src": "files/slides/semio-gi-jaundice/15.webp",
       "lec": "Jaundice",
       "n": 15
      },
      {
-      "src": "files/slides/semio-gi-jaundice/20.jpg",
+      "src": "files/slides/semio-gi-jaundice/20.webp",
       "lec": "Jaundice",
       "n": 20
      },
      {
-      "src": "files/slides/semio-gi-jaundice/22.jpg",
+      "src": "files/slides/semio-gi-jaundice/22.webp",
       "lec": "Jaundice",
       "n": 22
      }
@@ -582,17 +582,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-jaundice/18.jpg",
+      "src": "files/slides/semio-gi-jaundice/18.webp",
       "lec": "Jaundice",
       "n": 18
      },
      {
-      "src": "files/slides/semio-gi-jaundice/14.jpg",
+      "src": "files/slides/semio-gi-jaundice/14.webp",
       "lec": "Jaundice",
       "n": 14
      },
      {
-      "src": "files/slides/semio-gi-jaundice/16.jpg",
+      "src": "files/slides/semio-gi-jaundice/16.webp",
       "lec": "Jaundice",
       "n": 16
      }
@@ -635,17 +635,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-hepatomegaly/23.jpg",
+      "src": "files/slides/semio-gi-hepatomegaly/23.webp",
       "lec": "Hepatomegaly",
       "n": 23
      },
      {
-      "src": "files/slides/semio-gi-hepatomegaly/27.jpg",
+      "src": "files/slides/semio-gi-hepatomegaly/27.webp",
       "lec": "Hepatomegaly",
       "n": 27
      },
      {
-      "src": "files/slides/semio-gi-hepatomegaly/25.jpg",
+      "src": "files/slides/semio-gi-hepatomegaly/25.webp",
       "lec": "Hepatomegaly",
       "n": 25
      }
@@ -669,12 +669,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-hepatomegaly/18.jpg",
+      "src": "files/slides/semio-gi-hepatomegaly/18.webp",
       "lec": "Hepatomegaly",
       "n": 18
      },
      {
-      "src": "files/slides/semio-gi-hepatomegaly/23.jpg",
+      "src": "files/slides/semio-gi-hepatomegaly/23.webp",
       "lec": "Hepatomegaly",
       "n": 23
      }
@@ -698,22 +698,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-hepatomegaly/16.jpg",
+      "src": "files/slides/semio-gi-hepatomegaly/16.webp",
       "lec": "Hepatomegaly",
       "n": 16
      },
      {
-      "src": "files/slides/semio-gi-hepatomegaly/21.jpg",
+      "src": "files/slides/semio-gi-hepatomegaly/21.webp",
       "lec": "Hepatomegaly",
       "n": 21
      },
      {
-      "src": "files/slides/semio-gi-exam/16.jpg",
+      "src": "files/slides/semio-gi-exam/16.webp",
       "lec": "Digestive physical examination",
       "n": 16
      },
      {
-      "src": "files/slides/semio-gi-exam/17.jpg",
+      "src": "files/slides/semio-gi-exam/17.webp",
       "lec": "Digestive physical examination",
       "n": 17
      }
@@ -737,17 +737,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-exam/14.jpg",
+      "src": "files/slides/semio-gi-exam/14.webp",
       "lec": "Digestive physical examination",
       "n": 14
      },
      {
-      "src": "files/slides/semio-gi-exam/13.jpg",
+      "src": "files/slides/semio-gi-exam/13.webp",
       "lec": "Digestive physical examination",
       "n": 13
      },
      {
-      "src": "files/slides/semio-gi-hepatomegaly/16.jpg",
+      "src": "files/slides/semio-gi-hepatomegaly/16.webp",
       "lec": "Hepatomegaly",
       "n": 16
      }
@@ -771,17 +771,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-hepatomegaly/28.jpg",
+      "src": "files/slides/semio-gi-hepatomegaly/28.webp",
       "lec": "Hepatomegaly",
       "n": 28
      },
      {
-      "src": "files/slides/semio-gi-hepatomegaly/10.jpg",
+      "src": "files/slides/semio-gi-hepatomegaly/10.webp",
       "lec": "Hepatomegaly",
       "n": 10
      },
      {
-      "src": "files/slides/semio-gi-hepatomegaly/24.jpg",
+      "src": "files/slides/semio-gi-hepatomegaly/24.webp",
       "lec": "Hepatomegaly",
       "n": 24
      }
@@ -824,27 +824,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-constipation/06.jpg",
+      "src": "files/slides/semio-gi-constipation/06.webp",
       "lec": "Constipation",
       "n": 6
      },
      {
-      "src": "files/slides/semio-gi-constipation/09.jpg",
+      "src": "files/slides/semio-gi-constipation/09.webp",
       "lec": "Constipation",
       "n": 9
      },
      {
-      "src": "files/slides/semio-gi-constipation/28.jpg",
+      "src": "files/slides/semio-gi-constipation/28.webp",
       "lec": "Constipation",
       "n": 28
      },
      {
-      "src": "files/slides/semio-gi-constipation/29.jpg",
+      "src": "files/slides/semio-gi-constipation/29.webp",
       "lec": "Constipation",
       "n": 29
      },
      {
-      "src": "files/slides/semio-gi-constipation/20.jpg",
+      "src": "files/slides/semio-gi-constipation/20.webp",
       "lec": "Constipation",
       "n": 20
      }
@@ -868,17 +868,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-constipation/20.jpg",
+      "src": "files/slides/semio-gi-constipation/20.webp",
       "lec": "Constipation",
       "n": 20
      },
      {
-      "src": "files/slides/semio-gi-constipation/25.jpg",
+      "src": "files/slides/semio-gi-constipation/25.webp",
       "lec": "Constipation",
       "n": 25
      },
      {
-      "src": "files/slides/semio-gi-constipation/11.jpg",
+      "src": "files/slides/semio-gi-constipation/11.webp",
       "lec": "Constipation",
       "n": 11
      }
@@ -908,17 +908,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-constipation/23.jpg",
+      "src": "files/slides/semio-gi-constipation/23.webp",
       "lec": "Constipation",
       "n": 23
      },
      {
-      "src": "files/slides/semio-gi-constipation/24.jpg",
+      "src": "files/slides/semio-gi-constipation/24.webp",
       "lec": "Constipation",
       "n": 24
      },
      {
-      "src": "files/slides/semio-gi-constipation/25.jpg",
+      "src": "files/slides/semio-gi-constipation/25.webp",
       "lec": "Constipation",
       "n": 25
      }
@@ -947,32 +947,32 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-constipation/10.jpg",
+      "src": "files/slides/semio-gi-constipation/10.webp",
       "lec": "Constipation",
       "n": 10
      },
      {
-      "src": "files/slides/semio-gi-constipation/07.jpg",
+      "src": "files/slides/semio-gi-constipation/07.webp",
       "lec": "Constipation",
       "n": 7
      },
      {
-      "src": "files/slides/semio-gi-constipation/08.jpg",
+      "src": "files/slides/semio-gi-constipation/08.webp",
       "lec": "Constipation",
       "n": 8
      },
      {
-      "src": "files/slides/semio-gi-constipation/26.jpg",
+      "src": "files/slides/semio-gi-constipation/26.webp",
       "lec": "Constipation",
       "n": 26
      },
      {
-      "src": "files/slides/semio-gi-dysentery/04.jpg",
+      "src": "files/slides/semio-gi-dysentery/04.webp",
       "lec": "Dysentery",
       "n": 4
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/18.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/18.webp",
       "lec": "Diarrhoea",
       "n": 18
      }
@@ -996,17 +996,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-vomiting/25.jpg",
+      "src": "files/slides/semio-gi-vomiting/25.webp",
       "lec": "Nausea and vomiting",
       "n": 25
      },
      {
-      "src": "files/slides/semio-gi-constipation/26.jpg",
+      "src": "files/slides/semio-gi-constipation/26.webp",
       "lec": "Constipation",
       "n": 26
      },
      {
-      "src": "files/slides/semio-gi-constipation/23.jpg",
+      "src": "files/slides/semio-gi-constipation/23.webp",
       "lec": "Constipation",
       "n": 23
      }
@@ -1049,17 +1049,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-diarrhoea/05.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/05.webp",
       "lec": "Diarrhoea",
       "n": 5
      },
      {
-      "src": "files/slides/semio-gi-dysentery/08.jpg",
+      "src": "files/slides/semio-gi-dysentery/08.webp",
       "lec": "Dysentery",
       "n": 8
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/04.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/04.webp",
       "lec": "Diarrhoea",
       "n": 4
      }
@@ -1083,27 +1083,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-dysentery/04.jpg",
+      "src": "files/slides/semio-gi-dysentery/04.webp",
       "lec": "Dysentery",
       "n": 4
      },
      {
-      "src": "files/slides/semio-gi-dysentery/20.jpg",
+      "src": "files/slides/semio-gi-dysentery/20.webp",
       "lec": "Dysentery",
       "n": 20
      },
      {
-      "src": "files/slides/semio-gi-dysentery/16.jpg",
+      "src": "files/slides/semio-gi-dysentery/16.webp",
       "lec": "Dysentery",
       "n": 16
      },
      {
-      "src": "files/slides/semio-gi-bleeding/17.jpg",
+      "src": "files/slides/semio-gi-bleeding/17.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 17
      },
      {
-      "src": "files/slides/semio-gi-bleeding/10.jpg",
+      "src": "files/slides/semio-gi-bleeding/10.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 10
      }
@@ -1127,7 +1127,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-dysentery/05.jpg",
+      "src": "files/slides/semio-gi-dysentery/05.webp",
       "lec": "Dysentery",
       "n": 5
      }
@@ -1155,22 +1155,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-dysentery/15.jpg",
+      "src": "files/slides/semio-gi-dysentery/15.webp",
       "lec": "Dysentery",
       "n": 15
      },
      {
-      "src": "files/slides/semio-gi-dysentery/20.jpg",
+      "src": "files/slides/semio-gi-dysentery/20.webp",
       "lec": "Dysentery",
       "n": 20
      },
      {
-      "src": "files/slides/semio-gi-dysentery/16.jpg",
+      "src": "files/slides/semio-gi-dysentery/16.webp",
       "lec": "Dysentery",
       "n": 16
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/17.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/17.webp",
       "lec": "Diarrhoea",
       "n": 17
      }
@@ -1194,17 +1194,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-dysentery/18.jpg",
+      "src": "files/slides/semio-gi-dysentery/18.webp",
       "lec": "Dysentery",
       "n": 18
      },
      {
-      "src": "files/slides/semio-gi-dysentery/16.jpg",
+      "src": "files/slides/semio-gi-dysentery/16.webp",
       "lec": "Dysentery",
       "n": 16
      },
      {
-      "src": "files/slides/semio-gi-dysentery/20.jpg",
+      "src": "files/slides/semio-gi-dysentery/20.webp",
       "lec": "Dysentery",
       "n": 20
      }
@@ -1247,22 +1247,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-diarrhoea/04.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/04.webp",
       "lec": "Diarrhoea",
       "n": 4
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/20.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/20.webp",
       "lec": "Diarrhoea",
       "n": 20
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/08.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/08.webp",
       "lec": "Diarrhoea",
       "n": 8
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/17.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/17.webp",
       "lec": "Diarrhoea",
       "n": 17
      }
@@ -1286,17 +1286,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-diarrhoea/19.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/19.webp",
       "lec": "Diarrhoea",
       "n": 19
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/18.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/18.webp",
       "lec": "Diarrhoea",
       "n": 18
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/20.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/20.webp",
       "lec": "Diarrhoea",
       "n": 20
      }
@@ -1320,37 +1320,37 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-diarrhoea/08.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/08.webp",
       "lec": "Diarrhoea",
       "n": 8
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/09.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/09.webp",
       "lec": "Diarrhoea",
       "n": 9
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/11.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/11.webp",
       "lec": "Diarrhoea",
       "n": 11
      },
      {
-      "src": "files/slides/semio-gi-vomiting/22.jpg",
+      "src": "files/slides/semio-gi-vomiting/22.webp",
       "lec": "Nausea and vomiting",
       "n": 22
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/19.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/19.webp",
       "lec": "Diarrhoea",
       "n": 19
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/17.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/17.webp",
       "lec": "Diarrhoea",
       "n": 17
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/18.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/18.webp",
       "lec": "Diarrhoea",
       "n": 18
      }
@@ -1374,22 +1374,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-diarrhoea/19.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/19.webp",
       "lec": "Diarrhoea",
       "n": 19
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/20.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/20.webp",
       "lec": "Diarrhoea",
       "n": 20
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/17.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/17.webp",
       "lec": "Diarrhoea",
       "n": 17
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/18.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/18.webp",
       "lec": "Diarrhoea",
       "n": 18
      }
@@ -1413,22 +1413,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-diarrhoea/16.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/16.webp",
       "lec": "Diarrhoea",
       "n": 16
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/11.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/11.webp",
       "lec": "Diarrhoea",
       "n": 11
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/15.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/15.webp",
       "lec": "Diarrhoea",
       "n": 15
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/19.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/19.webp",
       "lec": "Diarrhoea",
       "n": 19
      }
@@ -1475,22 +1475,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-dysphagia/16.jpg",
+      "src": "files/slides/semio-gi-dysphagia/16.webp",
       "lec": "Dysphagia",
       "n": 16
      },
      {
-      "src": "files/slides/semio-gi-dysphagia/15.jpg",
+      "src": "files/slides/semio-gi-dysphagia/15.webp",
       "lec": "Dysphagia",
       "n": 15
      },
      {
-      "src": "files/slides/semio-gi-dysphagia/14.jpg",
+      "src": "files/slides/semio-gi-dysphagia/14.webp",
       "lec": "Dysphagia",
       "n": 14
      },
      {
-      "src": "files/slides/semio-gi-dysphagia/06.jpg",
+      "src": "files/slides/semio-gi-dysphagia/06.webp",
       "lec": "Dysphagia",
       "n": 6
      }
@@ -1514,32 +1514,32 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-dysphagia/07.jpg",
+      "src": "files/slides/semio-gi-dysphagia/07.webp",
       "lec": "Dysphagia",
       "n": 7
      },
      {
-      "src": "files/slides/semio-gi-dysphagia/05.jpg",
+      "src": "files/slides/semio-gi-dysphagia/05.webp",
       "lec": "Dysphagia",
       "n": 5
      },
      {
-      "src": "files/slides/semio-gi-dysphagia/04.jpg",
+      "src": "files/slides/semio-gi-dysphagia/04.webp",
       "lec": "Dysphagia",
       "n": 4
      },
      {
-      "src": "files/slides/semio-gi-dysphagia/06.jpg",
+      "src": "files/slides/semio-gi-dysphagia/06.webp",
       "lec": "Dysphagia",
       "n": 6
      },
      {
-      "src": "files/slides/semio-gi-dysphagia/09.jpg",
+      "src": "files/slides/semio-gi-dysphagia/09.webp",
       "lec": "Dysphagia",
       "n": 9
      },
      {
-      "src": "files/slides/semio-gi-dysphagia/12.jpg",
+      "src": "files/slides/semio-gi-dysphagia/12.webp",
       "lec": "Dysphagia",
       "n": 12
      }
@@ -1563,17 +1563,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-dysphagia/09.jpg",
+      "src": "files/slides/semio-gi-dysphagia/09.webp",
       "lec": "Dysphagia",
       "n": 9
      },
      {
-      "src": "files/slides/semio-gi-dysphagia/05.jpg",
+      "src": "files/slides/semio-gi-dysphagia/05.webp",
       "lec": "Dysphagia",
       "n": 5
      },
      {
-      "src": "files/slides/semio-gi-dysphagia/16.jpg",
+      "src": "files/slides/semio-gi-dysphagia/16.webp",
       "lec": "Dysphagia",
       "n": 16
      }
@@ -1597,17 +1597,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-dysphagia/13.jpg",
+      "src": "files/slides/semio-gi-dysphagia/13.webp",
       "lec": "Dysphagia",
       "n": 13
      },
      {
-      "src": "files/slides/semio-gi-dysphagia/16.jpg",
+      "src": "files/slides/semio-gi-dysphagia/16.webp",
       "lec": "Dysphagia",
       "n": 16
      },
      {
-      "src": "files/slides/semio-gi-dysphagia/03.jpg",
+      "src": "files/slides/semio-gi-dysphagia/03.webp",
       "lec": "Dysphagia",
       "n": 3
      }
@@ -1631,17 +1631,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-dysphagia/21.jpg",
+      "src": "files/slides/semio-gi-dysphagia/21.webp",
       "lec": "Dysphagia",
       "n": 21
      },
      {
-      "src": "files/slides/semio-gi-gerd/17.jpg",
+      "src": "files/slides/semio-gi-gerd/17.webp",
       "lec": "Gastro-oesophageal reflux disease",
       "n": 17
      },
      {
-      "src": "files/slides/semio-gi-bleeding/16.jpg",
+      "src": "files/slides/semio-gi-bleeding/16.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 16
      }
@@ -1687,22 +1687,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-gerd/10.jpg",
+      "src": "files/slides/semio-gi-gerd/10.webp",
       "lec": "Gastro-oesophageal reflux disease",
       "n": 10
      },
      {
-      "src": "files/slides/semio-gi-gerd/11.jpg",
+      "src": "files/slides/semio-gi-gerd/11.webp",
       "lec": "Gastro-oesophageal reflux disease",
       "n": 11
      },
      {
-      "src": "files/slides/semio-gi-gerd/07.jpg",
+      "src": "files/slides/semio-gi-gerd/07.webp",
       "lec": "Gastro-oesophageal reflux disease",
       "n": 7
      },
      {
-      "src": "files/slides/semio-gi-dysphagia/16.jpg",
+      "src": "files/slides/semio-gi-dysphagia/16.webp",
       "lec": "Dysphagia",
       "n": 16
      }
@@ -1726,12 +1726,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-gerd/06.jpg",
+      "src": "files/slides/semio-gi-gerd/06.webp",
       "lec": "Gastro-oesophageal reflux disease",
       "n": 6
      },
      {
-      "src": "files/slides/semio-gi-gerd/05.jpg",
+      "src": "files/slides/semio-gi-gerd/05.webp",
       "lec": "Gastro-oesophageal reflux disease",
       "n": 5
      }
@@ -1755,22 +1755,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-gerd/07.jpg",
+      "src": "files/slides/semio-gi-gerd/07.webp",
       "lec": "Gastro-oesophageal reflux disease",
       "n": 7
      },
      {
-      "src": "files/slides/semio-gi-gerd/11.jpg",
+      "src": "files/slides/semio-gi-gerd/11.webp",
       "lec": "Gastro-oesophageal reflux disease",
       "n": 11
      },
      {
-      "src": "files/slides/semio-gi-gerd/04.jpg",
+      "src": "files/slides/semio-gi-gerd/04.webp",
       "lec": "Gastro-oesophageal reflux disease",
       "n": 4
      },
      {
-      "src": "files/slides/semio-gi-gerd/06.jpg",
+      "src": "files/slides/semio-gi-gerd/06.webp",
       "lec": "Gastro-oesophageal reflux disease",
       "n": 6
      }
@@ -1794,17 +1794,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-gerd/13.jpg",
+      "src": "files/slides/semio-gi-gerd/13.webp",
       "lec": "Gastro-oesophageal reflux disease",
       "n": 13
      },
      {
-      "src": "files/slides/semio-gi-gerd/14.jpg",
+      "src": "files/slides/semio-gi-gerd/14.webp",
       "lec": "Gastro-oesophageal reflux disease",
       "n": 14
      },
      {
-      "src": "files/slides/semio-gi-gerd/15.jpg",
+      "src": "files/slides/semio-gi-gerd/15.webp",
       "lec": "Gastro-oesophageal reflux disease",
       "n": 15
      }
@@ -1830,7 +1830,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-gerd/12.jpg",
+      "src": "files/slides/semio-gi-gerd/12.webp",
       "lec": "Gastro-oesophageal reflux disease",
       "n": 12
      }
@@ -1877,17 +1877,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-ascites/13.jpg",
+      "src": "files/slides/semio-gi-ascites/13.webp",
       "lec": "Ascites",
       "n": 13
      },
      {
-      "src": "files/slides/semio-gi-ascites/19.jpg",
+      "src": "files/slides/semio-gi-ascites/19.webp",
       "lec": "Ascites",
       "n": 19
      },
      {
-      "src": "files/slides/semio-gi-ascites/27.jpg",
+      "src": "files/slides/semio-gi-ascites/27.webp",
       "lec": "Ascites",
       "n": 27
      }
@@ -1911,27 +1911,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-ascites/19.jpg",
+      "src": "files/slides/semio-gi-ascites/19.webp",
       "lec": "Ascites",
       "n": 19
      },
      {
-      "src": "files/slides/semio-gi-ascites/22.jpg",
+      "src": "files/slides/semio-gi-ascites/22.webp",
       "lec": "Ascites",
       "n": 22
      },
      {
-      "src": "files/slides/semio-gi-ascites/16.jpg",
+      "src": "files/slides/semio-gi-ascites/16.webp",
       "lec": "Ascites",
       "n": 16
      },
      {
-      "src": "files/slides/semio-gi-ascites/23.jpg",
+      "src": "files/slides/semio-gi-ascites/23.webp",
       "lec": "Ascites",
       "n": 23
      },
      {
-      "src": "files/slides/semio-gi-ascites/27.jpg",
+      "src": "files/slides/semio-gi-ascites/27.webp",
       "lec": "Ascites",
       "n": 27
      }
@@ -1955,17 +1955,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-ascites/24.jpg",
+      "src": "files/slides/semio-gi-ascites/24.webp",
       "lec": "Ascites",
       "n": 24
      },
      {
-      "src": "files/slides/semio-gi-ascites/32.jpg",
+      "src": "files/slides/semio-gi-ascites/32.webp",
       "lec": "Ascites",
       "n": 32
      },
      {
-      "src": "files/slides/semio-gi-ascites/38.jpg",
+      "src": "files/slides/semio-gi-ascites/38.webp",
       "lec": "Ascites",
       "n": 38
      }
@@ -1989,27 +1989,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-ascites/36.jpg",
+      "src": "files/slides/semio-gi-ascites/36.webp",
       "lec": "Ascites",
       "n": 36
      },
      {
-      "src": "files/slides/semio-gi-ascites/25.jpg",
+      "src": "files/slides/semio-gi-ascites/25.webp",
       "lec": "Ascites",
       "n": 25
      },
      {
-      "src": "files/slides/semio-gi-ascites/37.jpg",
+      "src": "files/slides/semio-gi-ascites/37.webp",
       "lec": "Ascites",
       "n": 37
      },
      {
-      "src": "files/slides/semio-gi-ascites/38.jpg",
+      "src": "files/slides/semio-gi-ascites/38.webp",
       "lec": "Ascites",
       "n": 38
      },
      {
-      "src": "files/slides/semio-gi-ascites/35.jpg",
+      "src": "files/slides/semio-gi-ascites/35.webp",
       "lec": "Ascites",
       "n": 35
      }
@@ -2033,22 +2033,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-ascites/36.jpg",
+      "src": "files/slides/semio-gi-ascites/36.webp",
       "lec": "Ascites",
       "n": 36
      },
      {
-      "src": "files/slides/semio-gi-ascites/25.jpg",
+      "src": "files/slides/semio-gi-ascites/25.webp",
       "lec": "Ascites",
       "n": 25
      },
      {
-      "src": "files/slides/semio-gi-ascites/34.jpg",
+      "src": "files/slides/semio-gi-ascites/34.webp",
       "lec": "Ascites",
       "n": 34
      },
      {
-      "src": "files/slides/semio-gi-ascites/21.jpg",
+      "src": "files/slides/semio-gi-ascites/21.webp",
       "lec": "Ascites",
       "n": 21
      }
@@ -2091,7 +2091,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-exam/08.jpg",
+      "src": "files/slides/semio-gi-exam/08.webp",
       "lec": "Digestive physical examination",
       "n": 8
      }
@@ -2115,17 +2115,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-exam/04.jpg",
+      "src": "files/slides/semio-gi-exam/04.webp",
       "lec": "Digestive physical examination",
       "n": 4
      },
      {
-      "src": "files/slides/semio-gi-exam/13.jpg",
+      "src": "files/slides/semio-gi-exam/13.webp",
       "lec": "Digestive physical examination",
       "n": 13
      },
      {
-      "src": "files/slides/semio-gi-exam/18.jpg",
+      "src": "files/slides/semio-gi-exam/18.webp",
       "lec": "Digestive physical examination",
       "n": 18
      }
@@ -2149,7 +2149,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-exam/10.jpg",
+      "src": "files/slides/semio-gi-exam/10.webp",
       "lec": "Digestive physical examination",
       "n": 10
      }
@@ -2173,12 +2173,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-exam/16.jpg",
+      "src": "files/slides/semio-gi-exam/16.webp",
       "lec": "Digestive physical examination",
       "n": 16
      },
      {
-      "src": "files/slides/semio-gi-ascites/13.jpg",
+      "src": "files/slides/semio-gi-ascites/13.webp",
       "lec": "Ascites",
       "n": 13
      }
@@ -2202,17 +2202,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-bleeding/09.jpg",
+      "src": "files/slides/semio-gi-bleeding/09.webp",
       "lec": "Gastrointestinal bleeding",
       "n": 9
      },
      {
-      "src": "files/slides/semio-gi-exam/07.jpg",
+      "src": "files/slides/semio-gi-exam/07.webp",
       "lec": "Digestive physical examination",
       "n": 7
      },
      {
-      "src": "files/slides/semio-gi-exam/06.jpg",
+      "src": "files/slides/semio-gi-exam/06.webp",
       "lec": "Digestive physical examination",
       "n": 6
      }

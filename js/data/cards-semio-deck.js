@@ -85,7 +85,7 @@
    "back": "==External auditory canal==, pleura, mediastinum, pericardium, diaphragm, oesophagus/stomach, gallbladder area, appendix region, utero-adnexal zone",
    "extra": "Cough receptors follow <b>vagal afferents</b>, so the ear canal (Arnold's nerve), pleura, mediastinum, pericardium, diaphragm and abdominal organs can all trigger it",
    "img": [
-    "files/slides/semio-resp-symptoms/05.jpg"
+    "files/slides/semio-resp-symptoms/05.webp"
    ]
   },
   {
@@ -359,7 +359,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-resp-symptoms/22.jpg"
+    "files/slides/semio-resp-symptoms/22.webp"
    ]
   },
   {
@@ -417,7 +417,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-resp-symptoms/33.jpg"
+    "files/slides/semio-resp-symptoms/33.webp"
    ]
   },
   {
@@ -440,7 +440,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-resp-symptoms/33.jpg"
+    "files/slides/semio-resp-symptoms/33.webp"
    ]
   },
   {
@@ -463,7 +463,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-resp-symptoms/33.jpg"
+    "files/slides/semio-resp-symptoms/33.webp"
    ]
   },
   {
@@ -521,7 +521,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-resp-symptoms/39.jpg"
+    "files/slides/semio-resp-symptoms/39.webp"
    ]
   },
   {
@@ -859,7 +859,7 @@
    "back": "I: no limitation<br>II: dyspnoea on ordinary exertion<br>III: dyspnoea on less-than-ordinary exertion<br>==IV: dyspnoea at rest==",
    "extra": "Grades <b>how much activity brings on dyspnoea</b>, from none (I) to at rest (IV)",
    "img": [
-    "files/slides/semio-resp-symptoms/k73.jpg"
+    "files/slides/semio-resp-symptoms/k73.webp"
    ]
   },
   {
@@ -869,7 +869,7 @@
    "back": "0: only strenuous exercise<br>1: hurrying/walking up slight hill<br>2: walks slower than peers / stops at own pace<br>==3: stops after ~100 m== or a few minutes<br>4: too breathless to leave house / dressing",
    "extra": "Grades <b>effort needed to cause breathlessness</b>; grade ≥ 2 = significant handicap",
    "img": [
-    "files/slides/semio-resp-symptoms/74.jpg"
+    "files/slides/semio-resp-symptoms/74.webp"
    ]
   },
   {
@@ -1196,7 +1196,7 @@
    "back": "==↑ antero-posterior diameter== from thoracic distension — emphysema, asthma",
    "extra": "<b>Air trapping</b> holds the chest in inspiration → ↑ AP diameter, horizontal ribs",
    "img": [
-    "files/slides/semio-resp-exam/08.jpg"
+    "files/slides/semio-resp-exam/08.webp"
    ]
   },
   {
@@ -1222,7 +1222,7 @@
    "back": "Excavatum: funnel chest (sunken sternum)<br>Carinatum: keel/pigeon chest (protruding)<br>Arcuatum: wave-like chest",
    "extra": "Three <b>congenital sternal deformities</b>; they can restrict ventilation and suggest <b>connective-tissue disease</b> (Marfan)",
    "img": [
-    "files/slides/semio-resp-exam/09.jpg"
+    "files/slides/semio-resp-exam/09.webp"
    ]
   },
   {
@@ -1232,7 +1232,7 @@
    "back": "Emphysema/respiratory distress; leaning forward on knees optimises accessory muscles (esp. ==pectoralis major==)",
    "extra": "Fixing the arms on the knees <b>fixes the shoulder girdle</b>, so the <b>pectorals can pull the ribs up</b> as accessory muscles",
    "img": [
-    "files/slides/semio-resp-exam/13.jpg"
+    "files/slides/semio-resp-exam/13.webp"
    ]
   },
   {
@@ -1259,7 +1259,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-resp-exam/15.jpg"
+    "files/slides/semio-resp-exam/15.webp"
    ]
   },
   {
@@ -1269,7 +1269,7 @@
    "back": "Underlying pathology causing ==chronic hypoxaemia==",
    "extra": "<b>Chronic hypoxaemia</b> → growth factors (PDGF, VEGF) → <b>soft-tissue proliferation</b> of the fingertips",
    "img": [
-    "files/slides/semio-resp-exam/22.jpg"
+    "files/slides/semio-resp-exam/22.webp"
    ]
   },
   {
@@ -1279,7 +1279,7 @@
    "front": "Clubbing: Lovibond angle {{c1::≥ 180°}}; Schamroth test = {{c2::loss of the diamond-shaped window}} between opposed nails",
    "extra": "Swollen tissue under the nail bed <b>flattens the angle (≥ 180°)</b> and <b>closes the window</b> between opposed nails",
    "img": [
-    "files/slides/semio-resp-exam/23.jpg"
+    "files/slides/semio-resp-exam/23.webp"
    ]
   },
   {
@@ -1289,7 +1289,7 @@
    "front": "Clubbing: Lovibond angle {{c1::≥ 180°}}; Schamroth test = {{c2::loss of the diamond-shaped window}} between opposed nails",
    "extra": "Swollen tissue under the nail bed <b>flattens the angle (≥ 180°)</b> and <b>closes the window</b> between opposed nails",
    "img": [
-    "files/slides/semio-resp-exam/23.jpg"
+    "files/slides/semio-resp-exam/23.webp"
    ]
   },
   {
@@ -1299,7 +1299,7 @@
    "back": "Painful clubbing, hypertrophy of extremities with synovial effusions, vasomotor disorders, arthralgia; X-ray: ==periostitis of long bones== (hereditary or paraneoplastic)",
    "extra": "An extension of clubbing with <b>periosteal new bone</b>; most often <b>paraneoplastic (lung cancer)</b>",
    "img": [
-    "files/slides/semio-resp-exam/25.jpg"
+    "files/slides/semio-resp-exam/25.webp"
    ]
   },
   {
@@ -1326,7 +1326,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-resp-exam/29.jpg"
+    "files/slides/semio-resp-exam/29.webp"
    ]
   },
   {
@@ -1336,7 +1336,7 @@
    "back": "Both hands on posterior chest; patient says \"toy boat\" (EN) / 44 (AR) / 33 (FR); ==compare vibrations bilaterally==",
    "extra": "The spoken vibration travels <b>down the airways to the chest wall</b>; comparing sides detects better or worse conduction",
    "img": [
-    "files/slides/semio-resp-exam/30.jpg"
+    "files/slides/semio-resp-exam/30.webp"
    ]
   },
   {
@@ -1507,7 +1507,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-resp-exam/42.jpg"
+    "files/slides/semio-resp-exam/42.webp"
    ]
   },
   {
@@ -1530,7 +1530,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-resp-exam/42.jpg"
+    "files/slides/semio-resp-exam/42.webp"
    ]
   },
   {
@@ -1549,7 +1549,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-resp-exam/42.jpg"
+    "files/slides/semio-resp-exam/42.webp"
    ]
   },
   {
@@ -1559,7 +1559,7 @@
    "back": "Normal percussion, normal breath sounds, ==fine crackles==",
    "extra": "Both are <b>interstitial/alveolar</b> with no big air or fluid collection → normal percussion and breath sounds; <b>only fine crackles</b> show them",
    "img": [
-    "files/slides/semio-resp-exam/42.jpg"
+    "files/slides/semio-resp-exam/42.webp"
    ]
   },
   {
@@ -1620,7 +1620,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-resp-syndromes/07.jpg"
+    "files/slides/semio-resp-syndromes/07.webp"
    ]
   },
   {
@@ -1630,7 +1630,7 @@
    "back": "Blunting of the ==costophrenic angle==",
    "extra": "The <b>costophrenic recess is the lowest point</b>, so a little fluid collects there first",
    "img": [
-    "files/slides/semio-resp-syndromes/k08.jpg"
+    "files/slides/semio-resp-syndromes/k08.webp"
    ]
   },
   {
@@ -1649,7 +1649,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-resp-syndromes/12.jpg"
+    "files/slides/semio-resp-syndromes/12.webp"
    ]
   },
   {
@@ -1672,7 +1672,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-resp-syndromes/k15.jpg"
+    "files/slides/semio-resp-syndromes/k15.webp"
    ]
   },
   {
@@ -1818,7 +1818,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-resp-syndromes/k29.jpg"
+    "files/slides/semio-resp-syndromes/k29.webp"
    ]
   },
   {
@@ -1828,7 +1828,7 @@
    "back": "Pleural opacity with ==horizontal level== surmounted by a hyperlucent area without markings",
    "extra": "<b>Air rises, fluid falls</b> → a flat horizontal <b>air–fluid level</b>",
    "img": [
-    "files/slides/semio-resp-syndromes/34.jpg"
+    "files/slides/semio-resp-syndromes/34.webp"
    ]
   },
   {
@@ -1838,7 +1838,7 @@
    "back": "Yellow: hydro-pneumothorax; pus: pyo-; blood: haemo-; ==milky: chylo-pneumothorax==",
    "extra": "Named by <b>what the tap brings back along with the air</b>: hydro (yellow), pyo (pus), haemo (blood), chylo (milky)",
    "img": [
-    "files/slides/semio-resp-syndromes/35.jpg"
+    "files/slides/semio-resp-syndromes/35.webp"
    ]
   },
   {
@@ -1885,7 +1885,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-resp-syndromes/39.jpg"
+    "files/slides/semio-resp-syndromes/39.webp"
    ]
   },
   {
@@ -1895,7 +1895,7 @@
    "back": "==Translucent bronchi== visible inside an opaque area of alveolar consolidation",
    "extra": "Air-filled bronchi <b>stand out against fluid-filled alveoli</b> → proves the opacity is <b>parenchymal</b>, not pleural",
    "img": [
-    "files/slides/semio-resp-syndromes/39.jpg"
+    "files/slides/semio-resp-syndromes/39.webp"
    ]
   },
   {
@@ -1914,7 +1914,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-resp-syndromes/k41.jpg"
+    "files/slides/semio-resp-syndromes/k41.webp"
    ]
   },
   {
@@ -1924,7 +1924,7 @@
    "back": "Structures pulled <b>==toward==</b> the lesion, crowded ribs (narrowed ICS)",
    "extra": "A lobe losing volume <b>pulls mobile structures toward it</b> (mediastinum, diaphragm, ribs)",
    "img": [
-    "files/slides/semio-resp-syndromes/42.jpg"
+    "files/slides/semio-resp-syndromes/42.webp"
    ]
   },
   {
@@ -1963,7 +1963,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-resp-syndromes/47.jpg"
+    "files/slides/semio-resp-syndromes/47.webp"
    ]
   },
   {
@@ -1973,7 +1973,7 @@
    "back": "Distension: ↑ AP diameter and ==↑ retrosternal airspace==",
    "extra": "<b>Hyperinflation flattens the diaphragm</b> and widens the retrosternal space",
    "img": [
-    "files/slides/semio-resp-syndromes/k48.jpg"
+    "files/slides/semio-resp-syndromes/k48.webp"
    ]
   },
   {
@@ -2000,7 +2000,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-resp-syndromes/k53.jpg"
+    "files/slides/semio-resp-syndromes/k53.webp"
    ]
   },
   {
@@ -2033,7 +2033,7 @@
    "front": "Bronchiectasis = permanent, irreversible dilation of bronchi of {{c1::3rd to 8th}} order; main symptom {{c2::bronchorrhoea (morning bronchial cleansing)}}",
    "extra": "<b>Permanently dilated mid-sized bronchi pool infected mucus</b> → large volumes coughed up each morning",
    "img": [
-    "files/slides/semio-resp-syndromes/k58.jpg"
+    "files/slides/semio-resp-syndromes/k58.webp"
    ]
   },
   {
@@ -2043,7 +2043,7 @@
    "front": "Bronchiectasis = permanent, irreversible dilation of bronchi of {{c1::3rd to 8th}} order; main symptom {{c2::bronchorrhoea (morning bronchial cleansing)}}",
    "extra": "<b>Permanently dilated mid-sized bronchi pool infected mucus</b> → large volumes coughed up each morning",
    "img": [
-    "files/slides/semio-resp-syndromes/k58.jpg"
+    "files/slides/semio-resp-syndromes/k58.webp"
    ]
   },
   {
@@ -2080,7 +2080,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-resp-syndromes/k68.jpg"
+    "files/slides/semio-resp-syndromes/k68.webp"
    ]
   },
   {
@@ -2115,7 +2115,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-resp-syndromes/k70.jpg"
+    "files/slides/semio-resp-syndromes/k70.webp"
    ]
   },
   {
@@ -2138,7 +2138,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-resp-syndromes/72.jpg"
+    "files/slides/semio-resp-syndromes/72.webp"
    ]
   },
   {
@@ -2298,7 +2298,7 @@
    "back": "To avoid triggering/aggravating breast-cancer-related ==lymphoedema==",
    "extra": "<b>Axillary nodes were removed</b> → cuff compression further impairs lymph drainage",
    "img": [
-    "files/slides/semio-cv-intro/04.jpg"
+    "files/slides/semio-cv-intro/04.webp"
    ]
   },
   {
@@ -2315,7 +2315,7 @@
    "back": "==Marfan syndrome== (connective tissue disease)",
    "extra": "Chest deformity + hypermobile joints = <b>connective-tissue disorder (Marfan)</b> → risk of <b>aortic dissection, mitral prolapse</b>",
    "img": [
-    "files/slides/semio-cv-intro/08.jpg"
+    "files/slides/semio-cv-intro/08.webp"
    ]
   },
   {
@@ -2325,7 +2325,7 @@
    "back": "==Hypercholesterolaemia== (CV risk factor) — though may occur without hyperlipidaemia",
    "extra": "Eyelid lipid deposits often reflect <b>high LDL</b>, a major atherosclerosis risk factor",
    "img": [
-    "files/slides/semio-cv-intro/09.jpg"
+    "files/slides/semio-cv-intro/09.webp"
    ]
   },
   {
@@ -2335,7 +2335,7 @@
    "back": "Retinal haemorrhage with ==white centre==; infective endocarditis (~2% of IE); not specific (diabetes, HTN, autoimmune)",
    "extra": "<b>Ruptured retinal capillaries</b> plugged by fibrin and platelets (the white centre); classic for IE but <b>rare (about 2–5%) and non-specific</b>",
    "img": [
-    "files/slides/semio-cv-intro/10.jpg"
+    "files/slides/semio-cv-intro/10.webp"
    ]
   },
   {
@@ -2354,8 +2354,8 @@
     ]
    ],
    "img": [
-    "files/slides/semio-cv-intro/14.jpg",
-    "files/slides/semio-cv-intro/15.jpg"
+    "files/slides/semio-cv-intro/14.webp",
+    "files/slides/semio-cv-intro/15.webp"
    ]
   },
   {
@@ -2365,7 +2365,7 @@
    "back": "Short dark lines under nails — ==microemboli (IE)==",
    "extra": "<b>Micro-emboli or capillary damage</b> under the nail → linear haemorrhages",
    "img": [
-    "files/slides/semio-cv-intro/16.jpg"
+    "files/slides/semio-cv-intro/16.webp"
    ]
   },
   {
@@ -2384,7 +2384,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-cv-intro/13.jpg"
+    "files/slides/semio-cv-intro/13.webp"
    ]
   },
   {
@@ -2408,7 +2408,7 @@
    "back": "Right internal jugular vein",
    "extra": "The right IJV runs <b>straight into the right atrium without valves</b> → best reflects RA pressure",
    "img": [
-    "files/slides/semio-cv-intro/18.jpg"
+    "files/slides/semio-cv-intro/18.webp"
    ]
   },
   {
@@ -2418,7 +2418,7 @@
    "front": "JVD: head elevated {{c1::15–45°}}; positive if sustained height {{c2::> 4 cm}} above the {{c3::sternal angle}}",
    "extra": "The sternal angle is <b>~5 cm above the right atrium</b> in any position → a column <b>> 4 cm above it</b> = raised CVP",
    "img": [
-    "files/slides/semio-cv-intro/19.jpg"
+    "files/slides/semio-cv-intro/19.webp"
    ]
   },
   {
@@ -2428,7 +2428,7 @@
    "front": "JVD: head elevated {{c1::15–45°}}; positive if sustained height {{c2::> 4 cm}} above the {{c3::sternal angle}}",
    "extra": "The sternal angle is <b>~5 cm above the right atrium</b> in any position → a column <b>> 4 cm above it</b> = raised CVP",
    "img": [
-    "files/slides/semio-cv-intro/19.jpg"
+    "files/slides/semio-cv-intro/19.webp"
    ]
   },
   {
@@ -2438,7 +2438,7 @@
    "front": "JVD: head elevated {{c1::15–45°}}; positive if sustained height {{c2::> 4 cm}} above the {{c3::sternal angle}}",
    "extra": "The sternal angle is <b>~5 cm above the right atrium</b> in any position → a column <b>> 4 cm above it</b> = raised CVP",
    "img": [
-    "files/slides/semio-cv-intro/19.jpg"
+    "files/slides/semio-cv-intro/19.webp"
    ]
   },
   {
@@ -2462,7 +2462,7 @@
    "back": "Fluid under the skin in body parts lower than the heart — legs, ankles, arms (==sacrum when lying==)",
    "extra": "<b>Gravity</b> pulls interstitial fluid to the lowest parts: legs upright, sacrum in bed",
    "img": [
-    "files/slides/semio-cv-intro/21.jpg"
+    "files/slides/semio-cv-intro/21.webp"
    ]
   },
   {
@@ -2510,8 +2510,8 @@
     ]
    ],
    "img": [
-    "files/slides/semio-cv-intro/14.jpg",
-    "files/slides/semio-cv-intro/15.jpg"
+    "files/slides/semio-cv-intro/14.webp",
+    "files/slides/semio-cv-intro/15.webp"
    ],
    "pp": true
   }
@@ -2533,7 +2533,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-cv-lhf/04.jpg"
+    "files/slides/semio-cv-lhf/04.webp"
    ]
   },
   {
@@ -2543,7 +2543,7 @@
    "back": "Dilated, weak, thin-walled; ==EF reduced ≤ 40%== (HFrEF)",
    "extra": "Lost or weak muscle <b>dilates the chamber</b> → a smaller fraction is ejected → <b>EF ≤ 40%</b>",
    "img": [
-    "files/slides/semio-cv-lhf/06.jpg"
+    "files/slides/semio-cv-lhf/06.webp"
    ]
   },
   {
@@ -2553,7 +2553,7 @@
    "back": "Thick, stiff, small cavity; ==EF preserved ≥ 50%== (HFpEF)",
    "extra": "A <b>thick stiff wall</b> fills poorly but <b>squeezes normally</b> → EF preserved (≥ 50%)",
    "img": [
-    "files/slides/semio-cv-lhf/06.jpg"
+    "files/slides/semio-cv-lhf/06.webp"
    ]
   },
   {
@@ -2563,7 +2563,7 @@
    "front": "EF: normal {{c1::50–70%}}, borderline {{c2::40–50%}}, HFrEF {{c3::≤ 40%}}",
    "extra": "EF = <b>fraction of EDV ejected</b> per beat; ≤ 40% = HFrEF, ≥ 50% = HFpEF. Guidelines now call 41–49% <b>mildly reduced EF</b> (HFmrEF)",
    "img": [
-    "files/slides/semio-cv-lhf/14.jpg"
+    "files/slides/semio-cv-lhf/14.webp"
    ]
   },
   {
@@ -2573,7 +2573,7 @@
    "front": "EF: normal {{c1::50–70%}}, borderline {{c2::40–50%}}, HFrEF {{c3::≤ 40%}}",
    "extra": "EF = <b>fraction of EDV ejected</b> per beat; ≤ 40% = HFrEF, ≥ 50% = HFpEF. Guidelines now call 41–49% <b>mildly reduced EF</b> (HFmrEF)",
    "img": [
-    "files/slides/semio-cv-lhf/14.jpg"
+    "files/slides/semio-cv-lhf/14.webp"
    ]
   },
   {
@@ -2583,7 +2583,7 @@
    "front": "EF: normal {{c1::50–70%}}, borderline {{c2::40–50%}}, HFrEF {{c3::≤ 40%}}",
    "extra": "EF = <b>fraction of EDV ejected</b> per beat; ≤ 40% = HFrEF, ≥ 50% = HFpEF. Guidelines now call 41–49% <b>mildly reduced EF</b> (HFmrEF)",
    "img": [
-    "files/slides/semio-cv-lhf/14.jpg"
+    "files/slides/semio-cv-lhf/14.webp"
    ]
   },
   {
@@ -2657,7 +2657,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-cv-lhf/11.jpg"
+    "files/slides/semio-cv-lhf/11.webp"
    ]
   },
   {
@@ -2733,7 +2733,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-cv-lhf/17.jpg"
+    "files/slides/semio-cv-lhf/17.webp"
    ]
   },
   {
@@ -2752,7 +2752,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-cv-rhf/20.jpg"
+    "files/slides/semio-cv-rhf/20.webp"
    ],
    "pp": true
   },
@@ -2847,7 +2847,7 @@
    "back": "Right HF secondary to ==chronic lung disease==",
    "extra": "The RV fails from <b>pulmonary hypertension caused by lung disease</b>, not left-heart disease",
    "img": [
-    "files/slides/semio-cv-rhf/17.jpg"
+    "files/slides/semio-cv-rhf/17.webp"
    ]
   },
   {
@@ -2857,7 +2857,7 @@
    "back": "Hypoxia → ==hypoxic pulmonary vasoconstriction== → ↑ PVR / pulmonary hypertension → RV hypertrophy → failure",
    "extra": "Chronic hypoxia <b>constricts and remodels pulmonary arterioles</b> → permanent pulmonary HTN → <b>RV hypertrophy then failure</b>",
    "img": [
-    "files/slides/semio-cv-rhf/12.jpg"
+    "files/slides/semio-cv-rhf/12.webp"
    ]
   },
   {
@@ -2867,7 +2867,7 @@
    "back": "Diverts blood away from hypoxic alveoli → ==better V/Q matching== → better oxygenation (harmful when diffuse/sustained)",
    "extra": "Locally it <b>diverts blood from poorly ventilated alveoli</b> to good ones → better V/Q; harmful only when <b>hypoxia is global</b>",
    "img": [
-    "files/slides/semio-cv-rhf/08.jpg"
+    "files/slides/semio-cv-rhf/08.webp"
    ]
   },
   {
@@ -2877,7 +2877,7 @@
    "back": "==Left-to-right shunts==: ASD, VSD → ↑ right-sided volume",
    "extra": "Blood shunts <b>left → right</b> through the defect → <b>extra volume overloads</b> the right heart",
    "img": [
-    "files/slides/semio-cv-rhf/05.jpg"
+    "files/slides/semio-cv-rhf/05.webp"
    ]
   },
   {
@@ -2904,7 +2904,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-cv-rhf/15.jpg"
+    "files/slides/semio-cv-rhf/15.webp"
    ]
   },
   {
@@ -2921,7 +2921,7 @@
    "front": "Pitting oedema grades: 1 = {{c1::2 mm}}, 2 = {{c2::3–4 mm}}, 3 = {{c3::5–6 mm}}, 4 = {{c4::8 mm}}",
    "extra": "Graded by <b>pit depth</b> after pressing: deeper = more interstitial fluid. Other scales: 1+ up to 2 mm, 2+ 2–4 mm, 3+ 4–6 mm, 4+ over 6 mm",
    "img": [
-    "files/slides/semio-cv-rhf/16.jpg"
+    "files/slides/semio-cv-rhf/16.webp"
    ]
   },
   {
@@ -2931,7 +2931,7 @@
    "front": "Pitting oedema grades: 1 = {{c1::2 mm}}, 2 = {{c2::3–4 mm}}, 3 = {{c3::5–6 mm}}, 4 = {{c4::8 mm}}",
    "extra": "Graded by <b>pit depth</b> after pressing: deeper = more interstitial fluid. Other scales: 1+ up to 2 mm, 2+ 2–4 mm, 3+ 4–6 mm, 4+ over 6 mm",
    "img": [
-    "files/slides/semio-cv-rhf/16.jpg"
+    "files/slides/semio-cv-rhf/16.webp"
    ]
   },
   {
@@ -2941,7 +2941,7 @@
    "front": "Pitting oedema grades: 1 = {{c1::2 mm}}, 2 = {{c2::3–4 mm}}, 3 = {{c3::5–6 mm}}, 4 = {{c4::8 mm}}",
    "extra": "Graded by <b>pit depth</b> after pressing: deeper = more interstitial fluid. Other scales: 1+ up to 2 mm, 2+ 2–4 mm, 3+ 4–6 mm, 4+ over 6 mm",
    "img": [
-    "files/slides/semio-cv-rhf/16.jpg"
+    "files/slides/semio-cv-rhf/16.webp"
    ]
   },
   {
@@ -2951,7 +2951,7 @@
    "front": "Pitting oedema grades: 1 = {{c1::2 mm}}, 2 = {{c2::3–4 mm}}, 3 = {{c3::5–6 mm}}, 4 = {{c4::8 mm}}",
    "extra": "Graded by <b>pit depth</b> after pressing: deeper = more interstitial fluid. Other scales: 1+ up to 2 mm, 2+ 2–4 mm, 3+ 4–6 mm, 4+ over 6 mm",
    "img": [
-    "files/slides/semio-cv-rhf/16.jpg"
+    "files/slides/semio-cv-rhf/16.webp"
    ]
   },
   {
@@ -2977,7 +2977,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-cv-rhf/20.jpg"
+    "files/slides/semio-cv-rhf/20.webp"
    ]
   },
   {
@@ -3000,7 +3000,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-cv-rhf/14.jpg"
+    "files/slides/semio-cv-rhf/14.webp"
    ]
   },
   {
@@ -3019,7 +3019,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-cv-rhf/20.jpg"
+    "files/slides/semio-cv-rhf/20.webp"
    ],
    "pp": true
   },
@@ -3030,7 +3030,7 @@
    "back": "==All of them==: dependent oedema, hepatosplenomegaly, JVD and crackles",
    "extra": "<b>Both ventricles fail</b> → pulmonary (crackles) AND systemic (oedema, hepatosplenomegaly, JVD) signs",
    "img": [
-    "files/slides/semio-cv-rhf/20.jpg"
+    "files/slides/semio-cv-rhf/20.webp"
    ],
    "pp": true
   },
@@ -3088,7 +3088,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-cv-angina/05.jpg"
+    "files/slides/semio-cv-angina/05.webp"
    ]
   },
   {
@@ -3114,7 +3114,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-cv-angina/13.jpg"
+    "files/slides/semio-cv-angina/13.webp"
    ]
   },
   {
@@ -3133,7 +3133,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-cv-angina/13.jpg"
+    "files/slides/semio-cv-angina/13.webp"
    ]
   },
   {
@@ -3152,7 +3152,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-cv-angina/13.jpg"
+    "files/slides/semio-cv-angina/13.webp"
    ]
   },
   {
@@ -3162,7 +3162,7 @@
    "back": "Subendocardium",
    "extra": "The subendocardium is <b>farthest from the epicardial coronaries</b> and <b>most compressed in systole</b>",
    "img": [
-    "files/slides/semio-cv-angina/10.jpg"
+    "files/slides/semio-cv-angina/10.webp"
    ]
   },
   {
@@ -3199,7 +3199,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-cv-angina/14.jpg"
+    "files/slides/semio-cv-angina/14.webp"
    ]
   },
   {
@@ -3209,7 +3209,7 @@
    "back": "Coronary artery ==vasospasm== (± no atherosclerosis); likely vasoconstrictors e.g. thromboxane A2",
    "extra": "<b>Smooth-muscle spasm</b> closes the artery transiently, even in normal coronaries; <b>thromboxane A2</b> is a likely trigger",
    "img": [
-    "files/slides/semio-cv-angina/20.jpg"
+    "files/slides/semio-cv-angina/20.webp"
    ]
   },
   {
@@ -3248,7 +3248,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-cv-angina/25.jpg"
+    "files/slides/semio-cv-angina/25.webp"
    ]
   },
   {
@@ -3281,7 +3281,7 @@
    "back": "Cardiac syndrome X",
    "extra": "Angina with <b>normal epicardial coronaries</b> — the <b>small vessels</b> are dysfunctional",
    "img": [
-    "files/slides/semio-cv-angina/17.jpg"
+    "files/slides/semio-cv-angina/17.webp"
    ]
   },
   {
@@ -3304,7 +3304,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-cv-angina/16.jpg"
+    "files/slides/semio-cv-angina/16.webp"
    ]
   },
   {
@@ -3331,7 +3331,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-cv-angina/28.jpg"
+    "files/slides/semio-cv-angina/28.webp"
    ]
   },
   {
@@ -3357,7 +3357,7 @@
    "back": "Exogenous ==NO donors== → vascular smooth muscle relaxation (vasodilation)",
    "extra": "They release <b>NO → guanylate cyclase → cGMP</b> → smooth muscle relaxation, mimicking endothelial NO",
    "img": [
-    "files/slides/semio-cv-revision/28.jpg"
+    "files/slides/semio-cv-revision/28.webp"
    ]
   }
  ],
@@ -3389,7 +3389,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-cv-arrhythmia/09.jpg"
+    "files/slides/semio-cv-arrhythmia/09.webp"
    ]
   },
   {
@@ -3399,7 +3399,7 @@
    "back": "Atrial depolarization (==right atrium slightly before left==)",
    "extra": "The SA node is in the <b>right atrium</b> → RA depolarises first, then LA; the P wave is their <b>sum</b>",
    "img": [
-    "files/slides/semio-cv-arrhythmia/11.jpg"
+    "files/slides/semio-cv-arrhythmia/11.webp"
    ]
   },
   {
@@ -3409,7 +3409,7 @@
    "front": "QRS = {{c1::ventricular depolarization}}; normal adult duration {{c2::0.08–0.12 s}}",
    "extra": "His–Purkinje conducts fast → narrow QRS; a <b>wide QRS = slow muscle-to-muscle conduction</b> (BBB, ventricular origin). Many ECG references give <b>0.06–0.10 s</b>; ≥ 0.12 s is clearly wide",
    "img": [
-    "files/slides/semio-cv-arrhythmia/12.jpg"
+    "files/slides/semio-cv-arrhythmia/12.webp"
    ]
   },
   {
@@ -3419,7 +3419,7 @@
    "front": "QRS = {{c1::ventricular depolarization}}; normal adult duration {{c2::0.08–0.12 s}}",
    "extra": "His–Purkinje conducts fast → narrow QRS; a <b>wide QRS = slow muscle-to-muscle conduction</b> (BBB, ventricular origin). Many ECG references give <b>0.06–0.10 s</b>; ≥ 0.12 s is clearly wide",
    "img": [
-    "files/slides/semio-cv-arrhythmia/12.jpg"
+    "files/slides/semio-cv-arrhythmia/12.webp"
    ]
   },
   {
@@ -3438,7 +3438,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-cv-arrhythmia/16.jpg"
+    "files/slides/semio-cv-arrhythmia/16.webp"
    ]
   },
   {
@@ -3457,7 +3457,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-cv-arrhythmia/26.jpg"
+    "files/slides/semio-cv-arrhythmia/26.webp"
    ]
   },
   {
@@ -3476,7 +3476,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-cv-arrhythmia/27.jpg"
+    "files/slides/semio-cv-arrhythmia/27.webp"
    ]
   },
   {
@@ -3495,7 +3495,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-cv-arrhythmia/27.jpg"
+    "files/slides/semio-cv-arrhythmia/27.webp"
    ]
   },
   {
@@ -3538,7 +3538,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-cv-arrhythmia/18.jpg"
+    "files/slides/semio-cv-arrhythmia/18.webp"
    ]
   },
   {
@@ -3548,7 +3548,7 @@
    "front": "AF increases stroke risk about {{c1::5}}-fold; clots form in the {{c2::left atrial appendage}}",
    "extra": "Atria don't contract → <b>blood stagnates in the blind-ended left atrial appendage</b> → clots → brain emboli",
    "img": [
-    "files/slides/semio-cv-arrhythmia/20.jpg"
+    "files/slides/semio-cv-arrhythmia/20.webp"
    ]
   },
   {
@@ -3558,7 +3558,7 @@
    "front": "AF increases stroke risk about {{c1::5}}-fold; clots form in the {{c2::left atrial appendage}}",
    "extra": "Atria don't contract → <b>blood stagnates in the blind-ended left atrial appendage</b> → clots → brain emboli",
    "img": [
-    "files/slides/semio-cv-arrhythmia/20.jpg"
+    "files/slides/semio-cv-arrhythmia/20.webp"
    ]
   },
   {
@@ -3581,7 +3581,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-cv-arrhythmia/23.jpg"
+    "files/slides/semio-cv-arrhythmia/23.webp"
    ]
   },
   {
@@ -3598,7 +3598,7 @@
    "front": "AF : flutter prevalence ≈ {{c1::9 : 1}}",
    "extra": "AF is about <b>nine times more common</b> than flutter. Other estimates put flutter at about a tenth as common as AF",
    "img": [
-    "files/slides/semio-cv-arrhythmia/30.jpg"
+    "files/slides/semio-cv-arrhythmia/30.webp"
    ]
   },
   {
@@ -3672,7 +3672,7 @@
    "front": "Flow equation: {{c1::Q = ΔP / R}} — ↑ resistance → {{c2::↓ flow}} at constant pressure",
    "extra": "Like <b>Ohm's law</b>: flow is driven by the pressure difference and opposed by resistance",
    "img": [
-    "files/slides/semio-cv-onsite/05.jpg"
+    "files/slides/semio-cv-onsite/05.webp"
    ]
   },
   {
@@ -3682,7 +3682,7 @@
    "front": "Flow equation: {{c1::Q = ΔP / R}} — ↑ resistance → {{c2::↓ flow}} at constant pressure",
    "extra": "Like <b>Ohm's law</b>: flow is driven by the pressure difference and opposed by resistance",
    "img": [
-    "files/slides/semio-cv-onsite/05.jpg"
+    "files/slides/semio-cv-onsite/05.webp"
    ]
   },
   {
@@ -3692,7 +3692,7 @@
    "front": "Poiseuille: R = {{c1::8ηL / πr⁴}}",
    "extra": "Resistance rises with <b>viscosity and length</b>, falls with <b>radius⁴</b> → halving the radius ↑ R × 16",
    "img": [
-    "files/slides/semio-cv-onsite/06.jpg"
+    "files/slides/semio-cv-onsite/06.webp"
    ]
   },
   {
@@ -3722,7 +3722,7 @@
    "back": "==Vessel diameter== (vasoconstriction/vasodilation)",
    "extra": "Because R ∝ <b>1/r⁴</b>, tiny diameter changes from vasomotor tone produce <b>large resistance changes</b>",
    "img": [
-    "files/slides/semio-cv-onsite/08.jpg"
+    "files/slides/semio-cv-onsite/08.webp"
    ]
   },
   {
@@ -3739,7 +3739,7 @@
    "back": "ACh → endothelial Ca²⁺ → NO synthase → ==NO (EDRF)== → smooth muscle relaxation",
    "extra": "ACh → <b>endothelial Ca²⁺ ↑ → eNOS → NO</b> → diffuses to smooth muscle → cGMP → relaxation",
    "img": [
-    "files/slides/semio-cv-onsite/09.jpg"
+    "files/slides/semio-cv-onsite/09.webp"
    ]
   },
   {
@@ -3749,7 +3749,7 @@
    "back": "Diastole",
    "extra": "In systole the contracting LV <b>squeezes intramural coronaries shut</b> → LV perfusion mainly in diastole (tachycardia ↓ coronary flow)",
    "img": [
-    "files/slides/semio-cv-revision/15.jpg"
+    "files/slides/semio-cv-revision/15.webp"
    ]
   },
   {
@@ -3768,7 +3768,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-cv-onsite/25.jpg"
+    "files/slides/semio-cv-onsite/25.webp"
    ]
   },
   {
@@ -3787,7 +3787,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-cv-onsite/25.jpg"
+    "files/slides/semio-cv-onsite/25.webp"
    ]
   },
   {
@@ -3806,7 +3806,7 @@
     ]
    ],
    "img": [
-    "files/slides/semio-cv-onsite/13.jpg"
+    "files/slides/semio-cv-onsite/13.webp"
    ]
   },
   {
@@ -3816,7 +3816,7 @@
    "back": "Aortic, pulmonary, tricuspid, mitral",
    "extra": "Each valve is heard best <b>where its blood flow projects</b> on the chest wall, not over the valve itself",
    "img": [
-    "files/slides/semio-cv-onsite/19.jpg"
+    "files/slides/semio-cv-onsite/19.webp"
    ]
   },
   {
@@ -3826,7 +3826,7 @@
    "back": "Cardiovascular disease (≈17.7 million deaths); in high-income countries ==cancer causes twice as many deaths==",
    "extra": "CVD kills most worldwide, but as <b>CV care improves in rich countries</b>, cancer has overtaken it there",
    "img": [
-    "files/slides/semio-cv-revision/29.jpg"
+    "files/slides/semio-cv-revision/29.webp"
    ]
   },
   {
@@ -3903,8 +3903,8 @@
     ]
    ],
    "img": [
-    "files/slides/semio-cv-onsite/15.jpg",
-    "files/slides/semio-cv-onsite/17.jpg"
+    "files/slides/semio-cv-onsite/15.webp",
+    "files/slides/semio-cv-onsite/17.webp"
    ],
    "pp": true
   },
@@ -3915,7 +3915,7 @@
    "back": "LV → LA regurgitation; ==systolic murmur==",
    "extra": "In systole <b>LV pressure peaks</b> and the leaky mitral valve lets blood flow <b>back into the LA</b>",
    "img": [
-    "files/slides/semio-cv-onsite/20.jpg"
+    "files/slides/semio-cv-onsite/20.webp"
    ],
    "pp": true
   },

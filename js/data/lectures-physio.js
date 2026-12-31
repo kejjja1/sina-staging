@@ -407,7 +407,7 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "csf",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/28.jpg",
+     "src": "files/slides/physio-intro-neuro/28.webp",
      "lec": "Introduction to neurophysiology",
      "n": 28
     }
@@ -451,12 +451,12 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "ans",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/38.jpg",
+     "src": "files/slides/physio-intro-neuro/38.webp",
      "lec": "Introduction to neurophysiology",
      "n": 38
     },
     {
-     "src": "files/slides/physio-intro-neuro/39.jpg",
+     "src": "files/slides/physio-intro-neuro/39.webp",
      "lec": "Introduction to neurophysiology",
      "n": 39
     }
@@ -500,12 +500,12 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "sense",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/51.jpg",
+     "src": "files/slides/physio-intro-neuro/51.webp",
      "lec": "Introduction to neurophysiology",
      "n": 51
     },
     {
-     "src": "files/slides/physio-intro-neuro/65.jpg",
+     "src": "files/slides/physio-intro-neuro/65.webp",
      "lec": "Introduction to neurophysiology",
      "n": 65
     }
@@ -549,7 +549,7 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "sense",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/58.jpg",
+     "src": "files/slides/physio-intro-neuro/58.webp",
      "lec": "Introduction to neurophysiology",
      "n": 58
     }
@@ -593,7 +593,7 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "cord",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/56.jpg",
+     "src": "files/slides/physio-intro-neuro/56.webp",
      "lec": "Introduction to neurophysiology",
      "n": 56
     }
@@ -637,7 +637,7 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "csf",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/29.jpg",
+     "src": "files/slides/physio-intro-neuro/29.webp",
      "lec": "Introduction to neurophysiology",
      "n": 29
     }
@@ -681,12 +681,12 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "ans",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/31.jpg",
+     "src": "files/slides/physio-intro-neuro/31.webp",
      "lec": "Introduction to neurophysiology",
      "n": 31
     },
     {
-     "src": "files/slides/physio-intro-neuro/37.jpg",
+     "src": "files/slides/physio-intro-neuro/37.webp",
      "lec": "Introduction to neurophysiology",
      "n": 37
     }
@@ -730,7 +730,7 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "ans",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/40.jpg",
+     "src": "files/slides/physio-intro-neuro/40.webp",
      "lec": "Introduction to neurophysiology",
      "n": 40
     }
@@ -774,7 +774,7 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "ans",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/36.jpg",
+     "src": "files/slides/physio-intro-neuro/36.webp",
      "lec": "Introduction to neurophysiology",
      "n": 36
     }
@@ -818,12 +818,12 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "csf",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/28.jpg",
+     "src": "files/slides/physio-intro-neuro/28.webp",
      "lec": "Introduction to neurophysiology",
      "n": 28
     },
     {
-     "src": "files/slides/physio-intro-neuro/30.jpg",
+     "src": "files/slides/physio-intro-neuro/30.webp",
      "lec": "Introduction to neurophysiology",
      "n": 30
     }
@@ -867,12 +867,12 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "sense",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/50.jpg",
+     "src": "files/slides/physio-intro-neuro/50.webp",
      "lec": "Introduction to neurophysiology",
      "n": 50
     },
     {
-     "src": "files/slides/physio-intro-neuro/51.jpg",
+     "src": "files/slides/physio-intro-neuro/51.webp",
      "lec": "Introduction to neurophysiology",
      "n": 51
     }
@@ -916,7 +916,7 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "sense",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/62.jpg",
+     "src": "files/slides/physio-intro-neuro/62.webp",
      "lec": "Introduction to neurophysiology",
      "n": 62
     }
@@ -963,7 +963,7 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "org",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/06.jpg",
+     "src": "files/slides/physio-intro-neuro/06.webp",
      "lec": "Introduction to neurophysiology",
      "n": 6
     }
@@ -999,7 +999,7 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "org",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/13.jpg",
+     "src": "files/slides/physio-intro-neuro/13.webp",
      "lec": "Introduction to neurophysiology",
      "n": 13
     }
@@ -1035,7 +1035,7 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "org",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/18.jpg",
+     "src": "files/slides/physio-intro-neuro/18.webp",
      "lec": "Introduction to neurophysiology",
      "n": 18
     }
@@ -1071,7 +1071,7 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "csf",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/26.jpg",
+     "src": "files/slides/physio-intro-neuro/26.webp",
      "lec": "Introduction to neurophysiology",
      "n": 26
     }
@@ -1107,7 +1107,7 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "csf",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/27.jpg",
+     "src": "files/slides/physio-intro-neuro/27.webp",
      "lec": "Introduction to neurophysiology",
      "n": 27
     }
@@ -1151,7 +1151,7 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "csf",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/30.jpg",
+     "src": "files/slides/physio-intro-neuro/30.webp",
      "lec": "Introduction to neurophysiology",
      "n": 30
     }
@@ -1195,7 +1195,7 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "csf",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/29.jpg",
+     "src": "files/slides/physio-intro-neuro/29.webp",
      "lec": "Introduction to neurophysiology",
      "n": 29
     }
@@ -1231,7 +1231,7 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "ans",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/37.jpg",
+     "src": "files/slides/physio-intro-neuro/37.webp",
      "lec": "Introduction to neurophysiology",
      "n": 37
     }
@@ -1275,7 +1275,7 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "ans",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/31.jpg",
+     "src": "files/slides/physio-intro-neuro/31.webp",
      "lec": "Introduction to neurophysiology",
      "n": 31
     }
@@ -1313,12 +1313,12 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "org",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/12.jpg",
+     "src": "files/slides/physio-intro-neuro/12.webp",
      "lec": "Introduction to neurophysiology",
      "n": 12
     },
     {
-     "src": "files/slides/physio-intro-neuro/10.jpg",
+     "src": "files/slides/physio-intro-neuro/10.webp",
      "lec": "Introduction to neurophysiology",
      "n": 10
     }
@@ -1364,7 +1364,7 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "cord",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/48.jpg",
+     "src": "files/slides/physio-intro-neuro/48.webp",
      "lec": "Introduction to neurophysiology",
      "n": 48
     }
@@ -1400,7 +1400,7 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "cord",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/54.jpg",
+     "src": "files/slides/physio-intro-neuro/54.webp",
      "lec": "Introduction to neurophysiology",
      "n": 54
     }
@@ -1444,7 +1444,7 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "cord",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/56.jpg",
+     "src": "files/slides/physio-intro-neuro/56.webp",
      "lec": "Introduction to neurophysiology",
      "n": 56
     }
@@ -1480,12 +1480,12 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "sense",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/50.jpg",
+     "src": "files/slides/physio-intro-neuro/50.webp",
      "lec": "Introduction to neurophysiology",
      "n": 50
     },
     {
-     "src": "files/slides/physio-intro-neuro/51.jpg",
+     "src": "files/slides/physio-intro-neuro/51.webp",
      "lec": "Introduction to neurophysiology",
      "n": 51
     }
@@ -1521,17 +1521,17 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "sense",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/50.jpg",
+     "src": "files/slides/physio-intro-neuro/50.webp",
      "lec": "Introduction to neurophysiology",
      "n": 50
     },
     {
-     "src": "files/slides/physio-intro-neuro/51.jpg",
+     "src": "files/slides/physio-intro-neuro/51.webp",
      "lec": "Introduction to neurophysiology",
      "n": 51
     },
     {
-     "src": "files/slides/physio-intro-neuro/65.jpg",
+     "src": "files/slides/physio-intro-neuro/65.webp",
      "lec": "Introduction to neurophysiology",
      "n": 65
     }
@@ -1567,7 +1567,7 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "sense",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/59.jpg",
+     "src": "files/slides/physio-intro-neuro/59.webp",
      "lec": "Introduction to neurophysiology",
      "n": 59
     }
@@ -1603,7 +1603,7 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "sense",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/59.jpg",
+     "src": "files/slides/physio-intro-neuro/59.webp",
      "lec": "Introduction to neurophysiology",
      "n": 59
     }
@@ -1639,7 +1639,7 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "sense",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/62.jpg",
+     "src": "files/slides/physio-intro-neuro/62.webp",
      "lec": "Introduction to neurophysiology",
      "n": 62
     }
@@ -1798,7 +1798,7 @@ SINA.lectures["physio-intro-neuro"] = {
   },
   {
    "q": "A 7-month-old boy's head circumference has crossed two centile lines in a month, and he vomits in the mornings. MRI shows both lateral ventricles, the third ventricle and the fourth ventricle dilated, while the subarachnoid space and the cisterns over his brain are not enlarged. Where is the block in his CSF circulation most likely to be?",
-   "slides": [{"src": "files/slides/physio-intro-neuro/28.jpg", "lec": "Introduction to neurophysiology", "n": 28}],
+   "slides": [{"src": "files/slides/physio-intro-neuro/28.webp", "lec": "Introduction to neurophysiology", "n": 28}],
    "options": [
     "At the arachnoid granulations, where CSF leaves the subarachnoid space for the superior sagittal sinus",
     "At the outlet of the fourth ventricle into the subarachnoid space",
@@ -1856,7 +1856,7 @@ SINA.lectures["physio-intro-neuro"] = {
   },
   {
    "q": "A 50-year-old man takes a drug that blocks every alpha and beta adrenergic receptor in his body. He is then badly frightened, and his sympathetic system fires strongly. Which sympathetic responses still occur?",
-   "slides": [{"src": "files/slides/physio-intro-neuro/39.jpg", "lec": "Introduction to neurophysiology", "n": 39}, {"src": "files/slides/physio-intro-neuro/40.jpg", "lec": "Introduction to neurophysiology", "n": 40}],
+   "slides": [{"src": "files/slides/physio-intro-neuro/39.webp", "lec": "Introduction to neurophysiology", "n": 39}, {"src": "files/slides/physio-intro-neuro/40.webp", "lec": "Introduction to neurophysiology", "n": 40}],
    "options": [
     "His pupils dilate",
     "His adrenal medulla releases adrenaline and noradrenaline into the blood",
@@ -1918,7 +1918,7 @@ SINA.lectures["physio-intro-neuro"] = {
   },
   {
    "q": "A 35-year-old violinist cut the tip of her left index finger six months ago. On that fingertip she now feels a 200 Hz tuning fork normally and notices at once when the bow starts to slip. But she cannot feel the edges of embossed letters, and the smallest gap between two points she can tell apart there has widened from about 0.5 mm to about 3 mm. Which afferents has she most likely lost from that fingertip?",
-   "slides": [{"src": "files/slides/physio-intro-neuro/51.jpg", "lec": "Introduction to neurophysiology", "n": 51}],
+   "slides": [{"src": "files/slides/physio-intro-neuro/51.webp", "lec": "Introduction to neurophysiology", "n": 51}],
    "options": [
     "Ruffini afferents",
     "Merkel afferents",
@@ -1996,7 +1996,7 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "org",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/10.jpg",
+     "src": "files/slides/physio-intro-neuro/10.webp",
      "lec": "Introduction to neurophysiology",
      "n": 10
     }
@@ -2026,7 +2026,7 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "org",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/18.jpg",
+     "src": "files/slides/physio-intro-neuro/18.webp",
      "lec": "Introduction to neurophysiology",
      "n": 18
     }
@@ -2056,7 +2056,7 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "csf",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/27.jpg",
+     "src": "files/slides/physio-intro-neuro/27.webp",
      "lec": "Introduction to neurophysiology",
      "n": 27
     }
@@ -2086,12 +2086,12 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "ans",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/39.jpg",
+     "src": "files/slides/physio-intro-neuro/39.webp",
      "lec": "Introduction to neurophysiology",
      "n": 39
     },
     {
-     "src": "files/slides/physio-intro-neuro/40.jpg",
+     "src": "files/slides/physio-intro-neuro/40.webp",
      "lec": "Introduction to neurophysiology",
      "n": 40
     }
@@ -2126,7 +2126,7 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "cord",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/59.jpg",
+     "src": "files/slides/physio-intro-neuro/59.webp",
      "lec": "Introduction to neurophysiology",
      "n": 59
     }
@@ -2160,7 +2160,7 @@ SINA.lectures["physio-intro-neuro"] = {
    "sec": "cord",
    "slides": [
     {
-     "src": "files/slides/physio-intro-neuro/56.jpg",
+     "src": "files/slides/physio-intro-neuro/56.webp",
      "lec": "Introduction to neurophysiology",
      "n": 56
     }
@@ -2415,7 +2415,7 @@ SINA.lectures["physio-intro-neuro"] = {
    "front": "Pyramidal vs extrapyramidal tracts?",
    "back": "Pyramidal: corticospinal + corticobulbar, through medullary pyramids, directly onto lower motor neurons (voluntary movement)<br>Extrapyramidal: rubrospinal, reticulospinal, vestibulospinal, tectospinal (automatic movement, tone, posture)",
    "extra": "Pyramidal = <b>direct cortical</b> control; extrapyramidal = <b>brainstem</b> control",
-   "img": "files/cards/physio-intro-neuro/sina_p01_24.jpg"
+   "img": "files/cards/physio-intro-neuro/sina_p01_24.webp"
   },
   {
    "id": "s36vrm60",
@@ -2465,7 +2465,7 @@ SINA.lectures["physio-intro-neuro"] = {
    "front": "Muscarinic vs nicotinic receptors — where?",
    "back": "Muscarinic: smooth muscle, heart, glands (parasympathetic targets)<br>Nicotinic: skeletal muscle (NMJ), autonomic ganglia, adrenal medulla",
    "extra": "Named after the drugs that <b>mimic ACh</b> at each site",
-   "img": "files/cards/physio-intro-neuro/sina_p01_40.jpg"
+   "img": "files/cards/physio-intro-neuro/sina_p01_40.webp"
   },
   {
    "id": "s36vrm6g",
@@ -2480,7 +2480,7 @@ SINA.lectures["physio-intro-neuro"] = {
    "front": "4 skin mechanoreceptors?",
    "back": "Merkel (slow, epidermis, fingertips, 25%), Meissner (rapid, 40%), Ruffini (slow, deep, stretch), Pacinian (rapid, deep dermis, vibration, 10–15%)",
    "extra": "Slow = sustained pressure/shape; rapid = change/vibration",
-   "img": "files/cards/physio-intro-neuro/sina_p01_50.jpg"
+   "img": "files/cards/physio-intro-neuro/sina_p01_50.webp"
   },
   {
    "id": "s36vrm6k",
@@ -2871,12 +2871,12 @@ SINA.lectures["physio-neurons"] = {
    "sec": "membrane",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/51.jpg",
+     "src": "files/slides/physio-neurons/51.webp",
      "lec": "Neurons and electrical communication",
      "n": 51
     },
     {
-     "src": "files/slides/physio-neurons/48.jpg",
+     "src": "files/slides/physio-neurons/48.webp",
      "lec": "Neurons and electrical communication",
      "n": 48
     }
@@ -2926,7 +2926,7 @@ SINA.lectures["physio-neurons"] = {
    "sec": "membrane",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/48.jpg",
+     "src": "files/slides/physio-neurons/48.webp",
      "lec": "Neurons and electrical communication",
      "n": 48
     }
@@ -2976,7 +2976,7 @@ SINA.lectures["physio-neurons"] = {
    "sec": "signals",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/69.jpg",
+     "src": "files/slides/physio-neurons/69.webp",
      "lec": "Neurons and electrical communication",
      "n": 69
     }
@@ -3026,12 +3026,12 @@ SINA.lectures["physio-neurons"] = {
    "sec": "conduction",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/81.jpg",
+     "src": "files/slides/physio-neurons/81.webp",
      "lec": "Neurons and electrical communication",
      "n": 81
     },
     {
-     "src": "files/slides/physio-neurons/81.jpg",
+     "src": "files/slides/physio-neurons/81.webp",
      "lec": "Neurons and electrical communication",
      "n": 81
     }
@@ -3081,12 +3081,12 @@ SINA.lectures["physio-neurons"] = {
    "sec": "cells",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/07.jpg",
+     "src": "files/slides/physio-neurons/07.webp",
      "lec": "Neurons and electrical communication",
      "n": 7
     },
     {
-     "src": "files/slides/physio-neurons/64.jpg",
+     "src": "files/slides/physio-neurons/64.webp",
      "lec": "Neurons and electrical communication",
      "n": 64
     }
@@ -3130,17 +3130,17 @@ SINA.lectures["physio-neurons"] = {
    "sec": "signals",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/o57.jpg",
+     "src": "files/slides/physio-neurons/o57.webp",
      "lec": "Neurons and electrical communication",
      "n": 57
     },
     {
-     "src": "files/slides/physio-neurons/61.jpg",
+     "src": "files/slides/physio-neurons/61.webp",
      "lec": "Neurons and electrical communication",
      "n": 61
     },
     {
-     "src": "files/slides/physio-neurons/89.jpg",
+     "src": "files/slides/physio-neurons/89.webp",
      "lec": "Neurons and electrical communication",
      "n": 89
     }
@@ -3184,17 +3184,17 @@ SINA.lectures["physio-neurons"] = {
    "sec": "signals",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/69.jpg",
+     "src": "files/slides/physio-neurons/69.webp",
      "lec": "Neurons and electrical communication",
      "n": 69
     },
     {
-     "src": "files/slides/physio-neurons/68.jpg",
+     "src": "files/slides/physio-neurons/68.webp",
      "lec": "Neurons and electrical communication",
      "n": 68
     },
     {
-     "src": "files/slides/physio-neurons/73.jpg",
+     "src": "files/slides/physio-neurons/73.webp",
      "lec": "Neurons and electrical communication",
      "n": 73
     }
@@ -3244,12 +3244,12 @@ SINA.lectures["physio-neurons"] = {
    "sec": "cells",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/11.jpg",
+     "src": "files/slides/physio-neurons/11.webp",
      "lec": "Neurons and electrical communication",
      "n": 11
     },
     {
-     "src": "files/slides/physio-neurons/21.jpg",
+     "src": "files/slides/physio-neurons/21.webp",
      "lec": "Neurons and electrical communication",
      "n": 21
     }
@@ -3293,12 +3293,12 @@ SINA.lectures["physio-neurons"] = {
    "sec": "cells",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/22.jpg",
+     "src": "files/slides/physio-neurons/22.webp",
      "lec": "Neurons and electrical communication",
      "n": 22
     },
     {
-     "src": "files/slides/physio-neurons/24.jpg",
+     "src": "files/slides/physio-neurons/24.webp",
      "lec": "Neurons and electrical communication",
      "n": 24
     }
@@ -3342,12 +3342,12 @@ SINA.lectures["physio-neurons"] = {
    "sec": "membrane",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/48.jpg",
+     "src": "files/slides/physio-neurons/48.webp",
      "lec": "Neurons and electrical communication",
      "n": 48
     },
     {
-     "src": "files/slides/physio-neurons/51.jpg",
+     "src": "files/slides/physio-neurons/51.webp",
      "lec": "Neurons and electrical communication",
      "n": 51
     }
@@ -3397,12 +3397,12 @@ SINA.lectures["physio-neurons"] = {
    "sec": "signals",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/64.jpg",
+     "src": "files/slides/physio-neurons/64.webp",
      "lec": "Neurons and electrical communication",
      "n": 64
     },
     {
-     "src": "files/slides/physio-neurons/69.jpg",
+     "src": "files/slides/physio-neurons/69.webp",
      "lec": "Neurons and electrical communication",
      "n": 69
     }
@@ -3452,12 +3452,12 @@ SINA.lectures["physio-neurons"] = {
    "sec": "conduction",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/81.jpg",
+     "src": "files/slides/physio-neurons/81.webp",
      "lec": "Neurons and electrical communication",
      "n": 81
     },
     {
-     "src": "files/slides/physio-neurons/05.jpg",
+     "src": "files/slides/physio-neurons/05.webp",
      "lec": "Neurons and electrical communication",
      "n": 5
     }
@@ -3507,12 +3507,12 @@ SINA.lectures["physio-neurons"] = {
    "sec": "signals",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/77.jpg",
+     "src": "files/slides/physio-neurons/77.webp",
      "lec": "Neurons and electrical communication",
      "n": 77
     },
     {
-     "src": "files/slides/physio-neurons/77.jpg",
+     "src": "files/slides/physio-neurons/77.webp",
      "lec": "Neurons and electrical communication",
      "n": 77
     }
@@ -3561,12 +3561,12 @@ SINA.lectures["physio-neurons"] = {
    "sec": "cells",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/07.jpg",
+     "src": "files/slides/physio-neurons/07.webp",
      "lec": "Neurons and electrical communication",
      "n": 7
     },
     {
-     "src": "files/slides/physio-neurons/76.jpg",
+     "src": "files/slides/physio-neurons/76.webp",
      "lec": "Neurons and electrical communication",
      "n": 76
     }
@@ -3610,7 +3610,7 @@ SINA.lectures["physio-neurons"] = {
    "sec": "channels",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/o12.jpg",
+     "src": "files/slides/physio-neurons/o12.webp",
      "lec": "Neurons and electrical communication",
      "n": 12
     }
@@ -3646,7 +3646,7 @@ SINA.lectures["physio-neurons"] = {
    "sec": "cells",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/17.jpg",
+     "src": "files/slides/physio-neurons/17.webp",
      "lec": "Neurons and electrical communication",
      "n": 17
     }
@@ -3657,7 +3657,7 @@ SINA.lectures["physio-neurons"] = {
    "q": "In the classification of neurons by function, sensory neurons are",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/16.jpg",
+     "src": "files/slides/physio-neurons/16.webp",
      "lec": "Neurons and electrical communication",
      "n": 16
     }
@@ -3726,12 +3726,12 @@ SINA.lectures["physio-neurons"] = {
    "sec": "cells",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/24.jpg",
+     "src": "files/slides/physio-neurons/24.webp",
      "lec": "Neurons and electrical communication",
      "n": 24
     },
     {
-     "src": "files/slides/physio-neurons/10.jpg",
+     "src": "files/slides/physio-neurons/10.webp",
      "lec": "Neurons and electrical communication",
      "n": 10
     }
@@ -3775,12 +3775,12 @@ SINA.lectures["physio-neurons"] = {
    "sec": "cells",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/10.jpg",
+     "src": "files/slides/physio-neurons/10.webp",
      "lec": "Neurons and electrical communication",
      "n": 10
     },
     {
-     "src": "files/slides/physio-neurons/25.jpg",
+     "src": "files/slides/physio-neurons/25.webp",
      "lec": "Neurons and electrical communication",
      "n": 25
     }
@@ -3824,17 +3824,17 @@ SINA.lectures["physio-neurons"] = {
    "sec": "channels",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/31.jpg",
+     "src": "files/slides/physio-neurons/31.webp",
      "lec": "Neurons and electrical communication",
      "n": 31
     },
     {
-     "src": "files/slides/physio-neurons/33.jpg",
+     "src": "files/slides/physio-neurons/33.webp",
      "lec": "Neurons and electrical communication",
      "n": 33
     },
     {
-     "src": "files/slides/physio-neurons/32.jpg",
+     "src": "files/slides/physio-neurons/32.webp",
      "lec": "Neurons and electrical communication",
      "n": 32
     }
@@ -3870,7 +3870,7 @@ SINA.lectures["physio-neurons"] = {
    "sec": "channels",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/33.jpg",
+     "src": "files/slides/physio-neurons/33.webp",
      "lec": "Neurons and electrical communication",
      "n": 33
     }
@@ -3914,12 +3914,12 @@ SINA.lectures["physio-neurons"] = {
    "sec": "channels",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/31.jpg",
+     "src": "files/slides/physio-neurons/31.webp",
      "lec": "Neurons and electrical communication",
      "n": 31
     },
     {
-     "src": "files/slides/physio-neurons/31.jpg",
+     "src": "files/slides/physio-neurons/31.webp",
      "lec": "Neurons and electrical communication",
      "n": 31
     }
@@ -3963,7 +3963,7 @@ SINA.lectures["physio-neurons"] = {
    "sec": "channels",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/30.jpg",
+     "src": "files/slides/physio-neurons/30.webp",
      "lec": "Neurons and electrical communication",
      "n": 30
     }
@@ -4007,12 +4007,12 @@ SINA.lectures["physio-neurons"] = {
    "sec": "membrane",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/46.jpg",
+     "src": "files/slides/physio-neurons/46.webp",
      "lec": "Neurons and electrical communication",
      "n": 46
     },
     {
-     "src": "files/slides/physio-neurons/71.jpg",
+     "src": "files/slides/physio-neurons/71.webp",
      "lec": "Neurons and electrical communication",
      "n": 71
     }
@@ -4056,7 +4056,7 @@ SINA.lectures["physio-neurons"] = {
    "sec": "membrane",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/48.jpg",
+     "src": "files/slides/physio-neurons/48.webp",
      "lec": "Neurons and electrical communication",
      "n": 48
     }
@@ -4092,12 +4092,12 @@ SINA.lectures["physio-neurons"] = {
    "sec": "membrane",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/54.jpg",
+     "src": "files/slides/physio-neurons/54.webp",
      "lec": "Neurons and electrical communication",
      "n": 54
     },
     {
-     "src": "files/slides/physio-neurons/47.jpg",
+     "src": "files/slides/physio-neurons/47.webp",
      "lec": "Neurons and electrical communication",
      "n": 47
     }
@@ -4133,12 +4133,12 @@ SINA.lectures["physio-neurons"] = {
    "sec": "signals",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/o57.jpg",
+     "src": "files/slides/physio-neurons/o57.webp",
      "lec": "Neurons and electrical communication",
      "n": 57
     },
     {
-     "src": "files/slides/physio-neurons/89.jpg",
+     "src": "files/slides/physio-neurons/89.webp",
      "lec": "Neurons and electrical communication",
      "n": 89
     }
@@ -4182,12 +4182,12 @@ SINA.lectures["physio-neurons"] = {
    "sec": "signals",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/89.jpg",
+     "src": "files/slides/physio-neurons/89.webp",
      "lec": "Neurons and electrical communication",
      "n": 89
     },
     {
-     "src": "files/slides/physio-neurons/61.jpg",
+     "src": "files/slides/physio-neurons/61.webp",
      "lec": "Neurons and electrical communication",
      "n": 61
     }
@@ -4223,12 +4223,12 @@ SINA.lectures["physio-neurons"] = {
    "sec": "signals",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/73.jpg",
+     "src": "files/slides/physio-neurons/73.webp",
      "lec": "Neurons and electrical communication",
      "n": 73
     },
     {
-     "src": "files/slides/physio-neurons/68.jpg",
+     "src": "files/slides/physio-neurons/68.webp",
      "lec": "Neurons and electrical communication",
      "n": 68
     }
@@ -4264,7 +4264,7 @@ SINA.lectures["physio-neurons"] = {
    "sec": "signals",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/73.jpg",
+     "src": "files/slides/physio-neurons/73.webp",
      "lec": "Neurons and electrical communication",
      "n": 73
     }
@@ -4300,7 +4300,7 @@ SINA.lectures["physio-neurons"] = {
    "sec": "signals",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/69.jpg",
+     "src": "files/slides/physio-neurons/69.webp",
      "lec": "Neurons and electrical communication",
      "n": 69
     }
@@ -4336,7 +4336,7 @@ SINA.lectures["physio-neurons"] = {
    "sec": "signals",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/77.jpg",
+     "src": "files/slides/physio-neurons/77.webp",
      "lec": "Neurons and electrical communication",
      "n": 77
     }
@@ -4380,12 +4380,12 @@ SINA.lectures["physio-neurons"] = {
    "sec": "conduction",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/81.jpg",
+     "src": "files/slides/physio-neurons/81.webp",
      "lec": "Neurons and electrical communication",
      "n": 81
     },
     {
-     "src": "files/slides/physio-neurons/81.jpg",
+     "src": "files/slides/physio-neurons/81.webp",
      "lec": "Neurons and electrical communication",
      "n": 81
     }
@@ -4421,12 +4421,12 @@ SINA.lectures["physio-neurons"] = {
    "sec": "conduction",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/80.jpg",
+     "src": "files/slides/physio-neurons/80.webp",
      "lec": "Neurons and electrical communication",
      "n": 80
     },
     {
-     "src": "files/slides/physio-neurons/83.jpg",
+     "src": "files/slides/physio-neurons/83.webp",
      "lec": "Neurons and electrical communication",
      "n": 83
     }
@@ -4617,12 +4617,12 @@ SINA.lectures["physio-neurons"] = {
    "q": "In a nerve conduction study on a 45-year-old man, a motor axon is stimulated 0.6 m from its muscle; take the whole delay as conduction time. Before his illness the response came after 5 ms. After an inflammatory illness stripped myelin from his peripheral nerves, without cutting the axons, it comes after 30 ms. What is his conduction velocity now, and why has it changed?",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/81.jpg",
+     "src": "files/slides/physio-neurons/81.webp",
      "lec": "Neurons and electrical communication",
      "n": 81
     },
     {
-     "src": "files/slides/physio-neurons/83.jpg",
+     "src": "files/slides/physio-neurons/83.webp",
      "lec": "Neurons and electrical communication",
      "n": 83
     }
@@ -4686,12 +4686,12 @@ SINA.lectures["physio-neurons"] = {
    "q": "Before stitching a cut on a 25-year-old's finger, a doctor injects a drug around the digital nerve that blocks its voltage-gated Na+ channels. Which statements about the blocked segment of nerve are right?",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/71.jpg",
+     "src": "files/slides/physio-neurons/71.webp",
      "lec": "Neurons and electrical communication",
      "n": 71
     },
     {
-     "src": "files/slides/physio-neurons/89.jpg",
+     "src": "files/slides/physio-neurons/89.webp",
      "lec": "Neurons and electrical communication",
      "n": 89
     }
@@ -4760,7 +4760,7 @@ SINA.lectures["physio-neurons"] = {
    "q": "During a nerve study on a 30-year-old woman, pairs of stimuli are given to a sensory axon. A second stimulus 0.5 ms after the first fires nothing, however strong. At 3 ms, during the afterhyperpolarization, a second stimulus of the usual strength fires nothing, but one several times stronger fires an action potential. What explains the difference?",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/73.jpg",
+     "src": "files/slides/physio-neurons/73.webp",
      "lec": "Neurons and electrical communication",
      "n": 73
     }
@@ -4842,12 +4842,12 @@ SINA.lectures["physio-neurons"] = {
    "sec": "signals",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/77.jpg",
+     "src": "files/slides/physio-neurons/77.webp",
      "lec": "Neurons and electrical communication",
      "n": 77
     },
     {
-     "src": "files/slides/physio-neurons/67.jpg",
+     "src": "files/slides/physio-neurons/67.webp",
      "lec": "Neurons and electrical communication",
      "n": 67
     }
@@ -4877,12 +4877,12 @@ SINA.lectures["physio-neurons"] = {
    "sec": "signals",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/73.jpg",
+     "src": "files/slides/physio-neurons/73.webp",
      "lec": "Neurons and electrical communication",
      "n": 73
     },
     {
-     "src": "files/slides/physio-neurons/77.jpg",
+     "src": "files/slides/physio-neurons/77.webp",
      "lec": "Neurons and electrical communication",
      "n": 77
     }
@@ -4917,12 +4917,12 @@ SINA.lectures["physio-neurons"] = {
    "sec": "signals",
    "slides": [
     {
-     "src": "files/slides/physio-neurons/72.jpg",
+     "src": "files/slides/physio-neurons/72.webp",
      "lec": "Neurons and electrical communication",
      "n": 72
     },
     {
-     "src": "files/slides/physio-neurons/70.jpg",
+     "src": "files/slides/physio-neurons/70.webp",
      "lec": "Neurons and electrical communication",
      "n": 70
     }
@@ -5200,7 +5200,7 @@ SINA.lectures["physio-neurons"] = {
    "front": "5 types of channel gating?",
    "back": "Ligand-gated, phosphorylation-gated, voltage-gated, mechanically gated, non-gated (leak)",
    "extra": "Different gates let the cell respond to <b>chemicals, voltage, stretch</b>",
-   "img": "files/cards/physio-neurons/sina_p02_34.jpg"
+   "img": "files/cards/physio-neurons/sina_p02_34.webp"
   },
   {
    "id": "s36vrm6y",
@@ -5757,7 +5757,7 @@ SINA.lectures["physio-myotatic"] = {
    "sec": "reflexes",
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/04.jpg",
+     "src": "files/slides/physio-myotatic/04.webp",
      "lec": "The myotatic reflexes",
      "n": 4
     }
@@ -5798,7 +5798,7 @@ SINA.lectures["physio-myotatic"] = {
    "sec": "reflexes",
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/06.jpg",
+     "src": "files/slides/physio-myotatic/06.webp",
      "lec": "The myotatic reflexes",
      "n": 6
     }
@@ -5835,7 +5835,7 @@ SINA.lectures["physio-myotatic"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/03.jpg",
+     "src": "files/slides/physio-myotatic/03.webp",
      "lec": "The myotatic reflexes",
      "n": 3
     }
@@ -5870,7 +5870,7 @@ SINA.lectures["physio-myotatic"] = {
    "sec": "myotatic",
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/09.jpg",
+     "src": "files/slides/physio-myotatic/09.webp",
      "lec": "The myotatic reflexes",
      "n": 9
     }
@@ -5914,12 +5914,12 @@ SINA.lectures["physio-myotatic"] = {
    "sec": "myotatic",
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/09.jpg",
+     "src": "files/slides/physio-myotatic/09.webp",
      "lec": "The myotatic reflexes",
      "n": 9
     },
     {
-     "src": "files/slides/physio-myotatic/29.jpg",
+     "src": "files/slides/physio-myotatic/29.webp",
      "lec": "The myotatic reflexes",
      "n": 29
     }
@@ -5955,12 +5955,12 @@ SINA.lectures["physio-myotatic"] = {
    "sec": "myotatic",
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/09.jpg",
+     "src": "files/slides/physio-myotatic/09.webp",
      "lec": "The myotatic reflexes",
      "n": 9
     },
     {
-     "src": "files/slides/physio-myotatic/10.jpg",
+     "src": "files/slides/physio-myotatic/10.webp",
      "lec": "The myotatic reflexes",
      "n": 10
     }
@@ -5996,7 +5996,7 @@ SINA.lectures["physio-myotatic"] = {
    "sec": "myotatic",
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/12.jpg",
+     "src": "files/slides/physio-myotatic/12.webp",
      "lec": "The myotatic reflexes",
      "n": 12
     }
@@ -6032,7 +6032,7 @@ SINA.lectures["physio-myotatic"] = {
    "sec": "myotatic",
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/13.jpg",
+     "src": "files/slides/physio-myotatic/13.webp",
      "lec": "The myotatic reflexes",
      "n": 13
     }
@@ -6068,7 +6068,7 @@ SINA.lectures["physio-myotatic"] = {
    "sec": "myotatic",
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/13.jpg",
+     "src": "files/slides/physio-myotatic/13.webp",
      "lec": "The myotatic reflexes",
      "n": 13
     }
@@ -6112,7 +6112,7 @@ SINA.lectures["physio-myotatic"] = {
    "sec": "myotatic",
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/15.jpg",
+     "src": "files/slides/physio-myotatic/15.webp",
      "lec": "The myotatic reflexes",
      "n": 15
     }
@@ -6148,7 +6148,7 @@ SINA.lectures["physio-myotatic"] = {
    "sec": "myotatic",
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/17.jpg",
+     "src": "files/slides/physio-myotatic/17.webp",
      "lec": "The myotatic reflexes",
      "n": 17
     }
@@ -6184,7 +6184,7 @@ SINA.lectures["physio-myotatic"] = {
    "sec": "myotatic",
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/17.jpg",
+     "src": "files/slides/physio-myotatic/17.webp",
      "lec": "The myotatic reflexes",
      "n": 17
     }
@@ -6220,7 +6220,7 @@ SINA.lectures["physio-myotatic"] = {
    "sec": "exploration",
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/21.jpg",
+     "src": "files/slides/physio-myotatic/21.webp",
      "lec": "The myotatic reflexes",
      "n": 21
     }
@@ -6264,12 +6264,12 @@ SINA.lectures["physio-myotatic"] = {
    "sec": "exploration",
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/21.jpg",
+     "src": "files/slides/physio-myotatic/21.webp",
      "lec": "The myotatic reflexes",
      "n": 21
     },
     {
-     "src": "files/slides/physio-myotatic/35.jpg",
+     "src": "files/slides/physio-myotatic/35.webp",
      "lec": "The myotatic reflexes",
      "n": 35
     }
@@ -6305,7 +6305,7 @@ SINA.lectures["physio-myotatic"] = {
    "sec": "exploration",
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/23.jpg",
+     "src": "files/slides/physio-myotatic/23.webp",
      "lec": "The myotatic reflexes",
      "n": 23
     }
@@ -6342,7 +6342,7 @@ SINA.lectures["physio-myotatic"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/18.jpg",
+     "src": "files/slides/physio-myotatic/18.webp",
      "lec": "The myotatic reflexes",
      "n": 18
     }
@@ -6385,17 +6385,17 @@ SINA.lectures["physio-myotatic"] = {
    "sec": "spindle",
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/28.jpg",
+     "src": "files/slides/physio-myotatic/28.webp",
      "lec": "The myotatic reflexes",
      "n": 28
     },
     {
-     "src": "files/slides/physio-myotatic/29.jpg",
+     "src": "files/slides/physio-myotatic/29.webp",
      "lec": "The myotatic reflexes",
      "n": 29
     },
     {
-     "src": "files/slides/physio-myotatic/37.jpg",
+     "src": "files/slides/physio-myotatic/37.webp",
      "lec": "The myotatic reflexes",
      "n": 37
     }
@@ -6439,17 +6439,17 @@ SINA.lectures["physio-myotatic"] = {
    "sec": "spindle",
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/29.jpg",
+     "src": "files/slides/physio-myotatic/29.webp",
      "lec": "The myotatic reflexes",
      "n": 29
     },
     {
-     "src": "files/slides/physio-myotatic/41.jpg",
+     "src": "files/slides/physio-myotatic/41.webp",
      "lec": "The myotatic reflexes",
      "n": 41
     },
     {
-     "src": "files/slides/physio-myotatic/51.jpg",
+     "src": "files/slides/physio-myotatic/51.webp",
      "lec": "The myotatic reflexes",
      "n": 51
     }
@@ -6485,7 +6485,7 @@ SINA.lectures["physio-myotatic"] = {
    "sec": "spindle",
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/42.jpg",
+     "src": "files/slides/physio-myotatic/42.webp",
      "lec": "The myotatic reflexes",
      "n": 42
     }
@@ -6529,7 +6529,7 @@ SINA.lectures["physio-myotatic"] = {
    "sec": "spindle",
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/42.jpg",
+     "src": "files/slides/physio-myotatic/42.webp",
      "lec": "The myotatic reflexes",
      "n": 42
     }
@@ -6565,7 +6565,7 @@ SINA.lectures["physio-myotatic"] = {
    "sec": "spindle",
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/39.jpg",
+     "src": "files/slides/physio-myotatic/39.webp",
      "lec": "The myotatic reflexes",
      "n": 39
     }
@@ -6609,12 +6609,12 @@ SINA.lectures["physio-myotatic"] = {
    "sec": "spindle",
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/47.jpg",
+     "src": "files/slides/physio-myotatic/47.webp",
      "lec": "The myotatic reflexes",
      "n": 47
     },
     {
-     "src": "files/slides/physio-myotatic/53.jpg",
+     "src": "files/slides/physio-myotatic/53.webp",
      "lec": "The myotatic reflexes",
      "n": 53
     }
@@ -6650,7 +6650,7 @@ SINA.lectures["physio-myotatic"] = {
    "sec": "spindle",
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/47.jpg",
+     "src": "files/slides/physio-myotatic/47.webp",
      "lec": "The myotatic reflexes",
      "n": 47
     }
@@ -6686,7 +6686,7 @@ SINA.lectures["physio-myotatic"] = {
    "sec": "spindle",
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/48.jpg",
+     "src": "files/slides/physio-myotatic/48.webp",
      "lec": "The myotatic reflexes",
      "n": 48
     }
@@ -6722,7 +6722,7 @@ SINA.lectures["physio-myotatic"] = {
    "sec": "spindle",
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/49.jpg",
+     "src": "files/slides/physio-myotatic/49.webp",
      "lec": "The myotatic reflexes",
      "n": 49
     }
@@ -6758,12 +6758,12 @@ SINA.lectures["physio-myotatic"] = {
    "sec": "spindle",
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/51.jpg",
+     "src": "files/slides/physio-myotatic/51.webp",
      "lec": "The myotatic reflexes",
      "n": 51
     },
     {
-     "src": "files/slides/physio-myotatic/41.jpg",
+     "src": "files/slides/physio-myotatic/41.webp",
      "lec": "The myotatic reflexes",
      "n": 41
     }
@@ -6799,12 +6799,12 @@ SINA.lectures["physio-myotatic"] = {
    "sec": "spindle",
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/51.jpg",
+     "src": "files/slides/physio-myotatic/51.webp",
      "lec": "The myotatic reflexes",
      "n": 51
     },
     {
-     "src": "files/slides/physio-myotatic/37.jpg",
+     "src": "files/slides/physio-myotatic/37.webp",
      "lec": "The myotatic reflexes",
      "n": 37
     }
@@ -6841,7 +6841,7 @@ SINA.lectures["physio-myotatic"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/55.jpg",
+     "src": "files/slides/physio-myotatic/55.webp",
      "lec": "The myotatic reflexes",
      "n": 55
     }
@@ -6884,12 +6884,12 @@ SINA.lectures["physio-myotatic"] = {
    "sec": "other",
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/34.jpg",
+     "src": "files/slides/physio-myotatic/34.webp",
      "lec": "The myotatic reflexes",
      "n": 34
     },
     {
-     "src": "files/slides/physio-myotatic/35.jpg",
+     "src": "files/slides/physio-myotatic/35.webp",
      "lec": "The myotatic reflexes",
      "n": 35
     }
@@ -6954,7 +6954,7 @@ SINA.lectures["physio-myotatic"] = {
    "sec": "other",
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/34.jpg",
+     "src": "files/slides/physio-myotatic/34.webp",
      "lec": "The myotatic reflexes",
      "n": 34
     }
@@ -6990,12 +6990,12 @@ SINA.lectures["physio-myotatic"] = {
    "sec": "other",
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/35.jpg",
+     "src": "files/slides/physio-myotatic/35.webp",
      "lec": "The myotatic reflexes",
      "n": 35
     },
     {
-     "src": "files/slides/physio-myotatic/48.jpg",
+     "src": "files/slides/physio-myotatic/48.webp",
      "lec": "The myotatic reflexes",
      "n": 48
     }
@@ -7036,7 +7036,7 @@ SINA.lectures["physio-myotatic"] = {
    "sec": "other",
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/35.jpg",
+     "src": "files/slides/physio-myotatic/35.webp",
      "lec": "The myotatic reflexes",
      "n": 35
     }
@@ -7072,7 +7072,7 @@ SINA.lectures["physio-myotatic"] = {
    "sec": "other",
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/35.jpg",
+     "src": "files/slides/physio-myotatic/35.webp",
      "lec": "The myotatic reflexes",
      "n": 35
     }
@@ -7109,7 +7109,7 @@ SINA.lectures["physio-myotatic"] = {
    "sec": "spindle",
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/35.jpg",
+     "src": "files/slides/physio-myotatic/35.webp",
      "lec": "The myotatic reflexes",
      "n": 35
     }
@@ -7145,7 +7145,7 @@ SINA.lectures["physio-myotatic"] = {
    "sec": "spindle",
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/53.jpg",
+     "src": "files/slides/physio-myotatic/53.webp",
      "lec": "The myotatic reflexes",
      "n": 53
     }
@@ -7325,7 +7325,7 @@ SINA.lectures["physio-myotatic"] = {
    },
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/35.jpg",
+     "src": "files/slides/physio-myotatic/35.webp",
      "lec": "The myotatic reflexes",
      "n": 35
     }
@@ -7446,7 +7446,7 @@ SINA.lectures["physio-myotatic"] = {
    },
    "slides": [
     {
-     "src": "files/slides/physio-myotatic/35.jpg",
+     "src": "files/slides/physio-myotatic/35.webp",
      "lec": "The myotatic reflexes",
      "n": 35
     }
@@ -7694,7 +7694,7 @@ SINA.lectures["physio-myotatic"] = {
    "front": "Reflex vs automatic activity vs voluntary motricity?",
    "back": "Reflex: innate, involuntary, stereotyped response to a specific stimulus<br>Automatic: innate rhythmic patterns under voluntary control (breathing, walking, chewing)<br>Voluntary: learned programs modulated by cortex",
    "extra": "Reflexes are <b>graded</b>: stronger stimulus → bigger response",
-   "img": "files/cards/physio-myotatic/sina_p04_03.jpg"
+   "img": "files/cards/physio-myotatic/sina_p04_03.webp"
   },
   {
    "id": "s36vrm89",
@@ -7702,7 +7702,7 @@ SINA.lectures["physio-myotatic"] = {
    "front": "Myotatic (stretch) reflex — definition?",
    "back": "Monosynaptic reflex: sudden passive stretch of a muscle → contraction of that (agonist) muscle with relaxation of the antagonist",
    "extra": "Two synapses in the arc: Ia → motor neuron, and the neuromuscular junction",
-   "img": "files/cards/physio-myotatic/sina_p04_09.jpg"
+   "img": "files/cards/physio-myotatic/sina_p04_09.webp"
   },
   {
    "id": "s36vrm8b",
@@ -7731,7 +7731,7 @@ SINA.lectures["physio-myotatic"] = {
    "front": "Main tendon reflexes, muscle and response?",
    "back": "Patellar: quadriceps → leg extension (L2–L4)<br>Achilles: triceps surae → plantar flexion (S1)<br>Bicipital: biceps → elbow flexion<br>Tricipital: triceps → elbow extension",
    "extra": "Graded 0 (absent) to 4+ (hyperactive/clonus)",
-   "img": "files/cards/physio-myotatic/sina_p04_21.jpg"
+   "img": "files/cards/physio-myotatic/sina_p04_21.webp"
   },
   {
    "id": "s36vrm8j",
@@ -7760,7 +7760,7 @@ SINA.lectures["physio-myotatic"] = {
    "front": "Intrafusal fibres and spindle afferents?",
    "back": "Nuclear bag (dynamic, static) and nuclear chain fibres; Ia (primary, 17 µm, 70–110 m/s): length + velocity; II (secondary, 8 µm, 30–70 m/s): static length",
    "extra": "Ia endings wrap the <b>central region</b> and fire when it's stretched",
-   "img": "files/cards/physio-myotatic/sina_p04_42.jpg"
+   "img": "files/cards/physio-myotatic/sina_p04_42.webp"
   },
   {
    "id": "s36vrm8r",
@@ -8252,12 +8252,12 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "nmj",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/07.jpg",
+     "src": "files/slides/physio-muscle-2/07.webp",
      "lec": "Muscle physiology, part II",
      "n": 54
     },
     {
-     "src": "files/slides/physio-muscle-2/09.jpg",
+     "src": "files/slides/physio-muscle-2/09.webp",
      "lec": "Muscle physiology, part II",
      "n": 56
     }
@@ -8298,7 +8298,7 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "nmj",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/07.jpg",
+     "src": "files/slides/physio-muscle-2/07.webp",
      "lec": "Muscle physiology, part II",
      "n": 54
     }
@@ -8342,12 +8342,12 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "nmj",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/07.jpg",
+     "src": "files/slides/physio-muscle-2/07.webp",
      "lec": "Muscle physiology, part II",
      "n": 54
     },
     {
-     "src": "files/slides/physio-muscle-2/08.jpg",
+     "src": "files/slides/physio-muscle-2/08.webp",
      "lec": "Muscle physiology, part II",
      "n": 55
     }
@@ -8391,7 +8391,7 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "nmj",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/09.jpg",
+     "src": "files/slides/physio-muscle-2/09.webp",
      "lec": "Muscle physiology, part II",
      "n": 56
     }
@@ -8427,12 +8427,12 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "nmj",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/10.jpg",
+     "src": "files/slides/physio-muscle-2/10.webp",
      "lec": "Muscle physiology, part II",
      "n": 57
     },
     {
-     "src": "files/slides/physio-muscle-2/06.jpg",
+     "src": "files/slides/physio-muscle-2/06.webp",
      "lec": "Muscle physiology, part II",
      "n": 53
     }
@@ -8468,7 +8468,7 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "nmj",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/10.jpg",
+     "src": "files/slides/physio-muscle-2/10.webp",
      "lec": "Muscle physiology, part II",
      "n": 57
     }
@@ -8504,7 +8504,7 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "nmj",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/08.jpg",
+     "src": "files/slides/physio-muscle-2/08.webp",
      "lec": "Muscle physiology, part II",
      "n": 55
     }
@@ -8540,7 +8540,7 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "ec",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/11.jpg",
+     "src": "files/slides/physio-muscle-2/11.webp",
      "lec": "Muscle physiology, part II",
      "n": 58
     }
@@ -8576,7 +8576,7 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "ec",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/37.jpg",
+     "src": "files/slides/physio-muscle-2/37.webp",
      "lec": "Muscle physiology, part II",
      "n": 84
     }
@@ -8612,12 +8612,12 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "ec",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/37.jpg",
+     "src": "files/slides/physio-muscle-2/37.webp",
      "lec": "Muscle physiology, part II",
      "n": 84
     },
     {
-     "src": "files/slides/physio-muscle-2/11.jpg",
+     "src": "files/slides/physio-muscle-2/11.webp",
      "lec": "Muscle physiology, part II",
      "n": 58
     }
@@ -8653,12 +8653,12 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "ec",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/10.jpg",
+     "src": "files/slides/physio-muscle-2/10.webp",
      "lec": "Muscle physiology, part II",
      "n": 57
     },
     {
-     "src": "files/slides/physio-muscle-2/11.jpg",
+     "src": "files/slides/physio-muscle-2/11.webp",
      "lec": "Muscle physiology, part II",
      "n": 58
     }
@@ -8702,7 +8702,7 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "ec",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/22.jpg",
+     "src": "files/slides/physio-muscle-2/22.webp",
      "lec": "Muscle physiology, part II",
      "n": 69
     }
@@ -8738,7 +8738,7 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "force",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/59.jpg",
+     "src": "files/slides/physio-muscle-2/59.webp",
      "lec": "Muscle physiology, part II",
      "n": 103
     }
@@ -8782,7 +8782,7 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "force",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/24.jpg",
+     "src": "files/slides/physio-muscle-2/24.webp",
      "lec": "Muscle physiology, part II",
      "n": 71
     }
@@ -8818,7 +8818,7 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "force",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/24.jpg",
+     "src": "files/slides/physio-muscle-2/24.webp",
      "lec": "Muscle physiology, part II",
      "n": 71
     }
@@ -8854,12 +8854,12 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "force",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/26.jpg",
+     "src": "files/slides/physio-muscle-2/26.webp",
      "lec": "Muscle physiology, part II",
      "n": 73
     },
     {
-     "src": "files/slides/physio-muscle-2/04.jpg",
+     "src": "files/slides/physio-muscle-2/04.webp",
      "lec": "Muscle physiology, part II",
      "n": 51
     }
@@ -8903,12 +8903,12 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "force",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/04.jpg",
+     "src": "files/slides/physio-muscle-2/04.webp",
      "lec": "Muscle physiology, part II",
      "n": 51
     },
     {
-     "src": "files/slides/physio-muscle-2/28.jpg",
+     "src": "files/slides/physio-muscle-2/28.webp",
      "lec": "Muscle physiology, part II",
      "n": 75
     }
@@ -8944,12 +8944,12 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "force",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/45.jpg",
+     "src": "files/slides/physio-muscle-2/45.webp",
      "lec": "Muscle physiology, part II",
      "n": 92
     },
     {
-     "src": "files/slides/physio-muscle-2/44.jpg",
+     "src": "files/slides/physio-muscle-2/44.webp",
      "lec": "Muscle physiology, part II",
      "n": 91
     }
@@ -8985,7 +8985,7 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "force",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/46.jpg",
+     "src": "files/slides/physio-muscle-2/46.webp",
      "lec": "Muscle physiology, part II",
      "n": 93
     }
@@ -9021,12 +9021,12 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "fibres",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/53.jpg",
+     "src": "files/slides/physio-muscle-2/53.webp",
      "lec": "Muscle physiology, part II",
      "n": 98
     },
     {
-     "src": "files/slides/physio-muscle-2/59.jpg",
+     "src": "files/slides/physio-muscle-2/59.webp",
      "lec": "Muscle physiology, part II",
      "n": 103
     }
@@ -9070,12 +9070,12 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "fibres",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/47.jpg",
+     "src": "files/slides/physio-muscle-2/47.webp",
      "lec": "Muscle physiology, part II, 2025-2026 slides",
      "n": 47
     },
     {
-     "src": "files/slides/physio-muscle-2/49.jpg",
+     "src": "files/slides/physio-muscle-2/49.webp",
      "lec": "Muscle physiology, part II",
      "n": 94
     }
@@ -9119,7 +9119,7 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "fibres",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/57.jpg",
+     "src": "files/slides/physio-muscle-2/57.webp",
      "lec": "Muscle physiology, part II, 2025-2026 slides",
      "n": 57
     }
@@ -9155,7 +9155,7 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "fibres",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/57.jpg",
+     "src": "files/slides/physio-muscle-2/57.webp",
      "lec": "Muscle physiology, part II, 2025-2026 slides",
      "n": 57
     }
@@ -9164,7 +9164,7 @@ SINA.lectures["physio-muscle-2"] = {
   },
   {
    "q": "After several weeks of strict bed rest, which changes does the lecture describe in the leg muscles?",
-   "slides": [{"src": "files/slides/physio-muscle-2/32.jpg", "lec": "Muscle physiology, part II", "n": 32}],
+   "slides": [{"src": "files/slides/physio-muscle-2/32.webp", "lec": "Muscle physiology, part II", "n": 32}],
    "options": [
     "Individual fibres shrink by losing myofibrils",
     "The number of fibres stays the same",
@@ -9229,7 +9229,7 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "fibres",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/62.jpg",
+     "src": "files/slides/physio-muscle-2/62.webp",
      "lec": "Muscle physiology, part II, 2025-2026 slides",
      "n": 62
     }
@@ -9265,7 +9265,7 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "disease",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/64.jpg",
+     "src": "files/slides/physio-muscle-2/64.webp",
      "lec": "Muscle physiology, part II, 2025-2026 slides",
      "n": 64
     }
@@ -9301,7 +9301,7 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "disease",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/64.jpg",
+     "src": "files/slides/physio-muscle-2/64.webp",
      "lec": "Muscle physiology, part II, 2025-2026 slides",
      "n": 64
     }
@@ -9337,7 +9337,7 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "disease",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/65.jpg",
+     "src": "files/slides/physio-muscle-2/65.webp",
      "lec": "Muscle physiology, part II, 2025-2026 slides",
      "n": 65
     }
@@ -9381,12 +9381,12 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "disease",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/64.jpg",
+     "src": "files/slides/physio-muscle-2/64.webp",
      "lec": "Muscle physiology, part II, 2025-2026 slides",
      "n": 64
     },
     {
-     "src": "files/slides/physio-muscle-2/65.jpg",
+     "src": "files/slides/physio-muscle-2/65.webp",
      "lec": "Muscle physiology, part II, 2025-2026 slides",
      "n": 65
     }
@@ -9422,7 +9422,7 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "disease",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/68.jpg",
+     "src": "files/slides/physio-muscle-2/68.webp",
      "lec": "Muscle physiology, part II",
      "n": 107
     }
@@ -9458,7 +9458,7 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "disease",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/68.jpg",
+     "src": "files/slides/physio-muscle-2/68.webp",
      "lec": "Muscle physiology, part II",
      "n": 107
     }
@@ -9497,12 +9497,12 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "disease",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/70.jpg",
+     "src": "files/slides/physio-muscle-2/70.webp",
      "lec": "Muscle physiology, part II",
      "n": 109
     },
     {
-     "src": "files/slides/physio-muscle-2/71.jpg",
+     "src": "files/slides/physio-muscle-2/71.webp",
      "lec": "Muscle physiology, part II",
      "n": 110
     }
@@ -9538,7 +9538,7 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "disease",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/71.jpg",
+     "src": "files/slides/physio-muscle-2/71.webp",
      "lec": "Muscle physiology, part II",
      "n": 110
     }
@@ -9547,7 +9547,7 @@ SINA.lectures["physio-muscle-2"] = {
   },
   {
    "q": "In Duchenne muscular dystrophy, which findings does the lecture describe?",
-   "slides": [{"src": "files/slides/physio-muscle-2/72.jpg", "lec": "Muscle physiology, part II", "n": 72}],
+   "slides": [{"src": "files/slides/physio-muscle-2/72.webp", "lec": "Muscle physiology, part II", "n": 72}],
    "options": [
     "Markedly raised serum creatine kinase",
     "Normal dystrophin staining on biopsy",
@@ -9643,12 +9643,12 @@ SINA.lectures["physio-muscle-2"] = {
    "sec": "nmj",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-2/06.jpg",
+     "src": "files/slides/physio-muscle-2/06.webp",
      "lec": "Muscle physiology, part II",
      "n": 53
     },
     {
-     "src": "files/slides/physio-muscle-2/10.jpg",
+     "src": "files/slides/physio-muscle-2/10.webp",
      "lec": "Muscle physiology, part II",
      "n": 57
     }
@@ -9777,7 +9777,7 @@ SINA.lectures["physio-muscle-2"] = {
   },
   {
    "q": "A 60-year-old man has weakness of his hip and shoulder muscles. In an end plate recording from his muscle, a single vesicle gives a miniature end plate potential of 0.5 mV, as normal, but one nerve impulse gives an end plate potential of only 15 mV. What does this show?",
-   "slides": [{"src": "files/slides/physio-muscle-2/10.jpg", "lec": "Muscle physiology, part II", "n": 10}, {"src": "files/slides/physio-muscle-2/68.jpg", "lec": "Muscle physiology, part II", "n": 68}],
+   "slides": [{"src": "files/slides/physio-muscle-2/10.webp", "lec": "Muscle physiology, part II", "n": 10}, {"src": "files/slides/physio-muscle-2/68.webp", "lec": "Muscle physiology, part II", "n": 68}],
    "options": [
     "Normal release, with the potential cut short by overactive AChE",
     "About 30 vesicles per impulse, not 100: a presynaptic release failure",
@@ -9835,7 +9835,7 @@ SINA.lectures["physio-muscle-2"] = {
   },
   {
    "q": "A 30-year-old woman has muscle weakness. In an end plate recording from her muscle, one nerve impulse gives an end plate potential of only 15 mV, and a single vesicle gives a miniature end plate potential of only 0.15 mV. Which conclusion and treatment fit?",
-   "slides": [{"src": "files/slides/physio-muscle-2/10.jpg", "lec": "Muscle physiology, part II", "n": 10}, {"src": "files/slides/physio-muscle-2/68.jpg", "lec": "Muscle physiology, part II", "n": 68}],
+   "slides": [{"src": "files/slides/physio-muscle-2/10.webp", "lec": "Muscle physiology, part II", "n": 10}, {"src": "files/slides/physio-muscle-2/68.webp", "lec": "Muscle physiology, part II", "n": 68}],
    "options": [
     "Normal release of about 100 vesicles, few receptors: an AChE inhibitor cannot help",
     "Only about 30 vesicles are released, so her terminal Ca2+ channels are failing",
@@ -9893,7 +9893,7 @@ SINA.lectures["physio-muscle-2"] = {
   },
   {
    "q": "A 16-year-old boy has had slowly worsening weakness of his hip and shoulder girdles since about age 8, with enlarged calves. He still walks. His CK-MM is markedly raised, and immunohistochemistry of his muscle shows that dystrophin is present, though abnormal. What is the most likely diagnosis?",
-   "slides": [{"src": "files/slides/physio-muscle-2/74.jpg", "lec": "Muscle physiology, part II", "n": 74}, {"src": "files/slides/physio-muscle-2/71.jpg", "lec": "Muscle physiology, part II", "n": 71}],
+   "slides": [{"src": "files/slides/physio-muscle-2/74.webp", "lec": "Muscle physiology, part II", "n": 74}, {"src": "files/slides/physio-muscle-2/71.webp", "lec": "Muscle physiology, part II", "n": 71}],
    "options": [
     "McArdle disease",
     "Duchenne muscular dystrophy",
@@ -10207,7 +10207,7 @@ SINA.lectures["physio-muscle-2"] = {
    "front": "Sequence of excitation–contraction coupling in skeletal muscle?",
    "back": "AP along sarcolemma → down T-tubules → DHP receptor → ryanodine receptor opens → SR Ca²⁺ released → Ca²⁺ binds troponin C → tropomyosin moves → cross-bridges form",
    "extra": "The <b>T-tubules</b> conduct the depolarisation into the fibre",
-   "img": "files/cards/physio-muscle-2/sina_p08_11.jpg"
+   "img": "files/cards/physio-muscle-2/sina_p08_11.webp"
   },
   {
    "id": "s36vrmar",
@@ -10215,7 +10215,7 @@ SINA.lectures["physio-muscle-2"] = {
    "front": "Cross-bridge cycle steps?",
    "back": "1. Myosin (ADP+Pi) binds actin → 2. Pi release → power stroke → 3. ADP released (rigor state) → 4. ATP binds → myosin detaches → 5. ATP hydrolysis re-cocks head",
    "extra": "<b>ATP binding</b> (not hydrolysis) detaches myosin; hydrolysis re-cocks",
-   "img": "files/cards/physio-muscle-2/sina_p08_21.jpg"
+   "img": "files/cards/physio-muscle-2/sina_p08_21.webp"
   },
   {
    "id": "s36vrmat",
@@ -10286,7 +10286,7 @@ SINA.lectures["physio-muscle-2"] = {
    "front": "What determines a muscle fibre's type?",
    "back": "Activity of its motor neuron (cross-innervation can convert type)",
    "extra": "Fibre type <b>follows the nerve</b>",
-   "img": "files/cards/physio-muscle-2/sina_p08_60.jpg"
+   "img": "files/cards/physio-muscle-2/sina_p08_60.webp"
   },
   {
    "id": "s36vrmbb",
@@ -10797,12 +10797,12 @@ SINA.lectures["physio-pain"] = {
    "sec": "def",
    "slides": [
     {
-     "src": "files/slides/physio-pain/04.jpg",
+     "src": "files/slides/physio-pain/04.webp",
      "lec": "Physiology of pain",
      "n": 4
     },
     {
-     "src": "files/slides/physio-pain/44.jpg",
+     "src": "files/slides/physio-pain/44.webp",
      "lec": "Physiology of pain",
      "n": 44
     }
@@ -10838,7 +10838,7 @@ SINA.lectures["physio-pain"] = {
    "sec": "def",
    "slides": [
     {
-     "src": "files/slides/physio-pain/04.jpg",
+     "src": "files/slides/physio-pain/04.webp",
      "lec": "Physiology of pain",
      "n": 4
     }
@@ -10849,7 +10849,7 @@ SINA.lectures["physio-pain"] = {
    "q": "A man who has lost pain sensation below a spinal cord injury develops skin damage over his buttocks after sitting for hours. What normally prevents this damage?",
    "slides": [
     {
-     "src": "files/slides/physio-pain/06.jpg",
+     "src": "files/slides/physio-pain/06.webp",
      "lec": "Physiology of pain",
      "n": 6
     }
@@ -10918,17 +10918,17 @@ SINA.lectures["physio-pain"] = {
    "sec": "def",
    "slides": [
     {
-     "src": "files/slides/physio-pain/07.jpg",
+     "src": "files/slides/physio-pain/07.webp",
      "lec": "Physiology of pain",
      "n": 7
     },
     {
-     "src": "files/slides/physio-pain/09.jpg",
+     "src": "files/slides/physio-pain/09.webp",
      "lec": "Physiology of pain",
      "n": 9
     },
     {
-     "src": "files/slides/physio-pain/23.jpg",
+     "src": "files/slides/physio-pain/23.webp",
      "lec": "Physiology of pain",
      "n": 23
     }
@@ -10967,7 +10967,7 @@ SINA.lectures["physio-pain"] = {
    "sec": "def",
    "slides": [
     {
-     "src": "files/slides/physio-pain/08.jpg",
+     "src": "files/slides/physio-pain/08.webp",
      "lec": "Physiology of pain",
      "n": 8
     }
@@ -11006,7 +11006,7 @@ SINA.lectures["physio-pain"] = {
    "sec": "rec",
    "slides": [
     {
-     "src": "files/slides/physio-pain/10.jpg",
+     "src": "files/slides/physio-pain/10.webp",
      "lec": "Physiology of pain",
      "n": 10
     }
@@ -11050,7 +11050,7 @@ SINA.lectures["physio-pain"] = {
    "sec": "rec",
    "slides": [
     {
-     "src": "files/slides/physio-pain/11.jpg",
+     "src": "files/slides/physio-pain/11.webp",
      "lec": "Physiology of pain",
      "n": 11
     }
@@ -11089,17 +11089,17 @@ SINA.lectures["physio-pain"] = {
    "sec": "rec",
    "slides": [
     {
-     "src": "files/slides/physio-pain/11.jpg",
+     "src": "files/slides/physio-pain/11.webp",
      "lec": "Physiology of pain",
      "n": 11
     },
     {
-     "src": "files/slides/physio-pain/54.jpg",
+     "src": "files/slides/physio-pain/54.webp",
      "lec": "Physiology of pain",
      "n": 54
     },
     {
-     "src": "files/slides/physio-pain/55.jpg",
+     "src": "files/slides/physio-pain/55.webp",
      "lec": "Physiology of pain",
      "n": 55
     }
@@ -11143,7 +11143,7 @@ SINA.lectures["physio-pain"] = {
    "sec": "rec",
    "slides": [
     {
-     "src": "files/slides/physio-pain/14.jpg",
+     "src": "files/slides/physio-pain/14.webp",
      "lec": "Physiology of pain",
      "n": 14
     }
@@ -11182,7 +11182,7 @@ SINA.lectures["physio-pain"] = {
    "sec": "rec",
    "slides": [
     {
-     "src": "files/slides/physio-pain/18.jpg",
+     "src": "files/slides/physio-pain/18.webp",
      "lec": "Physiology of pain",
      "n": 18
     }
@@ -11218,7 +11218,7 @@ SINA.lectures["physio-pain"] = {
    "sec": "rec",
    "slides": [
     {
-     "src": "files/slides/physio-pain/18.jpg",
+     "src": "files/slides/physio-pain/18.webp",
      "lec": "Physiology of pain",
      "n": 18
     }
@@ -11254,7 +11254,7 @@ SINA.lectures["physio-pain"] = {
    "sec": "rec",
    "slides": [
     {
-     "src": "files/slides/physio-pain/19.jpg",
+     "src": "files/slides/physio-pain/19.webp",
      "lec": "Physiology of pain",
      "n": 19
     }
@@ -11265,7 +11265,7 @@ SINA.lectures["physio-pain"] = {
    "q": "How does muscle spasm cause pain?",
    "slides": [
     {
-     "src": "files/slides/physio-pain/19.jpg",
+     "src": "files/slides/physio-pain/19.webp",
      "lec": "Physiology of pain",
      "n": 19
     }
@@ -11335,7 +11335,7 @@ SINA.lectures["physio-pain"] = {
    "sec": "rec",
    "slides": [
     {
-     "src": "files/slides/physio-pain/10.jpg",
+     "src": "files/slides/physio-pain/10.webp",
      "lec": "Physiology of pain",
      "n": 10
     }
@@ -11371,12 +11371,12 @@ SINA.lectures["physio-pain"] = {
    "sec": "rec",
    "slides": [
     {
-     "src": "files/slides/physio-pain/10.jpg",
+     "src": "files/slides/physio-pain/10.webp",
      "lec": "Physiology of pain",
      "n": 10
     },
     {
-     "src": "files/slides/physio-pain/14.jpg",
+     "src": "files/slides/physio-pain/14.webp",
      "lec": "Physiology of pain",
      "n": 14
     }
@@ -11415,7 +11415,7 @@ SINA.lectures["physio-pain"] = {
    "sec": "rec",
    "slides": [
     {
-     "src": "files/slides/physio-pain/15.jpg",
+     "src": "files/slides/physio-pain/15.webp",
      "lec": "Physiology of pain",
      "n": 15
     }
@@ -11454,12 +11454,12 @@ SINA.lectures["physio-pain"] = {
    "sec": "def",
    "slides": [
     {
-     "src": "files/slides/physio-pain/07.jpg",
+     "src": "files/slides/physio-pain/07.webp",
      "lec": "Physiology of pain",
      "n": 7
     },
     {
-     "src": "files/slides/physio-pain/23.jpg",
+     "src": "files/slides/physio-pain/23.webp",
      "lec": "Physiology of pain",
      "n": 23
     }
@@ -11498,17 +11498,17 @@ SINA.lectures["physio-pain"] = {
    "sec": "path",
    "slides": [
     {
-     "src": "files/slides/physio-pain/23.jpg",
+     "src": "files/slides/physio-pain/23.webp",
      "lec": "Physiology of pain",
      "n": 23
     },
     {
-     "src": "files/slides/physio-pain/56.jpg",
+     "src": "files/slides/physio-pain/56.webp",
      "lec": "Physiology of pain",
      "n": 56
     },
     {
-     "src": "files/slides/physio-pain/57.jpg",
+     "src": "files/slides/physio-pain/57.webp",
      "lec": "Physiology of pain",
      "n": 57
     }
@@ -11547,17 +11547,17 @@ SINA.lectures["physio-pain"] = {
    "sec": "def",
    "slides": [
     {
-     "src": "files/slides/physio-pain/07.jpg",
+     "src": "files/slides/physio-pain/07.webp",
      "lec": "Physiology of pain",
      "n": 7
     },
     {
-     "src": "files/slides/physio-pain/33.jpg",
+     "src": "files/slides/physio-pain/33.webp",
      "lec": "Physiology of pain",
      "n": 33
     },
     {
-     "src": "files/slides/physio-pain/60.jpg",
+     "src": "files/slides/physio-pain/60.webp",
      "lec": "Physiology of pain",
      "n": 60
     }
@@ -11593,12 +11593,12 @@ SINA.lectures["physio-pain"] = {
    "sec": "path",
    "slides": [
     {
-     "src": "files/slides/physio-pain/27.jpg",
+     "src": "files/slides/physio-pain/27.webp",
      "lec": "Physiology of pain",
      "n": 27
     },
     {
-     "src": "files/slides/physio-pain/31.jpg",
+     "src": "files/slides/physio-pain/31.webp",
      "lec": "Physiology of pain",
      "n": 31
     }
@@ -11637,7 +11637,7 @@ SINA.lectures["physio-pain"] = {
    "sec": "path",
    "slides": [
     {
-     "src": "files/slides/physio-pain/30.jpg",
+     "src": "files/slides/physio-pain/30.webp",
      "lec": "Physiology of pain",
      "n": 30
     }
@@ -11648,7 +11648,7 @@ SINA.lectures["physio-pain"] = {
    "q": "A patient with slow-chronic pain usually localizes it to",
    "slides": [
     {
-     "src": "files/slides/physio-pain/34.jpg",
+     "src": "files/slides/physio-pain/34.webp",
      "lec": "Physiology of pain",
      "n": 34
     }
@@ -11717,7 +11717,7 @@ SINA.lectures["physio-pain"] = {
    "sec": "path",
    "slides": [
     {
-     "src": "files/slides/physio-pain/33.jpg",
+     "src": "files/slides/physio-pain/33.webp",
      "lec": "Physiology of pain",
      "n": 33
     }
@@ -11753,12 +11753,12 @@ SINA.lectures["physio-pain"] = {
    "sec": "path",
    "slides": [
     {
-     "src": "files/slides/physio-pain/30.jpg",
+     "src": "files/slides/physio-pain/30.webp",
      "lec": "Physiology of pain",
      "n": 30
     },
     {
-     "src": "files/slides/physio-pain/32.jpg",
+     "src": "files/slides/physio-pain/32.webp",
      "lec": "Physiology of pain",
      "n": 32
     }
@@ -11794,7 +11794,7 @@ SINA.lectures["physio-pain"] = {
    "sec": "path",
    "slides": [
     {
-     "src": "files/slides/physio-pain/46.jpg",
+     "src": "files/slides/physio-pain/46.webp",
      "lec": "Physiology of pain",
      "n": 46
     }
@@ -11833,7 +11833,7 @@ SINA.lectures["physio-pain"] = {
    "sec": "mod",
    "slides": [
     {
-     "src": "files/slides/physio-pain/35.jpg",
+     "src": "files/slides/physio-pain/35.webp",
      "lec": "Physiology of pain",
      "n": 35
     }
@@ -11872,17 +11872,17 @@ SINA.lectures["physio-pain"] = {
    "sec": "mod",
    "slides": [
     {
-     "src": "files/slides/physio-pain/37.jpg",
+     "src": "files/slides/physio-pain/37.webp",
      "lec": "Physiology of pain",
      "n": 37
     },
     {
-     "src": "files/slides/physio-pain/58.jpg",
+     "src": "files/slides/physio-pain/58.webp",
      "lec": "Physiology of pain",
      "n": 58
     },
     {
-     "src": "files/slides/physio-pain/59.jpg",
+     "src": "files/slides/physio-pain/59.webp",
      "lec": "Physiology of pain",
      "n": 59
     }
@@ -11926,12 +11926,12 @@ SINA.lectures["physio-pain"] = {
    "sec": "mod",
    "slides": [
     {
-     "src": "files/slides/physio-pain/35.jpg",
+     "src": "files/slides/physio-pain/35.webp",
      "lec": "Physiology of pain",
      "n": 35
     },
     {
-     "src": "files/slides/physio-pain/52.jpg",
+     "src": "files/slides/physio-pain/52.webp",
      "lec": "Physiology of pain",
      "n": 52
     }
@@ -11942,7 +11942,7 @@ SINA.lectures["physio-pain"] = {
    "q": "Acupuncture is thought to relieve pain through which mechanisms?",
    "slides": [
     {
-     "src": "files/slides/physio-pain/38.jpg",
+     "src": "files/slides/physio-pain/38.webp",
      "lec": "Physiology of pain",
      "n": 38
     }
@@ -12007,7 +12007,7 @@ SINA.lectures["physio-pain"] = {
    "sec": "mod",
    "slides": [
     {
-     "src": "files/slides/physio-pain/51.jpg",
+     "src": "files/slides/physio-pain/51.webp",
      "lec": "Physiology of pain",
      "n": 51
     }
@@ -12043,7 +12043,7 @@ SINA.lectures["physio-pain"] = {
    "sec": "visc",
    "slides": [
     {
-     "src": "files/slides/physio-pain/40.jpg",
+     "src": "files/slides/physio-pain/40.webp",
      "lec": "Physiology of pain",
      "n": 40
     }
@@ -12087,7 +12087,7 @@ SINA.lectures["physio-pain"] = {
    "sec": "visc",
    "slides": [
     {
-     "src": "files/slides/physio-pain/41.jpg",
+     "src": "files/slides/physio-pain/41.webp",
      "lec": "Physiology of pain",
      "n": 41
     }
@@ -12131,12 +12131,12 @@ SINA.lectures["physio-pain"] = {
    "sec": "visc",
    "slides": [
     {
-     "src": "files/slides/physio-pain/41.jpg",
+     "src": "files/slides/physio-pain/41.webp",
      "lec": "Physiology of pain",
      "n": 41
     },
     {
-     "src": "files/slides/physio-pain/42.jpg",
+     "src": "files/slides/physio-pain/42.webp",
      "lec": "Physiology of pain",
      "n": 42
     }
@@ -12180,12 +12180,12 @@ SINA.lectures["physio-pain"] = {
    "sec": "visc",
    "slides": [
     {
-     "src": "files/slides/physio-pain/10.jpg",
+     "src": "files/slides/physio-pain/10.webp",
      "lec": "Physiology of pain",
      "n": 10
     },
     {
-     "src": "files/slides/physio-pain/44.jpg",
+     "src": "files/slides/physio-pain/44.webp",
      "lec": "Physiology of pain",
      "n": 44
     }
@@ -12196,12 +12196,12 @@ SINA.lectures["physio-pain"] = {
    "q": "How does neuropathic pain differ from nociceptive pain?",
    "slides": [
     {
-     "src": "files/slides/physio-pain/15.jpg",
+     "src": "files/slides/physio-pain/15.webp",
      "lec": "Physiology of pain",
      "n": 15
     },
     {
-     "src": "files/slides/physio-pain/04.jpg",
+     "src": "files/slides/physio-pain/04.webp",
      "lec": "Physiology of pain",
      "n": 4
     }
@@ -12238,7 +12238,7 @@ SINA.lectures["physio-pain"] = {
    "q": "Which explanation of phantom limb sensation does the lecture give?",
    "slides": [
     {
-     "src": "files/slides/physio-pain/49.jpg",
+     "src": "files/slides/physio-pain/49.webp",
      "lec": "Physiology of pain",
      "n": 49
     }
@@ -12394,12 +12394,12 @@ SINA.lectures["physio-pain"] = {
    "q": "A 50-year-old man has a neuropathy that has destroyed most of the small myelinated A-delta fibres in his feet, while his unmyelinated C fibres are spared. A pin is pressed firmly into his sole. What does he most likely feel?",
    "slides": [
     {
-     "src": "files/slides/physio-pain/23.jpg",
+     "src": "files/slides/physio-pain/23.webp",
      "lec": "Physiology of pain",
      "n": 23
     },
     {
-     "src": "files/slides/physio-pain/34.jpg",
+     "src": "files/slides/physio-pain/34.webp",
      "lec": "Physiology of pain",
      "n": 34
     }
@@ -12463,12 +12463,12 @@ SINA.lectures["physio-pain"] = {
    "q": "After a knee operation, a 35-year-old woman receives a cyclooxygenase inhibitor and an opioid. Which statements about how the two drugs reduce her pain are right?",
    "slides": [
     {
-     "src": "files/slides/physio-pain/59.jpg",
+     "src": "files/slides/physio-pain/59.webp",
      "lec": "Physiology of pain",
      "n": 59
     },
     {
-     "src": "files/slides/physio-pain/14.jpg",
+     "src": "files/slides/physio-pain/14.webp",
      "lec": "Physiology of pain",
      "n": 14
     }
@@ -12537,12 +12537,12 @@ SINA.lectures["physio-pain"] = {
    "q": "A 65-year-old woman has a neuropathy that has destroyed most of the large A-beta touch fibres in her leg, so light touch is lost there; her C fibres still work. She has a burning pain in the leg, and rubbing the area, which used to ease such pain, no longer helps. Why?",
    "slides": [
     {
-     "src": "files/slides/physio-pain/51.jpg",
+     "src": "files/slides/physio-pain/51.webp",
      "lec": "Physiology of pain",
      "n": 51
     },
     {
-     "src": "files/slides/physio-pain/38.jpg",
+     "src": "files/slides/physio-pain/38.webp",
      "lec": "Physiology of pain",
      "n": 38
     }
@@ -12624,7 +12624,7 @@ SINA.lectures["physio-pain"] = {
    "sec": "rec",
    "slides": [
     {
-     "src": "files/slides/physio-pain/17.jpg",
+     "src": "files/slides/physio-pain/17.webp",
      "lec": "Physiology of pain",
      "n": 17
     }
@@ -12659,12 +12659,12 @@ SINA.lectures["physio-pain"] = {
    "sec": "path",
    "slides": [
     {
-     "src": "files/slides/physio-pain/16.jpg",
+     "src": "files/slides/physio-pain/16.webp",
      "lec": "Physiology of pain",
      "n": 16
     },
     {
-     "src": "files/slides/physio-pain/32.jpg",
+     "src": "files/slides/physio-pain/32.webp",
      "lec": "Physiology of pain",
      "n": 32
     }
@@ -12694,7 +12694,7 @@ SINA.lectures["physio-pain"] = {
    "sec": "path",
    "slides": [
     {
-     "src": "files/slides/physio-pain/46.jpg",
+     "src": "files/slides/physio-pain/46.webp",
      "lec": "Physiology of pain",
      "n": 46
     }
@@ -12724,7 +12724,7 @@ SINA.lectures["physio-pain"] = {
    "sec": "mod",
    "slides": [
     {
-     "src": "files/slides/physio-pain/51.jpg",
+     "src": "files/slides/physio-pain/51.webp",
      "lec": "Physiology of pain",
      "n": 51
     }
@@ -12754,7 +12754,7 @@ SINA.lectures["physio-pain"] = {
    "sec": "rec",
    "slides": [
     {
-     "src": "files/slides/physio-pain/15.jpg",
+     "src": "files/slides/physio-pain/15.webp",
      "lec": "Physiology of pain",
      "n": 15
     }
@@ -12983,7 +12983,7 @@ SINA.lectures["physio-pain"] = {
    "front": "Pain receptors and their adaptation?",
    "back": "Free nerve endings (skin, periosteum, arteries, joints, falx/tentorium); adapt little or not at all (can sensitise)",
    "extra": "Non-adaptation keeps you <b>aware of ongoing damage</b>",
-   "img": "files/cards/physio-pain/sina_p05_10.jpg"
+   "img": "files/cards/physio-pain/sina_p05_10.webp"
   },
   {
    "id": "s36vrm93",
@@ -13525,7 +13525,7 @@ SINA.lectures["physio-stress"] = {
    "sec": "def",
    "slides": [
     {
-     "src": "files/slides/physio-stress-26/03.jpg",
+     "src": "files/slides/physio-stress-26/03.webp",
      "lec": "Physiology of stress",
      "n": 3
     }
@@ -13561,7 +13561,7 @@ SINA.lectures["physio-stress"] = {
    "sec": "def",
    "slides": [
     {
-     "src": "files/slides/physio-stress-26/03.jpg",
+     "src": "files/slides/physio-stress-26/03.webp",
      "lec": "Physiology of stress",
      "n": 3
     }
@@ -13602,7 +13602,7 @@ SINA.lectures["physio-stress"] = {
    "sec": "def",
    "slides": [
     {
-     "src": "files/slides/physio-stress-26/03.jpg",
+     "src": "files/slides/physio-stress-26/03.webp",
      "lec": "Physiology of stress",
      "n": 3
     }
@@ -13638,7 +13638,7 @@ SINA.lectures["physio-stress"] = {
    "sec": "def",
    "slides": [
     {
-     "src": "files/slides/physio-stress/04.jpg",
+     "src": "files/slides/physio-stress/04.webp",
      "lec": "Physiology of stress, 2025-2026 slides",
      "n": 4
     }
@@ -13679,7 +13679,7 @@ SINA.lectures["physio-stress"] = {
    "sec": "def",
    "slides": [
     {
-     "src": "files/slides/physio-stress/05.jpg",
+     "src": "files/slides/physio-stress/05.webp",
      "lec": "Physiology of stress, 2025-2026 slides",
      "n": 5
     }
@@ -13715,7 +13715,7 @@ SINA.lectures["physio-stress"] = {
    "sec": "def",
    "slides": [
     {
-     "src": "files/slides/physio-stress/08.jpg",
+     "src": "files/slides/physio-stress/08.webp",
      "lec": "Physiology of stress, 2025-2026 slides",
      "n": 8
     }
@@ -13759,7 +13759,7 @@ SINA.lectures["physio-stress"] = {
    "sec": "types",
    "slides": [
     {
-     "src": "files/slides/physio-stress/09.jpg",
+     "src": "files/slides/physio-stress/09.webp",
      "lec": "Physiology of stress, 2025-2026 slides",
      "n": 9
     }
@@ -13795,12 +13795,12 @@ SINA.lectures["physio-stress"] = {
    "sec": "types",
    "slides": [
     {
-     "src": "files/slides/physio-stress/09.jpg",
+     "src": "files/slides/physio-stress/09.webp",
      "lec": "Physiology of stress, 2025-2026 slides",
      "n": 9
     },
     {
-     "src": "files/slides/physio-stress/10.jpg",
+     "src": "files/slides/physio-stress/10.webp",
      "lec": "Physiology of stress, 2025-2026 slides",
      "n": 10
     }
@@ -13836,12 +13836,12 @@ SINA.lectures["physio-stress"] = {
    "sec": "types",
    "slides": [
     {
-     "src": "files/slides/physio-stress-26/05.jpg",
+     "src": "files/slides/physio-stress-26/05.webp",
      "lec": "Physiology of stress",
      "n": 5
     },
     {
-     "src": "files/slides/physio-stress/10.jpg",
+     "src": "files/slides/physio-stress/10.webp",
      "lec": "Physiology of stress, 2025-2026 slides",
      "n": 10
     }
@@ -13885,7 +13885,7 @@ SINA.lectures["physio-stress"] = {
    "sec": "types",
    "slides": [
     {
-     "src": "files/slides/physio-stress/11.jpg",
+     "src": "files/slides/physio-stress/11.webp",
      "lec": "Physiology of stress, 2025-2026 slides",
      "n": 11
     }
@@ -13921,12 +13921,12 @@ SINA.lectures["physio-stress"] = {
    "sec": "types",
    "slides": [
     {
-     "src": "files/slides/physio-stress-26/10.jpg",
+     "src": "files/slides/physio-stress-26/10.webp",
      "lec": "Physiology of stress",
      "n": 10
     },
     {
-     "src": "files/slides/physio-stress/13.jpg",
+     "src": "files/slides/physio-stress/13.webp",
      "lec": "Physiology of stress, 2025-2026 slides",
      "n": 13
     }
@@ -13970,12 +13970,12 @@ SINA.lectures["physio-stress"] = {
    "sec": "types",
    "slides": [
     {
-     "src": "files/slides/physio-stress-26/10.jpg",
+     "src": "files/slides/physio-stress-26/10.webp",
      "lec": "Physiology of stress",
      "n": 10
     },
     {
-     "src": "files/slides/physio-stress/13.jpg",
+     "src": "files/slides/physio-stress/13.webp",
      "lec": "Physiology of stress, 2025-2026 slides",
      "n": 13
     }
@@ -14014,12 +14014,12 @@ SINA.lectures["physio-stress"] = {
    "sec": "types",
    "slides": [
     {
-     "src": "files/slides/physio-stress-26/14.jpg",
+     "src": "files/slides/physio-stress-26/14.webp",
      "lec": "Physiology of stress",
      "n": 14
     },
     {
-     "src": "files/slides/physio-stress-26/10.jpg",
+     "src": "files/slides/physio-stress-26/10.webp",
      "lec": "Physiology of stress",
      "n": 10
     }
@@ -14058,12 +14058,12 @@ SINA.lectures["physio-stress"] = {
    "sec": "ff",
    "slides": [
     {
-     "src": "files/slides/physio-stress-26/16.jpg",
+     "src": "files/slides/physio-stress-26/16.webp",
      "lec": "Physiology of stress",
      "n": 16
     },
     {
-     "src": "files/slides/physio-stress-26/06.jpg",
+     "src": "files/slides/physio-stress-26/06.webp",
      "lec": "Physiology of stress",
      "n": 6
     }
@@ -14102,12 +14102,12 @@ SINA.lectures["physio-stress"] = {
    "sec": "hpa",
    "slides": [
     {
-     "src": "files/slides/physio-stress-26/15.jpg",
+     "src": "files/slides/physio-stress-26/15.webp",
      "lec": "Physiology of stress",
      "n": 15
     },
     {
-     "src": "files/slides/physio-stress-26/08.jpg",
+     "src": "files/slides/physio-stress-26/08.webp",
      "lec": "Physiology of stress",
      "n": 8
     }
@@ -14151,12 +14151,12 @@ SINA.lectures["physio-stress"] = {
    "sec": "ff",
    "slides": [
     {
-     "src": "files/slides/physio-stress-26/06.jpg",
+     "src": "files/slides/physio-stress-26/06.webp",
      "lec": "Physiology of stress",
      "n": 6
     },
     {
-     "src": "files/slides/physio-stress/15.jpg",
+     "src": "files/slides/physio-stress/15.webp",
      "lec": "Physiology of stress, 2025-2026 slides",
      "n": 15
     }
@@ -14192,7 +14192,7 @@ SINA.lectures["physio-stress"] = {
    "sec": "ff",
    "slides": [
     {
-     "src": "files/slides/physio-stress/15.jpg",
+     "src": "files/slides/physio-stress/15.webp",
      "lec": "Physiology of stress, 2025-2026 slides",
      "n": 15
     }
@@ -14233,7 +14233,7 @@ SINA.lectures["physio-stress"] = {
    "sec": "ff",
    "slides": [
     {
-     "src": "files/slides/physio-stress-26/06.jpg",
+     "src": "files/slides/physio-stress-26/06.webp",
      "lec": "Physiology of stress",
      "n": 6
     }
@@ -14269,7 +14269,7 @@ SINA.lectures["physio-stress"] = {
    "sec": "ff",
    "slides": [
     {
-     "src": "files/slides/physio-stress-26/07.jpg",
+     "src": "files/slides/physio-stress-26/07.webp",
      "lec": "Physiology of stress",
      "n": 7
     }
@@ -14313,7 +14313,7 @@ SINA.lectures["physio-stress"] = {
    "sec": "ff",
    "slides": [
     {
-     "src": "files/slides/physio-stress-26/07.jpg",
+     "src": "files/slides/physio-stress-26/07.webp",
      "lec": "Physiology of stress",
      "n": 7
     }
@@ -14349,12 +14349,12 @@ SINA.lectures["physio-stress"] = {
    "sec": "hpa",
    "slides": [
     {
-     "src": "files/slides/physio-stress-26/12.jpg",
+     "src": "files/slides/physio-stress-26/12.webp",
      "lec": "Physiology of stress",
      "n": 12
     },
     {
-     "src": "files/slides/physio-stress-26/08.jpg",
+     "src": "files/slides/physio-stress-26/08.webp",
      "lec": "Physiology of stress",
      "n": 8
     }
@@ -14395,12 +14395,12 @@ SINA.lectures["physio-stress"] = {
    "sec": "hpa",
    "slides": [
     {
-     "src": "files/slides/physio-stress-26/08.jpg",
+     "src": "files/slides/physio-stress-26/08.webp",
      "lec": "Physiology of stress",
      "n": 8
     },
     {
-     "src": "files/slides/physio-stress/18.jpg",
+     "src": "files/slides/physio-stress/18.webp",
      "lec": "Physiology of stress, 2025-2026 slides",
      "n": 18
     }
@@ -14436,7 +14436,7 @@ SINA.lectures["physio-stress"] = {
    "sec": "hpa",
    "slides": [
     {
-     "src": "files/slides/physio-stress-26/08.jpg",
+     "src": "files/slides/physio-stress-26/08.webp",
      "lec": "Physiology of stress",
      "n": 8
     }
@@ -14472,7 +14472,7 @@ SINA.lectures["physio-stress"] = {
    "sec": "hpa",
    "slides": [
     {
-     "src": "files/slides/physio-stress/19.jpg",
+     "src": "files/slides/physio-stress/19.webp",
      "lec": "Physiology of stress, 2025-2026 slides",
      "n": 19
     }
@@ -14513,12 +14513,12 @@ SINA.lectures["physio-stress"] = {
    "sec": "hpa",
    "slides": [
     {
-     "src": "files/slides/physio-stress-26/09.jpg",
+     "src": "files/slides/physio-stress-26/09.webp",
      "lec": "Physiology of stress",
      "n": 9
     },
     {
-     "src": "files/slides/physio-stress/20.jpg",
+     "src": "files/slides/physio-stress/20.webp",
      "lec": "Physiology of stress, 2025-2026 slides",
      "n": 20
     }
@@ -14554,7 +14554,7 @@ SINA.lectures["physio-stress"] = {
    "sec": "hpa",
    "slides": [
     {
-     "src": "files/slides/physio-stress/21.jpg",
+     "src": "files/slides/physio-stress/21.webp",
      "lec": "Physiology of stress, 2025-2026 slides",
      "n": 21
     }
@@ -14598,7 +14598,7 @@ SINA.lectures["physio-stress"] = {
    "sec": "hpa",
    "slides": [
     {
-     "src": "files/slides/physio-stress/21.jpg",
+     "src": "files/slides/physio-stress/21.webp",
      "lec": "Physiology of stress, 2025-2026 slides",
      "n": 21
     }
@@ -14634,12 +14634,12 @@ SINA.lectures["physio-stress"] = {
    "sec": "hpa",
    "slides": [
     {
-     "src": "files/slides/physio-stress-26/12.jpg",
+     "src": "files/slides/physio-stress-26/12.webp",
      "lec": "Physiology of stress",
      "n": 12
     },
     {
-     "src": "files/slides/physio-stress/23.jpg",
+     "src": "files/slides/physio-stress/23.webp",
      "lec": "Physiology of stress, 2025-2026 slides",
      "n": 23
     }
@@ -14675,7 +14675,7 @@ SINA.lectures["physio-stress"] = {
    "sec": "hpa",
    "slides": [
     {
-     "src": "files/slides/physio-stress/25.jpg",
+     "src": "files/slides/physio-stress/25.webp",
      "lec": "Physiology of stress, 2025-2026 slides",
      "n": 25
     }
@@ -14719,12 +14719,12 @@ SINA.lectures["physio-stress"] = {
    "sec": "chronic",
    "slides": [
     {
-     "src": "files/slides/physio-stress-26/11.jpg",
+     "src": "files/slides/physio-stress-26/11.webp",
      "lec": "Physiology of stress",
      "n": 11
     },
     {
-     "src": "files/slides/physio-stress/27.jpg",
+     "src": "files/slides/physio-stress/27.webp",
      "lec": "Physiology of stress, 2025-2026 slides",
      "n": 27
     }
@@ -14760,7 +14760,7 @@ SINA.lectures["physio-stress"] = {
    "sec": "chronic",
    "slides": [
     {
-     "src": "files/slides/physio-stress/27.jpg",
+     "src": "files/slides/physio-stress/27.webp",
      "lec": "Physiology of stress, 2025-2026 slides",
      "n": 27
     }
@@ -14769,7 +14769,7 @@ SINA.lectures["physio-stress"] = {
   },
   {
    "q": "Chronic stress effects outside the nervous and cardiovascular systems include:",
-   "slides": [{"src": "files/slides/physio-stress/27.jpg", "lec": "Physiology of stress", "n": 27}],
+   "slides": [{"src": "files/slides/physio-stress/27.webp", "lec": "Physiology of stress", "n": 27}],
    "beyond": true,
    "options": [
     "Temporomandibular joint pain",
@@ -14986,7 +14986,7 @@ SINA.lectures["physio-stress"] = {
    },
    "slides": [
     {
-     "src": "files/slides/physio-stress-26/12.jpg",
+     "src": "files/slides/physio-stress-26/12.webp",
      "lec": "Physiology of stress",
      "n": 12
     }
@@ -15055,7 +15055,7 @@ SINA.lectures["physio-stress"] = {
    },
    "slides": [
     {
-     "src": "files/slides/physio-stress-26/06.jpg",
+     "src": "files/slides/physio-stress-26/06.webp",
      "lec": "Physiology of stress",
      "n": 6
     }
@@ -15119,7 +15119,7 @@ SINA.lectures["physio-stress"] = {
    },
    "slides": [
     {
-     "src": "files/slides/physio-stress-26/09.jpg",
+     "src": "files/slides/physio-stress-26/09.webp",
      "lec": "Physiology of stress",
      "n": 9
     }
@@ -15158,7 +15158,7 @@ SINA.lectures["physio-stress"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physio-stress-26/04.jpg",
+     "src": "files/slides/physio-stress-26/04.webp",
      "lec": "Physiology of stress",
      "n": 4
     }
@@ -15198,7 +15198,7 @@ SINA.lectures["physio-stress"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physio-stress-26/04.jpg",
+     "src": "files/slides/physio-stress-26/04.webp",
      "lec": "Physiology of stress",
      "n": 4
     }
@@ -15245,7 +15245,7 @@ SINA.lectures["physio-stress"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physio-stress-26/05.jpg",
+     "src": "files/slides/physio-stress-26/05.webp",
      "lec": "Physiology of stress",
      "n": 5
     }
@@ -15285,7 +15285,7 @@ SINA.lectures["physio-stress"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physio-stress-26/09.jpg",
+     "src": "files/slides/physio-stress-26/09.webp",
      "lec": "Physiology of stress",
      "n": 9
     }
@@ -15334,7 +15334,7 @@ SINA.lectures["physio-stress"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physio-stress-26/11.jpg",
+     "src": "files/slides/physio-stress-26/11.webp",
      "lec": "Physiology of stress",
      "n": 11
     }
@@ -15374,7 +15374,7 @@ SINA.lectures["physio-stress"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physio-stress-26/11.jpg",
+     "src": "files/slides/physio-stress-26/11.webp",
      "lec": "Physiology of stress",
      "n": 11
     }
@@ -15421,7 +15421,7 @@ SINA.lectures["physio-stress"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physio-stress-26/11.jpg",
+     "src": "files/slides/physio-stress-26/11.webp",
      "lec": "Physiology of stress",
      "n": 11
     }
@@ -15465,7 +15465,7 @@ SINA.lectures["physio-stress"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physio-stress-26/12.jpg",
+     "src": "files/slides/physio-stress-26/12.webp",
      "lec": "Physiology of stress",
      "n": 12
     }
@@ -15494,7 +15494,7 @@ SINA.lectures["physio-stress"] = {
    "sec": "hpa",
    "slides": [
     {
-     "src": "files/slides/physio-stress/17.jpg",
+     "src": "files/slides/physio-stress/17.webp",
      "lec": "Physiology of stress",
      "n": 17
     }
@@ -15524,7 +15524,7 @@ SINA.lectures["physio-stress"] = {
    "sec": "hpa",
    "slides": [
     {
-     "src": "files/slides/physio-stress/20.jpg",
+     "src": "files/slides/physio-stress/20.webp",
      "lec": "Physiology of stress",
      "n": 20
     }
@@ -15554,7 +15554,7 @@ SINA.lectures["physio-stress"] = {
    "sec": "hpa",
    "slides": [
     {
-     "src": "files/slides/physio-stress/23.jpg",
+     "src": "files/slides/physio-stress/23.webp",
      "lec": "Physiology of stress",
      "n": 23
     }
@@ -16276,7 +16276,7 @@ SINA.lectures["physio-vision"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/06.jpg",
+     "src": "files/slides/physio-vision-26/06.webp",
      "lec": "Physiology of vision",
      "n": 6
     }
@@ -16317,12 +16317,12 @@ SINA.lectures["physio-vision"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/07.jpg",
+     "src": "files/slides/physio-vision-26/07.webp",
      "lec": "Physiology of vision",
      "n": 7
     },
     {
-     "src": "files/slides/physio-vision/06.jpg",
+     "src": "files/slides/physio-vision/06.webp",
      "lec": "Physiology of vision, 2025-2026 slides",
      "n": 6
     }
@@ -16358,7 +16358,7 @@ SINA.lectures["physio-vision"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/08.jpg",
+     "src": "files/slides/physio-vision-26/08.webp",
      "lec": "Physiology of vision",
      "n": 8
     }
@@ -16398,12 +16398,12 @@ SINA.lectures["physio-vision"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/08.jpg",
+     "src": "files/slides/physio-vision-26/08.webp",
      "lec": "Physiology of vision",
      "n": 8
     },
     {
-     "src": "files/slides/physio-vision/07.jpg",
+     "src": "files/slides/physio-vision/07.webp",
      "lec": "Physiology of vision, 2025-2026 slides",
      "n": 7
     }
@@ -16439,7 +16439,7 @@ SINA.lectures["physio-vision"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-vision/08.jpg",
+     "src": "files/slides/physio-vision/08.webp",
      "lec": "Physiology of vision, 2025-2026 slides",
      "n": 8
     }
@@ -16475,12 +16475,12 @@ SINA.lectures["physio-vision"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/07.jpg",
+     "src": "files/slides/physio-vision-26/07.webp",
      "lec": "Physiology of vision",
      "n": 7
     },
     {
-     "src": "files/slides/physio-vision/09.jpg",
+     "src": "files/slides/physio-vision/09.webp",
      "lec": "Physiology of vision, 2025-2026 slides",
      "n": 9
     }
@@ -16516,7 +16516,7 @@ SINA.lectures["physio-vision"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/15.jpg",
+     "src": "files/slides/physio-vision-26/15.webp",
      "lec": "Physiology of vision",
      "n": 15
     }
@@ -16556,7 +16556,7 @@ SINA.lectures["physio-vision"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/12.jpg",
+     "src": "files/slides/physio-vision-26/12.webp",
      "lec": "Physiology of vision",
      "n": 12
     }
@@ -16592,12 +16592,12 @@ SINA.lectures["physio-vision"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/12.jpg",
+     "src": "files/slides/physio-vision-26/12.webp",
      "lec": "Physiology of vision",
      "n": 12
     },
     {
-     "src": "files/slides/physio-vision/12.jpg",
+     "src": "files/slides/physio-vision/12.webp",
      "lec": "Physiology of vision, 2025-2026 slides",
      "n": 12
     }
@@ -16633,12 +16633,12 @@ SINA.lectures["physio-vision"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/13.jpg",
+     "src": "files/slides/physio-vision-26/13.webp",
      "lec": "Physiology of vision",
      "n": 13
     },
     {
-     "src": "files/slides/physio-vision/14.jpg",
+     "src": "files/slides/physio-vision/14.webp",
      "lec": "Physiology of vision, 2025-2026 slides",
      "n": 14
     }
@@ -16674,12 +16674,12 @@ SINA.lectures["physio-vision"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/13.jpg",
+     "src": "files/slides/physio-vision-26/13.webp",
      "lec": "Physiology of vision",
      "n": 13
     },
     {
-     "src": "files/slides/physio-vision-26/14.jpg",
+     "src": "files/slides/physio-vision-26/14.webp",
      "lec": "Physiology of vision",
      "n": 14
     }
@@ -16715,7 +16715,7 @@ SINA.lectures["physio-vision"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/14.jpg",
+     "src": "files/slides/physio-vision-26/14.webp",
      "lec": "Physiology of vision",
      "n": 14
     }
@@ -16751,17 +16751,17 @@ SINA.lectures["physio-vision"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/13.jpg",
+     "src": "files/slides/physio-vision-26/13.webp",
      "lec": "Physiology of vision",
      "n": 13
     },
     {
-     "src": "files/slides/physio-vision/11.jpg",
+     "src": "files/slides/physio-vision/11.webp",
      "lec": "Physiology of vision, 2025-2026 slides",
      "n": 11
     },
     {
-     "src": "files/slides/physio-vision/15.jpg",
+     "src": "files/slides/physio-vision/15.webp",
      "lec": "Physiology of vision, 2025-2026 slides",
      "n": 15
     }
@@ -16802,7 +16802,7 @@ SINA.lectures["physio-vision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/10.jpg",
+     "src": "files/slides/physio-vision-26/10.webp",
      "lec": "Physiology of vision",
      "n": 10
     }
@@ -16838,12 +16838,12 @@ SINA.lectures["physio-vision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/11.jpg",
+     "src": "files/slides/physio-vision-26/11.webp",
      "lec": "Physiology of vision",
      "n": 11
     },
     {
-     "src": "files/slides/physio-vision/19.jpg",
+     "src": "files/slides/physio-vision/19.webp",
      "lec": "Physiology of vision, 2025-2026 slides",
      "n": 19
     }
@@ -16884,7 +16884,7 @@ SINA.lectures["physio-vision"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/11.jpg",
+     "src": "files/slides/physio-vision-26/11.webp",
      "lec": "Physiology of vision",
      "n": 11
     }
@@ -16922,7 +16922,7 @@ SINA.lectures["physio-vision"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/16.jpg",
+     "src": "files/slides/physio-vision-26/16.webp",
      "lec": "Physiology of vision",
      "n": 16
     }
@@ -16973,12 +16973,12 @@ SINA.lectures["physio-vision"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/16.jpg",
+     "src": "files/slides/physio-vision-26/16.webp",
      "lec": "Physiology of vision",
      "n": 16
     },
     {
-     "src": "files/slides/physio-vision-26/18.jpg",
+     "src": "files/slides/physio-vision-26/18.webp",
      "lec": "Physiology of vision",
      "n": 18
     }
@@ -17014,7 +17014,7 @@ SINA.lectures["physio-vision"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/17.jpg",
+     "src": "files/slides/physio-vision-26/17.webp",
      "lec": "Physiology of vision",
      "n": 17
     }
@@ -17050,12 +17050,12 @@ SINA.lectures["physio-vision"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/17.jpg",
+     "src": "files/slides/physio-vision-26/17.webp",
      "lec": "Physiology of vision",
      "n": 17
     },
     {
-     "src": "files/slides/physio-vision/23.jpg",
+     "src": "files/slides/physio-vision/23.webp",
      "lec": "Physiology of vision, 2025-2026 slides",
      "n": 23
     }
@@ -17091,12 +17091,12 @@ SINA.lectures["physio-vision"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vision/23.jpg",
+     "src": "files/slides/physio-vision/23.webp",
      "lec": "Physiology of vision, 2025-2026 slides",
      "n": 23
     },
     {
-     "src": "files/slides/physio-vision/26.jpg",
+     "src": "files/slides/physio-vision/26.webp",
      "lec": "Physiology of vision, 2025-2026 slides",
      "n": 26
     }
@@ -17132,12 +17132,12 @@ SINA.lectures["physio-vision"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/18.jpg",
+     "src": "files/slides/physio-vision-26/18.webp",
      "lec": "Physiology of vision",
      "n": 18
     },
     {
-     "src": "files/slides/physio-vision/25.jpg",
+     "src": "files/slides/physio-vision/25.webp",
      "lec": "Physiology of vision, 2025-2026 slides",
      "n": 25
     }
@@ -17177,7 +17177,7 @@ SINA.lectures["physio-vision"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/19.jpg",
+     "src": "files/slides/physio-vision-26/19.webp",
      "lec": "Physiology of vision",
      "n": 19
     }
@@ -17213,7 +17213,7 @@ SINA.lectures["physio-vision"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/20.jpg",
+     "src": "files/slides/physio-vision-26/20.webp",
      "lec": "Physiology of vision",
      "n": 20
     }
@@ -17249,12 +17249,12 @@ SINA.lectures["physio-vision"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/20.jpg",
+     "src": "files/slides/physio-vision-26/20.webp",
      "lec": "Physiology of vision",
      "n": 20
     },
     {
-     "src": "files/slides/physio-vision/27.jpg",
+     "src": "files/slides/physio-vision/27.webp",
      "lec": "Physiology of vision, 2025-2026 slides",
      "n": 27
     }
@@ -17295,7 +17295,7 @@ SINA.lectures["physio-vision"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vision/27.jpg",
+     "src": "files/slides/physio-vision/27.webp",
      "lec": "Physiology of vision, 2025-2026 slides",
      "n": 27
     }
@@ -17335,12 +17335,12 @@ SINA.lectures["physio-vision"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/23.jpg",
+     "src": "files/slides/physio-vision-26/23.webp",
      "lec": "Physiology of vision",
      "n": 23
     },
     {
-     "src": "files/slides/physio-vision/29.jpg",
+     "src": "files/slides/physio-vision/29.webp",
      "lec": "Physiology of vision, 2025-2026 slides",
      "n": 29
     }
@@ -17380,7 +17380,7 @@ SINA.lectures["physio-vision"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/24.jpg",
+     "src": "files/slides/physio-vision-26/24.webp",
      "lec": "Physiology of vision",
      "n": 24
     }
@@ -17416,7 +17416,7 @@ SINA.lectures["physio-vision"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/31.jpg",
+     "src": "files/slides/physio-vision-26/31.webp",
      "lec": "Physiology of vision",
      "n": 31
     }
@@ -17452,7 +17452,7 @@ SINA.lectures["physio-vision"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/31.jpg",
+     "src": "files/slides/physio-vision-26/31.webp",
      "lec": "Physiology of vision",
      "n": 31
     }
@@ -17492,7 +17492,7 @@ SINA.lectures["physio-vision"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/22.jpg",
+     "src": "files/slides/physio-vision-26/22.webp",
      "lec": "Physiology of vision",
      "n": 22
     }
@@ -17528,12 +17528,12 @@ SINA.lectures["physio-vision"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/27.jpg",
+     "src": "files/slides/physio-vision-26/27.webp",
      "lec": "Physiology of vision",
      "n": 27
     },
     {
-     "src": "files/slides/physio-vision-26/25.jpg",
+     "src": "files/slides/physio-vision-26/25.webp",
      "lec": "Physiology of vision",
      "n": 25
     }
@@ -17573,12 +17573,12 @@ SINA.lectures["physio-vision"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/26.jpg",
+     "src": "files/slides/physio-vision-26/26.webp",
      "lec": "Physiology of vision",
      "n": 26
     },
     {
-     "src": "files/slides/physio-vision/34.jpg",
+     "src": "files/slides/physio-vision/34.webp",
      "lec": "Physiology of vision, 2025-2026 slides",
      "n": 34
     }
@@ -17614,7 +17614,7 @@ SINA.lectures["physio-vision"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/21.jpg",
+     "src": "files/slides/physio-vision-26/21.webp",
      "lec": "Physiology of vision",
      "n": 21
     }
@@ -17650,7 +17650,7 @@ SINA.lectures["physio-vision"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-vision/37.jpg",
+     "src": "files/slides/physio-vision/37.webp",
      "lec": "Physiology of vision, 2025-2026 slides",
      "n": 37
     }
@@ -17683,7 +17683,7 @@ SINA.lectures["physio-vision"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-vision/38.jpg",
+     "src": "files/slides/physio-vision/38.webp",
      "lec": "Physiology of vision, 2025-2026 slides",
      "n": 38
     }
@@ -17778,7 +17778,7 @@ SINA.lectures["physio-vision"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-vision/29.jpg",
+     "src": "files/slides/physio-vision/29.webp",
      "lec": "Physiology of vision, 2025-2026 slides",
      "n": 29
     }
@@ -17814,7 +17814,7 @@ SINA.lectures["physio-vision"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-vision/31.jpg",
+     "src": "files/slides/physio-vision/31.webp",
      "lec": "Physiology of vision, 2025-2026 slides",
      "n": 31
     }
@@ -17878,7 +17878,7 @@ SINA.lectures["physio-vision"] = {
    },
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/14.jpg",
+     "src": "files/slides/physio-vision-26/14.webp",
      "lec": "Physiology of vision",
      "n": 14
     }
@@ -17942,12 +17942,12 @@ SINA.lectures["physio-vision"] = {
    },
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/15.jpg",
+     "src": "files/slides/physio-vision-26/15.webp",
      "lec": "Physiology of vision",
      "n": 15
     },
     {
-     "src": "files/slides/physio-vision/09.jpg",
+     "src": "files/slides/physio-vision/09.webp",
      "lec": "Physiology of vision, 2025-2026 slides",
      "n": 9
     }
@@ -18011,7 +18011,7 @@ SINA.lectures["physio-vision"] = {
    },
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/20.jpg",
+     "src": "files/slides/physio-vision-26/20.webp",
      "lec": "Physiology of vision",
      "n": 20
     }
@@ -18057,7 +18057,7 @@ SINA.lectures["physio-vision"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/25.jpg",
+     "src": "files/slides/physio-vision-26/25.webp",
      "lec": "Physiology of vision",
      "n": 25
     }
@@ -18097,12 +18097,12 @@ SINA.lectures["physio-vision"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/28.jpg",
+     "src": "files/slides/physio-vision-26/28.webp",
      "lec": "Physiology of vision",
      "n": 28
     },
     {
-     "src": "files/slides/physio-vision-26/29.jpg",
+     "src": "files/slides/physio-vision-26/29.webp",
      "lec": "Physiology of vision",
      "n": 29
     }
@@ -18142,12 +18142,12 @@ SINA.lectures["physio-vision"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/28.jpg",
+     "src": "files/slides/physio-vision-26/28.webp",
      "lec": "Physiology of vision",
      "n": 28
     },
     {
-     "src": "files/slides/physio-vision-26/29.jpg",
+     "src": "files/slides/physio-vision-26/29.webp",
      "lec": "Physiology of vision",
      "n": 29
     }
@@ -18187,7 +18187,7 @@ SINA.lectures["physio-vision"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/10.jpg",
+     "src": "files/slides/physio-vision-26/10.webp",
      "lec": "Physiology of vision",
      "n": 10
     }
@@ -18227,7 +18227,7 @@ SINA.lectures["physio-vision"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/17.jpg",
+     "src": "files/slides/physio-vision-26/17.webp",
      "lec": "Physiology of vision",
      "n": 17
     }
@@ -18267,7 +18267,7 @@ SINA.lectures["physio-vision"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/22.jpg",
+     "src": "files/slides/physio-vision-26/22.webp",
      "lec": "Physiology of vision",
      "n": 22
     }
@@ -18314,7 +18314,7 @@ SINA.lectures["physio-vision"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/26.jpg",
+     "src": "files/slides/physio-vision-26/26.webp",
      "lec": "Physiology of vision",
      "n": 26
     }
@@ -18354,12 +18354,12 @@ SINA.lectures["physio-vision"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/physio-vision-26/19.jpg",
+     "src": "files/slides/physio-vision-26/19.webp",
      "lec": "Physiology of vision",
      "n": 19
     },
     {
-     "src": "files/slides/physio-vision-26/16.jpg",
+     "src": "files/slides/physio-vision-26/16.webp",
      "lec": "Physiology of vision",
      "n": 16
     }
@@ -18388,12 +18388,12 @@ SINA.lectures["physio-vision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-vision/19.jpg",
+     "src": "files/slides/physio-vision/19.webp",
      "lec": "Physiology of vision",
      "n": 19
     },
     {
-     "src": "files/slides/physio-vision/20.jpg",
+     "src": "files/slides/physio-vision/20.webp",
      "lec": "Physiology of vision",
      "n": 20
     }
@@ -18423,12 +18423,12 @@ SINA.lectures["physio-vision"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-vision/33.jpg",
+     "src": "files/slides/physio-vision/33.webp",
      "lec": "Physiology of vision",
      "n": 33
     },
     {
-     "src": "files/slides/physio-vision/30.jpg",
+     "src": "files/slides/physio-vision/30.webp",
      "lec": "Physiology of vision",
      "n": 30
     }
@@ -18458,7 +18458,7 @@ SINA.lectures["physio-vision"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-vision/35.jpg",
+     "src": "files/slides/physio-vision/35.webp",
      "lec": "Physiology of vision",
      "n": 35
     }
@@ -18652,7 +18652,7 @@ SINA.lectures["physio-vision"] = {
    "front": "Where does refraction occur in the eye?",
    "back": "4 surfaces (front and back of cornea, front and back of lens); cornea provides ~2/3 of refractive power",
    "extra": "The air–cornea interface has the <b>largest index difference</b>",
-   "img": "files/cards/physio-vision/sina_p09_08.jpg"
+   "img": "files/cards/physio-vision/sina_p09_08.webp"
   },
   {
    "id": "s36vrmhg",
@@ -18660,7 +18660,7 @@ SINA.lectures["physio-vision"] = {
    "front": "Corneal reflex pathway?",
    "back": "Afferent: trigeminal (V1) → trigeminal nucleus → efferent: facial nerve (VII) → eyelid closure (both eyes)",
    "extra": "Protects the cornea, which is <b>rich in nerve endings</b>",
-   "img": "files/cards/physio-vision/sina_p09_09.jpg"
+   "img": "files/cards/physio-vision/sina_p09_09.webp"
   },
   {
    "id": "s36vrmhi",
@@ -18668,7 +18668,7 @@ SINA.lectures["physio-vision"] = {
    "front": "Pupillary light reflex pathway?",
    "back": "Retina → optic nerve → pretectal area → Edinger–Westphal (parasympathetic) → oculomotor nerve (III) → ciliary ganglion → sphincter pupillae; both eyes constrict (direct + consensual)",
    "extra": "Absent reflex after head trauma = <b>brainstem</b> danger",
-   "img": "files/cards/physio-vision/sina_p09_14.jpg"
+   "img": "files/cards/physio-vision/sina_p09_14.webp"
   },
   {
    "id": "s36vrmhk",
@@ -18690,7 +18690,7 @@ SINA.lectures["physio-vision"] = {
    "front": "Vitreous humour and retinal detachment?",
    "back": "Gel between lens and retina; holds retina against choroid; collagen shrinkage or trauma can pull retina off (emergency)",
    "extra": "Detached retina loses its <b>blood supply</b> from the choroid",
-   "img": "files/cards/physio-vision/sina_p09_21.jpg"
+   "img": "files/cards/physio-vision/sina_p09_21.webp"
   },
   {
    "id": "s36vrmhq",
@@ -19298,7 +19298,7 @@ SINA.lectures["physio-vestibular"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-vestibular/06.jpg",
+     "src": "files/slides/physio-vestibular/06.webp",
      "lec": "The vestibular system",
      "n": 6
     }
@@ -19337,7 +19337,7 @@ SINA.lectures["physio-vestibular"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-vestibular/04.jpg",
+     "src": "files/slides/physio-vestibular/04.webp",
      "lec": "The vestibular system",
      "n": 4
     }
@@ -19377,7 +19377,7 @@ SINA.lectures["physio-vestibular"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-vestibular/08.jpg",
+     "src": "files/slides/physio-vestibular/08.webp",
      "lec": "The vestibular system",
      "n": 8
     }
@@ -19414,7 +19414,7 @@ SINA.lectures["physio-vestibular"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vestibular/09.jpg",
+     "src": "files/slides/physio-vestibular/09.webp",
      "lec": "The vestibular system",
      "n": 9
     }
@@ -19454,12 +19454,12 @@ SINA.lectures["physio-vestibular"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vestibular/09.jpg",
+     "src": "files/slides/physio-vestibular/09.webp",
      "lec": "The vestibular system",
      "n": 9
     },
     {
-     "src": "files/slides/physio-vestibular/11.jpg",
+     "src": "files/slides/physio-vestibular/11.webp",
      "lec": "The vestibular system",
      "n": 11
     }
@@ -19499,12 +19499,12 @@ SINA.lectures["physio-vestibular"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vestibular/11.jpg",
+     "src": "files/slides/physio-vestibular/11.webp",
      "lec": "The vestibular system",
      "n": 11
     },
     {
-     "src": "files/slides/physio-vestibular/15.jpg",
+     "src": "files/slides/physio-vestibular/15.webp",
      "lec": "The vestibular system",
      "n": 15
     }
@@ -19541,7 +19541,7 @@ SINA.lectures["physio-vestibular"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vestibular/14.jpg",
+     "src": "files/slides/physio-vestibular/14.webp",
      "lec": "The vestibular system",
      "n": 14
     }
@@ -19577,12 +19577,12 @@ SINA.lectures["physio-vestibular"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vestibular/09.jpg",
+     "src": "files/slides/physio-vestibular/09.webp",
      "lec": "The vestibular system",
      "n": 9
     },
     {
-     "src": "files/slides/physio-vestibular/14.jpg",
+     "src": "files/slides/physio-vestibular/14.webp",
      "lec": "The vestibular system",
      "n": 14
     }
@@ -19621,7 +19621,7 @@ SINA.lectures["physio-vestibular"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vestibular/09.jpg",
+     "src": "files/slides/physio-vestibular/09.webp",
      "lec": "The vestibular system",
      "n": 9
     }
@@ -19658,7 +19658,7 @@ SINA.lectures["physio-vestibular"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vestibular/10.jpg",
+     "src": "files/slides/physio-vestibular/10.webp",
      "lec": "The vestibular system",
      "n": 10
     }
@@ -19697,7 +19697,7 @@ SINA.lectures["physio-vestibular"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vestibular/15.jpg",
+     "src": "files/slides/physio-vestibular/15.webp",
      "lec": "The vestibular system",
      "n": 15
     }
@@ -19734,7 +19734,7 @@ SINA.lectures["physio-vestibular"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vestibular/16.jpg",
+     "src": "files/slides/physio-vestibular/16.webp",
      "lec": "The vestibular system",
      "n": 16
     }
@@ -19774,7 +19774,7 @@ SINA.lectures["physio-vestibular"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vestibular/17.jpg",
+     "src": "files/slides/physio-vestibular/17.webp",
      "lec": "The vestibular system",
      "n": 17
     }
@@ -19811,7 +19811,7 @@ SINA.lectures["physio-vestibular"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vestibular/18.jpg",
+     "src": "files/slides/physio-vestibular/18.webp",
      "lec": "The vestibular system",
      "n": 18
     }
@@ -19851,7 +19851,7 @@ SINA.lectures["physio-vestibular"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-vestibular/19.jpg",
+     "src": "files/slides/physio-vestibular/19.webp",
      "lec": "The vestibular system",
      "n": 19
     }
@@ -19888,7 +19888,7 @@ SINA.lectures["physio-vestibular"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-vestibular/19.jpg",
+     "src": "files/slides/physio-vestibular/19.webp",
      "lec": "The vestibular system",
      "n": 19
     }
@@ -19927,7 +19927,7 @@ SINA.lectures["physio-vestibular"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-vestibular/21.jpg",
+     "src": "files/slides/physio-vestibular/21.webp",
      "lec": "The vestibular system",
      "n": 21
     }
@@ -19968,7 +19968,7 @@ SINA.lectures["physio-vestibular"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-vestibular/21.jpg",
+     "src": "files/slides/physio-vestibular/21.webp",
      "lec": "The vestibular system",
      "n": 21
     }
@@ -20009,7 +20009,7 @@ SINA.lectures["physio-vestibular"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vestibular/23.jpg",
+     "src": "files/slides/physio-vestibular/23.webp",
      "lec": "The vestibular system",
      "n": 23
     }
@@ -20046,7 +20046,7 @@ SINA.lectures["physio-vestibular"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vestibular/23.jpg",
+     "src": "files/slides/physio-vestibular/23.webp",
      "lec": "The vestibular system",
      "n": 23
     }
@@ -20085,7 +20085,7 @@ SINA.lectures["physio-vestibular"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vestibular/23.jpg",
+     "src": "files/slides/physio-vestibular/23.webp",
      "lec": "The vestibular system",
      "n": 23
     }
@@ -20122,7 +20122,7 @@ SINA.lectures["physio-vestibular"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vestibular/24.jpg",
+     "src": "files/slides/physio-vestibular/24.webp",
      "lec": "The vestibular system",
      "n": 24
     }
@@ -20161,7 +20161,7 @@ SINA.lectures["physio-vestibular"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vestibular/24.jpg",
+     "src": "files/slides/physio-vestibular/24.webp",
      "lec": "The vestibular system",
      "n": 24
     }
@@ -20198,7 +20198,7 @@ SINA.lectures["physio-vestibular"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vestibular/25.jpg",
+     "src": "files/slides/physio-vestibular/25.webp",
      "lec": "The vestibular system",
      "n": 25
     }
@@ -20234,7 +20234,7 @@ SINA.lectures["physio-vestibular"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vestibular/25.jpg",
+     "src": "files/slides/physio-vestibular/25.webp",
      "lec": "The vestibular system",
      "n": 25
     }
@@ -20270,7 +20270,7 @@ SINA.lectures["physio-vestibular"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-vestibular/25.jpg",
+     "src": "files/slides/physio-vestibular/25.webp",
      "lec": "The vestibular system",
      "n": 25
     }
@@ -20394,7 +20394,7 @@ SINA.lectures["physio-vestibular"] = {
   },
   {
    "q": "A 30-year-old woman with multiple sclerosis is asked to look to her left. Neither eye moves past the midline: her left eye does not abduct and her right eye does not adduct. Gaze to the right is normal, and there is no nystagmus. Where is the lesion most likely?",
-   "slides": [{"src": "files/slides/physio-vestibular/24.jpg", "lec": "The vestibular system", "n": 24}],
+   "slides": [{"src": "files/slides/physio-vestibular/24.webp", "lec": "The vestibular system", "n": 24}],
    "options": [
     "Left lateral semicircular canal",
     "Flocculus of the cerebellum",
@@ -20452,7 +20452,7 @@ SINA.lectures["physio-vestibular"] = {
   },
   {
    "q": "A 45-year-old man suddenly loses all function of his right vestibular nerve. With his head still, his left lateral canal afferents fire at their resting rate of about 90 spikes/s, while the right fire none. What is his brain most likely to read from this?",
-   "slides": [{"src": "files/slides/physio-vestibular/16.jpg", "lec": "The vestibular system", "n": 16}],
+   "slides": [{"src": "files/slides/physio-vestibular/16.webp", "lec": "The vestibular system", "n": 16}],
    "options": [
     "A turn of the head to the left",
     "No movement, since the left side fires at its normal rate",
@@ -20507,7 +20507,7 @@ SINA.lectures["physio-vestibular"] = {
   },
   {
    "q": "A 20-year-old figure skater spins to the right at a steady speed for 30 seconds, then stops abruptly. Which statements about her lateral semicircular canals are right?",
-   "slides": [{"src": "files/slides/physio-vestibular/11.jpg", "lec": "The vestibular system", "n": 11}, {"src": "files/slides/physio-vestibular/14.jpg", "lec": "The vestibular system", "n": 14}],
+   "slides": [{"src": "files/slides/physio-vestibular/11.webp", "lec": "The vestibular system", "n": 11}, {"src": "files/slides/physio-vestibular/14.webp", "lec": "The vestibular system", "n": 14}],
    "options": [
     "During the steady spin, her endolymph keeps lagging, so she feels the turn strongly",
     "During the steady spin, her cupulae are back at rest",
@@ -20590,7 +20590,7 @@ SINA.lectures["physio-vestibular"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-vestibular/06.jpg",
+     "src": "files/slides/physio-vestibular/06.webp",
      "lec": "The vestibular system",
      "n": 6
     }
@@ -20625,7 +20625,7 @@ SINA.lectures["physio-vestibular"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vestibular/15.jpg",
+     "src": "files/slides/physio-vestibular/15.webp",
      "lec": "The vestibular system",
      "n": 15
     }
@@ -20655,7 +20655,7 @@ SINA.lectures["physio-vestibular"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-vestibular/13.jpg",
+     "src": "files/slides/physio-vestibular/13.webp",
      "lec": "The vestibular system",
      "n": 13
     }
@@ -20836,7 +20836,7 @@ SINA.lectures["physio-vestibular"] = {
    "front": "Vestibulo-ocular reflex?",
    "back": "Head rotation → vestibular input → eye movement in the opposite direction, keeping the visual image stable on the retina",
    "extra": "Its failure causes <b>oscillopsia</b> (blurring with head movement)",
-   "img": "files/cards/physio-vestibular/sina_p10_25.jpg"
+   "img": "files/cards/physio-vestibular/sina_p10_25.webp"
   }
  ],
  "deeper": [
@@ -20986,7 +20986,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/06.jpg",
+     "src": "files/slides/physio-taste-smell/06.webp",
      "lec": "Taste and olfaction",
      "n": 5
     }
@@ -21022,7 +21022,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/18.jpg",
+     "src": "files/slides/physio-taste-smell/18.webp",
      "lec": "Taste and olfaction",
      "n": 17
     }
@@ -21058,7 +21058,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/18.jpg",
+     "src": "files/slides/physio-taste-smell/18.webp",
      "lec": "Taste and olfaction",
      "n": 17
     }
@@ -21094,7 +21094,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/07.jpg",
+     "src": "files/slides/physio-taste-smell/07.webp",
      "lec": "Taste and olfaction",
      "n": 6
     }
@@ -21130,7 +21130,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/08.jpg",
+     "src": "files/slides/physio-taste-smell/08.webp",
      "lec": "Taste and olfaction",
      "n": 7
     }
@@ -21166,7 +21166,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/09.jpg",
+     "src": "files/slides/physio-taste-smell/09.webp",
      "lec": "Taste and olfaction",
      "n": 8
     }
@@ -21202,7 +21202,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/09.jpg",
+     "src": "files/slides/physio-taste-smell/09.webp",
      "lec": "Taste and olfaction",
      "n": 8
     }
@@ -21245,7 +21245,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/07.jpg",
+     "src": "files/slides/physio-taste-smell/07.webp",
      "lec": "Taste and olfaction",
      "n": 6
     }
@@ -21281,7 +21281,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/10.jpg",
+     "src": "files/slides/physio-taste-smell/10.webp",
      "lec": "Taste and olfaction",
      "n": 9
     }
@@ -21317,7 +21317,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/10.jpg",
+     "src": "files/slides/physio-taste-smell/10.webp",
      "lec": "Taste and olfaction",
      "n": 9
     }
@@ -21353,7 +21353,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/11.jpg",
+     "src": "files/slides/physio-taste-smell/11.webp",
      "lec": "Taste and olfaction",
      "n": 10
     }
@@ -21389,7 +21389,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/12.jpg",
+     "src": "files/slides/physio-taste-smell/12.webp",
      "lec": "Taste and olfaction",
      "n": 11
     }
@@ -21425,7 +21425,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/12.jpg",
+     "src": "files/slides/physio-taste-smell/12.webp",
      "lec": "Taste and olfaction",
      "n": 11
     }
@@ -21461,7 +21461,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/12.jpg",
+     "src": "files/slides/physio-taste-smell/12.webp",
      "lec": "Taste and olfaction",
      "n": 11
     }
@@ -21505,12 +21505,12 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/11.jpg",
+     "src": "files/slides/physio-taste-smell/11.webp",
      "lec": "Taste and olfaction",
      "n": 10
     },
     {
-     "src": "files/slides/physio-taste-smell/12.jpg",
+     "src": "files/slides/physio-taste-smell/12.webp",
      "lec": "Taste and olfaction",
      "n": 11
     }
@@ -21550,7 +21550,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/11.jpg",
+     "src": "files/slides/physio-taste-smell/11.webp",
      "lec": "Taste and olfaction",
      "n": 10
     }
@@ -21594,7 +21594,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/14.jpg",
+     "src": "files/slides/physio-taste-smell/14.webp",
      "lec": "Taste and olfaction",
      "n": 13
     }
@@ -21630,7 +21630,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/15.jpg",
+     "src": "files/slides/physio-taste-smell/15.webp",
      "lec": "Taste and olfaction",
      "n": 14
     }
@@ -21666,7 +21666,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/15.jpg",
+     "src": "files/slides/physio-taste-smell/15.webp",
      "lec": "Taste and olfaction",
      "n": 14
     }
@@ -21709,7 +21709,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/15.jpg",
+     "src": "files/slides/physio-taste-smell/15.webp",
      "lec": "Taste and olfaction",
      "n": 14
     }
@@ -21745,7 +21745,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/16.jpg",
+     "src": "files/slides/physio-taste-smell/16.webp",
      "lec": "Taste and olfaction",
      "n": 15
     }
@@ -21789,7 +21789,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/16.jpg",
+     "src": "files/slides/physio-taste-smell/16.webp",
      "lec": "Taste and olfaction",
      "n": 15
     }
@@ -21825,7 +21825,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/17.jpg",
+     "src": "files/slides/physio-taste-smell/17.webp",
      "lec": "Taste and olfaction",
      "n": 16
     }
@@ -21861,7 +21861,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/17.jpg",
+     "src": "files/slides/physio-taste-smell/17.webp",
      "lec": "Taste and olfaction",
      "n": 16
     }
@@ -21897,7 +21897,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/22.jpg",
+     "src": "files/slides/physio-taste-smell/22.webp",
      "lec": "Taste and olfaction",
      "n": 21
     }
@@ -21940,7 +21940,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/22.jpg",
+     "src": "files/slides/physio-taste-smell/22.webp",
      "lec": "Taste and olfaction",
      "n": 21
     }
@@ -21976,7 +21976,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/22.jpg",
+     "src": "files/slides/physio-taste-smell/22.webp",
      "lec": "Taste and olfaction",
      "n": 21
     }
@@ -22012,7 +22012,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/25.jpg",
+     "src": "files/slides/physio-taste-smell/25.webp",
      "lec": "Taste and olfaction",
      "n": 24
     }
@@ -22048,7 +22048,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/25.jpg",
+     "src": "files/slides/physio-taste-smell/25.webp",
      "lec": "Taste and olfaction",
      "n": 24
     }
@@ -22092,7 +22092,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/25.jpg",
+     "src": "files/slides/physio-taste-smell/25.webp",
      "lec": "Taste and olfaction",
      "n": 24
     }
@@ -22128,7 +22128,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/27.jpg",
+     "src": "files/slides/physio-taste-smell/27.webp",
      "lec": "Taste and olfaction",
      "n": 26
     }
@@ -22164,7 +22164,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/27.jpg",
+     "src": "files/slides/physio-taste-smell/27.webp",
      "lec": "Taste and olfaction",
      "n": 26
     }
@@ -22200,7 +22200,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/17.jpg",
+     "src": "files/slides/physio-taste-smell/17.webp",
      "lec": "Taste and olfaction",
      "n": 16
     }
@@ -22240,7 +22240,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/09.jpg",
+     "src": "files/slides/physio-taste-smell/09.webp",
      "lec": "Taste and olfaction",
      "n": 8
     }
@@ -22253,7 +22253,7 @@ SINA.lectures["physio-taste-smell"] = {
   },
   {
    "q": "A 40-year-old woman with a right Bell palsy says food tastes odd. On testing she perceives no salt, sugar, acid or quinine on the front two-thirds of the right side of her tongue, while touch and temperature there feel normal. Which further findings are expected?",
-   "slides": [{"src": "files/slides/physio-taste-smell/09.jpg", "lec": "Taste and olfaction", "n": 9}, {"src": "files/slides/physio-taste-smell/16.jpg", "lec": "Taste and olfaction", "n": 16}],
+   "slides": [{"src": "files/slides/physio-taste-smell/09.webp", "lec": "Taste and olfaction", "n": 9}, {"src": "files/slides/physio-taste-smell/16.webp", "lec": "Taste and olfaction", "n": 16}],
    "beyond": true,
    "options": [
     "Sour taste on the front of her right tongue is spared, as sour uses an ion channel rather than a G protein",
@@ -22317,7 +22317,7 @@ SINA.lectures["physio-taste-smell"] = {
   },
   {
    "q": "A 30-year-old man has an inherited defect that leaves the enzyme PLCβ2 inactive in his taste cells; his tongue, nerves and saliva are otherwise normal. Which taste qualities will he still perceive normally?",
-   "slides": [{"src": "files/slides/physio-taste-smell/12.jpg", "lec": "Taste and olfaction", "n": 12}],
+   "slides": [{"src": "files/slides/physio-taste-smell/12.webp", "lec": "Taste and olfaction", "n": 12}],
    "options": [
     "Sweet",
     "Sour",
@@ -22379,7 +22379,7 @@ SINA.lectures["physio-taste-smell"] = {
   },
   {
    "q": "Three months after a head injury in a bicycle fall, a 45-year-old man says food tastes of nothing and he cannot tell coffee from tea. On his tongue he names salt, sugar, acid and quinine correctly at normal strengths, but he cannot detect strong coffee held under his nose. His nasal passages look normal. Which reading is right?",
-   "slides": [{"src": "files/slides/physio-taste-smell/27.jpg", "lec": "Taste and olfaction", "n": 27}, {"src": "files/slides/physio-taste-smell/22.jpg", "lec": "Taste and olfaction", "n": 22}],
+   "slides": [{"src": "files/slides/physio-taste-smell/27.webp", "lec": "Taste and olfaction", "n": 27}, {"src": "files/slides/physio-taste-smell/22.webp", "lec": "Taste and olfaction", "n": 22}],
    "options": [
     "Anosmia with intact taste, and no causal treatment for this cause",
     "Ageusia, as head trauma is a listed cause of taste loss",
@@ -22457,7 +22457,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/21.jpg",
+     "src": "files/slides/physio-taste-smell/21.webp",
      "lec": "Taste and olfaction",
      "n": 21
     }
@@ -22487,7 +22487,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/19.jpg",
+     "src": "files/slides/physio-taste-smell/19.webp",
      "lec": "Taste and olfaction",
      "n": 19
     }
@@ -22522,7 +22522,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/22.jpg",
+     "src": "files/slides/physio-taste-smell/22.webp",
      "lec": "Taste and olfaction",
      "n": 22
     }
@@ -22552,7 +22552,7 @@ SINA.lectures["physio-taste-smell"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-taste-smell/12.jpg",
+     "src": "files/slides/physio-taste-smell/12.webp",
      "lec": "Taste and olfaction",
      "n": 12
     }
@@ -22896,12 +22896,12 @@ SINA.lectures["physio-renal-gfr"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr/16.jpg",
+     "src": "files/slides/physio-renal-gfr/16.webp",
      "lec": "Renal physiology 3",
      "n": 16
     },
     {
-     "src": "files/slides/physio-renal-gfr/02.jpg",
+     "src": "files/slides/physio-renal-gfr/02.webp",
      "lec": "Renal physiology 3",
      "n": 2
     }
@@ -22947,7 +22947,7 @@ SINA.lectures["physio-renal-gfr"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr/16.jpg",
+     "src": "files/slides/physio-renal-gfr/16.webp",
      "lec": "Renal physiology 3",
      "n": 16
     }
@@ -22999,12 +22999,12 @@ SINA.lectures["physio-renal-gfr"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr/04.jpg",
+     "src": "files/slides/physio-renal-gfr/04.webp",
      "lec": "Renal physiology 3",
      "n": 4
     },
     {
-     "src": "files/slides/physio-renal-gfr/16.jpg",
+     "src": "files/slides/physio-renal-gfr/16.webp",
      "lec": "Renal physiology 3",
      "n": 16
     }
@@ -23059,12 +23059,12 @@ SINA.lectures["physio-renal-gfr"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr/03.jpg",
+     "src": "files/slides/physio-renal-gfr/03.webp",
      "lec": "Renal physiology 3",
      "n": 3
     },
     {
-     "src": "files/slides/physio-renal-gfr/04.jpg",
+     "src": "files/slides/physio-renal-gfr/04.webp",
      "lec": "Renal physiology 3",
      "n": 4
     }
@@ -23110,7 +23110,7 @@ SINA.lectures["physio-renal-gfr"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr/16.jpg",
+     "src": "files/slides/physio-renal-gfr/16.webp",
      "lec": "Renal physiology 3",
      "n": 16
     }
@@ -23156,12 +23156,12 @@ SINA.lectures["physio-renal-gfr"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr/08.jpg",
+     "src": "files/slides/physio-renal-gfr/08.webp",
      "lec": "Renal physiology 3",
      "n": 8
     },
     {
-     "src": "files/slides/physio-renal-gfr/09.jpg",
+     "src": "files/slides/physio-renal-gfr/09.webp",
      "lec": "Renal physiology 3",
      "n": 9
     }
@@ -23216,12 +23216,12 @@ SINA.lectures["physio-renal-gfr"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr/08.jpg",
+     "src": "files/slides/physio-renal-gfr/08.webp",
      "lec": "Renal physiology 3",
      "n": 8
     },
     {
-     "src": "files/slides/physio-renal-gfr/10.jpg",
+     "src": "files/slides/physio-renal-gfr/10.webp",
      "lec": "Renal physiology 3",
      "n": 10
     }
@@ -23267,12 +23267,12 @@ SINA.lectures["physio-renal-gfr"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr/08.jpg",
+     "src": "files/slides/physio-renal-gfr/08.webp",
      "lec": "Renal physiology 3",
      "n": 8
     },
     {
-     "src": "files/slides/physio-renal-gfr/10.jpg",
+     "src": "files/slides/physio-renal-gfr/10.webp",
      "lec": "Renal physiology 3",
      "n": 10
     }
@@ -23318,7 +23318,7 @@ SINA.lectures["physio-renal-gfr"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr/08.jpg",
+     "src": "files/slides/physio-renal-gfr/08.webp",
      "lec": "Renal physiology 3",
      "n": 8
     }
@@ -23373,12 +23373,12 @@ SINA.lectures["physio-renal-gfr"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr/09.jpg",
+     "src": "files/slides/physio-renal-gfr/09.webp",
      "lec": "Renal physiology 3",
      "n": 9
     },
     {
-     "src": "files/slides/physio-renal-gfr/11.jpg",
+     "src": "files/slides/physio-renal-gfr/11.webp",
      "lec": "Renal physiology 3",
      "n": 11
     }
@@ -23424,12 +23424,12 @@ SINA.lectures["physio-renal-gfr"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr/11.jpg",
+     "src": "files/slides/physio-renal-gfr/11.webp",
      "lec": "Renal physiology 3",
      "n": 11
     },
     {
-     "src": "files/slides/physio-renal-gfr/07.jpg",
+     "src": "files/slides/physio-renal-gfr/07.webp",
      "lec": "Renal physiology 3",
      "n": 7
     }
@@ -23484,12 +23484,12 @@ SINA.lectures["physio-renal-gfr"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr/12.jpg",
+     "src": "files/slides/physio-renal-gfr/12.webp",
      "lec": "Renal physiology 3",
      "n": 12
     },
     {
-     "src": "files/slides/physio-renal-gfr/07.jpg",
+     "src": "files/slides/physio-renal-gfr/07.webp",
      "lec": "Renal physiology 3",
      "n": 7
     }
@@ -23535,12 +23535,12 @@ SINA.lectures["physio-renal-gfr"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr/08.jpg",
+     "src": "files/slides/physio-renal-gfr/08.webp",
      "lec": "Renal physiology 3",
      "n": 8
     },
     {
-     "src": "files/slides/physio-renal-gfr/10.jpg",
+     "src": "files/slides/physio-renal-gfr/10.webp",
      "lec": "Renal physiology 3",
      "n": 10
     }
@@ -23591,7 +23591,7 @@ SINA.lectures["physio-renal-gfr"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr/13.jpg",
+     "src": "files/slides/physio-renal-gfr/13.webp",
      "lec": "Renal physiology 3",
      "n": 13
     }
@@ -23637,7 +23637,7 @@ SINA.lectures["physio-renal-gfr"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr/13.jpg",
+     "src": "files/slides/physio-renal-gfr/13.webp",
      "lec": "Renal physiology 3",
      "n": 13
     }
@@ -23688,12 +23688,12 @@ SINA.lectures["physio-renal-gfr"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr/14.jpg",
+     "src": "files/slides/physio-renal-gfr/14.webp",
      "lec": "Renal physiology 3",
      "n": 14
     },
     {
-     "src": "files/slides/physio-renal-gfr/15.jpg",
+     "src": "files/slides/physio-renal-gfr/15.webp",
      "lec": "Renal physiology 3",
      "n": 15
     }
@@ -23739,12 +23739,12 @@ SINA.lectures["physio-renal-gfr"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr/14.jpg",
+     "src": "files/slides/physio-renal-gfr/14.webp",
      "lec": "Renal physiology 3",
      "n": 14
     },
     {
-     "src": "files/slides/physio-renal-gfr/15.jpg",
+     "src": "files/slides/physio-renal-gfr/15.webp",
      "lec": "Renal physiology 3",
      "n": 15
     }
@@ -23790,7 +23790,7 @@ SINA.lectures["physio-renal-gfr"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr/14.jpg",
+     "src": "files/slides/physio-renal-gfr/14.webp",
      "lec": "Renal physiology 3",
      "n": 14
     }
@@ -23836,7 +23836,7 @@ SINA.lectures["physio-renal-gfr"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr/14.jpg",
+     "src": "files/slides/physio-renal-gfr/14.webp",
      "lec": "Renal physiology 3",
      "n": 14
     }
@@ -23882,12 +23882,12 @@ SINA.lectures["physio-renal-gfr"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr/15.jpg",
+     "src": "files/slides/physio-renal-gfr/15.webp",
      "lec": "Renal physiology 3",
      "n": 15
     },
     {
-     "src": "files/slides/physio-renal-gfr/16.jpg",
+     "src": "files/slides/physio-renal-gfr/16.webp",
      "lec": "Renal physiology 3",
      "n": 16
     }
@@ -23933,7 +23933,7 @@ SINA.lectures["physio-renal-gfr"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr/16.jpg",
+     "src": "files/slides/physio-renal-gfr/16.webp",
      "lec": "Renal physiology 3",
      "n": 16
     }
@@ -23979,7 +23979,7 @@ SINA.lectures["physio-renal-gfr"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr/16.jpg",
+     "src": "files/slides/physio-renal-gfr/16.webp",
      "lec": "Renal physiology 3",
      "n": 16
     }
@@ -24035,12 +24035,12 @@ SINA.lectures["physio-renal-gfr"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr/15.jpg",
+     "src": "files/slides/physio-renal-gfr/15.webp",
      "lec": "Renal physiology 3",
      "n": 15
     },
     {
-     "src": "files/slides/physio-renal-gfr/13.jpg",
+     "src": "files/slides/physio-renal-gfr/13.webp",
      "lec": "Renal physiology 3",
      "n": 13
     }
@@ -24095,17 +24095,17 @@ SINA.lectures["physio-renal-gfr"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr/17.jpg",
+     "src": "files/slides/physio-renal-gfr/17.webp",
      "lec": "Renal physiology 3",
      "n": 17
     },
     {
-     "src": "files/slides/physio-renal-gfr/18.jpg",
+     "src": "files/slides/physio-renal-gfr/18.webp",
      "lec": "Renal physiology 3",
      "n": 18
     },
     {
-     "src": "files/slides/physio-renal-gfr/16.jpg",
+     "src": "files/slides/physio-renal-gfr/16.webp",
      "lec": "Renal physiology 3",
      "n": 16
     }
@@ -24151,12 +24151,12 @@ SINA.lectures["physio-renal-gfr"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr/19.jpg",
+     "src": "files/slides/physio-renal-gfr/19.webp",
      "lec": "Renal physiology 3",
      "n": 19
     },
     {
-     "src": "files/slides/physio-renal-gfr/20.jpg",
+     "src": "files/slides/physio-renal-gfr/20.webp",
      "lec": "Renal physiology 3",
      "n": 20
     }
@@ -24202,12 +24202,12 @@ SINA.lectures["physio-renal-gfr"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr/17.jpg",
+     "src": "files/slides/physio-renal-gfr/17.webp",
      "lec": "Renal physiology 3",
      "n": 17
     },
     {
-     "src": "files/slides/physio-renal-gfr/18.jpg",
+     "src": "files/slides/physio-renal-gfr/18.webp",
      "lec": "Renal physiology 3",
      "n": 18
     }
@@ -24259,12 +24259,12 @@ SINA.lectures["physio-renal-gfr"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr/17.jpg",
+     "src": "files/slides/physio-renal-gfr/17.webp",
      "lec": "Renal physiology 3",
      "n": 17
     },
     {
-     "src": "files/slides/physio-renal-gfr/21.jpg",
+     "src": "files/slides/physio-renal-gfr/21.webp",
      "lec": "Renal physiology 3",
      "n": 21
     }
@@ -24310,12 +24310,12 @@ SINA.lectures["physio-renal-gfr"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr/22.jpg",
+     "src": "files/slides/physio-renal-gfr/22.webp",
      "lec": "Renal physiology 3",
      "n": 22
     },
     {
-     "src": "files/slides/physio-renal-gfr/21.jpg",
+     "src": "files/slides/physio-renal-gfr/21.webp",
      "lec": "Renal physiology 3",
      "n": 21
     }
@@ -24371,7 +24371,7 @@ SINA.lectures["physio-renal-gfr"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr/23.jpg",
+     "src": "files/slides/physio-renal-gfr/23.webp",
      "lec": "Renal physiology 3",
      "n": 23
     }
@@ -24417,17 +24417,17 @@ SINA.lectures["physio-renal-gfr"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr/20.jpg",
+     "src": "files/slides/physio-renal-gfr/20.webp",
      "lec": "Renal physiology 3",
      "n": 20
     },
     {
-     "src": "files/slides/physio-renal-gfr/22.jpg",
+     "src": "files/slides/physio-renal-gfr/22.webp",
      "lec": "Renal physiology 3",
      "n": 22
     },
     {
-     "src": "files/slides/physio-renal-gfr/14.jpg",
+     "src": "files/slides/physio-renal-gfr/14.webp",
      "lec": "Renal physiology 3",
      "n": 14
     }
@@ -24446,7 +24446,7 @@ SINA.lectures["physio-renal-gfr"] = {
   },
   {
    "q": "A 40-year-old woman's plasma proteins have fallen well below normal. Her glomerular blood hydrostatic pressure is still 55 mmHg and her capsular hydrostatic pressure 15 mmHg, but the colloid osmotic pressure of her glomerular blood has dropped from 30 to 25 mmHg. Her Kf is unchanged, and her GFR was 105 mL/min. What are her net filtration pressure and GFR now?",
-   "slides": [{"src": "files/slides/physio-renal-gfr/14.jpg", "lec": "Renal physiology 3: glomerular filtration", "n": 14}, {"src": "files/slides/physio-renal-gfr/16.jpg", "lec": "Renal physiology 3: glomerular filtration", "n": 16}],
+   "slides": [{"src": "files/slides/physio-renal-gfr/14.webp", "lec": "Renal physiology 3: glomerular filtration", "n": 14}, {"src": "files/slides/physio-renal-gfr/16.webp", "lec": "Renal physiology 3: glomerular filtration", "n": 16}],
    "options": [
     "20 mmHg, and a GFR of about 210 mL/min",
     "10 mmHg, and a GFR still at 105 mL/min",
@@ -24504,7 +24504,7 @@ SINA.lectures["physio-renal-gfr"] = {
   },
   {
    "q": "A new drug strongly dilates the efferent arterioles of both kidneys and has no other effect; arterial pressure stays normal. Over the following days, which changes are expected?",
-   "slides": [{"src": "files/slides/physio-renal-gfr/20.jpg", "lec": "Renal physiology 3: glomerular filtration", "n": 20}, {"src": "files/slides/physio-renal-gfr/22.jpg", "lec": "Renal physiology 3: glomerular filtration", "n": 22}],
+   "slides": [{"src": "files/slides/physio-renal-gfr/20.webp", "lec": "Renal physiology 3: glomerular filtration", "n": 20}, {"src": "files/slides/physio-renal-gfr/22.webp", "lec": "Renal physiology 3: glomerular filtration", "n": 22}],
    "options": [
     "GFR falls",
     "Urine output rises, with dehydration and electrolyte loss",
@@ -24567,7 +24567,7 @@ SINA.lectures["physio-renal-gfr"] = {
   },
   {
    "q": "A 60-year-old man has lost half of his filtering surface to kidney disease, so his Kf is halved. His glomerular blood pressure has risen from 55 to 60 mmHg; colloid osmotic pressure stays at 30 and capsular pressure at 15 mmHg. His GFR was 120 mL/min before the disease. What is his GFR now, and what is the concern?",
-   "slides": [{"src": "files/slides/physio-renal-gfr/16.jpg", "lec": "Renal physiology 3: glomerular filtration", "n": 16}, {"src": "files/slides/physio-renal-gfr/15.jpg", "lec": "Renal physiology 3: glomerular filtration", "n": 15}],
+   "slides": [{"src": "files/slides/physio-renal-gfr/16.webp", "lec": "Renal physiology 3: glomerular filtration", "n": 16}, {"src": "files/slides/physio-renal-gfr/15.webp", "lec": "Renal physiology 3: glomerular filtration", "n": 15}],
    "options": [
     "About 180 mL/min, so the danger is now dehydration and salt loss",
     "About 120 mL/min, as the pressure rise has fully restored filtration",
@@ -24721,7 +24721,7 @@ SINA.lectures["physio-renal-gfr"] = {
    "front": "Body fluid compartments of a 70 kg man?",
    "back": "Total body water ~60% (~42 L): intracellular 2/3 (~28 L), extracellular 1/3 (~14 L) = interstitial (~3/4) + plasma (~1/4, ~3 L)",
    "extra": "The kidney filters total body water about <b>4 times a day</b>",
-   "img": "files/cards/physio-renal-gfr/sina_p14_04.jpg"
+   "img": "files/cards/physio-renal-gfr/sina_p14_04.webp"
   },
   {
    "id": "s36vrmfu",
@@ -25117,12 +25117,12 @@ SINA.lectures["physio-chemical"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-chemical/14.jpg",
+     "src": "files/slides/physio-chemical/14.webp",
      "lec": "Synapses and chemical communication",
      "n": 14
     },
     {
-     "src": "files/slides/physio-chemical/18.jpg",
+     "src": "files/slides/physio-chemical/18.webp",
      "lec": "Synapses and chemical communication",
      "n": 18
     }
@@ -25172,12 +25172,12 @@ SINA.lectures["physio-chemical"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-chemical/28.jpg",
+     "src": "files/slides/physio-chemical/28.webp",
      "lec": "Synapses and chemical communication",
      "n": 28
     },
     {
-     "src": "files/slides/physio-chemical/30.jpg",
+     "src": "files/slides/physio-chemical/30.webp",
      "lec": "Synapses and chemical communication",
      "n": 30
     }
@@ -25221,12 +25221,12 @@ SINA.lectures["physio-chemical"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-chemical/20.jpg",
+     "src": "files/slides/physio-chemical/20.webp",
      "lec": "Synapses and chemical communication",
      "n": 20
     },
     {
-     "src": "files/slides/physio-chemical/22.jpg",
+     "src": "files/slides/physio-chemical/22.webp",
      "lec": "Synapses and chemical communication",
      "n": 22
     }
@@ -25270,7 +25270,7 @@ SINA.lectures["physio-chemical"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-chemical/25.jpg",
+     "src": "files/slides/physio-chemical/25.webp",
      "lec": "Synapses and chemical communication",
      "n": 25
     }
@@ -25314,7 +25314,7 @@ SINA.lectures["physio-chemical"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-chemical/38.jpg",
+     "src": "files/slides/physio-chemical/38.webp",
      "lec": "Synapses and chemical communication",
      "n": 38
     }
@@ -25358,7 +25358,7 @@ SINA.lectures["physio-chemical"] = {
    "sec": "s8",
    "slides": [
     {
-     "src": "files/slides/physio-chemical/59.jpg",
+     "src": "files/slides/physio-chemical/59.webp",
      "lec": "Synapses and chemical communication",
      "n": 59
     }
@@ -25402,12 +25402,12 @@ SINA.lectures["physio-chemical"] = {
    "sec": "s9",
    "slides": [
     {
-     "src": "files/slides/physio-chemical/66.jpg",
+     "src": "files/slides/physio-chemical/66.webp",
      "lec": "Synapses and chemical communication",
      "n": 66
     },
     {
-     "src": "files/slides/physio-chemical/67.jpg",
+     "src": "files/slides/physio-chemical/67.webp",
      "lec": "Synapses and chemical communication",
      "n": 67
     }
@@ -25457,12 +25457,12 @@ SINA.lectures["physio-chemical"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-chemical/14.jpg",
+     "src": "files/slides/physio-chemical/14.webp",
      "lec": "Synapses and chemical communication",
      "n": 14
     },
     {
-     "src": "files/slides/physio-chemical/18.jpg",
+     "src": "files/slides/physio-chemical/18.webp",
      "lec": "Synapses and chemical communication",
      "n": 18
     }
@@ -25512,7 +25512,7 @@ SINA.lectures["physio-chemical"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-chemical/30.jpg",
+     "src": "files/slides/physio-chemical/30.webp",
      "lec": "Synapses and chemical communication",
      "n": 30
     }
@@ -25556,12 +25556,12 @@ SINA.lectures["physio-chemical"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-chemical/31.jpg",
+     "src": "files/slides/physio-chemical/31.webp",
      "lec": "Synapses and chemical communication",
      "n": 31
     },
     {
-     "src": "files/slides/physio-chemical/32.jpg",
+     "src": "files/slides/physio-chemical/32.webp",
      "lec": "Synapses and chemical communication",
      "n": 32
     }
@@ -25605,7 +25605,7 @@ SINA.lectures["physio-chemical"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-chemical/38.jpg",
+     "src": "files/slides/physio-chemical/38.webp",
      "lec": "Synapses and chemical communication",
      "n": 38
     }
@@ -25649,12 +25649,12 @@ SINA.lectures["physio-chemical"] = {
    "sec": "s8",
    "slides": [
     {
-     "src": "files/slides/physio-chemical/63.jpg",
+     "src": "files/slides/physio-chemical/63.webp",
      "lec": "Synapses and chemical communication",
      "n": 63
     },
     {
-     "src": "files/slides/physio-chemical/64.jpg",
+     "src": "files/slides/physio-chemical/64.webp",
      "lec": "Synapses and chemical communication",
      "n": 64
     }
@@ -25698,12 +25698,12 @@ SINA.lectures["physio-chemical"] = {
    "sec": "s9",
    "slides": [
     {
-     "src": "files/slides/physio-chemical/71.jpg",
+     "src": "files/slides/physio-chemical/71.webp",
      "lec": "Synapses and chemical communication",
      "n": 71
     },
     {
-     "src": "files/slides/physio-chemical/72.jpg",
+     "src": "files/slides/physio-chemical/72.webp",
      "lec": "Synapses and chemical communication",
      "n": 72
     }
@@ -25750,17 +25750,17 @@ SINA.lectures["physio-chemical"] = {
    "sec": "s9",
    "slides": [
     {
-     "src": "files/slides/physio-chemical/65.jpg",
+     "src": "files/slides/physio-chemical/65.webp",
      "lec": "Synapses and chemical communication",
      "n": 65
     },
     {
-     "src": "files/slides/physio-chemical/66.jpg",
+     "src": "files/slides/physio-chemical/66.webp",
      "lec": "Synapses and chemical communication",
      "n": 66
     },
     {
-     "src": "files/slides/physio-chemical/67.jpg",
+     "src": "files/slides/physio-chemical/67.webp",
      "lec": "Synapses and chemical communication",
      "n": 67
     }
@@ -25813,12 +25813,12 @@ SINA.lectures["physio-chemical"] = {
    "sec": "s8",
    "slides": [
     {
-     "src": "files/slides/physio-chemical/64.jpg",
+     "src": "files/slides/physio-chemical/64.webp",
      "lec": "Synapses and chemical communication",
      "n": 64
     },
     {
-     "src": "files/slides/physio-chemical/14.jpg",
+     "src": "files/slides/physio-chemical/14.webp",
      "lec": "Synapses and chemical communication",
      "n": 14
     }
@@ -25859,7 +25859,7 @@ SINA.lectures["physio-chemical"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-chemical/05.jpg",
+     "src": "files/slides/physio-chemical/05.webp",
      "lec": "Synapses and chemical communication",
      "n": 5
     }
@@ -25895,7 +25895,7 @@ SINA.lectures["physio-chemical"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-chemical/22.jpg",
+     "src": "files/slides/physio-chemical/22.webp",
      "lec": "Synapses and chemical communication",
      "n": 22
     }
@@ -25931,12 +25931,12 @@ SINA.lectures["physio-chemical"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-chemical/36.jpg",
+     "src": "files/slides/physio-chemical/36.webp",
      "lec": "Synapses and chemical communication",
      "n": 36
     },
     {
-     "src": "files/slides/physio-chemical/37.jpg",
+     "src": "files/slides/physio-chemical/37.webp",
      "lec": "Synapses and chemical communication",
      "n": 37
     }
@@ -25972,12 +25972,12 @@ SINA.lectures["physio-chemical"] = {
    "sec": "s8",
    "slides": [
     {
-     "src": "files/slides/physio-chemical/59.jpg",
+     "src": "files/slides/physio-chemical/59.webp",
      "lec": "Synapses and chemical communication",
      "n": 59
     },
     {
-     "src": "files/slides/physio-chemical/61.jpg",
+     "src": "files/slides/physio-chemical/61.webp",
      "lec": "Synapses and chemical communication",
      "n": 61
     }
@@ -26013,7 +26013,7 @@ SINA.lectures["physio-chemical"] = {
    "sec": "s7",
    "slides": [
     {
-     "src": "files/slides/physio-chemical/56.jpg",
+     "src": "files/slides/physio-chemical/56.webp",
      "lec": "Synapses and chemical communication",
      "n": 56
     }
@@ -26049,7 +26049,7 @@ SINA.lectures["physio-chemical"] = {
    "sec": "s7",
    "slides": [
     {
-     "src": "files/slides/physio-chemical/50.jpg",
+     "src": "files/slides/physio-chemical/50.webp",
      "lec": "Synapses and chemical communication",
      "n": 50
     }
@@ -26093,12 +26093,12 @@ SINA.lectures["physio-chemical"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-chemical/14.jpg",
+     "src": "files/slides/physio-chemical/14.webp",
      "lec": "Synapses and chemical communication",
      "n": 14
     },
     {
-     "src": "files/slides/physio-chemical/18.jpg",
+     "src": "files/slides/physio-chemical/18.webp",
      "lec": "Synapses and chemical communication",
      "n": 18
     }
@@ -26134,7 +26134,7 @@ SINA.lectures["physio-chemical"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-chemical/26.jpg",
+     "src": "files/slides/physio-chemical/26.webp",
      "lec": "Synapses and chemical communication",
      "n": 26
     }
@@ -26178,7 +26178,7 @@ SINA.lectures["physio-chemical"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-chemical/29.jpg",
+     "src": "files/slides/physio-chemical/29.webp",
      "lec": "Synapses and chemical communication",
      "n": 29
     }
@@ -26187,7 +26187,7 @@ SINA.lectures["physio-chemical"] = {
   },
   {
    "q": "How is the action of a neurotransmitter at the synapse ended?",
-   "slides": [{"src": "files/slides/physio-chemical/34.jpg", "lec": "Synapses and chemical communication", "n": 34}],
+   "slides": [{"src": "files/slides/physio-chemical/34.webp", "lec": "Synapses and chemical communication", "n": 34}],
    "options": [
     "Active transport back into the presynaptic terminal or nearby glia",
     "Breakdown by enzymes in the synaptic cleft",
@@ -26252,7 +26252,7 @@ SINA.lectures["physio-chemical"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-chemical/36.jpg",
+     "src": "files/slides/physio-chemical/36.webp",
      "lec": "Synapses and chemical communication",
      "n": 36
     }
@@ -26261,7 +26261,7 @@ SINA.lectures["physio-chemical"] = {
   },
   {
    "q": "Which sensory receptor types are paired with a stimulus they detect?",
-   "slides": [{"src": "files/slides/physio-chemical/54.jpg", "lec": "Synapses and chemical communication", "n": 54}],
+   "slides": [{"src": "files/slides/physio-chemical/54.webp", "lec": "Synapses and chemical communication", "n": 54}],
    "options": [
     "Chemoreceptors: smell",
     "Osmoreceptors: tissue damage",
@@ -26299,7 +26299,7 @@ SINA.lectures["physio-chemical"] = {
   },
   {
    "q": "Pressing on the closed eye makes a person see light. What does this show?",
-   "slides": [{"src": "files/slides/physio-chemical/55.jpg", "lec": "Synapses and chemical communication", "n": 55}],
+   "slides": [{"src": "files/slides/physio-chemical/55.webp", "lec": "Synapses and chemical communication", "n": 55}],
    "options": [
     "Pressure sensitizes the photoreceptors through serotonin and cAMP",
     "Photoreceptors adapt to pressure and become mechanoreceptors",
@@ -26359,7 +26359,7 @@ SINA.lectures["physio-chemical"] = {
    "sec": "s9",
    "slides": [
     {
-     "src": "files/slides/physio-chemical/65.jpg",
+     "src": "files/slides/physio-chemical/65.webp",
      "lec": "Synapses and chemical communication",
      "n": 65
     }
@@ -26368,7 +26368,7 @@ SINA.lectures["physio-chemical"] = {
   },
   {
    "q": "How does the brain tell that a signal came from a touch receptor rather than a thermoreceptor?",
-   "slides": [{"src": "files/slides/physio-chemical/70.jpg", "lec": "Synapses and chemical communication", "n": 70}, {"src": "files/slides/physio-chemical/69.jpg", "lec": "Synapses and chemical communication", "n": 69}],
+   "slides": [{"src": "files/slides/physio-chemical/70.webp", "lec": "Synapses and chemical communication", "n": 70}, {"src": "files/slides/physio-chemical/69.webp", "lec": "Synapses and chemical communication", "n": 69}],
    "options": [
     "By the pathway it travels and the cortical area it reaches",
     "By the frequency of action potentials in the afferent fibre",
@@ -26398,7 +26398,7 @@ SINA.lectures["physio-chemical"] = {
   },
   {
    "q": "What does lateral inhibition do in a sensory pathway?",
-   "slides": [{"src": "files/slides/physio-chemical/73.jpg", "lec": "Synapses and chemical communication", "n": 73}],
+   "slides": [{"src": "files/slides/physio-chemical/73.webp", "lec": "Synapses and chemical communication", "n": 73}],
    "options": [
     "Excites neighbouring fields, spreading the sensation wider",
     "Enlarges each receptive field so fewer receptors respond",
@@ -26525,7 +26525,7 @@ SINA.lectures["physio-chemical"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physio-chemical/18.jpg",
+     "src": "files/slides/physio-chemical/18.webp",
      "lec": "Synapses and chemical communication",
      "n": 18
     }
@@ -26622,7 +26622,7 @@ SINA.lectures["physio-chemical"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physio-chemical/18.jpg",
+     "src": "files/slides/physio-chemical/18.webp",
      "lec": "Synapses and chemical communication",
      "n": 18
     }
@@ -26658,12 +26658,12 @@ SINA.lectures["physio-chemical"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-chemical/20.jpg",
+     "src": "files/slides/physio-chemical/20.webp",
      "lec": "Synapses and chemical communication",
      "n": 20
     },
     {
-     "src": "files/slides/physio-chemical/23.jpg",
+     "src": "files/slides/physio-chemical/23.webp",
      "lec": "Synapses and chemical communication",
      "n": 23
     }
@@ -26732,7 +26732,7 @@ SINA.lectures["physio-chemical"] = {
   },
   {
    "q": "A 40-year-old farmer is exposed to an insecticide that inhibits acetylcholinesterase. Which effects are expected?",
-   "slides": [{"src": "files/slides/physio-chemical/30.jpg", "lec": "Synapses and chemical communication", "n": 30}, {"src": "files/slides/physio-chemical/34.jpg", "lec": "Synapses and chemical communication", "n": 34}],
+   "slides": [{"src": "files/slides/physio-chemical/30.webp", "lec": "Synapses and chemical communication", "n": 30}, {"src": "files/slides/physio-chemical/34.webp", "lec": "Synapses and chemical communication", "n": 34}],
    "options": [
     "A fast heart rate, as ACh excites every tissue it reaches",
     "ACh stays bound to its receptors for longer",
@@ -26795,7 +26795,7 @@ SINA.lectures["physio-chemical"] = {
   },
   {
    "q": "A spinal motor neuron rests at −70 mV and fires at a threshold of −55 mV; each postsynaptic potential is about 10 mV. It normally receives two EPSPs from different synapses and one IPSP from an inhibitory interneuron at the same moment. In tetanus, the toxin stops that interneuron releasing its inhibitory transmitter. What happens to the motor neuron?",
-   "slides": [{"src": "files/slides/physio-chemical/23.jpg", "lec": "Synapses and chemical communication", "n": 23}, {"src": "files/slides/physio-chemical/38.jpg", "lec": "Synapses and chemical communication", "n": 38}],
+   "slides": [{"src": "files/slides/physio-chemical/23.webp", "lec": "Synapses and chemical communication", "n": 23}, {"src": "files/slides/physio-chemical/38.webp", "lec": "Synapses and chemical communication", "n": 38}],
    "options": [
     "Fires only with the toxin, through temporal summation of the two EPSPs",
     "Silent at about −80 mV normally; still silent with the toxin, at about −60 mV",
@@ -26853,7 +26853,7 @@ SINA.lectures["physio-chemical"] = {
   },
   {
    "q": "After a partial nerve injury, only a few of the pressure receptors in a patch of a 35-year-old man's palm still connect to his CNS. A firm press on the patch now feels like a light one, but he still feels it as pressure. Which statements about his case are right?",
-   "slides": [{"src": "files/slides/physio-chemical/56.jpg", "lec": "Synapses and chemical communication", "n": 56}, {"src": "files/slides/physio-chemical/70.jpg", "lec": "Synapses and chemical communication", "n": 70}],
+   "slides": [{"src": "files/slides/physio-chemical/56.webp", "lec": "Synapses and chemical communication", "n": 56}, {"src": "files/slides/physio-chemical/70.webp", "lec": "Synapses and chemical communication", "n": 70}],
    "options": [
     "Each surviving fibre still fires action potentials of normal size",
     "He still feels pressure because the signal reaches the same pathway and cortical area",
@@ -26987,7 +26987,7 @@ SINA.lectures["physio-chemical"] = {
    "type": "text",
    "front": "Direct vs indirect receptors?",
    "back": "Direct = ion channel, fast (ACh, amino acids). Indirect = second messenger, slow and long-lasting (amines, peptides, gases).",
-   "img": "files/cards/physio-chemical/sina_p03_32.jpg"
+   "img": "files/cards/physio-chemical/sina_p03_32.webp"
   },
   {
    "id": "x7",
@@ -27493,7 +27493,7 @@ SINA.lectures["physio-muscle-1"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/16.jpg",
+     "src": "files/slides/physio-muscle-1/16.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 16
     }
@@ -27537,7 +27537,7 @@ SINA.lectures["physio-muscle-1"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/39.jpg",
+     "src": "files/slides/physio-muscle-1/39.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 39
     }
@@ -27587,12 +27587,12 @@ SINA.lectures["physio-muscle-1"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/19.jpg",
+     "src": "files/slides/physio-muscle-1/19.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 19
     },
     {
-     "src": "files/slides/physio-muscle-1/18.jpg",
+     "src": "files/slides/physio-muscle-1/18.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 18
     }
@@ -27636,12 +27636,12 @@ SINA.lectures["physio-muscle-1"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/16.jpg",
+     "src": "files/slides/physio-muscle-1/16.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 16
     },
     {
-     "src": "files/slides/physio-muscle-1/09.jpg",
+     "src": "files/slides/physio-muscle-1/09.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 9
     }
@@ -27685,7 +27685,7 @@ SINA.lectures["physio-muscle-1"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/33.jpg",
+     "src": "files/slides/physio-muscle-1/33.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 33
     }
@@ -27729,7 +27729,7 @@ SINA.lectures["physio-muscle-1"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/14.jpg",
+     "src": "files/slides/physio-muscle-1/14.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 14
     }
@@ -27773,7 +27773,7 @@ SINA.lectures["physio-muscle-1"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/27.jpg",
+     "src": "files/slides/physio-muscle-1/27.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 27
     }
@@ -27823,12 +27823,12 @@ SINA.lectures["physio-muscle-1"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/32.jpg",
+     "src": "files/slides/physio-muscle-1/32.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 32
     },
     {
-     "src": "files/slides/physio-muscle-1/39.jpg",
+     "src": "files/slides/physio-muscle-1/39.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 39
     }
@@ -27878,7 +27878,7 @@ SINA.lectures["physio-muscle-1"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/20.jpg",
+     "src": "files/slides/physio-muscle-1/20.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 20
     }
@@ -27922,12 +27922,12 @@ SINA.lectures["physio-muscle-1"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/12.jpg",
+     "src": "files/slides/physio-muscle-1/12.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 12
     },
     {
-     "src": "files/slides/physio-muscle-1/27.jpg",
+     "src": "files/slides/physio-muscle-1/27.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 27
     }
@@ -27972,7 +27972,7 @@ SINA.lectures["physio-muscle-1"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/04.jpg",
+     "src": "files/slides/physio-muscle-1/04.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 4
     }
@@ -28008,12 +28008,12 @@ SINA.lectures["physio-muscle-1"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/16.jpg",
+     "src": "files/slides/physio-muscle-1/16.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 16
     },
     {
-     "src": "files/slides/physio-muscle-1/09.jpg",
+     "src": "files/slides/physio-muscle-1/09.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 9
     }
@@ -28049,7 +28049,7 @@ SINA.lectures["physio-muscle-1"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/14.jpg",
+     "src": "files/slides/physio-muscle-1/14.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 14
     }
@@ -28085,12 +28085,12 @@ SINA.lectures["physio-muscle-1"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/22.jpg",
+     "src": "files/slides/physio-muscle-1/22.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 22
     },
     {
-     "src": "files/slides/physio-muscle-1/39.jpg",
+     "src": "files/slides/physio-muscle-1/39.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 39
     }
@@ -28126,7 +28126,7 @@ SINA.lectures["physio-muscle-1"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/13.jpg",
+     "src": "files/slides/physio-muscle-1/13.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 13
     }
@@ -28162,7 +28162,7 @@ SINA.lectures["physio-muscle-1"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/06.jpg",
+     "src": "files/slides/physio-muscle-1/06.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 6
     }
@@ -28198,7 +28198,7 @@ SINA.lectures["physio-muscle-1"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/16.jpg",
+     "src": "files/slides/physio-muscle-1/16.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 16
     }
@@ -28238,7 +28238,7 @@ SINA.lectures["physio-muscle-1"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/16.jpg",
+     "src": "files/slides/physio-muscle-1/16.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 16
     }
@@ -28278,7 +28278,7 @@ SINA.lectures["physio-muscle-1"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/16.jpg",
+     "src": "files/slides/physio-muscle-1/16.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 16
     }
@@ -28318,7 +28318,7 @@ SINA.lectures["physio-muscle-1"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/06.jpg",
+     "src": "files/slides/physio-muscle-1/06.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 6
     }
@@ -28358,7 +28358,7 @@ SINA.lectures["physio-muscle-1"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/14.jpg",
+     "src": "files/slides/physio-muscle-1/14.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 14
     }
@@ -28394,7 +28394,7 @@ SINA.lectures["physio-muscle-1"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/26.jpg",
+     "src": "files/slides/physio-muscle-1/26.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 26
     }
@@ -28434,7 +28434,7 @@ SINA.lectures["physio-muscle-1"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/27.jpg",
+     "src": "files/slides/physio-muscle-1/27.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 27
     }
@@ -28474,7 +28474,7 @@ SINA.lectures["physio-muscle-1"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/27.jpg",
+     "src": "files/slides/physio-muscle-1/27.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 27
     }
@@ -28514,12 +28514,12 @@ SINA.lectures["physio-muscle-1"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/39.jpg",
+     "src": "files/slides/physio-muscle-1/39.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 39
     },
     {
-     "src": "files/slides/physio-muscle-1/49.jpg",
+     "src": "files/slides/physio-muscle-1/49.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 49
     }
@@ -28555,7 +28555,7 @@ SINA.lectures["physio-muscle-1"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/19.jpg",
+     "src": "files/slides/physio-muscle-1/19.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 19
     }
@@ -28596,12 +28596,12 @@ SINA.lectures["physio-muscle-1"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/32.jpg",
+     "src": "files/slides/physio-muscle-1/32.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 32
     },
     {
-     "src": "files/slides/physio-muscle-1/33.jpg",
+     "src": "files/slides/physio-muscle-1/33.webp",
      "lec": "Muscle physiology, part I: skeletal",
      "n": 33
     }
@@ -28819,7 +28819,7 @@ SINA.lectures["physio-muscle-1"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/27.jpg",
+     "src": "files/slides/physio-muscle-1/27.webp",
      "lec": "Muscle physiology, part I: skeletal muscle structure",
      "n": 27
     }
@@ -28856,7 +28856,7 @@ SINA.lectures["physio-muscle-1"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/20.jpg",
+     "src": "files/slides/physio-muscle-1/20.webp",
      "lec": "Muscle physiology, part I: skeletal muscle structure",
      "n": 20
     }
@@ -28893,7 +28893,7 @@ SINA.lectures["physio-muscle-1"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/19.jpg",
+     "src": "files/slides/physio-muscle-1/19.webp",
      "lec": "Muscle physiology, part I: skeletal muscle structure",
      "n": 19
     }
@@ -28962,7 +28962,7 @@ SINA.lectures["physio-muscle-1"] = {
    },
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/33.jpg",
+     "src": "files/slides/physio-muscle-1/33.webp",
      "lec": "Muscle physiology, part I: skeletal muscle structure",
      "n": 33
     }
@@ -28972,12 +28972,12 @@ SINA.lectures["physio-muscle-1"] = {
    "q": "An electron micrograph of a muscle biopsy from a 30-year-old woman shows relaxed sarcomeres 2.4 µm long, with A bands of 1.6 µm and H zones of 0.4 µm. In a second sample fixed during contraction, the sarcomeres are 2.0 µm long. If the sliding filament mechanism works normally, what should the I band and H zone measure now?",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/39.jpg",
+     "src": "files/slides/physio-muscle-1/39.webp",
      "lec": "Muscle physiology, part I: skeletal muscle structure",
      "n": 39
     },
     {
-     "src": "files/slides/physio-muscle-1/32.jpg",
+     "src": "files/slides/physio-muscle-1/32.webp",
      "lec": "Muscle physiology, part I: skeletal muscle structure",
      "n": 32
     }
@@ -29041,7 +29041,7 @@ SINA.lectures["physio-muscle-1"] = {
    "q": "An experimental drug given to a 60-year-old man stops Ca2+ from binding troponin and has no other action. Which effects are expected?",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-1/16.jpg",
+     "src": "files/slides/physio-muscle-1/16.webp",
      "lec": "Muscle physiology, part I: skeletal muscle structure",
      "n": 16
     }
@@ -29336,7 +29336,7 @@ SINA.lectures["physio-muscle-1"] = {
    "front": "Steps at the neuromuscular junction?",
    "back": "AP → Ca²⁺ entry → ACh exocytosis → ACh binds nicotinic receptor (2 ACh needed; cation channel, mostly Na⁺ in) → end-plate potential → AP in adjacent sarcolemma → AChE splits ACh, choline taken back up",
    "extra": "One vesicle = <b>mEPP ~0.5 mV</b>; many sum into an EPP that always reaches threshold (safety factor)",
-   "img": "files/cards/physio-muscle-1/sina_p07_54.jpg"
+   "img": "files/cards/physio-muscle-1/sina_p07_54.webp"
   },
   {
    "id": "s36vrmal",
@@ -29351,7 +29351,7 @@ SINA.lectures["physio-muscle-1"] = {
    "front": "Myosin II structure?",
    "back": "2 heavy chains (heads with ATPase and actin-binding sites + tails) and 4 light chains; ~250 myosins per thick filament",
    "extra": "The myosin <b>head</b> is the motor with ATPase activity",
-   "img": "files/cards/physio-muscle-1/sina_p07_40.jpg"
+   "img": "files/cards/physio-muscle-1/sina_p07_40.webp"
   }
  ],
  "deeper": [
@@ -29591,7 +29591,7 @@ SINA.lectures["physio-renal-intro"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-renal-intro/03.jpg",
+     "src": "files/slides/physio-renal-intro/03.webp",
      "lec": "Renal physiology 1",
      "n": 3
     }
@@ -29637,7 +29637,7 @@ SINA.lectures["physio-renal-intro"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-renal-intro/03.jpg",
+     "src": "files/slides/physio-renal-intro/03.webp",
      "lec": "Renal physiology 1",
      "n": 3
     }
@@ -29679,7 +29679,7 @@ SINA.lectures["physio-renal-intro"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-renal-intro/04.jpg",
+     "src": "files/slides/physio-renal-intro/04.webp",
      "lec": "Renal physiology 1",
      "n": 4
     }
@@ -29730,12 +29730,12 @@ SINA.lectures["physio-renal-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-intro/05.jpg",
+     "src": "files/slides/physio-renal-intro/05.webp",
      "lec": "Renal physiology 1",
      "n": 5
     },
     {
-     "src": "files/slides/physio-renal-intro/22.jpg",
+     "src": "files/slides/physio-renal-intro/22.webp",
      "lec": "Renal physiology 1",
      "n": 22
     }
@@ -29781,7 +29781,7 @@ SINA.lectures["physio-renal-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-intro/05.jpg",
+     "src": "files/slides/physio-renal-intro/05.webp",
      "lec": "Renal physiology 1",
      "n": 5
     }
@@ -29827,7 +29827,7 @@ SINA.lectures["physio-renal-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-intro/06.jpg",
+     "src": "files/slides/physio-renal-intro/06.webp",
      "lec": "Renal physiology 1",
      "n": 6
     }
@@ -29869,7 +29869,7 @@ SINA.lectures["physio-renal-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-intro/06.jpg",
+     "src": "files/slides/physio-renal-intro/06.webp",
      "lec": "Renal physiology 1",
      "n": 6
     }
@@ -29919,7 +29919,7 @@ SINA.lectures["physio-renal-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-intro/06.jpg",
+     "src": "files/slides/physio-renal-intro/06.webp",
      "lec": "Renal physiology 1",
      "n": 6
     }
@@ -29969,7 +29969,7 @@ SINA.lectures["physio-renal-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-renal-intro/07.jpg",
+     "src": "files/slides/physio-renal-intro/07.webp",
      "lec": "Renal physiology 1",
      "n": 7
     }
@@ -30019,7 +30019,7 @@ SINA.lectures["physio-renal-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-renal-intro/07.jpg",
+     "src": "files/slides/physio-renal-intro/07.webp",
      "lec": "Renal physiology 1",
      "n": 7
     }
@@ -30070,7 +30070,7 @@ SINA.lectures["physio-renal-intro"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-intro/08.jpg",
+     "src": "files/slides/physio-renal-intro/08.webp",
      "lec": "Renal physiology 1",
      "n": 8
     }
@@ -30116,12 +30116,12 @@ SINA.lectures["physio-renal-intro"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio-renal-intro/22.jpg",
+     "src": "files/slides/physio-renal-intro/22.webp",
      "lec": "Renal physiology 1",
      "n": 22
     },
     {
-     "src": "files/slides/physio-renal-intro/09.jpg",
+     "src": "files/slides/physio-renal-intro/09.webp",
      "lec": "Renal physiology 1",
      "n": 9
     }
@@ -30167,12 +30167,12 @@ SINA.lectures["physio-renal-intro"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-intro/09.jpg",
+     "src": "files/slides/physio-renal-intro/09.webp",
      "lec": "Renal physiology 1",
      "n": 9
     },
     {
-     "src": "files/slides/physio-renal-intro/15.jpg",
+     "src": "files/slides/physio-renal-intro/15.webp",
      "lec": "Renal physiology 1",
      "n": 15
     }
@@ -30218,7 +30218,7 @@ SINA.lectures["physio-renal-intro"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-intro/10.jpg",
+     "src": "files/slides/physio-renal-intro/10.webp",
      "lec": "Renal physiology 1",
      "n": 10
     }
@@ -30264,12 +30264,12 @@ SINA.lectures["physio-renal-intro"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-intro/15.jpg",
+     "src": "files/slides/physio-renal-intro/15.webp",
      "lec": "Renal physiology 1",
      "n": 15
     },
     {
-     "src": "files/slides/physio-renal-intro/16.jpg",
+     "src": "files/slides/physio-renal-intro/16.webp",
      "lec": "Renal physiology 1",
      "n": 16
     }
@@ -30323,12 +30323,12 @@ SINA.lectures["physio-renal-intro"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-intro/12.jpg",
+     "src": "files/slides/physio-renal-intro/12.webp",
      "lec": "Renal physiology 1",
      "n": 12
     },
     {
-     "src": "files/slides/physio-renal-intro/14.jpg",
+     "src": "files/slides/physio-renal-intro/14.webp",
      "lec": "Renal physiology 1",
      "n": 14
     }
@@ -30370,12 +30370,12 @@ SINA.lectures["physio-renal-intro"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-intro/16.jpg",
+     "src": "files/slides/physio-renal-intro/16.webp",
      "lec": "Renal physiology 1",
      "n": 16
     },
     {
-     "src": "files/slides/physio-renal-intro/15.jpg",
+     "src": "files/slides/physio-renal-intro/15.webp",
      "lec": "Renal physiology 1",
      "n": 15
     }
@@ -30421,12 +30421,12 @@ SINA.lectures["physio-renal-intro"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-intro/15.jpg",
+     "src": "files/slides/physio-renal-intro/15.webp",
      "lec": "Renal physiology 1",
      "n": 15
     },
     {
-     "src": "files/slides/physio-renal-intro/14.jpg",
+     "src": "files/slides/physio-renal-intro/14.webp",
      "lec": "Renal physiology 1",
      "n": 14
     }
@@ -30472,7 +30472,7 @@ SINA.lectures["physio-renal-intro"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-renal-intro/18.jpg",
+     "src": "files/slides/physio-renal-intro/18.webp",
      "lec": "Renal physiology 1",
      "n": 18
     }
@@ -30518,12 +30518,12 @@ SINA.lectures["physio-renal-intro"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-renal-intro/19.jpg",
+     "src": "files/slides/physio-renal-intro/19.webp",
      "lec": "Renal physiology 1",
      "n": 19
     },
     {
-     "src": "files/slides/physio-renal-intro/20.jpg",
+     "src": "files/slides/physio-renal-intro/20.webp",
      "lec": "Renal physiology 1",
      "n": 20
     }
@@ -30569,7 +30569,7 @@ SINA.lectures["physio-renal-intro"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-renal-intro/20.jpg",
+     "src": "files/slides/physio-renal-intro/20.webp",
      "lec": "Renal physiology 1",
      "n": 20
     }
@@ -30616,12 +30616,12 @@ SINA.lectures["physio-renal-intro"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-renal-intro/18.jpg",
+     "src": "files/slides/physio-renal-intro/18.webp",
      "lec": "Renal physiology 1",
      "n": 18
     },
     {
-     "src": "files/slides/physio-renal-intro/20.jpg",
+     "src": "files/slides/physio-renal-intro/20.webp",
      "lec": "Renal physiology 1",
      "n": 20
     }
@@ -30672,17 +30672,17 @@ SINA.lectures["physio-renal-intro"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio-renal-intro/09.jpg",
+     "src": "files/slides/physio-renal-intro/09.webp",
      "lec": "Renal physiology 1",
      "n": 9
     },
     {
-     "src": "files/slides/physio-renal-intro/17.jpg",
+     "src": "files/slides/physio-renal-intro/17.webp",
      "lec": "Renal physiology 1",
      "n": 17
     },
     {
-     "src": "files/slides/physio-renal-intro/19.jpg",
+     "src": "files/slides/physio-renal-intro/19.webp",
      "lec": "Renal physiology 1",
      "n": 19
     }
@@ -30728,12 +30728,12 @@ SINA.lectures["physio-renal-intro"] = {
    "sec": "s7",
    "slides": [
     {
-     "src": "files/slides/physio-renal-intro/09.jpg",
+     "src": "files/slides/physio-renal-intro/09.webp",
      "lec": "Renal physiology 1",
      "n": 9
     },
     {
-     "src": "files/slides/physio-renal-intro/22.jpg",
+     "src": "files/slides/physio-renal-intro/22.webp",
      "lec": "Renal physiology 1",
      "n": 22
     }
@@ -30783,7 +30783,7 @@ SINA.lectures["physio-renal-intro"] = {
    "sec": "s7",
    "slides": [
     {
-     "src": "files/slides/physio-renal-intro/21.jpg",
+     "src": "files/slides/physio-renal-intro/21.webp",
      "lec": "Renal physiology 1",
      "n": 21
     }
@@ -30958,7 +30958,7 @@ SINA.lectures["physio-renal-intro"] = {
   },
   {
    "q": "A 62-year-old woman with advanced chronic kidney failure is pale and tired. Her haemoglobin is 85 g/L and her serum calcium 7.6 mg/dL, reference 8.5 to 10.2. Which statements are right?",
-   "slides": [{"src": "files/slides/physio-renal-intro/20.jpg", "lec": "Renal physiology 1: introduction", "n": 20}, {"src": "files/slides/physio-renal-intro/15.jpg", "lec": "Renal physiology 1: introduction", "n": 15}],
+   "slides": [{"src": "files/slides/physio-renal-intro/20.webp", "lec": "Renal physiology 1: introduction", "n": 20}, {"src": "files/slides/physio-renal-intro/15.webp", "lec": "Renal physiology 1: introduction", "n": 15}],
    "options": [
     "Her anaemia makes HIF break down faster, so the signal for EPO is lost",
     "Her parathyroid glands should be secreting more PTH",
@@ -31021,7 +31021,7 @@ SINA.lectures["physio-renal-intro"] = {
   },
   {
    "q": "After neck surgery, a 45-year-old woman has lost all her parathyroid glands. Her calcium is low and her fingers tingle. Her liver is normal, so 25-vitamin D is made as usual. Which treatment would raise her intestinal calcium absorption most directly, and why?",
-   "slides": [{"src": "files/slides/physio-renal-intro/18.jpg", "lec": "Renal physiology 1: introduction", "n": 18}, {"src": "files/slides/physio-renal-intro/17.jpg", "lec": "Renal physiology 1: introduction", "n": 17}],
+   "slides": [{"src": "files/slides/physio-renal-intro/18.webp", "lec": "Renal physiology 1: introduction", "n": 18}, {"src": "files/slides/physio-renal-intro/17.webp", "lec": "Renal physiology 1: introduction", "n": 17}],
    "options": [
     "More 25-vitamin D, since the liver step is the one that limits calcitriol production",
     "Erythropoietin, as her kidneys then make more calcitriol",
@@ -31079,7 +31079,7 @@ SINA.lectures["physio-renal-intro"] = {
   },
   {
    "q": "A 30-year-old man has been on a hunger strike, drinking only water, for twelve days. His blood glucose holds at the low end of normal, and his urine still contains urea, although he eats no protein. Which chain explains both findings?",
-   "slides": [{"src": "files/slides/physio-renal-intro/09.jpg", "lec": "Renal physiology 1: introduction", "n": 9}, {"src": "files/slides/physio-renal-intro/06.jpg", "lec": "Renal physiology 1: introduction", "n": 6}],
+   "slides": [{"src": "files/slides/physio-renal-intro/09.webp", "lec": "Renal physiology 1: introduction", "n": 9}, {"src": "files/slides/physio-renal-intro/06.webp", "lec": "Renal physiology 1: introduction", "n": 6}],
    "options": [
     "His kidneys make glucose from his body's amino acids; their NH2 groups leave as ammonia, which his liver turns into urea",
     "His liver and kidneys recycle red-cell lactate into glucose, so he breaks down no protein, and his urea comes from creatine phosphate",
@@ -31285,7 +31285,7 @@ SINA.lectures["physio-renal-intro"] = {
    "front": "Erythropoietin regulation?",
    "back": "Hypoxia (anaemia, altitude) → kidney peritubular cells ↑ EPO (up to 100×, via HIF) → ↑ RBC production → more O₂ carrying capacity",
    "extra": "Nobel 2019 (Kaelin, Ratcliffe, Semenza): <b>oxygen sensing</b>",
-   "img": "files/cards/physio-renal-intro/sina_p12_16.jpg"
+   "img": "files/cards/physio-renal-intro/sina_p12_16.webp"
   },
   {
    "id": "s36vrmfc",
@@ -31293,7 +31293,7 @@ SINA.lectures["physio-renal-intro"] = {
    "front": "Vitamin D activation steps?",
    "back": "Skin (UV) or diet → cholecalciferol → liver 25-hydroxylase → 25-OH-D → kidney proximal tubule 1α-hydroxylase → 1,25-(OH)₂D (calcitriol)",
    "extra": "Renal failure → <b>calcitriol deficiency</b> → hypocalcaemia",
-   "img": "files/cards/physio-renal-intro/sina_p12_17.jpg"
+   "img": "files/cards/physio-renal-intro/sina_p12_17.webp"
   }
  ],
  "deeper": [
@@ -31564,12 +31564,12 @@ SINA.lectures["physio-renal-nephron"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/02.jpg",
+     "src": "files/slides/physio-renal-nephron/02.webp",
      "lec": "Renal physiology 2",
      "n": 2
     },
     {
-     "src": "files/slides/physio-renal-nephron/04.jpg",
+     "src": "files/slides/physio-renal-nephron/04.webp",
      "lec": "Renal physiology 2",
      "n": 4
     }
@@ -31605,7 +31605,7 @@ SINA.lectures["physio-renal-nephron"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/02.jpg",
+     "src": "files/slides/physio-renal-nephron/02.webp",
      "lec": "Renal physiology 2",
      "n": 2
     }
@@ -31641,12 +31641,12 @@ SINA.lectures["physio-renal-nephron"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/04.jpg",
+     "src": "files/slides/physio-renal-nephron/04.webp",
      "lec": "Renal physiology 2",
      "n": 4
     },
     {
-     "src": "files/slides/physio-renal-nephron/05.jpg",
+     "src": "files/slides/physio-renal-nephron/05.webp",
      "lec": "Renal physiology 2",
      "n": 5
     }
@@ -31688,7 +31688,7 @@ SINA.lectures["physio-renal-nephron"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/05.jpg",
+     "src": "files/slides/physio-renal-nephron/05.webp",
      "lec": "Renal physiology 2",
      "n": 5
     }
@@ -31724,12 +31724,12 @@ SINA.lectures["physio-renal-nephron"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/04.jpg",
+     "src": "files/slides/physio-renal-nephron/04.webp",
      "lec": "Renal physiology 2",
      "n": 4
     },
     {
-     "src": "files/slides/physio-renal-nephron/06.jpg",
+     "src": "files/slides/physio-renal-nephron/06.webp",
      "lec": "Renal physiology 2",
      "n": 6
     }
@@ -31770,7 +31770,7 @@ SINA.lectures["physio-renal-nephron"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/06.jpg",
+     "src": "files/slides/physio-renal-nephron/06.webp",
      "lec": "Renal physiology 2",
      "n": 6
     }
@@ -31806,12 +31806,12 @@ SINA.lectures["physio-renal-nephron"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/09.jpg",
+     "src": "files/slides/physio-renal-nephron/09.webp",
      "lec": "Renal physiology 2",
      "n": 9
     },
     {
-     "src": "files/slides/physio-renal-nephron/11.jpg",
+     "src": "files/slides/physio-renal-nephron/11.webp",
      "lec": "Renal physiology 2",
      "n": 11
     }
@@ -31853,12 +31853,12 @@ SINA.lectures["physio-renal-nephron"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/09.jpg",
+     "src": "files/slides/physio-renal-nephron/09.webp",
      "lec": "Renal physiology 2",
      "n": 9
     },
     {
-     "src": "files/slides/physio-renal-nephron/11.jpg",
+     "src": "files/slides/physio-renal-nephron/11.webp",
      "lec": "Renal physiology 2",
      "n": 11
     }
@@ -31900,12 +31900,12 @@ SINA.lectures["physio-renal-nephron"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/09.jpg",
+     "src": "files/slides/physio-renal-nephron/09.webp",
      "lec": "Renal physiology 2",
      "n": 9
     },
     {
-     "src": "files/slides/physio-renal-nephron/10.jpg",
+     "src": "files/slides/physio-renal-nephron/10.webp",
      "lec": "Renal physiology 2",
      "n": 10
     }
@@ -31941,7 +31941,7 @@ SINA.lectures["physio-renal-nephron"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/09.jpg",
+     "src": "files/slides/physio-renal-nephron/09.webp",
      "lec": "Renal physiology 2",
      "n": 9
     }
@@ -31977,7 +31977,7 @@ SINA.lectures["physio-renal-nephron"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/12.jpg",
+     "src": "files/slides/physio-renal-nephron/12.webp",
      "lec": "Renal physiology 2",
      "n": 12
     }
@@ -32013,7 +32013,7 @@ SINA.lectures["physio-renal-nephron"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/13.jpg",
+     "src": "files/slides/physio-renal-nephron/13.webp",
      "lec": "Renal physiology 2",
      "n": 13
     }
@@ -32054,7 +32054,7 @@ SINA.lectures["physio-renal-nephron"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/14.jpg",
+     "src": "files/slides/physio-renal-nephron/14.webp",
      "lec": "Renal physiology 2",
      "n": 14
     }
@@ -32103,7 +32103,7 @@ SINA.lectures["physio-renal-nephron"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/15.jpg",
+     "src": "files/slides/physio-renal-nephron/15.webp",
      "lec": "Renal physiology 2",
      "n": 15
     }
@@ -32145,7 +32145,7 @@ SINA.lectures["physio-renal-nephron"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/16.jpg",
+     "src": "files/slides/physio-renal-nephron/16.webp",
      "lec": "Renal physiology 2",
      "n": 16
     }
@@ -32186,12 +32186,12 @@ SINA.lectures["physio-renal-nephron"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/16.jpg",
+     "src": "files/slides/physio-renal-nephron/16.webp",
      "lec": "Renal physiology 2",
      "n": 16
     },
     {
-     "src": "files/slides/physio-renal-nephron/22.jpg",
+     "src": "files/slides/physio-renal-nephron/22.webp",
      "lec": "Renal physiology 2",
      "n": 22
     }
@@ -32227,7 +32227,7 @@ SINA.lectures["physio-renal-nephron"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/17.jpg",
+     "src": "files/slides/physio-renal-nephron/17.webp",
      "lec": "Renal physiology 2",
      "n": 17
     }
@@ -32263,12 +32263,12 @@ SINA.lectures["physio-renal-nephron"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/18.jpg",
+     "src": "files/slides/physio-renal-nephron/18.webp",
      "lec": "Renal physiology 2",
      "n": 18
     },
     {
-     "src": "files/slides/physio-renal-nephron/20.jpg",
+     "src": "files/slides/physio-renal-nephron/20.webp",
      "lec": "Renal physiology 2",
      "n": 20
     }
@@ -32304,12 +32304,12 @@ SINA.lectures["physio-renal-nephron"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/18.jpg",
+     "src": "files/slides/physio-renal-nephron/18.webp",
      "lec": "Renal physiology 2",
      "n": 18
     },
     {
-     "src": "files/slides/physio-renal-nephron/20.jpg",
+     "src": "files/slides/physio-renal-nephron/20.webp",
      "lec": "Renal physiology 2",
      "n": 20
     }
@@ -32345,12 +32345,12 @@ SINA.lectures["physio-renal-nephron"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/19.jpg",
+     "src": "files/slides/physio-renal-nephron/19.webp",
      "lec": "Renal physiology 2",
      "n": 19
     },
     {
-     "src": "files/slides/physio-renal-nephron/20.jpg",
+     "src": "files/slides/physio-renal-nephron/20.webp",
      "lec": "Renal physiology 2",
      "n": 20
     }
@@ -32386,7 +32386,7 @@ SINA.lectures["physio-renal-nephron"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/18.jpg",
+     "src": "files/slides/physio-renal-nephron/18.webp",
      "lec": "Renal physiology 2",
      "n": 18
     }
@@ -32422,7 +32422,7 @@ SINA.lectures["physio-renal-nephron"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/22.jpg",
+     "src": "files/slides/physio-renal-nephron/22.webp",
      "lec": "Renal physiology 2",
      "n": 22
     }
@@ -32458,7 +32458,7 @@ SINA.lectures["physio-renal-nephron"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/23.jpg",
+     "src": "files/slides/physio-renal-nephron/23.webp",
      "lec": "Renal physiology 2",
      "n": 23
     }
@@ -32494,17 +32494,17 @@ SINA.lectures["physio-renal-nephron"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/23.jpg",
+     "src": "files/slides/physio-renal-nephron/23.webp",
      "lec": "Renal physiology 2",
      "n": 23
     },
     {
-     "src": "files/slides/physio-renal-nephron/22.jpg",
+     "src": "files/slides/physio-renal-nephron/22.webp",
      "lec": "Renal physiology 2",
      "n": 22
     },
     {
-     "src": "files/slides/physio-renal-nephron/05.jpg",
+     "src": "files/slides/physio-renal-nephron/05.webp",
      "lec": "Renal physiology 2",
      "n": 5
     }
@@ -32558,7 +32558,7 @@ SINA.lectures["physio-renal-nephron"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/23.jpg",
+     "src": "files/slides/physio-renal-nephron/23.webp",
      "lec": "Renal physiology 2",
      "n": 23
     }
@@ -32605,7 +32605,7 @@ SINA.lectures["physio-renal-nephron"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/05.jpg",
+     "src": "files/slides/physio-renal-nephron/05.webp",
      "lec": "Renal physiology 2: physiology of the nephron",
      "n": 5
     }
@@ -32651,7 +32651,7 @@ SINA.lectures["physio-renal-nephron"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/05.jpg",
+     "src": "files/slides/physio-renal-nephron/05.webp",
      "lec": "Renal physiology 2: physiology of the nephron",
      "n": 5
     }
@@ -32697,7 +32697,7 @@ SINA.lectures["physio-renal-nephron"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/05.jpg",
+     "src": "files/slides/physio-renal-nephron/05.webp",
      "lec": "Renal physiology 2: physiology of the nephron",
      "n": 5
     }
@@ -32743,7 +32743,7 @@ SINA.lectures["physio-renal-nephron"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/05.jpg",
+     "src": "files/slides/physio-renal-nephron/05.webp",
      "lec": "Renal physiology 2: physiology of the nephron",
      "n": 5
     }
@@ -32789,7 +32789,7 @@ SINA.lectures["physio-renal-nephron"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/05.jpg",
+     "src": "files/slides/physio-renal-nephron/05.webp",
      "lec": "Renal physiology 2: physiology of the nephron",
      "n": 5
     }
@@ -32835,7 +32835,7 @@ SINA.lectures["physio-renal-nephron"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-renal-nephron/05.jpg",
+     "src": "files/slides/physio-renal-nephron/05.webp",
      "lec": "Renal physiology 2: physiology of the nephron",
      "n": 5
     }
@@ -32843,7 +32843,7 @@ SINA.lectures["physio-renal-nephron"] = {
   },
   {
    "q": "A 35-year-old man passes about 10 L of dilute urine a day. His plasma vasopressin is high and his pituitary is normal, yet his urine stays dilute. Which defects in his collecting-duct cells could explain this?",
-   "slides": [{"src": "files/slides/physio-renal-nephron/19.jpg", "lec": "Renal physiology 2: physiology of the nephron", "n": 19}, {"src": "files/slides/physio-renal-nephron/23.jpg", "lec": "Renal physiology 2: physiology of the nephron", "n": 23}],
+   "slides": [{"src": "files/slides/physio-renal-nephron/19.webp", "lec": "Renal physiology 2: physiology of the nephron", "n": 19}, {"src": "files/slides/physio-renal-nephron/23.webp", "lec": "Renal physiology 2: physiology of the nephron", "n": 23}],
    "options": [
     "A posterior pituitary that releases too little vasopressin",
     "A vasopressin receptor on the blood side of the cell that cannot bind the hormone",
@@ -32906,7 +32906,7 @@ SINA.lectures["physio-renal-nephron"] = {
   },
   {
    "q": "A 6-year-old boy has puffy eyelids, and his urine dipstick shows heavy protein. Electron microscopy of a kidney biopsy shows that the foot processes of the cells lining the inner layer of his Bowman's capsule have fused into a flat sheet, with no clefts left between them; the capillary endothelium and basement membrane look normal. Which reading is right?",
-   "slides": [{"src": "files/slides/physio-renal-nephron/09.jpg", "lec": "Renal physiology 2: physiology of the nephron", "n": 9}],
+   "slides": [{"src": "files/slides/physio-renal-nephron/09.webp", "lec": "Renal physiology 2: physiology of the nephron", "n": 9}],
    "options": [
     "His filtration slits, the last layer before the capsular space, are lost",
     "His fenestrated endothelium, the first layer of the filter, has failed",
@@ -32964,7 +32964,7 @@ SINA.lectures["physio-renal-nephron"] = {
   },
   {
    "q": "A 32-year-old woman drinks about 10 L of water a day and passes about 10 L of dilute urine. Her plasma ADH is low. Central diabetes insipidus and primary polydipsia are both possible. Which result would point to primary polydipsia?",
-   "slides": [{"src": "files/slides/physio-renal-nephron/23.jpg", "lec": "Renal physiology 2: physiology of the nephron", "n": 23}],
+   "slides": [{"src": "files/slides/physio-renal-nephron/23.webp", "lec": "Renal physiology 2: physiology of the nephron", "n": 23}],
    "beyond": true,
    "options": [
     "Her ADH is low again on a second sample taken while she drinks freely",
@@ -33161,7 +33161,7 @@ SINA.lectures["physio-renal-nephron"] = {
    "front": "Parts of the nephron in order?",
    "back": "Renal corpuscle (glomerulus + Bowman's capsule) → proximal convoluted tubule → loop of Henle (descending, thin and thick ascending) → distal convoluted tubule → collecting duct",
    "extra": "~1 million nephrons per kidney",
-   "img": "files/cards/physio-renal-nephron/sina_p13_05.jpg"
+   "img": "files/cards/physio-renal-nephron/sina_p13_05.webp"
   },
   {
    "id": "s36vrmfg",
@@ -33169,7 +33169,7 @@ SINA.lectures["physio-renal-nephron"] = {
    "front": "Glomerular filtration barrier layers?",
    "back": "Fenestrated endothelium (70–90 nm pores, stops cells) → negatively charged basement membrane (repels albumin, &gt; 8 nm excluded) → podocyte foot processes with filtration slits (~30 nm)",
    "extra": "Charge plus size keep plasma 7% protein vs filtrate <b>0.03%</b>",
-   "img": "files/cards/physio-renal-nephron/sina_p13_09.jpg"
+   "img": "files/cards/physio-renal-nephron/sina_p13_09.webp"
   },
   {
    "id": "s36vrmfi",
@@ -33494,7 +33494,7 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr-reg/02.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/02.webp",
      "lec": "Renal physiology 4",
      "n": 2
     }
@@ -33530,7 +33530,7 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr-reg/02.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/02.webp",
      "lec": "Renal physiology 4",
      "n": 2
     }
@@ -33566,12 +33566,12 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr-reg/03.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/03.webp",
      "lec": "Renal physiology 4",
      "n": 3
     },
     {
-     "src": "files/slides/physio-renal-gfr-reg/10.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/10.webp",
      "lec": "Renal physiology 4",
      "n": 10
     }
@@ -33607,7 +33607,7 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr-reg/04.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/04.webp",
      "lec": "Renal physiology 4",
      "n": 4
     }
@@ -33643,7 +33643,7 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr-reg/05.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/05.webp",
      "lec": "Renal physiology 4",
      "n": 5
     }
@@ -33679,12 +33679,12 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr-reg/07.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/07.webp",
      "lec": "Renal physiology 4",
      "n": 7
     },
     {
-     "src": "files/slides/physio-renal-gfr-reg/08.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/08.webp",
      "lec": "Renal physiology 4",
      "n": 8
     }
@@ -33720,7 +33720,7 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr-reg/09.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/09.webp",
      "lec": "Renal physiology 4",
      "n": 9
     }
@@ -33756,7 +33756,7 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr-reg/09.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/09.webp",
      "lec": "Renal physiology 4",
      "n": 9
     }
@@ -33792,7 +33792,7 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr-reg/13.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/13.webp",
      "lec": "Renal physiology 4",
      "n": 13
     }
@@ -33838,17 +33838,17 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr-reg/13.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/13.webp",
      "lec": "Renal physiology 4",
      "n": 13
     },
     {
-     "src": "files/slides/physio-renal-gfr-reg/14.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/14.webp",
      "lec": "Renal physiology 4",
      "n": 14
     },
     {
-     "src": "files/slides/physio-renal-gfr-reg/18.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/18.webp",
      "lec": "Renal physiology 4",
      "n": 18
     }
@@ -33884,12 +33884,12 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr-reg/15.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/15.webp",
      "lec": "Renal physiology 4",
      "n": 15
     },
     {
-     "src": "files/slides/physio-renal-gfr-reg/18.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/18.webp",
      "lec": "Renal physiology 4",
      "n": 18
     }
@@ -33925,12 +33925,12 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr-reg/15.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/15.webp",
      "lec": "Renal physiology 4",
      "n": 15
     },
     {
-     "src": "files/slides/physio-renal-gfr-reg/16.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/16.webp",
      "lec": "Renal physiology 4",
      "n": 16
     }
@@ -33966,12 +33966,12 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr-reg/15.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/15.webp",
      "lec": "Renal physiology 4",
      "n": 15
     },
     {
-     "src": "files/slides/physio-renal-gfr-reg/16.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/16.webp",
      "lec": "Renal physiology 4",
      "n": 16
     }
@@ -34007,7 +34007,7 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr-reg/15.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/15.webp",
      "lec": "Renal physiology 4",
      "n": 15
     }
@@ -34043,7 +34043,7 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr-reg/17.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/17.webp",
      "lec": "Renal physiology 4",
      "n": 17
     }
@@ -34079,12 +34079,12 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr-reg/20.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/20.webp",
      "lec": "Renal physiology 4",
      "n": 20
     },
     {
-     "src": "files/slides/physio-renal-gfr-reg/21.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/21.webp",
      "lec": "Renal physiology 4",
      "n": 21
     }
@@ -34126,17 +34126,17 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr-reg/19.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/19.webp",
      "lec": "Renal physiology 4",
      "n": 19
     },
     {
-     "src": "files/slides/physio-renal-gfr-reg/20.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/20.webp",
      "lec": "Renal physiology 4",
      "n": 20
     },
     {
-     "src": "files/slides/physio-renal-gfr-reg/21.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/21.webp",
      "lec": "Renal physiology 4",
      "n": 21
     }
@@ -34172,7 +34172,7 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr-reg/20.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/20.webp",
      "lec": "Renal physiology 4",
      "n": 20
     }
@@ -34214,12 +34214,12 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr-reg/22.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/22.webp",
      "lec": "Renal physiology 4",
      "n": 22
     },
     {
-     "src": "files/slides/physio-renal-gfr-reg/27.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/27.webp",
      "lec": "Renal physiology 4",
      "n": 27
     }
@@ -34255,7 +34255,7 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr-reg/25.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/25.webp",
      "lec": "Renal physiology 4",
      "n": 25
     }
@@ -34300,7 +34300,7 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr-reg/25.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/25.webp",
      "lec": "Renal physiology 4",
      "n": 25
     }
@@ -34336,12 +34336,12 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr-reg/22.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/22.webp",
      "lec": "Renal physiology 4",
      "n": 22
     },
     {
-     "src": "files/slides/physio-renal-gfr-reg/25.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/25.webp",
      "lec": "Renal physiology 4",
      "n": 25
     }
@@ -34377,7 +34377,7 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr-reg/28.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/28.webp",
      "lec": "Renal physiology 4",
      "n": 28
     }
@@ -34413,7 +34413,7 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr-reg/29.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/29.webp",
      "lec": "Renal physiology 4",
      "n": 29
     }
@@ -34455,12 +34455,12 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr-reg/23.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/23.webp",
      "lec": "Renal physiology 4",
      "n": 23
     },
     {
-     "src": "files/slides/physio-renal-gfr-reg/24.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/24.webp",
      "lec": "Renal physiology 4",
      "n": 24
     }
@@ -34496,7 +34496,7 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr-reg/23.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/23.webp",
      "lec": "Renal physiology 4",
      "n": 23
     }
@@ -34541,12 +34541,12 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr-reg/23.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/23.webp",
      "lec": "Renal physiology 4",
      "n": 23
     },
     {
-     "src": "files/slides/physio-renal-gfr-reg/24.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/24.webp",
      "lec": "Renal physiology 4",
      "n": 24
     }
@@ -34582,12 +34582,12 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr-reg/23.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/23.webp",
      "lec": "Renal physiology 4",
      "n": 23
     },
     {
-     "src": "files/slides/physio-renal-gfr-reg/25.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/25.webp",
      "lec": "Renal physiology 4",
      "n": 25
     }
@@ -34624,7 +34624,7 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr-reg/20.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/20.webp",
      "lec": "Renal physiology 4: regulation of GFR",
      "n": 20
     }
@@ -34689,7 +34689,7 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr-reg/20.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/20.webp",
      "lec": "Renal physiology 4: regulation of GFR",
      "n": 20
     }
@@ -34783,7 +34783,7 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-gfr-reg/25.jpg",
+     "src": "files/slides/physio-renal-gfr-reg/25.webp",
      "lec": "Renal physiology 4: regulation of GFR",
      "n": 25
     }
@@ -34791,7 +34791,7 @@ SINA.lectures["physio-renal-gfr-reg"] = {
   },
   {
    "q": "A 72-year-old man takes a drug that blocks angiotensin-converting enzyme. After three days of severe diarrhoea his blood pressure is low, and his GFR has fallen much further than in other patients with the same fluid loss. Which explains the extra fall?",
-   "slides": [{"src": "files/slides/physio-renal-gfr-reg/25.jpg", "lec": "Renal physiology 4: regulation of GFR", "n": 25}, {"src": "files/slides/physio-renal-gfr-reg/20.jpg", "lec": "Renal physiology 4: regulation of GFR", "n": 20}],
+   "slides": [{"src": "files/slides/physio-renal-gfr-reg/25.webp", "lec": "Renal physiology 4: regulation of GFR", "n": 25}, {"src": "files/slides/physio-renal-gfr-reg/20.webp", "lec": "Renal physiology 4: regulation of GFR", "n": 20}],
    "options": [
     "His afferent arterioles cannot dilate, as the myogenic response needs angiotensin II",
     "His macula densa senses too much NaCl and constricts the afferent arterioles",
@@ -34849,7 +34849,7 @@ SINA.lectures["physio-renal-gfr-reg"] = {
   },
   {
    "q": "A 35-year-old woman has a transplanted kidney, which has no nerve supply. During an operation for another problem, her mean arterial pressure falls from 100 to 80 mmHg, and later to 55 mmHg. Which predictions for the transplanted kidney are right?",
-   "slides": [{"src": "files/slides/physio-renal-gfr-reg/09.jpg", "lec": "Renal physiology 4: regulation of GFR", "n": 9}, {"src": "files/slides/physio-renal-gfr-reg/07.jpg", "lec": "Renal physiology 4: regulation of GFR", "n": 7}],
+   "slides": [{"src": "files/slides/physio-renal-gfr-reg/09.webp", "lec": "Renal physiology 4: regulation of GFR", "n": 9}, {"src": "files/slides/physio-renal-gfr-reg/07.webp", "lec": "Renal physiology 4: regulation of GFR", "n": 7}],
    "options": [
     "At 80 mmHg, flow is held only because sympathetic nerves constrict the efferent arterioles",
     "At 80 mmHg, its afferent arterioles dilate",
@@ -34912,7 +34912,7 @@ SINA.lectures["physio-renal-gfr-reg"] = {
   },
   {
    "q": "A 50-year-old man's blood tests show a raised aldosterone, while his renin and angiotensin II are normal. His blood pressure is normal. Which other result best explains this pattern?",
-   "slides": [{"src": "files/slides/physio-renal-gfr-reg/29.jpg", "lec": "Renal physiology 4: regulation of GFR", "n": 29}],
+   "slides": [{"src": "files/slides/physio-renal-gfr-reg/29.webp", "lec": "Renal physiology 4: regulation of GFR", "n": 29}],
    "options": [
     "Increased renal sympathetic activity",
     "A raised plasma K+",
@@ -35127,7 +35127,7 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "front": "Myogenic autoregulation?",
    "back": "↑ arterial pressure stretches the afferent arteriole → it constricts → glomerular flow and GFR stay stable (and dilates when pressure falls)",
    "extra": "Smooth muscle <b>contracts when stretched</b>",
-   "img": "files/cards/physio-renal-gfr-reg/sina_p15_07.jpg"
+   "img": "files/cards/physio-renal-gfr-reg/sina_p15_07.webp"
   },
   {
    "id": "s36vrmga",
@@ -35135,7 +35135,7 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "front": "Juxtaglomerular apparatus components?",
    "back": "Macula densa (NaCl sensors in the distal loop), granular/juxtaglomerular cells (afferent arteriole, contain renin, sense pressure), extraglomerular mesangial cells",
    "extra": "Where the tubule <b>touches its own arterioles</b>",
-   "img": "files/cards/physio-renal-gfr-reg/sina_p15_18.jpg"
+   "img": "files/cards/physio-renal-gfr-reg/sina_p15_18.webp"
   },
   {
    "id": "s36vrmge",
@@ -35143,7 +35143,7 @@ SINA.lectures["physio-renal-gfr-reg"] = {
    "front": "Renin–angiotensin–aldosterone sequence?",
    "back": "↓ BP → sympathetic + granular cells release renin → angiotensinogen → angiotensin I → ACE (lungs, kidney) → angiotensin II → vasoconstriction, aldosterone (Na⁺/water retention), ADH, thirst",
    "extra": "Raises both <b>vascular tone and volume</b>",
-   "img": "files/cards/physio-renal-gfr-reg/sina_p15_20.jpg"
+   "img": "files/cards/physio-renal-gfr-reg/sina_p15_20.webp"
   },
   {
    "id": "s36vrmgg",
@@ -35433,12 +35433,12 @@ SINA.lectures["physio-renal-reabs"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-renal-reabs/07.jpg",
+     "src": "files/slides/physio-renal-reabs/07.webp",
      "lec": "Renal physiology 5",
      "n": 7
     },
     {
-     "src": "files/slides/physio-renal-reabs/09.jpg",
+     "src": "files/slides/physio-renal-reabs/09.webp",
      "lec": "Renal physiology 5",
      "n": 9
     }
@@ -35474,7 +35474,7 @@ SINA.lectures["physio-renal-reabs"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-renal-reabs/09.jpg",
+     "src": "files/slides/physio-renal-reabs/09.webp",
      "lec": "Renal physiology 5",
      "n": 9
     }
@@ -35510,12 +35510,12 @@ SINA.lectures["physio-renal-reabs"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-renal-reabs/07.jpg",
+     "src": "files/slides/physio-renal-reabs/07.webp",
      "lec": "Renal physiology 5",
      "n": 7
     },
     {
-     "src": "files/slides/physio-renal-reabs/09.jpg",
+     "src": "files/slides/physio-renal-reabs/09.webp",
      "lec": "Renal physiology 5",
      "n": 9
     }
@@ -35551,7 +35551,7 @@ SINA.lectures["physio-renal-reabs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio-renal-reabs/08.jpg",
+     "src": "files/slides/physio-renal-reabs/08.webp",
      "lec": "Renal physiology 5",
      "n": 8
     }
@@ -35596,7 +35596,7 @@ SINA.lectures["physio-renal-reabs"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-reabs/10.jpg",
+     "src": "files/slides/physio-renal-reabs/10.webp",
      "lec": "Renal physiology 5",
      "n": 10
     }
@@ -35632,12 +35632,12 @@ SINA.lectures["physio-renal-reabs"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-reabs/13.jpg",
+     "src": "files/slides/physio-renal-reabs/13.webp",
      "lec": "Renal physiology 5",
      "n": 13
     },
     {
-     "src": "files/slides/physio-renal-reabs/14.jpg",
+     "src": "files/slides/physio-renal-reabs/14.webp",
      "lec": "Renal physiology 5",
      "n": 14
     }
@@ -35673,7 +35673,7 @@ SINA.lectures["physio-renal-reabs"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-reabs/13.jpg",
+     "src": "files/slides/physio-renal-reabs/13.webp",
      "lec": "Renal physiology 5",
      "n": 13
     }
@@ -35709,12 +35709,12 @@ SINA.lectures["physio-renal-reabs"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-reabs/11.jpg",
+     "src": "files/slides/physio-renal-reabs/11.webp",
      "lec": "Renal physiology 5",
      "n": 11
     },
     {
-     "src": "files/slides/physio-renal-reabs/14.jpg",
+     "src": "files/slides/physio-renal-reabs/14.webp",
      "lec": "Renal physiology 5",
      "n": 14
     }
@@ -35750,7 +35750,7 @@ SINA.lectures["physio-renal-reabs"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-reabs/12.jpg",
+     "src": "files/slides/physio-renal-reabs/12.webp",
      "lec": "Renal physiology 5",
      "n": 12
     }
@@ -35786,7 +35786,7 @@ SINA.lectures["physio-renal-reabs"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-reabs/12.jpg",
+     "src": "files/slides/physio-renal-reabs/12.webp",
      "lec": "Renal physiology 5",
      "n": 12
     }
@@ -35822,12 +35822,12 @@ SINA.lectures["physio-renal-reabs"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-reabs/11.jpg",
+     "src": "files/slides/physio-renal-reabs/11.webp",
      "lec": "Renal physiology 5",
      "n": 11
     },
     {
-     "src": "files/slides/physio-renal-reabs/15.jpg",
+     "src": "files/slides/physio-renal-reabs/15.webp",
      "lec": "Renal physiology 5",
      "n": 15
     }
@@ -35872,12 +35872,12 @@ SINA.lectures["physio-renal-reabs"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-reabs/13.jpg",
+     "src": "files/slides/physio-renal-reabs/13.webp",
      "lec": "Renal physiology 5",
      "n": 13
     },
     {
-     "src": "files/slides/physio-renal-reabs/14.jpg",
+     "src": "files/slides/physio-renal-reabs/14.webp",
      "lec": "Renal physiology 5",
      "n": 14
     }
@@ -35919,7 +35919,7 @@ SINA.lectures["physio-renal-reabs"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-reabs/14.jpg",
+     "src": "files/slides/physio-renal-reabs/14.webp",
      "lec": "Renal physiology 5",
      "n": 14
     }
@@ -35964,12 +35964,12 @@ SINA.lectures["physio-renal-reabs"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-renal-reabs/10.jpg",
+     "src": "files/slides/physio-renal-reabs/10.webp",
      "lec": "Renal physiology 5",
      "n": 10
     },
     {
-     "src": "files/slides/physio-renal-reabs/15.jpg",
+     "src": "files/slides/physio-renal-reabs/15.webp",
      "lec": "Renal physiology 5",
      "n": 15
     }
@@ -36005,12 +36005,12 @@ SINA.lectures["physio-renal-reabs"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-renal-reabs/15.jpg",
+     "src": "files/slides/physio-renal-reabs/15.webp",
      "lec": "Renal physiology 5",
      "n": 15
     },
     {
-     "src": "files/slides/physio-renal-reabs/16.jpg",
+     "src": "files/slides/physio-renal-reabs/16.webp",
      "lec": "Renal physiology 5",
      "n": 16
     }
@@ -36046,12 +36046,12 @@ SINA.lectures["physio-renal-reabs"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-renal-reabs/03.jpg",
+     "src": "files/slides/physio-renal-reabs/03.webp",
      "lec": "Renal physiology 5",
      "n": 3
     },
     {
-     "src": "files/slides/physio-renal-reabs/16.jpg",
+     "src": "files/slides/physio-renal-reabs/16.webp",
      "lec": "Renal physiology 5",
      "n": 16
     }
@@ -36087,12 +36087,12 @@ SINA.lectures["physio-renal-reabs"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-renal-reabs/03.jpg",
+     "src": "files/slides/physio-renal-reabs/03.webp",
      "lec": "Renal physiology 5",
      "n": 3
     },
     {
-     "src": "files/slides/physio-renal-reabs/15.jpg",
+     "src": "files/slides/physio-renal-reabs/15.webp",
      "lec": "Renal physiology 5",
      "n": 15
     }
@@ -36128,7 +36128,7 @@ SINA.lectures["physio-renal-reabs"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-renal-reabs/16.jpg",
+     "src": "files/slides/physio-renal-reabs/16.webp",
      "lec": "Renal physiology 5",
      "n": 16
     }
@@ -36164,7 +36164,7 @@ SINA.lectures["physio-renal-reabs"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-renal-reabs/16.jpg",
+     "src": "files/slides/physio-renal-reabs/16.webp",
      "lec": "Renal physiology 5",
      "n": 16
     }
@@ -36200,7 +36200,7 @@ SINA.lectures["physio-renal-reabs"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-reabs/17.jpg",
+     "src": "files/slides/physio-renal-reabs/17.webp",
      "lec": "Renal physiology 5",
      "n": 17
     }
@@ -36236,22 +36236,22 @@ SINA.lectures["physio-renal-reabs"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-reabs/18.jpg",
+     "src": "files/slides/physio-renal-reabs/18.webp",
      "lec": "Renal physiology 5",
      "n": 18
     },
     {
-     "src": "files/slides/physio-renal-reabs/20.jpg",
+     "src": "files/slides/physio-renal-reabs/20.webp",
      "lec": "Renal physiology 5",
      "n": 20
     },
     {
-     "src": "files/slides/physio-renal-reabs/37.jpg",
+     "src": "files/slides/physio-renal-reabs/37.webp",
      "lec": "Renal physiology 5",
      "n": 37
     },
     {
-     "src": "files/slides/physio-renal-reabs/39.jpg",
+     "src": "files/slides/physio-renal-reabs/39.webp",
      "lec": "Renal physiology 5",
      "n": 39
     }
@@ -36287,17 +36287,17 @@ SINA.lectures["physio-renal-reabs"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-reabs/17.jpg",
+     "src": "files/slides/physio-renal-reabs/17.webp",
      "lec": "Renal physiology 5",
      "n": 17
     },
     {
-     "src": "files/slides/physio-renal-reabs/25.jpg",
+     "src": "files/slides/physio-renal-reabs/25.webp",
      "lec": "Renal physiology 5",
      "n": 25
     },
     {
-     "src": "files/slides/physio-renal-reabs/37.jpg",
+     "src": "files/slides/physio-renal-reabs/37.webp",
      "lec": "Renal physiology 5",
      "n": 37
     }
@@ -36333,17 +36333,17 @@ SINA.lectures["physio-renal-reabs"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-reabs/26.jpg",
+     "src": "files/slides/physio-renal-reabs/26.webp",
      "lec": "Renal physiology 5",
      "n": 26
     },
     {
-     "src": "files/slides/physio-renal-reabs/27.jpg",
+     "src": "files/slides/physio-renal-reabs/27.webp",
      "lec": "Renal physiology 5",
      "n": 27
     },
     {
-     "src": "files/slides/physio-renal-reabs/28.jpg",
+     "src": "files/slides/physio-renal-reabs/28.webp",
      "lec": "Renal physiology 5",
      "n": 28
     }
@@ -36379,17 +36379,17 @@ SINA.lectures["physio-renal-reabs"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-reabs/26.jpg",
+     "src": "files/slides/physio-renal-reabs/26.webp",
      "lec": "Renal physiology 5",
      "n": 26
     },
     {
-     "src": "files/slides/physio-renal-reabs/31.jpg",
+     "src": "files/slides/physio-renal-reabs/31.webp",
      "lec": "Renal physiology 5",
      "n": 31
     },
     {
-     "src": "files/slides/physio-renal-reabs/34.jpg",
+     "src": "files/slides/physio-renal-reabs/34.webp",
      "lec": "Renal physiology 5",
      "n": 34
     }
@@ -36425,12 +36425,12 @@ SINA.lectures["physio-renal-reabs"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-reabs/37.jpg",
+     "src": "files/slides/physio-renal-reabs/37.webp",
      "lec": "Renal physiology 5",
      "n": 37
     },
     {
-     "src": "files/slides/physio-renal-reabs/39.jpg",
+     "src": "files/slides/physio-renal-reabs/39.webp",
      "lec": "Renal physiology 5",
      "n": 39
     }
@@ -36466,17 +36466,17 @@ SINA.lectures["physio-renal-reabs"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-reabs/36.jpg",
+     "src": "files/slides/physio-renal-reabs/36.webp",
      "lec": "Renal physiology 5",
      "n": 36
     },
     {
-     "src": "files/slides/physio-renal-reabs/37.jpg",
+     "src": "files/slides/physio-renal-reabs/37.webp",
      "lec": "Renal physiology 5",
      "n": 37
     },
     {
-     "src": "files/slides/physio-renal-reabs/39.jpg",
+     "src": "files/slides/physio-renal-reabs/39.webp",
      "lec": "Renal physiology 5",
      "n": 39
     }
@@ -36521,12 +36521,12 @@ SINA.lectures["physio-renal-reabs"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-reabs/37.jpg",
+     "src": "files/slides/physio-renal-reabs/37.webp",
      "lec": "Renal physiology 5",
      "n": 37
     },
     {
-     "src": "files/slides/physio-renal-reabs/38.jpg",
+     "src": "files/slides/physio-renal-reabs/38.webp",
      "lec": "Renal physiology 5",
      "n": 38
     }
@@ -36562,12 +36562,12 @@ SINA.lectures["physio-renal-reabs"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-reabs/36.jpg",
+     "src": "files/slides/physio-renal-reabs/36.webp",
      "lec": "Renal physiology 5",
      "n": 36
     },
     {
-     "src": "files/slides/physio-renal-reabs/40.jpg",
+     "src": "files/slides/physio-renal-reabs/40.webp",
      "lec": "Renal physiology 5",
      "n": 40
     }
@@ -36750,7 +36750,7 @@ SINA.lectures["physio-renal-reabs"] = {
   },
   {
    "q": "A 30-year-old man has a GFR of 125 mL/min and passes 1 mL/min of urine. A toxin slightly damages his proximal tubules, so that tubular reabsorption falls by 2 percent of the filtered load while GFR stays at 125 mL/min. Which statements are right?",
-   "slides": [{"src": "files/slides/physio-renal-reabs/08.jpg", "lec": "Renal physiology 5: tubular reabsorption", "n": 8}],
+   "slides": [{"src": "files/slides/physio-renal-reabs/08.webp", "lec": "Renal physiology 5: tubular reabsorption", "n": 8}],
    "options": [
     "Before the toxin he reabsorbed about 99 percent of his filtrate",
     "His GFR must have risen for urine to rise this much",
@@ -36813,7 +36813,7 @@ SINA.lectures["physio-renal-reabs"] = {
   },
   {
    "q": "A 55-year-old woman has a disease that destroys the deep renal medulla, including the long loops of her juxtamedullary nephrons. Her renal cortex and cortical nephrons are spared. What is her main problem with water balance, and why?",
-   "slides": [{"src": "files/slides/physio-renal-reabs/09.jpg", "lec": "Renal physiology 5: tubular reabsorption", "n": 9}, {"src": "files/slides/physio-renal-reabs/39.jpg", "lec": "Renal physiology 5: tubular reabsorption", "n": 39}],
+   "slides": [{"src": "files/slides/physio-renal-reabs/09.webp", "lec": "Renal physiology 5: tubular reabsorption", "n": 9}, {"src": "files/slides/physio-renal-reabs/39.webp", "lec": "Renal physiology 5: tubular reabsorption", "n": 39}],
    "options": [
     "She loses the 65 percent of salt and water reabsorption done in the loops",
     "Glucose spills into her urine, as SGLT works mainly in the long loops",
@@ -36871,7 +36871,7 @@ SINA.lectures["physio-renal-reabs"] = {
   },
   {
    "q": "A 25-year-old man has a GFR of 120 mL/min, about 173 L a day. A disease removes all hormonal control of water reabsorption, so none of the water that reaches the late nephron is reclaimed; his proximal tubules and descending limbs work normally. About how much urine could he pass in a day?",
-   "slides": [{"src": "files/slides/physio-renal-reabs/16.jpg", "lec": "Renal physiology 5: tubular reabsorption", "n": 16}],
+   "slides": [{"src": "files/slides/physio-renal-reabs/16.webp", "lec": "Renal physiology 5: tubular reabsorption", "n": 16}],
    "options": [
     "About 1.5 L, as the proximal tubule reclaims most of the water",
     "About 35 L, the 20 percent that leaves the descending limb",
@@ -37301,12 +37301,12 @@ SINA.lectures["physio-renal-acidbase"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-renal-acidbase/02.jpg",
+     "src": "files/slides/physio-renal-acidbase/02.webp",
      "lec": "Renal physiology 6",
      "n": 2
     },
     {
-     "src": "files/slides/physio-renal-acidbase/07.jpg",
+     "src": "files/slides/physio-renal-acidbase/07.webp",
      "lec": "Renal physiology 6",
      "n": 7
     }
@@ -37342,7 +37342,7 @@ SINA.lectures["physio-renal-acidbase"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-renal-acidbase/03.jpg",
+     "src": "files/slides/physio-renal-acidbase/03.webp",
      "lec": "Renal physiology 6",
      "n": 3
     }
@@ -37387,7 +37387,7 @@ SINA.lectures["physio-renal-acidbase"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-renal-acidbase/04.jpg",
+     "src": "files/slides/physio-renal-acidbase/04.webp",
      "lec": "Renal physiology 6",
      "n": 4
     }
@@ -37429,12 +37429,12 @@ SINA.lectures["physio-renal-acidbase"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-renal-acidbase/05.jpg",
+     "src": "files/slides/physio-renal-acidbase/05.webp",
      "lec": "Renal physiology 6",
      "n": 5
     },
     {
-     "src": "files/slides/physio-renal-acidbase/06.jpg",
+     "src": "files/slides/physio-renal-acidbase/06.webp",
      "lec": "Renal physiology 6",
      "n": 6
     }
@@ -37479,7 +37479,7 @@ SINA.lectures["physio-renal-acidbase"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-renal-acidbase/06.jpg",
+     "src": "files/slides/physio-renal-acidbase/06.webp",
      "lec": "Renal physiology 6",
      "n": 6
     }
@@ -37521,7 +37521,7 @@ SINA.lectures["physio-renal-acidbase"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio-renal-acidbase/07.jpg",
+     "src": "files/slides/physio-renal-acidbase/07.webp",
      "lec": "Renal physiology 6",
      "n": 7
     }
@@ -37557,7 +37557,7 @@ SINA.lectures["physio-renal-acidbase"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-acidbase/10.jpg",
+     "src": "files/slides/physio-renal-acidbase/10.webp",
      "lec": "Renal physiology 6",
      "n": 10
     }
@@ -37593,12 +37593,12 @@ SINA.lectures["physio-renal-acidbase"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-acidbase/07.jpg",
+     "src": "files/slides/physio-renal-acidbase/07.webp",
      "lec": "Renal physiology 6",
      "n": 7
     },
     {
-     "src": "files/slides/physio-renal-acidbase/10.jpg",
+     "src": "files/slides/physio-renal-acidbase/10.webp",
      "lec": "Renal physiology 6",
      "n": 10
     }
@@ -37634,17 +37634,17 @@ SINA.lectures["physio-renal-acidbase"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-acidbase/08.jpg",
+     "src": "files/slides/physio-renal-acidbase/08.webp",
      "lec": "Renal physiology 6",
      "n": 8
     },
     {
-     "src": "files/slides/physio-renal-acidbase/09.jpg",
+     "src": "files/slides/physio-renal-acidbase/09.webp",
      "lec": "Renal physiology 6",
      "n": 9
     },
     {
-     "src": "files/slides/physio-renal-acidbase/12.jpg",
+     "src": "files/slides/physio-renal-acidbase/12.webp",
      "lec": "Renal physiology 6",
      "n": 12
     }
@@ -37680,12 +37680,12 @@ SINA.lectures["physio-renal-acidbase"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-acidbase/09.jpg",
+     "src": "files/slides/physio-renal-acidbase/09.webp",
      "lec": "Renal physiology 6",
      "n": 9
     },
     {
-     "src": "files/slides/physio-renal-acidbase/10.jpg",
+     "src": "files/slides/physio-renal-acidbase/10.webp",
      "lec": "Renal physiology 6",
      "n": 10
     }
@@ -37721,12 +37721,12 @@ SINA.lectures["physio-renal-acidbase"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-acidbase/12.jpg",
+     "src": "files/slides/physio-renal-acidbase/12.webp",
      "lec": "Renal physiology 6",
      "n": 12
     },
     {
-     "src": "files/slides/physio-renal-acidbase/25.jpg",
+     "src": "files/slides/physio-renal-acidbase/25.webp",
      "lec": "Renal physiology 6",
      "n": 25
     }
@@ -37762,7 +37762,7 @@ SINA.lectures["physio-renal-acidbase"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-acidbase/12.jpg",
+     "src": "files/slides/physio-renal-acidbase/12.webp",
      "lec": "Renal physiology 6",
      "n": 12
     }
@@ -37798,7 +37798,7 @@ SINA.lectures["physio-renal-acidbase"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-acidbase/12.jpg",
+     "src": "files/slides/physio-renal-acidbase/12.webp",
      "lec": "Renal physiology 6",
      "n": 12
     }
@@ -37834,7 +37834,7 @@ SINA.lectures["physio-renal-acidbase"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-acidbase/13.jpg",
+     "src": "files/slides/physio-renal-acidbase/13.webp",
      "lec": "Renal physiology 6",
      "n": 13
     }
@@ -37870,7 +37870,7 @@ SINA.lectures["physio-renal-acidbase"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-acidbase/14.jpg",
+     "src": "files/slides/physio-renal-acidbase/14.webp",
      "lec": "Renal physiology 6",
      "n": 14
     }
@@ -37915,7 +37915,7 @@ SINA.lectures["physio-renal-acidbase"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-renal-acidbase/15.jpg",
+     "src": "files/slides/physio-renal-acidbase/15.webp",
      "lec": "Renal physiology 6",
      "n": 15
     }
@@ -37951,12 +37951,12 @@ SINA.lectures["physio-renal-acidbase"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-renal-acidbase/18.jpg",
+     "src": "files/slides/physio-renal-acidbase/18.webp",
      "lec": "Renal physiology 6",
      "n": 18
     },
     {
-     "src": "files/slides/physio-renal-acidbase/19.jpg",
+     "src": "files/slides/physio-renal-acidbase/19.webp",
      "lec": "Renal physiology 6",
      "n": 19
     }
@@ -37998,17 +37998,17 @@ SINA.lectures["physio-renal-acidbase"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-renal-acidbase/16.jpg",
+     "src": "files/slides/physio-renal-acidbase/16.webp",
      "lec": "Renal physiology 6",
      "n": 16
     },
     {
-     "src": "files/slides/physio-renal-acidbase/18.jpg",
+     "src": "files/slides/physio-renal-acidbase/18.webp",
      "lec": "Renal physiology 6",
      "n": 18
     },
     {
-     "src": "files/slides/physio-renal-acidbase/20.jpg",
+     "src": "files/slides/physio-renal-acidbase/20.webp",
      "lec": "Renal physiology 6",
      "n": 20
     }
@@ -38044,7 +38044,7 @@ SINA.lectures["physio-renal-acidbase"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-acidbase/21.jpg",
+     "src": "files/slides/physio-renal-acidbase/21.webp",
      "lec": "Renal physiology 6",
      "n": 21
     }
@@ -38080,12 +38080,12 @@ SINA.lectures["physio-renal-acidbase"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-acidbase/11.jpg",
+     "src": "files/slides/physio-renal-acidbase/11.webp",
      "lec": "Renal physiology 6",
      "n": 11
     },
     {
-     "src": "files/slides/physio-renal-acidbase/21.jpg",
+     "src": "files/slides/physio-renal-acidbase/21.webp",
      "lec": "Renal physiology 6",
      "n": 21
     }
@@ -38121,12 +38121,12 @@ SINA.lectures["physio-renal-acidbase"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-acidbase/11.jpg",
+     "src": "files/slides/physio-renal-acidbase/11.webp",
      "lec": "Renal physiology 6",
      "n": 11
     },
     {
-     "src": "files/slides/physio-renal-acidbase/21.jpg",
+     "src": "files/slides/physio-renal-acidbase/21.webp",
      "lec": "Renal physiology 6",
      "n": 21
     }
@@ -38162,7 +38162,7 @@ SINA.lectures["physio-renal-acidbase"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-acidbase/21.jpg",
+     "src": "files/slides/physio-renal-acidbase/21.webp",
      "lec": "Renal physiology 6",
      "n": 21
     }
@@ -38198,7 +38198,7 @@ SINA.lectures["physio-renal-acidbase"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-acidbase/22.jpg",
+     "src": "files/slides/physio-renal-acidbase/22.webp",
      "lec": "Renal physiology 6",
      "n": 22
     }
@@ -38234,7 +38234,7 @@ SINA.lectures["physio-renal-acidbase"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-acidbase/22.jpg",
+     "src": "files/slides/physio-renal-acidbase/22.webp",
      "lec": "Renal physiology 6",
      "n": 22
     }
@@ -38270,7 +38270,7 @@ SINA.lectures["physio-renal-acidbase"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-acidbase/23.jpg",
+     "src": "files/slides/physio-renal-acidbase/23.webp",
      "lec": "Renal physiology 6",
      "n": 23
     }
@@ -38312,7 +38312,7 @@ SINA.lectures["physio-renal-acidbase"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-acidbase/23.jpg",
+     "src": "files/slides/physio-renal-acidbase/23.webp",
      "lec": "Renal physiology 6",
      "n": 23
     }
@@ -38348,7 +38348,7 @@ SINA.lectures["physio-renal-acidbase"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-acidbase/24.jpg",
+     "src": "files/slides/physio-renal-acidbase/24.webp",
      "lec": "Renal physiology 6",
      "n": 24
     }
@@ -38384,7 +38384,7 @@ SINA.lectures["physio-renal-acidbase"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-acidbase/24.jpg",
+     "src": "files/slides/physio-renal-acidbase/24.webp",
      "lec": "Renal physiology 6",
      "n": 24
     }
@@ -38420,12 +38420,12 @@ SINA.lectures["physio-renal-acidbase"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-acidbase/15.jpg",
+     "src": "files/slides/physio-renal-acidbase/15.webp",
      "lec": "Renal physiology 6",
      "n": 15
     },
     {
-     "src": "files/slides/physio-renal-acidbase/17.jpg",
+     "src": "files/slides/physio-renal-acidbase/17.webp",
      "lec": "Renal physiology 6",
      "n": 17
     }
@@ -38462,7 +38462,7 @@ SINA.lectures["physio-renal-acidbase"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-acidbase/25.jpg",
+     "src": "files/slides/physio-renal-acidbase/25.webp",
      "lec": "Renal physiology 6: acid-base balance",
      "n": 25
     }
@@ -38557,7 +38557,7 @@ SINA.lectures["physio-renal-acidbase"] = {
   },
   {
    "q": "A 25-year-old man has a metabolic acid gain. His arterial HCO3− is 12 mEq/L and his PCO2 40 mmHg. Using pH = 6.1 + log [HCO3−] / (0.03 × PCO2), with log 10 = 1, which statements are right?",
-   "slides": [{"src": "files/slides/physio-renal-acidbase/14.jpg", "lec": "Renal physiology 6: acid-base balance", "n": 14}, {"src": "files/slides/physio-renal-acidbase/05.jpg", "lec": "Renal physiology 6: acid-base balance", "n": 5}],
+   "slides": [{"src": "files/slides/physio-renal-acidbase/14.webp", "lec": "Renal physiology 6: acid-base balance", "n": 14}, {"src": "files/slides/physio-renal-acidbase/05.webp", "lec": "Renal physiology 6: acid-base balance", "n": 5}],
    "options": [
     "His pH is about 7.1, an acidosis",
     "Raising his PCO2 would bring his pH back towards normal",
@@ -38620,7 +38620,7 @@ SINA.lectures["physio-renal-acidbase"] = {
   },
   {
    "q": "A 25-year-old man with a metabolic acid gain has an arterial HCO3− of 12 mEq/L, half the normal 24. Deep, fast breathing has lowered his PCO2 to 25 mmHg. Using pH = 6.1 + log [HCO3−] / (0.03 × PCO2), with log 16 ≈ 1.2, what is his pH, and what does it show?",
-   "slides": [{"src": "files/slides/physio-renal-acidbase/14.jpg", "lec": "Renal physiology 6: acid-base balance", "n": 14}],
+   "slides": [{"src": "files/slides/physio-renal-acidbase/14.webp", "lec": "Renal physiology 6: acid-base balance", "n": 14}],
    "options": [
     "About 6.9: a low PCO2 adds a second acidosis",
     "About 7.6: his lungs have overcorrected into alkalosis",
@@ -38678,7 +38678,7 @@ SINA.lectures["physio-renal-acidbase"] = {
   },
   {
    "q": "A 40-year-old woman has a heavy, continuing acid load. Her kidneys are secreting H+ at a high rate, and her urine pH has reached 4.5. Which change would let her kidneys go on excreting more H+?",
-   "slides": [{"src": "files/slides/physio-renal-acidbase/24.jpg", "lec": "Renal physiology 6: acid-base balance", "n": 24}],
+   "slides": [{"src": "files/slides/physio-renal-acidbase/24.webp", "lec": "Renal physiology 6: acid-base balance", "n": 24}],
    "options": [
     "Less carbonic anhydrase, so less HCO3− is reclaimed",
     "More ammonia from amino acids, trapping H+ as NH4+",
@@ -39102,7 +39102,7 @@ SINA.lectures["physio-bioen-intro"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-intro/03.jpg",
+     "src": "files/slides/physio-bioen-intro/03.webp",
      "lec": "Bioenergetics 1",
      "n": 3
     }
@@ -39146,7 +39146,7 @@ SINA.lectures["physio-bioen-intro"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-intro/04.jpg",
+     "src": "files/slides/physio-bioen-intro/04.webp",
      "lec": "Bioenergetics 1",
      "n": 4
     }
@@ -39182,7 +39182,7 @@ SINA.lectures["physio-bioen-intro"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-intro/04.jpg",
+     "src": "files/slides/physio-bioen-intro/04.webp",
      "lec": "Bioenergetics 1",
      "n": 4
     }
@@ -39219,7 +39219,7 @@ SINA.lectures["physio-bioen-intro"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-intro/11.jpg",
+     "src": "files/slides/physio-bioen-intro/11.webp",
      "lec": "Bioenergetics 1",
      "n": 11
     }
@@ -39255,12 +39255,12 @@ SINA.lectures["physio-bioen-intro"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-intro/04.jpg",
+     "src": "files/slides/physio-bioen-intro/04.webp",
      "lec": "Bioenergetics 1",
      "n": 4
     },
     {
-     "src": "files/slides/physio-bioen-intro/11.jpg",
+     "src": "files/slides/physio-bioen-intro/11.webp",
      "lec": "Bioenergetics 1",
      "n": 11
     }
@@ -39300,12 +39300,12 @@ SINA.lectures["physio-bioen-intro"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-intro/08.jpg",
+     "src": "files/slides/physio-bioen-intro/08.webp",
      "lec": "Bioenergetics 1",
      "n": 8
     },
     {
-     "src": "files/slides/physio-bioen-intro/11.jpg",
+     "src": "files/slides/physio-bioen-intro/11.webp",
      "lec": "Bioenergetics 1",
      "n": 11
     }
@@ -39341,7 +39341,7 @@ SINA.lectures["physio-bioen-intro"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-intro/08.jpg",
+     "src": "files/slides/physio-bioen-intro/08.webp",
      "lec": "Bioenergetics 1",
      "n": 8
     }
@@ -39377,12 +39377,12 @@ SINA.lectures["physio-bioen-intro"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-intro/09.jpg",
+     "src": "files/slides/physio-bioen-intro/09.webp",
      "lec": "Bioenergetics 1",
      "n": 9
     },
     {
-     "src": "files/slides/physio-bioen-intro/10.jpg",
+     "src": "files/slides/physio-bioen-intro/10.webp",
      "lec": "Bioenergetics 1",
      "n": 10
     }
@@ -39418,7 +39418,7 @@ SINA.lectures["physio-bioen-intro"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-intro/10.jpg",
+     "src": "files/slides/physio-bioen-intro/10.webp",
      "lec": "Bioenergetics 1",
      "n": 10
     }
@@ -39454,7 +39454,7 @@ SINA.lectures["physio-bioen-intro"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-intro/10.jpg",
+     "src": "files/slides/physio-bioen-intro/10.webp",
      "lec": "Bioenergetics 1",
      "n": 10
     }
@@ -39494,12 +39494,12 @@ SINA.lectures["physio-bioen-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-intro/06.jpg",
+     "src": "files/slides/physio-bioen-intro/06.webp",
      "lec": "Bioenergetics 1",
      "n": 6
     },
     {
-     "src": "files/slides/physio-bioen-intro/07.jpg",
+     "src": "files/slides/physio-bioen-intro/07.webp",
      "lec": "Bioenergetics 1",
      "n": 7
     }
@@ -39538,7 +39538,7 @@ SINA.lectures["physio-bioen-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-intro/14.jpg",
+     "src": "files/slides/physio-bioen-intro/14.webp",
      "lec": "Bioenergetics 1",
      "n": 14
     }
@@ -39583,12 +39583,12 @@ SINA.lectures["physio-bioen-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-intro/05.jpg",
+     "src": "files/slides/physio-bioen-intro/05.webp",
      "lec": "Bioenergetics 1",
      "n": 5
     },
     {
-     "src": "files/slides/physio-bioen-intro/14.jpg",
+     "src": "files/slides/physio-bioen-intro/14.webp",
      "lec": "Bioenergetics 1",
      "n": 14
     }
@@ -39629,7 +39629,7 @@ SINA.lectures["physio-bioen-intro"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-intro/12.jpg",
+     "src": "files/slides/physio-bioen-intro/12.webp",
      "lec": "Bioenergetics 1",
      "n": 12
     }
@@ -39669,12 +39669,12 @@ SINA.lectures["physio-bioen-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-intro/14.jpg",
+     "src": "files/slides/physio-bioen-intro/14.webp",
      "lec": "Bioenergetics 1",
      "n": 14
     },
     {
-     "src": "files/slides/physio-bioen-intro/15.jpg",
+     "src": "files/slides/physio-bioen-intro/15.webp",
      "lec": "Bioenergetics 1",
      "n": 15
     }
@@ -39710,12 +39710,12 @@ SINA.lectures["physio-bioen-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-intro/15.jpg",
+     "src": "files/slides/physio-bioen-intro/15.webp",
      "lec": "Bioenergetics 1",
      "n": 15
     },
     {
-     "src": "files/slides/physio-bioen-intro/16.jpg",
+     "src": "files/slides/physio-bioen-intro/16.webp",
      "lec": "Bioenergetics 1",
      "n": 16
     }
@@ -39756,12 +39756,12 @@ SINA.lectures["physio-bioen-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-intro/15.jpg",
+     "src": "files/slides/physio-bioen-intro/15.webp",
      "lec": "Bioenergetics 1",
      "n": 15
     },
     {
-     "src": "files/slides/physio-bioen-intro/16.jpg",
+     "src": "files/slides/physio-bioen-intro/16.webp",
      "lec": "Bioenergetics 1",
      "n": 16
     }
@@ -39797,7 +39797,7 @@ SINA.lectures["physio-bioen-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-intro/15.jpg",
+     "src": "files/slides/physio-bioen-intro/15.webp",
      "lec": "Bioenergetics 1",
      "n": 15
     }
@@ -39833,7 +39833,7 @@ SINA.lectures["physio-bioen-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-intro/16.jpg",
+     "src": "files/slides/physio-bioen-intro/16.webp",
      "lec": "Bioenergetics 1",
      "n": 16
     }
@@ -39877,12 +39877,12 @@ SINA.lectures["physio-bioen-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-intro/15.jpg",
+     "src": "files/slides/physio-bioen-intro/15.webp",
      "lec": "Bioenergetics 1",
      "n": 15
     },
     {
-     "src": "files/slides/physio-bioen-intro/17.jpg",
+     "src": "files/slides/physio-bioen-intro/17.webp",
      "lec": "Bioenergetics 1",
      "n": 17
     }
@@ -39919,7 +39919,7 @@ SINA.lectures["physio-bioen-intro"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-intro/17.jpg",
+     "src": "files/slides/physio-bioen-intro/17.webp",
      "lec": "Bioenergetics 1",
      "n": 17
     }
@@ -39955,7 +39955,7 @@ SINA.lectures["physio-bioen-intro"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-intro/18.jpg",
+     "src": "files/slides/physio-bioen-intro/18.webp",
      "lec": "Bioenergetics 1",
      "n": 18
     }
@@ -39991,7 +39991,7 @@ SINA.lectures["physio-bioen-intro"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-intro/18.jpg",
+     "src": "files/slides/physio-bioen-intro/18.webp",
      "lec": "Bioenergetics 1",
      "n": 18
     }
@@ -40028,7 +40028,7 @@ SINA.lectures["physio-bioen-intro"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-intro/19.jpg",
+     "src": "files/slides/physio-bioen-intro/19.webp",
      "lec": "Bioenergetics 1",
      "n": 19
     }
@@ -40065,7 +40065,7 @@ SINA.lectures["physio-bioen-intro"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-intro/19.jpg",
+     "src": "files/slides/physio-bioen-intro/19.webp",
      "lec": "Bioenergetics 1",
      "n": 19
     }
@@ -40101,7 +40101,7 @@ SINA.lectures["physio-bioen-intro"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-intro/19.jpg",
+     "src": "files/slides/physio-bioen-intro/19.webp",
      "lec": "Bioenergetics 1",
      "n": 19
     }
@@ -40148,7 +40148,7 @@ SINA.lectures["physio-bioen-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physio-bioen-intro/12.jpg",
+     "src": "files/slides/physio-bioen-intro/12.webp",
      "lec": "Bioenergetics 1: introduction",
      "n": 12
     }
@@ -40195,7 +40195,7 @@ SINA.lectures["physio-bioen-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physio-bioen-intro/04.jpg",
+     "src": "files/slides/physio-bioen-intro/04.webp",
      "lec": "Bioenergetics 1: introduction",
      "n": 4
     }
@@ -40242,7 +40242,7 @@ SINA.lectures["physio-bioen-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physio-bioen-intro/11.jpg",
+     "src": "files/slides/physio-bioen-intro/11.webp",
      "lec": "Bioenergetics 1: introduction",
      "n": 11
     }
@@ -40330,7 +40330,7 @@ SINA.lectures["physio-bioen-intro"] = {
   },
   {
    "q": "A 40-year-old man's food diary for one day lists 80 g of protein, 250 g of carbohydrate including 50 g of added sugar, 70 g of fat, and three beers holding 42 g of alcohol in all. About how much energy did he take in?",
-   "slides": [{"src": "files/slides/physio-bioen-intro/19.jpg", "lec": "Bioenergetics 1: introduction", "n": 19}, {"src": "files/slides/physio-bioen-intro/18.jpg", "lec": "Bioenergetics 1: introduction", "n": 18}],
+   "slides": [{"src": "files/slides/physio-bioen-intro/19.webp", "lec": "Bioenergetics 1: introduction", "n": 19}, {"src": "files/slides/physio-bioen-intro/18.webp", "lec": "Bioenergetics 1: introduction", "n": 18}],
    "options": [
     "About 1 950 kcal, about 8 150 kJ",
     "About 2 240 kJ, about 535 kcal",
@@ -40388,7 +40388,7 @@ SINA.lectures["physio-bioen-intro"] = {
   },
   {
    "q": "A 50-year-old woman has been fed for months through a vein with glucose, amino acids including all nine essential ones, vitamins, minerals and water, but no fat at all. Her energy intake covers her needs. Which essential nutrients is she missing?",
-   "slides": [{"src": "files/slides/physio-bioen-intro/15.jpg", "lec": "Bioenergetics 1: introduction", "n": 15}],
+   "slides": [{"src": "files/slides/physio-bioen-intro/15.webp", "lec": "Bioenergetics 1: introduction", "n": 15}],
    "options": [
     "Iodine and selenium",
     "Alpha-linolenic acid only, as she can make linoleic acid from it",
@@ -40507,7 +40507,7 @@ SINA.lectures["physio-bioen-intro"] = {
    },
    "slides": [
     {
-     "src": "files/slides/physio-bioen-intro/17.jpg",
+     "src": "files/slides/physio-bioen-intro/17.webp",
      "lec": "Bioenergetics 1: introduction",
      "n": 17
     }
@@ -40932,12 +40932,12 @@ SINA.lectures["physio-bioen-regulation"] = {
    },
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/16.jpg",
+     "src": "files/slides/physio-bioen-regulation/16.webp",
      "lec": "Bioenergetics 2",
      "n": 16
     },
     {
-     "src": "files/slides/physio-bioen-regulation/36.jpg",
+     "src": "files/slides/physio-bioen-regulation/36.webp",
      "lec": "Bioenergetics 2",
      "n": 36
     }
@@ -40983,12 +40983,12 @@ SINA.lectures["physio-bioen-regulation"] = {
    },
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/35.jpg",
+     "src": "files/slides/physio-bioen-regulation/35.webp",
      "lec": "Bioenergetics 2",
      "n": 35
     },
     {
-     "src": "files/slides/physio-bioen-regulation/33.jpg",
+     "src": "files/slides/physio-bioen-regulation/33.webp",
      "lec": "Bioenergetics 2",
      "n": 33
     }
@@ -41035,22 +41035,22 @@ SINA.lectures["physio-bioen-regulation"] = {
    },
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/07.jpg",
+     "src": "files/slides/physio-bioen-regulation/07.webp",
      "lec": "Bioenergetics 2",
      "n": 7
     },
     {
-     "src": "files/slides/physio-bioen-regulation/08.jpg",
+     "src": "files/slides/physio-bioen-regulation/08.webp",
      "lec": "Bioenergetics 2",
      "n": 8
     },
     {
-     "src": "files/slides/physio-bioen-regulation/09.jpg",
+     "src": "files/slides/physio-bioen-regulation/09.webp",
      "lec": "Bioenergetics 2",
      "n": 9
     },
     {
-     "src": "files/slides/physio-bioen-regulation/10.jpg",
+     "src": "files/slides/physio-bioen-regulation/10.webp",
      "lec": "Bioenergetics 2",
      "n": 10
     }
@@ -41097,7 +41097,7 @@ SINA.lectures["physio-bioen-regulation"] = {
    },
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/03.jpg",
+     "src": "files/slides/physio-bioen-regulation/03.webp",
      "lec": "Bioenergetics 2",
      "n": 3
     }
@@ -41133,7 +41133,7 @@ SINA.lectures["physio-bioen-regulation"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/06.jpg",
+     "src": "files/slides/physio-bioen-regulation/06.webp",
      "lec": "Bioenergetics 2",
      "n": 6
     }
@@ -41184,7 +41184,7 @@ SINA.lectures["physio-bioen-regulation"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/06.jpg",
+     "src": "files/slides/physio-bioen-regulation/06.webp",
      "lec": "Bioenergetics 2",
      "n": 6
     }
@@ -41236,7 +41236,7 @@ SINA.lectures["physio-bioen-regulation"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/09.jpg",
+     "src": "files/slides/physio-bioen-regulation/09.webp",
      "lec": "Bioenergetics 2",
      "n": 9
     }
@@ -41282,12 +41282,12 @@ SINA.lectures["physio-bioen-regulation"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/10.jpg",
+     "src": "files/slides/physio-bioen-regulation/10.webp",
      "lec": "Bioenergetics 2",
      "n": 10
     },
     {
-     "src": "files/slides/physio-bioen-regulation/07.jpg",
+     "src": "files/slides/physio-bioen-regulation/07.webp",
      "lec": "Bioenergetics 2",
      "n": 7
     }
@@ -41333,12 +41333,12 @@ SINA.lectures["physio-bioen-regulation"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/12.jpg",
+     "src": "files/slides/physio-bioen-regulation/12.webp",
      "lec": "Bioenergetics 2",
      "n": 12
     },
     {
-     "src": "files/slides/physio-bioen-regulation/11.jpg",
+     "src": "files/slides/physio-bioen-regulation/11.webp",
      "lec": "Bioenergetics 2",
      "n": 11
     }
@@ -41384,12 +41384,12 @@ SINA.lectures["physio-bioen-regulation"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/14.jpg",
+     "src": "files/slides/physio-bioen-regulation/14.webp",
      "lec": "Bioenergetics 2",
      "n": 14
     },
     {
-     "src": "files/slides/physio-bioen-regulation/13.jpg",
+     "src": "files/slides/physio-bioen-regulation/13.webp",
      "lec": "Bioenergetics 2",
      "n": 13
     }
@@ -41435,12 +41435,12 @@ SINA.lectures["physio-bioen-regulation"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/18.jpg",
+     "src": "files/slides/physio-bioen-regulation/18.webp",
      "lec": "Bioenergetics 2",
      "n": 18
     },
     {
-     "src": "files/slides/physio-bioen-regulation/17.jpg",
+     "src": "files/slides/physio-bioen-regulation/17.webp",
      "lec": "Bioenergetics 2",
      "n": 17
     }
@@ -41486,7 +41486,7 @@ SINA.lectures["physio-bioen-regulation"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/18.jpg",
+     "src": "files/slides/physio-bioen-regulation/18.webp",
      "lec": "Bioenergetics 2",
      "n": 18
     }
@@ -41532,7 +41532,7 @@ SINA.lectures["physio-bioen-regulation"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/32.jpg",
+     "src": "files/slides/physio-bioen-regulation/32.webp",
      "lec": "Bioenergetics 2",
      "n": 32
     }
@@ -41577,7 +41577,7 @@ SINA.lectures["physio-bioen-regulation"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/32.jpg",
+     "src": "files/slides/physio-bioen-regulation/32.webp",
      "lec": "Bioenergetics 2",
      "n": 32
     }
@@ -41636,12 +41636,12 @@ SINA.lectures["physio-bioen-regulation"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/19.jpg",
+     "src": "files/slides/physio-bioen-regulation/19.webp",
      "lec": "Bioenergetics 2",
      "n": 19
     },
     {
-     "src": "files/slides/physio-bioen-regulation/21.jpg",
+     "src": "files/slides/physio-bioen-regulation/21.webp",
      "lec": "Bioenergetics 2",
      "n": 21
     }
@@ -41687,12 +41687,12 @@ SINA.lectures["physio-bioen-regulation"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/27.jpg",
+     "src": "files/slides/physio-bioen-regulation/27.webp",
      "lec": "Bioenergetics 2",
      "n": 27
     },
     {
-     "src": "files/slides/physio-bioen-regulation/30.jpg",
+     "src": "files/slides/physio-bioen-regulation/30.webp",
      "lec": "Bioenergetics 2",
      "n": 30
     }
@@ -41728,12 +41728,12 @@ SINA.lectures["physio-bioen-regulation"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/20.jpg",
+     "src": "files/slides/physio-bioen-regulation/20.webp",
      "lec": "Bioenergetics 2",
      "n": 20
     },
     {
-     "src": "files/slides/physio-bioen-regulation/25.jpg",
+     "src": "files/slides/physio-bioen-regulation/25.webp",
      "lec": "Bioenergetics 2",
      "n": 25
     }
@@ -41779,7 +41779,7 @@ SINA.lectures["physio-bioen-regulation"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/23.jpg",
+     "src": "files/slides/physio-bioen-regulation/23.webp",
      "lec": "Bioenergetics 2",
      "n": 23
     }
@@ -41830,7 +41830,7 @@ SINA.lectures["physio-bioen-regulation"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/23.jpg",
+     "src": "files/slides/physio-bioen-regulation/23.webp",
      "lec": "Bioenergetics 2",
      "n": 23
     }
@@ -41876,12 +41876,12 @@ SINA.lectures["physio-bioen-regulation"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/33.jpg",
+     "src": "files/slides/physio-bioen-regulation/33.webp",
      "lec": "Bioenergetics 2",
      "n": 33
     },
     {
-     "src": "files/slides/physio-bioen-regulation/35.jpg",
+     "src": "files/slides/physio-bioen-regulation/35.webp",
      "lec": "Bioenergetics 2",
      "n": 35
     }
@@ -41917,7 +41917,7 @@ SINA.lectures["physio-bioen-regulation"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/29.jpg",
+     "src": "files/slides/physio-bioen-regulation/29.webp",
      "lec": "Bioenergetics 2",
      "n": 29
     }
@@ -41963,17 +41963,17 @@ SINA.lectures["physio-bioen-regulation"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/28.jpg",
+     "src": "files/slides/physio-bioen-regulation/28.webp",
      "lec": "Bioenergetics 2",
      "n": 28
     },
     {
-     "src": "files/slides/physio-bioen-regulation/29.jpg",
+     "src": "files/slides/physio-bioen-regulation/29.webp",
      "lec": "Bioenergetics 2",
      "n": 29
     },
     {
-     "src": "files/slides/physio-bioen-regulation/30.jpg",
+     "src": "files/slides/physio-bioen-regulation/30.webp",
      "lec": "Bioenergetics 2",
      "n": 30
     }
@@ -42014,12 +42014,12 @@ SINA.lectures["physio-bioen-regulation"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/34.jpg",
+     "src": "files/slides/physio-bioen-regulation/34.webp",
      "lec": "Bioenergetics 2",
      "n": 34
     },
     {
-     "src": "files/slides/physio-bioen-regulation/33.jpg",
+     "src": "files/slides/physio-bioen-regulation/33.webp",
      "lec": "Bioenergetics 2",
      "n": 33
     }
@@ -42065,12 +42065,12 @@ SINA.lectures["physio-bioen-regulation"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/30.jpg",
+     "src": "files/slides/physio-bioen-regulation/30.webp",
      "lec": "Bioenergetics 2",
      "n": 30
     },
     {
-     "src": "files/slides/physio-bioen-regulation/27.jpg",
+     "src": "files/slides/physio-bioen-regulation/27.webp",
      "lec": "Bioenergetics 2",
      "n": 27
     }
@@ -42116,7 +42116,7 @@ SINA.lectures["physio-bioen-regulation"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/36.jpg",
+     "src": "files/slides/physio-bioen-regulation/36.webp",
      "lec": "Bioenergetics 2",
      "n": 36
     }
@@ -42167,7 +42167,7 @@ SINA.lectures["physio-bioen-regulation"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/38.jpg",
+     "src": "files/slides/physio-bioen-regulation/38.webp",
      "lec": "Bioenergetics 2",
      "n": 38
     }
@@ -42218,7 +42218,7 @@ SINA.lectures["physio-bioen-regulation"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/37.jpg",
+     "src": "files/slides/physio-bioen-regulation/37.webp",
      "lec": "Bioenergetics 2",
      "n": 37
     }
@@ -42269,7 +42269,7 @@ SINA.lectures["physio-bioen-regulation"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/39.jpg",
+     "src": "files/slides/physio-bioen-regulation/39.webp",
      "lec": "Bioenergetics 2",
      "n": 39
     }
@@ -42321,12 +42321,12 @@ SINA.lectures["physio-bioen-regulation"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/39.jpg",
+     "src": "files/slides/physio-bioen-regulation/39.webp",
      "lec": "Bioenergetics 2",
      "n": 39
     },
     {
-     "src": "files/slides/physio-bioen-regulation/41.jpg",
+     "src": "files/slides/physio-bioen-regulation/41.webp",
      "lec": "Bioenergetics 2",
      "n": 41
     }
@@ -42377,17 +42377,17 @@ SINA.lectures["physio-bioen-regulation"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/36.jpg",
+     "src": "files/slides/physio-bioen-regulation/36.webp",
      "lec": "Bioenergetics 2",
      "n": 36
     },
     {
-     "src": "files/slides/physio-bioen-regulation/37.jpg",
+     "src": "files/slides/physio-bioen-regulation/37.webp",
      "lec": "Bioenergetics 2",
      "n": 37
     },
     {
-     "src": "files/slides/physio-bioen-regulation/40.jpg",
+     "src": "files/slides/physio-bioen-regulation/40.webp",
      "lec": "Bioenergetics 2",
      "n": 40
     }
@@ -42433,7 +42433,7 @@ SINA.lectures["physio-bioen-regulation"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/40.jpg",
+     "src": "files/slides/physio-bioen-regulation/40.webp",
      "lec": "Bioenergetics 2",
      "n": 40
     }
@@ -42479,7 +42479,7 @@ SINA.lectures["physio-bioen-regulation"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/39.jpg",
+     "src": "files/slides/physio-bioen-regulation/39.webp",
      "lec": "Bioenergetics 2",
      "n": 39
     }
@@ -42521,12 +42521,12 @@ SINA.lectures["physio-bioen-regulation"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/37.jpg",
+     "src": "files/slides/physio-bioen-regulation/37.webp",
      "lec": "Bioenergetics 2",
      "n": 37
     },
     {
-     "src": "files/slides/physio-bioen-regulation/40.jpg",
+     "src": "files/slides/physio-bioen-regulation/40.webp",
      "lec": "Bioenergetics 2",
      "n": 40
     }
@@ -42568,7 +42568,7 @@ SINA.lectures["physio-bioen-regulation"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/41.jpg",
+     "src": "files/slides/physio-bioen-regulation/41.webp",
      "lec": "Bioenergetics 2",
      "n": 41
     }
@@ -42656,7 +42656,7 @@ SINA.lectures["physio-bioen-regulation"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/16.jpg",
+     "src": "files/slides/physio-bioen-regulation/16.webp",
      "lec": "Bioenergetics 2: regulation of energy metabolism",
      "n": 16
     }
@@ -42783,7 +42783,7 @@ SINA.lectures["physio-bioen-regulation"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physio-bioen-regulation/34.jpg",
+     "src": "files/slides/physio-bioen-regulation/34.webp",
      "lec": "Bioenergetics 2: regulation of energy metabolism",
      "n": 34
     }
@@ -42791,7 +42791,7 @@ SINA.lectures["physio-bioen-regulation"] = {
   },
   {
    "q": "A 24-year-old woman gets bloating, gas, cramps and diarrhoea within two hours of drinking milk, yet table sugar, bread and fruit cause her no trouble. Which explanation fits?",
-   "slides": [{"src": "files/slides/physio-bioen-regulation/12.jpg", "lec": "Bioenergetics 2: regulation of energy metabolism", "n": 12}, {"src": "files/slides/physio-bioen-regulation/10.jpg", "lec": "Bioenergetics 2: regulation of energy metabolism", "n": 10}],
+   "slides": [{"src": "files/slides/physio-bioen-regulation/12.webp", "lec": "Bioenergetics 2: regulation of energy metabolism", "n": 12}, {"src": "files/slides/physio-bioen-regulation/10.webp", "lec": "Bioenergetics 2: regulation of energy metabolism", "n": 10}],
    "options": [
     "She lacks lactase, so lactose is absorbed whole into her blood",
     "She lacks the enzyme that digests cellulose, so the fibre ferments in her colon",
@@ -42849,7 +42849,7 @@ SINA.lectures["physio-bioen-regulation"] = {
   },
   {
    "q": "A 65-year-old man's leg artery is suddenly blocked, and his calf muscle has no oxygen. Using the lecture's tally, how much ATP can that muscle get from each glucose now, and how many times more glucose would it need to make the ATP that oxygen allowed?",
-   "slides": [{"src": "files/slides/physio-bioen-regulation/30.jpg", "lec": "Bioenergetics 2: regulation of energy metabolism", "n": 30}, {"src": "files/slides/physio-bioen-regulation/33.jpg", "lec": "Bioenergetics 2: regulation of energy metabolism", "n": 33}],
+   "slides": [{"src": "files/slides/physio-bioen-regulation/30.webp", "lec": "Bioenergetics 2: regulation of energy metabolism", "n": 30}, {"src": "files/slides/physio-bioen-regulation/33.webp", "lec": "Bioenergetics 2: regulation of energy metabolism", "n": 33}],
    "options": [
     "4 ATP per glucose, from glycolysis and the Krebs cycle, so 8 times more glucose",
     "2 ATP per glucose, so 16 times more glucose",
@@ -42907,7 +42907,7 @@ SINA.lectures["physio-bioen-regulation"] = {
   },
   {
    "q": "A 1-year-old boy has an inherited lack of glucose 6-phosphatase. His liver is large and packed with glycogen, yet his blood glucose falls low within a few hours of a meal. Which statements are right?",
-   "slides": [{"src": "files/slides/physio-bioen-regulation/40.jpg", "lec": "Bioenergetics 2: regulation of energy metabolism", "n": 40}, {"src": "files/slides/physio-bioen-regulation/39.jpg", "lec": "Bioenergetics 2: regulation of energy metabolism", "n": 39}],
+   "slides": [{"src": "files/slides/physio-bioen-regulation/40.webp", "lec": "Bioenergetics 2: regulation of energy metabolism", "n": 40}, {"src": "files/slides/physio-bioen-regulation/39.webp", "lec": "Bioenergetics 2: regulation of energy metabolism", "n": 39}],
    "options": [
     "Glucagon will raise his liver's glycogen breakdown, but not his blood glucose",
     "His glycogen keeps building up because glycogenesis after meals still works",
@@ -43380,12 +43380,12 @@ SINA.lectures["physio-bioen-lipids"] = {
    },
    "slides": [
     {
-     "src": "files/slides/physio-bioen-lipids/04.jpg",
+     "src": "files/slides/physio-bioen-lipids/04.webp",
      "lec": "Bioenergetics 3",
      "n": 4
     },
     {
-     "src": "files/slides/physio-bioen-lipids/05.jpg",
+     "src": "files/slides/physio-bioen-lipids/05.webp",
      "lec": "Bioenergetics 3",
      "n": 5
     }
@@ -43425,7 +43425,7 @@ SINA.lectures["physio-bioen-lipids"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-lipids/02.jpg",
+     "src": "files/slides/physio-bioen-lipids/02.webp",
      "lec": "Bioenergetics 3",
      "n": 2
     }
@@ -43461,7 +43461,7 @@ SINA.lectures["physio-bioen-lipids"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-lipids/02.jpg",
+     "src": "files/slides/physio-bioen-lipids/02.webp",
      "lec": "Bioenergetics 3",
      "n": 2
     }
@@ -43502,7 +43502,7 @@ SINA.lectures["physio-bioen-lipids"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-lipids/02.jpg",
+     "src": "files/slides/physio-bioen-lipids/02.webp",
      "lec": "Bioenergetics 3",
      "n": 2
     }
@@ -43542,7 +43542,7 @@ SINA.lectures["physio-bioen-lipids"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-lipids/03.jpg",
+     "src": "files/slides/physio-bioen-lipids/03.webp",
      "lec": "Bioenergetics 3",
      "n": 3
     }
@@ -43579,7 +43579,7 @@ SINA.lectures["physio-bioen-lipids"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-lipids/03.jpg",
+     "src": "files/slides/physio-bioen-lipids/03.webp",
      "lec": "Bioenergetics 3",
      "n": 3
     }
@@ -43615,7 +43615,7 @@ SINA.lectures["physio-bioen-lipids"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-lipids/04.jpg",
+     "src": "files/slides/physio-bioen-lipids/04.webp",
      "lec": "Bioenergetics 3",
      "n": 4
     }
@@ -43651,7 +43651,7 @@ SINA.lectures["physio-bioen-lipids"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-lipids/05.jpg",
+     "src": "files/slides/physio-bioen-lipids/05.webp",
      "lec": "Bioenergetics 3",
      "n": 5
     }
@@ -43693,7 +43693,7 @@ SINA.lectures["physio-bioen-lipids"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-lipids/06.jpg",
+     "src": "files/slides/physio-bioen-lipids/06.webp",
      "lec": "Bioenergetics 3",
      "n": 6
     }
@@ -43733,7 +43733,7 @@ SINA.lectures["physio-bioen-lipids"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-lipids/07.jpg",
+     "src": "files/slides/physio-bioen-lipids/07.webp",
      "lec": "Bioenergetics 3",
      "n": 7
     }
@@ -43769,7 +43769,7 @@ SINA.lectures["physio-bioen-lipids"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-lipids/09.jpg",
+     "src": "files/slides/physio-bioen-lipids/09.webp",
      "lec": "Bioenergetics 3",
      "n": 9
     }
@@ -43805,12 +43805,12 @@ SINA.lectures["physio-bioen-lipids"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-lipids/09.jpg",
+     "src": "files/slides/physio-bioen-lipids/09.webp",
      "lec": "Bioenergetics 3",
      "n": 9
     },
     {
-     "src": "files/slides/physio-bioen-lipids/10.jpg",
+     "src": "files/slides/physio-bioen-lipids/10.webp",
      "lec": "Bioenergetics 3",
      "n": 10
     }
@@ -43850,7 +43850,7 @@ SINA.lectures["physio-bioen-lipids"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-lipids/10.jpg",
+     "src": "files/slides/physio-bioen-lipids/10.webp",
      "lec": "Bioenergetics 3",
      "n": 10
     }
@@ -43891,7 +43891,7 @@ SINA.lectures["physio-bioen-lipids"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-lipids/14.jpg",
+     "src": "files/slides/physio-bioen-lipids/14.webp",
      "lec": "Bioenergetics 3",
      "n": 14
     }
@@ -43927,12 +43927,12 @@ SINA.lectures["physio-bioen-lipids"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-lipids/14.jpg",
+     "src": "files/slides/physio-bioen-lipids/14.webp",
      "lec": "Bioenergetics 3",
      "n": 14
     },
     {
-     "src": "files/slides/physio-bioen-lipids/11.jpg",
+     "src": "files/slides/physio-bioen-lipids/11.webp",
      "lec": "Bioenergetics 3",
      "n": 11
     }
@@ -43968,7 +43968,7 @@ SINA.lectures["physio-bioen-lipids"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-lipids/14.jpg",
+     "src": "files/slides/physio-bioen-lipids/14.webp",
      "lec": "Bioenergetics 3",
      "n": 14
     }
@@ -44008,12 +44008,12 @@ SINA.lectures["physio-bioen-lipids"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-lipids/14.jpg",
+     "src": "files/slides/physio-bioen-lipids/14.webp",
      "lec": "Bioenergetics 3",
      "n": 14
     },
     {
-     "src": "files/slides/physio-bioen-lipids/11.jpg",
+     "src": "files/slides/physio-bioen-lipids/11.webp",
      "lec": "Bioenergetics 3",
      "n": 11
     }
@@ -44050,12 +44050,12 @@ SINA.lectures["physio-bioen-lipids"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-lipids/12.jpg",
+     "src": "files/slides/physio-bioen-lipids/12.webp",
      "lec": "Bioenergetics 3",
      "n": 12
     },
     {
-     "src": "files/slides/physio-bioen-lipids/11.jpg",
+     "src": "files/slides/physio-bioen-lipids/11.webp",
      "lec": "Bioenergetics 3",
      "n": 11
     }
@@ -44096,7 +44096,7 @@ SINA.lectures["physio-bioen-lipids"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-lipids/12.jpg",
+     "src": "files/slides/physio-bioen-lipids/12.webp",
      "lec": "Bioenergetics 3",
      "n": 12
     }
@@ -44132,7 +44132,7 @@ SINA.lectures["physio-bioen-lipids"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-lipids/13.jpg",
+     "src": "files/slides/physio-bioen-lipids/13.webp",
      "lec": "Bioenergetics 3",
      "n": 13
     }
@@ -44180,7 +44180,7 @@ SINA.lectures["physio-bioen-lipids"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physio-bioen-lipids/14.jpg",
+     "src": "files/slides/physio-bioen-lipids/14.webp",
      "lec": "Bioenergetics 3: lipid metabolism",
      "n": 14
     }
@@ -44227,7 +44227,7 @@ SINA.lectures["physio-bioen-lipids"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physio-bioen-lipids/14.jpg",
+     "src": "files/slides/physio-bioen-lipids/14.webp",
      "lec": "Bioenergetics 3: lipid metabolism",
      "n": 14
     }
@@ -44314,7 +44314,7 @@ SINA.lectures["physio-bioen-lipids"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physio-bioen-lipids/14.jpg",
+     "src": "files/slides/physio-bioen-lipids/14.webp",
      "lec": "Bioenergetics 3: lipid metabolism",
      "n": 14
     }
@@ -44361,7 +44361,7 @@ SINA.lectures["physio-bioen-lipids"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physio-bioen-lipids/14.jpg",
+     "src": "files/slides/physio-bioen-lipids/14.webp",
      "lec": "Bioenergetics 3: lipid metabolism",
      "n": 14
     }
@@ -44369,7 +44369,7 @@ SINA.lectures["physio-bioen-lipids"] = {
   },
   {
    "q": "A 70 kg woman with the average body fat for women starts a hunger strike, drinking only water. She spends about 1 800 kcal a day. Using the lecture's values, about how many days of her energy needs does her fat hold?",
-   "slides": [{"src": "files/slides/physio-bioen-lipids/02.jpg", "lec": "Bioenergetics 3: lipid metabolism", "n": 2}],
+   "slides": [{"src": "files/slides/physio-bioen-lipids/02.webp", "lec": "Bioenergetics 3: lipid metabolism", "n": 2}],
    "options": [
     "About 88 days",
     "About 53 days",
@@ -44427,7 +44427,7 @@ SINA.lectures["physio-bioen-lipids"] = {
   },
   {
    "q": "A 10-year-old girl has an inherited lack of lipoprotein lipase activity in her capillary walls. After a fatty meal her plasma stays milky for many hours. Which statements are right?",
-   "slides": [{"src": "files/slides/physio-bioen-lipids/14.jpg", "lec": "Bioenergetics 3: lipid metabolism", "n": 14}, {"src": "files/slides/physio-bioen-lipids/10.jpg", "lec": "Bioenergetics 3: lipid metabolism", "n": 10}],
+   "slides": [{"src": "files/slides/physio-bioen-lipids/14.webp", "lec": "Bioenergetics 3: lipid metabolism", "n": 14}, {"src": "files/slides/physio-bioen-lipids/10.webp", "lec": "Bioenergetics 3: lipid metabolism", "n": 10}],
    "options": [
     "The particles left in her plasma are chylomicrons, about 90% triglyceride",
     "Her gut fails to absorb the fat, which is why the particles pile up",
@@ -44545,12 +44545,12 @@ SINA.lectures["physio-bioen-lipids"] = {
    },
    "slides": [
     {
-     "src": "files/slides/physio-bioen-lipids/14.jpg",
+     "src": "files/slides/physio-bioen-lipids/14.webp",
      "lec": "Bioenergetics 3: lipid metabolism",
      "n": 14
     },
     {
-     "src": "files/slides/physio-bioen-lipids/10.jpg",
+     "src": "files/slides/physio-bioen-lipids/10.webp",
      "lec": "Bioenergetics 3: lipid metabolism",
      "n": 10
     }
@@ -44697,7 +44697,7 @@ SINA.lectures["physio-bioen-lipids"] = {
    "front": "Lipoproteins by size?",
    "back": "Chylomicrons (largest, 75–1200 nm) &gt; VLDL &gt; LDL &gt; HDL (smallest, densest, 5–12 nm)",
    "extra": "More protein = <b>higher density</b>",
-   "img": "files/cards/physio-bioen-lipids/sina_p21_14.jpg"
+   "img": "files/cards/physio-bioen-lipids/sina_p21_14.webp"
   },
   {
    "id": "s36vrmkn",
@@ -44917,12 +44917,12 @@ SINA.lectures["physio-bioen-atp"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-atp/02.jpg",
+     "src": "files/slides/physio-bioen-atp/02.webp",
      "lec": "Bioenergetics 4",
      "n": 2
     },
     {
-     "src": "files/slides/physio-bioen-atp/24.jpg",
+     "src": "files/slides/physio-bioen-atp/24.webp",
      "lec": "Bioenergetics 4",
      "n": 24
     }
@@ -44963,7 +44963,7 @@ SINA.lectures["physio-bioen-atp"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-atp/04.jpg",
+     "src": "files/slides/physio-bioen-atp/04.webp",
      "lec": "Bioenergetics 4",
      "n": 4
     }
@@ -44999,7 +44999,7 @@ SINA.lectures["physio-bioen-atp"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-atp/24.jpg",
+     "src": "files/slides/physio-bioen-atp/24.webp",
      "lec": "Bioenergetics 4",
      "n": 24
     }
@@ -45039,7 +45039,7 @@ SINA.lectures["physio-bioen-atp"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-atp/25.jpg",
+     "src": "files/slides/physio-bioen-atp/25.webp",
      "lec": "Bioenergetics 4",
      "n": 25
     }
@@ -45075,7 +45075,7 @@ SINA.lectures["physio-bioen-atp"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-atp/24.jpg",
+     "src": "files/slides/physio-bioen-atp/24.webp",
      "lec": "Bioenergetics 4",
      "n": 24
     }
@@ -45111,12 +45111,12 @@ SINA.lectures["physio-bioen-atp"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-atp/07.jpg",
+     "src": "files/slides/physio-bioen-atp/07.webp",
      "lec": "Bioenergetics 4",
      "n": 7
     },
     {
-     "src": "files/slides/physio-bioen-atp/09.jpg",
+     "src": "files/slides/physio-bioen-atp/09.webp",
      "lec": "Bioenergetics 4",
      "n": 9
     }
@@ -45156,7 +45156,7 @@ SINA.lectures["physio-bioen-atp"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-atp/09.jpg",
+     "src": "files/slides/physio-bioen-atp/09.webp",
      "lec": "Bioenergetics 4",
      "n": 9
     }
@@ -45197,7 +45197,7 @@ SINA.lectures["physio-bioen-atp"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-atp/09.jpg",
+     "src": "files/slides/physio-bioen-atp/09.webp",
      "lec": "Bioenergetics 4",
      "n": 9
     }
@@ -45233,7 +45233,7 @@ SINA.lectures["physio-bioen-atp"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-atp/07.jpg",
+     "src": "files/slides/physio-bioen-atp/07.webp",
      "lec": "Bioenergetics 4",
      "n": 7
     }
@@ -45269,7 +45269,7 @@ SINA.lectures["physio-bioen-atp"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-atp/07.jpg",
+     "src": "files/slides/physio-bioen-atp/07.webp",
      "lec": "Bioenergetics 4",
      "n": 7
     }
@@ -45310,7 +45310,7 @@ SINA.lectures["physio-bioen-atp"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-atp/08.jpg",
+     "src": "files/slides/physio-bioen-atp/08.webp",
      "lec": "Bioenergetics 4",
      "n": 8
     }
@@ -45346,7 +45346,7 @@ SINA.lectures["physio-bioen-atp"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-atp/08.jpg",
+     "src": "files/slides/physio-bioen-atp/08.webp",
      "lec": "Bioenergetics 4",
      "n": 8
     }
@@ -45382,7 +45382,7 @@ SINA.lectures["physio-bioen-atp"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-atp/10.jpg",
+     "src": "files/slides/physio-bioen-atp/10.webp",
      "lec": "Bioenergetics 4",
      "n": 10
     }
@@ -45423,7 +45423,7 @@ SINA.lectures["physio-bioen-atp"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-atp/11.jpg",
+     "src": "files/slides/physio-bioen-atp/11.webp",
      "lec": "Bioenergetics 4",
      "n": 11
     }
@@ -45459,12 +45459,12 @@ SINA.lectures["physio-bioen-atp"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-atp/12.jpg",
+     "src": "files/slides/physio-bioen-atp/12.webp",
      "lec": "Bioenergetics 4",
      "n": 12
     },
     {
-     "src": "files/slides/physio-bioen-atp/13.jpg",
+     "src": "files/slides/physio-bioen-atp/13.webp",
      "lec": "Bioenergetics 4",
      "n": 13
     }
@@ -45500,7 +45500,7 @@ SINA.lectures["physio-bioen-atp"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-atp/14.jpg",
+     "src": "files/slides/physio-bioen-atp/14.webp",
      "lec": "Bioenergetics 4",
      "n": 14
     }
@@ -45536,12 +45536,12 @@ SINA.lectures["physio-bioen-atp"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-atp/14.jpg",
+     "src": "files/slides/physio-bioen-atp/14.webp",
      "lec": "Bioenergetics 4",
      "n": 14
     },
     {
-     "src": "files/slides/physio-bioen-atp/15.jpg",
+     "src": "files/slides/physio-bioen-atp/15.webp",
      "lec": "Bioenergetics 4",
      "n": 15
     }
@@ -45582,7 +45582,7 @@ SINA.lectures["physio-bioen-atp"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-atp/15.jpg",
+     "src": "files/slides/physio-bioen-atp/15.webp",
      "lec": "Bioenergetics 4",
      "n": 15
     }
@@ -45623,12 +45623,12 @@ SINA.lectures["physio-bioen-atp"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-atp/16.jpg",
+     "src": "files/slides/physio-bioen-atp/16.webp",
      "lec": "Bioenergetics 4",
      "n": 16
     },
     {
-     "src": "files/slides/physio-bioen-atp/17.jpg",
+     "src": "files/slides/physio-bioen-atp/17.webp",
      "lec": "Bioenergetics 4",
      "n": 17
     }
@@ -45664,7 +45664,7 @@ SINA.lectures["physio-bioen-atp"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-atp/17.jpg",
+     "src": "files/slides/physio-bioen-atp/17.webp",
      "lec": "Bioenergetics 4",
      "n": 17
     }
@@ -45700,7 +45700,7 @@ SINA.lectures["physio-bioen-atp"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-atp/18.jpg",
+     "src": "files/slides/physio-bioen-atp/18.webp",
      "lec": "Bioenergetics 4",
      "n": 18
     }
@@ -45742,7 +45742,7 @@ SINA.lectures["physio-bioen-atp"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-atp/18.jpg",
+     "src": "files/slides/physio-bioen-atp/18.webp",
      "lec": "Bioenergetics 4",
      "n": 18
     }
@@ -45778,7 +45778,7 @@ SINA.lectures["physio-bioen-atp"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-atp/19.jpg",
+     "src": "files/slides/physio-bioen-atp/19.webp",
      "lec": "Bioenergetics 4",
      "n": 19
     }
@@ -45818,7 +45818,7 @@ SINA.lectures["physio-bioen-atp"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-atp/19.jpg",
+     "src": "files/slides/physio-bioen-atp/19.webp",
      "lec": "Bioenergetics 4",
      "n": 19
     }
@@ -45854,7 +45854,7 @@ SINA.lectures["physio-bioen-atp"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-atp/20.jpg",
+     "src": "files/slides/physio-bioen-atp/20.webp",
      "lec": "Bioenergetics 4",
      "n": 20
     }
@@ -45895,7 +45895,7 @@ SINA.lectures["physio-bioen-atp"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-atp/21.jpg",
+     "src": "files/slides/physio-bioen-atp/21.webp",
      "lec": "Bioenergetics 4",
      "n": 21
     }
@@ -45931,7 +45931,7 @@ SINA.lectures["physio-bioen-atp"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-atp/21.jpg",
+     "src": "files/slides/physio-bioen-atp/21.webp",
      "lec": "Bioenergetics 4",
      "n": 21
     }
@@ -45967,12 +45967,12 @@ SINA.lectures["physio-bioen-atp"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-atp/22.jpg",
+     "src": "files/slides/physio-bioen-atp/22.webp",
      "lec": "Bioenergetics 4",
      "n": 22
     },
     {
-     "src": "files/slides/physio-bioen-atp/23.jpg",
+     "src": "files/slides/physio-bioen-atp/23.webp",
      "lec": "Bioenergetics 4",
      "n": 23
     }
@@ -46101,7 +46101,7 @@ SINA.lectures["physio-bioen-atp"] = {
   },
   {
    "q": "During a stroke, a 70-year-old woman's cortical neurons lose their blood supply, and their ATP runs out. Which statements are right for these neurons?",
-   "slides": [{"src": "files/slides/physio-bioen-atp/16.jpg", "lec": "Bioenergetics 4: ATP as energy source", "n": 16}, {"src": "files/slides/physio-bioen-atp/15.jpg", "lec": "Bioenergetics 4: ATP as energy source", "n": 15}],
+   "slides": [{"src": "files/slides/physio-bioen-atp/16.webp", "lec": "Bioenergetics 4: ATP as energy source", "n": 16}, {"src": "files/slides/physio-bioen-atp/15.webp", "lec": "Bioenergetics 4: ATP as energy source", "n": 15}],
    "options": [
     "Their terminals can no longer refill and recycle synaptic vesicles normally",
     "Action potentials fail at once, since ATP powers the Na+ upstroke",
@@ -46195,7 +46195,7 @@ SINA.lectures["physio-bioen-atp"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-atp/18.jpg",
+     "src": "files/slides/physio-bioen-atp/18.webp",
      "lec": "Bioenergetics 4",
      "n": 18
     }
@@ -46228,7 +46228,7 @@ SINA.lectures["physio-bioen-atp"] = {
   },
   {
    "q": "An experimental toxin lets ATP bind to myosin but stops myosin from hydrolysing it; ATP supply is normal. A resting fibre, its cross-bridges already energized, is exposed to the toxin and then stimulated repeatedly. After the first cycle, in what state do its cross-bridges end up?",
-   "slides": [{"src": "files/slides/physio-bioen-atp/21.jpg", "lec": "Bioenergetics 4: ATP as energy source", "n": 21}],
+   "slides": [{"src": "files/slides/physio-bioen-atp/21.webp", "lec": "Bioenergetics 4: ATP as energy source", "n": 21}],
    "options": [
     "Detached as A + M·ATP and unable to re-energize, so the fibre is slack",
     "Detached as A + M·ADP·Pi, and ready to bind actin again when Ca2+ rises",
@@ -46648,12 +46648,12 @@ SINA.lectures["physio-bioen-balance"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-balance/04.jpg",
+     "src": "files/slides/physio-bioen-balance/04.webp",
      "lec": "Bioenergetics 5",
      "n": 4
     },
     {
-     "src": "files/slides/physio-bioen-balance/05.jpg",
+     "src": "files/slides/physio-bioen-balance/05.webp",
      "lec": "Bioenergetics 5",
      "n": 5
     }
@@ -46689,12 +46689,12 @@ SINA.lectures["physio-bioen-balance"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-balance/03.jpg",
+     "src": "files/slides/physio-bioen-balance/03.webp",
      "lec": "Bioenergetics 5",
      "n": 3
     },
     {
-     "src": "files/slides/physio-bioen-balance/05.jpg",
+     "src": "files/slides/physio-bioen-balance/05.webp",
      "lec": "Bioenergetics 5",
      "n": 5
     }
@@ -46739,7 +46739,7 @@ SINA.lectures["physio-bioen-balance"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-balance/05.jpg",
+     "src": "files/slides/physio-bioen-balance/05.webp",
      "lec": "Bioenergetics 5",
      "n": 5
     }
@@ -46784,12 +46784,12 @@ SINA.lectures["physio-bioen-balance"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-balance/04.jpg",
+     "src": "files/slides/physio-bioen-balance/04.webp",
      "lec": "Bioenergetics 5",
      "n": 4
     },
     {
-     "src": "files/slides/physio-bioen-balance/05.jpg",
+     "src": "files/slides/physio-bioen-balance/05.webp",
      "lec": "Bioenergetics 5",
      "n": 5
     }
@@ -46825,7 +46825,7 @@ SINA.lectures["physio-bioen-balance"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-balance/05.jpg",
+     "src": "files/slides/physio-bioen-balance/05.webp",
      "lec": "Bioenergetics 5",
      "n": 5
     }
@@ -46861,12 +46861,12 @@ SINA.lectures["physio-bioen-balance"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-balance/03.jpg",
+     "src": "files/slides/physio-bioen-balance/03.webp",
      "lec": "Bioenergetics 5",
      "n": 3
     },
     {
-     "src": "files/slides/physio-bioen-balance/05.jpg",
+     "src": "files/slides/physio-bioen-balance/05.webp",
      "lec": "Bioenergetics 5",
      "n": 5
     }
@@ -46902,7 +46902,7 @@ SINA.lectures["physio-bioen-balance"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-balance/05.jpg",
+     "src": "files/slides/physio-bioen-balance/05.webp",
      "lec": "Bioenergetics 5",
      "n": 5
     }
@@ -46947,17 +46947,17 @@ SINA.lectures["physio-bioen-balance"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-balance/07.jpg",
+     "src": "files/slides/physio-bioen-balance/07.webp",
      "lec": "Bioenergetics 5",
      "n": 7
     },
     {
-     "src": "files/slides/physio-bioen-balance/08.jpg",
+     "src": "files/slides/physio-bioen-balance/08.webp",
      "lec": "Bioenergetics 5",
      "n": 8
     },
     {
-     "src": "files/slides/physio-bioen-balance/09.jpg",
+     "src": "files/slides/physio-bioen-balance/09.webp",
      "lec": "Bioenergetics 5",
      "n": 9
     }
@@ -46993,7 +46993,7 @@ SINA.lectures["physio-bioen-balance"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-balance/08.jpg",
+     "src": "files/slides/physio-bioen-balance/08.webp",
      "lec": "Bioenergetics 5",
      "n": 8
     }
@@ -47029,17 +47029,17 @@ SINA.lectures["physio-bioen-balance"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-balance/11.jpg",
+     "src": "files/slides/physio-bioen-balance/11.webp",
      "lec": "Bioenergetics 5",
      "n": 11
     },
     {
-     "src": "files/slides/physio-bioen-balance/16.jpg",
+     "src": "files/slides/physio-bioen-balance/16.webp",
      "lec": "Bioenergetics 5",
      "n": 16
     },
     {
-     "src": "files/slides/physio-bioen-balance/27.jpg",
+     "src": "files/slides/physio-bioen-balance/27.webp",
      "lec": "Bioenergetics 5",
      "n": 27
     }
@@ -47084,7 +47084,7 @@ SINA.lectures["physio-bioen-balance"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-balance/11.jpg",
+     "src": "files/slides/physio-bioen-balance/11.webp",
      "lec": "Bioenergetics 5",
      "n": 11
     }
@@ -47120,17 +47120,17 @@ SINA.lectures["physio-bioen-balance"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-balance/10.jpg",
+     "src": "files/slides/physio-bioen-balance/10.webp",
      "lec": "Bioenergetics 5",
      "n": 10
     },
     {
-     "src": "files/slides/physio-bioen-balance/26.jpg",
+     "src": "files/slides/physio-bioen-balance/26.webp",
      "lec": "Bioenergetics 5",
      "n": 26
     },
     {
-     "src": "files/slides/physio-bioen-balance/32.jpg",
+     "src": "files/slides/physio-bioen-balance/32.webp",
      "lec": "Bioenergetics 5",
      "n": 32
     }
@@ -47166,12 +47166,12 @@ SINA.lectures["physio-bioen-balance"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-balance/12.jpg",
+     "src": "files/slides/physio-bioen-balance/12.webp",
      "lec": "Bioenergetics 5",
      "n": 12
     },
     {
-     "src": "files/slides/physio-bioen-balance/18.jpg",
+     "src": "files/slides/physio-bioen-balance/18.webp",
      "lec": "Bioenergetics 5",
      "n": 18
     }
@@ -47216,12 +47216,12 @@ SINA.lectures["physio-bioen-balance"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-balance/13.jpg",
+     "src": "files/slides/physio-bioen-balance/13.webp",
      "lec": "Bioenergetics 5",
      "n": 13
     },
     {
-     "src": "files/slides/physio-bioen-balance/18.jpg",
+     "src": "files/slides/physio-bioen-balance/18.webp",
      "lec": "Bioenergetics 5",
      "n": 18
     }
@@ -47262,7 +47262,7 @@ SINA.lectures["physio-bioen-balance"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-balance/21.jpg",
+     "src": "files/slides/physio-bioen-balance/21.webp",
      "lec": "Bioenergetics 5",
      "n": 21
     }
@@ -47307,17 +47307,17 @@ SINA.lectures["physio-bioen-balance"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-balance/13.jpg",
+     "src": "files/slides/physio-bioen-balance/13.webp",
      "lec": "Bioenergetics 5",
      "n": 13
     },
     {
-     "src": "files/slides/physio-bioen-balance/14.jpg",
+     "src": "files/slides/physio-bioen-balance/14.webp",
      "lec": "Bioenergetics 5",
      "n": 14
     },
     {
-     "src": "files/slides/physio-bioen-balance/15.jpg",
+     "src": "files/slides/physio-bioen-balance/15.webp",
      "lec": "Bioenergetics 5",
      "n": 15
     }
@@ -47353,7 +47353,7 @@ SINA.lectures["physio-bioen-balance"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-balance/28.jpg",
+     "src": "files/slides/physio-bioen-balance/28.webp",
      "lec": "Bioenergetics 5",
      "n": 28
     }
@@ -47389,17 +47389,17 @@ SINA.lectures["physio-bioen-balance"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-balance/28.jpg",
+     "src": "files/slides/physio-bioen-balance/28.webp",
      "lec": "Bioenergetics 5",
      "n": 28
     },
     {
-     "src": "files/slides/physio-bioen-balance/29.jpg",
+     "src": "files/slides/physio-bioen-balance/29.webp",
      "lec": "Bioenergetics 5",
      "n": 29
     },
     {
-     "src": "files/slides/physio-bioen-balance/33.jpg",
+     "src": "files/slides/physio-bioen-balance/33.webp",
      "lec": "Bioenergetics 5",
      "n": 33
     }
@@ -47444,7 +47444,7 @@ SINA.lectures["physio-bioen-balance"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-balance/30.jpg",
+     "src": "files/slides/physio-bioen-balance/30.webp",
      "lec": "Bioenergetics 5",
      "n": 30
     }
@@ -47489,7 +47489,7 @@ SINA.lectures["physio-bioen-balance"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-balance/29.jpg",
+     "src": "files/slides/physio-bioen-balance/29.webp",
      "lec": "Bioenergetics 5",
      "n": 29
     }
@@ -47525,12 +47525,12 @@ SINA.lectures["physio-bioen-balance"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-balance/23.jpg",
+     "src": "files/slides/physio-bioen-balance/23.webp",
      "lec": "Bioenergetics 5",
      "n": 23
     },
     {
-     "src": "files/slides/physio-bioen-balance/32.jpg",
+     "src": "files/slides/physio-bioen-balance/32.webp",
      "lec": "Bioenergetics 5",
      "n": 32
     }
@@ -47576,12 +47576,12 @@ SINA.lectures["physio-bioen-balance"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-balance/32.jpg",
+     "src": "files/slides/physio-bioen-balance/32.webp",
      "lec": "Bioenergetics 5",
      "n": 32
     },
     {
-     "src": "files/slides/physio-bioen-balance/33.jpg",
+     "src": "files/slides/physio-bioen-balance/33.webp",
      "lec": "Bioenergetics 5",
      "n": 33
     }
@@ -47617,12 +47617,12 @@ SINA.lectures["physio-bioen-balance"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-balance/32.jpg",
+     "src": "files/slides/physio-bioen-balance/32.webp",
      "lec": "Bioenergetics 5",
      "n": 32
     },
     {
-     "src": "files/slides/physio-bioen-balance/33.jpg",
+     "src": "files/slides/physio-bioen-balance/33.webp",
      "lec": "Bioenergetics 5",
      "n": 33
     }
@@ -47658,12 +47658,12 @@ SINA.lectures["physio-bioen-balance"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-balance/26.jpg",
+     "src": "files/slides/physio-bioen-balance/26.webp",
      "lec": "Bioenergetics 5",
      "n": 26
     },
     {
-     "src": "files/slides/physio-bioen-balance/32.jpg",
+     "src": "files/slides/physio-bioen-balance/32.webp",
      "lec": "Bioenergetics 5",
      "n": 32
     }
@@ -47699,12 +47699,12 @@ SINA.lectures["physio-bioen-balance"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-balance/25.jpg",
+     "src": "files/slides/physio-bioen-balance/25.webp",
      "lec": "Bioenergetics 5",
      "n": 25
     },
     {
-     "src": "files/slides/physio-bioen-balance/26.jpg",
+     "src": "files/slides/physio-bioen-balance/26.webp",
      "lec": "Bioenergetics 5",
      "n": 26
     }
@@ -47749,7 +47749,7 @@ SINA.lectures["physio-bioen-balance"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-balance/24.jpg",
+     "src": "files/slides/physio-bioen-balance/24.webp",
      "lec": "Bioenergetics 5",
      "n": 24
     }
@@ -47785,12 +47785,12 @@ SINA.lectures["physio-bioen-balance"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-balance/19.jpg",
+     "src": "files/slides/physio-bioen-balance/19.webp",
      "lec": "Bioenergetics 5",
      "n": 19
     },
     {
-     "src": "files/slides/physio-bioen-balance/21.jpg",
+     "src": "files/slides/physio-bioen-balance/21.webp",
      "lec": "Bioenergetics 5",
      "n": 21
     }
@@ -47835,22 +47835,22 @@ SINA.lectures["physio-bioen-balance"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-balance/18.jpg",
+     "src": "files/slides/physio-bioen-balance/18.webp",
      "lec": "Bioenergetics 5",
      "n": 18
     },
     {
-     "src": "files/slides/physio-bioen-balance/28.jpg",
+     "src": "files/slides/physio-bioen-balance/28.webp",
      "lec": "Bioenergetics 5",
      "n": 28
     },
     {
-     "src": "files/slides/physio-bioen-balance/29.jpg",
+     "src": "files/slides/physio-bioen-balance/29.webp",
      "lec": "Bioenergetics 5",
      "n": 29
     },
     {
-     "src": "files/slides/physio-bioen-balance/33.jpg",
+     "src": "files/slides/physio-bioen-balance/33.webp",
      "lec": "Bioenergetics 5",
      "n": 33
     }
@@ -47918,7 +47918,7 @@ SINA.lectures["physio-bioen-balance"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physio-bioen-balance/32.jpg",
+     "src": "files/slides/physio-bioen-balance/32.webp",
      "lec": "Bioenergetics 5: energy balance",
      "n": 32
     }
@@ -47955,7 +47955,7 @@ SINA.lectures["physio-bioen-balance"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physio-bioen-balance/32.jpg",
+     "src": "files/slides/physio-bioen-balance/32.webp",
      "lec": "Bioenergetics 5: energy balance",
      "n": 32
     }
@@ -47993,7 +47993,7 @@ SINA.lectures["physio-bioen-balance"] = {
   },
   {
    "q": "Two patients arrive with poisoning of oxidative phosphorylation, one by cyanide and one by DNP. Both have low cellular ATP. Which single measurement best tells them apart?",
-   "slides": [{"src": "files/slides/physio-bioen-balance/05.jpg", "lec": "Bioenergetics 5: energy balance", "n": 5}],
+   "slides": [{"src": "files/slides/physio-bioen-balance/05.webp", "lec": "Bioenergetics 5: energy balance", "n": 5}],
    "options": [
     "The amount of ATP the mitochondria make",
     "The size of the mitochondrial proton gradient",
@@ -48048,7 +48048,7 @@ SINA.lectures["physio-bioen-balance"] = {
   },
   {
    "q": "A 4-year-old girl has had severe obesity and constant hunger since infancy. Her fat stores are large, yet no leptin can be detected in her blood. Which statements about her are right?",
-   "slides": [{"src": "files/slides/physio-bioen-balance/32.jpg", "lec": "Bioenergetics 5: energy balance", "n": 32}, {"src": "files/slides/physio-bioen-balance/15.jpg", "lec": "Bioenergetics 5: energy balance", "n": 15}],
+   "slides": [{"src": "files/slides/physio-bioen-balance/32.webp", "lec": "Bioenergetics 5: energy balance", "n": 32}, {"src": "files/slides/physio-bioen-balance/15.webp", "lec": "Bioenergetics 5: energy balance", "n": 15}],
    "options": [
     "Her constant hunger shows her stomach is making too much leptin",
     "Her POMC neurons get little stimulation, so her α-MSH output is low",
@@ -48111,7 +48111,7 @@ SINA.lectures["physio-bioen-balance"] = {
   },
   {
    "q": "A 25-year-old man has had severe obesity and a large appetite since childhood. His leptin is high, in proportion to his fat stores, and his POMC neurons release plenty of α-MSH. Where is the defect most likely?",
-   "slides": [{"src": "files/slides/physio-bioen-balance/31.jpg", "lec": "Bioenergetics 5: energy balance", "n": 31}, {"src": "files/slides/physio-bioen-balance/26.jpg", "lec": "Bioenergetics 5: energy balance", "n": 26}],
+   "slides": [{"src": "files/slides/physio-bioen-balance/31.webp", "lec": "Bioenergetics 5: energy balance", "n": 31}, {"src": "files/slides/physio-bioen-balance/26.webp", "lec": "Bioenergetics 5: energy balance", "n": 26}],
    "options": [
     "Leptin secretion by his adipocytes",
     "Y1 and Y5 receptors in the paraventricular nucleus",
@@ -48517,7 +48517,7 @@ SINA.lectures["physio-bioen-revision"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-revision/03.jpg",
+     "src": "files/slides/physio-bioen-revision/03.webp",
      "lec": "Bioenergetics 6",
      "n": 3
     }
@@ -48559,7 +48559,7 @@ SINA.lectures["physio-bioen-revision"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-revision/03.jpg",
+     "src": "files/slides/physio-bioen-revision/03.webp",
      "lec": "Bioenergetics 6",
      "n": 3
     }
@@ -48595,7 +48595,7 @@ SINA.lectures["physio-bioen-revision"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-revision/02.jpg",
+     "src": "files/slides/physio-bioen-revision/02.webp",
      "lec": "Bioenergetics 6",
      "n": 2
     }
@@ -48631,7 +48631,7 @@ SINA.lectures["physio-bioen-revision"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-revision/02.jpg",
+     "src": "files/slides/physio-bioen-revision/02.webp",
      "lec": "Bioenergetics 6",
      "n": 2
     }
@@ -48674,12 +48674,12 @@ SINA.lectures["physio-bioen-revision"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-revision/05.jpg",
+     "src": "files/slides/physio-bioen-revision/05.webp",
      "lec": "Bioenergetics 6",
      "n": 5
     },
     {
-     "src": "files/slides/physio-bioen-revision/06.jpg",
+     "src": "files/slides/physio-bioen-revision/06.webp",
      "lec": "Bioenergetics 6",
      "n": 6
     }
@@ -48720,17 +48720,17 @@ SINA.lectures["physio-bioen-revision"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-revision/07.jpg",
+     "src": "files/slides/physio-bioen-revision/07.webp",
      "lec": "Bioenergetics 6",
      "n": 7
     },
     {
-     "src": "files/slides/physio-bioen-revision/08.jpg",
+     "src": "files/slides/physio-bioen-revision/08.webp",
      "lec": "Bioenergetics 6",
      "n": 8
     },
     {
-     "src": "files/slides/physio-bioen-revision/10.jpg",
+     "src": "files/slides/physio-bioen-revision/10.webp",
      "lec": "Bioenergetics 6",
      "n": 10
     }
@@ -48766,12 +48766,12 @@ SINA.lectures["physio-bioen-revision"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-revision/06.jpg",
+     "src": "files/slides/physio-bioen-revision/06.webp",
      "lec": "Bioenergetics 6",
      "n": 6
     },
     {
-     "src": "files/slides/physio-bioen-revision/08.jpg",
+     "src": "files/slides/physio-bioen-revision/08.webp",
      "lec": "Bioenergetics 6",
      "n": 8
     }
@@ -48807,7 +48807,7 @@ SINA.lectures["physio-bioen-revision"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-revision/12.jpg",
+     "src": "files/slides/physio-bioen-revision/12.webp",
      "lec": "Bioenergetics 6",
      "n": 12
     }
@@ -48843,7 +48843,7 @@ SINA.lectures["physio-bioen-revision"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-revision/04.jpg",
+     "src": "files/slides/physio-bioen-revision/04.webp",
      "lec": "Bioenergetics 6",
      "n": 4
     }
@@ -48879,12 +48879,12 @@ SINA.lectures["physio-bioen-revision"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-revision/12.jpg",
+     "src": "files/slides/physio-bioen-revision/12.webp",
      "lec": "Bioenergetics 6",
      "n": 12
     },
     {
-     "src": "files/slides/physio-bioen-revision/13.jpg",
+     "src": "files/slides/physio-bioen-revision/13.webp",
      "lec": "Bioenergetics 6",
      "n": 13
     }
@@ -48920,12 +48920,12 @@ SINA.lectures["physio-bioen-revision"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-revision/12.jpg",
+     "src": "files/slides/physio-bioen-revision/12.webp",
      "lec": "Bioenergetics 6",
      "n": 12
     },
     {
-     "src": "files/slides/physio-bioen-revision/13.jpg",
+     "src": "files/slides/physio-bioen-revision/13.webp",
      "lec": "Bioenergetics 6",
      "n": 13
     }
@@ -48967,7 +48967,7 @@ SINA.lectures["physio-bioen-revision"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-revision/13.jpg",
+     "src": "files/slides/physio-bioen-revision/13.webp",
      "lec": "Bioenergetics 6",
      "n": 13
     }
@@ -49008,12 +49008,12 @@ SINA.lectures["physio-bioen-revision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-revision/16.jpg",
+     "src": "files/slides/physio-bioen-revision/16.webp",
      "lec": "Bioenergetics 6",
      "n": 16
     },
     {
-     "src": "files/slides/physio-bioen-revision/18.jpg",
+     "src": "files/slides/physio-bioen-revision/18.webp",
      "lec": "Bioenergetics 6",
      "n": 18
     }
@@ -49049,7 +49049,7 @@ SINA.lectures["physio-bioen-revision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-revision/18.jpg",
+     "src": "files/slides/physio-bioen-revision/18.webp",
      "lec": "Bioenergetics 6",
      "n": 18
     }
@@ -49085,12 +49085,12 @@ SINA.lectures["physio-bioen-revision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-revision/07.jpg",
+     "src": "files/slides/physio-bioen-revision/07.webp",
      "lec": "Bioenergetics 6",
      "n": 7
     },
     {
-     "src": "files/slides/physio-bioen-revision/18.jpg",
+     "src": "files/slides/physio-bioen-revision/18.webp",
      "lec": "Bioenergetics 6",
      "n": 18
     }
@@ -49131,17 +49131,17 @@ SINA.lectures["physio-bioen-revision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-revision/14.jpg",
+     "src": "files/slides/physio-bioen-revision/14.webp",
      "lec": "Bioenergetics 6",
      "n": 14
     },
     {
-     "src": "files/slides/physio-bioen-revision/16.jpg",
+     "src": "files/slides/physio-bioen-revision/16.webp",
      "lec": "Bioenergetics 6",
      "n": 16
     },
     {
-     "src": "files/slides/physio-bioen-revision/17.jpg",
+     "src": "files/slides/physio-bioen-revision/17.webp",
      "lec": "Bioenergetics 6",
      "n": 17
     }
@@ -49178,12 +49178,12 @@ SINA.lectures["physio-bioen-revision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-revision/11.jpg",
+     "src": "files/slides/physio-bioen-revision/11.webp",
      "lec": "Bioenergetics 6",
      "n": 11
     },
     {
-     "src": "files/slides/physio-bioen-revision/14.jpg",
+     "src": "files/slides/physio-bioen-revision/14.webp",
      "lec": "Bioenergetics 6",
      "n": 14
     }
@@ -49219,7 +49219,7 @@ SINA.lectures["physio-bioen-revision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-revision/15.jpg",
+     "src": "files/slides/physio-bioen-revision/15.webp",
      "lec": "Bioenergetics 6",
      "n": 15
     }
@@ -49255,7 +49255,7 @@ SINA.lectures["physio-bioen-revision"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-revision/15.jpg",
+     "src": "files/slides/physio-bioen-revision/15.webp",
      "lec": "Bioenergetics 6",
      "n": 15
     }
@@ -49297,7 +49297,7 @@ SINA.lectures["physio-bioen-revision"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-revision/20.jpg",
+     "src": "files/slides/physio-bioen-revision/20.webp",
      "lec": "Bioenergetics 6",
      "n": 20
     }
@@ -49333,7 +49333,7 @@ SINA.lectures["physio-bioen-revision"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-revision/20.jpg",
+     "src": "files/slides/physio-bioen-revision/20.webp",
      "lec": "Bioenergetics 6",
      "n": 20
     }
@@ -49369,7 +49369,7 @@ SINA.lectures["physio-bioen-revision"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-revision/20.jpg",
+     "src": "files/slides/physio-bioen-revision/20.webp",
      "lec": "Bioenergetics 6",
      "n": 20
     }
@@ -49406,12 +49406,12 @@ SINA.lectures["physio-bioen-revision"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-revision/19.jpg",
+     "src": "files/slides/physio-bioen-revision/19.webp",
      "lec": "Bioenergetics 6",
      "n": 19
     },
     {
-     "src": "files/slides/physio-bioen-revision/20.jpg",
+     "src": "files/slides/physio-bioen-revision/20.webp",
      "lec": "Bioenergetics 6",
      "n": 20
     }
@@ -49539,7 +49539,7 @@ SINA.lectures["physio-bioen-revision"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physio-bioen-revision/05.jpg",
+     "src": "files/slides/physio-bioen-revision/05.webp",
      "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
      "n": 5
     }
@@ -49607,7 +49607,7 @@ SINA.lectures["physio-bioen-revision"] = {
    },
    "slides": [
     {
-     "src": "files/slides/physio-bioen-revision/02.jpg",
+     "src": "files/slides/physio-bioen-revision/02.webp",
      "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
      "n": 2
     }
@@ -49676,7 +49676,7 @@ SINA.lectures["physio-bioen-revision"] = {
    },
    "slides": [
     {
-     "src": "files/slides/physio-bioen-revision/20.jpg",
+     "src": "files/slides/physio-bioen-revision/20.webp",
      "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
      "n": 20
     }
@@ -49684,7 +49684,7 @@ SINA.lectures["physio-bioen-revision"] = {
   },
   {
    "q": "A 45-year-old man has long-standing obesity. His leptin and his insulin are both very high, yet his appetite is unchecked and his glucose control is worsening. He has no ob gene mutation. Which single mechanism in his hypothalamic neurons could blunt both his leptin and his insulin signals?",
-   "slides": [{"src": "files/slides/physio-bioen-revision/15.jpg", "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)", "n": 15}, {"src": "files/slides/physio-bioen-revision/18.jpg", "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)", "n": 18}],
+   "slides": [{"src": "files/slides/physio-bioen-revision/15.webp", "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)", "n": 15}, {"src": "files/slides/physio-bioen-revision/18.webp", "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)", "n": 18}],
    "options": [
     "Ghrelin activating his NPY/AgRP neurons through GHS-R",
     "An abnormal transporter that fails to carry leptin across his blood-brain barrier into the hypothalamus",
@@ -49995,7 +49995,7 @@ SINA.lectures["physio-renal-onsite"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-renal-onsite/07.jpg",
+     "src": "files/slides/physio-renal-onsite/07.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 7
     }
@@ -50031,7 +50031,7 @@ SINA.lectures["physio-renal-onsite"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-renal-onsite/03.jpg",
+     "src": "files/slides/physio-renal-onsite/03.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 3
     }
@@ -50068,12 +50068,12 @@ SINA.lectures["physio-renal-onsite"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-renal-onsite/05.jpg",
+     "src": "files/slides/physio-renal-onsite/05.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 5
     },
     {
-     "src": "files/slides/physio-renal-onsite/07.jpg",
+     "src": "files/slides/physio-renal-onsite/07.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 7
     }
@@ -50109,12 +50109,12 @@ SINA.lectures["physio-renal-onsite"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-onsite/02.jpg",
+     "src": "files/slides/physio-renal-onsite/02.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 2
     },
     {
-     "src": "files/slides/physio-renal-onsite/05.jpg",
+     "src": "files/slides/physio-renal-onsite/05.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 5
     }
@@ -50159,17 +50159,17 @@ SINA.lectures["physio-renal-onsite"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-onsite/04.jpg",
+     "src": "files/slides/physio-renal-onsite/04.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 4
     },
     {
-     "src": "files/slides/physio-renal-onsite/05.jpg",
+     "src": "files/slides/physio-renal-onsite/05.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 5
     },
     {
-     "src": "files/slides/physio-renal-onsite/06.jpg",
+     "src": "files/slides/physio-renal-onsite/06.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 6
     }
@@ -50205,7 +50205,7 @@ SINA.lectures["physio-renal-onsite"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-onsite/05.jpg",
+     "src": "files/slides/physio-renal-onsite/05.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 5
     }
@@ -50241,12 +50241,12 @@ SINA.lectures["physio-renal-onsite"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-renal-onsite/02.jpg",
+     "src": "files/slides/physio-renal-onsite/02.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 2
     },
     {
-     "src": "files/slides/physio-renal-onsite/06.jpg",
+     "src": "files/slides/physio-renal-onsite/06.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 6
     }
@@ -50282,12 +50282,12 @@ SINA.lectures["physio-renal-onsite"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-renal-onsite/09.jpg",
+     "src": "files/slides/physio-renal-onsite/09.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 9
     },
     {
-     "src": "files/slides/physio-renal-onsite/10.jpg",
+     "src": "files/slides/physio-renal-onsite/10.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 10
     }
@@ -50323,7 +50323,7 @@ SINA.lectures["physio-renal-onsite"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-renal-onsite/14.jpg",
+     "src": "files/slides/physio-renal-onsite/14.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 14
     }
@@ -50368,7 +50368,7 @@ SINA.lectures["physio-renal-onsite"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-renal-onsite/14.jpg",
+     "src": "files/slides/physio-renal-onsite/14.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 14
     }
@@ -50409,7 +50409,7 @@ SINA.lectures["physio-renal-onsite"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-renal-onsite/14.jpg",
+     "src": "files/slides/physio-renal-onsite/14.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 14
     }
@@ -50445,7 +50445,7 @@ SINA.lectures["physio-renal-onsite"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-renal-onsite/09.jpg",
+     "src": "files/slides/physio-renal-onsite/09.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 9
     }
@@ -50481,12 +50481,12 @@ SINA.lectures["physio-renal-onsite"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-renal-onsite/09.jpg",
+     "src": "files/slides/physio-renal-onsite/09.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 9
     },
     {
-     "src": "files/slides/physio-renal-onsite/10.jpg",
+     "src": "files/slides/physio-renal-onsite/10.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 10
     }
@@ -50522,7 +50522,7 @@ SINA.lectures["physio-renal-onsite"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-renal-onsite/16.jpg",
+     "src": "files/slides/physio-renal-onsite/16.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 16
     }
@@ -50558,7 +50558,7 @@ SINA.lectures["physio-renal-onsite"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-renal-onsite/14.jpg",
+     "src": "files/slides/physio-renal-onsite/14.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 14
     }
@@ -50594,7 +50594,7 @@ SINA.lectures["physio-renal-onsite"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-onsite/11.jpg",
+     "src": "files/slides/physio-renal-onsite/11.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 11
     }
@@ -50630,7 +50630,7 @@ SINA.lectures["physio-renal-onsite"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-onsite/11.jpg",
+     "src": "files/slides/physio-renal-onsite/11.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 11
     }
@@ -50671,7 +50671,7 @@ SINA.lectures["physio-renal-onsite"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-onsite/18.jpg",
+     "src": "files/slides/physio-renal-onsite/18.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 18
     }
@@ -50707,7 +50707,7 @@ SINA.lectures["physio-renal-onsite"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-onsite/20.jpg",
+     "src": "files/slides/physio-renal-onsite/20.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 20
     }
@@ -50743,7 +50743,7 @@ SINA.lectures["physio-renal-onsite"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-renal-onsite/18.jpg",
+     "src": "files/slides/physio-renal-onsite/18.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 18
     }
@@ -50779,12 +50779,12 @@ SINA.lectures["physio-renal-onsite"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-onsite/12.jpg",
+     "src": "files/slides/physio-renal-onsite/12.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 12
     },
     {
-     "src": "files/slides/physio-renal-onsite/13.jpg",
+     "src": "files/slides/physio-renal-onsite/13.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 13
     }
@@ -50820,7 +50820,7 @@ SINA.lectures["physio-renal-onsite"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-onsite/13.jpg",
+     "src": "files/slides/physio-renal-onsite/13.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 13
     }
@@ -50861,7 +50861,7 @@ SINA.lectures["physio-renal-onsite"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-onsite/15.jpg",
+     "src": "files/slides/physio-renal-onsite/15.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 15
     }
@@ -50903,7 +50903,7 @@ SINA.lectures["physio-renal-onsite"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-onsite/15.jpg",
+     "src": "files/slides/physio-renal-onsite/15.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 15
     }
@@ -50939,7 +50939,7 @@ SINA.lectures["physio-renal-onsite"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-renal-onsite/15.jpg",
+     "src": "files/slides/physio-renal-onsite/15.webp",
      "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
      "n": 15
     }
@@ -50948,7 +50948,7 @@ SINA.lectures["physio-renal-onsite"] = {
   },
   {
    "q": "A 45-year-old woman has a blood pressure of 175/105 mmHg. Imaging shows a narrowed artery to her left kidney, so pressure in that kidney's afferent arterioles is low. Which hormone pattern is most likely?",
-   "slides": [{"src": "files/slides/physio-renal-onsite/07.jpg", "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)", "n": 7}, {"src": "files/slides/physio-renal-onsite/09.jpg", "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)", "n": 9}],
+   "slides": [{"src": "files/slides/physio-renal-onsite/07.webp", "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)", "n": 7}, {"src": "files/slides/physio-renal-onsite/09.webp", "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)", "n": 9}],
    "options": [
     "Renin high, angiotensin II high, aldosterone high",
     "Renin high, angiotensin II low, aldosterone low",
@@ -51006,7 +51006,7 @@ SINA.lectures["physio-renal-onsite"] = {
   },
   {
    "q": "A 40-year-old man takes a drug that blocks the action of adenosine on the cells of his juxtaglomerular apparatus. His GFR then rises, so more NaCl reaches his macula densa. Which step of the normal response fails, and with what result?",
-   "slides": [{"src": "files/slides/physio-renal-onsite/05.jpg", "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)", "n": 5}],
+   "slides": [{"src": "files/slides/physio-renal-onsite/05.webp", "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)", "n": 5}],
    "options": [
     "The macula densa can no longer sense the NaCl, so its cells release no ATP at all",
     "Renin release rises through the macula densa, and angiotensin II brings GFR back to normal",
@@ -51064,7 +51064,7 @@ SINA.lectures["physio-renal-onsite"] = {
   },
   {
    "q": "Over one hour, a 30-year-old man receives 2 L of isotonic saline by vein, so his plasma volume rises while his plasma osmolarity stays the same. Which responses are expected?",
-   "slides": [{"src": "files/slides/physio-renal-onsite/12.jpg", "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)", "n": 12}, {"src": "files/slides/physio-renal-onsite/20.jpg", "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)", "n": 20}],
+   "slides": [{"src": "files/slides/physio-renal-onsite/12.webp", "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)", "n": 12}, {"src": "files/slides/physio-renal-onsite/20.webp", "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)", "n": 20}],
    "options": [
     "ANP dilates his afferent arterioles and constricts his efferent ones, raising GFR",
     "His vasopressin release rises, since his blood volume is higher",
@@ -51348,7 +51348,7 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/04.jpg",
+     "src": "files/slides/physio-muscle-workshop/04.webp",
      "lec": "Muscle physiology workshop",
      "n": 4
     }
@@ -51384,12 +51384,12 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/08.jpg",
+     "src": "files/slides/physio-muscle-workshop/08.webp",
      "lec": "Muscle physiology workshop",
      "n": 8
     },
     {
-     "src": "files/slides/physio-muscle-workshop/04.jpg",
+     "src": "files/slides/physio-muscle-workshop/04.webp",
      "lec": "Muscle physiology workshop",
      "n": 4
     }
@@ -51432,12 +51432,12 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/10.jpg",
+     "src": "files/slides/physio-muscle-workshop/10.webp",
      "lec": "Muscle physiology workshop",
      "n": 10
     },
     {
-     "src": "files/slides/physio-muscle-workshop/04.jpg",
+     "src": "files/slides/physio-muscle-workshop/04.webp",
      "lec": "Muscle physiology workshop",
      "n": 4
     }
@@ -51473,7 +51473,7 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/12.jpg",
+     "src": "files/slides/physio-muscle-workshop/12.webp",
      "lec": "Muscle physiology workshop",
      "n": 12
     }
@@ -51510,12 +51510,12 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/14.jpg",
+     "src": "files/slides/physio-muscle-workshop/14.webp",
      "lec": "Muscle physiology workshop",
      "n": 14
     },
     {
-     "src": "files/slides/physio-muscle-workshop/04.jpg",
+     "src": "files/slides/physio-muscle-workshop/04.webp",
      "lec": "Muscle physiology workshop",
      "n": 4
     }
@@ -51559,7 +51559,7 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/04.jpg",
+     "src": "files/slides/physio-muscle-workshop/04.webp",
      "lec": "Muscle physiology workshop",
      "n": 4
     }
@@ -51595,7 +51595,7 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/04.jpg",
+     "src": "files/slides/physio-muscle-workshop/04.webp",
      "lec": "Muscle physiology workshop",
      "n": 4
     }
@@ -51631,12 +51631,12 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/04.jpg",
+     "src": "files/slides/physio-muscle-workshop/04.webp",
      "lec": "Muscle physiology workshop",
      "n": 4
     },
     {
-     "src": "files/slides/physio-muscle-workshop/08.jpg",
+     "src": "files/slides/physio-muscle-workshop/08.webp",
      "lec": "Muscle physiology workshop",
      "n": 8
     }
@@ -51647,7 +51647,7 @@ SINA.lectures["physio-muscle-workshop"] = {
    "q": "Comparing electron micrographs of the same sarcomere relaxed and contracted, which changes are seen after contraction?",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/30.jpg",
+     "src": "files/slides/physio-muscle-workshop/30.webp",
      "lec": "Muscle physiology workshop",
      "n": 30
     }
@@ -51716,7 +51716,7 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/38.jpg",
+     "src": "files/slides/physio-muscle-workshop/38.webp",
      "lec": "Muscle physiology workshop",
      "n": 38
     }
@@ -51753,7 +51753,7 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/36.jpg",
+     "src": "files/slides/physio-muscle-workshop/36.webp",
      "lec": "Muscle physiology workshop",
      "n": 36
     }
@@ -51789,7 +51789,7 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/36.jpg",
+     "src": "files/slides/physio-muscle-workshop/36.webp",
      "lec": "Muscle physiology workshop",
      "n": 36
     }
@@ -51833,7 +51833,7 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/36.jpg",
+     "src": "files/slides/physio-muscle-workshop/36.webp",
      "lec": "Muscle physiology workshop",
      "n": 36
     }
@@ -51869,12 +51869,12 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/36.jpg",
+     "src": "files/slides/physio-muscle-workshop/36.webp",
      "lec": "Muscle physiology workshop",
      "n": 36
     },
     {
-     "src": "files/slides/physio-muscle-workshop/34.jpg",
+     "src": "files/slides/physio-muscle-workshop/34.webp",
      "lec": "Muscle physiology workshop",
      "n": 34
     }
@@ -51910,7 +51910,7 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/33.jpg",
+     "src": "files/slides/physio-muscle-workshop/33.webp",
      "lec": "Muscle physiology workshop",
      "n": 33
     }
@@ -51946,7 +51946,7 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/39.jpg",
+     "src": "files/slides/physio-muscle-workshop/39.webp",
      "lec": "Muscle physiology workshop",
      "n": 39
     }
@@ -51982,12 +51982,12 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/39.jpg",
+     "src": "files/slides/physio-muscle-workshop/39.webp",
      "lec": "Muscle physiology workshop",
      "n": 39
     },
     {
-     "src": "files/slides/physio-muscle-workshop/40.jpg",
+     "src": "files/slides/physio-muscle-workshop/40.webp",
      "lec": "Muscle physiology workshop",
      "n": 40
     }
@@ -52023,7 +52023,7 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/40.jpg",
+     "src": "files/slides/physio-muscle-workshop/40.webp",
      "lec": "Muscle physiology workshop",
      "n": 40
     }
@@ -52034,12 +52034,12 @@ SINA.lectures["physio-muscle-workshop"] = {
    "q": "A muscle fibre is stimulated a second time only after it has completely relaxed from the first twitch. What is the second twitch like?",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/40.jpg",
+     "src": "files/slides/physio-muscle-workshop/40.webp",
      "lec": "Muscle physiology workshop",
      "n": 40
     },
     {
-     "src": "files/slides/physio-muscle-workshop/39.jpg",
+     "src": "files/slides/physio-muscle-workshop/39.webp",
      "lec": "Muscle physiology workshop",
      "n": 39
     }
@@ -52100,7 +52100,7 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/38.jpg",
+     "src": "files/slides/physio-muscle-workshop/38.webp",
      "lec": "Muscle physiology workshop",
      "n": 38
     }
@@ -52144,7 +52144,7 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/38.jpg",
+     "src": "files/slides/physio-muscle-workshop/38.webp",
      "lec": "Muscle physiology workshop",
      "n": 38
     }
@@ -52182,7 +52182,7 @@ SINA.lectures["physio-muscle-workshop"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/53.jpg",
+     "src": "files/slides/physio-muscle-workshop/53.webp",
      "lec": "Muscle physiology workshop",
      "n": 53
     }
@@ -52225,7 +52225,7 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/64.jpg",
+     "src": "files/slides/physio-muscle-workshop/64.webp",
      "lec": "Muscle physiology workshop",
      "n": 64
     }
@@ -52269,7 +52269,7 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/67.jpg",
+     "src": "files/slides/physio-muscle-workshop/67.webp",
      "lec": "Muscle physiology workshop",
      "n": 67
     }
@@ -52280,12 +52280,12 @@ SINA.lectures["physio-muscle-workshop"] = {
    "q": "Compared with fast-twitch fibres, slow-twitch fibres:",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/67.jpg",
+     "src": "files/slides/physio-muscle-workshop/67.webp",
      "lec": "Muscle physiology workshop",
      "n": 67
     },
     {
-     "src": "files/slides/physio-muscle-workshop/69.jpg",
+     "src": "files/slides/physio-muscle-workshop/69.webp",
      "lec": "Muscle physiology workshop",
      "n": 69
     }
@@ -52355,12 +52355,12 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/68.jpg",
+     "src": "files/slides/physio-muscle-workshop/68.webp",
      "lec": "Muscle physiology workshop",
      "n": 68
     },
     {
-     "src": "files/slides/physio-muscle-workshop/67.jpg",
+     "src": "files/slides/physio-muscle-workshop/67.webp",
      "lec": "Muscle physiology workshop",
      "n": 67
     }
@@ -52396,7 +52396,7 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/68.jpg",
+     "src": "files/slides/physio-muscle-workshop/68.webp",
      "lec": "Muscle physiology workshop",
      "n": 68
     }
@@ -52432,7 +52432,7 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/69.jpg",
+     "src": "files/slides/physio-muscle-workshop/69.webp",
      "lec": "Muscle physiology workshop",
      "n": 69
     }
@@ -52468,7 +52468,7 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/70.jpg",
+     "src": "files/slides/physio-muscle-workshop/70.webp",
      "lec": "Muscle physiology workshop",
      "n": 70
     }
@@ -52512,7 +52512,7 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/70.jpg",
+     "src": "files/slides/physio-muscle-workshop/70.webp",
      "lec": "Muscle physiology workshop",
      "n": 70
     }
@@ -52548,7 +52548,7 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/70.jpg",
+     "src": "files/slides/physio-muscle-workshop/70.webp",
      "lec": "Muscle physiology workshop",
      "n": 70
     }
@@ -52584,12 +52584,12 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/68.jpg",
+     "src": "files/slides/physio-muscle-workshop/68.webp",
      "lec": "Muscle physiology workshop",
      "n": 68
     },
     {
-     "src": "files/slides/physio-muscle-workshop/73.jpg",
+     "src": "files/slides/physio-muscle-workshop/73.webp",
      "lec": "Muscle physiology workshop",
      "n": 73
     }
@@ -52625,12 +52625,12 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s7",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/74.jpg",
+     "src": "files/slides/physio-muscle-workshop/74.webp",
      "lec": "Muscle physiology workshop",
      "n": 74
     },
     {
-     "src": "files/slides/physio-muscle-workshop/73.jpg",
+     "src": "files/slides/physio-muscle-workshop/73.webp",
      "lec": "Muscle physiology workshop",
      "n": 73
     }
@@ -52666,7 +52666,7 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s7",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/73.jpg",
+     "src": "files/slides/physio-muscle-workshop/73.webp",
      "lec": "Muscle physiology workshop",
      "n": 73
     }
@@ -52702,7 +52702,7 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s7",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/74.jpg",
+     "src": "files/slides/physio-muscle-workshop/74.webp",
      "lec": "Muscle physiology workshop",
      "n": 74
     }
@@ -52746,7 +52746,7 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s7",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/76.jpg",
+     "src": "files/slides/physio-muscle-workshop/76.webp",
      "lec": "Muscle physiology workshop",
      "n": 76
     }
@@ -52782,7 +52782,7 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s7",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/76.jpg",
+     "src": "files/slides/physio-muscle-workshop/76.webp",
      "lec": "Muscle physiology workshop",
      "n": 76
     }
@@ -52818,12 +52818,12 @@ SINA.lectures["physio-muscle-workshop"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/80.jpg",
+     "src": "files/slides/physio-muscle-workshop/80.webp",
      "lec": "Muscle physiology workshop",
      "n": 80
     },
     {
-     "src": "files/slides/physio-muscle-workshop/79.jpg",
+     "src": "files/slides/physio-muscle-workshop/79.webp",
      "lec": "Muscle physiology workshop",
      "n": 79
     }
@@ -52834,7 +52834,7 @@ SINA.lectures["physio-muscle-workshop"] = {
    "q": "A 48-year-old man felt a pop at his elbow while lifting a heavy box, and his biceps brachii no longer works; his brachialis, brachioradialis and triceps are intact. Which findings are expected?",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/04.jpg",
+     "src": "files/slides/physio-muscle-workshop/04.webp",
      "lec": "Muscle physiology workshop",
      "n": 4
     }
@@ -52903,12 +52903,12 @@ SINA.lectures["physio-muscle-workshop"] = {
    "q": "A 19-year-old runs a 400 m race in about 50 seconds. Over the last 100 m his legs burn and he slows sharply, although he started with full glycogen stores. Which explains his fatigue best?",
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/68.jpg",
+     "src": "files/slides/physio-muscle-workshop/68.webp",
      "lec": "Muscle physiology workshop",
      "n": 68
     },
     {
-     "src": "files/slides/physio-muscle-workshop/73.jpg",
+     "src": "files/slides/physio-muscle-workshop/73.webp",
      "lec": "Muscle physiology workshop",
      "n": 73
     }
@@ -53026,7 +53026,7 @@ SINA.lectures["physio-muscle-workshop"] = {
    },
    "slides": [
     {
-     "src": "files/slides/physio-muscle-workshop/70.jpg",
+     "src": "files/slides/physio-muscle-workshop/70.webp",
      "lec": "Muscle physiology workshop",
      "n": 70
     }
@@ -53236,7 +53236,7 @@ SINA.lectures["physio-hearing"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio-hearing/03.jpg",
+     "src": "files/slides/physio-hearing/03.webp",
      "lec": "Physiology of hearing",
      "n": 3
     }
@@ -53266,7 +53266,7 @@ SINA.lectures["physio-hearing"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio-hearing/03.jpg",
+     "src": "files/slides/physio-hearing/03.webp",
      "lec": "Physiology of hearing",
      "n": 3
     }
@@ -53296,7 +53296,7 @@ SINA.lectures["physio-hearing"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio-hearing/04.jpg",
+     "src": "files/slides/physio-hearing/04.webp",
      "lec": "Physiology of hearing",
      "n": 4
     }
@@ -53326,7 +53326,7 @@ SINA.lectures["physio-hearing"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-hearing/05.jpg",
+     "src": "files/slides/physio-hearing/05.webp",
      "lec": "Physiology of hearing",
      "n": 5
     }
@@ -53356,12 +53356,12 @@ SINA.lectures["physio-hearing"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-hearing/05.jpg",
+     "src": "files/slides/physio-hearing/05.webp",
      "lec": "Physiology of hearing",
      "n": 5
     },
     {
-     "src": "files/slides/physio-hearing/06.jpg",
+     "src": "files/slides/physio-hearing/06.webp",
      "lec": "Physiology of hearing",
      "n": 6
     }
@@ -53391,12 +53391,12 @@ SINA.lectures["physio-hearing"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-hearing/05.jpg",
+     "src": "files/slides/physio-hearing/05.webp",
      "lec": "Physiology of hearing",
      "n": 5
     },
     {
-     "src": "files/slides/physio-hearing/06.jpg",
+     "src": "files/slides/physio-hearing/06.webp",
      "lec": "Physiology of hearing",
      "n": 6
     }
@@ -53432,12 +53432,12 @@ SINA.lectures["physio-hearing"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-hearing/05.jpg",
+     "src": "files/slides/physio-hearing/05.webp",
      "lec": "Physiology of hearing",
      "n": 5
     },
     {
-     "src": "files/slides/physio-hearing/06.jpg",
+     "src": "files/slides/physio-hearing/06.webp",
      "lec": "Physiology of hearing",
      "n": 6
     }
@@ -53467,7 +53467,7 @@ SINA.lectures["physio-hearing"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-hearing/07.jpg",
+     "src": "files/slides/physio-hearing/07.webp",
      "lec": "Physiology of hearing",
      "n": 7
     }
@@ -53497,7 +53497,7 @@ SINA.lectures["physio-hearing"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-hearing/07.jpg",
+     "src": "files/slides/physio-hearing/07.webp",
      "lec": "Physiology of hearing",
      "n": 7
     }
@@ -53527,12 +53527,12 @@ SINA.lectures["physio-hearing"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-hearing/05.jpg",
+     "src": "files/slides/physio-hearing/05.webp",
      "lec": "Physiology of hearing",
      "n": 5
     },
     {
-     "src": "files/slides/physio-hearing/07.jpg",
+     "src": "files/slides/physio-hearing/07.webp",
      "lec": "Physiology of hearing",
      "n": 7
     }
@@ -53562,12 +53562,12 @@ SINA.lectures["physio-hearing"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-hearing/08.jpg",
+     "src": "files/slides/physio-hearing/08.webp",
      "lec": "Physiology of hearing",
      "n": 8
     },
     {
-     "src": "files/slides/physio-hearing/09.jpg",
+     "src": "files/slides/physio-hearing/09.webp",
      "lec": "Physiology of hearing",
      "n": 9
     }
@@ -53597,7 +53597,7 @@ SINA.lectures["physio-hearing"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-hearing/08.jpg",
+     "src": "files/slides/physio-hearing/08.webp",
      "lec": "Physiology of hearing",
      "n": 8
     }
@@ -53627,7 +53627,7 @@ SINA.lectures["physio-hearing"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-hearing/08.jpg",
+     "src": "files/slides/physio-hearing/08.webp",
      "lec": "Physiology of hearing",
      "n": 8
     }
@@ -53657,7 +53657,7 @@ SINA.lectures["physio-hearing"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-hearing/08.jpg",
+     "src": "files/slides/physio-hearing/08.webp",
      "lec": "Physiology of hearing",
      "n": 8
     }
@@ -53687,12 +53687,12 @@ SINA.lectures["physio-hearing"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-hearing/08.jpg",
+     "src": "files/slides/physio-hearing/08.webp",
      "lec": "Physiology of hearing",
      "n": 8
     },
     {
-     "src": "files/slides/physio-hearing/09.jpg",
+     "src": "files/slides/physio-hearing/09.webp",
      "lec": "Physiology of hearing",
      "n": 9
     }
@@ -53722,7 +53722,7 @@ SINA.lectures["physio-hearing"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-hearing/10.jpg",
+     "src": "files/slides/physio-hearing/10.webp",
      "lec": "Physiology of hearing",
      "n": 10
     }
@@ -53752,7 +53752,7 @@ SINA.lectures["physio-hearing"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-hearing/10.jpg",
+     "src": "files/slides/physio-hearing/10.webp",
      "lec": "Physiology of hearing",
      "n": 10
     }
@@ -53782,7 +53782,7 @@ SINA.lectures["physio-hearing"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-hearing/11.jpg",
+     "src": "files/slides/physio-hearing/11.webp",
      "lec": "Physiology of hearing",
      "n": 11
     }
@@ -53812,12 +53812,12 @@ SINA.lectures["physio-hearing"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-hearing/11.jpg",
+     "src": "files/slides/physio-hearing/11.webp",
      "lec": "Physiology of hearing",
      "n": 11
     },
     {
-     "src": "files/slides/physio-hearing/13.jpg",
+     "src": "files/slides/physio-hearing/13.webp",
      "lec": "Physiology of hearing",
      "n": 13
     }
@@ -53855,7 +53855,7 @@ SINA.lectures["physio-hearing"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-hearing/11.jpg",
+     "src": "files/slides/physio-hearing/11.webp",
      "lec": "Physiology of hearing",
      "n": 11
     }
@@ -53885,7 +53885,7 @@ SINA.lectures["physio-hearing"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-hearing/12.jpg",
+     "src": "files/slides/physio-hearing/12.webp",
      "lec": "Physiology of hearing",
      "n": 12
     }
@@ -53915,7 +53915,7 @@ SINA.lectures["physio-hearing"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-hearing/12.jpg",
+     "src": "files/slides/physio-hearing/12.webp",
      "lec": "Physiology of hearing",
      "n": 12
     }
@@ -53945,7 +53945,7 @@ SINA.lectures["physio-hearing"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-hearing/12.jpg",
+     "src": "files/slides/physio-hearing/12.webp",
      "lec": "Physiology of hearing",
      "n": 12
     }
@@ -53975,7 +53975,7 @@ SINA.lectures["physio-hearing"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-hearing/13.jpg",
+     "src": "files/slides/physio-hearing/13.webp",
      "lec": "Physiology of hearing",
      "n": 13
     }
@@ -54005,7 +54005,7 @@ SINA.lectures["physio-hearing"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-hearing/13.jpg",
+     "src": "files/slides/physio-hearing/13.webp",
      "lec": "Physiology of hearing",
      "n": 13
     }
@@ -54035,7 +54035,7 @@ SINA.lectures["physio-hearing"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-hearing/13.jpg",
+     "src": "files/slides/physio-hearing/13.webp",
      "lec": "Physiology of hearing",
      "n": 13
     }
@@ -54064,7 +54064,7 @@ SINA.lectures["physio-hearing"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-hearing/13.jpg",
+     "src": "files/slides/physio-hearing/13.webp",
      "lec": "Physiology of hearing",
      "n": 13
     }
@@ -54094,7 +54094,7 @@ SINA.lectures["physio-hearing"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio-hearing/04.jpg",
+     "src": "files/slides/physio-hearing/04.webp",
      "lec": "Physiology of hearing",
      "n": 4
     }
@@ -54129,7 +54129,7 @@ SINA.lectures["physio-hearing"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-hearing/12.jpg",
+     "src": "files/slides/physio-hearing/12.webp",
      "lec": "Physiology of hearing",
      "n": 12
     }
@@ -54290,17 +54290,17 @@ SINA.lectures["physio-bioen-onsite"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-onsite/36.jpg",
+     "src": "files/slides/physio-bioen-onsite/36.webp",
      "lec": "Bioenergetics 7",
      "n": 36
     },
     {
-     "src": "files/slides/physio-bioen-onsite/38.jpg",
+     "src": "files/slides/physio-bioen-onsite/38.webp",
      "lec": "Bioenergetics 7",
      "n": 38
     },
     {
-     "src": "files/slides/physio-bioen-onsite/40.jpg",
+     "src": "files/slides/physio-bioen-onsite/40.webp",
      "lec": "Bioenergetics 7",
      "n": 40
     }
@@ -54334,17 +54334,17 @@ SINA.lectures["physio-bioen-onsite"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-onsite/38.jpg",
+     "src": "files/slides/physio-bioen-onsite/38.webp",
      "lec": "Bioenergetics 7",
      "n": 38
     },
     {
-     "src": "files/slides/physio-bioen-onsite/41.jpg",
+     "src": "files/slides/physio-bioen-onsite/41.webp",
      "lec": "Bioenergetics 7",
      "n": 41
     },
     {
-     "src": "files/slides/physio-bioen-onsite/42.jpg",
+     "src": "files/slides/physio-bioen-onsite/42.webp",
      "lec": "Bioenergetics 7",
      "n": 42
     }
@@ -54378,12 +54378,12 @@ SINA.lectures["physio-bioen-onsite"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-onsite/43.jpg",
+     "src": "files/slides/physio-bioen-onsite/43.webp",
      "lec": "Bioenergetics 7",
      "n": 43
     },
     {
-     "src": "files/slides/physio-bioen-onsite/44.jpg",
+     "src": "files/slides/physio-bioen-onsite/44.webp",
      "lec": "Bioenergetics 7",
      "n": 44
     }
@@ -54418,17 +54418,17 @@ SINA.lectures["physio-bioen-onsite"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-onsite/45.jpg",
+     "src": "files/slides/physio-bioen-onsite/45.webp",
      "lec": "Bioenergetics 7",
      "n": 45
     },
     {
-     "src": "files/slides/physio-bioen-onsite/46.jpg",
+     "src": "files/slides/physio-bioen-onsite/46.webp",
      "lec": "Bioenergetics 7",
      "n": 46
     },
     {
-     "src": "files/slides/physio-bioen-onsite/47.jpg",
+     "src": "files/slides/physio-bioen-onsite/47.webp",
      "lec": "Bioenergetics 7",
      "n": 47
     }
@@ -54463,17 +54463,17 @@ SINA.lectures["physio-bioen-onsite"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-onsite/48.jpg",
+     "src": "files/slides/physio-bioen-onsite/48.webp",
      "lec": "Bioenergetics 7",
      "n": 48
     },
     {
-     "src": "files/slides/physio-bioen-onsite/51.jpg",
+     "src": "files/slides/physio-bioen-onsite/51.webp",
      "lec": "Bioenergetics 7",
      "n": 51
     },
     {
-     "src": "files/slides/physio-bioen-onsite/52.jpg",
+     "src": "files/slides/physio-bioen-onsite/52.webp",
      "lec": "Bioenergetics 7",
      "n": 52
     }
@@ -54508,17 +54508,17 @@ SINA.lectures["physio-bioen-onsite"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-onsite/53.jpg",
+     "src": "files/slides/physio-bioen-onsite/53.webp",
      "lec": "Bioenergetics 7",
      "n": 53
     },
     {
-     "src": "files/slides/physio-bioen-onsite/54.jpg",
+     "src": "files/slides/physio-bioen-onsite/54.webp",
      "lec": "Bioenergetics 7",
      "n": 54
     },
     {
-     "src": "files/slides/physio-bioen-onsite/55.jpg",
+     "src": "files/slides/physio-bioen-onsite/55.webp",
      "lec": "Bioenergetics 7",
      "n": 55
     }
@@ -54553,17 +54553,17 @@ SINA.lectures["physio-bioen-onsite"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-onsite/56.jpg",
+     "src": "files/slides/physio-bioen-onsite/56.webp",
      "lec": "Bioenergetics 7",
      "n": 56
     },
     {
-     "src": "files/slides/physio-bioen-onsite/58.jpg",
+     "src": "files/slides/physio-bioen-onsite/58.webp",
      "lec": "Bioenergetics 7",
      "n": 58
     },
     {
-     "src": "files/slides/physio-bioen-onsite/60.jpg",
+     "src": "files/slides/physio-bioen-onsite/60.webp",
      "lec": "Bioenergetics 7",
      "n": 60
     }
@@ -54597,17 +54597,17 @@ SINA.lectures["physio-bioen-onsite"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-onsite/59.jpg",
+     "src": "files/slides/physio-bioen-onsite/59.webp",
      "lec": "Bioenergetics 7",
      "n": 59
     },
     {
-     "src": "files/slides/physio-bioen-onsite/61.jpg",
+     "src": "files/slides/physio-bioen-onsite/61.webp",
      "lec": "Bioenergetics 7",
      "n": 61
     },
     {
-     "src": "files/slides/physio-bioen-onsite/63.jpg",
+     "src": "files/slides/physio-bioen-onsite/63.webp",
      "lec": "Bioenergetics 7",
      "n": 63
     }
@@ -54642,17 +54642,17 @@ SINA.lectures["physio-bioen-onsite"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-onsite/64.jpg",
+     "src": "files/slides/physio-bioen-onsite/64.webp",
      "lec": "Bioenergetics 7",
      "n": 64
     },
     {
-     "src": "files/slides/physio-bioen-onsite/66.jpg",
+     "src": "files/slides/physio-bioen-onsite/66.webp",
      "lec": "Bioenergetics 7",
      "n": 66
     },
     {
-     "src": "files/slides/physio-bioen-onsite/67.jpg",
+     "src": "files/slides/physio-bioen-onsite/67.webp",
      "lec": "Bioenergetics 7",
      "n": 67
     }
@@ -54686,17 +54686,17 @@ SINA.lectures["physio-bioen-onsite"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-onsite/68.jpg",
+     "src": "files/slides/physio-bioen-onsite/68.webp",
      "lec": "Bioenergetics 7",
      "n": 68
     },
     {
-     "src": "files/slides/physio-bioen-onsite/69.jpg",
+     "src": "files/slides/physio-bioen-onsite/69.webp",
      "lec": "Bioenergetics 7",
      "n": 69
     },
     {
-     "src": "files/slides/physio-bioen-onsite/70.jpg",
+     "src": "files/slides/physio-bioen-onsite/70.webp",
      "lec": "Bioenergetics 7",
      "n": 70
     }
@@ -54726,17 +54726,17 @@ SINA.lectures["physio-bioen-onsite"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-onsite/21.jpg",
+     "src": "files/slides/physio-bioen-onsite/21.webp",
      "lec": "Bioenergetics 7",
      "n": 21
     },
     {
-     "src": "files/slides/physio-bioen-onsite/31.jpg",
+     "src": "files/slides/physio-bioen-onsite/31.webp",
      "lec": "Bioenergetics 7",
      "n": 31
     },
     {
-     "src": "files/slides/physio-bioen-onsite/32.jpg",
+     "src": "files/slides/physio-bioen-onsite/32.webp",
      "lec": "Bioenergetics 7",
      "n": 32
     }
@@ -54766,12 +54766,12 @@ SINA.lectures["physio-bioen-onsite"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-onsite/18.jpg",
+     "src": "files/slides/physio-bioen-onsite/18.webp",
      "lec": "Bioenergetics 7",
      "n": 18
     },
     {
-     "src": "files/slides/physio-bioen-onsite/21.jpg",
+     "src": "files/slides/physio-bioen-onsite/21.webp",
      "lec": "Bioenergetics 7",
      "n": 21
     }
@@ -54801,7 +54801,7 @@ SINA.lectures["physio-bioen-onsite"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-onsite/18.jpg",
+     "src": "files/slides/physio-bioen-onsite/18.webp",
      "lec": "Bioenergetics 7",
      "n": 18
     }
@@ -54831,17 +54831,17 @@ SINA.lectures["physio-bioen-onsite"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-onsite/17.jpg",
+     "src": "files/slides/physio-bioen-onsite/17.webp",
      "lec": "Bioenergetics 7",
      "n": 17
     },
     {
-     "src": "files/slides/physio-bioen-onsite/18.jpg",
+     "src": "files/slides/physio-bioen-onsite/18.webp",
      "lec": "Bioenergetics 7",
      "n": 18
     },
     {
-     "src": "files/slides/physio-bioen-onsite/19.jpg",
+     "src": "files/slides/physio-bioen-onsite/19.webp",
      "lec": "Bioenergetics 7",
      "n": 19
     }
@@ -54871,7 +54871,7 @@ SINA.lectures["physio-bioen-onsite"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-onsite/08.jpg",
+     "src": "files/slides/physio-bioen-onsite/08.webp",
      "lec": "Bioenergetics 7",
      "n": 8
     }
@@ -54901,12 +54901,12 @@ SINA.lectures["physio-bioen-onsite"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-onsite/14.jpg",
+     "src": "files/slides/physio-bioen-onsite/14.webp",
      "lec": "Bioenergetics 7",
      "n": 14
     },
     {
-     "src": "files/slides/physio-bioen-onsite/35.jpg",
+     "src": "files/slides/physio-bioen-onsite/35.webp",
      "lec": "Bioenergetics 7",
      "n": 35
     }
@@ -54936,22 +54936,22 @@ SINA.lectures["physio-bioen-onsite"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-onsite/10.jpg",
+     "src": "files/slides/physio-bioen-onsite/10.webp",
      "lec": "Bioenergetics 7",
      "n": 10
     },
     {
-     "src": "files/slides/physio-bioen-onsite/11.jpg",
+     "src": "files/slides/physio-bioen-onsite/11.webp",
      "lec": "Bioenergetics 7",
      "n": 11
     },
     {
-     "src": "files/slides/physio-bioen-onsite/12.jpg",
+     "src": "files/slides/physio-bioen-onsite/12.webp",
      "lec": "Bioenergetics 7",
      "n": 12
     },
     {
-     "src": "files/slides/physio-bioen-onsite/13.jpg",
+     "src": "files/slides/physio-bioen-onsite/13.webp",
      "lec": "Bioenergetics 7",
      "n": 13
     }
@@ -54981,12 +54981,12 @@ SINA.lectures["physio-bioen-onsite"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-onsite/26.jpg",
+     "src": "files/slides/physio-bioen-onsite/26.webp",
      "lec": "Bioenergetics 7",
      "n": 26
     },
     {
-     "src": "files/slides/physio-bioen-onsite/28.jpg",
+     "src": "files/slides/physio-bioen-onsite/28.webp",
      "lec": "Bioenergetics 7",
      "n": 28
     }
@@ -55016,12 +55016,12 @@ SINA.lectures["physio-bioen-onsite"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-onsite/26.jpg",
+     "src": "files/slides/physio-bioen-onsite/26.webp",
      "lec": "Bioenergetics 7",
      "n": 26
     },
     {
-     "src": "files/slides/physio-bioen-onsite/28.jpg",
+     "src": "files/slides/physio-bioen-onsite/28.webp",
      "lec": "Bioenergetics 7",
      "n": 28
     }
@@ -55051,17 +55051,17 @@ SINA.lectures["physio-bioen-onsite"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-onsite/21.jpg",
+     "src": "files/slides/physio-bioen-onsite/21.webp",
      "lec": "Bioenergetics 7",
      "n": 21
     },
     {
-     "src": "files/slides/physio-bioen-onsite/22.jpg",
+     "src": "files/slides/physio-bioen-onsite/22.webp",
      "lec": "Bioenergetics 7",
      "n": 22
     },
     {
-     "src": "files/slides/physio-bioen-onsite/23.jpg",
+     "src": "files/slides/physio-bioen-onsite/23.webp",
      "lec": "Bioenergetics 7",
      "n": 23
     }
@@ -55091,7 +55091,7 @@ SINA.lectures["physio-bioen-onsite"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-onsite/34.jpg",
+     "src": "files/slides/physio-bioen-onsite/34.webp",
      "lec": "Bioenergetics 7",
      "n": 34
     }
@@ -55121,7 +55121,7 @@ SINA.lectures["physio-bioen-onsite"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-onsite/69.jpg",
+     "src": "files/slides/physio-bioen-onsite/69.webp",
      "lec": "Bioenergetics 7",
      "n": 69
     }
@@ -55151,7 +55151,7 @@ SINA.lectures["physio-bioen-onsite"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/physio-bioen-onsite/59.jpg",
+     "src": "files/slides/physio-bioen-onsite/59.webp",
      "lec": "Bioenergetics 7",
      "n": 59
     }

@@ -27,27 +27,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/22.jpg",
+      "src": "files/slides/biochem-preanalytical/22.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 22
      },
      {
-      "src": "files/slides/biochem-preanalytical/27.jpg",
+      "src": "files/slides/biochem-preanalytical/27.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 27
      },
      {
-      "src": "files/slides/biochem-preanalytical/26.jpg",
+      "src": "files/slides/biochem-preanalytical/26.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 26
      },
      {
-      "src": "files/slides/biochem-tutorial-1/02.jpg",
+      "src": "files/slides/biochem-tutorial-1/02.webp",
       "lec": "Tutorial 1: preanalytical phase",
       "n": 2
      },
      {
-      "src": "files/slides/biochem-steroids/38.jpg",
+      "src": "files/slides/biochem-steroids/38.webp",
       "lec": "Steroid hormones",
       "n": 38
      }
@@ -90,32 +90,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/23.jpg",
+      "src": "files/slides/biochem-preanalytical/23.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 23
      },
      {
-      "src": "files/slides/biochem-preanalytical/24.jpg",
+      "src": "files/slides/biochem-preanalytical/24.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 24
      },
      {
-      "src": "files/slides/biochem-preanalytical/22.jpg",
+      "src": "files/slides/biochem-preanalytical/22.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 22
      },
      {
-      "src": "files/slides/biochem-preanalytical/30.jpg",
+      "src": "files/slides/biochem-preanalytical/30.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 30
      },
      {
-      "src": "files/slides/biochem-preanalytical/54.jpg",
+      "src": "files/slides/biochem-preanalytical/54.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 54
      },
      {
-      "src": "files/slides/biochem-tutorial-1/02.jpg",
+      "src": "files/slides/biochem-tutorial-1/02.webp",
       "lec": "Tutorial 1: preanalytical phase",
       "n": 2
      }
@@ -152,27 +152,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/58.jpg",
+      "src": "files/slides/biochem-preanalytical/58.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 58
      },
      {
-      "src": "files/slides/biochem-preanalytical/59.jpg",
+      "src": "files/slides/biochem-preanalytical/59.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 59
      },
      {
-      "src": "files/slides/biochem-hepatic/21.jpg",
+      "src": "files/slides/biochem-hepatic/21.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 21
      },
      {
-      "src": "files/slides/biochem-hepatic/23.jpg",
+      "src": "files/slides/biochem-hepatic/23.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 23
      },
      {
-      "src": "files/slides/biochem-tutorial-1/05.jpg",
+      "src": "files/slides/biochem-tutorial-1/05.webp",
       "lec": "Tutorial 1: preanalytical phase",
       "n": 5
      }
@@ -209,32 +209,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-tutorial-2/06.jpg",
+      "src": "files/slides/biochem-tutorial-2/06.webp",
       "lec": "Tutorial 2: thyroid hormones",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-tutorial-2/10.jpg",
+      "src": "files/slides/biochem-tutorial-2/10.webp",
       "lec": "Tutorial 2: thyroid hormones",
       "n": 10
      },
      {
-      "src": "files/slides/biochem-thyroid/24.jpg",
+      "src": "files/slides/biochem-thyroid/24.webp",
       "lec": "Thyroid hormones",
       "n": 24
      },
      {
-      "src": "files/slides/biochem-thyroid/26.jpg",
+      "src": "files/slides/biochem-thyroid/26.webp",
       "lec": "Thyroid hormones",
       "n": 26
      },
      {
-      "src": "files/slides/biochem-thyroid/17.jpg",
+      "src": "files/slides/biochem-thyroid/17.webp",
       "lec": "Thyroid hormones",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-thyroid/23.jpg",
+      "src": "files/slides/biochem-thyroid/23.webp",
       "lec": "Thyroid hormones",
       "n": 23
      }
@@ -277,32 +277,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-tutorial-2/09.jpg",
+      "src": "files/slides/biochem-tutorial-2/09.webp",
       "lec": "Tutorial 2: thyroid hormones",
       "n": 9
      },
      {
-      "src": "files/slides/biochem-tutorial-2/10.jpg",
+      "src": "files/slides/biochem-tutorial-2/10.webp",
       "lec": "Tutorial 2: thyroid hormones",
       "n": 10
      },
      {
-      "src": "files/slides/biochem-thyroid/30.jpg",
+      "src": "files/slides/biochem-thyroid/30.webp",
       "lec": "Thyroid hormones",
       "n": 30
      },
      {
-      "src": "files/slides/biochem-thyroid/34.jpg",
+      "src": "files/slides/biochem-thyroid/34.webp",
       "lec": "Thyroid hormones",
       "n": 34
      },
      {
-      "src": "files/slides/biochem-thyroid/36.jpg",
+      "src": "files/slides/biochem-thyroid/36.webp",
       "lec": "Thyroid hormones",
       "n": 36
      },
      {
-      "src": "files/slides/biochem-tutorial-2/03.jpg",
+      "src": "files/slides/biochem-tutorial-2/03.webp",
       "lec": "Tutorial 2: thyroid hormones",
       "n": 3
      }
@@ -345,22 +345,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/23.jpg",
+      "src": "files/slides/biochem-thyroid/23.webp",
       "lec": "Thyroid hormones",
       "n": 23
      },
      {
-      "src": "files/slides/biochem-tutorial-2/06.jpg",
+      "src": "files/slides/biochem-tutorial-2/06.webp",
       "lec": "Tutorial 2: thyroid hormones",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-thyroid/26.jpg",
+      "src": "files/slides/biochem-thyroid/26.webp",
       "lec": "Thyroid hormones",
       "n": 26
      },
      {
-      "src": "files/slides/biochem-thyroid/17.jpg",
+      "src": "files/slides/biochem-thyroid/17.webp",
       "lec": "Thyroid hormones",
       "n": 17
      }
@@ -403,27 +403,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/23.jpg",
+      "src": "files/slides/biochem-thyroid/23.webp",
       "lec": "Thyroid hormones",
       "n": 23
      },
      {
-      "src": "files/slides/biochem-tutorial-2/08.jpg",
+      "src": "files/slides/biochem-tutorial-2/08.webp",
       "lec": "Tutorial 2: thyroid hormones",
       "n": 8
      },
      {
-      "src": "files/slides/biochem-tutorial-2/07.jpg",
+      "src": "files/slides/biochem-tutorial-2/07.webp",
       "lec": "Tutorial 2: thyroid hormones",
       "n": 7
      },
      {
-      "src": "files/slides/biochem-thyroid/35.jpg",
+      "src": "files/slides/biochem-thyroid/35.webp",
       "lec": "Thyroid hormones",
       "n": 35
      },
      {
-      "src": "files/slides/biochem-thyroid/17.jpg",
+      "src": "files/slides/biochem-thyroid/17.webp",
       "lec": "Thyroid hormones",
       "n": 17
      }
@@ -466,27 +466,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-tutorial-2/02.jpg",
+      "src": "files/slides/biochem-tutorial-2/02.webp",
       "lec": "Tutorial 2: thyroid hormones",
       "n": 2
      },
      {
-      "src": "files/slides/biochem-tutorial-2/03.jpg",
+      "src": "files/slides/biochem-tutorial-2/03.webp",
       "lec": "Tutorial 2: thyroid hormones",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-tutorial-2/04.jpg",
+      "src": "files/slides/biochem-tutorial-2/04.webp",
       "lec": "Tutorial 2: thyroid hormones",
       "n": 4
      },
      {
-      "src": "files/slides/biochem-thyroid/17.jpg",
+      "src": "files/slides/biochem-thyroid/17.webp",
       "lec": "Thyroid hormones",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-thyroid/35.jpg",
+      "src": "files/slides/biochem-thyroid/35.webp",
       "lec": "Thyroid hormones",
       "n": 35
      }
@@ -522,27 +522,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/27.jpg",
+      "src": "files/slides/biochem-thyroid/27.webp",
       "lec": "Thyroid hormones",
       "n": 27
      },
      {
-      "src": "files/slides/biochem-thyroid/17.jpg",
+      "src": "files/slides/biochem-thyroid/17.webp",
       "lec": "Thyroid hormones",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-thyroid/36.jpg",
+      "src": "files/slides/biochem-thyroid/36.webp",
       "lec": "Thyroid hormones",
       "n": 36
      },
      {
-      "src": "files/slides/biochem-thyroid/24.jpg",
+      "src": "files/slides/biochem-thyroid/24.webp",
       "lec": "Thyroid hormones",
       "n": 24
      },
      {
-      "src": "files/slides/biochem-thyroid/35.jpg",
+      "src": "files/slides/biochem-thyroid/35.webp",
       "lec": "Thyroid hormones",
       "n": 35
      }
@@ -585,27 +585,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-tutorial-3/02.jpg",
+      "src": "files/slides/biochem-tutorial-3/02.webp",
       "lec": "Tutorial 3: steroid hormones",
       "n": 2
      },
      {
-      "src": "files/slides/biochem-tutorial-3/03.jpg",
+      "src": "files/slides/biochem-tutorial-3/03.webp",
       "lec": "Tutorial 3: steroid hormones",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-steroids/42.jpg",
+      "src": "files/slides/biochem-steroids/42.webp",
       "lec": "Steroid hormones",
       "n": 42
      },
      {
-      "src": "files/slides/biochem-steroids/62.jpg",
+      "src": "files/slides/biochem-steroids/62.webp",
       "lec": "Steroid hormones",
       "n": 62
      },
      {
-      "src": "files/slides/biochem-steroids/53.jpg",
+      "src": "files/slides/biochem-steroids/53.webp",
       "lec": "Steroid hormones",
       "n": 53
      }
@@ -648,32 +648,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-tutorial-3/08.jpg",
+      "src": "files/slides/biochem-tutorial-3/08.webp",
       "lec": "Tutorial 3: steroid hormones",
       "n": 8
      },
      {
-      "src": "files/slides/biochem-tutorial-3/09.jpg",
+      "src": "files/slides/biochem-tutorial-3/09.webp",
       "lec": "Tutorial 3: steroid hormones",
       "n": 9
      },
      {
-      "src": "files/slides/biochem-steroids/53.jpg",
+      "src": "files/slides/biochem-steroids/53.webp",
       "lec": "Steroid hormones",
       "n": 53
      },
      {
-      "src": "files/slides/biochem-steroids/51.jpg",
+      "src": "files/slides/biochem-steroids/51.webp",
       "lec": "Steroid hormones",
       "n": 51
      },
      {
-      "src": "files/slides/biochem-steroids/52.jpg",
+      "src": "files/slides/biochem-steroids/52.webp",
       "lec": "Steroid hormones",
       "n": 52
      },
      {
-      "src": "files/slides/biochem-steroids/45.jpg",
+      "src": "files/slides/biochem-steroids/45.webp",
       "lec": "Steroid hormones",
       "n": 45
      }
@@ -716,22 +716,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/44.jpg",
+      "src": "files/slides/biochem-steroids/44.webp",
       "lec": "Steroid hormones",
       "n": 44
      },
      {
-      "src": "files/slides/biochem-tutorial-3/08.jpg",
+      "src": "files/slides/biochem-tutorial-3/08.webp",
       "lec": "Tutorial 3: steroid hormones",
       "n": 8
      },
      {
-      "src": "files/slides/biochem-water/17.jpg",
+      "src": "files/slides/biochem-water/17.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-water/30.jpg",
+      "src": "files/slides/biochem-water/30.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 30
      }
@@ -774,22 +774,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/36.jpg",
+      "src": "files/slides/biochem-steroids/36.webp",
       "lec": "Steroid hormones",
       "n": 36
      },
      {
-      "src": "files/slides/biochem-steroids/37.jpg",
+      "src": "files/slides/biochem-steroids/37.webp",
       "lec": "Steroid hormones",
       "n": 37
      },
      {
-      "src": "files/slides/biochem-tutorial-3/17.jpg",
+      "src": "files/slides/biochem-tutorial-3/17.webp",
       "lec": "Tutorial 3: steroid hormones",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-tutorial-3/18.jpg",
+      "src": "files/slides/biochem-tutorial-3/18.webp",
       "lec": "Tutorial 3: steroid hormones",
       "n": 18
      }
@@ -826,22 +826,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-tutorial-4/13.jpg",
+      "src": "files/slides/biochem-tutorial-4/13.webp",
       "lec": "Tutorial 4: serum proteins",
       "n": 13
      },
      {
-      "src": "files/slides/biochem-spe/27.jpg",
+      "src": "files/slides/biochem-spe/27.webp",
       "lec": "Serum protein electrophoresis",
       "n": 27
      },
      {
-      "src": "files/slides/biochem-spe/28.jpg",
+      "src": "files/slides/biochem-spe/28.webp",
       "lec": "Serum protein electrophoresis",
       "n": 28
      },
      {
-      "src": "files/slides/biochem-spe/29.jpg",
+      "src": "files/slides/biochem-spe/29.webp",
       "lec": "Serum protein electrophoresis",
       "n": 29
      }
@@ -884,22 +884,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-spe/03.jpg",
+      "src": "files/slides/biochem-spe/03.webp",
       "lec": "Serum protein electrophoresis",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-spe/27.jpg",
+      "src": "files/slides/biochem-spe/27.webp",
       "lec": "Serum protein electrophoresis",
       "n": 27
      },
      {
-      "src": "files/slides/biochem-spe/22.jpg",
+      "src": "files/slides/biochem-spe/22.webp",
       "lec": "Serum protein electrophoresis",
       "n": 22
      },
      {
-      "src": "files/slides/biochem-tutorial-4/13.jpg",
+      "src": "files/slides/biochem-tutorial-4/13.webp",
       "lec": "Tutorial 4: serum proteins",
       "n": 13
      }
@@ -942,27 +942,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-tutorial-4/06.jpg",
+      "src": "files/slides/biochem-tutorial-4/06.webp",
       "lec": "Tutorial 4: serum proteins",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-tutorial-4/07.jpg",
+      "src": "files/slides/biochem-tutorial-4/07.webp",
       "lec": "Tutorial 4: serum proteins",
       "n": 7
      },
      {
-      "src": "files/slides/biochem-spe/24.jpg",
+      "src": "files/slides/biochem-spe/24.webp",
       "lec": "Serum protein electrophoresis",
       "n": 24
      },
      {
-      "src": "files/slides/biochem-tutorial-4/03.jpg",
+      "src": "files/slides/biochem-tutorial-4/03.webp",
       "lec": "Tutorial 4: serum proteins",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-tutorial-4/05.jpg",
+      "src": "files/slides/biochem-tutorial-4/05.webp",
       "lec": "Tutorial 4: serum proteins",
       "n": 5
      }
@@ -999,22 +999,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/35.jpg",
+      "src": "files/slides/biochem-hepatic/35.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 35
      },
      {
-      "src": "files/slides/biochem-hepatic/36.jpg",
+      "src": "files/slides/biochem-hepatic/36.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 36
      },
      {
-      "src": "files/slides/biochem-tutorial-6/12.jpg",
+      "src": "files/slides/biochem-tutorial-6/12.webp",
       "lec": "Tutorial 6: liver and kidney exploration",
       "n": 12
      },
      {
-      "src": "files/slides/biochem-tutorial-6/13.jpg",
+      "src": "files/slides/biochem-tutorial-6/13.webp",
       "lec": "Tutorial 6: liver and kidney exploration",
       "n": 13
      }
@@ -1058,32 +1058,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-tutorial-6/20.jpg",
+      "src": "files/slides/biochem-tutorial-6/20.webp",
       "lec": "Tutorial 6: liver and kidney exploration",
       "n": 20
      },
      {
-      "src": "files/slides/biochem-tutorial-6/21.jpg",
+      "src": "files/slides/biochem-tutorial-6/21.webp",
       "lec": "Tutorial 6: liver and kidney exploration",
       "n": 21
      },
      {
-      "src": "files/slides/biochem-renal/19.jpg",
+      "src": "files/slides/biochem-renal/19.webp",
       "lec": "Renal biochemical exploration",
       "n": 19
      },
      {
-      "src": "files/slides/biochem-renal/17.jpg",
+      "src": "files/slides/biochem-renal/17.webp",
       "lec": "Renal biochemical exploration",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-renal/21.jpg",
+      "src": "files/slides/biochem-renal/21.webp",
       "lec": "Renal biochemical exploration",
       "n": 21
      },
      {
-      "src": "files/slides/biochem-acid-base/24.jpg",
+      "src": "files/slides/biochem-acid-base/24.webp",
       "lec": "Acid-base balance",
       "n": 24
      }
@@ -1119,12 +1119,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-water/23.jpg",
+      "src": "files/slides/biochem-water/23.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 23
      },
      {
-      "src": "files/slides/biochem-water/22.jpg",
+      "src": "files/slides/biochem-water/22.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 22
      }
@@ -1167,22 +1167,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-renal/23.jpg",
+      "src": "files/slides/biochem-renal/23.webp",
       "lec": "Renal biochemical exploration",
       "n": 23
      },
      {
-      "src": "files/slides/biochem-water/21.jpg",
+      "src": "files/slides/biochem-water/21.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 21
      },
      {
-      "src": "files/slides/biochem-water/30.jpg",
+      "src": "files/slides/biochem-water/30.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 30
      },
      {
-      "src": "files/slides/biochem-water/14.jpg",
+      "src": "files/slides/biochem-water/14.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 14
      }
@@ -1225,22 +1225,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-water/27.jpg",
+      "src": "files/slides/biochem-water/27.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 27
      },
      {
-      "src": "files/slides/biochem-tutorial-6/19.jpg",
+      "src": "files/slides/biochem-tutorial-6/19.webp",
       "lec": "Tutorial 6: liver and kidney exploration",
       "n": 19
      },
      {
-      "src": "files/slides/biochem-renal/10.jpg",
+      "src": "files/slides/biochem-renal/10.webp",
       "lec": "Renal biochemical exploration",
       "n": 10
      },
      {
-      "src": "files/slides/biochem-water/28.jpg",
+      "src": "files/slides/biochem-water/28.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 28
      }
@@ -1283,27 +1283,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/05.jpg",
+      "src": "files/slides/biochem-cardiac/05.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 5
      },
      {
-      "src": "files/slides/biochem-cardiac/04.jpg",
+      "src": "files/slides/biochem-cardiac/04.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 4
      },
      {
-      "src": "files/slides/biochem-cardiac/07.jpg",
+      "src": "files/slides/biochem-cardiac/07.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 7
      },
      {
-      "src": "files/slides/biochem-hepatic/23.jpg",
+      "src": "files/slides/biochem-hepatic/23.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 23
      },
      {
-      "src": "files/slides/biochem-hepatic/22.jpg",
+      "src": "files/slides/biochem-hepatic/22.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 22
      }
@@ -1345,12 +1345,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/08.jpg",
+      "src": "files/slides/biochem-cardiac/08.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 8
      },
      {
-      "src": "files/slides/biochem-cardiac/06.jpg",
+      "src": "files/slides/biochem-cardiac/06.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 6
      }
@@ -1386,22 +1386,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/11.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/11.webp",
       "lec": "Adrenal medulla hormones",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/12.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/12.webp",
       "lec": "Adrenal medulla hormones",
       "n": 12
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/17.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/17.webp",
       "lec": "Adrenal medulla hormones",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/19.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/19.webp",
       "lec": "Adrenal medulla hormones",
       "n": 19
      }
@@ -1443,17 +1443,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/14.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/14.webp",
       "lec": "Adrenal medulla hormones",
       "n": 14
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/15.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/15.webp",
       "lec": "Adrenal medulla hormones",
       "n": 15
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/17.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/17.webp",
       "lec": "Adrenal medulla hormones",
       "n": 17
      }
@@ -1495,17 +1495,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/19.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/19.webp",
       "lec": "Adrenal medulla hormones",
       "n": 19
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/17.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/17.webp",
       "lec": "Adrenal medulla hormones",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/14.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/14.webp",
       "lec": "Adrenal medulla hormones",
       "n": 14
      }
@@ -1547,32 +1547,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/06.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/06.webp",
       "lec": "Adrenal medulla hormones",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/12.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/12.webp",
       "lec": "Adrenal medulla hormones",
       "n": 12
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/10.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/10.webp",
       "lec": "Adrenal medulla hormones",
       "n": 10
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/13.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/13.webp",
       "lec": "Adrenal medulla hormones",
       "n": 13
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/07.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/07.webp",
       "lec": "Adrenal medulla hormones",
       "n": 7
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/08.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/08.webp",
       "lec": "Adrenal medulla hormones",
       "n": 8
      }
@@ -1608,22 +1608,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/19.jpg",
+      "src": "files/slides/biochem-calcium/19.webp",
       "lec": "Calcium-phosphate balance",
       "n": 19
      },
      {
-      "src": "files/slides/biochem-calcium/16.jpg",
+      "src": "files/slides/biochem-calcium/16.webp",
       "lec": "Calcium-phosphate balance",
       "n": 16
      },
      {
-      "src": "files/slides/biochem-calcium/18.jpg",
+      "src": "files/slides/biochem-calcium/18.webp",
       "lec": "Calcium-phosphate balance",
       "n": 18
      },
      {
-      "src": "files/slides/biochem-thyroid/36.jpg",
+      "src": "files/slides/biochem-thyroid/36.webp",
       "lec": "Thyroid hormones",
       "n": 36
      }
@@ -1665,22 +1665,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/16.jpg",
+      "src": "files/slides/biochem-calcium/16.webp",
       "lec": "Calcium-phosphate balance",
       "n": 16
      },
      {
-      "src": "files/slides/biochem-calcium/17.jpg",
+      "src": "files/slides/biochem-calcium/17.webp",
       "lec": "Calcium-phosphate balance",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-calcium/07.jpg",
+      "src": "files/slides/biochem-calcium/07.webp",
       "lec": "Calcium-phosphate balance",
       "n": 7
      },
      {
-      "src": "files/slides/biochem-calcium/18.jpg",
+      "src": "files/slides/biochem-calcium/18.webp",
       "lec": "Calcium-phosphate balance",
       "n": 18
      }
@@ -1723,27 +1723,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/19.jpg",
+      "src": "files/slides/biochem-calcium/19.webp",
       "lec": "Calcium-phosphate balance",
       "n": 19
      },
      {
-      "src": "files/slides/biochem-steroids/42.jpg",
+      "src": "files/slides/biochem-steroids/42.webp",
       "lec": "Steroid hormones",
       "n": 42
      },
      {
-      "src": "files/slides/biochem-steroids/62.jpg",
+      "src": "files/slides/biochem-steroids/62.webp",
       "lec": "Steroid hormones",
       "n": 62
      },
      {
-      "src": "files/slides/biochem-calcium/16.jpg",
+      "src": "files/slides/biochem-calcium/16.webp",
       "lec": "Calcium-phosphate balance",
       "n": 16
      },
      {
-      "src": "files/slides/biochem-calcium/18.jpg",
+      "src": "files/slides/biochem-calcium/18.webp",
       "lec": "Calcium-phosphate balance",
       "n": 18
      }
@@ -1785,22 +1785,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/03.jpg",
+      "src": "files/slides/biochem-insulin/03.webp",
       "lec": "Insulin",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-insulin/12.jpg",
+      "src": "files/slides/biochem-insulin/12.webp",
       "lec": "Insulin",
       "n": 12
      },
      {
-      "src": "files/slides/biochem-insulin/11.jpg",
+      "src": "files/slides/biochem-insulin/11.webp",
       "lec": "Insulin",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-insulin/10.jpg",
+      "src": "files/slides/biochem-insulin/10.webp",
       "lec": "Insulin",
       "n": 10
      }
@@ -1842,17 +1842,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/06.jpg",
+      "src": "files/slides/biochem-insulin/06.webp",
       "lec": "Insulin",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-insulin/07.jpg",
+      "src": "files/slides/biochem-insulin/07.webp",
       "lec": "Insulin",
       "n": 7
      },
      {
-      "src": "files/slides/biochem-insulin/05.jpg",
+      "src": "files/slides/biochem-insulin/05.webp",
       "lec": "Insulin",
       "n": 5
      }
@@ -1894,27 +1894,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-lipids/06.jpg",
+      "src": "files/slides/biochem-lipids/06.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-lipids/14.jpg",
+      "src": "files/slides/biochem-lipids/14.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 14
      },
      {
-      "src": "files/slides/biochem-lipids/16.jpg",
+      "src": "files/slides/biochem-lipids/16.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 16
      },
      {
-      "src": "files/slides/biochem-lipids/15.jpg",
+      "src": "files/slides/biochem-lipids/15.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 15
      },
      {
-      "src": "files/slides/biochem-lipids/25.jpg",
+      "src": "files/slides/biochem-lipids/25.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 25
      }
@@ -1956,27 +1956,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-lipids/29.jpg",
+      "src": "files/slides/biochem-lipids/29.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 29
      },
      {
-      "src": "files/slides/biochem-tutorial-2/02.jpg",
+      "src": "files/slides/biochem-tutorial-2/02.webp",
       "lec": "Tutorial 2: thyroid hormones",
       "n": 2
      },
      {
-      "src": "files/slides/biochem-thyroid/34.jpg",
+      "src": "files/slides/biochem-thyroid/34.webp",
       "lec": "Thyroid hormones",
       "n": 34
      },
      {
-      "src": "files/slides/biochem-thyroid/17.jpg",
+      "src": "files/slides/biochem-thyroid/17.webp",
       "lec": "Thyroid hormones",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-preanalytical/35.jpg",
+      "src": "files/slides/biochem-preanalytical/35.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 35
      }
@@ -2018,22 +2018,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-iron/29.jpg",
+      "src": "files/slides/biochem-iron/29.webp",
       "lec": "Iron balance",
       "n": 29
      },
      {
-      "src": "files/slides/biochem-iron/31.jpg",
+      "src": "files/slides/biochem-iron/31.webp",
       "lec": "Iron balance",
       "n": 31
      },
      {
-      "src": "files/slides/biochem-steroids/55.jpg",
+      "src": "files/slides/biochem-steroids/55.webp",
       "lec": "Steroid hormones",
       "n": 55
      },
      {
-      "src": "files/slides/biochem-steroids/57.jpg",
+      "src": "files/slides/biochem-steroids/57.webp",
       "lec": "Steroid hormones",
       "n": 57
      }
@@ -2076,17 +2076,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-acid-base/21.jpg",
+      "src": "files/slides/biochem-acid-base/21.webp",
       "lec": "Acid-base balance",
       "n": 21
      },
      {
-      "src": "files/slides/biochem-acid-base/23.jpg",
+      "src": "files/slides/biochem-acid-base/23.webp",
       "lec": "Acid-base balance",
       "n": 23
      },
      {
-      "src": "files/slides/biochem-preanalytical/54.jpg",
+      "src": "files/slides/biochem-preanalytical/54.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 54
      }
@@ -2128,22 +2128,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-acid-base/25.jpg",
+      "src": "files/slides/biochem-acid-base/25.webp",
       "lec": "Acid-base balance",
       "n": 25
      },
      {
-      "src": "files/slides/biochem-acid-base/13.jpg",
+      "src": "files/slides/biochem-acid-base/13.webp",
       "lec": "Acid-base balance",
       "n": 13
      },
      {
-      "src": "files/slides/biochem-acid-base/15.jpg",
+      "src": "files/slides/biochem-acid-base/15.webp",
       "lec": "Acid-base balance",
       "n": 15
      },
      {
-      "src": "files/slides/biochem-water/26.jpg",
+      "src": "files/slides/biochem-water/26.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 26
      }

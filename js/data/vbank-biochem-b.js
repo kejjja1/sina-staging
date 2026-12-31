@@ -26,22 +26,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/03.jpg",
+      "src": "files/slides/biochem-insulin/03.webp",
       "lec": "Insulin",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-insulin/06.jpg",
+      "src": "files/slides/biochem-insulin/06.webp",
       "lec": "Insulin",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-insulin/07.jpg",
+      "src": "files/slides/biochem-insulin/07.webp",
       "lec": "Insulin",
       "n": 7
      },
      {
-      "src": "files/slides/biochem-insulin/10.jpg",
+      "src": "files/slides/biochem-insulin/10.webp",
       "lec": "Insulin",
       "n": 10
      }
@@ -83,22 +83,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/06.jpg",
+      "src": "files/slides/biochem-insulin/06.webp",
       "lec": "Insulin",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-insulin/07.jpg",
+      "src": "files/slides/biochem-insulin/07.webp",
       "lec": "Insulin",
       "n": 7
      },
      {
-      "src": "files/slides/biochem-insulin/08.jpg",
+      "src": "files/slides/biochem-insulin/08.webp",
       "lec": "Insulin",
       "n": 8
      },
      {
-      "src": "files/slides/biochem-insulin/09.jpg",
+      "src": "files/slides/biochem-insulin/09.webp",
       "lec": "Insulin",
       "n": 9
      }
@@ -140,7 +140,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/14.jpg",
+      "src": "files/slides/biochem-insulin/14.webp",
       "lec": "Insulin",
       "n": 14
      }
@@ -182,27 +182,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/03.jpg",
+      "src": "files/slides/biochem-insulin/03.webp",
       "lec": "Insulin",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-insulin/10.jpg",
+      "src": "files/slides/biochem-insulin/10.webp",
       "lec": "Insulin",
       "n": 10
      },
      {
-      "src": "files/slides/biochem-insulin/11.jpg",
+      "src": "files/slides/biochem-insulin/11.webp",
       "lec": "Insulin",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-insulin/12.jpg",
+      "src": "files/slides/biochem-insulin/12.webp",
       "lec": "Insulin",
       "n": 12
      },
      {
-      "src": "files/slides/biochem-insulin/14.jpg",
+      "src": "files/slides/biochem-insulin/14.webp",
       "lec": "Insulin",
       "n": 14
      }
@@ -244,7 +244,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/14.jpg",
+      "src": "files/slides/biochem-insulin/14.webp",
       "lec": "Insulin",
       "n": 14
      }
@@ -280,17 +280,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/05.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/05.webp",
       "lec": "Adrenal medulla hormones",
       "n": 5
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/14.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/14.webp",
       "lec": "Adrenal medulla hormones",
       "n": 14
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/17.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/17.webp",
       "lec": "Adrenal medulla hormones",
       "n": 17
      }
@@ -332,17 +332,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/15.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/15.webp",
       "lec": "Adrenal medulla hormones",
       "n": 15
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/17.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/17.webp",
       "lec": "Adrenal medulla hormones",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/19.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/19.webp",
       "lec": "Adrenal medulla hormones",
       "n": 19
      }
@@ -385,27 +385,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/13.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/13.webp",
       "lec": "Adrenal medulla hormones",
       "n": 13
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/16.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/16.webp",
       "lec": "Adrenal medulla hormones",
       "n": 16
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/17.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/17.webp",
       "lec": "Adrenal medulla hormones",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-insulin/10.jpg",
+      "src": "files/slides/biochem-insulin/10.webp",
       "lec": "Insulin",
       "n": 10
      },
      {
-      "src": "files/slides/biochem-insulin/11.jpg",
+      "src": "files/slides/biochem-insulin/11.webp",
       "lec": "Insulin",
       "n": 11
      }
@@ -447,27 +447,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/07.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/07.webp",
       "lec": "Adrenal medulla hormones",
       "n": 7
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/09.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/09.webp",
       "lec": "Adrenal medulla hormones",
       "n": 9
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/14.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/14.webp",
       "lec": "Adrenal medulla hormones",
       "n": 14
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/19.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/19.webp",
       "lec": "Adrenal medulla hormones",
       "n": 19
      },
      {
-      "src": "files/slides/biochem-steroids/53.jpg",
+      "src": "files/slides/biochem-steroids/53.webp",
       "lec": "Steroid hormones",
       "n": 53
      }
@@ -510,32 +510,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/19.jpg",
+      "src": "files/slides/biochem-steroids/19.webp",
       "lec": "Steroid hormones",
       "n": 19
      },
      {
-      "src": "files/slides/biochem-steroids/27.jpg",
+      "src": "files/slides/biochem-steroids/27.webp",
       "lec": "Steroid hormones",
       "n": 27
      },
      {
-      "src": "files/slides/biochem-steroids/28.jpg",
+      "src": "files/slides/biochem-steroids/28.webp",
       "lec": "Steroid hormones",
       "n": 28
      },
      {
-      "src": "files/slides/biochem-steroids/57.jpg",
+      "src": "files/slides/biochem-steroids/57.webp",
       "lec": "Steroid hormones",
       "n": 57
      },
      {
-      "src": "files/slides/biochem-steroids/63.jpg",
+      "src": "files/slides/biochem-steroids/63.webp",
       "lec": "Steroid hormones",
       "n": 63
      },
      {
-      "src": "files/slides/biochem-tutorial-3/12.jpg",
+      "src": "files/slides/biochem-tutorial-3/12.webp",
       "lec": "Tutorial 3: steroid hormones",
       "n": 12
      }
@@ -577,22 +577,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/29.jpg",
+      "src": "files/slides/biochem-steroids/29.webp",
       "lec": "Steroid hormones",
       "n": 29
      },
      {
-      "src": "files/slides/biochem-steroids/30.jpg",
+      "src": "files/slides/biochem-steroids/30.webp",
       "lec": "Steroid hormones",
       "n": 30
      },
      {
-      "src": "files/slides/biochem-steroids/31.jpg",
+      "src": "files/slides/biochem-steroids/31.webp",
       "lec": "Steroid hormones",
       "n": 31
      },
      {
-      "src": "files/slides/biochem-steroids/63.jpg",
+      "src": "files/slides/biochem-steroids/63.webp",
       "lec": "Steroid hormones",
       "n": 63
      }
@@ -634,17 +634,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/16.jpg",
+      "src": "files/slides/biochem-steroids/16.webp",
       "lec": "Steroid hormones",
       "n": 16
      },
      {
-      "src": "files/slides/biochem-steroids/63.jpg",
+      "src": "files/slides/biochem-steroids/63.webp",
       "lec": "Steroid hormones",
       "n": 63
      },
      {
-      "src": "files/slides/biochem-steroids/66.jpg",
+      "src": "files/slides/biochem-steroids/66.webp",
       "lec": "Steroid hormones",
       "n": 66
      }
@@ -686,27 +686,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/06.jpg",
+      "src": "files/slides/biochem-steroids/06.webp",
       "lec": "Steroid hormones",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-steroids/16.jpg",
+      "src": "files/slides/biochem-steroids/16.webp",
       "lec": "Steroid hormones",
       "n": 16
      },
      {
-      "src": "files/slides/biochem-steroids/32.jpg",
+      "src": "files/slides/biochem-steroids/32.webp",
       "lec": "Steroid hormones",
       "n": 32
      },
      {
-      "src": "files/slides/biochem-steroids/52.jpg",
+      "src": "files/slides/biochem-steroids/52.webp",
       "lec": "Steroid hormones",
       "n": 52
      },
      {
-      "src": "files/slides/biochem-steroids/61.jpg",
+      "src": "files/slides/biochem-steroids/61.webp",
       "lec": "Steroid hormones",
       "n": 61
      }
@@ -748,22 +748,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/15.jpg",
+      "src": "files/slides/biochem-steroids/15.webp",
       "lec": "Steroid hormones",
       "n": 15
      },
      {
-      "src": "files/slides/biochem-steroids/36.jpg",
+      "src": "files/slides/biochem-steroids/36.webp",
       "lec": "Steroid hormones",
       "n": 36
      },
      {
-      "src": "files/slides/biochem-steroids/40.jpg",
+      "src": "files/slides/biochem-steroids/40.webp",
       "lec": "Steroid hormones",
       "n": 40
      },
      {
-      "src": "files/slides/biochem-steroids/39.jpg",
+      "src": "files/slides/biochem-steroids/39.webp",
       "lec": "Steroid hormones",
       "n": 39
      }
@@ -805,22 +805,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/44.jpg",
+      "src": "files/slides/biochem-steroids/44.webp",
       "lec": "Steroid hormones",
       "n": 44
      },
      {
-      "src": "files/slides/biochem-steroids/45.jpg",
+      "src": "files/slides/biochem-steroids/45.webp",
       "lec": "Steroid hormones",
       "n": 45
      },
      {
-      "src": "files/slides/biochem-steroids/54.jpg",
+      "src": "files/slides/biochem-steroids/54.webp",
       "lec": "Steroid hormones",
       "n": 54
      },
      {
-      "src": "files/slides/biochem-steroids/61.jpg",
+      "src": "files/slides/biochem-steroids/61.webp",
       "lec": "Steroid hormones",
       "n": 61
      }
@@ -862,27 +862,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/31.jpg",
+      "src": "files/slides/biochem-steroids/31.webp",
       "lec": "Steroid hormones",
       "n": 31
      },
      {
-      "src": "files/slides/biochem-steroids/43.jpg",
+      "src": "files/slides/biochem-steroids/43.webp",
       "lec": "Steroid hormones",
       "n": 43
      },
      {
-      "src": "files/slides/biochem-steroids/44.jpg",
+      "src": "files/slides/biochem-steroids/44.webp",
       "lec": "Steroid hormones",
       "n": 44
      },
      {
-      "src": "files/slides/biochem-steroids/54.jpg",
+      "src": "files/slides/biochem-steroids/54.webp",
       "lec": "Steroid hormones",
       "n": 54
      },
      {
-      "src": "files/slides/biochem-steroids/45.jpg",
+      "src": "files/slides/biochem-steroids/45.webp",
       "lec": "Steroid hormones",
       "n": 45
      }
@@ -918,32 +918,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/13.jpg",
+      "src": "files/slides/biochem-thyroid/13.webp",
       "lec": "Thyroid hormones",
       "n": 13
      },
      {
-      "src": "files/slides/biochem-thyroid/14.jpg",
+      "src": "files/slides/biochem-thyroid/14.webp",
       "lec": "Thyroid hormones",
       "n": 14
      },
      {
-      "src": "files/slides/biochem-thyroid/17.jpg",
+      "src": "files/slides/biochem-thyroid/17.webp",
       "lec": "Thyroid hormones",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-thyroid/29.jpg",
+      "src": "files/slides/biochem-thyroid/29.webp",
       "lec": "Thyroid hormones",
       "n": 29
      },
      {
-      "src": "files/slides/biochem-thyroid/30.jpg",
+      "src": "files/slides/biochem-thyroid/30.webp",
       "lec": "Thyroid hormones",
       "n": 30
      },
      {
-      "src": "files/slides/biochem-thyroid/36.jpg",
+      "src": "files/slides/biochem-thyroid/36.webp",
       "lec": "Thyroid hormones",
       "n": 36
      }
@@ -985,17 +985,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/13.jpg",
+      "src": "files/slides/biochem-thyroid/13.webp",
       "lec": "Thyroid hormones",
       "n": 13
      },
      {
-      "src": "files/slides/biochem-thyroid/14.jpg",
+      "src": "files/slides/biochem-thyroid/14.webp",
       "lec": "Thyroid hormones",
       "n": 14
      },
      {
-      "src": "files/slides/biochem-thyroid/36.jpg",
+      "src": "files/slides/biochem-thyroid/36.webp",
       "lec": "Thyroid hormones",
       "n": 36
      }
@@ -1037,17 +1037,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/16.jpg",
+      "src": "files/slides/biochem-thyroid/16.webp",
       "lec": "Thyroid hormones",
       "n": 16
      },
      {
-      "src": "files/slides/biochem-thyroid/37.jpg",
+      "src": "files/slides/biochem-thyroid/37.webp",
       "lec": "Thyroid hormones",
       "n": 37
      },
      {
-      "src": "files/slides/biochem-thyroid/35.jpg",
+      "src": "files/slides/biochem-thyroid/35.webp",
       "lec": "Thyroid hormones",
       "n": 35
      }
@@ -1089,17 +1089,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/30.jpg",
+      "src": "files/slides/biochem-thyroid/30.webp",
       "lec": "Thyroid hormones",
       "n": 30
      },
      {
-      "src": "files/slides/biochem-thyroid/32.jpg",
+      "src": "files/slides/biochem-thyroid/32.webp",
       "lec": "Thyroid hormones",
       "n": 32
      },
      {
-      "src": "files/slides/biochem-thyroid/36.jpg",
+      "src": "files/slides/biochem-thyroid/36.webp",
       "lec": "Thyroid hormones",
       "n": 36
      }
@@ -1141,27 +1141,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/17.jpg",
+      "src": "files/slides/biochem-thyroid/17.webp",
       "lec": "Thyroid hormones",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-thyroid/29.jpg",
+      "src": "files/slides/biochem-thyroid/29.webp",
       "lec": "Thyroid hormones",
       "n": 29
      },
      {
-      "src": "files/slides/biochem-thyroid/35.jpg",
+      "src": "files/slides/biochem-thyroid/35.webp",
       "lec": "Thyroid hormones",
       "n": 35
      },
      {
-      "src": "files/slides/biochem-thyroid/36.jpg",
+      "src": "files/slides/biochem-thyroid/36.webp",
       "lec": "Thyroid hormones",
       "n": 36
      },
      {
-      "src": "files/slides/biochem-thyroid/37.jpg",
+      "src": "files/slides/biochem-thyroid/37.webp",
       "lec": "Thyroid hormones",
       "n": 37
      }
@@ -1203,42 +1203,42 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/27.jpg",
+      "src": "files/slides/biochem-thyroid/27.webp",
       "lec": "Thyroid hormones",
       "n": 27
      },
      {
-      "src": "files/slides/biochem-thyroid/29.jpg",
+      "src": "files/slides/biochem-thyroid/29.webp",
       "lec": "Thyroid hormones",
       "n": 29
      },
      {
-      "src": "files/slides/biochem-thyroid/30.jpg",
+      "src": "files/slides/biochem-thyroid/30.webp",
       "lec": "Thyroid hormones",
       "n": 30
      },
      {
-      "src": "files/slides/biochem-thyroid/34.jpg",
+      "src": "files/slides/biochem-thyroid/34.webp",
       "lec": "Thyroid hormones",
       "n": 34
      },
      {
-      "src": "files/slides/biochem-thyroid/35.jpg",
+      "src": "files/slides/biochem-thyroid/35.webp",
       "lec": "Thyroid hormones",
       "n": 35
      },
      {
-      "src": "files/slides/biochem-thyroid/36.jpg",
+      "src": "files/slides/biochem-thyroid/36.webp",
       "lec": "Thyroid hormones",
       "n": 36
      },
      {
-      "src": "files/slides/biochem-thyroid/13.jpg",
+      "src": "files/slides/biochem-thyroid/13.webp",
       "lec": "Thyroid hormones",
       "n": 13
      },
      {
-      "src": "files/slides/biochem-thyroid/14.jpg",
+      "src": "files/slides/biochem-thyroid/14.webp",
       "lec": "Thyroid hormones",
       "n": 14
      }
@@ -1274,22 +1274,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/06.jpg",
+      "src": "files/slides/biochem-calcium/06.webp",
       "lec": "Calcium-phosphate balance",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-calcium/16.jpg",
+      "src": "files/slides/biochem-calcium/16.webp",
       "lec": "Calcium-phosphate balance",
       "n": 16
      },
      {
-      "src": "files/slides/biochem-calcium/21.jpg",
+      "src": "files/slides/biochem-calcium/21.webp",
       "lec": "Calcium-phosphate balance",
       "n": 21
      },
      {
-      "src": "files/slides/biochem-calcium/22.jpg",
+      "src": "files/slides/biochem-calcium/22.webp",
       "lec": "Calcium-phosphate balance",
       "n": 22
      }
@@ -1331,27 +1331,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/16.jpg",
+      "src": "files/slides/biochem-calcium/16.webp",
       "lec": "Calcium-phosphate balance",
       "n": 16
      },
      {
-      "src": "files/slides/biochem-calcium/17.jpg",
+      "src": "files/slides/biochem-calcium/17.webp",
       "lec": "Calcium-phosphate balance",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-calcium/18.jpg",
+      "src": "files/slides/biochem-calcium/18.webp",
       "lec": "Calcium-phosphate balance",
       "n": 18
      },
      {
-      "src": "files/slides/biochem-calcium/19.jpg",
+      "src": "files/slides/biochem-calcium/19.webp",
       "lec": "Calcium-phosphate balance",
       "n": 19
      },
      {
-      "src": "files/slides/biochem-calcium/22.jpg",
+      "src": "files/slides/biochem-calcium/22.webp",
       "lec": "Calcium-phosphate balance",
       "n": 22
      }
@@ -1393,17 +1393,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/06.jpg",
+      "src": "files/slides/biochem-calcium/06.webp",
       "lec": "Calcium-phosphate balance",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-calcium/08.jpg",
+      "src": "files/slides/biochem-calcium/08.webp",
       "lec": "Calcium-phosphate balance",
       "n": 8
      },
      {
-      "src": "files/slides/biochem-calcium/18.jpg",
+      "src": "files/slides/biochem-calcium/18.webp",
       "lec": "Calcium-phosphate balance",
       "n": 18
      }
@@ -1445,7 +1445,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/20.jpg",
+      "src": "files/slides/biochem-calcium/20.webp",
       "lec": "Calcium-phosphate balance",
       "n": 20
      }
@@ -1487,17 +1487,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/06.jpg",
+      "src": "files/slides/biochem-calcium/06.webp",
       "lec": "Calcium-phosphate balance",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-calcium/20.jpg",
+      "src": "files/slides/biochem-calcium/20.webp",
       "lec": "Calcium-phosphate balance",
       "n": 20
      },
      {
-      "src": "files/slides/biochem-calcium/21.jpg",
+      "src": "files/slides/biochem-calcium/21.webp",
       "lec": "Calcium-phosphate balance",
       "n": 21
      }

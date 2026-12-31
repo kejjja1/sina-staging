@@ -277,7 +277,7 @@ SINA.lectures["term1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-intro/12.jpg",
+     "src": "files/slides/term1-intro/12.webp",
      "lec": "Introduction to medical terminology",
      "n": 12
     }
@@ -313,7 +313,7 @@ SINA.lectures["term1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-intro/13.jpg",
+     "src": "files/slides/term1-intro/13.webp",
      "lec": "Introduction to medical terminology",
      "n": 13
     }
@@ -349,7 +349,7 @@ SINA.lectures["term1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-intro/15.jpg",
+     "src": "files/slides/term1-intro/15.webp",
      "lec": "Introduction to medical terminology",
      "n": 15
     }
@@ -385,7 +385,7 @@ SINA.lectures["term1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-intro/08.jpg",
+     "src": "files/slides/term1-intro/08.webp",
      "lec": "Introduction to medical terminology",
      "n": 8
     }
@@ -421,7 +421,7 @@ SINA.lectures["term1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-intro/25.jpg",
+     "src": "files/slides/term1-intro/25.webp",
      "lec": "Introduction to medical terminology",
      "n": 25
     }
@@ -461,7 +461,7 @@ SINA.lectures["term1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-intro/25.jpg",
+     "src": "files/slides/term1-intro/25.webp",
      "lec": "Introduction to medical terminology",
      "n": 25
     }
@@ -497,7 +497,7 @@ SINA.lectures["term1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-intro/25.jpg",
+     "src": "files/slides/term1-intro/25.webp",
      "lec": "Introduction to medical terminology",
      "n": 25
     }
@@ -533,7 +533,7 @@ SINA.lectures["term1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-intro/32.jpg",
+     "src": "files/slides/term1-intro/32.webp",
      "lec": "Introduction to medical terminology",
      "n": 32
     }
@@ -569,7 +569,7 @@ SINA.lectures["term1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-intro/11.jpg",
+     "src": "files/slides/term1-intro/11.webp",
      "lec": "Introduction to medical terminology",
      "n": 11
     }
@@ -609,7 +609,7 @@ SINA.lectures["term1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-intro/32.jpg",
+     "src": "files/slides/term1-intro/32.webp",
      "lec": "Introduction to medical terminology",
      "n": 32
     }
@@ -674,7 +674,7 @@ SINA.lectures["term1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-intro/37.jpg",
+     "src": "files/slides/term1-intro/37.webp",
      "lec": "Introduction to medical terminology",
      "n": 37
     }
@@ -710,7 +710,7 @@ SINA.lectures["term1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-intro/37.jpg",
+     "src": "files/slides/term1-intro/37.webp",
      "lec": "Introduction to medical terminology",
      "n": 37
     }
@@ -746,7 +746,7 @@ SINA.lectures["term1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-intro/21.jpg",
+     "src": "files/slides/term1-intro/21.webp",
      "lec": "Introduction to medical terminology",
      "n": 21
     }
@@ -811,7 +811,7 @@ SINA.lectures["term1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-intro/41.jpg",
+     "src": "files/slides/term1-intro/41.webp",
      "lec": "Introduction to medical terminology",
      "n": 41
     }
@@ -851,7 +851,7 @@ SINA.lectures["term1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-intro/26.jpg",
+     "src": "files/slides/term1-intro/26.webp",
      "lec": "Introduction to medical terminology",
      "n": 26
     }
@@ -891,12 +891,12 @@ SINA.lectures["term1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-intro/23.jpg",
+     "src": "files/slides/term1-intro/23.webp",
      "lec": "Introduction to medical terminology",
      "n": 23
     },
     {
-     "src": "files/slides/term1-intro/24.jpg",
+     "src": "files/slides/term1-intro/24.webp",
      "lec": "Introduction to medical terminology",
      "n": 24
     }
@@ -932,7 +932,7 @@ SINA.lectures["term1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-intro/39.jpg",
+     "src": "files/slides/term1-intro/39.webp",
      "lec": "Introduction to medical terminology",
      "n": 39
     }
@@ -968,7 +968,7 @@ SINA.lectures["term1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-intro/42.jpg",
+     "src": "files/slides/term1-intro/42.webp",
      "lec": "Introduction to medical terminology",
      "n": 42
     }
@@ -1058,7 +1058,7 @@ SINA.lectures["term1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-intro/15.jpg",
+     "src": "files/slides/term1-intro/15.webp",
      "lec": "Introduction to medical terminology",
      "n": 15
     }
@@ -1105,7 +1105,7 @@ SINA.lectures["term1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-intro/29.jpg",
+     "src": "files/slides/term1-intro/29.webp",
      "lec": "Introduction to medical terminology",
      "n": 29
     }
@@ -1152,7 +1152,7 @@ SINA.lectures["term1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-intro/15.jpg",
+     "src": "files/slides/term1-intro/15.webp",
      "lec": "Introduction to medical terminology",
      "n": 15
     }
@@ -1183,7 +1183,7 @@ SINA.lectures["term1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-intro/15.jpg",
+     "src": "files/slides/term1-intro/15.webp",
      "lec": "Introduction to medical terminology",
      "n": 15
     }
@@ -1286,7 +1286,7 @@ SINA.lectures["term1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-intro/08.jpg",
+     "src": "files/slides/term1-intro/08.webp",
      "lec": "Introduction to medical terminology",
      "n": 8
     }
@@ -1317,7 +1317,7 @@ SINA.lectures["term1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-intro/11.jpg",
+     "src": "files/slides/term1-intro/11.webp",
      "lec": "Introduction to medical terminology",
      "n": 11
     }
@@ -1877,7 +1877,7 @@ SINA.lectures["term1-cardio"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-cardio/23.jpg",
+     "src": "files/slides/term1-cardio/23.webp",
      "lec": "Cardiovascular system terminology",
      "n": 23
     }
@@ -1913,7 +1913,7 @@ SINA.lectures["term1-cardio"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-cardio/37.jpg",
+     "src": "files/slides/term1-cardio/37.webp",
      "lec": "Cardiovascular system terminology",
      "n": 37
     }
@@ -1949,7 +1949,7 @@ SINA.lectures["term1-cardio"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-cardio/43.jpg",
+     "src": "files/slides/term1-cardio/43.webp",
      "lec": "Cardiovascular system terminology",
      "n": 43
     }
@@ -1985,7 +1985,7 @@ SINA.lectures["term1-cardio"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-cardio/67.jpg",
+     "src": "files/slides/term1-cardio/67.webp",
      "lec": "Cardiovascular system terminology",
      "n": 67
     }
@@ -2021,7 +2021,7 @@ SINA.lectures["term1-cardio"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-cardio/69.jpg",
+     "src": "files/slides/term1-cardio/69.webp",
      "lec": "Cardiovascular system terminology",
      "n": 69
     }
@@ -2057,7 +2057,7 @@ SINA.lectures["term1-cardio"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-cardio/68.jpg",
+     "src": "files/slides/term1-cardio/68.webp",
      "lec": "Cardiovascular system terminology",
      "n": 68
     }
@@ -2093,7 +2093,7 @@ SINA.lectures["term1-cardio"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-cardio/69.jpg",
+     "src": "files/slides/term1-cardio/69.webp",
      "lec": "Cardiovascular system terminology",
      "n": 69
     }
@@ -2129,7 +2129,7 @@ SINA.lectures["term1-cardio"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-cardio/37.jpg",
+     "src": "files/slides/term1-cardio/37.webp",
      "lec": "Cardiovascular system terminology",
      "n": 37
     }
@@ -2194,7 +2194,7 @@ SINA.lectures["term1-cardio"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-cardio/75.jpg",
+     "src": "files/slides/term1-cardio/75.webp",
      "lec": "Cardiovascular system terminology",
      "n": 75
     }
@@ -2230,7 +2230,7 @@ SINA.lectures["term1-cardio"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-cardio/76.jpg",
+     "src": "files/slides/term1-cardio/76.webp",
      "lec": "Cardiovascular system terminology",
      "n": 76
     }
@@ -2313,7 +2313,7 @@ SINA.lectures["term1-cardio"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-cardio/69.jpg",
+     "src": "files/slides/term1-cardio/69.webp",
      "lec": "Cardiovascular system terminology",
      "n": 69
     }
@@ -2400,7 +2400,7 @@ SINA.lectures["term1-cardio"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-cardio/39.jpg",
+     "src": "files/slides/term1-cardio/39.webp",
      "lec": "Cardiovascular system terminology",
      "n": 39
     }
@@ -2449,7 +2449,7 @@ SINA.lectures["term1-cardio"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-cardio/69.jpg",
+     "src": "files/slides/term1-cardio/69.webp",
      "lec": "Cardiovascular system terminology",
      "n": 69
     }
@@ -2537,7 +2537,7 @@ SINA.lectures["term1-cardio"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-cardio/41.jpg",
+     "src": "files/slides/term1-cardio/41.webp",
      "lec": "Cardiovascular system terminology",
      "n": 41
     }
@@ -2590,7 +2590,7 @@ SINA.lectures["term1-cardio"] = {
    },
    "slides": [
     {
-     "src": "files/slides/term1-cardio/67.jpg",
+     "src": "files/slides/term1-cardio/67.webp",
      "lec": "Cardiovascular system terminology",
      "n": 67
     }
@@ -2639,7 +2639,7 @@ SINA.lectures["term1-cardio"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-cardio/70.jpg",
+     "src": "files/slides/term1-cardio/70.webp",
      "lec": "Cardiovascular system terminology",
      "n": 70
     }
@@ -2687,7 +2687,7 @@ SINA.lectures["term1-cardio"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-cardio/23.jpg",
+     "src": "files/slides/term1-cardio/23.webp",
      "lec": "Cardiovascular system terminology",
      "n": 23
     }
@@ -2718,7 +2718,7 @@ SINA.lectures["term1-cardio"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-cardio/39.jpg",
+     "src": "files/slides/term1-cardio/39.webp",
      "lec": "Cardiovascular system terminology",
      "n": 39
     }
@@ -2749,7 +2749,7 @@ SINA.lectures["term1-cardio"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-cardio/39.jpg",
+     "src": "files/slides/term1-cardio/39.webp",
      "lec": "Cardiovascular system terminology",
      "n": 39
     }
@@ -2780,7 +2780,7 @@ SINA.lectures["term1-cardio"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-cardio/43.jpg",
+     "src": "files/slides/term1-cardio/43.webp",
      "lec": "Cardiovascular system terminology",
      "n": 43
     }
@@ -3358,7 +3358,7 @@ SINA.lectures["term1-resp"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-resp/07.jpg",
+     "src": "files/slides/term1-resp/07.webp",
      "lec": "Respiratory system terminology",
      "n": 7
     }
@@ -3398,7 +3398,7 @@ SINA.lectures["term1-resp"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-resp/09.jpg",
+     "src": "files/slides/term1-resp/09.webp",
      "lec": "Respiratory system terminology",
      "n": 9
     }
@@ -3434,7 +3434,7 @@ SINA.lectures["term1-resp"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-resp/12.jpg",
+     "src": "files/slides/term1-resp/12.webp",
      "lec": "Respiratory system terminology",
      "n": 12
     }
@@ -3470,7 +3470,7 @@ SINA.lectures["term1-resp"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-resp/16.jpg",
+     "src": "files/slides/term1-resp/16.webp",
      "lec": "Respiratory system terminology",
      "n": 16
     }
@@ -3506,7 +3506,7 @@ SINA.lectures["term1-resp"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-resp/17.jpg",
+     "src": "files/slides/term1-resp/17.webp",
      "lec": "Respiratory system terminology",
      "n": 17
     }
@@ -3600,7 +3600,7 @@ SINA.lectures["term1-resp"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-resp/24.jpg",
+     "src": "files/slides/term1-resp/24.webp",
      "lec": "Respiratory system terminology",
      "n": 24
     }
@@ -3636,7 +3636,7 @@ SINA.lectures["term1-resp"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-resp/24.jpg",
+     "src": "files/slides/term1-resp/24.webp",
      "lec": "Respiratory system terminology",
      "n": 24
     }
@@ -3672,7 +3672,7 @@ SINA.lectures["term1-resp"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-resp/25.jpg",
+     "src": "files/slides/term1-resp/25.webp",
      "lec": "Respiratory system terminology",
      "n": 25
     }
@@ -3708,7 +3708,7 @@ SINA.lectures["term1-resp"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-resp/24.jpg",
+     "src": "files/slides/term1-resp/24.webp",
      "lec": "Respiratory system terminology",
      "n": 24
     }
@@ -3744,7 +3744,7 @@ SINA.lectures["term1-resp"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-resp/27.jpg",
+     "src": "files/slides/term1-resp/27.webp",
      "lec": "Respiratory system terminology",
      "n": 27
     }
@@ -3780,7 +3780,7 @@ SINA.lectures["term1-resp"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-resp/29.jpg",
+     "src": "files/slides/term1-resp/29.webp",
      "lec": "Respiratory system terminology",
      "n": 29
     }
@@ -3816,7 +3816,7 @@ SINA.lectures["term1-resp"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-resp/30.jpg",
+     "src": "files/slides/term1-resp/30.webp",
      "lec": "Respiratory system terminology",
      "n": 30
     }
@@ -3852,7 +3852,7 @@ SINA.lectures["term1-resp"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-resp/29.jpg",
+     "src": "files/slides/term1-resp/29.webp",
      "lec": "Respiratory system terminology",
      "n": 29
     }
@@ -3888,7 +3888,7 @@ SINA.lectures["term1-resp"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-resp/31.jpg",
+     "src": "files/slides/term1-resp/31.webp",
      "lec": "Respiratory system terminology",
      "n": 31
     }
@@ -3924,7 +3924,7 @@ SINA.lectures["term1-resp"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-resp/32.jpg",
+     "src": "files/slides/term1-resp/32.webp",
      "lec": "Respiratory system terminology",
      "n": 32
     }
@@ -3960,7 +3960,7 @@ SINA.lectures["term1-resp"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-resp/35.jpg",
+     "src": "files/slides/term1-resp/35.webp",
      "lec": "Respiratory system terminology",
      "n": 35
     }
@@ -3996,7 +3996,7 @@ SINA.lectures["term1-resp"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-resp/35.jpg",
+     "src": "files/slides/term1-resp/35.webp",
      "lec": "Respiratory system terminology",
      "n": 35
     }
@@ -4032,7 +4032,7 @@ SINA.lectures["term1-resp"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-resp/37.jpg",
+     "src": "files/slides/term1-resp/37.webp",
      "lec": "Respiratory system terminology",
      "n": 37
     }
@@ -4068,7 +4068,7 @@ SINA.lectures["term1-resp"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-resp/10.jpg",
+     "src": "files/slides/term1-resp/10.webp",
      "lec": "Respiratory system terminology",
      "n": 10
     }
@@ -4108,12 +4108,12 @@ SINA.lectures["term1-resp"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-resp/31.jpg",
+     "src": "files/slides/term1-resp/31.webp",
      "lec": "Respiratory system terminology",
      "n": 31
     },
     {
-     "src": "files/slides/term1-resp/32.jpg",
+     "src": "files/slides/term1-resp/32.webp",
      "lec": "Respiratory system terminology",
      "n": 32
     }
@@ -4192,7 +4192,7 @@ SINA.lectures["term1-resp"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-resp/25.jpg",
+     "src": "files/slides/term1-resp/25.webp",
      "lec": "Respiratory system terminology",
      "n": 25
     }
@@ -4223,7 +4223,7 @@ SINA.lectures["term1-resp"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-resp/10.jpg",
+     "src": "files/slides/term1-resp/10.webp",
      "lec": "Respiratory system terminology",
      "n": 10
     }
@@ -4254,7 +4254,7 @@ SINA.lectures["term1-resp"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-resp/31.jpg",
+     "src": "files/slides/term1-resp/31.webp",
      "lec": "Respiratory system terminology",
      "n": 31
     }
@@ -4333,7 +4333,7 @@ SINA.lectures["term1-resp"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-resp/24.jpg",
+     "src": "files/slides/term1-resp/24.webp",
      "lec": "Respiratory system terminology",
      "n": 24
     }
@@ -4800,7 +4800,7 @@ SINA.lectures["term1-gi"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-gi/05.jpg",
+     "src": "files/slides/term1-gi/05.webp",
      "lec": "Digestive system terminology",
      "n": 5
     }
@@ -4840,7 +4840,7 @@ SINA.lectures["term1-gi"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-gi/07.jpg",
+     "src": "files/slides/term1-gi/07.webp",
      "lec": "Digestive system terminology",
      "n": 7
     }
@@ -4876,7 +4876,7 @@ SINA.lectures["term1-gi"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-gi/09.jpg",
+     "src": "files/slides/term1-gi/09.webp",
      "lec": "Digestive system terminology",
      "n": 9
     }
@@ -4912,7 +4912,7 @@ SINA.lectures["term1-gi"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-gi/10.jpg",
+     "src": "files/slides/term1-gi/10.webp",
      "lec": "Digestive system terminology",
      "n": 10
     }
@@ -4948,7 +4948,7 @@ SINA.lectures["term1-gi"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-gi/11.jpg",
+     "src": "files/slides/term1-gi/11.webp",
      "lec": "Digestive system terminology",
      "n": 11
     }
@@ -4984,7 +4984,7 @@ SINA.lectures["term1-gi"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-gi/12.jpg",
+     "src": "files/slides/term1-gi/12.webp",
      "lec": "Digestive system terminology",
      "n": 12
     }
@@ -5020,7 +5020,7 @@ SINA.lectures["term1-gi"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-gi/12.jpg",
+     "src": "files/slides/term1-gi/12.webp",
      "lec": "Digestive system terminology",
      "n": 12
     }
@@ -5060,12 +5060,12 @@ SINA.lectures["term1-gi"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-gi/12.jpg",
+     "src": "files/slides/term1-gi/12.webp",
      "lec": "Digestive system terminology",
      "n": 12
     },
     {
-     "src": "files/slides/term1-gi/13.jpg",
+     "src": "files/slides/term1-gi/13.webp",
      "lec": "Digestive system terminology",
      "n": 13
     }
@@ -5101,7 +5101,7 @@ SINA.lectures["term1-gi"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-gi/26.jpg",
+     "src": "files/slides/term1-gi/26.webp",
      "lec": "Digestive system terminology",
      "n": 26
     }
@@ -5137,7 +5137,7 @@ SINA.lectures["term1-gi"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-gi/27.jpg",
+     "src": "files/slides/term1-gi/27.webp",
      "lec": "Digestive system terminology",
      "n": 27
     }
@@ -5173,7 +5173,7 @@ SINA.lectures["term1-gi"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-gi/14.jpg",
+     "src": "files/slides/term1-gi/14.webp",
      "lec": "Digestive system terminology",
      "n": 14
     }
@@ -5209,7 +5209,7 @@ SINA.lectures["term1-gi"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-gi/28.jpg",
+     "src": "files/slides/term1-gi/28.webp",
      "lec": "Digestive system terminology",
      "n": 28
     }
@@ -5245,7 +5245,7 @@ SINA.lectures["term1-gi"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-gi/56.jpg",
+     "src": "files/slides/term1-gi/56.webp",
      "lec": "Digestive system terminology",
      "n": 56
     }
@@ -5281,7 +5281,7 @@ SINA.lectures["term1-gi"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-gi/65.jpg",
+     "src": "files/slides/term1-gi/65.webp",
      "lec": "Digestive system terminology",
      "n": 65
     }
@@ -5317,7 +5317,7 @@ SINA.lectures["term1-gi"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-gi/18.jpg",
+     "src": "files/slides/term1-gi/18.webp",
      "lec": "Digestive system terminology",
      "n": 18
     }
@@ -5353,7 +5353,7 @@ SINA.lectures["term1-gi"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-gi/18.jpg",
+     "src": "files/slides/term1-gi/18.webp",
      "lec": "Digestive system terminology",
      "n": 18
     }
@@ -5389,7 +5389,7 @@ SINA.lectures["term1-gi"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-gi/23.jpg",
+     "src": "files/slides/term1-gi/23.webp",
      "lec": "Digestive system terminology",
      "n": 23
     }
@@ -5425,7 +5425,7 @@ SINA.lectures["term1-gi"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-gi/24.jpg",
+     "src": "files/slides/term1-gi/24.webp",
      "lec": "Digestive system terminology",
      "n": 24
     }
@@ -5461,7 +5461,7 @@ SINA.lectures["term1-gi"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-gi/22.jpg",
+     "src": "files/slides/term1-gi/22.webp",
      "lec": "Digestive system terminology",
      "n": 22
     }
@@ -5497,7 +5497,7 @@ SINA.lectures["term1-gi"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-gi/52.jpg",
+     "src": "files/slides/term1-gi/52.webp",
      "lec": "Digestive system terminology",
      "n": 52
     }
@@ -5533,7 +5533,7 @@ SINA.lectures["term1-gi"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-gi/60.jpg",
+     "src": "files/slides/term1-gi/60.webp",
      "lec": "Digestive system terminology",
      "n": 60
     }
@@ -5569,7 +5569,7 @@ SINA.lectures["term1-gi"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-gi/71.jpg",
+     "src": "files/slides/term1-gi/71.webp",
      "lec": "Digestive system terminology",
      "n": 71
     }
@@ -5605,7 +5605,7 @@ SINA.lectures["term1-gi"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-gi/76.jpg",
+     "src": "files/slides/term1-gi/76.webp",
      "lec": "Digestive system terminology",
      "n": 76
     }
@@ -5641,7 +5641,7 @@ SINA.lectures["term1-gi"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-gi/76.jpg",
+     "src": "files/slides/term1-gi/76.webp",
      "lec": "Digestive system terminology",
      "n": 76
     }
@@ -5792,7 +5792,7 @@ SINA.lectures["term1-gi"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-gi/14.jpg",
+     "src": "files/slides/term1-gi/14.webp",
      "lec": "Digestive system terminology",
      "n": 14
     }
@@ -6242,7 +6242,7 @@ SINA.lectures["term1-endocrine"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-endocrine/04.jpg",
+     "src": "files/slides/term1-endocrine/04.webp",
      "lec": "Endocrine system terminology",
      "n": 4
     }
@@ -6278,7 +6278,7 @@ SINA.lectures["term1-endocrine"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-endocrine/04.jpg",
+     "src": "files/slides/term1-endocrine/04.webp",
      "lec": "Endocrine system terminology",
      "n": 4
     }
@@ -6314,7 +6314,7 @@ SINA.lectures["term1-endocrine"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-endocrine/06.jpg",
+     "src": "files/slides/term1-endocrine/06.webp",
      "lec": "Endocrine system terminology",
      "n": 6
     }
@@ -6350,7 +6350,7 @@ SINA.lectures["term1-endocrine"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-endocrine/06.jpg",
+     "src": "files/slides/term1-endocrine/06.webp",
      "lec": "Endocrine system terminology",
      "n": 6
     }
@@ -6386,7 +6386,7 @@ SINA.lectures["term1-endocrine"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-endocrine/12.jpg",
+     "src": "files/slides/term1-endocrine/12.webp",
      "lec": "Endocrine system terminology",
      "n": 12
     }
@@ -6422,7 +6422,7 @@ SINA.lectures["term1-endocrine"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-endocrine/08.jpg",
+     "src": "files/slides/term1-endocrine/08.webp",
      "lec": "Endocrine system terminology",
      "n": 8
     }
@@ -6458,7 +6458,7 @@ SINA.lectures["term1-endocrine"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-endocrine/09.jpg",
+     "src": "files/slides/term1-endocrine/09.webp",
      "lec": "Endocrine system terminology",
      "n": 9
     }
@@ -6494,7 +6494,7 @@ SINA.lectures["term1-endocrine"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-endocrine/09.jpg",
+     "src": "files/slides/term1-endocrine/09.webp",
      "lec": "Endocrine system terminology",
      "n": 9
     }
@@ -6530,7 +6530,7 @@ SINA.lectures["term1-endocrine"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-endocrine/10.jpg",
+     "src": "files/slides/term1-endocrine/10.webp",
      "lec": "Endocrine system terminology",
      "n": 10
     }
@@ -6566,7 +6566,7 @@ SINA.lectures["term1-endocrine"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-endocrine/10.jpg",
+     "src": "files/slides/term1-endocrine/10.webp",
      "lec": "Endocrine system terminology",
      "n": 10
     }
@@ -6602,7 +6602,7 @@ SINA.lectures["term1-endocrine"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-endocrine/11.jpg",
+     "src": "files/slides/term1-endocrine/11.webp",
      "lec": "Endocrine system terminology",
      "n": 11
     }
@@ -6643,7 +6643,7 @@ SINA.lectures["term1-endocrine"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-endocrine/11.jpg",
+     "src": "files/slides/term1-endocrine/11.webp",
      "lec": "Endocrine system terminology",
      "n": 11
     }
@@ -6679,7 +6679,7 @@ SINA.lectures["term1-endocrine"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-endocrine/11.jpg",
+     "src": "files/slides/term1-endocrine/11.webp",
      "lec": "Endocrine system terminology",
      "n": 11
     }
@@ -6715,7 +6715,7 @@ SINA.lectures["term1-endocrine"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-endocrine/13.jpg",
+     "src": "files/slides/term1-endocrine/13.webp",
      "lec": "Endocrine system terminology",
      "n": 13
     }
@@ -6755,7 +6755,7 @@ SINA.lectures["term1-endocrine"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-endocrine/13.jpg",
+     "src": "files/slides/term1-endocrine/13.webp",
      "lec": "Endocrine system terminology",
      "n": 13
     }
@@ -6791,7 +6791,7 @@ SINA.lectures["term1-endocrine"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-endocrine/13.jpg",
+     "src": "files/slides/term1-endocrine/13.webp",
      "lec": "Endocrine system terminology",
      "n": 13
     }
@@ -6827,7 +6827,7 @@ SINA.lectures["term1-endocrine"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-endocrine/12.jpg",
+     "src": "files/slides/term1-endocrine/12.webp",
      "lec": "Endocrine system terminology",
      "n": 12
     }
@@ -6863,7 +6863,7 @@ SINA.lectures["term1-endocrine"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-endocrine/14.jpg",
+     "src": "files/slides/term1-endocrine/14.webp",
      "lec": "Endocrine system terminology",
      "n": 14
     }
@@ -6899,7 +6899,7 @@ SINA.lectures["term1-endocrine"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-endocrine/10.jpg",
+     "src": "files/slides/term1-endocrine/10.webp",
      "lec": "Endocrine system terminology",
      "n": 10
     }
@@ -6935,7 +6935,7 @@ SINA.lectures["term1-endocrine"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-endocrine/11.jpg",
+     "src": "files/slides/term1-endocrine/11.webp",
      "lec": "Endocrine system terminology",
      "n": 11
     }
@@ -6976,7 +6976,7 @@ SINA.lectures["term1-endocrine"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-endocrine/40.jpg",
+     "src": "files/slides/term1-endocrine/40.webp",
      "lec": "Endocrine system terminology",
      "n": 40
     }
@@ -7041,7 +7041,7 @@ SINA.lectures["term1-endocrine"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-endocrine/31.jpg",
+     "src": "files/slides/term1-endocrine/31.webp",
      "lec": "Endocrine system terminology",
      "n": 31
     }
@@ -7090,7 +7090,7 @@ SINA.lectures["term1-endocrine"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-endocrine/27.jpg",
+     "src": "files/slides/term1-endocrine/27.webp",
      "lec": "Endocrine system terminology",
      "n": 27
     }
@@ -7169,7 +7169,7 @@ SINA.lectures["term1-endocrine"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-endocrine/06.jpg",
+     "src": "files/slides/term1-endocrine/06.webp",
      "lec": "Endocrine system terminology",
      "n": 6
     }
@@ -7631,7 +7631,7 @@ SINA.lectures["term1-nervous"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-nervous/05.jpg",
+     "src": "files/slides/term1-nervous/05.webp",
      "lec": "Nervous system terminology",
      "n": 5
     }
@@ -7671,7 +7671,7 @@ SINA.lectures["term1-nervous"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-nervous/05.jpg",
+     "src": "files/slides/term1-nervous/05.webp",
      "lec": "Nervous system terminology",
      "n": 5
     }
@@ -7707,7 +7707,7 @@ SINA.lectures["term1-nervous"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-nervous/06.jpg",
+     "src": "files/slides/term1-nervous/06.webp",
      "lec": "Nervous system terminology",
      "n": 6
     }
@@ -7743,7 +7743,7 @@ SINA.lectures["term1-nervous"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-nervous/06.jpg",
+     "src": "files/slides/term1-nervous/06.webp",
      "lec": "Nervous system terminology",
      "n": 6
     }
@@ -7779,7 +7779,7 @@ SINA.lectures["term1-nervous"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-nervous/06.jpg",
+     "src": "files/slides/term1-nervous/06.webp",
      "lec": "Nervous system terminology",
      "n": 6
     }
@@ -7819,7 +7819,7 @@ SINA.lectures["term1-nervous"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-nervous/06.jpg",
+     "src": "files/slides/term1-nervous/06.webp",
      "lec": "Nervous system terminology",
      "n": 6
     }
@@ -7855,7 +7855,7 @@ SINA.lectures["term1-nervous"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-nervous/06.jpg",
+     "src": "files/slides/term1-nervous/06.webp",
      "lec": "Nervous system terminology",
      "n": 6
     }
@@ -7891,7 +7891,7 @@ SINA.lectures["term1-nervous"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-nervous/06.jpg",
+     "src": "files/slides/term1-nervous/06.webp",
      "lec": "Nervous system terminology",
      "n": 6
     }
@@ -7927,7 +7927,7 @@ SINA.lectures["term1-nervous"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-nervous/09.jpg",
+     "src": "files/slides/term1-nervous/09.webp",
      "lec": "Nervous system terminology",
      "n": 9
     }
@@ -7963,7 +7963,7 @@ SINA.lectures["term1-nervous"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-nervous/10.jpg",
+     "src": "files/slides/term1-nervous/10.webp",
      "lec": "Nervous system terminology",
      "n": 10
     }
@@ -7999,7 +7999,7 @@ SINA.lectures["term1-nervous"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-nervous/11.jpg",
+     "src": "files/slides/term1-nervous/11.webp",
      "lec": "Nervous system terminology",
      "n": 11
     }
@@ -8039,7 +8039,7 @@ SINA.lectures["term1-nervous"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-nervous/12.jpg",
+     "src": "files/slides/term1-nervous/12.webp",
      "lec": "Nervous system terminology",
      "n": 12
     }
@@ -8104,7 +8104,7 @@ SINA.lectures["term1-nervous"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-nervous/14.jpg",
+     "src": "files/slides/term1-nervous/14.webp",
      "lec": "Nervous system terminology",
      "n": 14
     }
@@ -8140,7 +8140,7 @@ SINA.lectures["term1-nervous"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-nervous/14.jpg",
+     "src": "files/slides/term1-nervous/14.webp",
      "lec": "Nervous system terminology",
      "n": 14
     }
@@ -8176,7 +8176,7 @@ SINA.lectures["term1-nervous"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-nervous/14.jpg",
+     "src": "files/slides/term1-nervous/14.webp",
      "lec": "Nervous system terminology",
      "n": 14
     }
@@ -8212,7 +8212,7 @@ SINA.lectures["term1-nervous"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-nervous/15.jpg",
+     "src": "files/slides/term1-nervous/15.webp",
      "lec": "Nervous system terminology",
      "n": 15
     }
@@ -8248,7 +8248,7 @@ SINA.lectures["term1-nervous"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-nervous/12.jpg",
+     "src": "files/slides/term1-nervous/12.webp",
      "lec": "Nervous system terminology",
      "n": 12
     }
@@ -8284,7 +8284,7 @@ SINA.lectures["term1-nervous"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-nervous/07.jpg",
+     "src": "files/slides/term1-nervous/07.webp",
      "lec": "Nervous system terminology",
      "n": 7
     }
@@ -8320,7 +8320,7 @@ SINA.lectures["term1-nervous"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-nervous/17.jpg",
+     "src": "files/slides/term1-nervous/17.webp",
      "lec": "Nervous system terminology",
      "n": 17
     }
@@ -8393,7 +8393,7 @@ SINA.lectures["term1-nervous"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-nervous/16.jpg",
+     "src": "files/slides/term1-nervous/16.webp",
      "lec": "Nervous system terminology",
      "n": 16
     }
@@ -8441,7 +8441,7 @@ SINA.lectures["term1-nervous"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-nervous/07.jpg",
+     "src": "files/slides/term1-nervous/07.webp",
      "lec": "Nervous system terminology",
      "n": 7
     }
@@ -8489,7 +8489,7 @@ SINA.lectures["term1-nervous"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-nervous/13.jpg",
+     "src": "files/slides/term1-nervous/13.webp",
      "lec": "Nervous system terminology",
      "n": 13
     }
@@ -8520,7 +8520,7 @@ SINA.lectures["term1-nervous"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-nervous/06.jpg",
+     "src": "files/slides/term1-nervous/06.webp",
      "lec": "Nervous system terminology",
      "n": 6
     }
@@ -8551,7 +8551,7 @@ SINA.lectures["term1-nervous"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-nervous/06.jpg",
+     "src": "files/slides/term1-nervous/06.webp",
      "lec": "Nervous system terminology",
      "n": 6
     }
@@ -8582,7 +8582,7 @@ SINA.lectures["term1-nervous"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-nervous/06.jpg",
+     "src": "files/slides/term1-nervous/06.webp",
      "lec": "Nervous system terminology",
      "n": 6
     }
@@ -8613,7 +8613,7 @@ SINA.lectures["term1-nervous"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-nervous/06.jpg",
+     "src": "files/slides/term1-nervous/06.webp",
      "lec": "Nervous system terminology",
      "n": 6
     }
@@ -8644,7 +8644,7 @@ SINA.lectures["term1-nervous"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-nervous/06.jpg",
+     "src": "files/slides/term1-nervous/06.webp",
      "lec": "Nervous system terminology",
      "n": 6
     }
@@ -8675,7 +8675,7 @@ SINA.lectures["term1-nervous"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-nervous/06.jpg",
+     "src": "files/slides/term1-nervous/06.webp",
      "lec": "Nervous system terminology",
      "n": 6
     }
@@ -9062,7 +9062,7 @@ SINA.lectures["term1-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-immune/05.jpg",
+     "src": "files/slides/term1-immune/05.webp",
      "lec": "Immune and lymphatic system terminology",
      "n": 5
     }
@@ -9098,7 +9098,7 @@ SINA.lectures["term1-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-immune/06.jpg",
+     "src": "files/slides/term1-immune/06.webp",
      "lec": "Immune and lymphatic system terminology",
      "n": 6
     }
@@ -9138,7 +9138,7 @@ SINA.lectures["term1-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-immune/06.jpg",
+     "src": "files/slides/term1-immune/06.webp",
      "lec": "Immune and lymphatic system terminology",
      "n": 6
     }
@@ -9174,7 +9174,7 @@ SINA.lectures["term1-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-immune/06.jpg",
+     "src": "files/slides/term1-immune/06.webp",
      "lec": "Immune and lymphatic system terminology",
      "n": 6
     }
@@ -9239,7 +9239,7 @@ SINA.lectures["term1-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-immune/07.jpg",
+     "src": "files/slides/term1-immune/07.webp",
      "lec": "Immune and lymphatic system terminology",
      "n": 7
     }
@@ -9275,7 +9275,7 @@ SINA.lectures["term1-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-immune/07.jpg",
+     "src": "files/slides/term1-immune/07.webp",
      "lec": "Immune and lymphatic system terminology",
      "n": 7
     }
@@ -9311,7 +9311,7 @@ SINA.lectures["term1-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-immune/09.jpg",
+     "src": "files/slides/term1-immune/09.webp",
      "lec": "Immune and lymphatic system terminology",
      "n": 9
     }
@@ -9347,7 +9347,7 @@ SINA.lectures["term1-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-immune/13.jpg",
+     "src": "files/slides/term1-immune/13.webp",
      "lec": "Immune and lymphatic system terminology",
      "n": 13
     }
@@ -9383,7 +9383,7 @@ SINA.lectures["term1-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-immune/14.jpg",
+     "src": "files/slides/term1-immune/14.webp",
      "lec": "Immune and lymphatic system terminology",
      "n": 14
     }
@@ -9419,7 +9419,7 @@ SINA.lectures["term1-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-immune/09.jpg",
+     "src": "files/slides/term1-immune/09.webp",
      "lec": "Immune and lymphatic system terminology",
      "n": 9
     }
@@ -9459,7 +9459,7 @@ SINA.lectures["term1-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-immune/11.jpg",
+     "src": "files/slides/term1-immune/11.webp",
      "lec": "Immune and lymphatic system terminology",
      "n": 11
     }
@@ -9495,7 +9495,7 @@ SINA.lectures["term1-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-immune/08.jpg",
+     "src": "files/slides/term1-immune/08.webp",
      "lec": "Immune and lymphatic system terminology",
      "n": 8
     }
@@ -9531,7 +9531,7 @@ SINA.lectures["term1-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-immune/21.jpg",
+     "src": "files/slides/term1-immune/21.webp",
      "lec": "Immune and lymphatic system terminology",
      "n": 21
     }
@@ -9625,7 +9625,7 @@ SINA.lectures["term1-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-immune/23.jpg",
+     "src": "files/slides/term1-immune/23.webp",
      "lec": "Immune and lymphatic system terminology",
      "n": 23
     }
@@ -9666,7 +9666,7 @@ SINA.lectures["term1-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-immune/pg24.jpg",
+     "src": "files/slides/term1-immune/pg24.webp",
      "lec": "Immune and lymphatic system terminology",
      "n": 24
     }
@@ -9731,7 +9731,7 @@ SINA.lectures["term1-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-immune/pg35.jpg",
+     "src": "files/slides/term1-immune/pg35.webp",
      "lec": "Immune and lymphatic system terminology",
      "n": 35
     }
@@ -9767,7 +9767,7 @@ SINA.lectures["term1-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-immune/pg33.jpg",
+     "src": "files/slides/term1-immune/pg33.webp",
      "lec": "Immune and lymphatic system terminology",
      "n": 33
     }
@@ -9803,7 +9803,7 @@ SINA.lectures["term1-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-immune/pg18.jpg",
+     "src": "files/slides/term1-immune/pg18.webp",
      "lec": "Immune and lymphatic system terminology",
      "n": 18
     }
@@ -9839,7 +9839,7 @@ SINA.lectures["term1-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-immune/29.jpg",
+     "src": "files/slides/term1-immune/29.webp",
      "lec": "Immune and lymphatic system terminology",
      "n": 29
     }
@@ -9899,7 +9899,7 @@ SINA.lectures["term1-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-immune/06.jpg",
+     "src": "files/slides/term1-immune/06.webp",
      "lec": "Immune and lymphatic system terminology",
      "n": 6
     }
@@ -9930,7 +9930,7 @@ SINA.lectures["term1-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-immune/06.jpg",
+     "src": "files/slides/term1-immune/06.webp",
      "lec": "Immune and lymphatic system terminology",
      "n": 6
     }
@@ -9961,7 +9961,7 @@ SINA.lectures["term1-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-immune/06.jpg",
+     "src": "files/slides/term1-immune/06.webp",
      "lec": "Immune and lymphatic system terminology",
      "n": 6
     }
@@ -9992,7 +9992,7 @@ SINA.lectures["term1-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-immune/06.jpg",
+     "src": "files/slides/term1-immune/06.webp",
      "lec": "Immune and lymphatic system terminology",
      "n": 6
     }
@@ -10023,7 +10023,7 @@ SINA.lectures["term1-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-immune/09.jpg",
+     "src": "files/slides/term1-immune/09.webp",
      "lec": "Immune and lymphatic system terminology",
      "n": 9
     }
@@ -10054,7 +10054,7 @@ SINA.lectures["term1-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-immune/09.jpg",
+     "src": "files/slides/term1-immune/09.webp",
      "lec": "Immune and lymphatic system terminology",
      "n": 9
     }
@@ -10538,7 +10538,7 @@ SINA.lectures["term1-repro"] = {
    },
    "slides": [
     {
-     "src": "files/slides/term1-repro/28.jpg",
+     "src": "files/slides/term1-repro/28.webp",
      "lec": "Reproductive system terminology",
      "n": 28
     }
@@ -10594,7 +10594,7 @@ SINA.lectures["term1-repro"] = {
    },
    "slides": [
     {
-     "src": "files/slides/term1-repro/45.jpg",
+     "src": "files/slides/term1-repro/45.webp",
      "lec": "Reproductive system terminology",
      "n": 45
     }
@@ -10644,7 +10644,7 @@ SINA.lectures["term1-repro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-repro/34.jpg",
+     "src": "files/slides/term1-repro/34.webp",
      "lec": "Reproductive system terminology",
      "n": 34
     }
@@ -10778,7 +10778,7 @@ SINA.lectures["term1-repro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-repro/21.jpg",
+     "src": "files/slides/term1-repro/21.webp",
      "lec": "Reproductive system terminology",
      "n": 21
     }
@@ -10814,7 +10814,7 @@ SINA.lectures["term1-repro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-repro/04.jpg",
+     "src": "files/slides/term1-repro/04.webp",
      "lec": "Reproductive system terminology",
      "n": 4
     }
@@ -10850,7 +10850,7 @@ SINA.lectures["term1-repro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-repro/07.jpg",
+     "src": "files/slides/term1-repro/07.webp",
      "lec": "Reproductive system terminology",
      "n": 7
     }
@@ -10887,7 +10887,7 @@ SINA.lectures["term1-repro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-repro/07.jpg",
+     "src": "files/slides/term1-repro/07.webp",
      "lec": "Reproductive system terminology",
      "n": 7
     }
@@ -10924,7 +10924,7 @@ SINA.lectures["term1-repro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-repro/08.jpg",
+     "src": "files/slides/term1-repro/08.webp",
      "lec": "Reproductive system terminology",
      "n": 8
     }
@@ -10960,7 +10960,7 @@ SINA.lectures["term1-repro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-repro/16.jpg",
+     "src": "files/slides/term1-repro/16.webp",
      "lec": "Reproductive system terminology",
      "n": 16
     }
@@ -10997,7 +10997,7 @@ SINA.lectures["term1-repro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-repro/08.jpg",
+     "src": "files/slides/term1-repro/08.webp",
      "lec": "Reproductive system terminology",
      "n": 8
     }
@@ -11033,7 +11033,7 @@ SINA.lectures["term1-repro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-repro/34.jpg",
+     "src": "files/slides/term1-repro/34.webp",
      "lec": "Reproductive system terminology",
      "n": 34
     }
@@ -11069,7 +11069,7 @@ SINA.lectures["term1-repro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-repro/37.jpg",
+     "src": "files/slides/term1-repro/37.webp",
      "lec": "Reproductive system terminology",
      "n": 37
     }
@@ -11105,7 +11105,7 @@ SINA.lectures["term1-repro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-repro/25.jpg",
+     "src": "files/slides/term1-repro/25.webp",
      "lec": "Reproductive system terminology",
      "n": 25
     }
@@ -11141,7 +11141,7 @@ SINA.lectures["term1-repro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-repro/18.jpg",
+     "src": "files/slides/term1-repro/18.webp",
      "lec": "Reproductive system terminology",
      "n": 18
     }
@@ -11178,7 +11178,7 @@ SINA.lectures["term1-repro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-repro/18.jpg",
+     "src": "files/slides/term1-repro/18.webp",
      "lec": "Reproductive system terminology",
      "n": 18
     }
@@ -11222,7 +11222,7 @@ SINA.lectures["term1-repro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-repro/27.jpg",
+     "src": "files/slides/term1-repro/27.webp",
      "lec": "Reproductive system terminology",
      "n": 27
     }
@@ -11258,7 +11258,7 @@ SINA.lectures["term1-repro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-repro/34.jpg",
+     "src": "files/slides/term1-repro/34.webp",
      "lec": "Reproductive system terminology",
      "n": 34
     }
@@ -11295,7 +11295,7 @@ SINA.lectures["term1-repro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-repro/24.jpg",
+     "src": "files/slides/term1-repro/24.webp",
      "lec": "Reproductive system terminology",
      "n": 24
     }
@@ -11332,7 +11332,7 @@ SINA.lectures["term1-repro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-repro/26.jpg",
+     "src": "files/slides/term1-repro/26.webp",
      "lec": "Reproductive system terminology",
      "n": 26
     }
@@ -11368,7 +11368,7 @@ SINA.lectures["term1-repro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-repro/26.jpg",
+     "src": "files/slides/term1-repro/26.webp",
      "lec": "Reproductive system terminology",
      "n": 26
     }
@@ -11405,7 +11405,7 @@ SINA.lectures["term1-repro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-repro/24.jpg",
+     "src": "files/slides/term1-repro/24.webp",
      "lec": "Reproductive system terminology",
      "n": 24
     }
@@ -11472,7 +11472,7 @@ SINA.lectures["term1-repro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-repro/07.jpg",
+     "src": "files/slides/term1-repro/07.webp",
      "lec": "Reproductive system terminology",
      "n": 7
     }
@@ -11509,7 +11509,7 @@ SINA.lectures["term1-repro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-repro/07.jpg",
+     "src": "files/slides/term1-repro/07.webp",
      "lec": "Reproductive system terminology",
      "n": 7
     }
@@ -11546,7 +11546,7 @@ SINA.lectures["term1-repro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-repro/13.jpg",
+     "src": "files/slides/term1-repro/13.webp",
      "lec": "Reproductive system terminology",
      "n": 13
     }
@@ -11613,7 +11613,7 @@ SINA.lectures["term1-repro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-repro/07.jpg",
+     "src": "files/slides/term1-repro/07.webp",
      "lec": "Reproductive system terminology",
      "n": 7
     }
@@ -12020,7 +12020,7 @@ SINA.lectures["term1-msk"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-msk/05.jpg",
+     "src": "files/slides/term1-msk/05.webp",
      "lec": "Musculoskeletal system terminology",
      "n": 5
     }
@@ -12056,7 +12056,7 @@ SINA.lectures["term1-msk"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-msk/05.jpg",
+     "src": "files/slides/term1-msk/05.webp",
      "lec": "Musculoskeletal system terminology",
      "n": 5
     }
@@ -12092,7 +12092,7 @@ SINA.lectures["term1-msk"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-msk/05.jpg",
+     "src": "files/slides/term1-msk/05.webp",
      "lec": "Musculoskeletal system terminology",
      "n": 5
     }
@@ -12129,7 +12129,7 @@ SINA.lectures["term1-msk"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-msk/16.jpg",
+     "src": "files/slides/term1-msk/16.webp",
      "lec": "Musculoskeletal system terminology",
      "n": 16
     }
@@ -12196,7 +12196,7 @@ SINA.lectures["term1-msk"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-msk/06.jpg",
+     "src": "files/slides/term1-msk/06.webp",
      "lec": "Musculoskeletal system terminology",
      "n": 6
     }
@@ -12233,7 +12233,7 @@ SINA.lectures["term1-msk"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-msk/06.jpg",
+     "src": "files/slides/term1-msk/06.webp",
      "lec": "Musculoskeletal system terminology",
      "n": 6
     }
@@ -12269,7 +12269,7 @@ SINA.lectures["term1-msk"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-msk/07.jpg",
+     "src": "files/slides/term1-msk/07.webp",
      "lec": "Musculoskeletal system terminology",
      "n": 7
     }
@@ -12305,7 +12305,7 @@ SINA.lectures["term1-msk"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-msk/09.jpg",
+     "src": "files/slides/term1-msk/09.webp",
      "lec": "Musculoskeletal system terminology",
      "n": 9
     }
@@ -12341,7 +12341,7 @@ SINA.lectures["term1-msk"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-msk/09.jpg",
+     "src": "files/slides/term1-msk/09.webp",
      "lec": "Musculoskeletal system terminology",
      "n": 9
     }
@@ -12378,7 +12378,7 @@ SINA.lectures["term1-msk"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-msk/08.jpg",
+     "src": "files/slides/term1-msk/08.webp",
      "lec": "Musculoskeletal system terminology",
      "n": 8
     }
@@ -12415,7 +12415,7 @@ SINA.lectures["term1-msk"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-msk/16.jpg",
+     "src": "files/slides/term1-msk/16.webp",
      "lec": "Musculoskeletal system terminology",
      "n": 16
     }
@@ -12452,7 +12452,7 @@ SINA.lectures["term1-msk"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-msk/16.jpg",
+     "src": "files/slides/term1-msk/16.webp",
      "lec": "Musculoskeletal system terminology",
      "n": 16
     }
@@ -12488,7 +12488,7 @@ SINA.lectures["term1-msk"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-msk/09.jpg",
+     "src": "files/slides/term1-msk/09.webp",
      "lec": "Musculoskeletal system terminology",
      "n": 9
     }
@@ -12525,7 +12525,7 @@ SINA.lectures["term1-msk"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-msk/15.jpg",
+     "src": "files/slides/term1-msk/15.webp",
      "lec": "Musculoskeletal system terminology",
      "n": 15
     }
@@ -12562,7 +12562,7 @@ SINA.lectures["term1-msk"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-msk/25.jpg",
+     "src": "files/slides/term1-msk/25.webp",
      "lec": "Musculoskeletal system terminology",
      "n": 25
     }
@@ -12607,7 +12607,7 @@ SINA.lectures["term1-msk"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-msk/25.jpg",
+     "src": "files/slides/term1-msk/25.webp",
      "lec": "Musculoskeletal system terminology",
      "n": 25
     }
@@ -12644,7 +12644,7 @@ SINA.lectures["term1-msk"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-msk/28.jpg",
+     "src": "files/slides/term1-msk/28.webp",
      "lec": "Musculoskeletal system terminology",
      "n": 28
     }
@@ -12681,7 +12681,7 @@ SINA.lectures["term1-msk"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-msk/30.jpg",
+     "src": "files/slides/term1-msk/30.webp",
      "lec": "Musculoskeletal system terminology",
      "n": 30
     }
@@ -12718,7 +12718,7 @@ SINA.lectures["term1-msk"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-msk/25.jpg",
+     "src": "files/slides/term1-msk/25.webp",
      "lec": "Musculoskeletal system terminology",
      "n": 25
     }
@@ -12755,7 +12755,7 @@ SINA.lectures["term1-msk"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-msk/20.jpg",
+     "src": "files/slides/term1-msk/20.webp",
      "lec": "Musculoskeletal system terminology",
      "n": 20
     }
@@ -12800,7 +12800,7 @@ SINA.lectures["term1-msk"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-msk/29.jpg",
+     "src": "files/slides/term1-msk/29.webp",
      "lec": "Musculoskeletal system terminology",
      "n": 29
     }
@@ -12836,7 +12836,7 @@ SINA.lectures["term1-msk"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-msk/28.jpg",
+     "src": "files/slides/term1-msk/28.webp",
      "lec": "Musculoskeletal system terminology",
      "n": 28
     }
@@ -12872,7 +12872,7 @@ SINA.lectures["term1-msk"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-msk/30.jpg",
+     "src": "files/slides/term1-msk/30.webp",
      "lec": "Musculoskeletal system terminology",
      "n": 30
     }
@@ -12909,7 +12909,7 @@ SINA.lectures["term1-msk"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-msk/05.jpg",
+     "src": "files/slides/term1-msk/05.webp",
      "lec": "Musculoskeletal system terminology",
      "n": 5
     }
@@ -12976,7 +12976,7 @@ SINA.lectures["term1-msk"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-msk/05.jpg",
+     "src": "files/slides/term1-msk/05.webp",
      "lec": "Musculoskeletal system terminology",
      "n": 5
     }
@@ -13043,7 +13043,7 @@ SINA.lectures["term1-msk"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-msk/05.jpg",
+     "src": "files/slides/term1-msk/05.webp",
      "lec": "Musculoskeletal system terminology",
      "n": 5
     }
@@ -13507,7 +13507,7 @@ SINA.lectures["term1-skin"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-skin/04.jpg",
+     "src": "files/slides/term1-skin/04.webp",
      "lec": "Integumentary system terminology",
      "n": 4
     }
@@ -13543,7 +13543,7 @@ SINA.lectures["term1-skin"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-skin/04.jpg",
+     "src": "files/slides/term1-skin/04.webp",
      "lec": "Integumentary system terminology",
      "n": 4
     }
@@ -13579,7 +13579,7 @@ SINA.lectures["term1-skin"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-skin/05.jpg",
+     "src": "files/slides/term1-skin/05.webp",
      "lec": "Integumentary system terminology",
      "n": 5
     }
@@ -13615,7 +13615,7 @@ SINA.lectures["term1-skin"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-skin/05.jpg",
+     "src": "files/slides/term1-skin/05.webp",
      "lec": "Integumentary system terminology",
      "n": 5
     }
@@ -13651,7 +13651,7 @@ SINA.lectures["term1-skin"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-skin/06.jpg",
+     "src": "files/slides/term1-skin/06.webp",
      "lec": "Integumentary system terminology",
      "n": 6
     }
@@ -13687,7 +13687,7 @@ SINA.lectures["term1-skin"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-skin/06.jpg",
+     "src": "files/slides/term1-skin/06.webp",
      "lec": "Integumentary system terminology",
      "n": 6
     }
@@ -13724,7 +13724,7 @@ SINA.lectures["term1-skin"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-skin/06.jpg",
+     "src": "files/slides/term1-skin/06.webp",
      "lec": "Integumentary system terminology",
      "n": 6
     }
@@ -13760,7 +13760,7 @@ SINA.lectures["term1-skin"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-skin/17.jpg",
+     "src": "files/slides/term1-skin/17.webp",
      "lec": "Integumentary system terminology",
      "n": 17
     }
@@ -13796,7 +13796,7 @@ SINA.lectures["term1-skin"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-skin/12.jpg",
+     "src": "files/slides/term1-skin/12.webp",
      "lec": "Integumentary system terminology",
      "n": 12
     }
@@ -13832,7 +13832,7 @@ SINA.lectures["term1-skin"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-skin/12.jpg",
+     "src": "files/slides/term1-skin/12.webp",
      "lec": "Integumentary system terminology",
      "n": 12
     }
@@ -13869,7 +13869,7 @@ SINA.lectures["term1-skin"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-skin/13.jpg",
+     "src": "files/slides/term1-skin/13.webp",
      "lec": "Integumentary system terminology",
      "n": 13
     }
@@ -13905,7 +13905,7 @@ SINA.lectures["term1-skin"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-skin/05.jpg",
+     "src": "files/slides/term1-skin/05.webp",
      "lec": "Integumentary system terminology",
      "n": 5
     }
@@ -13941,7 +13941,7 @@ SINA.lectures["term1-skin"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-skin/04.jpg",
+     "src": "files/slides/term1-skin/04.webp",
      "lec": "Integumentary system terminology",
      "n": 4
     }
@@ -13978,7 +13978,7 @@ SINA.lectures["term1-skin"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-skin/13.jpg",
+     "src": "files/slides/term1-skin/13.webp",
      "lec": "Integumentary system terminology",
      "n": 13
     }
@@ -14014,7 +14014,7 @@ SINA.lectures["term1-skin"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-skin/13.jpg",
+     "src": "files/slides/term1-skin/13.webp",
      "lec": "Integumentary system terminology",
      "n": 13
     }
@@ -14050,7 +14050,7 @@ SINA.lectures["term1-skin"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-skin/15.jpg",
+     "src": "files/slides/term1-skin/15.webp",
      "lec": "Integumentary system terminology",
      "n": 15
     }
@@ -14086,7 +14086,7 @@ SINA.lectures["term1-skin"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-skin/15.jpg",
+     "src": "files/slides/term1-skin/15.webp",
      "lec": "Integumentary system terminology",
      "n": 15
     }
@@ -14130,7 +14130,7 @@ SINA.lectures["term1-skin"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-skin/15.jpg",
+     "src": "files/slides/term1-skin/15.webp",
      "lec": "Integumentary system terminology",
      "n": 15
     }
@@ -14166,7 +14166,7 @@ SINA.lectures["term1-skin"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-skin/12.jpg",
+     "src": "files/slides/term1-skin/12.webp",
      "lec": "Integumentary system terminology",
      "n": 12
     }
@@ -14202,7 +14202,7 @@ SINA.lectures["term1-skin"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-skin/12.jpg",
+     "src": "files/slides/term1-skin/12.webp",
      "lec": "Integumentary system terminology",
      "n": 12
     }
@@ -14238,7 +14238,7 @@ SINA.lectures["term1-skin"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-skin/09.jpg",
+     "src": "files/slides/term1-skin/09.webp",
      "lec": "Integumentary system terminology",
      "n": 9
     }
@@ -14282,7 +14282,7 @@ SINA.lectures["term1-skin"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-skin/04.jpg",
+     "src": "files/slides/term1-skin/04.webp",
      "lec": "Integumentary system terminology",
      "n": 4
     }
@@ -14439,7 +14439,7 @@ SINA.lectures["term1-skin"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-skin/05.jpg",
+     "src": "files/slides/term1-skin/05.webp",
      "lec": "Integumentary system terminology",
      "n": 5
     }
@@ -14476,7 +14476,7 @@ SINA.lectures["term1-skin"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/term1-skin/05.jpg",
+     "src": "files/slides/term1-skin/05.webp",
      "lec": "Integumentary system terminology",
      "n": 5
     }

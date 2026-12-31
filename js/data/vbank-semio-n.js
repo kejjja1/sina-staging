@@ -26,7 +26,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-intro/10.jpg",
+      "src": "files/slides/semio-cv-intro/10.webp",
       "lec": "Cardiovascular semiology: introduction",
       "n": 10
      }
@@ -68,17 +68,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-intro/11.jpg",
+      "src": "files/slides/semio-cv-intro/11.webp",
       "lec": "Cardiovascular semiology: introduction",
       "n": 11
      },
      {
-      "src": "files/slides/semio-cv-rhf/15.jpg",
+      "src": "files/slides/semio-cv-rhf/15.webp",
       "lec": "Right heart failure",
       "n": 15
      },
      {
-      "src": "files/slides/semio-cv-rhf/16.jpg",
+      "src": "files/slides/semio-cv-rhf/16.webp",
       "lec": "Right heart failure",
       "n": 16
      }
@@ -120,12 +120,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-intro/17.jpg",
+      "src": "files/slides/semio-cv-intro/17.webp",
       "lec": "Cardiovascular semiology: introduction",
       "n": 17
      },
      {
-      "src": "files/slides/semio-cv-intro/19.jpg",
+      "src": "files/slides/semio-cv-intro/19.webp",
       "lec": "Cardiovascular semiology: introduction",
       "n": 19
      }
@@ -161,12 +161,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-lhf/06.jpg",
+      "src": "files/slides/semio-cv-lhf/06.webp",
       "lec": "Left heart failure",
       "n": 6
      },
      {
-      "src": "files/slides/semio-cv-lhf/14.jpg",
+      "src": "files/slides/semio-cv-lhf/14.webp",
       "lec": "Left heart failure",
       "n": 14
      }
@@ -208,32 +208,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-rhf/04.jpg",
+      "src": "files/slides/semio-cv-rhf/04.webp",
       "lec": "Right heart failure",
       "n": 4
      },
      {
-      "src": "files/slides/semio-cv-rhf/06.jpg",
+      "src": "files/slides/semio-cv-rhf/06.webp",
       "lec": "Right heart failure",
       "n": 6
      },
      {
-      "src": "files/slides/semio-cv-rhf/15.jpg",
+      "src": "files/slides/semio-cv-rhf/15.webp",
       "lec": "Right heart failure",
       "n": 15
      },
      {
-      "src": "files/slides/semio-cv-rhf/16.jpg",
+      "src": "files/slides/semio-cv-rhf/16.webp",
       "lec": "Right heart failure",
       "n": 16
      },
      {
-      "src": "files/slides/semio-cv-rhf/20.jpg",
+      "src": "files/slides/semio-cv-rhf/20.webp",
       "lec": "Right heart failure",
       "n": 20
      },
      {
-      "src": "files/slides/semio-cv-intro/17.jpg",
+      "src": "files/slides/semio-cv-intro/17.webp",
       "lec": "Cardiovascular semiology: introduction",
       "n": 17
      }
@@ -276,27 +276,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-revision/22.jpg",
+      "src": "files/slides/semio-cv-revision/22.webp",
       "lec": "Cardiovascular revision",
       "n": 22
      },
      {
-      "src": "files/slides/semio-cv-revision/24.jpg",
+      "src": "files/slides/semio-cv-revision/24.webp",
       "lec": "Cardiovascular revision",
       "n": 24
      },
      {
-      "src": "files/slides/semio-cv-revision/25.jpg",
+      "src": "files/slides/semio-cv-revision/25.webp",
       "lec": "Cardiovascular revision",
       "n": 25
      },
      {
-      "src": "files/slides/semio-cv-revision/27.jpg",
+      "src": "files/slides/semio-cv-revision/27.webp",
       "lec": "Cardiovascular revision",
       "n": 27
      },
      {
-      "src": "files/slides/semio-cv-angina/14.jpg",
+      "src": "files/slides/semio-cv-angina/14.webp",
       "lec": "Angina pectoris",
       "n": 14
      }
@@ -338,22 +338,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-revision/03.jpg",
+      "src": "files/slides/semio-cv-revision/03.webp",
       "lec": "Cardiovascular revision",
       "n": 3
      },
      {
-      "src": "files/slides/semio-cv-revision/15.jpg",
+      "src": "files/slides/semio-cv-revision/15.webp",
       "lec": "Cardiovascular revision",
       "n": 15
      },
      {
-      "src": "files/slides/semio-cv-revision/26.jpg",
+      "src": "files/slides/semio-cv-revision/26.webp",
       "lec": "Cardiovascular revision",
       "n": 26
      },
      {
-      "src": "files/slides/semio-cv-revision/27.jpg",
+      "src": "files/slides/semio-cv-revision/27.webp",
       "lec": "Cardiovascular revision",
       "n": 27
      }
@@ -395,27 +395,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-onsite/13.jpg",
+      "src": "files/slides/semio-cv-onsite/13.webp",
       "lec": "Cardiovascular on site revision",
       "n": 13
      },
      {
-      "src": "files/slides/semio-cv-onsite/20.jpg",
+      "src": "files/slides/semio-cv-onsite/20.webp",
       "lec": "Cardiovascular on site revision",
       "n": 20
      },
      {
-      "src": "files/slides/semio-cv-onsite/21.jpg",
+      "src": "files/slides/semio-cv-onsite/21.webp",
       "lec": "Cardiovascular on site revision",
       "n": 21
      },
      {
-      "src": "files/slides/semio-cv-onsite/23.jpg",
+      "src": "files/slides/semio-cv-onsite/23.webp",
       "lec": "Cardiovascular on site revision",
       "n": 23
      },
      {
-      "src": "files/slides/semio-cv-onsite/24.jpg",
+      "src": "files/slides/semio-cv-onsite/24.webp",
       "lec": "Cardiovascular on site revision",
       "n": 24
      }
@@ -457,17 +457,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-onsite/05.jpg",
+      "src": "files/slides/semio-cv-onsite/05.webp",
       "lec": "Cardiovascular on site revision",
       "n": 5
      },
      {
-      "src": "files/slides/semio-cv-onsite/06.jpg",
+      "src": "files/slides/semio-cv-onsite/06.webp",
       "lec": "Cardiovascular on site revision",
       "n": 6
      },
      {
-      "src": "files/slides/semio-cv-onsite/07.jpg",
+      "src": "files/slides/semio-cv-onsite/07.webp",
       "lec": "Cardiovascular on site revision",
       "n": 7
      }
@@ -503,12 +503,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-arrhythmia/27.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/27.webp",
       "lec": "Arrhythmias",
       "n": 27
      },
      {
-      "src": "files/slides/semio-cv-arrhythmia/28.jpg",
+      "src": "files/slides/semio-cv-arrhythmia/28.webp",
       "lec": "Arrhythmias",
       "n": 28
      }
@@ -550,17 +550,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-exam/05.jpg",
+      "src": "files/slides/semio-gi-exam/05.webp",
       "lec": "Digestive physical examination",
       "n": 5
      },
      {
-      "src": "files/slides/semio-gi-exam/06.jpg",
+      "src": "files/slides/semio-gi-exam/06.webp",
       "lec": "Digestive physical examination",
       "n": 6
      },
      {
-      "src": "files/slides/semio-gi-exam/07.jpg",
+      "src": "files/slides/semio-gi-exam/07.webp",
       "lec": "Digestive physical examination",
       "n": 7
      }
@@ -602,22 +602,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-exam/10.jpg",
+      "src": "files/slides/semio-gi-exam/10.webp",
       "lec": "Digestive physical examination",
       "n": 10
      },
      {
-      "src": "files/slides/semio-gi-exam/16.jpg",
+      "src": "files/slides/semio-gi-exam/16.webp",
       "lec": "Digestive physical examination",
       "n": 16
      },
      {
-      "src": "files/slides/semio-gi-exam/17.jpg",
+      "src": "files/slides/semio-gi-exam/17.webp",
       "lec": "Digestive physical examination",
       "n": 17
      },
      {
-      "src": "files/slides/semio-gi-vomiting/14.jpg",
+      "src": "files/slides/semio-gi-vomiting/14.webp",
       "lec": "Nausea and vomiting",
       "n": 14
      }
@@ -659,22 +659,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-exam/04.jpg",
+      "src": "files/slides/semio-gi-exam/04.webp",
       "lec": "Digestive physical examination",
       "n": 4
      },
      {
-      "src": "files/slides/semio-gi-exam/10.jpg",
+      "src": "files/slides/semio-gi-exam/10.webp",
       "lec": "Digestive physical examination",
       "n": 10
      },
      {
-      "src": "files/slides/semio-gi-exam/11.jpg",
+      "src": "files/slides/semio-gi-exam/11.webp",
       "lec": "Digestive physical examination",
       "n": 11
      },
      {
-      "src": "files/slides/semio-gi-exam/13.jpg",
+      "src": "files/slides/semio-gi-exam/13.webp",
       "lec": "Digestive physical examination",
       "n": 13
      }
@@ -710,17 +710,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-hepatomegaly/23.jpg",
+      "src": "files/slides/semio-gi-hepatomegaly/23.webp",
       "lec": "Hepatomegaly",
       "n": 23
      },
      {
-      "src": "files/slides/semio-gi-hepatomegaly/25.jpg",
+      "src": "files/slides/semio-gi-hepatomegaly/25.webp",
       "lec": "Hepatomegaly",
       "n": 25
      },
      {
-      "src": "files/slides/semio-gi-hepatomegaly/27.jpg",
+      "src": "files/slides/semio-gi-hepatomegaly/27.webp",
       "lec": "Hepatomegaly",
       "n": 27
      }
@@ -762,22 +762,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-constipation/09.jpg",
+      "src": "files/slides/semio-gi-constipation/09.webp",
       "lec": "Constipation",
       "n": 9
      },
      {
-      "src": "files/slides/semio-gi-constipation/10.jpg",
+      "src": "files/slides/semio-gi-constipation/10.webp",
       "lec": "Constipation",
       "n": 10
      },
      {
-      "src": "files/slides/semio-gi-constipation/23.jpg",
+      "src": "files/slides/semio-gi-constipation/23.webp",
       "lec": "Constipation",
       "n": 23
      },
      {
-      "src": "files/slides/semio-gi-constipation/26.jpg",
+      "src": "files/slides/semio-gi-constipation/26.webp",
       "lec": "Constipation",
       "n": 26
      }
@@ -813,27 +813,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-vomiting/05.jpg",
+      "src": "files/slides/semio-gi-vomiting/05.webp",
       "lec": "Nausea and vomiting",
       "n": 5
      },
      {
-      "src": "files/slides/semio-gi-vomiting/10.jpg",
+      "src": "files/slides/semio-gi-vomiting/10.webp",
       "lec": "Nausea and vomiting",
       "n": 10
      },
      {
-      "src": "files/slides/semio-gi-vomiting/11.jpg",
+      "src": "files/slides/semio-gi-vomiting/11.webp",
       "lec": "Nausea and vomiting",
       "n": 11
      },
      {
-      "src": "files/slides/semio-gi-vomiting/23.jpg",
+      "src": "files/slides/semio-gi-vomiting/23.webp",
       "lec": "Nausea and vomiting",
       "n": 23
      },
      {
-      "src": "files/slides/semio-gi-gerd/08.jpg",
+      "src": "files/slides/semio-gi-gerd/08.webp",
       "lec": "Gastro-oesophageal reflux disease",
       "n": 8
      }
@@ -869,27 +869,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-dysentery/14.jpg",
+      "src": "files/slides/semio-gi-dysentery/14.webp",
       "lec": "Dysentery",
       "n": 14
      },
      {
-      "src": "files/slides/semio-gi-dysentery/15.jpg",
+      "src": "files/slides/semio-gi-dysentery/15.webp",
       "lec": "Dysentery",
       "n": 15
      },
      {
-      "src": "files/slides/semio-gi-dysentery/17.jpg",
+      "src": "files/slides/semio-gi-dysentery/17.webp",
       "lec": "Dysentery",
       "n": 17
      },
      {
-      "src": "files/slides/semio-gi-dysentery/18.jpg",
+      "src": "files/slides/semio-gi-dysentery/18.webp",
       "lec": "Dysentery",
       "n": 18
      },
      {
-      "src": "files/slides/semio-gi-exam/07.jpg",
+      "src": "files/slides/semio-gi-exam/07.webp",
       "lec": "Digestive physical examination",
       "n": 7
      }
@@ -931,22 +931,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-diarrhoea/09.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/09.webp",
       "lec": "Diarrhoea",
       "n": 9
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/10.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/10.webp",
       "lec": "Diarrhoea",
       "n": 10
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/11.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/11.webp",
       "lec": "Diarrhoea",
       "n": 11
      },
      {
-      "src": "files/slides/semio-gi-dysentery/14.jpg",
+      "src": "files/slides/semio-gi-dysentery/14.webp",
       "lec": "Dysentery",
       "n": 14
      }
@@ -982,37 +982,37 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-dysphagia/13.jpg",
+      "src": "files/slides/semio-gi-dysphagia/13.webp",
       "lec": "Dysphagia",
       "n": 13
      },
      {
-      "src": "files/slides/semio-gi-dysphagia/14.jpg",
+      "src": "files/slides/semio-gi-dysphagia/14.webp",
       "lec": "Dysphagia",
       "n": 14
      },
      {
-      "src": "files/slides/semio-gi-dysphagia/15.jpg",
+      "src": "files/slides/semio-gi-dysphagia/15.webp",
       "lec": "Dysphagia",
       "n": 15
      },
      {
-      "src": "files/slides/semio-gi-dysphagia/16.jpg",
+      "src": "files/slides/semio-gi-dysphagia/16.webp",
       "lec": "Dysphagia",
       "n": 16
      },
      {
-      "src": "files/slides/semio-gi-dysphagia/17.jpg",
+      "src": "files/slides/semio-gi-dysphagia/17.webp",
       "lec": "Dysphagia",
       "n": 17
      },
      {
-      "src": "files/slides/semio-gi-dysphagia/18.jpg",
+      "src": "files/slides/semio-gi-dysphagia/18.webp",
       "lec": "Dysphagia",
       "n": 18
      },
      {
-      "src": "files/slides/semio-gi-dysphagia/19.jpg",
+      "src": "files/slides/semio-gi-dysphagia/19.webp",
       "lec": "Dysphagia",
       "n": 19
      }
@@ -1054,32 +1054,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-gerd/09.jpg",
+      "src": "files/slides/semio-gi-gerd/09.webp",
       "lec": "Gastro-oesophageal reflux disease",
       "n": 9
      },
      {
-      "src": "files/slides/semio-gi-gerd/10.jpg",
+      "src": "files/slides/semio-gi-gerd/10.webp",
       "lec": "Gastro-oesophageal reflux disease",
       "n": 10
      },
      {
-      "src": "files/slides/semio-gi-gerd/11.jpg",
+      "src": "files/slides/semio-gi-gerd/11.webp",
       "lec": "Gastro-oesophageal reflux disease",
       "n": 11
      },
      {
-      "src": "files/slides/semio-gi-gerd/12.jpg",
+      "src": "files/slides/semio-gi-gerd/12.webp",
       "lec": "Gastro-oesophageal reflux disease",
       "n": 12
      },
      {
-      "src": "files/slides/semio-gi-gerd/14.jpg",
+      "src": "files/slides/semio-gi-gerd/14.webp",
       "lec": "Gastro-oesophageal reflux disease",
       "n": 14
      },
      {
-      "src": "files/slides/semio-gi-gerd/15.jpg",
+      "src": "files/slides/semio-gi-gerd/15.webp",
       "lec": "Gastro-oesophageal reflux disease",
       "n": 15
      }
@@ -1121,17 +1121,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-gerd/05.jpg",
+      "src": "files/slides/semio-gi-gerd/05.webp",
       "lec": "Gastro-oesophageal reflux disease",
       "n": 5
      },
      {
-      "src": "files/slides/semio-gi-gerd/06.jpg",
+      "src": "files/slides/semio-gi-gerd/06.webp",
       "lec": "Gastro-oesophageal reflux disease",
       "n": 6
      },
      {
-      "src": "files/slides/semio-gi-gerd/16.jpg",
+      "src": "files/slides/semio-gi-gerd/16.webp",
       "lec": "Gastro-oesophageal reflux disease",
       "n": 16
      }
@@ -1167,12 +1167,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-lipids/03.jpg",
+      "src": "files/slides/semio-endo-lipids/03.webp",
       "lec": "Dyslipidaemia and hyperuricaemia semiology",
       "n": 3
      },
      {
-      "src": "files/slides/semio-endo-lipids/20.jpg",
+      "src": "files/slides/semio-endo-lipids/20.webp",
       "lec": "Dyslipidaemia and hyperuricaemia semiology",
       "n": 20
      }
@@ -1214,17 +1214,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-lipids/25.jpg",
+      "src": "files/slides/semio-endo-lipids/25.webp",
       "lec": "Dyslipidaemia and hyperuricaemia semiology",
       "n": 25
      },
      {
-      "src": "files/slides/semio-endo-lipids/27.jpg",
+      "src": "files/slides/semio-endo-lipids/27.webp",
       "lec": "Dyslipidaemia and hyperuricaemia semiology",
       "n": 27
      },
      {
-      "src": "files/slides/semio-endo-lipids/28.jpg",
+      "src": "files/slides/semio-endo-lipids/28.webp",
       "lec": "Dyslipidaemia and hyperuricaemia semiology",
       "n": 28
      }
@@ -1266,22 +1266,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-gonads/18.jpg",
+      "src": "files/slides/semio-endo-gonads/18.webp",
       "lec": "Gonadal dysfunction semiology",
       "n": 18
      },
      {
-      "src": "files/slides/semio-endo-gonads/26.jpg",
+      "src": "files/slides/semio-endo-gonads/26.webp",
       "lec": "Gonadal dysfunction semiology",
       "n": 26
      },
      {
-      "src": "files/slides/semio-endo-gonads/30.jpg",
+      "src": "files/slides/semio-endo-gonads/30.webp",
       "lec": "Gonadal dysfunction semiology",
       "n": 30
      },
      {
-      "src": "files/slides/semio-endo-pituitary/08.jpg",
+      "src": "files/slides/semio-endo-pituitary/08.webp",
       "lec": "Pituitary semiology",
       "n": 8
      }
@@ -1323,17 +1323,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-gonads/10.jpg",
+      "src": "files/slides/semio-endo-gonads/10.webp",
       "lec": "Gonadal dysfunction semiology",
       "n": 10
      },
      {
-      "src": "files/slides/semio-endo-gonads/14.jpg",
+      "src": "files/slides/semio-endo-gonads/14.webp",
       "lec": "Gonadal dysfunction semiology",
       "n": 14
      },
      {
-      "src": "files/slides/semio-endo-gonads/19.jpg",
+      "src": "files/slides/semio-endo-gonads/19.webp",
       "lec": "Gonadal dysfunction semiology",
       "n": 19
      }
@@ -1369,22 +1369,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-parathyroid/12.jpg",
+      "src": "files/slides/semio-endo-parathyroid/12.webp",
       "lec": "Parathyroid semiology",
       "n": 12
      },
      {
-      "src": "files/slides/semio-endo-parathyroid/16.jpg",
+      "src": "files/slides/semio-endo-parathyroid/16.webp",
       "lec": "Parathyroid semiology",
       "n": 16
      },
      {
-      "src": "files/slides/semio-endo-parathyroid/24.jpg",
+      "src": "files/slides/semio-endo-parathyroid/24.webp",
       "lec": "Parathyroid semiology",
       "n": 24
      },
      {
-      "src": "files/slides/semio-endo-parathyroid/33.jpg",
+      "src": "files/slides/semio-endo-parathyroid/33.webp",
       "lec": "Parathyroid semiology",
       "n": 33
      }
@@ -1426,12 +1426,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-parathyroid/16.jpg",
+      "src": "files/slides/semio-endo-parathyroid/16.webp",
       "lec": "Parathyroid semiology",
       "n": 16
      },
      {
-      "src": "files/slides/semio-endo-parathyroid/21.jpg",
+      "src": "files/slides/semio-endo-parathyroid/21.webp",
       "lec": "Parathyroid semiology",
       "n": 21
      }
@@ -1467,22 +1467,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-pituitary/15.jpg",
+      "src": "files/slides/semio-endo-pituitary/15.webp",
       "lec": "Pituitary semiology",
       "n": 15
      },
      {
-      "src": "files/slides/semio-endo-pituitary/17.jpg",
+      "src": "files/slides/semio-endo-pituitary/17.webp",
       "lec": "Pituitary semiology",
       "n": 17
      },
      {
-      "src": "files/slides/semio-endo-pituitary/18.jpg",
+      "src": "files/slides/semio-endo-pituitary/18.webp",
       "lec": "Pituitary semiology",
       "n": 18
      },
      {
-      "src": "files/slides/semio-endo-pituitary/14.jpg",
+      "src": "files/slides/semio-endo-pituitary/14.webp",
       "lec": "Pituitary semiology",
       "n": 14
      }
@@ -1524,17 +1524,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-pituitary/34.jpg",
+      "src": "files/slides/semio-endo-pituitary/34.webp",
       "lec": "Pituitary semiology",
       "n": 34
      },
      {
-      "src": "files/slides/semio-endo-pituitary/35.jpg",
+      "src": "files/slides/semio-endo-pituitary/35.webp",
       "lec": "Pituitary semiology",
       "n": 35
      },
      {
-      "src": "files/slides/semio-endo-diabetes/29.jpg",
+      "src": "files/slides/semio-endo-diabetes/29.webp",
       "lec": "Diabetes semiology",
       "n": 29
      }
@@ -1576,22 +1576,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-diarrhoea/17.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/17.webp",
       "lec": "Diarrhoea",
       "n": 17
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/18.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/18.webp",
       "lec": "Diarrhoea",
       "n": 18
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/19.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/19.webp",
       "lec": "Diarrhoea",
       "n": 19
      },
      {
-      "src": "files/slides/semio-gi-diarrhoea/20.jpg",
+      "src": "files/slides/semio-gi-diarrhoea/20.webp",
       "lec": "Diarrhoea",
       "n": 20
      }
@@ -1634,17 +1634,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-revision/26.jpg",
+      "src": "files/slides/semio-cv-revision/26.webp",
       "lec": "Cardiovascular revision",
       "n": 26
      },
      {
-      "src": "files/slides/semio-cv-revision/27.jpg",
+      "src": "files/slides/semio-cv-revision/27.webp",
       "lec": "Cardiovascular revision",
       "n": 27
      },
      {
-      "src": "files/slides/semio-cv-revision/28.jpg",
+      "src": "files/slides/semio-cv-revision/28.webp",
       "lec": "Cardiovascular revision",
       "n": 28
      }
@@ -1686,17 +1686,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-diabetes/40.jpg",
+      "src": "files/slides/semio-endo-diabetes/40.webp",
       "lec": "Diabetes semiology",
       "n": 40
      },
      {
-      "src": "files/slides/semio-endo-diabetes/48.jpg",
+      "src": "files/slides/semio-endo-diabetes/48.webp",
       "lec": "Diabetes semiology",
       "n": 48
      },
      {
-      "src": "files/slides/semio-endo-diabetes/49.jpg",
+      "src": "files/slides/semio-endo-diabetes/49.webp",
       "lec": "Diabetes semiology",
       "n": 49
      }
@@ -1738,22 +1738,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-jaundice/14.jpg",
+      "src": "files/slides/semio-gi-jaundice/14.webp",
       "lec": "Jaundice",
       "n": 14
      },
      {
-      "src": "files/slides/semio-gi-jaundice/16.jpg",
+      "src": "files/slides/semio-gi-jaundice/16.webp",
       "lec": "Jaundice",
       "n": 16
      },
      {
-      "src": "files/slides/semio-gi-jaundice/17.jpg",
+      "src": "files/slides/semio-gi-jaundice/17.webp",
       "lec": "Jaundice",
       "n": 17
      },
      {
-      "src": "files/slides/semio-gi-jaundice/22.jpg",
+      "src": "files/slides/semio-gi-jaundice/22.webp",
       "lec": "Jaundice",
       "n": 22
      }
@@ -1795,22 +1795,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-dysphagia/05.jpg",
+      "src": "files/slides/semio-gi-dysphagia/05.webp",
       "lec": "Dysphagia",
       "n": 5
      },
      {
-      "src": "files/slides/semio-gi-dysphagia/10.jpg",
+      "src": "files/slides/semio-gi-dysphagia/10.webp",
       "lec": "Dysphagia",
       "n": 10
      },
      {
-      "src": "files/slides/semio-gi-dysphagia/12.jpg",
+      "src": "files/slides/semio-gi-dysphagia/12.webp",
       "lec": "Dysphagia",
       "n": 12
      },
      {
-      "src": "files/slides/semio-gi-dysphagia/17.jpg",
+      "src": "files/slides/semio-gi-dysphagia/17.webp",
       "lec": "Dysphagia",
       "n": 17
      }
@@ -1852,27 +1852,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-cv-rhf/09.jpg",
+      "src": "files/slides/semio-cv-rhf/09.webp",
       "lec": "Right heart failure",
       "n": 9
      },
      {
-      "src": "files/slides/semio-cv-rhf/12.jpg",
+      "src": "files/slides/semio-cv-rhf/12.webp",
       "lec": "Right heart failure",
       "n": 12
      },
      {
-      "src": "files/slides/semio-cv-rhf/13.jpg",
+      "src": "files/slides/semio-cv-rhf/13.webp",
       "lec": "Right heart failure",
       "n": 13
      },
      {
-      "src": "files/slides/semio-cv-rhf/04.jpg",
+      "src": "files/slides/semio-cv-rhf/04.webp",
       "lec": "Right heart failure",
       "n": 4
      },
      {
-      "src": "files/slides/semio-cv-rhf/06.jpg",
+      "src": "files/slides/semio-cv-rhf/06.webp",
       "lec": "Right heart failure",
       "n": 6
      }
@@ -1914,17 +1914,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-hepatomegaly/16.jpg",
+      "src": "files/slides/semio-gi-hepatomegaly/16.webp",
       "lec": "Hepatomegaly",
       "n": 16
      },
      {
-      "src": "files/slides/semio-gi-hepatomegaly/23.jpg",
+      "src": "files/slides/semio-gi-hepatomegaly/23.webp",
       "lec": "Hepatomegaly",
       "n": 23
      },
      {
-      "src": "files/slides/semio-gi-hepatomegaly/25.jpg",
+      "src": "files/slides/semio-gi-hepatomegaly/25.webp",
       "lec": "Hepatomegaly",
       "n": 25
      }
@@ -1966,22 +1966,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-vomiting/14.jpg",
+      "src": "files/slides/semio-gi-vomiting/14.webp",
       "lec": "Nausea and vomiting",
       "n": 14
      },
      {
-      "src": "files/slides/semio-gi-vomiting/15.jpg",
+      "src": "files/slides/semio-gi-vomiting/15.webp",
       "lec": "Nausea and vomiting",
       "n": 15
      },
      {
-      "src": "files/slides/semio-gi-vomiting/21.jpg",
+      "src": "files/slides/semio-gi-vomiting/21.webp",
       "lec": "Nausea and vomiting",
       "n": 21
      },
      {
-      "src": "files/slides/semio-gi-vomiting/24.jpg",
+      "src": "files/slides/semio-gi-vomiting/24.webp",
       "lec": "Nausea and vomiting",
       "n": 24
      }
@@ -2023,17 +2023,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-vomiting/27.jpg",
+      "src": "files/slides/semio-gi-vomiting/27.webp",
       "lec": "Nausea and vomiting",
       "n": 27
      },
      {
-      "src": "files/slides/semio-gi-vomiting/28.jpg",
+      "src": "files/slides/semio-gi-vomiting/28.webp",
       "lec": "Nausea and vomiting",
       "n": 28
      },
      {
-      "src": "files/slides/semio-endo-adrenal/61.jpg",
+      "src": "files/slides/semio-endo-adrenal/61.webp",
       "lec": "Adrenal semiology",
       "n": 61
      }
@@ -2075,27 +2075,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-constipation/09.jpg",
+      "src": "files/slides/semio-gi-constipation/09.webp",
       "lec": "Constipation",
       "n": 9
      },
      {
-      "src": "files/slides/semio-gi-constipation/10.jpg",
+      "src": "files/slides/semio-gi-constipation/10.webp",
       "lec": "Constipation",
       "n": 10
      },
      {
-      "src": "files/slides/semio-gi-constipation/26.jpg",
+      "src": "files/slides/semio-gi-constipation/26.webp",
       "lec": "Constipation",
       "n": 26
      },
      {
-      "src": "files/slides/semio-gi-constipation/27.jpg",
+      "src": "files/slides/semio-gi-constipation/27.webp",
       "lec": "Constipation",
       "n": 27
      },
      {
-      "src": "files/slides/semio-gi-constipation/28.jpg",
+      "src": "files/slides/semio-gi-constipation/28.webp",
       "lec": "Constipation",
       "n": 28
      }
@@ -2137,17 +2137,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-gi-jaundice/16.jpg",
+      "src": "files/slides/semio-gi-jaundice/16.webp",
       "lec": "Jaundice",
       "n": 16
      },
      {
-      "src": "files/slides/semio-gi-jaundice/20.jpg",
+      "src": "files/slides/semio-gi-jaundice/20.webp",
       "lec": "Jaundice",
       "n": 20
      },
      {
-      "src": "files/slides/semio-gi-jaundice/22.jpg",
+      "src": "files/slides/semio-gi-jaundice/22.webp",
       "lec": "Jaundice",
       "n": 22
      }
@@ -2189,22 +2189,22 @@ SINA.vbank = (SINA.vbank || []).concat([
      ],
      "slides": [
       {
-       "src": "files/slides/semio-gi-dysphagia/03.jpg",
+       "src": "files/slides/semio-gi-dysphagia/03.webp",
        "lec": "Dysphagia",
        "n": 3
       },
       {
-       "src": "files/slides/semio-gi-dysphagia/13.jpg",
+       "src": "files/slides/semio-gi-dysphagia/13.webp",
        "lec": "Dysphagia",
        "n": 13
       },
       {
-       "src": "files/slides/semio-gi-dysphagia/20.jpg",
+       "src": "files/slides/semio-gi-dysphagia/20.webp",
        "lec": "Dysphagia",
        "n": 20
       },
       {
-       "src": "files/slides/semio-gi-dysphagia/18.jpg",
+       "src": "files/slides/semio-gi-dysphagia/18.webp",
        "lec": "Dysphagia",
        "n": 18
       }
@@ -2246,17 +2246,17 @@ SINA.vbank = (SINA.vbank || []).concat([
      ],
      "slides": [
       {
-       "src": "files/slides/semio-gi-bleeding/07.jpg",
+       "src": "files/slides/semio-gi-bleeding/07.webp",
        "lec": "Gastrointestinal bleeding",
        "n": 7
       },
       {
-       "src": "files/slides/semio-gi-bleeding/15.jpg",
+       "src": "files/slides/semio-gi-bleeding/15.webp",
        "lec": "Gastrointestinal bleeding",
        "n": 15
       },
       {
-       "src": "files/slides/semio-gi-bleeding/17.jpg",
+       "src": "files/slides/semio-gi-bleeding/17.webp",
        "lec": "Gastrointestinal bleeding",
        "n": 17
       }
@@ -2298,17 +2298,17 @@ SINA.vbank = (SINA.vbank || []).concat([
      ],
      "slides": [
       {
-       "src": "files/slides/semio-gi-vomiting/30.jpg",
+       "src": "files/slides/semio-gi-vomiting/30.webp",
        "lec": "Nausea and vomiting",
        "n": 30
       },
       {
-       "src": "files/slides/semio-gi-vomiting/31.jpg",
+       "src": "files/slides/semio-gi-vomiting/31.webp",
        "lec": "Nausea and vomiting",
        "n": 31
       },
       {
-       "src": "files/slides/semio-gi-vomiting/25.jpg",
+       "src": "files/slides/semio-gi-vomiting/25.webp",
        "lec": "Nausea and vomiting",
        "n": 25
       }
@@ -2350,17 +2350,17 @@ SINA.vbank = (SINA.vbank || []).concat([
      ],
      "slides": [
       {
-       "src": "files/slides/semio-gi-diarrhoea/19.jpg",
+       "src": "files/slides/semio-gi-diarrhoea/19.webp",
        "lec": "Diarrhoea",
        "n": 19
       },
       {
-       "src": "files/slides/semio-gi-diarrhoea/17.jpg",
+       "src": "files/slides/semio-gi-diarrhoea/17.webp",
        "lec": "Diarrhoea",
        "n": 17
       },
       {
-       "src": "files/slides/semio-gi-diarrhoea/18.jpg",
+       "src": "files/slides/semio-gi-diarrhoea/18.webp",
        "lec": "Diarrhoea",
        "n": 18
       }
@@ -2402,17 +2402,17 @@ SINA.vbank = (SINA.vbank || []).concat([
      ],
      "slides": [
       {
-       "src": "files/slides/semio-gi-ascites/34.jpg",
+       "src": "files/slides/semio-gi-ascites/34.webp",
        "lec": "Ascites",
        "n": 34
       },
       {
-       "src": "files/slides/semio-gi-ascites/33.jpg",
+       "src": "files/slides/semio-gi-ascites/33.webp",
        "lec": "Ascites",
        "n": 33
       },
       {
-       "src": "files/slides/semio-gi-ascites/35.jpg",
+       "src": "files/slides/semio-gi-ascites/35.webp",
        "lec": "Ascites",
        "n": 35
       }
@@ -2454,12 +2454,12 @@ SINA.vbank = (SINA.vbank || []).concat([
      ],
      "slides": [
       {
-       "src": "files/slides/semio-gi-jaundice/22.jpg",
+       "src": "files/slides/semio-gi-jaundice/22.webp",
        "lec": "Jaundice",
        "n": 22
       },
       {
-       "src": "files/slides/semio-gi-jaundice/23.jpg",
+       "src": "files/slides/semio-gi-jaundice/23.webp",
        "lec": "Jaundice",
        "n": 23
       }
@@ -2501,22 +2501,22 @@ SINA.vbank = (SINA.vbank || []).concat([
      ],
      "slides": [
       {
-       "src": "files/slides/semio-gi-jaundice/14.jpg",
+       "src": "files/slides/semio-gi-jaundice/14.webp",
        "lec": "Jaundice",
        "n": 14
       },
       {
-       "src": "files/slides/semio-gi-jaundice/16.jpg",
+       "src": "files/slides/semio-gi-jaundice/16.webp",
        "lec": "Jaundice",
        "n": 16
       },
       {
-       "src": "files/slides/semio-gi-jaundice/22.jpg",
+       "src": "files/slides/semio-gi-jaundice/22.webp",
        "lec": "Jaundice",
        "n": 22
       },
       {
-       "src": "files/slides/semio-gi-jaundice/23.jpg",
+       "src": "files/slides/semio-gi-jaundice/23.webp",
        "lec": "Jaundice",
        "n": 23
       }
@@ -2558,17 +2558,17 @@ SINA.vbank = (SINA.vbank || []).concat([
      ],
      "slides": [
       {
-       "src": "files/slides/semio-gi-hepatomegaly/27.jpg",
+       "src": "files/slides/semio-gi-hepatomegaly/27.webp",
        "lec": "Hepatomegaly",
        "n": 27
       },
       {
-       "src": "files/slides/semio-gi-hepatomegaly/23.jpg",
+       "src": "files/slides/semio-gi-hepatomegaly/23.webp",
        "lec": "Hepatomegaly",
        "n": 23
       },
       {
-       "src": "files/slides/semio-gi-hepatomegaly/28.jpg",
+       "src": "files/slides/semio-gi-hepatomegaly/28.webp",
        "lec": "Hepatomegaly",
        "n": 28
       }
@@ -2610,12 +2610,12 @@ SINA.vbank = (SINA.vbank || []).concat([
      ],
      "slides": [
       {
-       "src": "files/slides/semio-gi-exam/06.jpg",
+       "src": "files/slides/semio-gi-exam/06.webp",
        "lec": "Digestive physical examination",
        "n": 6
       },
       {
-       "src": "files/slides/semio-gi-exam/07.jpg",
+       "src": "files/slides/semio-gi-exam/07.webp",
        "lec": "Digestive physical examination",
        "n": 7
       }
@@ -2657,22 +2657,22 @@ SINA.vbank = (SINA.vbank || []).concat([
      ],
      "slides": [
       {
-       "src": "files/slides/semio-gi-dysentery/20.jpg",
+       "src": "files/slides/semio-gi-dysentery/20.webp",
        "lec": "Dysentery",
        "n": 20
       },
       {
-       "src": "files/slides/semio-gi-dysentery/14.jpg",
+       "src": "files/slides/semio-gi-dysentery/14.webp",
        "lec": "Dysentery",
        "n": 14
       },
       {
-       "src": "files/slides/semio-gi-dysentery/16.jpg",
+       "src": "files/slides/semio-gi-dysentery/16.webp",
        "lec": "Dysentery",
        "n": 16
       },
       {
-       "src": "files/slides/semio-gi-dysentery/17.jpg",
+       "src": "files/slides/semio-gi-dysentery/17.webp",
        "lec": "Dysentery",
        "n": 17
       }

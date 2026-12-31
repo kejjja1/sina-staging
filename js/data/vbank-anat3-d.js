@@ -26,37 +26,37 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/12.jpg",
+      "src": "files/slides/anat3-brainstem/12.webp",
       "lec": "Anatomy of the brainstem",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-brainstem/14.jpg",
+      "src": "files/slides/anat3-brainstem/14.webp",
       "lec": "Anatomy of the brainstem",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-brainstem/18.jpg",
+      "src": "files/slides/anat3-brainstem/18.webp",
       "lec": "Anatomy of the brainstem",
       "n": 18
      },
      {
-      "src": "files/slides/anat3-brainstem/21.jpg",
+      "src": "files/slides/anat3-brainstem/21.webp",
       "lec": "Anatomy of the brainstem",
       "n": 21
      },
      {
-      "src": "files/slides/anat3-brainstem/36.jpg",
+      "src": "files/slides/anat3-brainstem/36.webp",
       "lec": "Anatomy of the brainstem",
       "n": 36
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/14.jpg",
+      "src": "files/slides/anat3-ocular-muscles/14.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-oral-cavity/15.jpg",
+      "src": "files/slides/anat3-oral-cavity/15.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 15
      }
@@ -99,27 +99,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/11.jpg",
+      "src": "files/slides/anat3-brainstem/11.webp",
       "lec": "Anatomy of the brainstem",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-brainstem/14.jpg",
+      "src": "files/slides/anat3-brainstem/14.webp",
       "lec": "Anatomy of the brainstem",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-brainstem/17.jpg",
+      "src": "files/slides/anat3-brainstem/17.webp",
       "lec": "Anatomy of the brainstem",
       "n": 17
      },
      {
-      "src": "files/slides/anat3-brainstem/33.jpg",
+      "src": "files/slides/anat3-brainstem/33.webp",
       "lec": "Anatomy of the brainstem",
       "n": 33
      },
      {
-      "src": "files/slides/anat3-eye-innervation/14.jpg",
+      "src": "files/slides/anat3-eye-innervation/14.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 14
      }
@@ -161,22 +161,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/16.jpg",
+      "src": "files/slides/anat3-brainstem/16.webp",
       "lec": "Anatomy of the brainstem",
       "n": 16
      },
      {
-      "src": "files/slides/anat3-brainstem/18.jpg",
+      "src": "files/slides/anat3-brainstem/18.webp",
       "lec": "Anatomy of the brainstem",
       "n": 18
      },
      {
-      "src": "files/slides/anat3-brainstem/28.jpg",
+      "src": "files/slides/anat3-brainstem/28.webp",
       "lec": "Anatomy of the brainstem",
       "n": 28
      },
      {
-      "src": "files/slides/anat3-cerebrum/55.jpg",
+      "src": "files/slides/anat3-cerebrum/55.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 55
      }
@@ -218,32 +218,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/16.jpg",
+      "src": "files/slides/anat3-brainstem/16.webp",
       "lec": "Anatomy of the brainstem",
       "n": 16
      },
      {
-      "src": "files/slides/anat3-brainstem/18.jpg",
+      "src": "files/slides/anat3-brainstem/18.webp",
       "lec": "Anatomy of the brainstem",
       "n": 18
      },
      {
-      "src": "files/slides/anat3-brainstem/21.jpg",
+      "src": "files/slides/anat3-brainstem/21.webp",
       "lec": "Anatomy of the brainstem",
       "n": 21
      },
      {
-      "src": "files/slides/anat3-brainstem/22.jpg",
+      "src": "files/slides/anat3-brainstem/22.webp",
       "lec": "Anatomy of the brainstem",
       "n": 22
      },
      {
-      "src": "files/slides/anat3-larynx/55.jpg",
+      "src": "files/slides/anat3-larynx/55.webp",
       "lec": "Anatomy of the larynx",
       "n": 55
      },
      {
-      "src": "files/slides/anat3-oral-cavity/15.jpg",
+      "src": "files/slides/anat3-oral-cavity/15.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 15
      }
@@ -285,17 +285,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/10.jpg",
+      "src": "files/slides/anat3-brainstem/10.webp",
       "lec": "Anatomy of the brainstem",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-brainstem/11.jpg",
+      "src": "files/slides/anat3-brainstem/11.webp",
       "lec": "Anatomy of the brainstem",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-diencephalon/09.jpg",
+      "src": "files/slides/anat3-diencephalon/09.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 9
      }
@@ -337,22 +337,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/14.jpg",
+      "src": "files/slides/anat3-brainstem/14.webp",
       "lec": "Anatomy of the brainstem",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-brainstem/17.jpg",
+      "src": "files/slides/anat3-brainstem/17.webp",
       "lec": "Anatomy of the brainstem",
       "n": 17
      },
      {
-      "src": "files/slides/anat3-brainstem/18.jpg",
+      "src": "files/slides/anat3-brainstem/18.webp",
       "lec": "Anatomy of the brainstem",
       "n": 18
      },
      {
-      "src": "files/slides/anat3-brainstem/25.jpg",
+      "src": "files/slides/anat3-brainstem/25.webp",
       "lec": "Anatomy of the brainstem",
       "n": 25
      }
@@ -394,27 +394,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/04.jpg",
+      "src": "files/slides/anat3-brainstem/04.webp",
       "lec": "Anatomy of the brainstem",
       "n": 4
      },
      {
-      "src": "files/slides/anat3-brainstem/08.jpg",
+      "src": "files/slides/anat3-brainstem/08.webp",
       "lec": "Anatomy of the brainstem",
       "n": 8
      },
      {
-      "src": "files/slides/anat3-brainstem/26.jpg",
+      "src": "files/slides/anat3-brainstem/26.webp",
       "lec": "Anatomy of the brainstem",
       "n": 26
      },
      {
-      "src": "files/slides/anat3-brainstem/27.jpg",
+      "src": "files/slides/anat3-brainstem/27.webp",
       "lec": "Anatomy of the brainstem",
       "n": 27
      },
      {
-      "src": "files/slides/anat3-brainstem/28.jpg",
+      "src": "files/slides/anat3-brainstem/28.webp",
       "lec": "Anatomy of the brainstem",
       "n": 28
      }
@@ -450,27 +450,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebellum/05.jpg",
+      "src": "files/slides/anat3-cerebellum/05.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 5
      },
      {
-      "src": "files/slides/anat3-cerebellum/40.jpg",
+      "src": "files/slides/anat3-cerebellum/40.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 40
      },
      {
-      "src": "files/slides/anat3-cerebrum/23.jpg",
+      "src": "files/slides/anat3-cerebrum/23.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-cerebrum/51.jpg",
+      "src": "files/slides/anat3-cerebrum/51.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 51
      },
      {
-      "src": "files/slides/anat3-cerebrum/54.jpg",
+      "src": "files/slides/anat3-cerebrum/54.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 54
      }
@@ -512,32 +512,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebellum/16.jpg",
+      "src": "files/slides/anat3-cerebellum/16.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 16
      },
      {
-      "src": "files/slides/anat3-cerebellum/37.jpg",
+      "src": "files/slides/anat3-cerebellum/37.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 37
      },
      {
-      "src": "files/slides/anat3-cerebellum/38.jpg",
+      "src": "files/slides/anat3-cerebellum/38.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 38
      },
      {
-      "src": "files/slides/anat3-cerebellum/39.jpg",
+      "src": "files/slides/anat3-cerebellum/39.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 39
      },
      {
-      "src": "files/slides/anat3-cerebellum/40.jpg",
+      "src": "files/slides/anat3-cerebellum/40.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 40
      },
      {
-      "src": "files/slides/anat3-brainstem/16.jpg",
+      "src": "files/slides/anat3-brainstem/16.webp",
       "lec": "Anatomy of the brainstem",
       "n": 16
      }
@@ -579,32 +579,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebellum/16.jpg",
+      "src": "files/slides/anat3-cerebellum/16.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 16
      },
      {
-      "src": "files/slides/anat3-cerebellum/37.jpg",
+      "src": "files/slides/anat3-cerebellum/37.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 37
      },
      {
-      "src": "files/slides/anat3-cerebellum/38.jpg",
+      "src": "files/slides/anat3-cerebellum/38.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 38
      },
      {
-      "src": "files/slides/anat3-cerebellum/39.jpg",
+      "src": "files/slides/anat3-cerebellum/39.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 39
      },
      {
-      "src": "files/slides/anat3-brainstem/08.jpg",
+      "src": "files/slides/anat3-brainstem/08.webp",
       "lec": "Anatomy of the brainstem",
       "n": 8
      },
      {
-      "src": "files/slides/anat3-cerebrum/55.jpg",
+      "src": "files/slides/anat3-cerebrum/55.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 55
      }
@@ -646,27 +646,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebellum/12.jpg",
+      "src": "files/slides/anat3-cerebellum/12.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-cerebellum/14.jpg",
+      "src": "files/slides/anat3-cerebellum/14.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-cerebellum/15.jpg",
+      "src": "files/slides/anat3-cerebellum/15.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-cerebellum/29.jpg",
+      "src": "files/slides/anat3-cerebellum/29.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 29
      },
      {
-      "src": "files/slides/anat3-cerebellum/30.jpg",
+      "src": "files/slides/anat3-cerebellum/30.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 30
      }
@@ -708,37 +708,37 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebellum/05.jpg",
+      "src": "files/slides/anat3-cerebellum/05.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 5
      },
      {
-      "src": "files/slides/anat3-cerebellum/12.jpg",
+      "src": "files/slides/anat3-cerebellum/12.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-cerebellum/13.jpg",
+      "src": "files/slides/anat3-cerebellum/13.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 13
      },
      {
-      "src": "files/slides/anat3-cerebellum/27.jpg",
+      "src": "files/slides/anat3-cerebellum/27.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 27
      },
      {
-      "src": "files/slides/anat3-brainstem/04.jpg",
+      "src": "files/slides/anat3-brainstem/04.webp",
       "lec": "Anatomy of the brainstem",
       "n": 4
      },
      {
-      "src": "files/slides/anat3-brainstem/10.jpg",
+      "src": "files/slides/anat3-brainstem/10.webp",
       "lec": "Anatomy of the brainstem",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-diencephalon/18.jpg",
+      "src": "files/slides/anat3-diencephalon/18.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 18
      }
@@ -780,37 +780,37 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebellum/05.jpg",
+      "src": "files/slides/anat3-cerebellum/05.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 5
      },
      {
-      "src": "files/slides/anat3-cerebellum/26.jpg",
+      "src": "files/slides/anat3-cerebellum/26.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 26
      },
      {
-      "src": "files/slides/anat3-brainstem/33.jpg",
+      "src": "files/slides/anat3-brainstem/33.webp",
       "lec": "Anatomy of the brainstem",
       "n": 33
      },
      {
-      "src": "files/slides/anat3-cerebrum/10.jpg",
+      "src": "files/slides/anat3-cerebrum/10.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-cerebrum/37.jpg",
+      "src": "files/slides/anat3-cerebrum/37.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 37
      },
      {
-      "src": "files/slides/anat3-diencephalon/10.jpg",
+      "src": "files/slides/anat3-diencephalon/10.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-ventricles/54.jpg",
+      "src": "files/slides/anat3-ventricles/54.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 54
      }
@@ -852,27 +852,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebellum/19.jpg",
+      "src": "files/slides/anat3-cerebellum/19.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 19
      },
      {
-      "src": "files/slides/anat3-cerebellum/22.jpg",
+      "src": "files/slides/anat3-cerebellum/22.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 22
      },
      {
-      "src": "files/slides/anat3-cerebellum/29.jpg",
+      "src": "files/slides/anat3-cerebellum/29.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 29
      },
      {
-      "src": "files/slides/anat3-cerebellum/30.jpg",
+      "src": "files/slides/anat3-cerebellum/30.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 30
      },
      {
-      "src": "files/slides/anat3-cerebellum/40.jpg",
+      "src": "files/slides/anat3-cerebellum/40.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 40
      }
@@ -908,27 +908,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/38.jpg",
+      "src": "files/slides/anat3-cerebrum/38.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 38
      },
      {
-      "src": "files/slides/anat3-cerebrum/42.jpg",
+      "src": "files/slides/anat3-cerebrum/42.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 42
      },
      {
-      "src": "files/slides/anat3-cerebrum/43.jpg",
+      "src": "files/slides/anat3-cerebrum/43.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 43
      },
      {
-      "src": "files/slides/anat3-cerebrum/51.jpg",
+      "src": "files/slides/anat3-cerebrum/51.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 51
      },
      {
-      "src": "files/slides/anat3-cerebrum/55.jpg",
+      "src": "files/slides/anat3-cerebrum/55.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 55
      }
@@ -970,37 +970,37 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/20.jpg",
+      "src": "files/slides/anat3-cerebrum/20.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 20
      },
      {
-      "src": "files/slides/anat3-cerebrum/26.jpg",
+      "src": "files/slides/anat3-cerebrum/26.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 26
      },
      {
-      "src": "files/slides/anat3-cerebrum/54.jpg",
+      "src": "files/slides/anat3-cerebrum/54.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 54
      },
      {
-      "src": "files/slides/anat3-cerebrum/68.jpg",
+      "src": "files/slides/anat3-cerebrum/68.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 68
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/32.jpg",
+      "src": "files/slides/anat3-ocular-muscles/32.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 32
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/33.jpg",
+      "src": "files/slides/anat3-ocular-muscles/33.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 33
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/34.jpg",
+      "src": "files/slides/anat3-ocular-muscles/34.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 34
      }
@@ -1042,27 +1042,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/31.jpg",
+      "src": "files/slides/anat3-cerebrum/31.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 31
      },
      {
-      "src": "files/slides/anat3-cerebrum/32.jpg",
+      "src": "files/slides/anat3-cerebrum/32.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 32
      },
      {
-      "src": "files/slides/anat3-cerebrum/34.jpg",
+      "src": "files/slides/anat3-cerebrum/34.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 34
      },
      {
-      "src": "files/slides/anat3-cerebrum/35.jpg",
+      "src": "files/slides/anat3-cerebrum/35.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 35
      },
      {
-      "src": "files/slides/anat3-cerebrum/38.jpg",
+      "src": "files/slides/anat3-cerebrum/38.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 38
      }
@@ -1104,22 +1104,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/28.jpg",
+      "src": "files/slides/anat3-cerebrum/28.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 28
      },
      {
-      "src": "files/slides/anat3-cerebrum/34.jpg",
+      "src": "files/slides/anat3-cerebrum/34.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 34
      },
      {
-      "src": "files/slides/anat3-cerebrum/43.jpg",
+      "src": "files/slides/anat3-cerebrum/43.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 43
      },
      {
-      "src": "files/slides/anat3-diencephalon/12.jpg",
+      "src": "files/slides/anat3-diencephalon/12.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 12
      }
@@ -1161,37 +1161,37 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/41.jpg",
+      "src": "files/slides/anat3-cerebrum/41.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 41
      },
      {
-      "src": "files/slides/anat3-cerebrum/42.jpg",
+      "src": "files/slides/anat3-cerebrum/42.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 42
      },
      {
-      "src": "files/slides/anat3-cerebrum/43.jpg",
+      "src": "files/slides/anat3-cerebrum/43.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 43
      },
      {
-      "src": "files/slides/anat3-cerebrum/44.jpg",
+      "src": "files/slides/anat3-cerebrum/44.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 44
      },
      {
-      "src": "files/slides/anat3-cerebrum/45.jpg",
+      "src": "files/slides/anat3-cerebrum/45.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 45
      },
      {
-      "src": "files/slides/anat3-cerebrum/49.jpg",
+      "src": "files/slides/anat3-cerebrum/49.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 49
      },
      {
-      "src": "files/slides/anat3-diencephalon/10.jpg",
+      "src": "files/slides/anat3-diencephalon/10.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 10
      }
@@ -1233,22 +1233,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/19.jpg",
+      "src": "files/slides/anat3-cerebrum/19.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 19
      },
      {
-      "src": "files/slides/anat3-cerebrum/29.jpg",
+      "src": "files/slides/anat3-cerebrum/29.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 29
      },
      {
-      "src": "files/slides/anat3-cerebrum/52.jpg",
+      "src": "files/slides/anat3-cerebrum/52.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 52
      },
      {
-      "src": "files/slides/anat3-cerebrum/54.jpg",
+      "src": "files/slides/anat3-cerebrum/54.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 54
      }
@@ -1290,22 +1290,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/18.jpg",
+      "src": "files/slides/anat3-cerebrum/18.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 18
      },
      {
-      "src": "files/slides/anat3-cerebrum/22.jpg",
+      "src": "files/slides/anat3-cerebrum/22.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 22
      },
      {
-      "src": "files/slides/anat3-cerebrum/54.jpg",
+      "src": "files/slides/anat3-cerebrum/54.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 54
      },
      {
-      "src": "files/slides/anat3-cerebrum/68.jpg",
+      "src": "files/slides/anat3-cerebrum/68.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 68
      }
@@ -1341,32 +1341,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/10.jpg",
+      "src": "files/slides/anat3-diencephalon/10.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-diencephalon/14.jpg",
+      "src": "files/slides/anat3-diencephalon/14.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-diencephalon/15.jpg",
+      "src": "files/slides/anat3-diencephalon/15.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-cerebellum/28.jpg",
+      "src": "files/slides/anat3-cerebellum/28.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 28
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/14.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/14.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/17.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/17.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 17
      }
@@ -1408,42 +1408,42 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/10.jpg",
+      "src": "files/slides/anat3-diencephalon/10.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-diencephalon/23.jpg",
+      "src": "files/slides/anat3-diencephalon/23.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-brainstem/10.jpg",
+      "src": "files/slides/anat3-brainstem/10.webp",
       "lec": "Anatomy of the brainstem",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-brainstem/17.jpg",
+      "src": "files/slides/anat3-brainstem/17.webp",
       "lec": "Anatomy of the brainstem",
       "n": 17
      },
      {
-      "src": "files/slides/anat3-brainstem/19.jpg",
+      "src": "files/slides/anat3-brainstem/19.webp",
       "lec": "Anatomy of the brainstem",
       "n": 19
      },
      {
-      "src": "files/slides/anat3-brainstem/33.jpg",
+      "src": "files/slides/anat3-brainstem/33.webp",
       "lec": "Anatomy of the brainstem",
       "n": 33
      },
      {
-      "src": "files/slides/anat3-ventricles/28.jpg",
+      "src": "files/slides/anat3-ventricles/28.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 28
      },
      {
-      "src": "files/slides/anat3-ventricles/34.jpg",
+      "src": "files/slides/anat3-ventricles/34.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 34
      }
@@ -1485,37 +1485,37 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/10.jpg",
+      "src": "files/slides/anat3-diencephalon/10.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-diencephalon/14.jpg",
+      "src": "files/slides/anat3-diencephalon/14.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-diencephalon/16.jpg",
+      "src": "files/slides/anat3-diencephalon/16.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 16
      },
      {
-      "src": "files/slides/anat3-diencephalon/18.jpg",
+      "src": "files/slides/anat3-diencephalon/18.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 18
      },
      {
-      "src": "files/slides/anat3-diencephalon/20.jpg",
+      "src": "files/slides/anat3-diencephalon/20.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 20
      },
      {
-      "src": "files/slides/anat3-diencephalon/21.jpg",
+      "src": "files/slides/anat3-diencephalon/21.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 21
      },
      {
-      "src": "files/slides/anat3-diencephalon/28.jpg",
+      "src": "files/slides/anat3-diencephalon/28.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 28
      }
@@ -1557,17 +1557,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/28.jpg",
+      "src": "files/slides/anat3-diencephalon/28.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 28
      },
      {
-      "src": "files/slides/anat3-cerebrum/49.jpg",
+      "src": "files/slides/anat3-cerebrum/49.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 49
      },
      {
-      "src": "files/slides/anat3-cerebrum/51.jpg",
+      "src": "files/slides/anat3-cerebrum/51.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 51
      }
@@ -1609,27 +1609,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/04.jpg",
+      "src": "files/slides/anat3-diencephalon/04.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 4
      },
      {
-      "src": "files/slides/anat3-diencephalon/08.jpg",
+      "src": "files/slides/anat3-diencephalon/08.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 8
      },
      {
-      "src": "files/slides/anat3-diencephalon/14.jpg",
+      "src": "files/slides/anat3-diencephalon/14.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-cerebrum/51.jpg",
+      "src": "files/slides/anat3-cerebrum/51.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 51
      },
      {
-      "src": "files/slides/anat3-cerebrum/52.jpg",
+      "src": "files/slides/anat3-cerebrum/52.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 52
      }
@@ -1671,32 +1671,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/07.jpg",
+      "src": "files/slides/anat3-diencephalon/07.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 7
      },
      {
-      "src": "files/slides/anat3-diencephalon/10.jpg",
+      "src": "files/slides/anat3-diencephalon/10.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-diencephalon/12.jpg",
+      "src": "files/slides/anat3-diencephalon/12.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-diencephalon/16.jpg",
+      "src": "files/slides/anat3-diencephalon/16.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 16
      },
      {
-      "src": "files/slides/anat3-diencephalon/23.jpg",
+      "src": "files/slides/anat3-diencephalon/23.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-cerebrum/37.jpg",
+      "src": "files/slides/anat3-cerebrum/37.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 37
      }
@@ -1738,42 +1738,42 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/12.jpg",
+      "src": "files/slides/anat3-diencephalon/12.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-diencephalon/16.jpg",
+      "src": "files/slides/anat3-diencephalon/16.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 16
      },
      {
-      "src": "files/slides/anat3-diencephalon/17.jpg",
+      "src": "files/slides/anat3-diencephalon/17.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 17
      },
      {
-      "src": "files/slides/anat3-diencephalon/20.jpg",
+      "src": "files/slides/anat3-diencephalon/20.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 20
      },
      {
-      "src": "files/slides/anat3-diencephalon/21.jpg",
+      "src": "files/slides/anat3-diencephalon/21.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 21
      },
      {
-      "src": "files/slides/anat3-diencephalon/23.jpg",
+      "src": "files/slides/anat3-diencephalon/23.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-diencephalon/24.jpg",
+      "src": "files/slides/anat3-diencephalon/24.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 24
      },
      {
-      "src": "files/slides/anat3-diencephalon/25.jpg",
+      "src": "files/slides/anat3-diencephalon/25.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 25
      }

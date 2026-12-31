@@ -45,7 +45,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/04.jpg",
+      "src": "files/slides/anat3-ear-1/04.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 4
      }
@@ -75,7 +75,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/13.jpg",
+      "src": "files/slides/anat3-ear-1/13.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 13
      }
@@ -105,7 +105,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/20.jpg",
+      "src": "files/slides/anat3-ear-1/20.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 20
      }
@@ -135,7 +135,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/30.jpg",
+      "src": "files/slides/anat3-ear-1/30.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 30
      }
@@ -165,7 +165,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/40.jpg",
+      "src": "files/slides/anat3-ear-1/40.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 40
      }
@@ -195,7 +195,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/48.jpg",
+      "src": "files/slides/anat3-ear-1/48.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 48
      }
@@ -225,7 +225,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/54.jpg",
+      "src": "files/slides/anat3-ear-1/54.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 54
      }
@@ -255,12 +255,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-2/06.jpg",
+      "src": "files/slides/anat3-ear-2/06.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 6
      },
      {
-      "src": "files/slides/anat3-ear-2/08.jpg",
+      "src": "files/slides/anat3-ear-2/08.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 8
      }
@@ -290,7 +290,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-2/11.jpg",
+      "src": "files/slides/anat3-ear-2/11.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 11
      }
@@ -320,7 +320,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-2/15.jpg",
+      "src": "files/slides/anat3-ear-2/15.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 15
      }
@@ -348,7 +348,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-2/18.jpg",
+      "src": "files/slides/anat3-ear-2/18.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 18
      }
@@ -378,7 +378,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-2/33.jpg",
+      "src": "files/slides/anat3-ear-2/33.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 33
      }
@@ -407,7 +407,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-2/06.jpg",
+      "src": "files/slides/anat3-ear-2/06.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 6
      }
@@ -437,7 +437,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/08.jpg",
+      "src": "files/slides/anat3-larynx/08.webp",
       "lec": "Anatomy of the larynx",
       "n": 8
      }
@@ -467,7 +467,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/19.jpg",
+      "src": "files/slides/anat3-larynx/19.webp",
       "lec": "Anatomy of the larynx",
       "n": 19
      }
@@ -496,7 +496,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/25.jpg",
+      "src": "files/slides/anat3-larynx/25.webp",
       "lec": "Anatomy of the larynx",
       "n": 25
      }
@@ -526,7 +526,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/37.jpg",
+      "src": "files/slides/anat3-larynx/37.webp",
       "lec": "Anatomy of the larynx",
       "n": 37
      }
@@ -556,7 +556,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/40.jpg",
+      "src": "files/slides/anat3-larynx/40.webp",
       "lec": "Anatomy of the larynx",
       "n": 40
      }
@@ -586,7 +586,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/49.jpg",
+      "src": "files/slides/anat3-larynx/49.webp",
       "lec": "Anatomy of the larynx",
       "n": 49
      }
@@ -616,7 +616,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/64.jpg",
+      "src": "files/slides/anat3-larynx/64.webp",
       "lec": "Anatomy of the larynx",
       "n": 64
      }
@@ -646,7 +646,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/11.jpg",
+      "src": "files/slides/anat3-thyroid/11.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 11
      }
@@ -676,7 +676,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/17.jpg",
+      "src": "files/slides/anat3-thyroid/17.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 17
      }
@@ -706,7 +706,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/20.jpg",
+      "src": "files/slides/anat3-thyroid/20.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 20
      }
@@ -736,7 +736,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/32.jpg",
+      "src": "files/slides/anat3-thyroid/32.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 32
      }
@@ -766,7 +766,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/38.jpg",
+      "src": "files/slides/anat3-thyroid/38.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 38
      }
@@ -812,7 +812,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/11.jpg",
+      "src": "files/slides/anat3-ear-1/11.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 11
      }
@@ -842,7 +842,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/30.jpg",
+      "src": "files/slides/anat3-ear-1/30.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 30
      }
@@ -872,7 +872,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/23.jpg",
+      "src": "files/slides/anat3-ear-1/23.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 23
      }
@@ -901,12 +901,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/27.jpg",
+      "src": "files/slides/anat3-ear-1/27.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 27
      },
      {
-      "src": "files/slides/anat3-ear-1/33.jpg",
+      "src": "files/slides/anat3-ear-1/33.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 33
      }
@@ -936,7 +936,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/41.jpg",
+      "src": "files/slides/anat3-ear-1/41.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 41
      }
@@ -966,7 +966,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/50.jpg",
+      "src": "files/slides/anat3-ear-1/50.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 50
      }
@@ -996,7 +996,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/56.jpg",
+      "src": "files/slides/anat3-ear-1/56.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 56
      }
@@ -1026,7 +1026,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-2/07.jpg",
+      "src": "files/slides/anat3-ear-2/07.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 7
      }
@@ -1056,12 +1056,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-2/11.jpg",
+      "src": "files/slides/anat3-ear-2/11.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-ear-2/14.jpg",
+      "src": "files/slides/anat3-ear-2/14.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 14
      }
@@ -1091,7 +1091,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-2/15.jpg",
+      "src": "files/slides/anat3-ear-2/15.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 15
      }
@@ -1121,7 +1121,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-2/19.jpg",
+      "src": "files/slides/anat3-ear-2/19.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 19
      }
@@ -1151,7 +1151,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-2/33.jpg",
+      "src": "files/slides/anat3-ear-2/33.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 33
      }
@@ -1181,7 +1181,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-2/33.jpg",
+      "src": "files/slides/anat3-ear-2/33.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 33
      }
@@ -1211,7 +1211,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/08.jpg",
+      "src": "files/slides/anat3-larynx/08.webp",
       "lec": "Anatomy of the larynx",
       "n": 8
      }
@@ -1241,7 +1241,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/20.jpg",
+      "src": "files/slides/anat3-larynx/20.webp",
       "lec": "Anatomy of the larynx",
       "n": 20
      }
@@ -1271,7 +1271,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/26.jpg",
+      "src": "files/slides/anat3-larynx/26.webp",
       "lec": "Anatomy of the larynx",
       "n": 26
      }
@@ -1301,12 +1301,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/37.jpg",
+      "src": "files/slides/anat3-larynx/37.webp",
       "lec": "Anatomy of the larynx",
       "n": 37
      },
      {
-      "src": "files/slides/anat3-larynx/55.jpg",
+      "src": "files/slides/anat3-larynx/55.webp",
       "lec": "Anatomy of the larynx",
       "n": 55
      }
@@ -1336,12 +1336,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/41.jpg",
+      "src": "files/slides/anat3-larynx/41.webp",
       "lec": "Anatomy of the larynx",
       "n": 41
      },
      {
-      "src": "files/slides/anat3-larynx/40.jpg",
+      "src": "files/slides/anat3-larynx/40.webp",
       "lec": "Anatomy of the larynx",
       "n": 40
      }
@@ -1371,7 +1371,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/51.jpg",
+      "src": "files/slides/anat3-larynx/51.webp",
       "lec": "Anatomy of the larynx",
       "n": 51
      }
@@ -1401,7 +1401,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/02.jpg",
+      "src": "files/slides/anat3-thyroid/02.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 2
      }
@@ -1431,7 +1431,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/11.jpg",
+      "src": "files/slides/anat3-thyroid/11.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 11
      }
@@ -1461,7 +1461,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/17.jpg",
+      "src": "files/slides/anat3-thyroid/17.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 17
      }
@@ -1490,7 +1490,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/27.jpg",
+      "src": "files/slides/anat3-thyroid/27.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 27
      }
@@ -1520,12 +1520,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/34.jpg",
+      "src": "files/slides/anat3-thyroid/34.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 34
      },
      {
-      "src": "files/slides/anat3-thyroid/28.jpg",
+      "src": "files/slides/anat3-thyroid/28.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 28
      }
@@ -1555,7 +1555,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/39.jpg",
+      "src": "files/slides/anat3-thyroid/39.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 39
      }
@@ -1600,12 +1600,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/11.jpg",
+      "src": "files/slides/anat3-ear-1/11.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-ear-1/13.jpg",
+      "src": "files/slides/anat3-ear-1/13.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 13
      }
@@ -1635,7 +1635,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/17.jpg",
+      "src": "files/slides/anat3-ear-1/17.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 17
      }
@@ -1665,7 +1665,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/23.jpg",
+      "src": "files/slides/anat3-ear-1/23.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 23
      }
@@ -1695,7 +1695,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/36.jpg",
+      "src": "files/slides/anat3-ear-1/36.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 36
      }
@@ -1725,7 +1725,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/42.jpg",
+      "src": "files/slides/anat3-ear-1/42.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 42
      }
@@ -1755,7 +1755,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/52.jpg",
+      "src": "files/slides/anat3-ear-1/52.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 52
      }
@@ -1785,7 +1785,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-2/04.jpg",
+      "src": "files/slides/anat3-ear-2/04.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 4
      }
@@ -1815,7 +1815,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-2/09.jpg",
+      "src": "files/slides/anat3-ear-2/09.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 9
      }
@@ -1844,7 +1844,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-2/14.jpg",
+      "src": "files/slides/anat3-ear-2/14.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 14
      }
@@ -1874,7 +1874,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-2/16.jpg",
+      "src": "files/slides/anat3-ear-2/16.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 16
      }
@@ -1904,7 +1904,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-2/21.jpg",
+      "src": "files/slides/anat3-ear-2/21.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 21
      }
@@ -1934,7 +1934,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-2/34.jpg",
+      "src": "files/slides/anat3-ear-2/34.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 34
      }
@@ -1964,7 +1964,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/07.jpg",
+      "src": "files/slides/anat3-larynx/07.webp",
       "lec": "Anatomy of the larynx",
       "n": 7
      }
@@ -1993,7 +1993,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/09.jpg",
+      "src": "files/slides/anat3-larynx/09.webp",
       "lec": "Anatomy of the larynx",
       "n": 9
      }
@@ -2023,7 +2023,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/37.jpg",
+      "src": "files/slides/anat3-larynx/37.webp",
       "lec": "Anatomy of the larynx",
       "n": 37
      }
@@ -2053,7 +2053,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/37.jpg",
+      "src": "files/slides/anat3-larynx/37.webp",
       "lec": "Anatomy of the larynx",
       "n": 37
      }
@@ -2083,7 +2083,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/37.jpg",
+      "src": "files/slides/anat3-larynx/37.webp",
       "lec": "Anatomy of the larynx",
       "n": 37
      }
@@ -2113,7 +2113,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/45.jpg",
+      "src": "files/slides/anat3-larynx/45.webp",
       "lec": "Anatomy of the larynx",
       "n": 45
      }
@@ -2143,7 +2143,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/55.jpg",
+      "src": "files/slides/anat3-larynx/55.webp",
       "lec": "Anatomy of the larynx",
       "n": 55
      }
@@ -2173,7 +2173,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/08.jpg",
+      "src": "files/slides/anat3-thyroid/08.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 8
      }
@@ -2203,7 +2203,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/15.jpg",
+      "src": "files/slides/anat3-thyroid/15.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 15
      }
@@ -2233,7 +2233,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/18.jpg",
+      "src": "files/slides/anat3-thyroid/18.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 18
      }
@@ -2262,12 +2262,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/28.jpg",
+      "src": "files/slides/anat3-thyroid/28.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 28
      },
      {
-      "src": "files/slides/anat3-thyroid/29.jpg",
+      "src": "files/slides/anat3-thyroid/29.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 29
      }
@@ -2297,7 +2297,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/36.jpg",
+      "src": "files/slides/anat3-thyroid/36.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 36
      }
@@ -2327,7 +2327,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/44.jpg",
+      "src": "files/slides/anat3-thyroid/44.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 44
      }
@@ -2372,7 +2372,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/13.jpg",
+      "src": "files/slides/anat3-ear-1/13.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 13
      }
@@ -2402,7 +2402,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/19.jpg",
+      "src": "files/slides/anat3-ear-1/19.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 19
      }
@@ -2432,7 +2432,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/27.jpg",
+      "src": "files/slides/anat3-ear-1/27.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 27
      }
@@ -2462,7 +2462,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/38.jpg",
+      "src": "files/slides/anat3-ear-1/38.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 38
      }
@@ -2492,7 +2492,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/43.jpg",
+      "src": "files/slides/anat3-ear-1/43.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 43
      }
@@ -2522,12 +2522,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/53.jpg",
+      "src": "files/slides/anat3-ear-1/53.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 53
      },
      {
-      "src": "files/slides/anat3-ear-1/54.jpg",
+      "src": "files/slides/anat3-ear-1/54.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 54
      }
@@ -2557,7 +2557,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-2/06.jpg",
+      "src": "files/slides/anat3-ear-2/06.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 6
      }
@@ -2587,12 +2587,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-2/09.jpg",
+      "src": "files/slides/anat3-ear-2/09.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 9
      },
      {
-      "src": "files/slides/anat3-ear-2/11.jpg",
+      "src": "files/slides/anat3-ear-2/11.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 11
      }
@@ -2621,7 +2621,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-2/14.jpg",
+      "src": "files/slides/anat3-ear-2/14.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 14
      }
@@ -2651,12 +2651,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-2/17.jpg",
+      "src": "files/slides/anat3-ear-2/17.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 17
      },
      {
-      "src": "files/slides/anat3-ear-2/18.jpg",
+      "src": "files/slides/anat3-ear-2/18.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 18
      }
@@ -2686,7 +2686,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-2/22.jpg",
+      "src": "files/slides/anat3-ear-2/22.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 22
      }
@@ -2715,7 +2715,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-2/35.jpg",
+      "src": "files/slides/anat3-ear-2/35.webp",
       "lec": "Anatomy of the ear, part 2: the inner ear",
       "n": 35
      }
@@ -2745,7 +2745,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/07.jpg",
+      "src": "files/slides/anat3-larynx/07.webp",
       "lec": "Anatomy of the larynx",
       "n": 7
      }
@@ -2775,7 +2775,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/15.jpg",
+      "src": "files/slides/anat3-larynx/15.webp",
       "lec": "Anatomy of the larynx",
       "n": 15
      }
@@ -2805,7 +2805,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/25.jpg",
+      "src": "files/slides/anat3-larynx/25.webp",
       "lec": "Anatomy of the larynx",
       "n": 25
      }
@@ -2834,7 +2834,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/37.jpg",
+      "src": "files/slides/anat3-larynx/37.webp",
       "lec": "Anatomy of the larynx",
       "n": 37
      }
@@ -2864,7 +2864,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/38.jpg",
+      "src": "files/slides/anat3-larynx/38.webp",
       "lec": "Anatomy of the larynx",
       "n": 38
      }
@@ -2894,7 +2894,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/47.jpg",
+      "src": "files/slides/anat3-larynx/47.webp",
       "lec": "Anatomy of the larynx",
       "n": 47
      }
@@ -2924,7 +2924,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/58.jpg",
+      "src": "files/slides/anat3-larynx/58.webp",
       "lec": "Anatomy of the larynx",
       "n": 58
      }
@@ -2952,7 +2952,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/14.jpg",
+      "src": "files/slides/anat3-thyroid/14.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 14
      }
@@ -2982,7 +2982,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/15.jpg",
+      "src": "files/slides/anat3-thyroid/15.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 15
      }
@@ -3012,7 +3012,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/20.jpg",
+      "src": "files/slides/anat3-thyroid/20.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 20
      }
@@ -3042,7 +3042,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/31.jpg",
+      "src": "files/slides/anat3-thyroid/31.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 31
      }
@@ -3072,7 +3072,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/37.jpg",
+      "src": "files/slides/anat3-thyroid/37.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 37
      }
@@ -3102,12 +3102,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/45.jpg",
+      "src": "files/slides/anat3-thyroid/45.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 45
      },
      {
-      "src": "files/slides/anat3-thyroid/46.jpg",
+      "src": "files/slides/anat3-thyroid/46.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 46
      }
@@ -3147,7 +3147,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neuro-intro/14.jpg",
+      "src": "files/slides/anat3-neuro-intro/14.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 14
      }
@@ -3171,7 +3171,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neuro-intro/13.jpg",
+      "src": "files/slides/anat3-neuro-intro/13.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 13
      }
@@ -3195,7 +3195,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neuro-intro/19.jpg",
+      "src": "files/slides/anat3-neuro-intro/19.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 19
      }
@@ -3219,7 +3219,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/15.jpg",
+      "src": "files/slides/anat3-cerebrum/15.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 15
      }
@@ -3243,7 +3243,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/19.jpg",
+      "src": "files/slides/anat3-cerebrum/19.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 19
      }
@@ -3267,7 +3267,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/31.jpg",
+      "src": "files/slides/anat3-cerebrum/31.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 31
      }
@@ -3291,7 +3291,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/41.jpg",
+      "src": "files/slides/anat3-cerebrum/41.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 41
      }
@@ -3315,7 +3315,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/58.jpg",
+      "src": "files/slides/anat3-cerebrum/58.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 58
      }
@@ -3339,7 +3339,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/04.jpg",
+      "src": "files/slides/anat3-diencephalon/04.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 4
      }
@@ -3363,7 +3363,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/10.jpg",
+      "src": "files/slides/anat3-diencephalon/10.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 10
      }
@@ -3387,7 +3387,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/16.jpg",
+      "src": "files/slides/anat3-diencephalon/16.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 16
      }
@@ -3411,7 +3411,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/23.jpg",
+      "src": "files/slides/anat3-diencephalon/23.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 23
      }
@@ -3435,7 +3435,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/04.jpg",
+      "src": "files/slides/anat3-brainstem/04.webp",
       "lec": "Anatomy of the brainstem",
       "n": 4
      }
@@ -3459,7 +3459,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/10.jpg",
+      "src": "files/slides/anat3-brainstem/10.webp",
       "lec": "Anatomy of the brainstem",
       "n": 10
      }
@@ -3483,7 +3483,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/14.jpg",
+      "src": "files/slides/anat3-brainstem/14.webp",
       "lec": "Anatomy of the brainstem",
       "n": 14
      }
@@ -3507,7 +3507,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/18.jpg",
+      "src": "files/slides/anat3-brainstem/18.webp",
       "lec": "Anatomy of the brainstem",
       "n": 18
      }
@@ -3531,7 +3531,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebellum/05.jpg",
+      "src": "files/slides/anat3-cerebellum/05.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 5
      }
@@ -3555,7 +3555,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebellum/15.jpg",
+      "src": "files/slides/anat3-cerebellum/15.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 15
      }
@@ -3579,7 +3579,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebellum/25.jpg",
+      "src": "files/slides/anat3-cerebellum/25.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 25
      }
@@ -3603,7 +3603,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/09.jpg",
+      "src": "files/slides/anat3-spinal-cord/09.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 9
      }
@@ -3627,7 +3627,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/07.jpg",
+      "src": "files/slides/anat3-spinal-cord/07.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 7
      }
@@ -3651,7 +3651,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/20.jpg",
+      "src": "files/slides/anat3-spinal-cord/20.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 20
      }
@@ -3675,7 +3675,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neuro-intro/19.jpg",
+      "src": "files/slides/anat3-neuro-intro/19.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 19
      }
@@ -3699,7 +3699,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/21.jpg",
+      "src": "files/slides/anat3-diencephalon/21.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 21
      }
@@ -3723,7 +3723,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/18.jpg",
+      "src": "files/slides/anat3-brainstem/18.webp",
       "lec": "Anatomy of the brainstem",
       "n": 18
      }
@@ -3763,7 +3763,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neuro-intro/15.jpg",
+      "src": "files/slides/anat3-neuro-intro/15.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 15
      }
@@ -3787,7 +3787,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neuro-intro/18.jpg",
+      "src": "files/slides/anat3-neuro-intro/18.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 18
      }
@@ -3811,7 +3811,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neuro-intro/21.jpg",
+      "src": "files/slides/anat3-neuro-intro/21.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 21
      }
@@ -3835,7 +3835,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/10.jpg",
+      "src": "files/slides/anat3-cerebrum/10.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 10
      }
@@ -3859,7 +3859,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/20.jpg",
+      "src": "files/slides/anat3-cerebrum/20.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 20
      }
@@ -3883,7 +3883,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/34.jpg",
+      "src": "files/slides/anat3-cerebrum/34.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 34
      }
@@ -3907,7 +3907,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/40.jpg",
+      "src": "files/slides/anat3-cerebrum/40.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 40
      }
@@ -3931,7 +3931,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/55.jpg",
+      "src": "files/slides/anat3-cerebrum/55.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 55
      }
@@ -3955,7 +3955,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/04.jpg",
+      "src": "files/slides/anat3-diencephalon/04.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 4
      }
@@ -3979,7 +3979,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/10.jpg",
+      "src": "files/slides/anat3-diencephalon/10.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 10
      }
@@ -4003,7 +4003,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/17.jpg",
+      "src": "files/slides/anat3-diencephalon/17.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 17
      }
@@ -4027,7 +4027,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/25.jpg",
+      "src": "files/slides/anat3-diencephalon/25.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 25
      }
@@ -4051,7 +4051,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/25.jpg",
+      "src": "files/slides/anat3-brainstem/25.webp",
       "lec": "Anatomy of the brainstem",
       "n": 25
      }
@@ -4075,7 +4075,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/11.jpg",
+      "src": "files/slides/anat3-brainstem/11.webp",
       "lec": "Anatomy of the brainstem",
       "n": 11
      }
@@ -4099,7 +4099,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/17.jpg",
+      "src": "files/slides/anat3-brainstem/17.webp",
       "lec": "Anatomy of the brainstem",
       "n": 17
      }
@@ -4123,12 +4123,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/26.jpg",
+      "src": "files/slides/anat3-brainstem/26.webp",
       "lec": "Anatomy of the brainstem",
       "n": 26
      },
      {
-      "src": "files/slides/anat3-brainstem/27.jpg",
+      "src": "files/slides/anat3-brainstem/27.webp",
       "lec": "Anatomy of the brainstem",
       "n": 27
      }
@@ -4152,7 +4152,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebellum/05.jpg",
+      "src": "files/slides/anat3-cerebellum/05.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 5
      }
@@ -4176,7 +4176,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebellum/17.jpg",
+      "src": "files/slides/anat3-cerebellum/17.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 17
      }
@@ -4200,7 +4200,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebellum/28.jpg",
+      "src": "files/slides/anat3-cerebellum/28.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 28
      }
@@ -4224,7 +4224,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/09.jpg",
+      "src": "files/slides/anat3-spinal-cord/09.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 9
      }
@@ -4248,7 +4248,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/11.jpg",
+      "src": "files/slides/anat3-spinal-cord/11.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 11
      }
@@ -4272,7 +4272,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/20.jpg",
+      "src": "files/slides/anat3-spinal-cord/20.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 20
      }
@@ -4296,7 +4296,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neuro-intro/19.jpg",
+      "src": "files/slides/anat3-neuro-intro/19.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 19
      }
@@ -4320,7 +4320,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/21.jpg",
+      "src": "files/slides/anat3-diencephalon/21.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 21
      }
@@ -4344,7 +4344,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebellum/37.jpg",
+      "src": "files/slides/anat3-cerebellum/37.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 37
      }
@@ -4384,7 +4384,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neuro-intro/17.jpg",
+      "src": "files/slides/anat3-neuro-intro/17.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 17
      }
@@ -4408,7 +4408,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neuro-intro/19.jpg",
+      "src": "files/slides/anat3-neuro-intro/19.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 19
      }
@@ -4432,7 +4432,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neuro-intro/24.jpg",
+      "src": "files/slides/anat3-neuro-intro/24.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 24
      }
@@ -4456,7 +4456,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/15.jpg",
+      "src": "files/slides/anat3-cerebrum/15.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 15
      }
@@ -4480,7 +4480,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/22.jpg",
+      "src": "files/slides/anat3-cerebrum/22.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 22
      }
@@ -4504,7 +4504,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/35.jpg",
+      "src": "files/slides/anat3-cerebrum/35.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 35
      }
@@ -4528,7 +4528,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/49.jpg",
+      "src": "files/slides/anat3-cerebrum/49.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 49
      }
@@ -4552,7 +4552,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/68.jpg",
+      "src": "files/slides/anat3-cerebrum/68.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 68
      }
@@ -4576,7 +4576,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/06.jpg",
+      "src": "files/slides/anat3-diencephalon/06.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 6
      }
@@ -4600,7 +4600,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/12.jpg",
+      "src": "files/slides/anat3-diencephalon/12.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 12
      }
@@ -4624,7 +4624,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/18.jpg",
+      "src": "files/slides/anat3-diencephalon/18.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 18
      }
@@ -4648,7 +4648,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/26.jpg",
+      "src": "files/slides/anat3-diencephalon/26.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 26
      }
@@ -4672,7 +4672,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/06.jpg",
+      "src": "files/slides/anat3-brainstem/06.webp",
       "lec": "Anatomy of the brainstem",
       "n": 6
      }
@@ -4696,7 +4696,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/25.jpg",
+      "src": "files/slides/anat3-brainstem/25.webp",
       "lec": "Anatomy of the brainstem",
       "n": 25
      }
@@ -4720,7 +4720,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/17.jpg",
+      "src": "files/slides/anat3-brainstem/17.webp",
       "lec": "Anatomy of the brainstem",
       "n": 17
      }
@@ -4744,7 +4744,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/28.jpg",
+      "src": "files/slides/anat3-brainstem/28.webp",
       "lec": "Anatomy of the brainstem",
       "n": 28
      }
@@ -4768,7 +4768,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebellum/13.jpg",
+      "src": "files/slides/anat3-cerebellum/13.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 13
      }
@@ -4792,7 +4792,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebellum/22.jpg",
+      "src": "files/slides/anat3-cerebellum/22.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 22
      }
@@ -4816,7 +4816,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebellum/30.jpg",
+      "src": "files/slides/anat3-cerebellum/30.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 30
      }
@@ -4840,7 +4840,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/08.jpg",
+      "src": "files/slides/anat3-spinal-cord/08.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 8
      }
@@ -4864,7 +4864,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/12.jpg",
+      "src": "files/slides/anat3-spinal-cord/12.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 12
      }
@@ -4888,7 +4888,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/34.jpg",
+      "src": "files/slides/anat3-spinal-cord/34.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 34
      }
@@ -4912,7 +4912,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/41.jpg",
+      "src": "files/slides/anat3-cerebrum/41.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 41
      }
@@ -4936,7 +4936,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/16.jpg",
+      "src": "files/slides/anat3-diencephalon/16.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 16
      }
@@ -4960,7 +4960,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebellum/22.jpg",
+      "src": "files/slides/anat3-cerebellum/22.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 22
      }
@@ -5000,7 +5000,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neuro-intro/17.jpg",
+      "src": "files/slides/anat3-neuro-intro/17.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 17
      }
@@ -5024,7 +5024,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neuro-intro/19.jpg",
+      "src": "files/slides/anat3-neuro-intro/19.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 19
      }
@@ -5048,7 +5048,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neuro-intro/23.jpg",
+      "src": "files/slides/anat3-neuro-intro/23.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 23
      }
@@ -5072,7 +5072,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/13.jpg",
+      "src": "files/slides/anat3-cerebrum/13.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 13
      }
@@ -5096,7 +5096,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/26.jpg",
+      "src": "files/slides/anat3-cerebrum/26.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 26
      }
@@ -5120,7 +5120,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/38.jpg",
+      "src": "files/slides/anat3-cerebrum/38.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 38
      }
@@ -5144,7 +5144,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/52.jpg",
+      "src": "files/slides/anat3-cerebrum/52.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 52
      }
@@ -5168,7 +5168,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/54.jpg",
+      "src": "files/slides/anat3-cerebrum/54.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 54
      }
@@ -5192,7 +5192,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/09.jpg",
+      "src": "files/slides/anat3-diencephalon/09.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 9
      }
@@ -5216,7 +5216,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/14.jpg",
+      "src": "files/slides/anat3-diencephalon/14.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 14
      }
@@ -5240,7 +5240,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/18.jpg",
+      "src": "files/slides/anat3-diencephalon/18.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 18
      }
@@ -5264,7 +5264,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/28.jpg",
+      "src": "files/slides/anat3-diencephalon/28.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 28
      }
@@ -5288,7 +5288,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/06.jpg",
+      "src": "files/slides/anat3-brainstem/06.webp",
       "lec": "Anatomy of the brainstem",
       "n": 6
      }
@@ -5312,7 +5312,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/12.jpg",
+      "src": "files/slides/anat3-brainstem/12.webp",
       "lec": "Anatomy of the brainstem",
       "n": 12
      }
@@ -5336,7 +5336,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/16.jpg",
+      "src": "files/slides/anat3-brainstem/16.webp",
       "lec": "Anatomy of the brainstem",
       "n": 16
      }
@@ -5360,7 +5360,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/34.jpg",
+      "src": "files/slides/anat3-brainstem/34.webp",
       "lec": "Anatomy of the brainstem",
       "n": 34
      }
@@ -5384,7 +5384,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebellum/14.jpg",
+      "src": "files/slides/anat3-cerebellum/14.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 14
      }
@@ -5408,7 +5408,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebellum/19.jpg",
+      "src": "files/slides/anat3-cerebellum/19.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 19
      }
@@ -5432,7 +5432,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebellum/38.jpg",
+      "src": "files/slides/anat3-cerebellum/38.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 38
      }
@@ -5456,7 +5456,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/05.jpg",
+      "src": "files/slides/anat3-spinal-cord/05.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 5
      }
@@ -5480,7 +5480,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/13.jpg",
+      "src": "files/slides/anat3-spinal-cord/13.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 13
      }
@@ -5504,7 +5504,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/35.jpg",
+      "src": "files/slides/anat3-spinal-cord/35.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 35
      }
@@ -5528,7 +5528,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/41.jpg",
+      "src": "files/slides/anat3-cerebrum/41.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 41
      }
@@ -5552,7 +5552,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/42.jpg",
+      "src": "files/slides/anat3-brainstem/42.webp",
       "lec": "Anatomy of the brainstem",
       "n": 42
      }
@@ -5576,7 +5576,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/15.jpg",
+      "src": "files/slides/anat3-spinal-cord/15.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 15
      }
@@ -5616,7 +5616,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neuro-intro/17.jpg",
+      "src": "files/slides/anat3-neuro-intro/17.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 17
      }
@@ -5640,7 +5640,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neuro-intro/19.jpg",
+      "src": "files/slides/anat3-neuro-intro/19.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 19
      }
@@ -5664,7 +5664,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neuro-intro/28.jpg",
+      "src": "files/slides/anat3-neuro-intro/28.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 28
      }
@@ -5688,7 +5688,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/18.jpg",
+      "src": "files/slides/anat3-cerebrum/18.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 18
      }
@@ -5712,7 +5712,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/28.jpg",
+      "src": "files/slides/anat3-cerebrum/28.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 28
      }
@@ -5736,7 +5736,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/38.jpg",
+      "src": "files/slides/anat3-cerebrum/38.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 38
      }
@@ -5760,7 +5760,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/54.jpg",
+      "src": "files/slides/anat3-cerebrum/54.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 54
      }
@@ -5784,7 +5784,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/54.jpg",
+      "src": "files/slides/anat3-cerebrum/54.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 54
      }
@@ -5808,7 +5808,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/09.jpg",
+      "src": "files/slides/anat3-diencephalon/09.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 9
      }
@@ -5832,7 +5832,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/15.jpg",
+      "src": "files/slides/anat3-diencephalon/15.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 15
      }
@@ -5856,7 +5856,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/20.jpg",
+      "src": "files/slides/anat3-diencephalon/20.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 20
      }
@@ -5880,7 +5880,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/28.jpg",
+      "src": "files/slides/anat3-diencephalon/28.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 28
      }
@@ -5904,7 +5904,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/10.jpg",
+      "src": "files/slides/anat3-brainstem/10.webp",
       "lec": "Anatomy of the brainstem",
       "n": 10
      }
@@ -5928,7 +5928,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/14.jpg",
+      "src": "files/slides/anat3-brainstem/14.webp",
       "lec": "Anatomy of the brainstem",
       "n": 14
      }
@@ -5952,7 +5952,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/16.jpg",
+      "src": "files/slides/anat3-brainstem/16.webp",
       "lec": "Anatomy of the brainstem",
       "n": 16
      }
@@ -5976,7 +5976,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/36.jpg",
+      "src": "files/slides/anat3-brainstem/36.webp",
       "lec": "Anatomy of the brainstem",
       "n": 36
      }
@@ -6000,7 +6000,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebellum/14.jpg",
+      "src": "files/slides/anat3-cerebellum/14.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 14
      }
@@ -6024,7 +6024,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebellum/21.jpg",
+      "src": "files/slides/anat3-cerebellum/21.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 21
      }
@@ -6048,7 +6048,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebellum/40.jpg",
+      "src": "files/slides/anat3-cerebellum/40.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 40
      }
@@ -6072,7 +6072,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/06.jpg",
+      "src": "files/slides/anat3-spinal-cord/06.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 6
      }
@@ -6096,7 +6096,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/15.jpg",
+      "src": "files/slides/anat3-spinal-cord/15.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 15
      }
@@ -6120,7 +6120,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/36.jpg",
+      "src": "files/slides/anat3-spinal-cord/36.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 36
      }
@@ -6144,7 +6144,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/38.jpg",
+      "src": "files/slides/anat3-cerebrum/38.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 38
      }
@@ -6168,7 +6168,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/42.jpg",
+      "src": "files/slides/anat3-brainstem/42.webp",
       "lec": "Anatomy of the brainstem",
       "n": 42
      }
@@ -6192,7 +6192,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/18.jpg",
+      "src": "files/slides/anat3-spinal-cord/18.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 18
      }
@@ -6238,7 +6238,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/08.jpg",
+      "src": "files/slides/anat3-sinuses/08.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 8
      }
@@ -6270,7 +6270,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/24.jpg",
+      "src": "files/slides/anat3-sinuses/24.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 24
      }
@@ -6300,7 +6300,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/18.jpg",
+      "src": "files/slides/anat3-sinuses/18.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 18
      }
@@ -6330,7 +6330,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/22.jpg",
+      "src": "files/slides/anat3-sinuses/22.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 22
      }
@@ -6360,12 +6360,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/14.jpg",
+      "src": "files/slides/anat3-sinuses/14.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-sinuses/15.jpg",
+      "src": "files/slides/anat3-sinuses/15.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 15
      }
@@ -6395,7 +6395,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/11.jpg",
+      "src": "files/slides/anat3-oral-cavity/11.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 11
      }
@@ -6424,7 +6424,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/15.jpg",
+      "src": "files/slides/anat3-oral-cavity/15.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 15
      }
@@ -6452,7 +6452,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/13.jpg",
+      "src": "files/slides/anat3-oral-cavity/13.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 13
      }
@@ -6482,7 +6482,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/23.jpg",
+      "src": "files/slides/anat3-oral-cavity/23.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 23
      }
@@ -6512,12 +6512,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/26.jpg",
+      "src": "files/slides/anat3-oral-cavity/26.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 26
      },
      {
-      "src": "files/slides/anat3-oral-cavity/31.jpg",
+      "src": "files/slides/anat3-oral-cavity/31.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 31
      }
@@ -6547,12 +6547,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-muscles/08.jpg",
+      "src": "files/slides/anat3-ocular-muscles/08.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 8
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/09.jpg",
+      "src": "files/slides/anat3-ocular-muscles/09.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 9
      }
@@ -6582,12 +6582,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-muscles/09.jpg",
+      "src": "files/slides/anat3-ocular-muscles/09.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 9
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/17.jpg",
+      "src": "files/slides/anat3-ocular-muscles/17.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 17
      }
@@ -6619,7 +6619,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-muscles/17.jpg",
+      "src": "files/slides/anat3-ocular-muscles/17.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 17
      }
@@ -6648,12 +6648,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-muscles/32.jpg",
+      "src": "files/slides/anat3-ocular-muscles/32.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 32
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/33.jpg",
+      "src": "files/slides/anat3-ocular-muscles/33.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 33
      }
@@ -6683,7 +6683,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-muscles/23.jpg",
+      "src": "files/slides/anat3-ocular-muscles/23.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 23
      }
@@ -6713,7 +6713,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/11.jpg",
+      "src": "files/slides/anat3-eye-innervation/11.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 11
      }
@@ -6743,7 +6743,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/33.jpg",
+      "src": "files/slides/anat3-eye-innervation/33.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 33
      }
@@ -6773,7 +6773,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/24.jpg",
+      "src": "files/slides/anat3-eye-innervation/24.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 24
      }
@@ -6803,7 +6803,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/34.jpg",
+      "src": "files/slides/anat3-eye-innervation/34.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 34
      }
@@ -6833,7 +6833,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/37.jpg",
+      "src": "files/slides/anat3-eye-innervation/37.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 37
      }
@@ -6863,12 +6863,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-clinical/03.jpg",
+      "src": "files/slides/anat3-ocular-clinical/03.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 3
      },
      {
-      "src": "files/slides/anat3-ocular-clinical/05.jpg",
+      "src": "files/slides/anat3-ocular-clinical/05.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 5
      }
@@ -6896,7 +6896,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-clinical/47.jpg",
+      "src": "files/slides/anat3-ocular-clinical/47.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 47
      }
@@ -6926,7 +6926,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-clinical/18.jpg",
+      "src": "files/slides/anat3-ocular-clinical/18.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 18
      }
@@ -6956,12 +6956,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-clinical/21.jpg",
+      "src": "files/slides/anat3-ocular-clinical/21.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 21
      },
      {
-      "src": "files/slides/anat3-ocular-clinical/22.jpg",
+      "src": "files/slides/anat3-ocular-clinical/22.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 22
      }
@@ -6991,7 +6991,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-clinical/30.jpg",
+      "src": "files/slides/anat3-ocular-clinical/30.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 30
      }
@@ -7037,7 +7037,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply-cns/40.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/40.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 40
      }
@@ -7067,12 +7067,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply-cns/17.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/17.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 17
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/32.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/32.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 32
      }
@@ -7102,7 +7102,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply-cns/21.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/21.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 21
      }
@@ -7131,12 +7131,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply-cns/37.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/37.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 37
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/40.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/40.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 40
      }
@@ -7166,12 +7166,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply-cns/20.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/20.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 20
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/40.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/40.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 40
      }
@@ -7201,12 +7201,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-descending-tracts/23.jpg",
+      "src": "files/slides/anat3-descending-tracts/23.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 25
      },
      {
-      "src": "files/slides/anat3-descending-tracts/27.jpg",
+      "src": "files/slides/anat3-descending-tracts/27.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 29
      }
@@ -7236,7 +7236,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-descending-tracts/31.jpg",
+      "src": "files/slides/anat3-descending-tracts/31.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 33
      }
@@ -7265,12 +7265,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-descending-tracts/41.jpg",
+      "src": "files/slides/anat3-descending-tracts/41.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 44
      },
      {
-      "src": "files/slides/anat3-descending-tracts/44.jpg",
+      "src": "files/slides/anat3-descending-tracts/44.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 47
      }
@@ -7299,7 +7299,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-descending-tracts/27.jpg",
+      "src": "files/slides/anat3-descending-tracts/27.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 29
      }
@@ -7329,7 +7329,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-descending-tracts/52.jpg",
+      "src": "files/slides/anat3-descending-tracts/52.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 55
      }
@@ -7359,7 +7359,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ascending-tracts/09.jpg",
+      "src": "files/slides/anat3-ascending-tracts/09.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 10
      }
@@ -7389,7 +7389,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ascending-tracts/11.jpg",
+      "src": "files/slides/anat3-ascending-tracts/11.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 12
      }
@@ -7419,12 +7419,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ascending-tracts/09.jpg",
+      "src": "files/slides/anat3-ascending-tracts/09.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/36.jpg",
+      "src": "files/slides/anat3-ascending-tracts/36.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 37
      }
@@ -7454,12 +7454,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ascending-tracts/07.jpg",
+      "src": "files/slides/anat3-ascending-tracts/07.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 8
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/14.jpg",
+      "src": "files/slides/anat3-ascending-tracts/14.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 15
      }
@@ -7489,12 +7489,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ascending-tracts/09.jpg",
+      "src": "files/slides/anat3-ascending-tracts/09.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/11.jpg",
+      "src": "files/slides/anat3-ascending-tracts/11.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 12
      }
@@ -7524,7 +7524,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/26.jpg",
+      "src": "files/slides/anat3-pns/26.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 26
      }
@@ -7557,12 +7557,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/02.jpg",
+      "src": "files/slides/anat3-pns/02.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 2
      },
      {
-      "src": "files/slides/anat3-pns/44.jpg",
+      "src": "files/slides/anat3-pns/44.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 44
      }
@@ -7592,7 +7592,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/20.jpg",
+      "src": "files/slides/anat3-pns/20.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 20
      }
@@ -7621,7 +7621,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/21.jpg",
+      "src": "files/slides/anat3-pns/21.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 21
      }
@@ -7651,7 +7651,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/28.jpg",
+      "src": "files/slides/anat3-pns/28.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 28
      }
@@ -7680,12 +7680,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/15.jpg",
+      "src": "files/slides/anat3-pns/15.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-pns/17.jpg",
+      "src": "files/slides/anat3-pns/17.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 17
      }
@@ -7715,7 +7715,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pns/22.jpg",
+      "src": "files/slides/anat3-pns/22.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 22
      }
@@ -7744,12 +7744,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply-cns/14.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/14.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/40.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/40.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 40
      }
@@ -7779,7 +7779,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-descending-tracts/26.jpg",
+      "src": "files/slides/anat3-descending-tracts/26.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 28
      }
@@ -7809,7 +7809,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ascending-tracts/04.jpg",
+      "src": "files/slides/anat3-ascending-tracts/04.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 5
      }
@@ -7842,7 +7842,7 @@ SINA.papers = [
     "why": "Lateral wall = zygomatic + greater wing of the sphenoid. It is the strongest wall.",
     "slides": [
      {
-      "src": "files/slides/anat3-facial-muscles/38.jpg",
+      "src": "files/slides/anat3-facial-muscles/38.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 38
      }
@@ -7866,7 +7866,7 @@ SINA.papers = [
     "why": "It has four articulations and no sinus. Temporalis inserts on the coronoid process.",
     "slides": [
      {
-      "src": "files/slides/anat3-face-osteology/09.jpg",
+      "src": "files/slides/anat3-face-osteology/09.webp",
       "lec": "Osteology of the face",
       "n": 9
      }
@@ -7890,7 +7890,7 @@ SINA.papers = [
     "why": "Rotundum is in the greater wing. The superior orbital fissure (not the optic canal) lies between the wings. Spinosum = middle meningeal artery.",
     "slides": [
      {
-      "src": "files/slides/anat3-pharynx/09.jpg",
+      "src": "files/slides/anat3-pharynx/09.webp",
       "lec": "Anatomy of the pharynx",
       "n": 9
      }
@@ -7948,7 +7948,7 @@ SINA.papers = [
     "why": "Bony septum = perpendicular plate of the ethmoid + vomer (septal cartilage completes it in front).",
     "slides": [
      {
-      "src": "files/slides/anat3-nasal-cavity/13.jpg",
+      "src": "files/slides/anat3-nasal-cavity/13.webp",
       "lec": "Anatomy of the nasal cavity",
       "n": 13
      }
@@ -7972,7 +7972,7 @@ SINA.papers = [
     "why": "Superior meatus = posterior ethmoidal cells. Maxillary and frontal = middle meatus. Sphenoid = spheno-ethmoidal recess.",
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/24.jpg",
+      "src": "files/slides/anat3-sinuses/24.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 24
      }
@@ -7996,7 +7996,7 @@ SINA.papers = [
     "why": "Largest sinus. Floor = alveolar process. Ostium in the middle meatus. V2.",
     "slides": [
      {
-      "src": "files/slides/anat3-facial-muscles/40.jpg",
+      "src": "files/slides/anat3-facial-muscles/40.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 40
      }
@@ -8020,7 +8020,7 @@ SINA.papers = [
     "why": "Genioglossus protrudes. Foramen caecum is at the apex of the sulcus terminalis on the dorsum. Vallate papillae are just in front of the sulcus.",
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/15.jpg",
+      "src": "files/slides/anat3-oral-cavity/15.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 15
      }
@@ -8044,7 +8044,7 @@ SINA.papers = [
     "why": "Parotid duct: upper second molar. Sublingual: mostly mucous. Parotid secretomotor = IX via the otic ganglion.",
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/06.jpg",
+      "src": "files/slides/anat3-oral-cavity/06.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 6
      }
@@ -8068,7 +8068,7 @@ SINA.papers = [
     "why": "Facial expression = VII, subcutaneous, into skin. Masseter is a muscle of mastication (V3).",
     "slides": [
      {
-      "src": "files/slides/anat3-facial-muscles/03.jpg",
+      "src": "files/slides/anat3-facial-muscles/03.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 3
      }
@@ -8092,7 +8092,7 @@ SINA.papers = [
     "why": "It is a facial muscle (VII, buccal branch) pierced by the parotid duct.",
     "slides": [
      {
-      "src": "files/slides/anat3-pharynx/20.jpg",
+      "src": "files/slides/anat3-pharynx/20.webp",
       "lec": "Anatomy of the pharynx",
       "n": 20
      }
@@ -8116,7 +8116,7 @@ SINA.papers = [
     "why": "It inserts on the neck, capsule and disc and starts opening of the mouth. V3.",
     "slides": [
      {
-      "src": "files/slides/anat3-facial-muscles/41.jpg",
+      "src": "files/slides/anat3-facial-muscles/41.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 41
      }
@@ -8140,7 +8140,7 @@ SINA.papers = [
     "why": "Synovial joint, fibrocartilage, dislocation usually anterior.",
     "slides": [
      {
-      "src": "files/slides/anat3-facial-muscles/34.jpg",
+      "src": "files/slides/anat3-facial-muscles/34.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 34
      }
@@ -8164,7 +8164,7 @@ SINA.papers = [
     "why": "Lingual = ECA. The middle meningeal (a branch of the maxillary) uses the spinosum. Terminal branches = superficial temporal + maxillary.",
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply/22.jpg",
+      "src": "files/slides/anat3-blood-supply/22.webp",
       "lec": "Blood supply of the facio-maxillary",
       "n": 22
      }
@@ -8188,7 +8188,7 @@ SINA.papers = [
     "why": "Retromandibular = superficial temporal + maxillary. EJV drains into the subclavian. Facial vein ↔ ophthalmic veins ↔ cavernous sinus.",
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply/34.jpg",
+      "src": "files/slides/anat3-blood-supply/34.webp",
       "lec": "Blood supply of the facio-maxillary",
       "n": 34
      }
@@ -8212,7 +8212,7 @@ SINA.papers = [
     "why": "Upper face → preauricular. Cheek/upper lip → submandibular. Lower lip/chin → submental.",
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply/46.jpg",
+      "src": "files/slides/anat3-blood-supply/46.webp",
       "lec": "Blood supply of the facio-maxillary",
       "n": 46
      }
@@ -8236,7 +8236,7 @@ SINA.papers = [
     "why": "Tarsi = dense connective tissue. Zeis = sebaceous (Moll = sweat). Levator = CN III.",
     "slides": [
      {
-      "src": "files/slides/anat3-orbital-appendages/09.jpg",
+      "src": "files/slides/anat3-orbital-appendages/09.webp",
       "lec": "Anatomy of the orbital appendages",
       "n": 9
      }
@@ -8260,7 +8260,7 @@ SINA.papers = [
     "why": "Superolateral, in the lacrimal fossa of the frontal bone. Ducts into the superior fornix. Lacrimal artery (ophthalmic).",
     "slides": [
      {
-      "src": "files/slides/anat3-orbital-appendages/25.jpg",
+      "src": "files/slides/anat3-orbital-appendages/25.webp",
       "lec": "Anatomy of the orbital appendages",
       "n": 25
      }
@@ -8284,7 +8284,7 @@ SINA.papers = [
     "why": "Ciliary processes secrete. Trabecular meshwork / Schlemm's canal drain.",
     "slides": [
      {
-      "src": "files/slides/anat3-eyeball-1/15.jpg",
+      "src": "files/slides/anat3-eyeball-1/15.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 15
      }
@@ -8308,7 +8308,7 @@ SINA.papers = [
     "why": "Optic disc = blind spot. Cones give colour. Only ganglion cells fire action potentials.",
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-muscles/23.jpg",
+      "src": "files/slides/anat3-ocular-muscles/23.webp",
       "lec": "Anatomy of the eyeball II:",
       "n": 23
      }
@@ -8332,7 +8332,7 @@ SINA.papers = [
     "why": "CN IV. From the body of the sphenoid. Depresses, abducts, intorts. The inferior oblique arises from the floor.",
     "slides": [
      {
-      "src": "files/slides/anat3-orbit/30.jpg",
+      "src": "files/slides/anat3-orbit/30.webp",
       "lec": "The orbit: osteology and myology",
       "n": 30
      }
@@ -8356,7 +8356,7 @@ SINA.papers = [
     "why": "Unopposed lateral rectus (VI) and superior oblique (IV). Levator and sphincter pupillae lost.",
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-clinical/47.jpg",
+      "src": "files/slides/anat3-ocular-clinical/47.webp",
       "lec": "Vascular supply and applied anatomy",
       "n": 47
      }
@@ -8380,7 +8380,7 @@ SINA.papers = [
     "why": "Afferent II → pretectal nuclei → both Edinger-Westphal nuclei → III → ciliary ganglion → sphincter pupillae.",
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/33.jpg",
+      "src": "files/slides/anat3-eye-innervation/33.webp",
       "lec": "Motor and sensory innervation of the",
       "n": 33
      }
@@ -8437,7 +8437,7 @@ SINA.papers = [
     "why": "The inferior concha is an independent bone. The cribriform plate carries CN I. The ethmoid is counted as a cranial bone.",
     "slides": [
      {
-      "src": "files/slides/anat3-nasal-cavity/16.jpg",
+      "src": "files/slides/anat3-nasal-cavity/16.webp",
       "lec": "Anatomy of the nasal cavity",
       "n": 16
      }
@@ -8461,7 +8461,7 @@ SINA.papers = [
     "why": "Petrous part separates middle and posterior fossae. Mastoid is behind the meatus. Styloid = styloglossus, stylohyoid, stylopharyngeus.",
     "slides": [
      {
-      "src": "files/slides/anat3-pns/22.jpg",
+      "src": "files/slides/anat3-pns/22.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 22
      }
@@ -8502,7 +8502,7 @@ SINA.papers = [
     "why": "Mental foramen: outer body below the premolars. Condyle is behind the notch. Submandibular fossa is below the line.",
     "slides": [
      {
-      "src": "files/slides/anat3-facial-muscles/42.jpg",
+      "src": "files/slides/anat3-facial-muscles/42.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 42
      }
@@ -8526,7 +8526,7 @@ SINA.papers = [
     "why": "The two processes meet at the zygomaticotemporal suture.",
     "slides": [
      {
-      "src": "files/slides/anat3-face-osteology/21.jpg",
+      "src": "files/slides/anat3-face-osteology/21.webp",
       "lec": "Osteology of the face",
       "n": 21
      }
@@ -8550,7 +8550,7 @@ SINA.papers = [
     "why": "The inferior concha is independent. The superior meatus is under the superior concha. The sphenoid opens in the spheno-ethmoidal recess.",
     "slides": [
      {
-      "src": "files/slides/anat3-nasal-cavity/35.jpg",
+      "src": "files/slides/anat3-nasal-cavity/35.webp",
       "lec": "Anatomy of the nasal cavity",
       "n": 35
      }
@@ -8574,7 +8574,7 @@ SINA.papers = [
     "why": "It lies in the body. Above it: hypophyseal fossa and optic chiasma. Laterally: cavernous sinus.",
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/22.jpg",
+      "src": "files/slides/anat3-sinuses/22.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 22
      }
@@ -8598,7 +8598,7 @@ SINA.papers = [
     "why": "Floor = mylohyoid. Ends at the oropharyngeal isthmus. Parotid duct opens into the vestibule.",
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/03.jpg",
+      "src": "files/slides/anat3-oral-cavity/03.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 3
      }
@@ -8622,7 +8622,7 @@ SINA.papers = [
     "why": "The lingual nerve carries general sensation. Taste travels in the chorda tympani that runs with it.",
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/15.jpg",
+      "src": "files/slides/anat3-oral-cavity/15.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 15
      }
@@ -8646,7 +8646,7 @@ SINA.papers = [
     "why": "Tensor = V3. All other palatine muscles = pharyngeal plexus. Hard palate = maxilla + palatine.",
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/22.jpg",
+      "src": "files/slides/anat3-oral-cavity/22.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 22
      }
@@ -8670,7 +8670,7 @@ SINA.papers = [
     "why": "Purely serous, the largest. Its duct crosses the masseter and pierces the buccinator.",
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply/15.jpg",
+      "src": "files/slides/anat3-blood-supply/15.webp",
       "lec": "Blood supply of the facio-maxillary",
       "n": 15
      }
@@ -8694,7 +8694,7 @@ SINA.papers = [
     "why": "Palpebral = gentle, involuntary. Orbital = forceful, voluntary. VII. Levator raises the lid.",
     "slides": [
      {
-      "src": "files/slides/anat3-facial-muscles/16.jpg",
+      "src": "files/slides/anat3-facial-muscles/16.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 16
      }
@@ -8718,7 +8718,7 @@ SINA.papers = [
     "why": "Inserts on the angle and lateral ramus. Elevates. V3.",
     "slides": [
      {
-      "src": "files/slides/anat3-facial-muscles/42.jpg",
+      "src": "files/slides/anat3-facial-muscles/42.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 42
      }
@@ -8742,7 +8742,7 @@ SINA.papers = [
     "why": "The lateral pterygoid pulls the condyle and disc forward. The other three elevate.",
     "slides": [
      {
-      "src": "files/slides/anat3-facial-muscles/41.jpg",
+      "src": "files/slides/anat3-facial-muscles/41.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 41
      }
@@ -8766,7 +8766,7 @@ SINA.papers = [
     "why": "Bifurcation at the upper border of the thyroid cartilage (C3-C4). Anteromedial at origin. Ophthalmic = ICA.",
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply/30.jpg",
+      "src": "files/slides/anat3-blood-supply/30.webp",
       "lec": "Blood supply of the facio-maxillary",
       "n": 30
      }
@@ -8807,7 +8807,7 @@ SINA.papers = [
     "why": "Danger area: facial/angular vein → ophthalmic veins → cavernous sinus (III, IV, VI there).",
     "slides": [
      {
-      "src": "files/slides/anat3-orbital-appendages/22.jpg",
+      "src": "files/slides/anat3-orbital-appendages/22.webp",
       "lec": "Anatomy of the orbital appendages",
       "n": 22
      }
@@ -8831,7 +8831,7 @@ SINA.papers = [
     "why": "The optic nerve uses the optic canal.",
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/03.jpg",
+      "src": "files/slides/anat3-eye-innervation/03.webp",
       "lec": "Motor and sensory innervation of the",
       "n": 3
      }
@@ -8855,7 +8855,7 @@ SINA.papers = [
     "why": "Oil = meibomian. Water = lacrimal gland. Mucin = goblet cells. Three layers.",
     "slides": [
      {
-      "src": "files/slides/anat3-orbital-appendages/23.jpg",
+      "src": "files/slides/anat3-orbital-appendages/23.webp",
       "lec": "Anatomy of the orbital appendages",
       "n": 23
      }
@@ -8879,7 +8879,7 @@ SINA.papers = [
     "why": "1/6, avascular, V1. The sclera (5/6) receives the muscles.",
     "slides": [
      {
-      "src": "files/slides/anat3-eyeball-1/09.jpg",
+      "src": "files/slides/anat3-eyeball-1/09.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 9
      }
@@ -8903,7 +8903,7 @@ SINA.papers = [
     "why": "CN III parasympathetic: ciliary muscle contracts, zonules relax, lens rounds up.",
     "slides": [
      {
-      "src": "files/slides/anat3-eyeball-1/29.jpg",
+      "src": "files/slides/anat3-eyeball-1/29.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 29
      }
@@ -8927,7 +8927,7 @@ SINA.papers = [
     "why": "Superior oblique (IV) depresses the adducted eye.",
     "slides": [
      {
-      "src": "files/slides/anat3-orbit/30.jpg",
+      "src": "files/slides/anat3-orbit/30.webp",
       "lec": "The orbit: osteology and myology",
       "n": 30
      }
@@ -8951,7 +8951,7 @@ SINA.papers = [
     "why": "Crossing nasal fibres carry the temporal fields of both eyes.",
     "slides": [
      {
-      "src": "files/slides/anat3-pns/17.jpg",
+      "src": "files/slides/anat3-pns/17.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 17
      }
@@ -9025,7 +9025,7 @@ SINA.papers = [
     "why": "It is in the lesser wing. The veins use the superior orbital fissure.",
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-clinical/05.jpg",
+      "src": "files/slides/anat3-ocular-clinical/05.webp",
       "lec": "Vascular supply and applied anatomy",
       "n": 5
      }
@@ -9049,7 +9049,7 @@ SINA.papers = [
     "why": "Between the greater wing and the maxilla. Joins the orbit to the pterygopalatine fossa. V2 branches.",
     "slides": [
      {
-      "src": "files/slides/anat3-orbit/24.jpg",
+      "src": "files/slides/anat3-orbit/24.webp",
       "lec": "The orbit: osteology and myology",
       "n": 24
      }
@@ -9073,7 +9073,7 @@ SINA.papers = [
     "why": "Paired. Its horizontal plate forms the posterior hard palate.",
     "slides": [
      {
-      "src": "files/slides/anat3-nasal-cavity/16.jpg",
+      "src": "files/slides/anat3-nasal-cavity/16.webp",
       "lec": "Anatomy of the nasal cavity",
       "n": 16
      }
@@ -9097,7 +9097,7 @@ SINA.papers = [
     "why": "Unpaired facial bones: mandible and vomer. The mandible articulates only with the temporal bone.",
     "slides": [
      {
-      "src": "files/slides/anat3-face-osteology/08.jpg",
+      "src": "files/slides/anat3-face-osteology/08.webp",
       "lec": "Osteology of the face",
       "n": 8
      }
@@ -9121,7 +9121,7 @@ SINA.papers = [
     "why": "Rudimentary at birth. V1. Above the orbits behind the brows.",
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/12.jpg",
+      "src": "files/slides/anat3-sinuses/12.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 12
      }
@@ -9145,7 +9145,7 @@ SINA.papers = [
     "why": "They are separated by the vomer.",
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/02.jpg",
+      "src": "files/slides/anat3-sinuses/02.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 2
      }
@@ -9169,7 +9169,7 @@ SINA.papers = [
     "why": "Genioglossus protrudes. Posterior 1/3 = IX. Intrinsic muscles have no bony attachment.",
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/17.jpg",
+      "src": "files/slides/anat3-oral-cavity/17.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 17
      }
@@ -9193,7 +9193,7 @@ SINA.papers = [
     "why": "IX → lesser petrosal → otic ganglion → auriculotemporal (V3).",
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/31.jpg",
+      "src": "files/slides/anat3-oral-cavity/31.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 31
      }
@@ -9217,7 +9217,7 @@ SINA.papers = [
     "why": "Stylomastoid foramen. Muscles of facial expression. Sensation of the face is V.",
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/25.jpg",
+      "src": "files/slides/anat3-oral-cavity/25.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 25
      }
@@ -9241,7 +9241,7 @@ SINA.papers = [
     "why": "A lower motor neuron lesion of VII affects the whole half of the face on the same side.",
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/34.jpg",
+      "src": "files/slides/anat3-eye-innervation/34.webp",
       "lec": "Motor and sensory innervation of the",
       "n": 34
      }
@@ -9265,7 +9265,7 @@ SINA.papers = [
     "why": "Inserts on the coronoid process. Elevates. V3.",
     "slides": [
      {
-      "src": "files/slides/anat3-facial-muscles/42.jpg",
+      "src": "files/slides/anat3-facial-muscles/42.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 42
      }
@@ -9289,7 +9289,7 @@ SINA.papers = [
     "why": "Lower cavity = hinge (elevation/depression). The lateral ligament prevents posterior dislocation. Parotid is lateral.",
     "slides": [
      {
-      "src": "files/slides/anat3-facial-muscles/36.jpg",
+      "src": "files/slides/anat3-facial-muscles/36.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 36
      }
@@ -9313,7 +9313,7 @@ SINA.papers = [
     "why": "Branch of the ECA opposite the tip of the greater horn of the hyoid.",
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply/19.jpg",
+      "src": "files/slides/anat3-blood-supply/19.webp",
       "lec": "Blood supply of the facio-maxillary",
       "n": 19
      }
@@ -9337,7 +9337,7 @@ SINA.papers = [
     "why": "Formed inside the parotid. Anterior division → facial vein, posterior division → external jugular.",
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply/41.jpg",
+      "src": "files/slides/anat3-blood-supply/41.webp",
       "lec": "Blood supply of the facio-maxillary",
       "n": 41
      }
@@ -9361,7 +9361,7 @@ SINA.papers = [
     "why": "Nerve, vein, artery from outside in.",
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/25.jpg",
+      "src": "files/slides/anat3-oral-cavity/25.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 25
      }
@@ -9385,7 +9385,7 @@ SINA.papers = [
     "why": "CN III (its smooth part is sympathetic). Raises the lid. The inferior oblique arises from the floor.",
     "slides": [
      {
-      "src": "files/slides/anat3-facial-muscles/18.jpg",
+      "src": "files/slides/anat3-facial-muscles/18.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 18
      }
@@ -9409,7 +9409,7 @@ SINA.papers = [
     "why": "The duct opens under the inferior concha.",
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/06.jpg",
+      "src": "files/slides/anat3-sinuses/06.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 6
      }
@@ -9433,7 +9433,7 @@ SINA.papers = [
     "why": "Middle (vascular) coat.",
     "slides": [
      {
-      "src": "files/slides/anat3-eyeball-1/13.jpg",
+      "src": "files/slides/anat3-eyeball-1/13.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 13
      }
@@ -9457,7 +9457,7 @@ SINA.papers = [
     "why": "Photoreceptors convert light. Photoreceptors and bipolar cells make graded potentials. Ganglion axons form the optic nerve.",
     "slides": [
      {
-      "src": "files/slides/anat3-eyeball-1/34.jpg",
+      "src": "files/slides/anat3-eyeball-1/34.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 34
      }
@@ -9481,7 +9481,7 @@ SINA.papers = [
     "why": "Inferior branch of III. From the anterior floor. Inserts deep to the lateral rectus. Elevation, abduction, extorsion.",
     "slides": [
      {
-      "src": "files/slides/anat3-orbit/30.jpg",
+      "src": "files/slides/anat3-orbit/30.webp",
       "lec": "The orbit: osteology and myology",
       "n": 30
      }
@@ -9505,7 +9505,7 @@ SINA.papers = [
     "why": "The right eye cannot send the signal in (afferent), but both CN III work.",
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/33.jpg",
+      "src": "files/slides/anat3-eye-innervation/33.webp",
       "lec": "Motor and sensory innervation of the",
       "n": 33
      }
@@ -9529,7 +9529,7 @@ SINA.papers = [
     "why": "V1 → spinal nucleus of V → both facial nuclei → VII to orbicularis oculi.",
     "slides": [
      {
-      "src": "files/slides/anat3-orbit/20.jpg",
+      "src": "files/slides/anat3-orbit/20.webp",
       "lec": "The orbit: osteology and myology",
       "n": 20
      }
@@ -18292,7 +18292,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply/23.jpg",
+      "src": "files/slides/anat3-blood-supply/23.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 23
      }
@@ -18316,7 +18316,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/26.jpg",
+      "src": "files/slides/anat3-oral-cavity/26.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 26
      }
@@ -18340,7 +18340,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/12.jpg",
+      "src": "files/slides/anat3-oral-cavity/12.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 12
      }
@@ -18364,12 +18364,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/24.jpg",
+      "src": "files/slides/anat3-sinuses/24.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 24
      },
      {
-      "src": "files/slides/anat3-sinuses/06.jpg",
+      "src": "files/slides/anat3-sinuses/06.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 6
      }
@@ -18393,7 +18393,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/15.jpg",
+      "src": "files/slides/anat3-oral-cavity/15.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 15
      }
@@ -18417,12 +18417,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/27.jpg",
+      "src": "files/slides/anat3-eye-innervation/27.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 27
      },
      {
-      "src": "files/slides/anat3-eye-innervation/24.jpg",
+      "src": "files/slides/anat3-eye-innervation/24.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 24
      }
@@ -18446,12 +18446,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/10.jpg",
+      "src": "files/slides/anat3-eye-innervation/10.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-eye-innervation/11.jpg",
+      "src": "files/slides/anat3-eye-innervation/11.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 11
      }
@@ -18475,7 +18475,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/12.jpg",
+      "src": "files/slides/anat3-eye-innervation/12.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 12
      }
@@ -18499,12 +18499,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/28.jpg",
+      "src": "files/slides/anat3-eye-innervation/28.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 28
      },
      {
-      "src": "files/slides/anat3-eye-innervation/07.jpg",
+      "src": "files/slides/anat3-eye-innervation/07.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 7
      }
@@ -18528,7 +18528,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/14.jpg",
+      "src": "files/slides/anat3-eye-innervation/14.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 14
      }
@@ -18552,12 +18552,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/33.jpg",
+      "src": "files/slides/anat3-eye-innervation/33.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 33
      },
      {
-      "src": "files/slides/anat3-eye-innervation/31.jpg",
+      "src": "files/slides/anat3-eye-innervation/31.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 31
      }
@@ -18581,12 +18581,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/27.jpg",
+      "src": "files/slides/anat3-eye-innervation/27.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 27
      },
      {
-      "src": "files/slides/anat3-eye-innervation/24.jpg",
+      "src": "files/slides/anat3-eye-innervation/24.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 24
      }
@@ -18610,12 +18610,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-clinical/10.jpg",
+      "src": "files/slides/anat3-ocular-clinical/10.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 10
      }
     ],
-    "img": "files/anat3/mock-dec28-q13.jpg"
+    "img": "files/anat3/mock-dec28-q13.webp"
    },
    {
     "q": "Touching the right cornea with a wisp of cotton produces no blink in either eye. Touching the left cornea produces a blink in both eyes. The nerve most likely damaged is:",
@@ -18635,7 +18635,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/34.jpg",
+      "src": "files/slides/anat3-eye-innervation/34.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 34
      }
@@ -18659,12 +18659,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-clinical/05.jpg",
+      "src": "files/slides/anat3-ocular-clinical/05.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 5
      },
      {
-      "src": "files/slides/anat3-ocular-clinical/04.jpg",
+      "src": "files/slides/anat3-ocular-clinical/04.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 4
      }
@@ -18688,12 +18688,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-thyroid/17.jpg",
+      "src": "files/slides/anat3-thyroid/17.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 17
      },
      {
-      "src": "files/slides/anat3-thyroid/29.jpg",
+      "src": "files/slides/anat3-thyroid/29.webp",
       "lec": "Anatomy of the thyroid gland",
       "n": 29
      }
@@ -18722,12 +18722,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-larynx/22.jpg",
+      "src": "files/slides/anat3-larynx/22.webp",
       "lec": "Anatomy of the larynx",
       "n": 22
      },
      {
-      "src": "files/slides/anat3-larynx/20.jpg",
+      "src": "files/slides/anat3-larynx/20.webp",
       "lec": "Anatomy of the larynx",
       "n": 20
      }
@@ -18756,12 +18756,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-pharynx/28.jpg",
+      "src": "files/slides/anat3-pharynx/28.webp",
       "lec": "Anatomy of the pharynx",
       "n": 28
      },
      {
-      "src": "files/slides/anat3-pharynx/26.jpg",
+      "src": "files/slides/anat3-pharynx/26.webp",
       "lec": "Anatomy of the pharynx",
       "n": 26
      }
@@ -18790,12 +18790,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/42.jpg",
+      "src": "files/slides/anat3-ear-1/42.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 42
      },
      {
-      "src": "files/slides/anat3-ear-1/33.jpg",
+      "src": "files/slides/anat3-ear-1/33.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 33
      }
@@ -18824,7 +18824,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ear-1/43.jpg",
+      "src": "files/slides/anat3-ear-1/43.webp",
       "lec": "Anatomy of the ear, part 1: external and middle ear",
       "n": 43
      }
@@ -18853,7 +18853,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/31.jpg",
+      "src": "files/slides/anat3-cerebrum/31.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 31
      }
@@ -18882,12 +18882,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebrum/22.jpg",
+      "src": "files/slides/anat3-cerebrum/22.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 22
      },
      {
-      "src": "files/slides/anat3-cerebrum/23.jpg",
+      "src": "files/slides/anat3-cerebrum/23.webp",
       "lec": "Anatomy of the cerebrum",
       "n": 23
      }
@@ -18916,12 +18916,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/04.jpg",
+      "src": "files/slides/anat3-diencephalon/04.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 4
      },
      {
-      "src": "files/slides/anat3-diencephalon/16.jpg",
+      "src": "files/slides/anat3-diencephalon/16.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 16
      }
@@ -18950,7 +18950,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-brainstem/10.jpg",
+      "src": "files/slides/anat3-brainstem/10.webp",
       "lec": "Anatomy of the brainstem",
       "n": 10
      }
@@ -18979,12 +18979,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-cerebellum/12.jpg",
+      "src": "files/slides/anat3-cerebellum/12.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-cerebellum/05.jpg",
+      "src": "files/slides/anat3-cerebellum/05.webp",
       "lec": "Anatomy of the cerebellum",
       "n": 5
      }
@@ -19013,12 +19013,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-spinal-cord/20.jpg",
+      "src": "files/slides/anat3-spinal-cord/20.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 20
      },
      {
-      "src": "files/slides/anat3-spinal-cord/19.jpg",
+      "src": "files/slides/anat3-spinal-cord/19.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 19
      }
@@ -19042,7 +19042,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neuro-intro/15.jpg",
+      "src": "files/slides/anat3-neuro-intro/15.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 15
      }
@@ -19071,7 +19071,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-diencephalon/16.jpg",
+      "src": "files/slides/anat3-diencephalon/16.webp",
       "lec": "Anatomy of the diencephalon",
       "n": 16
      }
@@ -19100,12 +19100,12 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-descending-tracts/22.jpg",
+      "src": "files/slides/anat3-descending-tracts/22.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 22
      },
      {
-      "src": "files/slides/anat3-descending-tracts/20.jpg",
+      "src": "files/slides/anat3-descending-tracts/20.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 22
      }
@@ -19134,7 +19134,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ascending-tracts/10.jpg",
+      "src": "files/slides/anat3-ascending-tracts/10.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 10
      }
@@ -19187,7 +19187,7 @@ SINA.papers = [
     "why": "CSF flow: lateral ventricles → foramen of Monro → third ventricle → cerebral aqueduct → fourth ventricle → foramen of Magendie → subarachnoid space → arachnoid granulations → superior sagittal sinus.",
     "slides": [
      {
-      "src": "files/slides/physio-intro-neuro/28.jpg",
+      "src": "files/slides/physio-intro-neuro/28.webp",
       "lec": "Intro to neurophysiology",
       "n": 28
      }
@@ -19206,7 +19206,7 @@ SINA.papers = [
     "why": "Sweat glands are the cholinergic sympathetic exception. Renal vessels receive dopamine; the adrenal medulla is reached by preganglionic fibres.",
     "slides": [
      {
-      "src": "files/slides/physio-intro-neuro/39.jpg",
+      "src": "files/slides/physio-intro-neuro/39.webp",
       "lec": "Intro to neurophysiology",
       "n": 39
      }
@@ -19225,7 +19225,7 @@ SINA.papers = [
     "why": "Pacinian corpuscles are rapidly adapting vibration detectors. Merkel: form and texture; Meissner: motion and grip; Ruffini: skin stretch.",
     "slides": [
      {
-      "src": "files/slides/physio-intro-neuro/65.jpg",
+      "src": "files/slides/physio-intro-neuro/65.webp",
       "lec": "Intro to neurophysiology",
       "n": 65
      }
@@ -19244,7 +19244,7 @@ SINA.papers = [
     "why": "First (sharp) pain travels in A-delta fibres; second (burning) pain in slow unmyelinated C fibres.",
     "slides": [
      {
-      "src": "files/slides/physio-intro-neuro/58.jpg",
+      "src": "files/slides/physio-intro-neuro/58.webp",
       "lec": "Intro to neurophysiology",
       "n": 58
      }
@@ -19263,7 +19263,7 @@ SINA.papers = [
     "why": "Pain, temperature and crude touch travel in the anterolateral (spinothalamic) system.",
     "slides": [
      {
-      "src": "files/slides/physio-intro-neuro/56.jpg",
+      "src": "files/slides/physio-intro-neuro/56.webp",
       "lec": "Intro to neurophysiology",
       "n": 56
      }
@@ -19282,7 +19282,7 @@ SINA.papers = [
     "why": "Buoyancy is one of the four functions of CSF, with protection, excretion of waste and acting as an endocrine medium.",
     "slides": [
      {
-      "src": "files/slides/physio-intro-neuro/29.jpg",
+      "src": "files/slides/physio-intro-neuro/29.webp",
       "lec": "Intro to neurophysiology",
       "n": 29
      }
@@ -19301,7 +19301,7 @@ SINA.papers = [
     "why": "At rest K⁺ permeability is high, so the potential sits near EK (about -90 mV); few Na⁺ channels are open.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/51.jpg",
+      "src": "files/slides/physio-neurons/51.webp",
       "lec": "Electrical communication",
       "n": 51
      }
@@ -19320,7 +19320,7 @@ SINA.papers = [
     "why": "ENa about +60 mV; EK about -90 mV; rest -70 mV; threshold -50 to -55 mV.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/48.jpg",
+      "src": "files/slides/physio-neurons/48.webp",
       "lec": "Electrical communication",
       "n": 48
      }
@@ -19339,7 +19339,7 @@ SINA.papers = [
     "why": "Inactivation is what stops Na⁺ entry and allows the falling phase; without it the membrane stays depolarized.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/69.jpg",
+      "src": "files/slides/physio-neurons/69.webp",
       "lec": "Electrical communication",
       "n": 69
      }
@@ -19358,7 +19358,7 @@ SINA.papers = [
     "why": "Myelin (up to 300 layers) has no channels beneath it, so the signal jumps from node to node.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/81.jpg",
+      "src": "files/slides/physio-neurons/81.webp",
       "lec": "Electrical communication",
       "n": 81
      }
@@ -19377,7 +19377,7 @@ SINA.papers = [
     "why": "Trigger zone = axon hillock. Input zone = dendrites and soma; output zone = axon terminals.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/o12.jpg",
+      "src": "files/slides/physio-neurons/o12.webp",
       "lec": "Electrical communication",
       "n": 12
      }
@@ -19396,7 +19396,7 @@ SINA.papers = [
     "why": "Graded potentials are local and can be excitatory or inhibitory; action potentials are all-or-none and travel without decrement.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/o57.jpg",
+      "src": "files/slides/physio-neurons/o57.webp",
       "lec": "Electrical communication",
       "n": 57
      }
@@ -19415,12 +19415,12 @@ SINA.papers = [
     "why": "K⁺ channels open and close slowly, so K⁺ keeps leaving briefly after the membrane is back at rest.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/69.jpg",
+      "src": "files/slides/physio-neurons/69.webp",
       "lec": "Electrical communication",
       "n": 69
      },
      {
-      "src": "files/slides/physio-neurons/68.jpg",
+      "src": "files/slides/physio-neurons/68.webp",
       "lec": "Electrical communication",
       "n": 68
      }
@@ -19439,12 +19439,12 @@ SINA.papers = [
     "why": "Ca²⁺ entry is the link between the electrical and the chemical step: it triggers exocytosis of synaptic vesicles.",
     "slides": [
      {
-      "src": "files/slides/physio-chemical/14.jpg",
+      "src": "files/slides/physio-chemical/14.webp",
       "lec": "Chemical communication",
       "n": 14
      },
      {
-      "src": "files/slides/physio-chemical/18.jpg",
+      "src": "files/slides/physio-chemical/18.webp",
       "lec": "Chemical communication",
       "n": 18
      }
@@ -19463,7 +19463,7 @@ SINA.papers = [
     "why": "Glutamate is the main excitatory transmitter; GABA (and glycine) are inhibitory.",
     "slides": [
      {
-      "src": "files/slides/physio-chemical/30.jpg",
+      "src": "files/slides/physio-chemical/30.webp",
       "lec": "Chemical communication",
       "n": 30
      }
@@ -19482,7 +19482,7 @@ SINA.papers = [
     "why": "EPSP: positive ions in (Na⁺), towards threshold. IPSP: negative ions in (Cl⁻), away from threshold.",
     "slides": [
      {
-      "src": "files/slides/physio-chemical/20.jpg",
+      "src": "files/slides/physio-chemical/20.webp",
       "lec": "Chemical communication",
       "n": 20
      }
@@ -19501,7 +19501,7 @@ SINA.papers = [
     "why": "Temporal: one neuron, repeated firing. Spatial: several neurons at the same time at different places. Each PSP is only about 10 mV, so summation is needed.",
     "slides": [
      {
-      "src": "files/slides/physio-chemical/25.jpg",
+      "src": "files/slides/physio-chemical/25.webp",
       "lec": "Chemical communication",
       "n": 25
      }
@@ -19520,7 +19520,7 @@ SINA.papers = [
     "why": "Blocking reuptake prolongs the transmitter's action, the lecture's example of a drug acting on removal.",
     "slides": [
      {
-      "src": "files/slides/physio-chemical/38.jpg",
+      "src": "files/slides/physio-chemical/38.webp",
       "lec": "Chemical communication",
       "n": 38
      }
@@ -19539,7 +19539,7 @@ SINA.papers = [
     "why": "Phasic receptors (touch, temperature, smell) signal change and adapt rapidly; tonic receptors (proprioceptors) adapt slowly.",
     "slides": [
      {
-      "src": "files/slides/physio-chemical/59.jpg",
+      "src": "files/slides/physio-chemical/59.webp",
       "lec": "Chemical communication",
       "n": 59
      }
@@ -19558,7 +19558,7 @@ SINA.papers = [
     "why": "Pain and temperature fibres cross in the spinal cord, so they are lost on the opposite side. Fine touch, vibration and proprioception cross in the medulla, so they are lost on the same side.",
     "slides": [
      {
-      "src": "files/slides/physio-chemical/67.jpg",
+      "src": "files/slides/physio-chemical/67.webp",
       "lec": "Chemical communication",
       "n": 67
      }
@@ -19577,7 +19577,7 @@ SINA.papers = [
     "why": "Skeletal and cardiac muscle use troponin; smooth muscle uses calmodulin.",
     "slides": [
      {
-      "src": "files/slides/physio-muscle-1/16.jpg",
+      "src": "files/slides/physio-muscle-1/16.webp",
       "lec": "Muscle physiology I",
       "n": 16
      }
@@ -19596,7 +19596,7 @@ SINA.papers = [
     "why": "The A band equals the thick filament length, and filaments do not change length. The I band and H zone shorten.",
     "slides": [
      {
-      "src": "files/slides/physio-muscle-1/39.jpg",
+      "src": "files/slides/physio-muscle-1/39.webp",
       "lec": "Muscle physiology I",
       "n": 39
      }
@@ -19615,7 +19615,7 @@ SINA.papers = [
     "why": "The T-tubule carries the action potential; the terminal cisternae store and release Ca²⁺.",
     "slides": [
      {
-      "src": "files/slides/physio-muscle-1/19.jpg",
+      "src": "files/slides/physio-muscle-1/19.webp",
       "lec": "Muscle physiology I",
       "n": 19
      }
@@ -19634,12 +19634,12 @@ SINA.papers = [
     "why": "Smooth muscle is not striated; skeletal muscle is voluntary and has no gap junctions. Cardiac cells connect through intercalated discs.",
     "slides": [
      {
-      "src": "files/slides/physio-muscle-1/09.jpg",
+      "src": "files/slides/physio-muscle-1/09.webp",
       "lec": "Muscle physiology I",
       "n": 9
      },
      {
-      "src": "files/slides/physio-muscle-1/16.jpg",
+      "src": "files/slides/physio-muscle-1/16.webp",
       "lec": "Muscle physiology I",
       "n": 16
      }
@@ -19658,7 +19658,7 @@ SINA.papers = [
     "why": "Isometric: myosin heads generate tension but the thin filaments cannot slide because the load is too great. Isotonic: the muscle shortens and the load moves.",
     "slides": [
      {
-      "src": "files/slides/physio-muscle-1/33.jpg",
+      "src": "files/slides/physio-muscle-1/33.webp",
       "lec": "Muscle physiology I",
       "n": 33
      }
@@ -19698,7 +19698,7 @@ SINA.papers = [
     "why": "Muscarinic receptors mediate parasympathetic effects: miosis, copious saliva, bronchoconstriction, slower heart, more gut motility.",
     "slides": [
      {
-      "src": "files/slides/physio-intro-neuro/31.jpg",
+      "src": "files/slides/physio-intro-neuro/31.webp",
       "lec": "Intro to neurophysiology",
       "n": 31
      }
@@ -19724,7 +19724,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/physio-intro-neuro/40.jpg",
+      "src": "files/slides/physio-intro-neuro/40.webp",
       "lec": "Intro to neurophysiology",
       "n": 40
      }
@@ -19743,7 +19743,7 @@ SINA.papers = [
     "why": "ACh acts on nicotinic receptors at all autonomic ganglia and on muscarinic receptors at parasympathetic terminals.",
     "slides": [
      {
-      "src": "files/slides/physio-intro-neuro/36.jpg",
+      "src": "files/slides/physio-intro-neuro/36.webp",
       "lec": "Intro to neurophysiology",
       "n": 36
      }
@@ -19762,12 +19762,12 @@ SINA.papers = [
     "why": "CSF made upstream of the aqueduct cannot leave, so the lateral and third ventricles dilate; the fourth is downstream.",
     "slides": [
      {
-      "src": "files/slides/physio-intro-neuro/28.jpg",
+      "src": "files/slides/physio-intro-neuro/28.webp",
       "lec": "Intro to neurophysiology",
       "n": 28
      },
      {
-      "src": "files/slides/physio-intro-neuro/30.jpg",
+      "src": "files/slides/physio-intro-neuro/30.webp",
       "lec": "Intro to neurophysiology",
       "n": 30
      }
@@ -19786,7 +19786,7 @@ SINA.papers = [
     "why": "Merkel discs are slowly adapting and detect form and texture; they make up about 25% of hand receptors.",
     "slides": [
      {
-      "src": "files/slides/physio-intro-neuro/51.jpg",
+      "src": "files/slides/physio-intro-neuro/51.webp",
       "lec": "Intro to neurophysiology",
       "n": 51
      }
@@ -19805,7 +19805,7 @@ SINA.papers = [
     "why": "Large touch fibres (A-beta) and descending enkephalin neurons close the 'gate' on pain transmission in the dorsal horn.",
     "slides": [
      {
-      "src": "files/slides/physio-intro-neuro/62.jpg",
+      "src": "files/slides/physio-intro-neuro/62.webp",
       "lec": "Intro to neurophysiology",
       "n": 62
      }
@@ -19824,7 +19824,7 @@ SINA.papers = [
     "why": "It opens when a chemical (ACh) binds.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/31.jpg",
+      "src": "files/slides/physio-neurons/31.webp",
       "lec": "Electrical communication",
       "n": 31
      }
@@ -19843,7 +19843,7 @@ SINA.papers = [
     "why": "Neurons have a nucleus, Nissl granules, Golgi and mitochondria, but no centrosome.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/21.jpg",
+      "src": "files/slides/physio-neurons/21.webp",
       "lec": "Electrical communication",
       "n": 21
      }
@@ -19862,7 +19862,7 @@ SINA.papers = [
     "why": "Nissl granules (rough ER) are in the cell body and dendrites. That is why the axon cannot make protein.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/22.jpg",
+      "src": "files/slides/physio-neurons/22.webp",
       "lec": "Electrical communication",
       "n": 22
      }
@@ -19881,12 +19881,12 @@ SINA.papers = [
     "why": "The resting potential sits near EK. Raising outside K⁺ reduces the gradient driving K⁺ out, so EK and the resting potential become less negative.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/48.jpg",
+      "src": "files/slides/physio-neurons/48.webp",
       "lec": "Electrical communication",
       "n": 48
      },
      {
-      "src": "files/slides/physio-neurons/51.jpg",
+      "src": "files/slides/physio-neurons/51.webp",
       "lec": "Electrical communication",
       "n": 51
      }
@@ -19905,7 +19905,7 @@ SINA.papers = [
     "why": "Threshold is about -50 to -55 mV. Below it the change stays a local graded potential; action potentials are all-or-none.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/64.jpg",
+      "src": "files/slides/physio-neurons/64.webp",
       "lec": "Electrical communication",
       "n": 64
      }
@@ -19924,7 +19924,7 @@ SINA.papers = [
     "why": "Oligodendrocytes in the CNS, Schwann cells in the PNS.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/81.jpg",
+      "src": "files/slides/physio-neurons/81.webp",
       "lec": "Electrical communication",
       "n": 81
      }
@@ -19943,7 +19943,7 @@ SINA.papers = [
     "why": "Inactivated Na⁺ channels cannot reopen straight away, so the patch behind the action potential cannot fire again.",
     "slides": [
      {
-      "src": "files/slides/physio-neurons/77.jpg",
+      "src": "files/slides/physio-neurons/77.webp",
       "lec": "Electrical communication",
       "n": 77
      }
@@ -19962,12 +19962,12 @@ SINA.papers = [
     "why": "Six events: action potential, Ca²⁺ entry, release, receptor binding, ions enter, graded potential.",
     "slides": [
      {
-      "src": "files/slides/physio-chemical/14.jpg",
+      "src": "files/slides/physio-chemical/14.webp",
       "lec": "Chemical communication",
       "n": 14
      },
      {
-      "src": "files/slides/physio-chemical/18.jpg",
+      "src": "files/slides/physio-chemical/18.webp",
       "lec": "Chemical communication",
       "n": 18
      }
@@ -19986,7 +19986,7 @@ SINA.papers = [
     "why": "Nicotinic receptors at the NMJ are excitatory; muscarinic receptors in the heart are inhibitory.",
     "slides": [
      {
-      "src": "files/slides/physio-chemical/30.jpg",
+      "src": "files/slides/physio-chemical/30.webp",
       "lec": "Chemical communication",
       "n": 30
      }
@@ -20005,12 +20005,12 @@ SINA.papers = [
     "why": "Indirect receptors (biogenic amines, peptides, gases) give slow synapses; direct receptors (ACh, amino acids) give fast synapses.",
     "slides": [
      {
-      "src": "files/slides/physio-chemical/31.jpg",
+      "src": "files/slides/physio-chemical/31.webp",
       "lec": "Chemical communication",
       "n": 31
      },
      {
-      "src": "files/slides/physio-chemical/32.jpg",
+      "src": "files/slides/physio-chemical/32.webp",
       "lec": "Chemical communication",
       "n": 32
      }
@@ -20029,7 +20029,7 @@ SINA.papers = [
     "why": "Loss of inhibition leaves excitation unopposed.",
     "slides": [
      {
-      "src": "files/slides/physio-chemical/38.jpg",
+      "src": "files/slides/physio-chemical/38.webp",
       "lec": "Chemical communication",
       "n": 38
      }
@@ -20048,7 +20048,7 @@ SINA.papers = [
     "why": "Habituation depresses synaptic activity. The K⁺ channel block through serotonin and cAMP is the mechanism of sensitization.",
     "slides": [
      {
-      "src": "files/slides/physio-chemical/63.jpg",
+      "src": "files/slides/physio-chemical/63.webp",
       "lec": "Chemical communication",
       "n": 63
      }
@@ -20067,12 +20067,12 @@ SINA.papers = [
     "why": "Small, dense receptive fields plus lateral inhibition sharpen localisation; the cortical area matches the sensitivity.",
     "slides": [
      {
-      "src": "files/slides/physio-chemical/71.jpg",
+      "src": "files/slides/physio-chemical/71.webp",
       "lec": "Chemical communication",
       "n": 71
      },
      {
-      "src": "files/slides/physio-chemical/72.jpg",
+      "src": "files/slides/physio-chemical/72.webp",
       "lec": "Chemical communication",
       "n": 72
      }
@@ -20103,7 +20103,7 @@ SINA.papers = [
     "why": "The head (S1) holds the ATP and actin binding sites; the neck is the lever arm.",
     "slides": [
      {
-      "src": "files/slides/physio-muscle-1/14.jpg",
+      "src": "files/slides/physio-muscle-1/14.webp",
       "lec": "Muscle physiology I",
       "n": 14
      }
@@ -20122,7 +20122,7 @@ SINA.papers = [
     "why": "The DHP receptor gates the ryanodine receptor (SR release channel); SERCA pumps Ca²⁺ back.",
     "slides": [
      {
-      "src": "files/slides/physio-muscle-1/27.jpg",
+      "src": "files/slides/physio-muscle-1/27.webp",
       "lec": "Muscle physiology I",
       "n": 27
      }
@@ -20141,7 +20141,7 @@ SINA.papers = [
     "why": "Filaments keep their length and slide; the I band and H zone shorten.",
     "slides": [
      {
-      "src": "files/slides/physio-muscle-1/39.jpg",
+      "src": "files/slides/physio-muscle-1/39.webp",
       "lec": "Muscle physiology I",
       "n": 39
      }
@@ -20160,7 +20160,7 @@ SINA.papers = [
     "why": "The number of skeletal muscle fibres is fixed at birth.",
     "slides": [
      {
-      "src": "files/slides/physio-muscle-1/20.jpg",
+      "src": "files/slides/physio-muscle-1/20.webp",
       "lec": "Muscle physiology I",
       "n": 20
      }
@@ -20179,7 +20179,7 @@ SINA.papers = [
     "why": "Titin is structural and elastic; nebulin is non-elastic along actin; tropomyosin and troponin are regulatory.",
     "slides": [
      {
-      "src": "files/slides/physio-muscle-1/27.jpg",
+      "src": "files/slides/physio-muscle-1/27.webp",
       "lec": "Muscle physiology I",
       "n": 27
      }
@@ -21745,12 +21745,12 @@ SINA.papers = [
     "why": "AST and ALT are intracellular enzymes that reach the blood when hepatocytes lyse. They detect and monitor hepatocellular damage and measure its degree. Only ALT is fairly liver-specific: AST sits mainly in heart and muscle.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/20.jpg",
+      "src": "files/slides/biochem-hepatic/20.webp",
       "lec": "Hepatic exploration",
       "n": 20
      },
      {
-      "src": "files/slides/biochem-hepatic/22.jpg",
+      "src": "files/slides/biochem-hepatic/22.webp",
       "lec": "Hepatic exploration",
       "n": 22
      }
@@ -21780,12 +21780,12 @@ SINA.papers = [
     "why": "Insulin is a small protein of two chains, A and B, held by two interchain disulphide bridges, with a third intrachain bridge on chain A: three in all. The C part belongs to proinsulin and leaves as C-peptide.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/05.jpg",
+      "src": "files/slides/biochem-insulin/05.webp",
       "lec": "Insulin",
       "n": 5
      },
      {
-      "src": "files/slides/biochem-insulin/07.jpg",
+      "src": "files/slides/biochem-insulin/07.webp",
       "lec": "Insulin",
       "n": 7
      }
@@ -21813,7 +21813,7 @@ SINA.papers = [
     "why": "Deiodinase removes one iodine from T4 to give the more active T3, in peripheral cells and, for a part, in the thyrocyte before secretion. Thyroid peroxidase works earlier, on oxidation, iodination and coupling.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/16.jpg",
+      "src": "files/slides/biochem-thyroid/16.webp",
       "lec": "Thyroid hormones",
       "n": 16
      }
@@ -21841,12 +21841,12 @@ SINA.papers = [
     "why": "The gamma fraction is made of the immunoglobulins, the antibodies made by lymphoid tissue. A narrow-based peak in it is a monoclonal gammopathy, which can be malignant, as in multiple myeloma.",
     "slides": [
      {
-      "src": "files/slides/biochem-spe/15.jpg",
+      "src": "files/slides/biochem-spe/15.webp",
       "lec": "Protein electrophoresis",
       "n": 15
      },
      {
-      "src": "files/slides/biochem-spe/27.jpg",
+      "src": "files/slides/biochem-spe/27.webp",
       "lec": "Protein electrophoresis",
       "n": 27
      }
@@ -21874,17 +21874,17 @@ SINA.papers = [
     "why": "In the genitally active woman the ovary, through its follicular cells and corpus luteum, makes most oestrogens, mainly oestradiol. FSH from the pituitary stimulates oestrogen secretion and LH stimulates progesterone secretion.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/09.jpg",
+      "src": "files/slides/biochem-steroids/09.webp",
       "lec": "Steroid hormones",
       "n": 9
      },
      {
-      "src": "files/slides/biochem-steroids/36.jpg",
+      "src": "files/slides/biochem-steroids/36.webp",
       "lec": "Steroid hormones",
       "n": 36
      },
      {
-      "src": "files/slides/biochem-steroids/52.jpg",
+      "src": "files/slides/biochem-steroids/52.webp",
       "lec": "Steroid hormones",
       "n": 52
      }
@@ -21914,12 +21914,12 @@ SINA.papers = [
     "why": "Creatinine is the catabolite of muscle creatine, a non-protein metabolic waste eliminated by the kidney. Its level reflects muscle mass and the glomerular filtration rate, which makes it the main parameter for assessing filtration. Urea is the waste the liver makes from ammonia.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/05.jpg",
+      "src": "files/slides/biochem-renal/05.webp",
       "lec": "Renal exploration",
       "n": 5
      },
      {
-      "src": "files/slides/biochem-renal/06.jpg",
+      "src": "files/slides/biochem-renal/06.webp",
       "lec": "Renal exploration",
       "n": 6
      }
@@ -21947,12 +21947,12 @@ SINA.papers = [
     "why": "In the luteal phase the luteal cells, of the granulosa and the theca, synthesise and secrete progesterone. In the follicular phase granulosa cells convert theca androgens into oestradiol. Leydig cells secrete testosterone.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/10.jpg",
+      "src": "files/slides/biochem-steroids/10.webp",
       "lec": "Steroid hormones",
       "n": 10
      },
      {
-      "src": "files/slides/biochem-steroids/13.jpg",
+      "src": "files/slides/biochem-steroids/13.webp",
       "lec": "Steroid hormones",
       "n": 13
      }
@@ -21982,12 +21982,12 @@ SINA.papers = [
     "why": "Osmolarity is the number of osmotically active particles per unit volume of plasma (per litre), normally 280 to 295 mOsm/l. Natremia is a good reflection of it, and the calculation, (Na + K) x 2 + urea + glucose, needs the blood glucose. The slides state the reflection and the formula for osmolality, the per-kilogram twin of osmolarity.",
     "slides": [
      {
-      "src": "files/slides/biochem-water/27.jpg",
+      "src": "files/slides/biochem-water/27.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 27
      },
      {
-      "src": "files/slides/biochem-water/28.jpg",
+      "src": "files/slides/biochem-water/28.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 28
      }
@@ -22015,17 +22015,17 @@ SINA.papers = [
     "why": "Oestrogen biosynthesis can only take place in the presence of androgens: oestradiol comes from testosterone and oestrone from androstenedione.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/03.jpg",
+      "src": "files/slides/biochem-steroids/03.webp",
       "lec": "Steroid hormones",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-steroids/36.jpg",
+      "src": "files/slides/biochem-steroids/36.webp",
       "lec": "Steroid hormones",
       "n": 36
      },
      {
-      "src": "files/slides/biochem-steroids/39.jpg",
+      "src": "files/slides/biochem-steroids/39.webp",
       "lec": "Steroid hormones",
       "n": 39
      }
@@ -22054,12 +22054,12 @@ SINA.papers = [
     "why": "Sodium is the main extracellular cation (90% extracellular). Its roles are to maintain the extracellular osmotic pressure and the water balance. Natremia reflects hydration as much as sodium: a water excess lowers it and a water deficit raises it.",
     "slides": [
      {
-      "src": "files/slides/biochem-water/20.jpg",
+      "src": "files/slides/biochem-water/20.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 20
      },
      {
-      "src": "files/slides/biochem-water/21.jpg",
+      "src": "files/slides/biochem-water/21.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 21
      }
@@ -22087,17 +22087,17 @@ SINA.papers = [
     "why": "Insulin activates the entry of fatty acids into the adipocyte and the biosynthesis of triglycerides. It activates glycogen synthesis and muscle uptake of amino acids, and inhibits gluconeogenesis.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/10.jpg",
+      "src": "files/slides/biochem-insulin/10.webp",
       "lec": "Insulin",
       "n": 10
      },
      {
-      "src": "files/slides/biochem-insulin/11.jpg",
+      "src": "files/slides/biochem-insulin/11.webp",
       "lec": "Insulin",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-insulin/12.jpg",
+      "src": "files/slides/biochem-insulin/12.webp",
       "lec": "Insulin",
       "n": 12
      }
@@ -22127,7 +22127,7 @@ SINA.papers = [
     "why": "Electrophoresis is run on serum from a dry tube or a tube with clot activator, so the sample carries none of the clotting protein: the slides speak of fibrinogen, which plasma on anticoagulant keeps and which shows as an extra band. Haemolysed serum adds haemoglobin, another false band. If the analysis is deferred, the blood can be kept at 4 °C for up to one week.",
     "slides": [
      {
-      "src": "files/slides/biochem-spe/07.jpg",
+      "src": "files/slides/biochem-spe/07.webp",
       "lec": "Protein electrophoresis",
       "n": 7
      }
@@ -22157,12 +22157,12 @@ SINA.papers = [
     "why": "Non-conformities are samples the laboratory cannot accept as they are, such as an unlabelled tube or a mismatch between identity and request number. Managing them avoids wrong results and is a requirement of the Moroccan GBEA, which is a law, and of ISO 15189, sections 5.4.5 to 5.4.8, so it is a legal obligation. The laboratory draws up the acceptance and rejection criteria, and the lecture makes the medical biologist answer for the reliability of the results, so the responsibility is the biologist's; the slides do not say it in those words.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/51.jpg",
+      "src": "files/slides/biochem-preanalytical/51.webp",
       "lec": "Pre-analytical phase",
       "n": 51
      },
      {
-      "src": "files/slides/biochem-preanalytical/52.jpg",
+      "src": "files/slides/biochem-preanalytical/52.webp",
       "lec": "Pre-analytical phase",
       "n": 52
      }
@@ -22192,12 +22192,12 @@ SINA.papers = [
     "why": "Cholestasis is explored by ALP, GGT and bilirubin. Bile flowing back into the blood raises conjugated bilirubin, and the membrane enzymes ALP and GGT of hepatocytes and cholangiocytes are released.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/28.jpg",
+      "src": "files/slides/biochem-hepatic/28.webp",
       "lec": "Hepatic exploration",
       "n": 28
      },
      {
-      "src": "files/slides/biochem-hepatic/29.jpg",
+      "src": "files/slides/biochem-hepatic/29.webp",
       "lec": "Hepatic exploration",
       "n": 29
      }
@@ -22227,12 +22227,12 @@ SINA.papers = [
     "why": "Noradrenaline is the second catecholamine: dopamine is beta-hydroxylated into noradrenaline, which is then methylated into adrenaline. The chain starts from phenylalanine. Noradrenaline is not only a medullary hormone: it is stored mainly in the synaptic vesicles of central and peripheral noradrenergic neurons.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/04.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/04.webp",
       "lec": "Adrenal medulla hormones",
       "n": 4
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/05.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/05.webp",
       "lec": "Adrenal medulla hormones",
       "n": 5
      }
@@ -22260,17 +22260,17 @@ SINA.papers = [
     "why": "Ferritin is the readily available iron reserve. Tissue ferritin is ubiquitous, mostly in macrophages of the liver, spleen and marrow and in hepatocytes; plasma ferritin is a very small quantity that nonetheless reflects the reserves well.",
     "slides": [
      {
-      "src": "files/slides/biochem-iron/14.jpg",
+      "src": "files/slides/biochem-iron/14.webp",
       "lec": "Iron balance",
       "n": 14
      },
      {
-      "src": "files/slides/biochem-iron/15.jpg",
+      "src": "files/slides/biochem-iron/15.webp",
       "lec": "Iron balance",
       "n": 15
      },
      {
-      "src": "files/slides/biochem-iron/16.jpg",
+      "src": "files/slides/biochem-iron/16.webp",
       "lec": "Iron balance",
       "n": 16
      }
@@ -22300,7 +22300,7 @@ SINA.papers = [
     "why": "ALP falls gradually from birth to adulthood: in children and adolescents the bone fraction can be up to 90% of the total. It rises in pregnancy from the 20th week, and it is higher in men than in women, a difference that fades with age.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/31.jpg",
+      "src": "files/slides/biochem-hepatic/31.webp",
       "lec": "Hepatic exploration",
       "n": 31
      }
@@ -22330,17 +22330,17 @@ SINA.papers = [
     "why": "Troponins are structural proteins of the myocyte contractile system. A hypersensitive assay detects them 2 hours after the infarction pain. They can also rise outside acute coronary syndrome, in myocarditis, drug toxicity, chemotherapy, acute ventricular failure or pericarditis. The markers of chronic heart failure are BNP and NT-proBNP.",
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/06.jpg",
+      "src": "files/slides/biochem-cardiac/06.webp",
       "lec": "Cardiac exploration",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-cardiac/07.jpg",
+      "src": "files/slides/biochem-cardiac/07.webp",
       "lec": "Cardiac exploration",
       "n": 7
      },
      {
-      "src": "files/slides/biochem-cardiac/08.jpg",
+      "src": "files/slides/biochem-cardiac/08.webp",
       "lec": "Cardiac exploration",
       "n": 8
      }
@@ -22369,7 +22369,7 @@ SINA.papers = [
     "why": "Bile helps digestion in two ways: its bicarbonates neutralise the acid gastric chyme, and its bile acids form micelles, needed for the digestion and absorption of fats in the small intestine.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/15.jpg",
+      "src": "files/slides/biochem-hepatic/15.webp",
       "lec": "Hepatic exploration",
       "n": 15
      }
@@ -22398,17 +22398,17 @@ SINA.papers = [
     "why": "Thyroid peroxidase binds active iodine to the tyrosines of thyroglobulin, and thyroglobulin is made in the thyreocyte and stored in the colloid. Iodide is captured by active transport and oxidised by thyroid peroxidase.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/06.jpg",
+      "src": "files/slides/biochem-thyroid/06.webp",
       "lec": "Thyroid hormones",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-thyroid/08.jpg",
+      "src": "files/slides/biochem-thyroid/08.webp",
       "lec": "Thyroid hormones",
       "n": 8
      },
      {
-      "src": "files/slides/biochem-thyroid/09.jpg",
+      "src": "files/slides/biochem-thyroid/09.webp",
       "lec": "Thyroid hormones",
       "n": 9
      }
@@ -22436,12 +22436,12 @@ SINA.papers = [
     "why": "Bilirubin is degraded by daylight: in a jaundiced patient a tube left in the light can give a falsely normal value, so the tube is protected from light until it is analysed. Delay and temperature act on glucose, potassium and the transaminases.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/56.jpg",
+      "src": "files/slides/biochem-preanalytical/56.webp",
       "lec": "Pre-analytical phase",
       "n": 56
      },
      {
-      "src": "files/slides/biochem-hepatic/36.jpg",
+      "src": "files/slides/biochem-hepatic/36.webp",
       "lec": "Hepatic exploration",
       "n": 36
      }
@@ -22471,7 +22471,7 @@ SINA.papers = [
     "why": "Normal adult diuresis is 0.75 to 2 litres. Oliguria is below 0.6 l per 24 h and can be physiological after a restriction of water intake; anuria is below 0.1 l per 24 h and occurs in acute renal failure.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/12.jpg",
+      "src": "files/slides/biochem-renal/12.webp",
       "lec": "Renal exploration",
       "n": 12
      }
@@ -22501,12 +22501,12 @@ SINA.papers = [
     "why": "Transferrin is made mainly by hepatocytes and fixes two ferric iron atoms. Its hepatic synthesis follows the stored iron: a fall in reserves increases it, overload reduces it. All cells carry transferrin receptors, but erythroblasts are the richest.",
     "slides": [
      {
-      "src": "files/slides/biochem-iron/11.jpg",
+      "src": "files/slides/biochem-iron/11.webp",
       "lec": "Iron balance",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-iron/12.jpg",
+      "src": "files/slides/biochem-iron/12.webp",
       "lec": "Iron balance",
       "n": 12
      }
@@ -22535,12 +22535,12 @@ SINA.papers = [
     "why": "Catecholamines are the hormones of the adrenal medulla. They serve the immediate response to stress of any kind, the body's needs such as exercise, and keep blood pressure and glucose steady. Their precursor is phenylalanine, not cholesterol. The slides call adrenaline the predominant hormone in the blood, 80% of secretion, so the noradrenaline line is false on the lecture. Adrenaline dominates what the medulla secretes; in plasma measurements noradrenaline actually runs higher, because most of it spills over from sympathetic nerve endings.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/03.webp",
       "lec": "Adrenal medulla hormones",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/05.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/05.webp",
       "lec": "Adrenal medulla hormones",
       "n": 5
      }
@@ -22569,12 +22569,12 @@ SINA.papers = [
     "why": "Blood collection equipment is an in vitro diagnostic medical device: it must bear a conformity marking, CE in Europe, be single-use, and be used within the conditions and limits in its prospectus, such as the expiry date. The lecture’s standard for it is EN/MN 14820, a European or Moroccan norm, not an ISO standard, so the ISO line is not counted as right here.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/38.jpg",
+      "src": "files/slides/biochem-preanalytical/38.webp",
       "lec": "Pre-analytical phase",
       "n": 38
      },
      {
-      "src": "files/slides/biochem-preanalytical/39.jpg",
+      "src": "files/slides/biochem-preanalytical/39.webp",
       "lec": "Pre-analytical phase",
       "n": 39
      }
@@ -26360,7 +26360,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-regulation/16.jpg",
+      "src": "files/slides/physio-bioen-regulation/16.webp",
       "lec": "Bioenergetics 2",
       "n": 16
      }
@@ -26390,7 +26390,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-lipids/05.jpg",
+      "src": "files/slides/physio-bioen-lipids/05.webp",
       "lec": "Bioenergetics 3",
       "n": 5
      }
@@ -26419,7 +26419,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-regulation/35.jpg",
+      "src": "files/slides/physio-bioen-regulation/35.webp",
       "lec": "Bioenergetics 2",
       "n": 35
      }
@@ -26449,7 +26449,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-regulation/09.jpg",
+      "src": "files/slides/physio-bioen-regulation/09.webp",
       "lec": "Bioenergetics 2",
       "n": 9
      }
@@ -26479,7 +26479,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-regulation/03.jpg",
+      "src": "files/slides/physio-bioen-regulation/03.webp",
       "lec": "Bioenergetics 2",
       "n": 3
      }
@@ -26507,7 +26507,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-intro/14.jpg",
+      "src": "files/slides/physio-bioen-intro/14.webp",
       "lec": "Bioenergetics 1",
       "n": 14
      }
@@ -26536,7 +26536,7 @@ SINA.papers = [
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-intro/14.jpg",
+      "src": "files/slides/physio-bioen-intro/14.webp",
       "lec": "Bioenergetics 1",
       "n": 14
      }
@@ -26918,12 +26918,12 @@ SINA.papers = [
     "why": "The hypersensitive test detects troponin T or I at very low concentrations, at the beginning of cardiac involvement: it becomes positive 2 hours after the chest pain, hence its use for the early diagnosis of acute coronary syndrome. The classic test shows the rise only after 4 hours.",
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/06.jpg",
+      "src": "files/slides/biochem-cardiac/06.webp",
       "lec": "Cardiac exploration",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-cardiac/08.jpg",
+      "src": "files/slides/biochem-cardiac/08.webp",
       "lec": "Cardiac exploration",
       "n": 8
      }
@@ -26952,7 +26952,7 @@ SINA.papers = [
     "why": "Purification and detoxification by the liver covers the elimination of drugs and alcohol, and of free bilirubin, which is toxic for the brain and which the liver conjugates with glucuronic acid.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/12.jpg",
+      "src": "files/slides/biochem-hepatic/12.webp",
       "lec": "Hepatic exploration",
       "n": 12
      }
@@ -26980,7 +26980,7 @@ SINA.papers = [
     "why": "The rise of the transaminases follows the extent of cell suffering or necrosis: it is significant in acute hepatitis, whether viral, toxic, drug-induced or ischaemic, and only moderate in most other liver disorders such as chronic hepatitis and cholestasis.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/22.jpg",
+      "src": "files/slides/biochem-hepatic/22.webp",
       "lec": "Hepatic exploration",
       "n": 22
      }
@@ -27010,7 +27010,7 @@ SINA.papers = [
     "why": "Pregnancy raises the synthesis of oestrogen and progesterone, to maintain the pregnancy; of cortisol, for the metabolism of mother and fetus; and of testosterone, the precursor of oestrogens. Aldosterone is not on the lecture's list, although it also rises in a normal pregnancy.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/38.jpg",
+      "src": "files/slides/biochem-steroids/38.webp",
       "lec": "Steroid hormones",
       "n": 38
      }
@@ -27038,7 +27038,7 @@ SINA.papers = [
     "why": "Following HAS 2011, ferritin is the first-line test to detect iron deficiency: if it is reduced, iron deficiency is established and no other marker of iron metabolism is needed.",
     "slides": [
      {
-      "src": "files/slides/biochem-iron/27.jpg",
+      "src": "files/slides/biochem-iron/27.webp",
       "lec": "Iron balance",
       "n": 27
      }
@@ -27067,7 +27067,7 @@ SINA.papers = [
     "why": "The beta-gamma block occurs in alcoholic cirrhosis: a high concentration of polyclonal IgA, made by several clones of plasma cells and directed against the abnormal hepatic fibrous tissue, fills the trough so that the beta and gamma fractions merge.",
     "slides": [
      {
-      "src": "files/slides/biochem-spe/25.jpg",
+      "src": "files/slides/biochem-spe/25.webp",
       "lec": "Protein electrophoresis",
       "n": 25
      }
@@ -27096,12 +27096,12 @@ SINA.papers = [
     "why": "Gamma globulins are physiologically low in infants and in the elderly, whose immunity is low; hence the interest of breastfeeding with colostrum in the days after childbirth.",
     "slides": [
      {
-      "src": "files/slides/biochem-spe/16.jpg",
+      "src": "files/slides/biochem-spe/16.webp",
       "lec": "Protein electrophoresis",
       "n": 16
      },
      {
-      "src": "files/slides/biochem-spe/26.jpg",
+      "src": "files/slides/biochem-spe/26.webp",
       "lec": "Protein electrophoresis",
       "n": 26
      }
@@ -27131,7 +27131,7 @@ SINA.papers = [
     "why": "The liver synthesises albumin, the most abundant blood protein, transport proteins such as transferrin, which carries iron, and coagulation factors such as fibrinogen and prothrombin.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/11.jpg",
+      "src": "files/slides/biochem-hepatic/11.webp",
       "lec": "Hepatic exploration",
       "n": 11
      }
@@ -27161,12 +27161,12 @@ SINA.papers = [
     "why": "The three regulating hormones, PTH, calcitriol and calcitonin, act on three organs: the intestine, the skeleton and the kidney. The stem asks for these sites of action; the thyroid only produces calcitonin.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/04.jpg",
+      "src": "files/slides/biochem-calcium/04.webp",
       "lec": "Calcium and phosphate",
       "n": 4
      },
      {
-      "src": "files/slides/biochem-calcium/13.jpg",
+      "src": "files/slides/biochem-calcium/13.webp",
       "lec": "Calcium and phosphate",
       "n": 13
      }
@@ -27194,7 +27194,7 @@ SINA.papers = [
     "why": "Bilirubin is degraded by daylight: in a jaundiced patient a tube left in the light can give a falsely normal value, so the bilirubin tube is protected from light until it is analysed.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/56.jpg",
+      "src": "files/slides/biochem-preanalytical/56.webp",
       "lec": "Pre-analytical phase",
       "n": 56
      }
@@ -27222,12 +27222,12 @@ SINA.papers = [
     "why": "Half of serum calcium is bound to proteins, 80% of it to albumin, so any variation in the protein level causes a variation in serum calcium. This is why the calcemia is corrected for albumin or total protein.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/06.jpg",
+      "src": "files/slides/biochem-calcium/06.webp",
       "lec": "Calcium and phosphate",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-calcium/21.jpg",
+      "src": "files/slides/biochem-calcium/21.webp",
       "lec": "Calcium and phosphate",
       "n": 21
      }
@@ -27255,12 +27255,12 @@ SINA.papers = [
     "why": "The soluble transferrin receptor is a truncated form of the erythroblast membrane receptor that passes into the plasma. When marrow proliferative activity increases, sTfR increases: there is a good correlation between the two, which is why sTfR can show an iron deficiency component in inflammatory anaemia.",
     "slides": [
      {
-      "src": "files/slides/biochem-iron/12.jpg",
+      "src": "files/slides/biochem-iron/12.webp",
       "lec": "Iron balance",
       "n": 12
      },
      {
-      "src": "files/slides/biochem-iron/21.jpg",
+      "src": "files/slides/biochem-iron/21.webp",
       "lec": "Iron balance",
       "n": 21
      }
@@ -27289,12 +27289,12 @@ SINA.papers = [
     "why": "Transferrin dosage has a double interest: it evaluates the synthesis capacity of the liver in relation to the body's iron reserves, and it allows a more correct calculation of the TIBC and of the transferrin saturation.",
     "slides": [
      {
-      "src": "files/slides/biochem-iron/19.jpg",
+      "src": "files/slides/biochem-iron/19.webp",
       "lec": "Iron balance",
       "n": 19
      },
      {
-      "src": "files/slides/biochem-iron/20.jpg",
+      "src": "files/slides/biochem-iron/20.webp",
       "lec": "Iron balance",
       "n": 20
      }
@@ -27324,7 +27324,7 @@ SINA.papers = [
     "why": "Bile is made of bile acids, bilirubin as its pigment, cholesterol and phospholipids, and water and electrolytes. Its bicarbonates are what neutralise the acid gastric chyme.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/15.jpg",
+      "src": "files/slides/biochem-hepatic/15.webp",
       "lec": "Hepatic exploration",
       "n": 15
      }
@@ -27352,7 +27352,7 @@ SINA.papers = [
     "why": "Only the free fraction is active, and measuring free T4 and T3 is of great diagnostic importance: FT4 makes the positive diagnosis of hyper- or hypothyroidism. Only a very small fraction circulates free. The hormones are stored in the colloid, bound to thyroglobulin.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/13.jpg",
+      "src": "files/slides/biochem-thyroid/13.webp",
       "lec": "Thyroid hormones",
       "n": 13
      }
@@ -27382,7 +27382,7 @@ SINA.papers = [
     "why": "The calculated value is (sodium + potassium) x 2 + urea + glucose: doubling the cations accounts for their anions, and urea and glucose are the osmotically active undissociated molecules. Bicarbonates are among the anions already counted by doubling the cations. The slides give this formula for osmolality, 280 to 300 mOsm/kg H2O; the same parameters serve for osmolarity.",
     "slides": [
      {
-      "src": "files/slides/biochem-water/27.jpg",
+      "src": "files/slides/biochem-water/27.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 27
      }
@@ -27410,17 +27410,17 @@ SINA.papers = [
     "why": "Thyroglobulin is made in the thyreocyte, carried in vesicles to the apical pole and discharged into the colloid, where it is stored; when the cell is stimulated it is taken back from the colloid by endocytosis. Thyroid peroxidase iodinates its tyrosines, and lysosomal enzymes later cut the hormones off it.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/08.jpg",
+      "src": "files/slides/biochem-thyroid/08.webp",
       "lec": "Thyroid hormones",
       "n": 8
      },
      {
-      "src": "files/slides/biochem-thyroid/09.jpg",
+      "src": "files/slides/biochem-thyroid/09.webp",
       "lec": "Thyroid hormones",
       "n": 9
      },
      {
-      "src": "files/slides/biochem-thyroid/11.jpg",
+      "src": "files/slides/biochem-thyroid/11.webp",
       "lec": "Thyroid hormones",
       "n": 11
      }
@@ -27449,12 +27449,12 @@ SINA.papers = [
     "why": "In pregnancy proteins fall by haemodilution, as blood volume rises, and iron and ferritin fall to meet the needs of the developing fetus. ALP goes the other way and rises. Pregnancy is therefore worth writing on the prescription.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/26.jpg",
+      "src": "files/slides/biochem-preanalytical/26.webp",
       "lec": "Pre-analytical phase",
       "n": 26
      },
      {
-      "src": "files/slides/biochem-preanalytical/27.jpg",
+      "src": "files/slides/biochem-preanalytical/27.webp",
       "lec": "Pre-analytical phase",
       "n": 27
      }
@@ -27483,7 +27483,7 @@ SINA.papers = [
     "why": "Uric acid is the final catabolite of purine bases. It varies with diet, age and the nycthemeral cycle, which is why the patient follows a purine-free diet before the test, and its serum level rises in renal failure.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/08.jpg",
+      "src": "files/slides/biochem-renal/08.webp",
       "lec": "Renal exploration",
       "n": 8
      }
@@ -27512,7 +27512,7 @@ SINA.papers = [
     "why": "The reserves, about one third of body iron, take two forms: ferritin, the readily available store, and haemosiderin, a stable store that releases its iron only very slowly.",
     "slides": [
      {
-      "src": "files/slides/biochem-iron/14.jpg",
+      "src": "files/slides/biochem-iron/14.webp",
       "lec": "Iron balance",
       "n": 14
      }
@@ -27541,12 +27541,12 @@ SINA.papers = [
     "why": "PTH is synthesized and secreted by parathyroid cells. Liver and kidney cleave it into two fragments, and the N-terminal fragment carries all the biological activity. It is hypercalcemic and hypophosphatemic.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/15.jpg",
+      "src": "files/slides/biochem-calcium/15.webp",
       "lec": "Calcium and phosphate",
       "n": 15
      },
      {
-      "src": "files/slides/biochem-calcium/16.jpg",
+      "src": "files/slides/biochem-calcium/16.webp",
       "lec": "Calcium and phosphate",
       "n": 16
      }
@@ -27575,17 +27575,17 @@ SINA.papers = [
     "why": "Insulin inhibits lipolysis in the adipocytes and glycogenolysis in liver and muscle. It activates glycolysis and protein anabolism.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/10.jpg",
+      "src": "files/slides/biochem-insulin/10.webp",
       "lec": "Insulin",
       "n": 10
      },
      {
-      "src": "files/slides/biochem-insulin/11.jpg",
+      "src": "files/slides/biochem-insulin/11.webp",
       "lec": "Insulin",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-insulin/12.jpg",
+      "src": "files/slides/biochem-insulin/12.webp",
       "lec": "Insulin",
       "n": 12
      }
@@ -27614,12 +27614,12 @@ SINA.papers = [
     "why": "Microalbuminuria, or paucialbuminuria, is a urinary albumin excretion in very small quantities, 30 to 300 mg per 24 h, between the physiological value and frank proteinuria. It is a sign of glomerular damage and predicts certain nephropathies, for example in diabetes.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/14.jpg",
+      "src": "files/slides/biochem-renal/14.webp",
       "lec": "Renal exploration",
       "n": 14
      },
      {
-      "src": "files/slides/biochem-renal/13.jpg",
+      "src": "files/slides/biochem-renal/13.webp",
       "lec": "Renal exploration",
       "n": 13
      }
@@ -27649,7 +27649,7 @@ SINA.papers = [
     "why": "The ELA includes the determination of serum appearance, the dosage of triglycerides, of total cholesterol and of HDL cholesterol, and the calculation or dosage of LDL cholesterol. VLDL is not measured; its excess shows as a cloudy serum.",
     "slides": [
      {
-      "src": "files/slides/biochem-lipids/23.jpg",
+      "src": "files/slides/biochem-lipids/23.webp",
       "lec": "Lipid anomaly",
       "n": 23
      }
@@ -27678,12 +27678,12 @@ SINA.papers = [
     "why": "Clearance is the volume purified of a substance by the kidney per unit of time. Creatinine clearance has an important semiological value in renal insufficiency because it is independent of diuresis and directly measures glomerular filtration.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/17.jpg",
+      "src": "files/slides/biochem-renal/17.webp",
       "lec": "Renal exploration",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-renal/18.jpg",
+      "src": "files/slides/biochem-renal/18.webp",
       "lec": "Renal exploration",
       "n": 18
      }
@@ -27711,7 +27711,7 @@ SINA.papers = [
     "why": "The lecture gives the natriuretic peptides a diuretic, natriuretic and vasodilator effect, antagonistic to the renin-angiotensin, aldosterone and vasopressin system; of the four options only the diuretic effect fits. Strictly, the active hormone is BNP: NT-proBNP is the inactive fragment released with it, although the slide gives the effect to both.",
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/09.jpg",
+      "src": "files/slides/biochem-cardiac/09.webp",
       "lec": "Cardiac exploration",
       "n": 9
      }
@@ -27741,12 +27741,12 @@ SINA.papers = [
     "why": "Isolated serum iron is of no interest: HAS 2011 couples it with transferrin. Pre-analytical precautions: a fasting sample and no iron therapy in the week before collection, both to avoid a false interpretation, and no haemolysed sample, which gives a false result.",
     "slides": [
      {
-      "src": "files/slides/biochem-iron/18.jpg",
+      "src": "files/slides/biochem-iron/18.webp",
       "lec": "Iron balance",
       "n": 18
      },
      {
-      "src": "files/slides/biochem-iron/19.jpg",
+      "src": "files/slides/biochem-iron/19.webp",
       "lec": "Iron balance",
       "n": 19
      }
@@ -27775,7 +27775,7 @@ SINA.papers = [
     "why": "A clear serum is normal but does not exclude hypercholesterolemia. The abnormal appearances come from triglyceride-rich particles: chylomicrons give a lactescent serum or a creamy layer, VLDL or IDL a cloudy or opalescent serum.",
     "slides": [
      {
-      "src": "files/slides/biochem-lipids/25.jpg",
+      "src": "files/slides/biochem-lipids/25.webp",
       "lec": "Lipid anomaly",
       "n": 25
      }
@@ -27805,7 +27805,7 @@ SINA.papers = [
     "why": "Beta-2 receptors relax smooth muscle: the bronchi dilate, the myometrium relaxes and the bladder wall relaxes, which is why beta-2 mimetics are used in asthma, threatened premature birth and urinary incontinence. The bladder and urethral sphincters contract, an alpha-1 effect.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/11.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/11.webp",
       "lec": "Adrenal medulla hormones",
       "n": 11
      }
@@ -27834,17 +27834,17 @@ SINA.papers = [
     "why": "Causes of haemolysis: a tourniquet too tight, too close or too long; a syringe, whose flow and turbulence through needle, plunger and tube lyse cells, so a vacuum system is preferred; the patient's state, with agitation, anaemia, stress and small, distal, difficult or multi-punctured veins; and too long a transport or storage.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/41.jpg",
+      "src": "files/slides/biochem-preanalytical/41.webp",
       "lec": "Pre-analytical phase",
       "n": 41
      },
      {
-      "src": "files/slides/biochem-preanalytical/54.jpg",
+      "src": "files/slides/biochem-preanalytical/54.webp",
       "lec": "Pre-analytical phase",
       "n": 54
      },
      {
-      "src": "files/slides/biochem-preanalytical/58.jpg",
+      "src": "files/slides/biochem-preanalytical/58.webp",
       "lec": "Pre-analytical phase",
       "n": 58
      }
@@ -27874,7 +27874,7 @@ SINA.papers = [
     "why": "Haemolysis falsifies potassium and intracellular enzymes. If the result is rejected, a new sample is needed and care is delayed; if it is used, the patient risks unnecessary extra tests. It also slows the laboratory, which must check the tube and report the non-conformity.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/59.jpg",
+      "src": "files/slides/biochem-preanalytical/59.webp",
       "lec": "Pre-analytical phase",
       "n": 59
      }
@@ -27904,12 +27904,12 @@ SINA.papers = [
     "why": "Plasma membranes behave partly like semi-permeable membranes. Active transport essentially concerns Na+, which the Na+/K+ ATPase rejects out of the cell against its gradient. Free water crosses the membrane according to the law of osmosis, from the hypotonic to the hypertonic medium.",
     "slides": [
      {
-      "src": "files/slides/biochem-water/13.jpg",
+      "src": "files/slides/biochem-water/13.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 13
      },
      {
-      "src": "files/slides/biochem-water/14.jpg",
+      "src": "files/slides/biochem-water/14.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 14
      }
@@ -27938,7 +27938,7 @@ SINA.papers = [
     "why": "Iodine comes from food. Follicular cells take up iodide by active transport, to 30 times the blood concentration, and thyroid peroxidase oxidises it at the apex of the cell into active organic iodine, I2.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/06.jpg",
+      "src": "files/slides/biochem-thyroid/06.webp",
       "lec": "Thyroid hormones",
       "n": 6
      }
@@ -27968,12 +27968,12 @@ SINA.papers = [
     "why": "The lecture presents three new cardiac markers: troponins for acute coronary syndrome, BNP and NT-proBNP for chronic heart failure, and CRPus as a prognostic marker in coronary pathologies. CK-MB belongs to the five previous markers, which are not specific for infarction.",
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/02.jpg",
+      "src": "files/slides/biochem-cardiac/02.webp",
       "lec": "Cardiac exploration",
       "n": 2
      },
      {
-      "src": "files/slides/biochem-cardiac/05.jpg",
+      "src": "files/slides/biochem-cardiac/05.webp",
       "lec": "Cardiac exploration",
       "n": 5
      }
@@ -28002,12 +28002,12 @@ SINA.papers = [
     "why": "The pathology of the adrenal medulla centres on two tumours with hyperproduction of catecholamines or their metabolites: pheochromocytoma, mostly benign, in adults, and neuroblastoma, malignant, in early childhood.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/16.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/16.webp",
       "lec": "Adrenal medulla hormones",
       "n": 16
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/17.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/17.webp",
       "lec": "Adrenal medulla hormones",
       "n": 17
      }
@@ -28036,12 +28036,12 @@ SINA.papers = [
     "why": "The lecture slides do not say where vitamin D is hydroxylated: they name 25-hydroxycholecalciferol and 1,25-dihydroxycholecalciferol and list liver, skin and kidney among the organs involved. In standard biochemistry vitamin D3 is formed in the skin from 7-dehydrocholesterol under ultraviolet light, hydroxylated on carbon 25 in the liver, then on carbon 1 in the kidney into calcitriol.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/18.jpg",
+      "src": "files/slides/biochem-calcium/18.webp",
       "lec": "Calcium and phosphate",
       "n": 18
      },
      {
-      "src": "files/slides/biochem-renal/04.jpg",
+      "src": "files/slides/biochem-renal/04.webp",
       "lec": "Renal exploration",
       "n": 4
      }
@@ -28071,7 +28071,7 @@ SINA.papers = [
     "why": "The normal kidney activates vitamin D, which acts in the phospho-calcic balance. In chronic renal failure that activation fails and bone osteodystrophy appears, with osteomalacia and secondary hyperparathyroidism: calcium falls, phosphate and PTH rise.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/11.jpg",
+      "src": "files/slides/biochem-renal/11.webp",
       "lec": "Renal exploration",
       "n": 11
      }
@@ -28101,7 +28101,7 @@ SINA.papers = [
     "why": "Catecholamines act mainly through beta receptors: muscle glycogenolysis, lipolysis rather than lipogenesis, a change in blood potassium, and thermogenesis through increased metabolism and calorigenesis. The slides call the potassium change hyperkalaemia; the lasting effect of adrenaline is in fact hypokalaemia, as beta-2 stimulation drives potassium into cells after a brief rise. Either way, potassium is disturbed.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/13.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/13.webp",
       "lec": "Adrenal medulla hormones",
       "n": 13
      }
@@ -28131,7 +28131,7 @@ SINA.papers = [
     "why": "Steroid hormones are of four types, all derived from cholesterol: glucocorticoids, mineralocorticoids, androgens and female hormones. Catecholamines come from the adrenal medulla and are not steroids.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/03.jpg",
+      "src": "files/slides/biochem-steroids/03.webp",
       "lec": "Steroid hormones",
       "n": 3
      }
@@ -28160,12 +28160,12 @@ SINA.papers = [
     "why": "Oestradiol is made from testosterone by aromatisation (oestrone comes from androstenedione). It is the predominant oestrogen of the genitally active woman, 50 to 70%, and protects bone against osteoporosis. Oestrone dominates after menopause and oestriol comes from the feto-placental unit.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/36.jpg",
+      "src": "files/slides/biochem-steroids/36.webp",
       "lec": "Steroid hormones",
       "n": 36
      },
      {
-      "src": "files/slides/biochem-steroids/37.jpg",
+      "src": "files/slides/biochem-steroids/37.webp",
       "lec": "Steroid hormones",
       "n": 37
      }
@@ -28193,7 +28193,7 @@ SINA.papers = [
     "why": "Trap question. T3 acts by binding receptors in the nucleus, where it drives transcription of genes for enzymes the cell needs, and Pr. Kamal counts only that answer. T4 is converted into T3, not the reverse, and T4 is the main secreted hormone, about 90%.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/16.jpg",
+      "src": "files/slides/biochem-thyroid/16.webp",
       "lec": "Thyroid hormones",
       "n": 16
      }
@@ -28223,12 +28223,12 @@ SINA.papers = [
     "why": "Hypoalbuminaemia comes from a fall in intake, as in malnutrition; from insufficient hepatic synthesis, as in cirrhosis and hepatic insufficiency; from loss by the body, as in the nephrotic syndrome, where a damaged glomerulus lets proteins pass into the urine; and from exaggerated catabolism in severe inflammation. Renal failure belongs here through renal protein loss: the lecture's example is the nephrotic syndrome, where a damaged glomerulus lets proteins pass into the urine.",
     "slides": [
      {
-      "src": "files/slides/biochem-spe/22.jpg",
+      "src": "files/slides/biochem-spe/22.webp",
       "lec": "Protein electrophoresis",
       "n": 22
      },
      {
-      "src": "files/slides/biochem-spe/16.jpg",
+      "src": "files/slides/biochem-spe/16.webp",
       "lec": "Protein electrophoresis",
       "n": 16
      }
@@ -28258,7 +28258,7 @@ SINA.papers = [
     "why": "By an autocrine effect, the released insulin binds to its own receptor on the beta cell, which activates the transcription of its own gene; the consequence is the rapid restoration of insulin reserves.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/09.jpg",
+      "src": "files/slides/biochem-insulin/09.webp",
       "lec": "Insulin",
       "n": 9
      }
@@ -28286,12 +28286,12 @@ SINA.papers = [
     "why": "In the mitochondria, cholesterol is hydroxylated at carbons 20 and 22 and cut by 20-22 desmolase into pregnenolone, the first common precursor of every steroid hormone.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/03.jpg",
+      "src": "files/slides/biochem-steroids/03.webp",
       "lec": "Steroid hormones",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-steroids/19.jpg",
+      "src": "files/slides/biochem-steroids/19.webp",
       "lec": "Steroid hormones",
       "n": 19
      }
@@ -28320,7 +28320,7 @@ SINA.papers = [
     "why": "Cortisol rises in pregnancy for the fetus: in the liver it develops the glycogen function, and in the lung it is indirectly involved in surfactant synthesis late in pregnancy.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/43.jpg",
+      "src": "files/slides/biochem-steroids/43.webp",
       "lec": "Steroid hormones",
       "n": 43
      }
@@ -28348,12 +28348,12 @@ SINA.papers = [
     "why": "The feedback that limits catecholamine synthesis acts on tyrosine hydroxylase, the enzyme that hydroxylates tyrosine into dopa. Retrocontrol by the hormones themselves targets this enzyme, as well as the central nervous system centres and the carotids.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/05.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/05.webp",
       "lec": "Adrenal medulla hormones",
       "n": 5
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/07.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/07.webp",
       "lec": "Adrenal medulla hormones",
       "n": 7
      }
@@ -28381,12 +28381,12 @@ SINA.papers = [
     "why": "Trap question. A band groups proteins with the same physicochemical characteristics, which is why they migrate together, and that is the only answer Pr. Kamal counts. The slide also says the albumin band is one particular protein, so the band-specific option is a wording trap. The width and colour intensity of the band indicate how much protein it holds.",
     "slides": [
      {
-      "src": "files/slides/biochem-spe/13.jpg",
+      "src": "files/slides/biochem-spe/13.webp",
       "lec": "Protein electrophoresis",
       "n": 13
      },
      {
-      "src": "files/slides/biochem-spe/15.jpg",
+      "src": "files/slides/biochem-spe/15.webp",
       "lec": "Protein electrophoresis",
       "n": 15
      }
@@ -28415,7 +28415,7 @@ SINA.papers = [
     "why": "The urea cycle is a set of chemical reactions in the liver that turns ammonia, a toxic waste of protein metabolism, into urea, a non-toxic waste that the kidney then eliminates.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/10.jpg",
+      "src": "files/slides/biochem-hepatic/10.webp",
       "lec": "Hepatic exploration",
       "n": 10
      }
@@ -28443,12 +28443,12 @@ SINA.papers = [
     "why": "Ultrasensitive CRP measures low-grade inflammation in the vessel wall and is used to estimate cardiovascular risk. The others show heart damage or overload already present.",
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/04.jpg",
+      "src": "files/slides/biochem-cardiac/04.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 4
      },
      {
-      "src": "files/slides/biochem-cardiac/12.jpg",
+      "src": "files/slides/biochem-cardiac/12.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 12
      }
@@ -28477,12 +28477,12 @@ SINA.papers = [
     "why": "Chylomicrons are made by the intestine after a meal to carry dietary triglycerides. Being the fattest lipoproteins they are the largest, with the highest molecular weight and the lowest density.",
     "slides": [
      {
-      "src": "files/slides/biochem-lipids/13.jpg",
+      "src": "files/slides/biochem-lipids/13.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 13
      },
      {
-      "src": "files/slides/biochem-lipids/16.jpg",
+      "src": "files/slides/biochem-lipids/16.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 16
      }
@@ -28539,7 +28539,7 @@ SINA.papers = [
     "why": "Bilirubin is broken down by light, so its tubes are protected from light rays, for example wrapped in foil, until the analysis.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/56.jpg",
+      "src": "files/slides/biochem-preanalytical/56.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 56
      }
@@ -28568,7 +28568,7 @@ SINA.papers = [
     "why": "Red cells hold far more potassium and transaminases, especially AST, than plasma. When they burst, these spill out and give falsely high results.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/59.jpg",
+      "src": "files/slides/biochem-preanalytical/59.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 59
      }
@@ -28597,12 +28597,12 @@ SINA.papers = [
     "why": "Pregnancy speeds up metabolism and raises alkaline phosphatase, which also comes from the placenta. Iron and proteins fall, and hemolysis is not a normal feature.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/22.jpg",
+      "src": "files/slides/biochem-preanalytical/22.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 22
      },
      {
-      "src": "files/slides/biochem-preanalytical/26.jpg",
+      "src": "files/slides/biochem-preanalytical/26.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 26
      }
@@ -28631,7 +28631,7 @@ SINA.papers = [
     "why": "A syringe and a tight tourniquet both damage red cells. The tourniquet should sit 7 to 10 cm above the site, not too tight, and a vacuum system is the recommended way to collect.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/58.jpg",
+      "src": "files/slides/biochem-preanalytical/58.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 58
      }
@@ -28660,12 +28660,12 @@ SINA.papers = [
     "why": "Tubes travel upright, gently, and protected from light. Analysis should follow quickly, otherwise samples are refrigerated.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/54.jpg",
+      "src": "files/slides/biochem-preanalytical/54.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 54
      },
      {
-      "src": "files/slides/biochem-preanalytical/58.jpg",
+      "src": "files/slides/biochem-preanalytical/58.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 58
      }
@@ -28693,7 +28693,7 @@ SINA.papers = [
     "why": "TSH comes from the anterior pituitary under TRH from the hypothalamus. It activates every stage of thyroid hormone synthesis, from iodide uptake to release.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/18.jpg",
+      "src": "files/slides/biochem-thyroid/18.webp",
       "lec": "Thyroid hormones",
       "n": 18
      }
@@ -28721,7 +28721,7 @@ SINA.papers = [
     "why": "Thyroid hormones are iodinated tyrosine residues of thyroglobulin, coupled together.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/09.jpg",
+      "src": "files/slides/biochem-thyroid/09.webp",
       "lec": "Thyroid hormones",
       "n": 9
      }
@@ -28750,12 +28750,12 @@ SINA.papers = [
     "why": "The thyroid releases T4 mostly and some T3. MIT and DIT are intermediates that stay inside the thyroid, where their iodine is recycled.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/10.jpg",
+      "src": "files/slides/biochem-thyroid/10.webp",
       "lec": "Thyroid hormones",
       "n": 10
      },
      {
-      "src": "files/slides/biochem-thyroid/12.jpg",
+      "src": "files/slides/biochem-thyroid/12.webp",
       "lec": "Thyroid hormones",
       "n": 12
      }
@@ -28784,12 +28784,12 @@ SINA.papers = [
     "why": "Thyroid hormones raise metabolism and heat production, work with GH on growth, increase lipolysis and increase nerve excitability.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/23.jpg",
+      "src": "files/slides/biochem-thyroid/23.webp",
       "lec": "Thyroid hormones",
       "n": 23
      },
      {
-      "src": "files/slides/biochem-thyroid/24.jpg",
+      "src": "files/slides/biochem-thyroid/24.webp",
       "lec": "Thyroid hormones",
       "n": 24
      }
@@ -28817,7 +28817,7 @@ SINA.papers = [
     "why": "In Graves' disease, antibodies bind and stimulate the TSH receptor, so the thyroid makes hormone without TSH control.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/30.jpg",
+      "src": "files/slides/biochem-thyroid/30.webp",
       "lec": "Thyroid hormones",
       "n": 30
      }
@@ -28846,7 +28846,7 @@ SINA.papers = [
     "why": "All steroid hormones come from cholesterol, which is first converted to pregnenolone. They are made by the adrenal cortex, gonads and placenta, and include corticoids as well as sex hormones.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/19.jpg",
+      "src": "files/slides/biochem-steroids/19.webp",
       "lec": "Steroid hormones",
       "n": 19
      }
@@ -28875,12 +28875,12 @@ SINA.papers = [
     "why": "Steroids are made in the adrenal cortex, the gonads and the placenta. The adrenal medulla makes catecholamines.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/36.jpg",
+      "src": "files/slides/biochem-steroids/36.webp",
       "lec": "Steroid hormones",
       "n": 36
      },
      {
-      "src": "files/slides/biochem-steroids/39.jpg",
+      "src": "files/slides/biochem-steroids/39.webp",
       "lec": "Steroid hormones",
       "n": 39
      }
@@ -28909,7 +28909,7 @@ SINA.papers = [
     "why": "Cortisol is a glucocorticoid from the adrenal cortex. In the fetus it lets the liver build its glycogen store, and it is converted to inactive cortisone.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/43.jpg",
+      "src": "files/slides/biochem-steroids/43.webp",
       "lec": "Steroid hormones",
       "n": 43
      }
@@ -28937,7 +28937,7 @@ SINA.papers = [
     "why": "In the reproductive years the ovaries make most estrogen, mainly estradiol, under FSH. Progesterone rises in the second, luteal phase from the corpus luteum.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/36.jpg",
+      "src": "files/slides/biochem-steroids/36.webp",
       "lec": "Steroid hormones",
       "n": 36
      }
@@ -28966,7 +28966,7 @@ SINA.papers = [
     "why": "GnRH stimulates the gonadotropins FSH and LH. GH is under GHRH and ACTH under CRH.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/51.jpg",
+      "src": "files/slides/biochem-steroids/51.webp",
       "lec": "Steroid hormones",
       "n": 51
      }
@@ -28994,12 +28994,12 @@ SINA.papers = [
     "why": "In the course, 21-hydroxylase deficiency blocks cortisol and aldosterone, so precursors flow to androgens and cause virilization. Clinically this is congenital adrenal hyperplasia.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/28.jpg",
+      "src": "files/slides/biochem-steroids/28.webp",
       "lec": "Steroid hormones",
       "n": 28
      },
      {
-      "src": "files/slides/biochem-steroids/63.jpg",
+      "src": "files/slides/biochem-steroids/63.webp",
       "lec": "Steroid hormones",
       "n": 63
      }
@@ -29027,7 +29027,7 @@ SINA.papers = [
     "why": "Adrenaline makes up about 80% of the catecholamines secreted by the adult adrenal medulla.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/03.webp",
       "lec": "Adrenal medulla hormones",
       "n": 3
      }
@@ -29056,12 +29056,12 @@ SINA.papers = [
     "why": "Catecholamines come from tyrosine in the adrenal medulla. They act through alpha and beta receptors and drive the immediate response to stress.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/03.webp",
       "lec": "Adrenal medulla hormones",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/06.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/06.webp",
       "lec": "Adrenal medulla hormones",
       "n": 6
      }
@@ -29090,7 +29090,7 @@ SINA.papers = [
     "why": "Catecholamines speed and strengthen the heart and send blood to working muscle, while constricting vessels in skin and gut.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/10.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/10.webp",
       "lec": "Adrenal medulla hormones",
       "n": 10
      }
@@ -29119,12 +29119,12 @@ SINA.papers = [
     "why": "Neuroblastoma is a malignant childhood tumor. In the course only a third sit in the adrenal medulla, it makes dopamine and noradrenaline metabolites, and urinary VMA and dopamine confirm it.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/17.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/17.webp",
       "lec": "Adrenal medulla hormones",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/19.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/19.webp",
       "lec": "Adrenal medulla hormones",
       "n": 19
      }
@@ -29153,12 +29153,12 @@ SINA.papers = [
     "why": "Glucose entry raises ATP in the beta cell, which triggers exocytosis of insulin granules. Secreted insulin also binds receptors on the beta cell itself and stimulates its own gene.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/04.jpg",
+      "src": "files/slides/biochem-insulin/04.webp",
       "lec": "Insulin",
       "n": 4
      },
      {
-      "src": "files/slides/biochem-insulin/08.jpg",
+      "src": "files/slides/biochem-insulin/08.webp",
       "lec": "Insulin",
       "n": 8
      }
@@ -29187,12 +29187,12 @@ SINA.papers = [
     "why": "Insulin and C-peptide are released together when proinsulin is cleaved, and insulin directs the use and storage of glucose, fat and protein. The first option is a trap: Pr. Kamal marks it false because insulin is the only hypoglycemic hormone.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/03.jpg",
+      "src": "files/slides/biochem-insulin/03.webp",
       "lec": "Insulin",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-insulin/10.jpg",
+      "src": "files/slides/biochem-insulin/10.webp",
       "lec": "Insulin",
       "n": 10
      }
@@ -29221,12 +29221,12 @@ SINA.papers = [
     "why": "Insulin is the storage hormone: it drives glucose use and fat building and blocks glucose production.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/10.jpg",
+      "src": "files/slides/biochem-insulin/10.webp",
       "lec": "Insulin",
       "n": 10
      },
      {
-      "src": "files/slides/biochem-insulin/13.jpg",
+      "src": "files/slides/biochem-insulin/13.webp",
       "lec": "Insulin",
       "n": 13
      }
@@ -29254,7 +29254,7 @@ SINA.papers = [
     "why": "HbA1c reflects average glucose over the red cell lifespan, about 3 months.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/14.jpg",
+      "src": "files/slides/biochem-insulin/14.webp",
       "lec": "Insulin",
       "n": 14
      }
@@ -29283,12 +29283,12 @@ SINA.papers = [
     "why": "Troponins belong to the contractile apparatus and leak when myocytes die. The hypersensitive assay picks them up from about 2 hours after pain. Other heart injuries also raise them, and chronic heart failure is followed with BNP.",
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/07.jpg",
+      "src": "files/slides/biochem-cardiac/07.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 7
      },
      {
-      "src": "files/slides/biochem-cardiac/08.jpg",
+      "src": "files/slides/biochem-cardiac/08.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 8
      }
@@ -29316,12 +29316,12 @@ SINA.papers = [
     "why": "Ultrasensitive CRP measures low-grade inflammation in the vessel wall and is used to estimate cardiovascular risk. The others show heart damage or overload already present.",
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/04.jpg",
+      "src": "files/slides/biochem-cardiac/04.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 4
      },
      {
-      "src": "files/slides/biochem-cardiac/12.jpg",
+      "src": "files/slides/biochem-cardiac/12.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 12
      }
@@ -29350,7 +29350,7 @@ SINA.papers = [
     "why": "Stretched ventricles secrete BNP and NT-proBNP, so both rise in heart failure.",
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/09.jpg",
+      "src": "files/slides/biochem-cardiac/09.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 9
      }
@@ -29378,7 +29378,7 @@ SINA.papers = [
     "why": "Hypersensitive troponin is the reference marker of myocardial necrosis, the most sensitive and specific.",
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/07.jpg",
+      "src": "files/slides/biochem-cardiac/07.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 7
      }
@@ -29407,12 +29407,12 @@ SINA.papers = [
     "why": "The liver handles carbohydrate, fat and protein metabolism and clears toxins such as ammonia, alcohol and drugs.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/10.jpg",
+      "src": "files/slides/biochem-hepatic/10.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 10
      },
      {
-      "src": "files/slides/biochem-hepatic/12.jpg",
+      "src": "files/slides/biochem-hepatic/12.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 12
      }
@@ -29441,7 +29441,7 @@ SINA.papers = [
     "why": "ALT is mostly in the liver, so it is more specific than AST, and its level tracks hepatocyte lysis. Hemolysis releases transaminases and would raise, not lower, the result.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/20.jpg",
+      "src": "files/slides/biochem-hepatic/20.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 20
      }
@@ -29470,7 +29470,7 @@ SINA.papers = [
     "why": "Bone growth releases bone ALP, so children have higher levels, and the placenta adds ALP in pregnancy.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/31.jpg",
+      "src": "files/slides/biochem-hepatic/31.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 31
      }
@@ -29499,12 +29499,12 @@ SINA.papers = [
     "why": "Bile salts emulsify fat so it can be absorbed, and bile bicarbonate helps neutralise the acid chyme from the stomach.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/15.jpg",
+      "src": "files/slides/biochem-hepatic/15.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 15
      },
      {
-      "src": "files/slides/biochem-hepatic/16.jpg",
+      "src": "files/slides/biochem-hepatic/16.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 16
      }
@@ -29533,7 +29533,7 @@ SINA.papers = [
     "why": "When bile cannot flow, ALP, GGT and conjugated bilirubin rise. Fat absorption drops, so fat-soluble vitamins fall.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/34.jpg",
+      "src": "files/slides/biochem-hepatic/34.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 34
      }
@@ -29562,7 +29562,7 @@ SINA.papers = [
     "why": "Ammonium comes from amino acid breakdown. It is neurotoxic and the liver turns it into urea, so it rises when the liver fails.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/40.jpg",
+      "src": "files/slides/biochem-hepatic/40.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 40
      }
@@ -29591,12 +29591,12 @@ SINA.papers = [
     "why": "Creatinine is a waste product of muscle creatine, so it depends on muscle mass, which changes with age and sex.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/05.jpg",
+      "src": "files/slides/biochem-renal/05.webp",
       "lec": "Renal biochemical exploration",
       "n": 5
      },
      {
-      "src": "files/slides/biochem-renal/19.jpg",
+      "src": "files/slides/biochem-renal/19.webp",
       "lec": "Renal biochemical exploration",
       "n": 19
      }
@@ -29625,7 +29625,7 @@ SINA.papers = [
     "why": "Uric acid is the end product of purine breakdown, cleared by the kidney. It rises in kidney failure and the course asks for fasting and a purine-free diet for 3 days before the test.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/08.jpg",
+      "src": "files/slides/biochem-renal/08.webp",
       "lec": "Renal biochemical exploration",
       "n": 8
      }
@@ -29654,7 +29654,7 @@ SINA.papers = [
     "why": "Clearance is the plasma volume fully cleared of creatinine per minute. It estimates glomerular filtration, depends on weight in formulas like Cockcroft, and stages chronic kidney failure.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/21.jpg",
+      "src": "files/slides/biochem-renal/21.webp",
       "lec": "Renal biochemical exploration",
       "n": 21
      }
@@ -29683,7 +29683,7 @@ SINA.papers = [
     "why": "Failing kidneys retain creatinine and urea, the basic markers of kidney failure.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/05.jpg",
+      "src": "files/slides/biochem-renal/05.webp",
       "lec": "Renal biochemical exploration",
       "n": 5
      }
@@ -29712,12 +29712,12 @@ SINA.papers = [
     "why": "Microalbuminuria is a small amount of albumin in urine, between normal and frank proteinuria. It is an early sign of diabetic glomerular damage.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/02.jpg",
+      "src": "files/slides/biochem-renal/02.webp",
       "lec": "Renal biochemical exploration",
       "n": 2
      },
      {
-      "src": "files/slides/biochem-renal/14.jpg",
+      "src": "files/slides/biochem-renal/14.webp",
       "lec": "Renal biochemical exploration",
       "n": 14
      }
@@ -29746,7 +29746,7 @@ SINA.papers = [
     "why": "Adults need 800 to 1000 mg a day, more in pregnancy. It is absorbed mainly in the duodenum and almost all body calcium is in bone.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/05.jpg",
+      "src": "files/slides/biochem-calcium/05.webp",
       "lec": "Calcium-phosphate balance",
       "n": 5
      }
@@ -29775,7 +29775,7 @@ SINA.papers = [
     "why": "About half of serum calcium is diffusible, ionised or complexed, and filtered. The other half is bound to proteins, mostly albumin, and is not filtered.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/06.jpg",
+      "src": "files/slides/biochem-calcium/06.webp",
       "lec": "Calcium-phosphate balance",
       "n": 6
      }
@@ -29803,7 +29803,7 @@ SINA.papers = [
     "why": "About 85% of the body's phosphorus is in bone as hydroxyapatite.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/11.jpg",
+      "src": "files/slides/biochem-calcium/11.webp",
       "lec": "Calcium-phosphate balance",
       "n": 11
      }
@@ -29831,12 +29831,12 @@ SINA.papers = [
     "why": "PTH raises calcium: it releases it from bone, increases renal reabsorption and boosts calcitriol for gut absorption. It makes the kidney lose phosphate.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/15.jpg",
+      "src": "files/slides/biochem-calcium/15.webp",
       "lec": "Calcium-phosphate balance",
       "n": 15
      },
      {
-      "src": "files/slides/biochem-calcium/16.jpg",
+      "src": "files/slides/biochem-calcium/16.webp",
       "lec": "Calcium-phosphate balance",
       "n": 16
      }
@@ -29865,7 +29865,7 @@ SINA.papers = [
     "why": "Vitamin D3 is hydroxylated in the liver at position 25, then in the kidney at position 1 to give active calcitriol.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/18.jpg",
+      "src": "files/slides/biochem-calcium/18.webp",
       "lec": "Calcium-phosphate balance",
       "n": 18
      }
@@ -29894,7 +29894,7 @@ SINA.papers = [
     "why": "Calcitonin comes from the thyroid C cells. It lowers calcium and phosphate in blood, mainly by slowing bone resorption.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/17.jpg",
+      "src": "files/slides/biochem-calcium/17.webp",
       "lec": "Calcium-phosphate balance",
       "n": 17
      }
@@ -29922,7 +29922,7 @@ SINA.papers = [
     "why": "Water is about 60% of an adult man's weight, more in infants and less in the elderly and in women, who have more fat.",
     "slides": [
      {
-      "src": "files/slides/biochem-water/04.jpg",
+      "src": "files/slides/biochem-water/04.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 4
      }
@@ -29951,12 +29951,12 @@ SINA.papers = [
     "why": "Electrolytes create osmotic pressure and water follows them. Oncotic pressure comes from proteins, and hydrostatic pressure from fluid volume and the heart.",
     "slides": [
      {
-      "src": "files/slides/biochem-water/15.jpg",
+      "src": "files/slides/biochem-water/15.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 15
      },
      {
-      "src": "files/slides/biochem-water/20.jpg",
+      "src": "files/slides/biochem-water/20.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 20
      }
@@ -29985,7 +29985,7 @@ SINA.papers = [
     "why": "The cell is rich in potassium and poor in sodium and chloride, kept that way by the Na/K pump.",
     "slides": [
      {
-      "src": "files/slides/biochem-water/10.jpg",
+      "src": "files/slides/biochem-water/10.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 10
      }
@@ -30014,7 +30014,7 @@ SINA.papers = [
     "why": "Osmolarity counts the active particles per litre of plasma. Sodium dominates it, and the formula uses sodium, glucose and urea.",
     "slides": [
      {
-      "src": "files/slides/biochem-water/28.jpg",
+      "src": "files/slides/biochem-water/28.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 28
      }
@@ -30043,7 +30043,7 @@ SINA.papers = [
     "why": "Sodium sets extracellular osmolarity and fluid balance, and its level reflects hydration. Hyponatremia usually means too much water, while water loss raises sodium.",
     "slides": [
      {
-      "src": "files/slides/biochem-water/20.jpg",
+      "src": "files/slides/biochem-water/20.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 20
      }
@@ -30087,7 +30087,7 @@ SINA.papers = [
     "why": "A syringe and a small vein both force red cells through a narrow opening under suction, which breaks them. A short tourniquet is what is recommended, and one hour is within the delay allowed before analysis.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/58.jpg",
+      "src": "files/slides/biochem-preanalytical/58.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 58
      }
@@ -30116,7 +30116,7 @@ SINA.papers = [
     "why": "Collection material is single use, must carry the CE marking and must be used within the conditions and limits set by the maker.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/38.jpg",
+      "src": "files/slides/biochem-preanalytical/38.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 38
      }
@@ -30145,7 +30145,7 @@ SINA.papers = [
     "why": "Tubes travel upright, away from heat and light, and reach the analysis within about 2 hours or are refrigerated.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/54.jpg",
+      "src": "files/slides/biochem-preanalytical/54.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 54
      }
@@ -30174,12 +30174,12 @@ SINA.papers = [
     "why": "In pregnancy iron and serum proteins fall, from fetal use and blood dilution, while alkaline phosphatase rises.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/22.jpg",
+      "src": "files/slides/biochem-preanalytical/22.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 22
      },
      {
-      "src": "files/slides/biochem-preanalytical/27.jpg",
+      "src": "files/slides/biochem-preanalytical/27.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 27
      }
@@ -30208,12 +30208,12 @@ SINA.papers = [
     "why": "The thyrocyte captures iodide by active transport, makes thyroglobulin and stores it in the colloid, and thyroperoxidase oxidises iodide and iodinates the tyrosines.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/09.jpg",
+      "src": "files/slides/biochem-thyroid/09.webp",
       "lec": "Thyroid hormones",
       "n": 9
      },
      {
-      "src": "files/slides/biochem-thyroid/10.jpg",
+      "src": "files/slides/biochem-thyroid/10.webp",
       "lec": "Thyroid hormones",
       "n": 10
      }
@@ -30241,12 +30241,12 @@ SINA.papers = [
     "why": "Thyroglobulin is made by the thyrocyte and stored in the colloid at the centre of the follicle. Lysosomes later cut the hormones free from it.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/05.jpg",
+      "src": "files/slides/biochem-thyroid/05.webp",
       "lec": "Thyroid hormones",
       "n": 5
      },
      {
-      "src": "files/slides/biochem-thyroid/08.jpg",
+      "src": "files/slides/biochem-thyroid/08.webp",
       "lec": "Thyroid hormones",
       "n": 8
      }
@@ -30275,7 +30275,7 @@ SINA.papers = [
     "why": "The thyroid mainly secretes T4. Most T3 is made from T4 in peripheral cells by deiodinase, it is about 10 times more active, and acts on nuclear receptors.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/16.jpg",
+      "src": "files/slides/biochem-thyroid/16.webp",
       "lec": "Thyroid hormones",
       "n": 16
      }
@@ -30303,7 +30303,7 @@ SINA.papers = [
     "why": "Graves' antibodies stimulate the TSH receptor and drive hormone production.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/30.jpg",
+      "src": "files/slides/biochem-thyroid/30.webp",
       "lec": "Thyroid hormones",
       "n": 30
      }
@@ -30331,12 +30331,12 @@ SINA.papers = [
     "why": "Steroids come from cholesterol in the adrenal cortex, gonads and placenta. Estrogens are made from androgens by aromatase.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/19.jpg",
+      "src": "files/slides/biochem-steroids/19.webp",
       "lec": "Steroid hormones",
       "n": 19
      },
      {
-      "src": "files/slides/biochem-steroids/36.jpg",
+      "src": "files/slides/biochem-steroids/36.webp",
       "lec": "Steroid hormones",
       "n": 36
      }
@@ -30365,12 +30365,12 @@ SINA.papers = [
     "why": "The block lowers cortisol and aldosterone and diverts precursors to androgens, which virilize girls. The course calls it a virilising adrenal tumour, clinically congenital adrenal hyperplasia, with dehydration attacks refractory to rehydration therapy.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/28.jpg",
+      "src": "files/slides/biochem-steroids/28.webp",
       "lec": "Steroid hormones",
       "n": 28
      },
      {
-      "src": "files/slides/biochem-steroids/29.jpg",
+      "src": "files/slides/biochem-steroids/29.webp",
       "lec": "Steroid hormones",
       "n": 29
      }
@@ -30399,7 +30399,7 @@ SINA.papers = [
     "why": "Aromatase turns testosterone into estradiol. Estradiol protects bone. Estrone dominates after menopause and estriol is the fetoplacental estrogen.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/36.jpg",
+      "src": "files/slides/biochem-steroids/36.webp",
       "lec": "Steroid hormones",
       "n": 36
      }
@@ -30428,7 +30428,7 @@ SINA.papers = [
     "why": "Fetal cortisol develops the liver's glycogen store and is needed for lung surfactant, which is why steroids are given before preterm birth. Cortisone is a product of cortisol metabolism, not a secretion.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/43.jpg",
+      "src": "files/slides/biochem-steroids/43.webp",
       "lec": "Steroid hormones",
       "n": 43
      }
@@ -30457,7 +30457,7 @@ SINA.papers = [
     "why": "Catecholamines come from tyrosine in the adrenal medulla, mostly as adrenaline, about 80%, and drive the immediate stress response.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/03.webp",
       "lec": "Adrenal medulla hormones",
       "n": 3
      }
@@ -30486,7 +30486,7 @@ SINA.papers = [
     "why": "Catecholamines are released by threats: hypoxia, hypercapnia, low blood pressure, hypoglycemia, hypothermia, pain, emotion and exercise.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/06.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/06.webp",
       "lec": "Adrenal medulla hormones",
       "n": 6
      }
@@ -30515,7 +30515,7 @@ SINA.papers = [
     "why": "Beta-2 receptors relax smooth muscle: bronchi, uterus and the bladder wall. Sphincters contract through alpha-1.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/11.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/11.webp",
       "lec": "Adrenal medulla hormones",
       "n": 11
      }
@@ -30543,7 +30543,7 @@ SINA.papers = [
     "why": "Neuroblastoma is a malignant tumour of children. In the course only a third arise in the adrenal medulla, and it secretes dopamine and noradrenaline metabolites such as VMA.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/17.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/17.webp",
       "lec": "Adrenal medulla hormones",
       "n": 17
      }
@@ -30572,12 +30572,12 @@ SINA.papers = [
     "why": "Insulin is vital and is the only hypoglycemic hormone, so there is no group of them. Beta cells release it with C-peptide.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/07.jpg",
+      "src": "files/slides/biochem-insulin/07.webp",
       "lec": "Insulin",
       "n": 7
      },
      {
-      "src": "files/slides/biochem-insulin/10.jpg",
+      "src": "files/slides/biochem-insulin/10.webp",
       "lec": "Insulin",
       "n": 10
      }
@@ -30606,7 +30606,7 @@ SINA.papers = [
     "why": "In fat tissue insulin promotes storage: it brings fatty acids and glucose in and builds triglycerides, while blocking lipolysis.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/11.jpg",
+      "src": "files/slides/biochem-insulin/11.webp",
       "lec": "Insulin",
       "n": 11
      }
@@ -30634,7 +30634,7 @@ SINA.papers = [
     "why": "C-peptide links the A and B chains in proinsulin. It is cut off in the beta cell and released with insulin, which makes it a marker of insulin production.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/07.jpg",
+      "src": "files/slides/biochem-insulin/07.webp",
       "lec": "Insulin",
       "n": 7
      }
@@ -30663,7 +30663,7 @@ SINA.papers = [
     "why": "Glucose raises ATP in the beta cell and triggers exocytosis. Secreted insulin also acts back on beta cell receptors and stimulates its own gene.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/08.jpg",
+      "src": "files/slides/biochem-insulin/08.webp",
       "lec": "Insulin",
       "n": 8
      }
@@ -30698,7 +30698,7 @@ SINA.papers = [
     "why": "The pre-analytical phase covers every step before the sample is analysed in the laboratory. It is complex, with several stakeholders, and the literature quoted in the lecture puts 68% of result errors in it, at the cost of extra care and above all of risks for the patient.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/16.jpg",
+      "src": "files/slides/biochem-preanalytical/16.webp",
       "lec": "Pre-analytical phase",
       "n": 16
      }
@@ -30726,7 +30726,7 @@ SINA.papers = [
     "why": "The lecture slides only name IQC among the objectives and do not explain it. In standard laboratory practice, internal quality control means running control samples of known value on the analyser during each series, so the analytical phase is checked before patient results are released.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/02.jpg",
+      "src": "files/slides/biochem-preanalytical/02.webp",
       "lec": "Pre-analytical phase",
       "n": 2
      }
@@ -30755,17 +30755,17 @@ SINA.papers = [
     "why": "Tubes travel upright so the clot does not spread along the wall or onto the stopper. Their contents are heat-sensitive: glucose falls faster at 30 °C than at 4 °C, and potassium and transaminases also change with temperature. Analysis should follow within 2 hours, or the samples are refrigerated at 4 to 8 °C.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/54.jpg",
+      "src": "files/slides/biochem-preanalytical/54.webp",
       "lec": "Pre-analytical phase",
       "n": 54
      },
      {
-      "src": "files/slides/biochem-preanalytical/55.jpg",
+      "src": "files/slides/biochem-preanalytical/55.webp",
       "lec": "Pre-analytical phase",
       "n": 55
      },
      {
-      "src": "files/slides/biochem-preanalytical/56.jpg",
+      "src": "files/slides/biochem-preanalytical/56.webp",
       "lec": "Pre-analytical phase",
       "n": 56
      }
@@ -30793,17 +30793,17 @@ SINA.papers = [
     "why": "Order: dry tube without additive, citrate, serum gel or clot activator, heparin or plasma gel, EDTA, antiglycolytic, thrombin and other tubes last. Anticoagulant tubes such as heparin and the plasma separating gel tube give plasma; dry and clot activator tubes give serum.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/43.jpg",
+      "src": "files/slides/biochem-preanalytical/43.webp",
       "lec": "Pre-analytical phase",
       "n": 43
      },
      {
-      "src": "files/slides/biochem-preanalytical/44.jpg",
+      "src": "files/slides/biochem-preanalytical/44.webp",
       "lec": "Pre-analytical phase",
       "n": 44
      },
      {
-      "src": "files/slides/biochem-preanalytical/45.jpg",
+      "src": "files/slides/biochem-preanalytical/45.webp",
       "lec": "Pre-analytical phase",
       "n": 45
      }
@@ -30831,12 +30831,12 @@ SINA.papers = [
     "why": "TSH, thyrotropin, is the anterior pituitary glycoprotein that binds thyrocyte membrane receptors and activates every step of hormone synthesis, from iodide uptake to secretion. TRH comes from the hypothalamus and acts on the pituitary.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/17.jpg",
+      "src": "files/slides/biochem-thyroid/17.webp",
       "lec": "Thyroid hormones",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-thyroid/18.jpg",
+      "src": "files/slides/biochem-thyroid/18.webp",
       "lec": "Thyroid hormones",
       "n": 18
      }
@@ -30865,12 +30865,12 @@ SINA.papers = [
     "why": "Thyroid hormones are needed for the reproductive function, so a thyroid check-up is part of every couple's fertility work-up, and for the formation of neural structures and their connections. In bone, GH drives chondrogenesis; thyroid hormones promote GH secretion and allow the maturation and ossification of the cartilage.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/22.jpg",
+      "src": "files/slides/biochem-thyroid/22.webp",
       "lec": "Thyroid hormones",
       "n": 22
      },
      {
-      "src": "files/slides/biochem-thyroid/23.jpg",
+      "src": "files/slides/biochem-thyroid/23.webp",
       "lec": "Thyroid hormones",
       "n": 23
      }
@@ -30900,12 +30900,12 @@ SINA.papers = [
     "why": "Most T3 comes from peripheral conversion of the abundant T4 by deiodinase. T3 is about 10 times more active and binds peripheral receptors, in the cytoplasm and the nucleus, with very high affinity. T4 is the main secreted hormone, about 90%.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/12.jpg",
+      "src": "files/slides/biochem-thyroid/12.webp",
       "lec": "Thyroid hormones",
       "n": 12
      },
      {
-      "src": "files/slides/biochem-thyroid/16.jpg",
+      "src": "files/slides/biochem-thyroid/16.webp",
       "lec": "Thyroid hormones",
       "n": 16
      }
@@ -30934,12 +30934,12 @@ SINA.papers = [
     "why": "After lysosomal hydrolysis of thyroglobulin only T3, T4 and reverse T3 are secreted, and only T3 and T4 have a hormonal action. MIT and DIT stay in the cell, where deiodinase removes their iodine for recycling.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/11.jpg",
+      "src": "files/slides/biochem-thyroid/11.webp",
       "lec": "Thyroid hormones",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-thyroid/12.jpg",
+      "src": "files/slides/biochem-thyroid/12.webp",
       "lec": "Thyroid hormones",
       "n": 12
      }
@@ -30969,12 +30969,12 @@ SINA.papers = [
     "why": "Beta-2 stimulation relaxes smooth muscle: it dilates the bronchi and relaxes the uterus. Slide 11 also makes beta-2 responsible for mydriasis, and the answer recalled from this paper ticked it. Textbooks give mydriasis to alpha-1 receptors on the dilator muscle of the iris; here the lecture's answer is kept. Catecholamines stimulate renin release, which makes the inhibition line false; the slide lists renin under beta-2, though it is mainly a beta-1 effect.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/08.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/08.webp",
       "lec": "Adrenal medulla hormones",
       "n": 8
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/11.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/11.webp",
       "lec": "Adrenal medulla hormones",
       "n": 11
      }
@@ -31004,12 +31004,12 @@ SINA.papers = [
     "why": "The main steroid hormones are cortisol, aldosterone, testosterone, oestradiol and progesterone, all derived from cholesterol. Angiotensin belongs to the renin-angiotensin system that controls aldosterone.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/04.jpg",
+      "src": "files/slides/biochem-steroids/04.webp",
       "lec": "Steroid hormones",
       "n": 4
      },
      {
-      "src": "files/slides/biochem-steroids/45.jpg",
+      "src": "files/slides/biochem-steroids/45.webp",
       "lec": "Steroid hormones",
       "n": 45
      }
@@ -31037,17 +31037,17 @@ SINA.papers = [
     "why": "21-hydroxylase deficiency is congenital adrenal hyperplasia: an inherited defect of the enzyme, so cortisol and aldosterone fall, ACTH rises and the precursors are diverted to adrenal androgens. A girl is born with ambiguous external genitalia. The tumour line has the cause backwards: without cortisol feedback, ACTH makes the cortex enlarge, and the slides call that result a \"virilising adrenal tumour\", a name for the hyperplasia. The deficiency produces it; no tumour produces the deficiency.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/27.jpg",
+      "src": "files/slides/biochem-steroids/27.webp",
       "lec": "Steroid hormones",
       "n": 27
      },
      {
-      "src": "files/slides/biochem-steroids/28.jpg",
+      "src": "files/slides/biochem-steroids/28.webp",
       "lec": "Steroid hormones",
       "n": 28
      },
      {
-      "src": "files/slides/biochem-steroids/63.jpg",
+      "src": "files/slides/biochem-steroids/63.webp",
       "lec": "Steroid hormones",
       "n": 63
      }
@@ -31075,12 +31075,12 @@ SINA.papers = [
     "why": "Between puberty and menopause oestradiol, E2, predominates at 50 to 70% of oestrogens. Oestrone, E1, takes over after menopause and oestriol, E3, is made only in pregnancy.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/15.jpg",
+      "src": "files/slides/biochem-steroids/15.webp",
       "lec": "Steroid hormones",
       "n": 15
      },
      {
-      "src": "files/slides/biochem-steroids/36.jpg",
+      "src": "files/slides/biochem-steroids/36.webp",
       "lec": "Steroid hormones",
       "n": 36
      }
@@ -31109,7 +31109,7 @@ SINA.papers = [
     "why": "Oestrogens act on hepatic lipid and protein metabolism, drive osteoblastic activity (oestradiol), cause renal water retention with slight premenstrual oedema, and develop secondary sexual characteristics at puberty. In pregnancy they differentiate the fetal genitalia; after childbirth their abrupt fall stimulates prolactin.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/46.jpg",
+      "src": "files/slides/biochem-steroids/46.webp",
       "lec": "Steroid hormones",
       "n": 46
      }
@@ -31137,12 +31137,12 @@ SINA.papers = [
     "why": "The reticular zone makes mainly androgens, from DHEA. The glomerular zone makes mineralocorticoids and the fascicular zone mainly glucocorticoids, with a small share of androgens.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/06.jpg",
+      "src": "files/slides/biochem-steroids/06.webp",
       "lec": "Steroid hormones",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-steroids/07.jpg",
+      "src": "files/slides/biochem-steroids/07.webp",
       "lec": "Steroid hormones",
       "n": 7
      }
@@ -31172,7 +31172,7 @@ SINA.papers = [
     "why": "Reflex stimuli: low blood pressure, sensed by baroreceptors of the aortic arch and carotid sinuses, and hypoxia or hypercapnia, sensed by carotid chemoreceptors. Central stimuli: hypoglycaemia and hypothermia. Intercentral stimuli: pain, emotion, stress and muscular exercise.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/06.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/06.webp",
       "lec": "Adrenal medulla hormones",
       "n": 6
      }
@@ -31202,7 +31202,7 @@ SINA.papers = [
     "why": "The three catecholamines are adrenaline, also called epinephrine, noradrenaline or norepinephrine, and dopamine. Dopamine is the first catecholamine of the synthesis chain, so it belongs on the list.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/03.webp",
       "lec": "Adrenal medulla hormones",
       "n": 3
      }
@@ -31230,7 +31230,7 @@ SINA.papers = [
     "why": "Vanillylmandelic acid, VMA, makes up 80% of the 24-hour urinary metabolites. Metanephrine and normetanephrine follow at 10-15%, free adrenaline and noradrenaline at 5%, and MHPG is present only in very small amounts.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/15.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/15.webp",
       "lec": "Adrenal medulla hormones",
       "n": 15
      }
@@ -31260,12 +31260,12 @@ SINA.papers = [
     "why": "The C-peptide is the C part of proinsulin, so it was bound to insulin until a proteinase cut it off. Post-prandial hyperglycaemia is the stimulus the granules wait for, and the beta cell then releases insulin and C-peptide into the blood together, so the post-prandial line is right as well. The cut is made inside the maturing granules; the slide places it at the moment of stimulation.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/06.jpg",
+      "src": "files/slides/biochem-insulin/06.webp",
       "lec": "Insulin",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-insulin/07.jpg",
+      "src": "files/slides/biochem-insulin/07.webp",
       "lec": "Insulin",
       "n": 7
      }
@@ -31294,12 +31294,12 @@ SINA.papers = [
     "why": "Insulin activates the entry of fatty acids from lipoproteins and of glucose into the adipocyte, and the biosynthesis of triglycerides, so the fat cell fills. It inhibits lipolysis and gluconeogenesis.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/10.jpg",
+      "src": "files/slides/biochem-insulin/10.webp",
       "lec": "Insulin",
       "n": 10
      },
      {
-      "src": "files/slides/biochem-insulin/11.jpg",
+      "src": "files/slides/biochem-insulin/11.webp",
       "lec": "Insulin",
       "n": 11
      }
@@ -31329,7 +31329,7 @@ SINA.papers = [
     "why": "Insulin is a peptide hormone of the beta cells of the islets of Langerhans. It has a major role in regulating energy substrates (glucose, fatty acids, ketone bodies), it is the only hypoglycaemic hormone, and it also has longer-term effects on growth.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/03.jpg",
+      "src": "files/slides/biochem-insulin/03.webp",
       "lec": "Insulin",
       "n": 3
      }
@@ -31373,12 +31373,12 @@ SINA.papers = [
     "why": "The clinician writes the information needed to interpret the result on the request form, and the patient is told the precautions to take before sampling. The phase is complex, not simple, and it uses sampling equipment.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/31.jpg",
+      "src": "files/slides/biochem-preanalytical/31.webp",
       "lec": "Pre-analytical phase",
       "n": 31
      },
      {
-      "src": "files/slides/biochem-preanalytical/60.jpg",
+      "src": "files/slides/biochem-preanalytical/60.webp",
       "lec": "Pre-analytical phase",
       "n": 60
      }
@@ -31407,12 +31407,12 @@ SINA.papers = [
     "why": "The pre-analytical phase has five stakeholder steps: the prescription by the doctor, the patient's precautions, the equipment used by the nurse (the sample collector), the sampling procedure, and the conservation and transport of the sample.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/17.jpg",
+      "src": "files/slides/biochem-preanalytical/17.webp",
       "lec": "Pre-analytical phase",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-preanalytical/18.jpg",
+      "src": "files/slides/biochem-preanalytical/18.webp",
       "lec": "Pre-analytical phase",
       "n": 18
      }
@@ -31441,7 +31441,7 @@ SINA.papers = [
     "why": "Tubes travel upright and protected from light, which degrades bilirubin. They are not shaken, and analysis should follow within 2 hours or the samples are refrigerated at 4 to 8 C.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/56.jpg",
+      "src": "files/slides/biochem-preanalytical/56.webp",
       "lec": "Pre-analytical phase",
       "n": 56
      }
@@ -31470,7 +31470,7 @@ SINA.papers = [
     "why": "Haemolysis releases the content of red cells, which falsifies potassium and the intracellular enzymes, and it means a new sample must be taken.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/59.jpg",
+      "src": "files/slides/biochem-preanalytical/59.webp",
       "lec": "Pre-analytical phase",
       "n": 59
      }
@@ -31499,22 +31499,22 @@ SINA.papers = [
     "why": "Tubes are identified, never filled from one another, and filled to the right volume; the tourniquet goes 7 to 10 cm above the site. The slides also say not to identify the tubes before sampling and to label them right after.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/41.jpg",
+      "src": "files/slides/biochem-preanalytical/41.webp",
       "lec": "Pre-analytical phase",
       "n": 41
      },
      {
-      "src": "files/slides/biochem-preanalytical/46.jpg",
+      "src": "files/slides/biochem-preanalytical/46.webp",
       "lec": "Pre-analytical phase",
       "n": 46
      },
      {
-      "src": "files/slides/biochem-preanalytical/47.jpg",
+      "src": "files/slides/biochem-preanalytical/47.webp",
       "lec": "Pre-analytical phase",
       "n": 47
      },
      {
-      "src": "files/slides/biochem-preanalytical/48.jpg",
+      "src": "files/slides/biochem-preanalytical/48.webp",
       "lec": "Pre-analytical phase",
       "n": 48
      }
@@ -31543,17 +31543,17 @@ SINA.papers = [
     "why": "Thyroglobulin is made and stored in the colloid, and thyroid peroxidase (TPO) iodinates it. Iodide is captured by active transport; deiodinase recycles iodine from MIT and DIT.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/07.jpg",
+      "src": "files/slides/biochem-thyroid/07.webp",
       "lec": "Thyroid hormones",
       "n": 7
      },
      {
-      "src": "files/slides/biochem-thyroid/13.jpg",
+      "src": "files/slides/biochem-thyroid/13.webp",
       "lec": "Thyroid hormones",
       "n": 13
      },
      {
-      "src": "files/slides/biochem-thyroid/14.jpg",
+      "src": "files/slides/biochem-thyroid/14.webp",
       "lec": "Thyroid hormones",
       "n": 14
      }
@@ -31582,12 +31582,12 @@ SINA.papers = [
     "why": "Only the free fraction of T4 is active, and T4 is about 90% of the thyroid secretion, so it is the main circulating hormone. It is converted to T3 by deiodinase, and T3 is the form to which tissues respond most.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/14.jpg",
+      "src": "files/slides/biochem-thyroid/14.webp",
       "lec": "Thyroid hormones",
       "n": 14
      },
      {
-      "src": "files/slides/biochem-thyroid/15.jpg",
+      "src": "files/slides/biochem-thyroid/15.webp",
       "lec": "Thyroid hormones",
       "n": 15
      }
@@ -31616,12 +31616,12 @@ SINA.papers = [
     "why": "Thyroid hormones act with GH on growth and raise heat production and the basal metabolism. They increase, not decrease, the adrenergic receptors of the vessels.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/27.jpg",
+      "src": "files/slides/biochem-thyroid/27.webp",
       "lec": "Thyroid hormones",
       "n": 27
      },
      {
-      "src": "files/slides/biochem-thyroid/28.jpg",
+      "src": "files/slides/biochem-thyroid/28.webp",
       "lec": "Thyroid hormones",
       "n": 28
      }
@@ -31694,12 +31694,12 @@ SINA.papers = [
     "why": "Cortisol and testosterone are steroid hormones, with aldosterone and oestradiol. Adrenaline is a catecholamine. Pregnenolone is the initial precursor and is not counted among the main hormones in the lecture.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/03.jpg",
+      "src": "files/slides/biochem-steroids/03.webp",
       "lec": "Steroid hormones",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-steroids/04.jpg",
+      "src": "files/slides/biochem-steroids/04.webp",
       "lec": "Steroid hormones",
       "n": 4
      }
@@ -31728,12 +31728,12 @@ SINA.papers = [
     "why": "All steroid hormones derive from cholesterol, and pregnenolone is the common precursor. Not all come from the adrenal cortex, and the key enzyme of the common phase is the 20-22 desmolase, not 21-hydroxylase.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/03.jpg",
+      "src": "files/slides/biochem-steroids/03.webp",
       "lec": "Steroid hormones",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-steroids/19.jpg",
+      "src": "files/slides/biochem-steroids/19.webp",
       "lec": "Steroid hormones",
       "n": 19
      }
@@ -31762,12 +31762,12 @@ SINA.papers = [
     "why": "The anterior pituitary secretes ACTH, FSH and LH. The hypothalamus secretes the releasing hormones, such as CRF, TRH and GnRH.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/45.jpg",
+      "src": "files/slides/biochem-steroids/45.webp",
       "lec": "Steroid hormones",
       "n": 45
      },
      {
-      "src": "files/slides/biochem-steroids/46.jpg",
+      "src": "files/slides/biochem-steroids/46.webp",
       "lec": "Steroid hormones",
       "n": 46
      }
@@ -31795,12 +31795,12 @@ SINA.papers = [
     "why": "Without cortisol there is no feedback, so ACTH is hypersecreted and the adrenal makes more androgens (DHEA and androstenedione).",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/26.jpg",
+      "src": "files/slides/biochem-steroids/26.webp",
       "lec": "Steroid hormones",
       "n": 26
      },
      {
-      "src": "files/slides/biochem-steroids/58.jpg",
+      "src": "files/slides/biochem-steroids/58.webp",
       "lec": "Steroid hormones",
       "n": 58
      }
@@ -31829,12 +31829,12 @@ SINA.papers = [
     "why": "Progesterone rises in the second half of the cycle, from the corpus luteum formed after the LH surge. Progesterone feeds back on GnRH and LH, oestrogen on GnRH and FSH.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/10.jpg",
+      "src": "files/slides/biochem-steroids/10.webp",
       "lec": "Steroid hormones",
       "n": 10
      },
      {
-      "src": "files/slides/biochem-steroids/47.jpg",
+      "src": "files/slides/biochem-steroids/47.webp",
       "lec": "Steroid hormones",
       "n": 47
      }
@@ -31863,12 +31863,12 @@ SINA.papers = [
     "why": "Oestradiol is made from testosterone, protects bone against osteoporosis and predominates before menopause. The placenta secretes mainly oestriol, E3.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/15.jpg",
+      "src": "files/slides/biochem-steroids/15.webp",
       "lec": "Steroid hormones",
       "n": 15
      },
      {
-      "src": "files/slides/biochem-steroids/33.jpg",
+      "src": "files/slides/biochem-steroids/33.webp",
       "lec": "Steroid hormones",
       "n": 33
      }
@@ -31897,7 +31897,7 @@ SINA.papers = [
     "why": "The catecholamines are adrenaline, noradrenaline and dopamine. Phenylalanine is the amino acid at the start of their synthesis, and insulin is a peptide hormone.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/03.webp",
       "lec": "Adrenal medulla hormones",
       "n": 3
      }
@@ -31926,17 +31926,17 @@ SINA.papers = [
     "why": "Noradrenaline is secreted by the adrenal medulla and is methylated into adrenaline by PNMT. Its precursor is phenylalanine, and it is a catecholamine, not a steroid.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/04.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/04.webp",
       "lec": "Adrenal medulla hormones",
       "n": 4
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/05.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/05.webp",
       "lec": "Adrenal medulla hormones",
       "n": 5
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/16.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/16.webp",
       "lec": "Adrenal medulla hormones",
       "n": 16
      }
@@ -31965,7 +31965,7 @@ SINA.papers = [
     "why": "Reflex stimuli: low blood pressure, hypoxia and hypercapnia. Central stimuli: hypoglycaemia and hypothermia. Intercentral stimuli: pain, emotion, stress and exercise.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/06.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/06.webp",
       "lec": "Adrenal medulla hormones",
       "n": 6
      }
@@ -31993,12 +31993,12 @@ SINA.papers = [
     "why": "Vanillylmandelic acid (VMA) makes up 80% of the urinary catecholamine metabolites and is measured for neuroblastoma, together with dopamine metabolites.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/13.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/13.webp",
       "lec": "Adrenal medulla hormones",
       "n": 13
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/17.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/17.webp",
       "lec": "Adrenal medulla hormones",
       "n": 17
      }
@@ -32027,17 +32027,17 @@ SINA.papers = [
     "why": "Insulin is made of the A and B chains held by disulphide bridges. The C-peptide belongs to proinsulin and is cut out before secretion; insulin is not an enzyme.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/06.jpg",
+      "src": "files/slides/biochem-insulin/06.webp",
       "lec": "Insulin",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-insulin/07.jpg",
+      "src": "files/slides/biochem-insulin/07.webp",
       "lec": "Insulin",
       "n": 7
      },
      {
-      "src": "files/slides/biochem-insulin/08.jpg",
+      "src": "files/slides/biochem-insulin/08.webp",
       "lec": "Insulin",
       "n": 8
      }
@@ -32066,12 +32066,12 @@ SINA.papers = [
     "why": "Insulin released by the beta cell acts in an autocrine way on its own receptor, which activates the transcription of its own gene and rapidly restores the insulin reserves. It circulates apart from the C-peptide.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/08.jpg",
+      "src": "files/slides/biochem-insulin/08.webp",
       "lec": "Insulin",
       "n": 8
      },
      {
-      "src": "files/slides/biochem-insulin/10.jpg",
+      "src": "files/slides/biochem-insulin/10.webp",
       "lec": "Insulin",
       "n": 10
      }
@@ -32100,12 +32100,12 @@ SINA.papers = [
     "why": "Insulin activates lipogenesis and glycogenesis in the liver and muscles. It inhibits gluconeogenesis, and no glucose leaves the liver.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/11.jpg",
+      "src": "files/slides/biochem-insulin/11.webp",
       "lec": "Insulin",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-insulin/14.jpg",
+      "src": "files/slides/biochem-insulin/14.webp",
       "lec": "Insulin",
       "n": 14
      }
@@ -32134,7 +32134,7 @@ SINA.papers = [
     "why": "Insulin stimulates amino acid uptake by muscle and protein anabolism, and inhibits protein catabolism and gluconeogenesis.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/13.jpg",
+      "src": "files/slides/biochem-insulin/13.webp",
       "lec": "Insulin",
       "n": 13
      }
@@ -32163,12 +32163,12 @@ SINA.papers = [
     "why": "Troponins are the marker now required for myocardial infarction. CK-MB is one of the older, less specific markers, and BNP is a marker of heart failure.",
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/04.jpg",
+      "src": "files/slides/biochem-cardiac/04.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 4
      },
      {
-      "src": "files/slides/biochem-cardiac/05.jpg",
+      "src": "files/slides/biochem-cardiac/05.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 5
      }
@@ -32197,12 +32197,12 @@ SINA.papers = [
     "why": "CRP is an acute phase protein made mainly by the liver. The ultrasensitive CRP assay measures very low concentrations and is a prognostic marker in coronary disease.",
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/11.jpg",
+      "src": "files/slides/biochem-cardiac/11.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-cardiac/12.jpg",
+      "src": "files/slides/biochem-cardiac/12.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 12
      }
@@ -32231,7 +32231,7 @@ SINA.papers = [
     "why": "BNP and its fragment NT-proBNP are secreted by cardiomyocytes in volume overload. Troponins and AST mark cell damage.",
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/09.jpg",
+      "src": "files/slides/biochem-cardiac/09.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 9
      }
@@ -32259,7 +32259,7 @@ SINA.papers = [
     "why": "Natriuretic peptides are diuretic, natriuretic and vasodilator, and they antagonise the renin-angiotensin, aldosterone and vasopressin system.",
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/09.jpg",
+      "src": "files/slides/biochem-cardiac/09.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 9
      }
@@ -32288,7 +32288,7 @@ SINA.papers = [
     "why": "Bile is greenish yellow with a basic pH of 7.6 to 8.6; it contains the pigment bilirubin and its bicarbonate neutralises the gastric chyme. Its salts form micelles with fats, not proteins.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/15.jpg",
+      "src": "files/slides/biochem-hepatic/15.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 15
      }
@@ -32317,7 +32317,7 @@ SINA.papers = [
     "why": "Transaminases rise with the extent of cell necrosis: significantly in acute hepatitis and extensive necrosis, and only moderately in chronic hepatitis and cholestasis.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/22.jpg",
+      "src": "files/slides/biochem-hepatic/22.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 22
      }
@@ -32346,17 +32346,17 @@ SINA.papers = [
     "why": "The liver synthesises proteins such as albumin and makes bile; it also purifies and detoxifies. Insulin comes from the pancreas.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/10.jpg",
+      "src": "files/slides/biochem-hepatic/10.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 10
      },
      {
-      "src": "files/slides/biochem-hepatic/11.jpg",
+      "src": "files/slides/biochem-hepatic/11.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-hepatic/14.jpg",
+      "src": "files/slides/biochem-hepatic/14.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 14
      }
@@ -32385,12 +32385,12 @@ SINA.papers = [
     "why": "ALP rises in cholestasis and in bone disease, including fracture consolidation. It does not rise in liver failure alone or in coronary syndrome.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/29.jpg",
+      "src": "files/slides/biochem-hepatic/29.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 29
      },
      {
-      "src": "files/slides/biochem-hepatic/31.jpg",
+      "src": "files/slides/biochem-hepatic/31.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 31
      }
@@ -32441,7 +32441,7 @@ SINA.papers = [
     "why": "Cytolysis releases intracellular enzymes, explored by AST, ALT and LDH. ALP and GGT are membrane enzymes that explore cholestasis.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/20.jpg",
+      "src": "files/slides/biochem-hepatic/20.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 20
      }
@@ -32470,17 +32470,17 @@ SINA.papers = [
     "why": "Clearance is the volume of blood purified of a substance by the kidney per unit of time, and creatinine clearance can be calculated with several formulas. It explores glomerular filtration in chronic renal failure.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/17.jpg",
+      "src": "files/slides/biochem-renal/17.webp",
       "lec": "Renal biochemical exploration",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-renal/20.jpg",
+      "src": "files/slides/biochem-renal/20.webp",
       "lec": "Renal biochemical exploration",
       "n": 20
      },
      {
-      "src": "files/slides/biochem-renal/22.jpg",
+      "src": "files/slides/biochem-renal/22.webp",
       "lec": "Renal biochemical exploration",
       "n": 22
      }
@@ -32509,7 +32509,7 @@ SINA.papers = [
     "why": "Proteinuria may be the only sign of kidney damage and strips detect it as a qualitative screen. It is pathological when permanent and above 150 mg per 24 h.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/13.jpg",
+      "src": "files/slides/biochem-renal/13.webp",
       "lec": "Renal biochemical exploration",
       "n": 13
      }
@@ -32538,12 +32538,12 @@ SINA.papers = [
     "why": "In chronic kidney disease calcium falls, with a rise in phosphate and PTH, and uric acid rises. The lecture does not list thyroid hormones or cortisol.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/08.jpg",
+      "src": "files/slides/biochem-renal/08.webp",
       "lec": "Renal biochemical exploration",
       "n": 8
      },
      {
-      "src": "files/slides/biochem-renal/11.jpg",
+      "src": "files/slides/biochem-renal/11.webp",
       "lec": "Renal biochemical exploration",
       "n": 11
      }
@@ -32572,7 +32572,7 @@ SINA.papers = [
     "why": "The liver makes urea from ammonia, which comes from protein catabolism, and the blood level varies with dietary protein, so it is measured fasting.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/06.jpg",
+      "src": "files/slides/biochem-renal/06.webp",
       "lec": "Renal biochemical exploration",
       "n": 6
      }
@@ -32601,7 +32601,7 @@ SINA.papers = [
     "why": "Normal diuresis is 0.75 to 2 L per 24 h. It falls with a fluid restriction, oliguria is below 0.6 L, and anuria, below 0.1 L, occurs in acute renal failure.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/12.jpg",
+      "src": "files/slides/biochem-renal/12.webp",
       "lec": "Renal biochemical exploration",
       "n": 12
      }
@@ -32652,7 +32652,7 @@ SINA.papers = [
     "why": "Calcium is read with phosphorus and assesses the bone condition. It falls in chronic kidney disease, and in hyperparathyroidism it rises.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/19.jpg",
+      "src": "files/slides/biochem-calcium/19.webp",
       "lec": "Calcium-phosphate balance",
       "n": 19
      }
@@ -32681,7 +32681,7 @@ SINA.papers = [
     "why": "Calcitriol raises blood calcium and phosphate: it increases intestinal absorption, acts on bone and increases renal tubular reabsorption of calcium.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/17.jpg",
+      "src": "files/slides/biochem-calcium/17.webp",
       "lec": "Calcium-phosphate balance",
       "n": 17
      }
@@ -32709,7 +32709,7 @@ SINA.papers = [
     "why": "Calcitonin is made by the parafollicular cells of the thyroid and lowers calcium and phosphorus by fixing them on bone. It is hypocalcaemic.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/16.jpg",
+      "src": "files/slides/biochem-calcium/16.webp",
       "lec": "Calcium-phosphate balance",
       "n": 16
      }
@@ -32738,12 +32738,12 @@ SINA.papers = [
     "why": "Calcium is 99% in bone and its needs rise in pregnancy. Mineral waters are a source, and it is absorbed mainly in the duodenum.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/05.jpg",
+      "src": "files/slides/biochem-calcium/05.webp",
       "lec": "Calcium-phosphate balance",
       "n": 5
      },
      {
-      "src": "files/slides/biochem-calcium/07.jpg",
+      "src": "files/slides/biochem-calcium/07.webp",
       "lec": "Calcium-phosphate balance",
       "n": 7
      }
@@ -32772,7 +32772,7 @@ SINA.papers = [
     "why": "PTH is hypercalcaemic: it activates bone decalcification and renal reabsorption of calcium, and it lowers blood phosphate.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/16.jpg",
+      "src": "files/slides/biochem-calcium/16.webp",
       "lec": "Calcium-phosphate balance",
       "n": 16
      }
@@ -32801,12 +32801,12 @@ SINA.papers = [
     "why": "Water is about 60% of body weight in an adult and about 75% in infants. Rapid weight change signals water loss or retention, as in dehydration.",
     "slides": [
      {
-      "src": "files/slides/biochem-water/04.jpg",
+      "src": "files/slides/biochem-water/04.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 4
      },
      {
-      "src": "files/slides/biochem-water/05.jpg",
+      "src": "files/slides/biochem-water/05.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 5
      }
@@ -32835,12 +32835,12 @@ SINA.papers = [
     "why": "Plasma membranes are partly semi-permeable, and water crosses them by osmosis, toward the more concentrated side, driven by the osmotic gradient.",
     "slides": [
      {
-      "src": "files/slides/biochem-water/13.jpg",
+      "src": "files/slides/biochem-water/13.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 13
      },
      {
-      "src": "files/slides/biochem-water/14.jpg",
+      "src": "files/slides/biochem-water/14.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 14
      }
@@ -32869,12 +32869,12 @@ SINA.papers = [
     "why": "Osmolarity is the number of osmotically active particles per litre of plasma, in mOsm/L, and natremia is a good reflection of it. A hypertonic solution is more concentrated than plasma.",
     "slides": [
      {
-      "src": "files/slides/biochem-water/27.jpg",
+      "src": "files/slides/biochem-water/27.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 27
      },
      {
-      "src": "files/slides/biochem-water/28.jpg",
+      "src": "files/slides/biochem-water/28.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 28
      }
@@ -32903,17 +32903,17 @@ SINA.papers = [
     "why": "Potassium takes part in cell excitability and in intracellular osmotic pressure; above 6.5 mmol/L it carries a vital risk. Haemolysis releases potassium and falsely raises the result.",
     "slides": [
      {
-      "src": "files/slides/biochem-water/19.jpg",
+      "src": "files/slides/biochem-water/19.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 19
      },
      {
-      "src": "files/slides/biochem-water/22.jpg",
+      "src": "files/slides/biochem-water/22.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 22
      },
      {
-      "src": "files/slides/biochem-water/24.jpg",
+      "src": "files/slides/biochem-water/24.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 24
      }
@@ -32942,12 +32942,12 @@ SINA.papers = [
     "why": "Sodium is the main extracellular cation: it keeps the extracellular osmotic pressure and the water balance, and its level follows the body's hydration.",
     "slides": [
      {
-      "src": "files/slides/biochem-water/20.jpg",
+      "src": "files/slides/biochem-water/20.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 20
      },
      {
-      "src": "files/slides/biochem-water/21.jpg",
+      "src": "files/slides/biochem-water/21.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 21
      }
@@ -33044,12 +33044,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat1-thorax-osteology/21.jpg",
+      "src": "files/slides/anat1-thorax-osteology/21.webp",
       "lec": "Thorax part 2: osteology",
       "n": 21
      },
      {
-      "src": "files/slides/anat1-thorax-osteology/33.jpg",
+      "src": "files/slides/anat1-thorax-osteology/33.webp",
       "lec": "Thorax part 2: osteology",
       "n": 33
      }
@@ -33078,7 +33078,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat1-thorax-osteology/33.jpg",
+      "src": "files/slides/anat1-thorax-osteology/33.webp",
       "lec": "Thorax part 2: osteology",
       "n": 33
      }
@@ -33107,12 +33107,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat1-thorax-myology/05.jpg",
+      "src": "files/slides/anat1-thorax-myology/05.webp",
       "lec": "Thorax part 3: myology",
       "n": 5
      },
      {
-      "src": "files/slides/anat1-thorax-myology/07.jpg",
+      "src": "files/slides/anat1-thorax-myology/07.webp",
       "lec": "Thorax part 3: myology",
       "n": 7
      }
@@ -33136,7 +33136,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat1-thorax-osteology/21.jpg",
+      "src": "files/slides/anat1-thorax-osteology/21.webp",
       "lec": "Thorax part 2: osteology",
       "n": 21
      }
@@ -33165,7 +33165,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat1-thorax-osteology/33.jpg",
+      "src": "files/slides/anat1-thorax-osteology/33.webp",
       "lec": "Thorax part 2: osteology",
       "n": 33
      }
@@ -33189,7 +33189,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat1-thorax-osteology/21.jpg",
+      "src": "files/slides/anat1-thorax-osteology/21.webp",
       "lec": "Thorax part 2: osteology",
       "n": 21
      }
@@ -33218,7 +33218,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat1-thorax-osteology/15.jpg",
+      "src": "files/slides/anat1-thorax-osteology/15.webp",
       "lec": "Thorax part 2: osteology",
       "n": 15
      }
@@ -33247,7 +33247,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat1-thorax-overview/06.jpg",
+      "src": "files/slides/anat1-thorax-overview/06.webp",
       "lec": "Thorax part 1: overview",
       "n": 6
      }
@@ -33271,7 +33271,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat1-thorax-overview/07.jpg",
+      "src": "files/slides/anat1-thorax-overview/07.webp",
       "lec": "Thorax part 1: overview",
       "n": 7
      }
@@ -33300,7 +33300,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat1-thorax-overview/17.jpg",
+      "src": "files/slides/anat1-thorax-overview/17.webp",
       "lec": "Thorax part 1: overview",
       "n": 17
      }
@@ -33329,7 +33329,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat1-thorax-osteology/15.jpg",
+      "src": "files/slides/anat1-thorax-osteology/15.webp",
       "lec": "Thorax part 2: osteology",
       "n": 15
      }
@@ -33358,7 +33358,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat1-thorax-overview/22.jpg",
+      "src": "files/slides/anat1-thorax-overview/22.webp",
       "lec": "Thorax part 1: overview",
       "n": 22
      }
@@ -33387,7 +33387,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat1-thorax-osteology/22.jpg",
+      "src": "files/slides/anat1-thorax-osteology/22.webp",
       "lec": "Thorax part 2: osteology",
       "n": 22
      }
@@ -33416,7 +33416,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat1-scapular/04.jpg",
+      "src": "files/slides/anat1-scapular/04.webp",
       "lec": "The scapular region and deltoid",
       "n": 4
      }
@@ -33445,7 +33445,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat1-upper-skeleton/02.jpg",
+      "src": "files/slides/anat1-upper-skeleton/02.webp",
       "lec": "The skeleton of the upper limb",
       "n": 2
      }
@@ -33474,7 +33474,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat1-shoulder/06.jpg",
+      "src": "files/slides/anat1-shoulder/06.webp",
       "lec": "The shoulder: pectoral region and axilla",
       "n": 6
      }
@@ -33503,12 +33503,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat1-shoulder/04.jpg",
+      "src": "files/slides/anat1-shoulder/04.webp",
       "lec": "The shoulder: pectoral region and axilla",
       "n": 4
      },
      {
-      "src": "files/slides/anat1-shoulder/05.jpg",
+      "src": "files/slides/anat1-shoulder/05.webp",
       "lec": "The shoulder: pectoral region and axilla",
       "n": 5
      }
@@ -33532,7 +33532,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat1-cubital-fold/04.jpg",
+      "src": "files/slides/anat1-cubital-fold/04.webp",
       "lec": "The cubital fold (antecubital fossa)",
       "n": 4
      }
@@ -33561,7 +33561,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat1-shoulder/07.jpg",
+      "src": "files/slides/anat1-shoulder/07.webp",
       "lec": "The shoulder: pectoral region and axilla",
       "n": 7
      }
@@ -33590,12 +33590,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat1-scapular/06.jpg",
+      "src": "files/slides/anat1-scapular/06.webp",
       "lec": "The scapular region and deltoid",
       "n": 6
      },
      {
-      "src": "files/slides/anat1-scapular/07.jpg",
+      "src": "files/slides/anat1-scapular/07.webp",
       "lec": "The scapular region and deltoid",
       "n": 7
      }
@@ -33624,7 +33624,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat1-shoulder/06.jpg",
+      "src": "files/slides/anat1-shoulder/06.webp",
       "lec": "The shoulder: pectoral region and axilla",
       "n": 6
      }
@@ -33653,12 +33653,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat1-arm/05.jpg",
+      "src": "files/slides/anat1-arm/05.webp",
       "lec": "The arm: compartments and brachial canal",
       "n": 5
      },
      {
-      "src": "files/slides/anat1-arm/04.jpg",
+      "src": "files/slides/anat1-arm/04.webp",
       "lec": "The arm: compartments and brachial canal",
       "n": 4
      }
@@ -33687,7 +33687,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat1-arm/04.jpg",
+      "src": "files/slides/anat1-arm/04.webp",
       "lec": "The arm: compartments and brachial canal",
       "n": 4
      }
@@ -33716,12 +33716,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat1-arm/02.jpg",
+      "src": "files/slides/anat1-arm/02.webp",
       "lec": "The arm: compartments and brachial canal",
       "n": 2
      },
      {
-      "src": "files/slides/anat1-arm/03.jpg",
+      "src": "files/slides/anat1-arm/03.webp",
       "lec": "The arm: compartments and brachial canal",
       "n": 3
      }
@@ -33750,7 +33750,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat1-forearm/08.jpg",
+      "src": "files/slides/anat1-forearm/08.webp",
       "lec": "Topographic anatomy of the forearm",
       "n": 8
      }
@@ -33846,12 +33846,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Beyond 2 hours between sampling and analysis, glucose falls and potassium and transaminases rise, and ambient temperature changes how fast this happens.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/54.jpg",
+      "src": "files/slides/biochem-preanalytical/54.webp",
       "lec": "Pre-analytical phase",
       "n": 54
      },
      {
-      "src": "files/slides/biochem-preanalytical/55.jpg",
+      "src": "files/slides/biochem-preanalytical/55.webp",
       "lec": "Pre-analytical phase",
       "n": 55
      }
@@ -33880,12 +33880,12 @@ SINA.papers = SINA.papers.concat([
     "why": "The order is dry tube, citrate, clot activator or gel, heparin, then EDTA. Of these four tubes, citrate is the first anticoagulant tube and EDTA comes last.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/43.jpg",
+      "src": "files/slides/biochem-preanalytical/43.webp",
       "lec": "Pre-analytical phase",
       "n": 43
      },
      {
-      "src": "files/slides/biochem-preanalytical/44.jpg",
+      "src": "files/slides/biochem-preanalytical/44.webp",
       "lec": "Pre-analytical phase",
       "n": 44
      }
@@ -33913,12 +33913,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Creatine kinase, a muscle enzyme, was multiplied by 4 after a jog. The patient should rest 12 hours after physical activity before sampling.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/32.jpg",
+      "src": "files/slides/biochem-preanalytical/32.webp",
       "lec": "Pre-analytical phase",
       "n": 32
      },
      {
-      "src": "files/slides/biochem-preanalytical/33.jpg",
+      "src": "files/slides/biochem-preanalytical/33.webp",
       "lec": "Pre-analytical phase",
       "n": 33
      }
@@ -33946,17 +33946,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Only a very small fraction circulates free, and this free hormone is the active one. T4 is the main hormone in the blood and is converted to T3 in peripheral cells.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/12.jpg",
+      "src": "files/slides/biochem-thyroid/12.webp",
       "lec": "Thyroid hormones",
       "n": 12
      },
      {
-      "src": "files/slides/biochem-thyroid/13.jpg",
+      "src": "files/slides/biochem-thyroid/13.webp",
       "lec": "Thyroid hormones",
       "n": 13
      },
      {
-      "src": "files/slides/biochem-thyroid/37.jpg",
+      "src": "files/slides/biochem-thyroid/37.webp",
       "lec": "Thyroid hormones",
       "n": 37
      }
@@ -33984,12 +33984,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Thyroid peroxidase oxidises iodide to active iodine and binds it to the tyrosines of thyroglobulin.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/06.jpg",
+      "src": "files/slides/biochem-thyroid/06.webp",
       "lec": "Thyroid hormones",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-thyroid/09.jpg",
+      "src": "files/slides/biochem-thyroid/09.webp",
       "lec": "Thyroid hormones",
       "n": 9
      }
@@ -34018,7 +34018,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Hashimoto's thyroiditis is autoimmune: antibodies target thyroglobulin, microsomes and peroxidase.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/34.jpg",
+      "src": "files/slides/biochem-thyroid/34.webp",
       "lec": "Thyroid hormones",
       "n": 34
      }
@@ -34047,7 +34047,7 @@ SINA.papers = SINA.papers.concat([
     "why": "The 4 types of steroid hormones are glucocorticoids, mineralocorticoids, androgens and female hormones, all derived from cholesterol.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/03.jpg",
+      "src": "files/slides/biochem-steroids/03.webp",
       "lec": "Steroid hormones",
       "n": 3
      }
@@ -34075,17 +34075,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Oestrogen can only be made from androgens: oestradiol from testosterone, oestrone from androstenedione. The ovary is the main source before menopause.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/36.jpg",
+      "src": "files/slides/biochem-steroids/36.webp",
       "lec": "Steroid hormones",
       "n": 36
      },
      {
-      "src": "files/slides/biochem-steroids/37.jpg",
+      "src": "files/slides/biochem-steroids/37.webp",
       "lec": "Steroid hormones",
       "n": 37
      },
      {
-      "src": "files/slides/biochem-steroids/09.jpg",
+      "src": "files/slides/biochem-steroids/09.webp",
       "lec": "Steroid hormones",
       "n": 9
      }
@@ -34114,7 +34114,7 @@ SINA.papers = SINA.papers.concat([
     "why": "The testis is the failing organ, so testosterone and its urinary metabolites, the 17-ketosteroids, fall while FSH and LH rise.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/66.jpg",
+      "src": "files/slides/biochem-steroids/66.webp",
       "lec": "Steroid hormones",
       "n": 66
      }
@@ -34142,7 +34142,7 @@ SINA.papers = SINA.papers.concat([
     "why": "The adrenal medulla, in the centre of the adrenal gland, secretes adrenaline, noradrenaline and dopamine.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/03.webp",
       "lec": "Adrenal medulla hormones",
       "n": 3
      }
@@ -34170,12 +34170,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Beta2 stimulation relaxes smooth muscle: bronchodilation, uterine relaxation and bladder wall relaxation.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/08.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/08.webp",
       "lec": "Adrenal medulla hormones",
       "n": 8
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/11.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/11.webp",
       "lec": "Adrenal medulla hormones",
       "n": 11
      }
@@ -34204,12 +34204,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Glucose metabolism raises ATP, which blocks potassium exit and depolarises the membrane. This opens voltage-gated calcium channels and calcium triggers insulin exocytosis.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/08.jpg",
+      "src": "files/slides/biochem-insulin/08.webp",
       "lec": "Insulin",
       "n": 8
      },
      {
-      "src": "files/slides/biochem-insulin/09.jpg",
+      "src": "files/slides/biochem-insulin/09.webp",
       "lec": "Insulin",
       "n": 9
      }
@@ -34238,17 +34238,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Proinsulin is cleaved, so insulin and C-peptide are secreted together. Its absence is fatal within a few months.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/03.jpg",
+      "src": "files/slides/biochem-insulin/03.webp",
       "lec": "Insulin",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-insulin/05.jpg",
+      "src": "files/slides/biochem-insulin/05.webp",
       "lec": "Insulin",
       "n": 5
      },
      {
-      "src": "files/slides/biochem-insulin/07.jpg",
+      "src": "files/slides/biochem-insulin/07.webp",
       "lec": "Insulin",
       "n": 7
      }
@@ -34277,12 +34277,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Without insulin action, the effects it normally blocks take over: protein catabolism, lipolysis and ketone body production.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/11.jpg",
+      "src": "files/slides/biochem-insulin/11.webp",
       "lec": "Insulin",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-insulin/12.jpg",
+      "src": "files/slides/biochem-insulin/12.webp",
       "lec": "Insulin",
       "n": 12
      }
@@ -34311,17 +34311,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Cardiac troponin T and I have heart-specific isoforms. They also rise in myocarditis, drug toxicity or pericarditis.",
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/06.jpg",
+      "src": "files/slides/biochem-cardiac/06.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-cardiac/07.jpg",
+      "src": "files/slides/biochem-cardiac/07.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 7
      },
      {
-      "src": "files/slides/biochem-cardiac/08.jpg",
+      "src": "files/slides/biochem-cardiac/08.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 8
      }
@@ -34350,7 +34350,7 @@ SINA.papers = SINA.papers.concat([
     "why": "ProBNP is cleaved into BNP and NT-proBNP, mainly by cardiomyocytes. They rise in heart failure with fluid overload.",
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/09.jpg",
+      "src": "files/slides/biochem-cardiac/09.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 9
      }
@@ -34379,7 +34379,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Ammonium comes from protein breakdown in most cells and is cleared only by the liver as urea, through the urea cycle.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/40.jpg",
+      "src": "files/slides/biochem-hepatic/40.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 40
      }
@@ -34408,7 +34408,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Bile contains bile acids, bilirubin, cholesterol and phospholipids, and water and electrolytes.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/15.jpg",
+      "src": "files/slides/biochem-hepatic/15.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 15
      }
@@ -34437,12 +34437,12 @@ SINA.papers = SINA.papers.concat([
     "why": "In cholestasis, the membrane enzymes ALP and GGT rise together, along with conjugated bilirubin.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/28.jpg",
+      "src": "files/slides/biochem-hepatic/28.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 28
      },
      {
-      "src": "files/slides/biochem-hepatic/34.jpg",
+      "src": "files/slides/biochem-hepatic/34.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 34
      }
@@ -34471,7 +34471,7 @@ SINA.papers = SINA.papers.concat([
     "why": "The nephron regulates water, electrolyte and acid-base balance, eliminates toxins and makes renin, erythropoietin and active vitamin D.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/04.jpg",
+      "src": "files/slides/biochem-renal/04.webp",
       "lec": "Renal biochemical exploration",
       "n": 4
      }
@@ -34500,7 +34500,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Urea is made by the liver from ammonia and rises with low fluid intake and with protein intake. The sample is taken fasting.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/06.jpg",
+      "src": "files/slides/biochem-renal/06.webp",
       "lec": "Renal biochemical exploration",
       "n": 6
      }
@@ -34529,7 +34529,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Calcitonin comes from the parafollicular cells of the thyroid. It fixes calcium and phosphorus on bone and lowers their renal reabsorption.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/17.jpg",
+      "src": "files/slides/biochem-calcium/17.webp",
       "lec": "Calcium-phosphate balance",
       "n": 17
      }
@@ -34558,12 +34558,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Venous stasis raises proteins and so calcium at the sampling site. Calcium is often measured with phosphorus to explore calcium-phosphate balance.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/20.jpg",
+      "src": "files/slides/biochem-calcium/20.webp",
       "lec": "Calcium-phosphate balance",
       "n": 20
      },
      {
-      "src": "files/slides/biochem-calcium/21.jpg",
+      "src": "files/slides/biochem-calcium/21.webp",
       "lec": "Calcium-phosphate balance",
       "n": 21
      }
@@ -34592,17 +34592,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Water moves between compartments with electrolytes, and every compartment stays electrically neutral.",
     "slides": [
      {
-      "src": "files/slides/biochem-water/03.jpg",
+      "src": "files/slides/biochem-water/03.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-water/09.jpg",
+      "src": "files/slides/biochem-water/09.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 9
      },
      {
-      "src": "files/slides/biochem-water/10.jpg",
+      "src": "files/slides/biochem-water/10.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 10
      }
@@ -34631,12 +34631,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Potassium is the main intracellular cation. Above 6.5 mmol/l, cardiac conduction disorders make it life-threatening.",
     "slides": [
      {
-      "src": "files/slides/biochem-water/22.jpg",
+      "src": "files/slides/biochem-water/22.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 22
      },
      {
-      "src": "files/slides/biochem-water/24.jpg",
+      "src": "files/slides/biochem-water/24.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 24
      }
@@ -34684,17 +34684,17 @@ SINA.papers = SINA.papers.concat([
     "why": "The pre-analytical phase is complex and causes about 68% of result errors. The clinician writes clinical information on the prescription and the patient follows precautions before sampling.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/16.jpg",
+      "src": "files/slides/biochem-preanalytical/16.webp",
       "lec": "Pre-analytical phase",
       "n": 16
      },
      {
-      "src": "files/slides/biochem-preanalytical/21.jpg",
+      "src": "files/slides/biochem-preanalytical/21.webp",
       "lec": "Pre-analytical phase",
       "n": 21
      },
      {
-      "src": "files/slides/biochem-preanalytical/60.jpg",
+      "src": "files/slides/biochem-preanalytical/60.webp",
       "lec": "Pre-analytical phase",
       "n": 60
      }
@@ -34727,7 +34727,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Haemolysis comes from a tourniquet too close, too tight or left too long, from the turbulence of a syringe, and from the patient's state: agitation, small or difficult veins.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/58.jpg",
+      "src": "files/slides/biochem-preanalytical/58.webp",
       "lec": "Pre-analytical phase",
       "n": 58
      }
@@ -34760,12 +34760,12 @@ SINA.papers = SINA.papers.concat([
     "why": "The stakeholders are the doctor's prescription, the patient's precautions, the equipment used by the nurse, the sampling procedure, and the transport and storage of the sample.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/18.jpg",
+      "src": "files/slides/biochem-preanalytical/18.webp",
       "lec": "Pre-analytical phase",
       "n": 18
      },
      {
-      "src": "files/slides/biochem-preanalytical/19.jpg",
+      "src": "files/slides/biochem-preanalytical/19.webp",
       "lec": "Pre-analytical phase",
       "n": 19
      }
@@ -34796,17 +34796,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Beyond 2 hours, glucose falls and potassium and transaminases rise. Bilirubin breaks down in daylight, so the tube is protected from light.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/54.jpg",
+      "src": "files/slides/biochem-preanalytical/54.webp",
       "lec": "Pre-analytical phase",
       "n": 54
      },
      {
-      "src": "files/slides/biochem-preanalytical/55.jpg",
+      "src": "files/slides/biochem-preanalytical/55.webp",
       "lec": "Pre-analytical phase",
       "n": 55
      },
      {
-      "src": "files/slides/biochem-preanalytical/56.jpg",
+      "src": "files/slides/biochem-preanalytical/56.webp",
       "lec": "Pre-analytical phase",
       "n": 56
      }
@@ -34839,12 +34839,12 @@ SINA.papers = SINA.papers.concat([
     "why": "In pregnancy, hepatic metabolism speeds up and alkaline phosphatase rises. Proteins fall by haemodilution, and iron and ferritin fall to meet the fetus's needs.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/26.jpg",
+      "src": "files/slides/biochem-preanalytical/26.webp",
       "lec": "Pre-analytical phase",
       "n": 26
      },
      {
-      "src": "files/slides/biochem-preanalytical/27.jpg",
+      "src": "files/slides/biochem-preanalytical/27.webp",
       "lec": "Pre-analytical phase",
       "n": 27
      }
@@ -34875,12 +34875,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Only T3, T4 and inactive reverse T3 are secreted into the blood, and only T3 and T4 have a hormonal action.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/11.jpg",
+      "src": "files/slides/biochem-thyroid/11.webp",
       "lec": "Thyroid hormones",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-thyroid/12.jpg",
+      "src": "files/slides/biochem-thyroid/12.webp",
       "lec": "Thyroid hormones",
       "n": 12
      }
@@ -34910,12 +34910,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Tyrosine comes from the blood, is built into thyroglobulin and is iodinated into MIT and DIT, which couple into T3 and T4.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/07.jpg",
+      "src": "files/slides/biochem-thyroid/07.webp",
       "lec": "Thyroid hormones",
       "n": 7
      },
      {
-      "src": "files/slides/biochem-thyroid/09.jpg",
+      "src": "files/slides/biochem-thyroid/09.webp",
       "lec": "Thyroid hormones",
       "n": 9
      }
@@ -34947,17 +34947,17 @@ SINA.papers = SINA.papers.concat([
     "why": "At the cellular level they raise heat production and speed up basal metabolism. T3 binds nuclear receptors and activates gene transcription.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/16.jpg",
+      "src": "files/slides/biochem-thyroid/16.webp",
       "lec": "Thyroid hormones",
       "n": 16
      },
      {
-      "src": "files/slides/biochem-thyroid/23.jpg",
+      "src": "files/slides/biochem-thyroid/23.webp",
       "lec": "Thyroid hormones",
       "n": 23
      },
      {
-      "src": "files/slides/biochem-thyroid/24.jpg",
+      "src": "files/slides/biochem-thyroid/24.webp",
       "lec": "Thyroid hormones",
       "n": 24
      }
@@ -34987,7 +34987,7 @@ SINA.papers = SINA.papers.concat([
     "why": "In Graves' disease, antibodies bind and continuously stimulate the TSH receptor, causing hyperthyroidism.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/30.jpg",
+      "src": "files/slides/biochem-thyroid/30.webp",
       "lec": "Thyroid hormones",
       "n": 30
      }
@@ -35018,12 +35018,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Insulin has a short A chain of 21 amino acids and a long B chain of 30, joined by 2 disulfide bridges, with a third bridge inside chain A.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/05.jpg",
+      "src": "files/slides/biochem-insulin/05.webp",
       "lec": "Insulin",
       "n": 5
      },
      {
-      "src": "files/slides/biochem-insulin/07.jpg",
+      "src": "files/slides/biochem-insulin/07.webp",
       "lec": "Insulin",
       "n": 7
      }
@@ -35055,17 +35055,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Insulin is secreted by beta cells with C-peptide. It is the only hypoglycaemic hormone and its absence is fatal within a few months.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/03.jpg",
+      "src": "files/slides/biochem-insulin/03.webp",
       "lec": "Insulin",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-insulin/05.jpg",
+      "src": "files/slides/biochem-insulin/05.webp",
       "lec": "Insulin",
       "n": 5
      },
      {
-      "src": "files/slides/biochem-insulin/07.jpg",
+      "src": "files/slides/biochem-insulin/07.webp",
       "lec": "Insulin",
       "n": 7
      }
@@ -35097,17 +35097,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Without insulin action, glycogenolysis, protein catabolism and lipolysis are no longer braked, and the fatty acids feed ketone body production.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/10.jpg",
+      "src": "files/slides/biochem-insulin/10.webp",
       "lec": "Insulin",
       "n": 10
      },
      {
-      "src": "files/slides/biochem-insulin/11.jpg",
+      "src": "files/slides/biochem-insulin/11.webp",
       "lec": "Insulin",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-insulin/12.jpg",
+      "src": "files/slides/biochem-insulin/12.webp",
       "lec": "Insulin",
       "n": 12
      }
@@ -35164,22 +35164,22 @@ SINA.papers = SINA.papers.concat([
     "why": "In the 1st trimester the ovary's corpus luteum makes oestrogen under hCG. Aldosterone acts on the distal tubule. The three cortical zones make mineralocorticoids, glucocorticoids and androgens.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/07.jpg",
+      "src": "files/slides/biochem-steroids/07.webp",
       "lec": "Steroid hormones",
       "n": 7
      },
      {
-      "src": "files/slides/biochem-steroids/36.jpg",
+      "src": "files/slides/biochem-steroids/36.webp",
       "lec": "Steroid hormones",
       "n": 36
      },
      {
-      "src": "files/slides/biochem-steroids/39.jpg",
+      "src": "files/slides/biochem-steroids/39.webp",
       "lec": "Steroid hormones",
       "n": 39
      },
      {
-      "src": "files/slides/biochem-steroids/44.jpg",
+      "src": "files/slides/biochem-steroids/44.webp",
       "lec": "Steroid hormones",
       "n": 44
      }
@@ -35211,17 +35211,17 @@ SINA.papers = SINA.papers.concat([
     "why": "The steroidogenic organs are the adrenal cortex, the gonads and the placenta.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/06.jpg",
+      "src": "files/slides/biochem-steroids/06.webp",
       "lec": "Steroid hormones",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-steroids/08.jpg",
+      "src": "files/slides/biochem-steroids/08.webp",
       "lec": "Steroid hormones",
       "n": 8
      },
      {
-      "src": "files/slides/biochem-steroids/14.jpg",
+      "src": "files/slides/biochem-steroids/14.webp",
       "lec": "Steroid hormones",
       "n": 14
      }
@@ -35254,12 +35254,12 @@ SINA.papers = SINA.papers.concat([
     "why": "The main steroid hormones are cortisol, aldosterone, testosterone, oestradiol and progesterone. Pregnenolone is their first common precursor.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/03.jpg",
+      "src": "files/slides/biochem-steroids/03.webp",
       "lec": "Steroid hormones",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-steroids/04.jpg",
+      "src": "files/slides/biochem-steroids/04.webp",
       "lec": "Steroid hormones",
       "n": 4
      }
@@ -35291,17 +35291,17 @@ SINA.papers = SINA.papers.concat([
     "why": "With no cortisol there is no negative feedback, so ACTH rises, overstimulates the adrenal cortex and the blocked precursors turn into androgens: the virilising adrenal tumour.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/26.jpg",
+      "src": "files/slides/biochem-steroids/26.webp",
       "lec": "Steroid hormones",
       "n": 26
      },
      {
-      "src": "files/slides/biochem-steroids/27.jpg",
+      "src": "files/slides/biochem-steroids/27.webp",
       "lec": "Steroid hormones",
       "n": 27
      },
      {
-      "src": "files/slides/biochem-steroids/28.jpg",
+      "src": "files/slides/biochem-steroids/28.webp",
       "lec": "Steroid hormones",
       "n": 28
      }
@@ -35331,12 +35331,12 @@ SINA.papers = SINA.papers.concat([
     "why": "LH binds the gonads and allows progesterone secretion, FSH allows oestrogen secretion. The LH surge at ovulation starts progesterone secretion.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/53.jpg",
+      "src": "files/slides/biochem-steroids/53.webp",
       "lec": "Steroid hormones",
       "n": 53
      },
      {
-      "src": "files/slides/biochem-steroids/55.jpg",
+      "src": "files/slides/biochem-steroids/55.webp",
       "lec": "Steroid hormones",
       "n": 55
      }
@@ -35369,7 +35369,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Secretion is triggered by reflex stimuli such as low blood pressure, hypoxia or hypercapnia, central ones such as hypoglycaemia and hypothermia, and pain, emotion, stress or exercise.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/06.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/06.webp",
       "lec": "Adrenal medulla hormones",
       "n": 6
      }
@@ -35401,7 +35401,7 @@ SINA.papers = SINA.papers.concat([
     "why": "The adrenal medulla secretes three catecholamines: adrenaline, noradrenaline and dopamine.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/03.webp",
       "lec": "Adrenal medulla hormones",
       "n": 3
      }
@@ -35433,7 +35433,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Catecholamines raise heart rate and force, dilate vessels in active muscle and coronaries and constrict splanchnic, renal and skin vessels.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/10.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/10.webp",
       "lec": "Adrenal medulla hormones",
       "n": 10
      }
@@ -35466,17 +35466,17 @@ SINA.papers = SINA.papers.concat([
     "why": "The liver handles intermediate metabolism, synthesises proteins such as albumin, purifies the body of drugs, alcohol and bilirubin, and makes and excretes bile.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/09.jpg",
+      "src": "files/slides/biochem-hepatic/09.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 9
      },
      {
-      "src": "files/slides/biochem-hepatic/11.jpg",
+      "src": "files/slides/biochem-hepatic/11.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-hepatic/41.jpg",
+      "src": "files/slides/biochem-hepatic/41.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 41
      }
@@ -35508,7 +35508,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Ammonium comes from protein breakdown by most cells and from gut bacteria. It is toxic to the brain and is eliminated only by the liver, as urea.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/40.jpg",
+      "src": "files/slides/biochem-hepatic/40.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 40
      }
@@ -35538,12 +35538,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Bilirubin is photosensitive: in daylight it is photo-oxidised and its level can wrongly fall to normal, so the tube is wrapped in foil.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/56.jpg",
+      "src": "files/slides/biochem-preanalytical/56.webp",
       "lec": "Pre-analytical phase",
       "n": 56
      },
      {
-      "src": "files/slides/biochem-hepatic/36.jpg",
+      "src": "files/slides/biochem-hepatic/36.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 36
      }
@@ -35575,12 +35575,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Cholestasis is explored by ALP, GGT and bilirubin: bile flows back into the blood, carrying conjugated bilirubin, and the membrane enzymes are released.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/29.jpg",
+      "src": "files/slides/biochem-hepatic/29.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 29
      },
      {
-      "src": "files/slides/biochem-hepatic/34.jpg",
+      "src": "files/slides/biochem-hepatic/34.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 34
      }
@@ -35610,12 +35610,12 @@ SINA.papers = SINA.papers.concat([
     "why": "The urea cycle turns toxic ammonia into urea, a non-toxic waste eliminated by the kidney.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/10.jpg",
+      "src": "files/slides/biochem-hepatic/10.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 10
      },
      {
-      "src": "files/slides/biochem-hepatic/40.jpg",
+      "src": "files/slides/biochem-hepatic/40.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 40
      }
@@ -35648,12 +35648,12 @@ SINA.papers = SINA.papers.concat([
     "why": "LDH is cytoplasmic and found in the myocardium, red cells, kidneys, muscle and liver, with 5 isoenzymes. It rises when membranes leak or cells die.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/23.jpg",
+      "src": "files/slides/biochem-hepatic/23.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 23
      },
      {
-      "src": "files/slides/biochem-hepatic/24.jpg",
+      "src": "files/slides/biochem-hepatic/24.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 24
      }
@@ -35685,17 +35685,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Troponins T, C and I regulate muscle contraction. They also rise in myocarditis, drug toxicity or pericarditis.",
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/06.jpg",
+      "src": "files/slides/biochem-cardiac/06.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-cardiac/07.jpg",
+      "src": "files/slides/biochem-cardiac/07.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 7
      },
      {
-      "src": "files/slides/biochem-cardiac/08.jpg",
+      "src": "files/slides/biochem-cardiac/08.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 8
      }
@@ -35725,12 +35725,12 @@ SINA.papers = SINA.papers.concat([
     "why": "A persistent low CRP after inflammation settles means cardiovascular risk, and only the ultrasensitive assay measures it.",
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/04.jpg",
+      "src": "files/slides/biochem-cardiac/04.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 4
      },
      {
-      "src": "files/slides/biochem-cardiac/12.jpg",
+      "src": "files/slides/biochem-cardiac/12.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 12
      }
@@ -35762,12 +35762,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Troponin is the marker of choice for infarction. The old markers, myoglobin, CPK, CK-MB, AST and LDH, also rise but are not specific.",
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/04.jpg",
+      "src": "files/slides/biochem-cardiac/04.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 4
      },
      {
-      "src": "files/slides/biochem-cardiac/05.jpg",
+      "src": "files/slides/biochem-cardiac/05.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 5
      }
@@ -35798,7 +35798,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Cardiomyocytes cleave proBNP into BNP and NT-proBNP in heart failure with fluid overload.",
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/09.jpg",
+      "src": "files/slides/biochem-cardiac/09.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 9
      }
@@ -35831,7 +35831,7 @@ SINA.papers = SINA.papers.concat([
     "why": "The nephron regulates water, electrolytes and pH, and makes renin, erythropoietin, which regulates red cell synthesis, and active vitamin D.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/04.jpg",
+      "src": "files/slides/biochem-renal/04.webp",
       "lec": "Renal biochemical exploration",
       "n": 4
      }
@@ -35863,7 +35863,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Creatinine comes from muscle creatine, so it follows muscle mass, and it reflects glomerular filtration.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/05.jpg",
+      "src": "files/slides/biochem-renal/05.webp",
       "lec": "Renal biochemical exploration",
       "n": 5
      }
@@ -35896,17 +35896,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Clearance is the volume purified of a substance by the kidney per unit of time. Creatinine clearance measures glomerular filtration, grades chronic renal failure and is calculated by formulas such as MDRD.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/17.jpg",
+      "src": "files/slides/biochem-renal/17.webp",
       "lec": "Renal biochemical exploration",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-renal/20.jpg",
+      "src": "files/slides/biochem-renal/20.webp",
       "lec": "Renal biochemical exploration",
       "n": 20
      },
      {
-      "src": "files/slides/biochem-renal/21.jpg",
+      "src": "files/slides/biochem-renal/21.webp",
       "lec": "Renal biochemical exploration",
       "n": 21
      }
@@ -35939,17 +35939,17 @@ SINA.papers = SINA.papers.concat([
     "why": "The failing kidney no longer eliminates exogenous products such as drugs, loses bicarbonate, lowers calcium and raises phosphate and PTH, and retains potassium.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/04.jpg",
+      "src": "files/slides/biochem-renal/04.webp",
       "lec": "Renal biochemical exploration",
       "n": 4
      },
      {
-      "src": "files/slides/biochem-renal/10.jpg",
+      "src": "files/slides/biochem-renal/10.webp",
       "lec": "Renal biochemical exploration",
       "n": 10
      },
      {
-      "src": "files/slides/biochem-renal/11.jpg",
+      "src": "files/slides/biochem-renal/11.webp",
       "lec": "Renal biochemical exploration",
       "n": 11
      }
@@ -35980,7 +35980,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Proteinuria is the most common urinary anomaly and may be the only sign of kidney damage. Strips screen for it. Above 150 mg/24 h and permanent, it is pathological.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/13.jpg",
+      "src": "files/slides/biochem-renal/13.webp",
       "lec": "Renal biochemical exploration",
       "n": 13
      }
@@ -36012,7 +36012,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Microalbuminuria is albumin excretion between 30 and 300 mg/24 h. It is a sign of glomerular damage and predicts nephropathy in diabetes.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/14.jpg",
+      "src": "files/slides/biochem-renal/14.webp",
       "lec": "Renal biochemical exploration",
       "n": 14
      }
@@ -36044,7 +36044,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Two thirds of cholesterol is made by the liver. It builds cell membranes and gives steroid hormones and bile acids. Vitamin D3 is formed in the skin from 7-dehydrocholesterol, a sterol of the same pathway.",
     "slides": [
      {
-      "src": "files/slides/biochem-lipids/07.jpg",
+      "src": "files/slides/biochem-lipids/07.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 7
      }
@@ -36077,12 +36077,12 @@ SINA.papers = SINA.papers.concat([
     "why": "The apolar core holds triglycerides and cholesterol esters. The outer layer holds phospholipids, free cholesterol and apoproteins.",
     "slides": [
      {
-      "src": "files/slides/biochem-lipids/04.jpg",
+      "src": "files/slides/biochem-lipids/04.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 4
      },
      {
-      "src": "files/slides/biochem-lipids/05.jpg",
+      "src": "files/slides/biochem-lipids/05.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 5
      }
@@ -36115,17 +36115,17 @@ SINA.papers = SINA.papers.concat([
     "why": "LDL is usually calculated by Friedewald's formula. It delivers cholesterol to peripheral tissues and the excess is captured by HDL. Its target is below 4 mmol/l without risk factors and below 2.6 with them.",
     "slides": [
      {
-      "src": "files/slides/biochem-lipids/19.jpg",
+      "src": "files/slides/biochem-lipids/19.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 19
      },
      {
-      "src": "files/slides/biochem-lipids/26.jpg",
+      "src": "files/slides/biochem-lipids/26.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 26
      },
      {
-      "src": "files/slides/biochem-lipids/27.jpg",
+      "src": "files/slides/biochem-lipids/27.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 27
      }
@@ -36158,7 +36158,7 @@ SINA.papers = SINA.papers.concat([
     "why": "The lipid profile includes serum appearance, triglycerides, total cholesterol, HDL cholesterol and LDL cholesterol.",
     "slides": [
      {
-      "src": "files/slides/biochem-lipids/23.jpg",
+      "src": "files/slides/biochem-lipids/23.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 23
      }
@@ -36191,12 +36191,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Lipoproteins have an apolar core of triglycerides and cholesterol esters, surrounded by phospholipids, free cholesterol and apoproteins.",
     "slides": [
      {
-      "src": "files/slides/biochem-lipids/04.jpg",
+      "src": "files/slides/biochem-lipids/04.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 4
      },
      {
-      "src": "files/slides/biochem-lipids/05.jpg",
+      "src": "files/slides/biochem-lipids/05.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 5
      }
@@ -36228,12 +36228,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Iron is absorbed in the duodenum and upper jejunum, about 10% of intake, helped by vitamin C in an acid medium.",
     "slides": [
      {
-      "src": "files/slides/biochem-iron/09.jpg",
+      "src": "files/slides/biochem-iron/09.webp",
       "lec": "Iron balance",
       "n": 9
      },
      {
-      "src": "files/slides/biochem-iron/10.jpg",
+      "src": "files/slides/biochem-iron/10.webp",
       "lec": "Iron balance",
       "n": 10
      }
@@ -36265,12 +36265,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Needs are 1 mg/d in men, 2 in women and 3 to 10 in pregnancy. Absorption is duodenal.",
     "slides": [
      {
-      "src": "files/slides/biochem-iron/08.jpg",
+      "src": "files/slides/biochem-iron/08.webp",
       "lec": "Iron balance",
       "n": 8
      },
      {
-      "src": "files/slides/biochem-iron/09.jpg",
+      "src": "files/slides/biochem-iron/09.webp",
       "lec": "Iron balance",
       "n": 9
      }
@@ -36302,17 +36302,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Ferritin is the readily available iron store, mainly in macrophages and hepatocytes. Plasma ferritin is minor in amount but reflects reserves well.",
     "slides": [
      {
-      "src": "files/slides/biochem-iron/14.jpg",
+      "src": "files/slides/biochem-iron/14.webp",
       "lec": "Iron balance",
       "n": 14
      },
      {
-      "src": "files/slides/biochem-iron/15.jpg",
+      "src": "files/slides/biochem-iron/15.webp",
       "lec": "Iron balance",
       "n": 15
      },
      {
-      "src": "files/slides/biochem-iron/16.jpg",
+      "src": "files/slides/biochem-iron/16.webp",
       "lec": "Iron balance",
       "n": 16
      }
@@ -36344,7 +36344,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Transferrin is a glycoprotein made mainly by hepatocytes. It binds two ferric iron atoms and is about one third saturated.",
     "slides": [
      {
-      "src": "files/slides/biochem-iron/11.jpg",
+      "src": "files/slides/biochem-iron/11.webp",
       "lec": "Iron balance",
       "n": 11
      }
@@ -36377,7 +36377,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Calcium builds the skeleton and is vital for neuromuscular excitability, enzymes, membrane transport, hormone action and clotting.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/03.jpg",
+      "src": "files/slides/biochem-calcium/03.webp",
       "lec": "Calcium-phosphate balance",
       "n": 3
      }
@@ -36408,7 +36408,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Vitamin D3 is hydroxylated first in the liver into 25-hydroxycholecalciferol, then in the kidney into 1,25-dihydroxycholecalciferol, the most active form.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/18.jpg",
+      "src": "files/slides/biochem-calcium/18.webp",
       "lec": "Calcium-phosphate balance",
       "n": 18
      }
@@ -36441,12 +36441,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Adults need 800 to 1000 mg/d, rising to 1.2 g/d in pregnancy. It comes from milk, cheese and some mineral waters, is absorbed in the duodenum, and 99% sits in bone.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/05.jpg",
+      "src": "files/slides/biochem-calcium/05.webp",
       "lec": "Calcium-phosphate balance",
       "n": 5
      },
      {
-      "src": "files/slides/biochem-calcium/07.jpg",
+      "src": "files/slides/biochem-calcium/07.webp",
       "lec": "Calcium-phosphate balance",
       "n": 7
      }
@@ -36479,7 +36479,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Calcitriol, 1,25-dihydroxy-vitamin D3, increases intestinal and renal uptake of calcium and phosphorus and mineralises new bone: hypercalcaemic and hyperphosphataemic.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/18.jpg",
+      "src": "files/slides/biochem-calcium/18.webp",
       "lec": "Calcium-phosphate balance",
       "n": 18
      }
@@ -36523,12 +36523,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Beta2 stimulation relaxes smooth muscle: bronchodilation, which is used in asthma, uterine relaxation and bladder wall relaxation.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/08.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/08.webp",
       "lec": "Adrenal medulla hormones",
       "n": 8
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/11.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/11.webp",
       "lec": "Adrenal medulla hormones",
       "n": 11
      }
@@ -36558,7 +36558,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Microalbuminuria is albumin excretion between 30 and 300 mg/24 h. It signals glomerular damage and predicts nephropathies, as in diabetes.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/14.jpg",
+      "src": "files/slides/biochem-renal/14.webp",
       "lec": "Renal biochemical exploration",
       "n": 14
      }
@@ -36586,7 +36586,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Transaminases are intracellular. Their blood level measures hepatocyte lysis and its degree, and ALT is the more liver-specific of the two.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/20.jpg",
+      "src": "files/slides/biochem-hepatic/20.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 20
      }
@@ -36615,12 +36615,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Sampling equipment must carry a conformity marking such as CE, meet the single-use equipment norm and be used within the conditions and limits on its leaflet.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/38.jpg",
+      "src": "files/slides/biochem-preanalytical/38.webp",
       "lec": "Pre-analytical phase",
       "n": 38
      },
      {
-      "src": "files/slides/biochem-preanalytical/39.jpg",
+      "src": "files/slides/biochem-preanalytical/39.webp",
       "lec": "Pre-analytical phase",
       "n": 39
      }
@@ -36649,7 +36649,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Calcium builds the skeleton and is vital for neuromuscular excitability, enzymes, membrane transport, hormone action and clotting.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/03.jpg",
+      "src": "files/slides/biochem-calcium/03.webp",
       "lec": "Calcium-phosphate balance",
       "n": 3
      }
@@ -36677,12 +36677,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Catecholamines from the adrenal medulla protect vital functions in the immediate response to stress of any kind.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/03.webp",
       "lec": "Adrenal medulla hormones",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/05.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/05.webp",
       "lec": "Adrenal medulla hormones",
       "n": 5
      }
@@ -36711,12 +36711,12 @@ SINA.papers = SINA.papers.concat([
     "why": "All steroids start from cholesterol, which mitochondrial 20-22 desmolase, the key enzyme, turns into pregnenolone, the first common precursor.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/03.jpg",
+      "src": "files/slides/biochem-steroids/03.webp",
       "lec": "Steroid hormones",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-steroids/19.jpg",
+      "src": "files/slides/biochem-steroids/19.webp",
       "lec": "Steroid hormones",
       "n": 19
      }
@@ -36744,17 +36744,17 @@ SINA.papers = SINA.papers.concat([
     "why": "The patient must follow precautions on position, physical activity, fasting and stress, and the clinician writes clinical information on the prescription.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/17.jpg",
+      "src": "files/slides/biochem-preanalytical/17.webp",
       "lec": "Pre-analytical phase",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-preanalytical/29.jpg",
+      "src": "files/slides/biochem-preanalytical/29.webp",
       "lec": "Pre-analytical phase",
       "n": 29
      },
      {
-      "src": "files/slides/biochem-preanalytical/60.jpg",
+      "src": "files/slides/biochem-preanalytical/60.webp",
       "lec": "Pre-analytical phase",
       "n": 60
      }
@@ -36782,12 +36782,12 @@ SINA.papers = SINA.papers.concat([
     "why": "With no cortisol there is no negative feedback on the pituitary, so ACTH is hypersecreted.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/27.jpg",
+      "src": "files/slides/biochem-steroids/27.webp",
       "lec": "Steroid hormones",
       "n": 27
      },
      {
-      "src": "files/slides/biochem-steroids/63.jpg",
+      "src": "files/slides/biochem-steroids/63.webp",
       "lec": "Steroid hormones",
       "n": 63
      }
@@ -36815,12 +36815,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Clearance is the volume purified of a substance by the kidney per unit of time. Creatinine clearance measures glomerular filtration and is related to 1.73 m2 of body surface.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/17.jpg",
+      "src": "files/slides/biochem-renal/17.webp",
       "lec": "Renal biochemical exploration",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-renal/19.jpg",
+      "src": "files/slides/biochem-renal/19.webp",
       "lec": "Renal biochemical exploration",
       "n": 19
      }
@@ -36849,7 +36849,7 @@ SINA.papers = SINA.papers.concat([
     "why": "ProBNP is cleaved into BNP and NT-proBNP, mainly by cardiomyocytes. They rise in heart failure with fluid overload.",
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/09.jpg",
+      "src": "files/slides/biochem-cardiac/09.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 9
      }
@@ -36878,17 +36878,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Troponins regulate the contraction of myocytes. The hypersensitive test detects them 2 hours after chest pain.",
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/06.jpg",
+      "src": "files/slides/biochem-cardiac/06.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-cardiac/07.jpg",
+      "src": "files/slides/biochem-cardiac/07.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 7
      },
      {
-      "src": "files/slides/biochem-cardiac/08.jpg",
+      "src": "files/slides/biochem-cardiac/08.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 8
      }
@@ -36916,12 +36916,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Insulin brings glucose into the adipocyte and turns it into acetyl-CoA for fatty acid synthesis. It inhibits lipolysis, protein catabolism and gluconeogenesis.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/11.jpg",
+      "src": "files/slides/biochem-insulin/11.webp",
       "lec": "Insulin",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-insulin/12.jpg",
+      "src": "files/slides/biochem-insulin/12.webp",
       "lec": "Insulin",
       "n": 12
      }
@@ -36951,7 +36951,7 @@ SINA.papers = SINA.papers.concat([
     "why": "The nephron regulates water, electrolytes and pH, eliminates toxins and activates vitamin D for calcium-phosphate balance.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/04.jpg",
+      "src": "files/slides/biochem-renal/04.webp",
       "lec": "Renal biochemical exploration",
       "n": 4
      }
@@ -36980,7 +36980,7 @@ SINA.papers = SINA.papers.concat([
     "why": "A tourniquet close to the puncture point, too tight or left too long, and the turbulence of a syringe lyse red cells.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/58.jpg",
+      "src": "files/slides/biochem-preanalytical/58.webp",
       "lec": "Pre-analytical phase",
       "n": 58
      }
@@ -37009,12 +37009,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Half of serum calcium is bound to proteins, mainly albumin, so low albumin calls for corrected calcium. Sampling is in the morning, fasting.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/20.jpg",
+      "src": "files/slides/biochem-calcium/20.webp",
       "lec": "Calcium-phosphate balance",
       "n": 20
      },
      {
-      "src": "files/slides/biochem-calcium/21.jpg",
+      "src": "files/slides/biochem-calcium/21.webp",
       "lec": "Calcium-phosphate balance",
       "n": 21
      }
@@ -37043,12 +37043,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Cytolysis is explored by the transaminases AST and ALT, and by LDH.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/19.jpg",
+      "src": "files/slides/biochem-hepatic/19.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 19
      },
      {
-      "src": "files/slides/biochem-hepatic/20.jpg",
+      "src": "files/slides/biochem-hepatic/20.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 20
      }
@@ -37077,7 +37077,7 @@ SINA.papers = SINA.papers.concat([
     "why": "In the liver insulin activates glycogenesis, glycolysis and the pentose phosphate pathway, and inhibits gluconeogenesis, glycogenolysis and glucose release.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/10.jpg",
+      "src": "files/slides/biochem-insulin/10.webp",
       "lec": "Insulin",
       "n": 10
      }
@@ -37105,17 +37105,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Iodide is taken up actively and oxidised by TPO. Thyroglobulin is made and stored in the colloid, its tyrosines are iodinated, MIT and DIT are coupled, and only T3 and T4 are released.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/06.jpg",
+      "src": "files/slides/biochem-thyroid/06.webp",
       "lec": "Thyroid hormones",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-thyroid/08.jpg",
+      "src": "files/slides/biochem-thyroid/08.webp",
       "lec": "Thyroid hormones",
       "n": 8
      },
      {
-      "src": "files/slides/biochem-thyroid/11.jpg",
+      "src": "files/slides/biochem-thyroid/11.webp",
       "lec": "Thyroid hormones",
       "n": 11
      }
@@ -37145,7 +37145,7 @@ SINA.papers = SINA.papers.concat([
     "why": "There are 4 classes of lipoproteins: chylomicrons, VLDL, LDL and HDL.",
     "slides": [
      {
-      "src": "files/slides/biochem-lipids/10.jpg",
+      "src": "files/slides/biochem-lipids/10.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 10
      }
@@ -37174,17 +37174,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Only the free fraction is active and its measurement is diagnostic. T3 binds peripheral receptors with very high affinity, including nuclear ones.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/13.jpg",
+      "src": "files/slides/biochem-thyroid/13.webp",
       "lec": "Thyroid hormones",
       "n": 13
      },
      {
-      "src": "files/slides/biochem-thyroid/14.jpg",
+      "src": "files/slides/biochem-thyroid/14.webp",
       "lec": "Thyroid hormones",
       "n": 14
      },
      {
-      "src": "files/slides/biochem-thyroid/16.jpg",
+      "src": "files/slides/biochem-thyroid/16.webp",
       "lec": "Thyroid hormones",
       "n": 16
      }
@@ -37214,17 +37214,17 @@ SINA.papers = SINA.papers.concat([
     "why": "The liver synthesises proteins, purifies the body of drugs, alcohol and free bilirubin, and makes and excretes bile.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/09.jpg",
+      "src": "files/slides/biochem-hepatic/09.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 9
      },
      {
-      "src": "files/slides/biochem-hepatic/11.jpg",
+      "src": "files/slides/biochem-hepatic/11.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-hepatic/12.jpg",
+      "src": "files/slides/biochem-hepatic/12.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 12
      }
@@ -37253,17 +37253,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Cortisol is anti-inflammatory and supports fetal development. When 21-hydroxylase deficiency blocks it, ACTH rises unchecked and causes the virilising adrenal tumour.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/06.jpg",
+      "src": "files/slides/biochem-steroids/06.webp",
       "lec": "Steroid hormones",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-steroids/27.jpg",
+      "src": "files/slides/biochem-steroids/27.webp",
       "lec": "Steroid hormones",
       "n": 27
      },
      {
-      "src": "files/slides/biochem-steroids/42.jpg",
+      "src": "files/slides/biochem-steroids/42.webp",
       "lec": "Steroid hormones",
       "n": 42
      }
@@ -37291,12 +37291,12 @@ SINA.papers = SINA.papers.concat([
     "why": "At the cellular level thyroid hormones raise heat production and oxygen use and speed up basal metabolism, including lipolysis.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/23.jpg",
+      "src": "files/slides/biochem-thyroid/23.webp",
       "lec": "Thyroid hormones",
       "n": 23
      },
      {
-      "src": "files/slides/biochem-thyroid/24.jpg",
+      "src": "files/slides/biochem-thyroid/24.webp",
       "lec": "Thyroid hormones",
       "n": 24
      }
@@ -37326,12 +37326,12 @@ SINA.papers = SINA.papers.concat([
     "why": "LDL delivers cholesterol to peripheral tissues and HDL captures the excess. The LDL target is below 4 mmol/l without risk factors and below 2.6 with them.",
     "slides": [
      {
-      "src": "files/slides/biochem-lipids/19.jpg",
+      "src": "files/slides/biochem-lipids/19.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 19
      },
      {
-      "src": "files/slides/biochem-lipids/27.jpg",
+      "src": "files/slides/biochem-lipids/27.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 27
      }
@@ -37376,12 +37376,12 @@ SINA.papers = SINA.papers.concat([
     "why": "From the 2nd trimester the feto-placental unit takes over oestrogen and progesterone secretion from the ovary. Oestrogens are made only from androgens.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/36.jpg",
+      "src": "files/slides/biochem-steroids/36.webp",
       "lec": "Steroid hormones",
       "n": 36
      },
      {
-      "src": "files/slides/biochem-steroids/39.jpg",
+      "src": "files/slides/biochem-steroids/39.webp",
       "lec": "Steroid hormones",
       "n": 39
      }
@@ -37410,12 +37410,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Thyroid hormones bind TBG, TBPA and albumin straight after secretion, and only the free fraction is active. T3 is 10 times more active than T4 and binds peripheral receptors, including nuclear ones.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/14.jpg",
+      "src": "files/slides/biochem-thyroid/14.webp",
       "lec": "Thyroid hormones",
       "n": 14
      },
      {
-      "src": "files/slides/biochem-thyroid/16.jpg",
+      "src": "files/slides/biochem-thyroid/16.webp",
       "lec": "Thyroid hormones",
       "n": 16
      }
@@ -37444,12 +37444,12 @@ SINA.papers = SINA.papers.concat([
     "why": "The more glucose enters, the more ATP is made and the more insulin is secreted. The released insulin binds its own receptor on the beta cell and restores insulin reserves.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/08.jpg",
+      "src": "files/slides/biochem-insulin/08.webp",
       "lec": "Insulin",
       "n": 8
      },
      {
-      "src": "files/slides/biochem-insulin/09.jpg",
+      "src": "files/slides/biochem-insulin/09.webp",
       "lec": "Insulin",
       "n": 9
      }
@@ -37478,17 +37478,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Iodide from food circulates in the blood, is taken up actively and oxidised by TPO into active iodine, which binds the tyrosines of thyroglobulin. Deiodinase recycles iodine from MIT and DIT.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/06.jpg",
+      "src": "files/slides/biochem-thyroid/06.webp",
       "lec": "Thyroid hormones",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-thyroid/09.jpg",
+      "src": "files/slides/biochem-thyroid/09.webp",
       "lec": "Thyroid hormones",
       "n": 9
      },
      {
-      "src": "files/slides/biochem-thyroid/11.jpg",
+      "src": "files/slides/biochem-thyroid/11.webp",
       "lec": "Thyroid hormones",
       "n": 11
      }
@@ -37517,12 +37517,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Beta2 stimulation relaxes smooth muscle: bronchodilation, uterine relaxation and bladder wall relaxation.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/08.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/08.webp",
       "lec": "Adrenal medulla hormones",
       "n": 8
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/11.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/11.webp",
       "lec": "Adrenal medulla hormones",
       "n": 11
      }
@@ -37551,12 +37551,12 @@ SINA.papers = SINA.papers.concat([
     "why": "In cholestasis the membrane enzymes ALP and GGT are released into the blood, along with conjugated bilirubin.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/28.jpg",
+      "src": "files/slides/biochem-hepatic/28.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 28
      },
      {
-      "src": "files/slides/biochem-hepatic/34.jpg",
+      "src": "files/slides/biochem-hepatic/34.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 34
      }
@@ -37585,12 +37585,12 @@ SINA.papers = SINA.papers.concat([
     "why": "The degree of transaminase rise follows the extent of cell damage. Alcohol and some drugs, such as contraceptives or antiepileptics, raise both transaminases.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/21.jpg",
+      "src": "files/slides/biochem-hepatic/21.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 21
      },
      {
-      "src": "files/slides/biochem-hepatic/22.jpg",
+      "src": "files/slides/biochem-hepatic/22.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 22
      }
@@ -37619,12 +37619,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Water is 60% of body weight, 42 litres at 70 kg. It is 75% in muscle, 22% in bone and 10% in fat, and any rapid weight change suggests a water change.",
     "slides": [
      {
-      "src": "files/slides/biochem-water/04.jpg",
+      "src": "files/slides/biochem-water/04.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 4
      },
      {
-      "src": "files/slides/biochem-water/05.jpg",
+      "src": "files/slides/biochem-water/05.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 5
      }
@@ -37653,17 +37653,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Insulin stores glucose as glycogen, fatty acids as triglycerides and amino acids as proteins, and it stops the liver releasing glucose.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/10.jpg",
+      "src": "files/slides/biochem-insulin/10.webp",
       "lec": "Insulin",
       "n": 10
      },
      {
-      "src": "files/slides/biochem-insulin/11.jpg",
+      "src": "files/slides/biochem-insulin/11.webp",
       "lec": "Insulin",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-insulin/12.jpg",
+      "src": "files/slides/biochem-insulin/12.webp",
       "lec": "Insulin",
       "n": 12
      }
@@ -37691,7 +37691,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Uric acid is the final catabolite of purines and varies with diet, age and the day-night cycle. A purine-free diet is needed for 3 days before the test.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/08.jpg",
+      "src": "files/slides/biochem-renal/08.webp",
       "lec": "Renal biochemical exploration",
       "n": 8
      }
@@ -37719,7 +37719,7 @@ SINA.papers = SINA.papers.concat([
     "why": "VMA makes up 80% of the 24-hour urinary catecholamine products, about 2 to 4 mg.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/15.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/15.webp",
       "lec": "Adrenal medulla hormones",
       "n": 15
      }
@@ -37747,7 +37747,7 @@ SINA.papers = SINA.papers.concat([
     "why": "The urea cycle in the liver turns toxic ammonia into urea, a non-toxic waste eliminated by the kidney.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/10.jpg",
+      "src": "files/slides/biochem-hepatic/10.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 10
      }
@@ -37776,7 +37776,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Sodium, 90% extracellular, maintains extracellular osmotic pressure and water balance, and the kidney regulates its exit.",
     "slides": [
      {
-      "src": "files/slides/biochem-water/20.jpg",
+      "src": "files/slides/biochem-water/20.webp",
       "lec": "Hydro-electrolytic balance",
       "n": 20
      }
@@ -37805,7 +37805,7 @@ SINA.papers = SINA.papers.concat([
     "why": "In chronic renal failure the kidney no longer activates vitamin D: calcium falls, phosphate rises and PTH rises.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/11.jpg",
+      "src": "files/slides/biochem-renal/11.webp",
       "lec": "Renal biochemical exploration",
       "n": 11
      }
@@ -37834,7 +37834,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Vitamin D3 is hydroxylated first in the liver, then in the kidney into calcitriol, the most active form. It raises calcium and phosphate.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/18.jpg",
+      "src": "files/slides/biochem-calcium/18.webp",
       "lec": "Calcium-phosphate balance",
       "n": 18
      }
@@ -37862,12 +37862,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Neuroblastoma lacks PNMT, the enzyme that makes adrenaline, so dopamine accumulates and is measured in 24-hour urine.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/17.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/17.webp",
       "lec": "Adrenal medulla hormones",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/19.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/19.webp",
       "lec": "Adrenal medulla hormones",
       "n": 19
      }
@@ -37896,7 +37896,7 @@ SINA.papers = SINA.papers.concat([
     "why": "In primary hypogonadism the testis fails, as in testicular ectopia, Klinefelter syndrome or castration: testosterone falls and FSH and LH rise.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/66.jpg",
+      "src": "files/slides/biochem-steroids/66.webp",
       "lec": "Steroid hormones",
       "n": 66
      }
@@ -37925,12 +37925,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Haemolysis releases intracellular contents: potassium and intracellular enzymes such as AST, whose red cell concentration is 20 times that of plasma.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/59.jpg",
+      "src": "files/slides/biochem-preanalytical/59.webp",
       "lec": "Pre-analytical phase",
       "n": 59
      },
      {
-      "src": "files/slides/biochem-hepatic/21.jpg",
+      "src": "files/slides/biochem-hepatic/21.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 21
      }
@@ -37959,12 +37959,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Non-conformities waste about 25% of the sampling equipment budget. The laboratory sets acceptance criteria, and managing them is required by the Moroccan GBEA and ISO 15189.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/51.jpg",
+      "src": "files/slides/biochem-preanalytical/51.webp",
       "lec": "Pre-analytical phase",
       "n": 51
      },
      {
-      "src": "files/slides/biochem-preanalytical/52.jpg",
+      "src": "files/slides/biochem-preanalytical/52.webp",
       "lec": "Pre-analytical phase",
       "n": 52
      }
@@ -37992,7 +37992,7 @@ SINA.papers = SINA.papers.concat([
     "why": "In Graves' disease, antibodies bind and continuously stimulate the TSH receptor, causing hyperthyroidism.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/30.jpg",
+      "src": "files/slides/biochem-thyroid/30.webp",
       "lec": "Thyroid hormones",
       "n": 30
      }
@@ -38021,7 +38021,7 @@ SINA.papers = SINA.papers.concat([
     "why": "ProBNP is cleaved into BNP and NT-proBNP, mainly by cardiomyocytes, which rise in heart failure with fluid overload.",
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/09.jpg",
+      "src": "files/slides/biochem-cardiac/09.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 9
      }
@@ -38050,12 +38050,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Venous stasis raises proteins and so calcium at the sampling site. Calcium is often measured with phosphorus to explore calcium-phosphate balance.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/20.jpg",
+      "src": "files/slides/biochem-calcium/20.webp",
       "lec": "Calcium-phosphate balance",
       "n": 20
      },
      {
-      "src": "files/slides/biochem-calcium/21.jpg",
+      "src": "files/slides/biochem-calcium/21.webp",
       "lec": "Calcium-phosphate balance",
       "n": 21
      }
@@ -38084,12 +38084,12 @@ SINA.papers = SINA.papers.concat([
     "why": "CRP is an acute phase protein made by the liver under IL-6. A low level that persists, below 10 mg/l, signals cardiovascular risk, and its exact value from the ultrasensitive assay grades that risk.",
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/11.jpg",
+      "src": "files/slides/biochem-cardiac/11.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-cardiac/12.jpg",
+      "src": "files/slides/biochem-cardiac/12.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 12
      }
@@ -38118,17 +38118,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Proinsulin is the A-B-C molecule stored in granules. A proteinase releases C-peptide, and insulin regulates glucose, fatty acids and ketone bodies.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/03.jpg",
+      "src": "files/slides/biochem-insulin/03.webp",
       "lec": "Insulin",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-insulin/06.jpg",
+      "src": "files/slides/biochem-insulin/06.webp",
       "lec": "Insulin",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-insulin/07.jpg",
+      "src": "files/slides/biochem-insulin/07.webp",
       "lec": "Insulin",
       "n": 7
      }
@@ -38156,17 +38156,17 @@ SINA.papers = SINA.papers.concat([
     "why": "The order of tubes avoids carry-over of additives. Tubes are labelled immediately after sampling, and blood is never transferred between tubes.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/41.jpg",
+      "src": "files/slides/biochem-preanalytical/41.webp",
       "lec": "Pre-analytical phase",
       "n": 41
      },
      {
-      "src": "files/slides/biochem-preanalytical/43.jpg",
+      "src": "files/slides/biochem-preanalytical/43.webp",
       "lec": "Pre-analytical phase",
       "n": 43
      },
      {
-      "src": "files/slides/biochem-preanalytical/50.jpg",
+      "src": "files/slides/biochem-preanalytical/50.webp",
       "lec": "Pre-analytical phase",
       "n": 50
      }
@@ -38211,17 +38211,17 @@ SINA.papers = SINA.papers.concat([
     "why": "The clinician writes the information needed to interpret results on the prescription, and the patient follows precautions before sampling.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/18.jpg",
+      "src": "files/slides/biochem-preanalytical/18.webp",
       "lec": "Pre-analytical phase",
       "n": 18
      },
      {
-      "src": "files/slides/biochem-preanalytical/21.jpg",
+      "src": "files/slides/biochem-preanalytical/21.webp",
       "lec": "Pre-analytical phase",
       "n": 21
      },
      {
-      "src": "files/slides/biochem-preanalytical/60.jpg",
+      "src": "files/slides/biochem-preanalytical/60.webp",
       "lec": "Pre-analytical phase",
       "n": 60
      }
@@ -38250,7 +38250,7 @@ SINA.papers = SINA.papers.concat([
     "why": "The turbulence of a syringe and small, distal or difficult veins lyse red cells.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/58.jpg",
+      "src": "files/slides/biochem-preanalytical/58.webp",
       "lec": "Pre-analytical phase",
       "n": 58
      }
@@ -38280,7 +38280,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Haemolysis distorts potassium and intracellular enzymes. Rejected results mean a new sample and delayed care, and accepted ones can lead to unnecessary tests.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/59.jpg",
+      "src": "files/slides/biochem-preanalytical/59.webp",
       "lec": "Pre-analytical phase",
       "n": 59
      }
@@ -38308,7 +38308,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Bilirubin is degraded by daylight and can wrongly return to normal, so its tube is protected from light.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/56.jpg",
+      "src": "files/slides/biochem-preanalytical/56.webp",
       "lec": "Pre-analytical phase",
       "n": 56
      }
@@ -38337,12 +38337,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Proteins fall by haemodilution, and iron and ferritin fall to meet the needs of the fetus. Alkaline phosphatase rises.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/26.jpg",
+      "src": "files/slides/biochem-preanalytical/26.webp",
       "lec": "Pre-analytical phase",
       "n": 26
      },
      {
-      "src": "files/slides/biochem-preanalytical/27.jpg",
+      "src": "files/slides/biochem-preanalytical/27.webp",
       "lec": "Pre-analytical phase",
       "n": 27
      }
@@ -38370,12 +38370,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Equipment must carry a CE or FDA conformity marking, meet the European or Moroccan norm EN/MN 14820 for single-use equipment and be used within its conditions and limits.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/38.jpg",
+      "src": "files/slides/biochem-preanalytical/38.webp",
       "lec": "Pre-analytical phase",
       "n": 38
      },
      {
-      "src": "files/slides/biochem-preanalytical/39.jpg",
+      "src": "files/slides/biochem-preanalytical/39.webp",
       "lec": "Pre-analytical phase",
       "n": 39
      }
@@ -38404,12 +38404,12 @@ SINA.papers = SINA.papers.concat([
     "why": "The order of tubes avoids carry-over of additives, and the filling volume keeps the additive-to-blood ratio right, as 1 volume of citrate to 4 of blood.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/43.jpg",
+      "src": "files/slides/biochem-preanalytical/43.webp",
       "lec": "Pre-analytical phase",
       "n": 43
      },
      {
-      "src": "files/slides/biochem-preanalytical/49.jpg",
+      "src": "files/slides/biochem-preanalytical/49.webp",
       "lec": "Pre-analytical phase",
       "n": 49
      }
@@ -38438,17 +38438,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Iodide is taken up actively and oxidised by TPO. Thyroglobulin is made and stored in the colloid and TPO iodinates its tyrosines.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/06.jpg",
+      "src": "files/slides/biochem-thyroid/06.webp",
       "lec": "Thyroid hormones",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-thyroid/08.jpg",
+      "src": "files/slides/biochem-thyroid/08.webp",
       "lec": "Thyroid hormones",
       "n": 8
      },
      {
-      "src": "files/slides/biochem-thyroid/09.jpg",
+      "src": "files/slides/biochem-thyroid/09.webp",
       "lec": "Thyroid hormones",
       "n": 9
      }
@@ -38476,7 +38476,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Deiodinase removes one iodine from T4 in peripheral cells, which is where most T3 is made.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/16.jpg",
+      "src": "files/slides/biochem-thyroid/16.webp",
       "lec": "Thyroid hormones",
       "n": 16
      }
@@ -38505,7 +38505,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Iodide from food is taken up actively and oxidised by TPO into active organic iodine at the top of the cell.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/06.jpg",
+      "src": "files/slides/biochem-thyroid/06.webp",
       "lec": "Thyroid hormones",
       "n": 6
      }
@@ -38533,17 +38533,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Thyroglobulin is made in the thyrocyte and discharged into the colloid, where TPO iodinates its tyrosines.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/08.jpg",
+      "src": "files/slides/biochem-thyroid/08.webp",
       "lec": "Thyroid hormones",
       "n": 8
      },
      {
-      "src": "files/slides/biochem-thyroid/09.jpg",
+      "src": "files/slides/biochem-thyroid/09.webp",
       "lec": "Thyroid hormones",
       "n": 9
      },
      {
-      "src": "files/slides/biochem-thyroid/11.jpg",
+      "src": "files/slides/biochem-thyroid/11.webp",
       "lec": "Thyroid hormones",
       "n": 11
      }
@@ -38571,12 +38571,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Almost all circulating hormone is bound to proteins and inactive. The small free fraction is active, and FT4 and FT3 are of great diagnostic value.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/13.jpg",
+      "src": "files/slides/biochem-thyroid/13.webp",
       "lec": "Thyroid hormones",
       "n": 13
      },
      {
-      "src": "files/slides/biochem-thyroid/14.jpg",
+      "src": "files/slides/biochem-thyroid/14.webp",
       "lec": "Thyroid hormones",
       "n": 14
      }
@@ -38604,7 +38604,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Trap question. T3 acts by binding receptors in the nucleus, where it drives transcription of genes for enzymes the cell needs, and Pr. Kamal counts only that answer, as in the 2023-2024 official key.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/16.jpg",
+      "src": "files/slides/biochem-thyroid/16.webp",
       "lec": "Thyroid hormones",
       "n": 16
      }
@@ -38632,12 +38632,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Tyrosine from the blood is built into thyroglobulin, iodinated into MIT and DIT, then coupled into T3 and T4.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/07.jpg",
+      "src": "files/slides/biochem-thyroid/07.webp",
       "lec": "Thyroid hormones",
       "n": 7
      },
      {
-      "src": "files/slides/biochem-thyroid/09.jpg",
+      "src": "files/slides/biochem-thyroid/09.webp",
       "lec": "Thyroid hormones",
       "n": 9
      }
@@ -38665,7 +38665,7 @@ SINA.papers = SINA.papers.concat([
     "why": "In Graves' disease, antibodies bind and continuously stimulate the TSH receptor.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/30.jpg",
+      "src": "files/slides/biochem-thyroid/30.webp",
       "lec": "Thyroid hormones",
       "n": 30
      }
@@ -38694,7 +38694,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Congenital agenesis or ectopia of the thyroid during fetal life causes cretinism, mental retardation, and dwarfism.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/35.jpg",
+      "src": "files/slides/biochem-thyroid/35.webp",
       "lec": "Thyroid hormones",
       "n": 35
      }
@@ -38723,7 +38723,7 @@ SINA.papers = SINA.papers.concat([
     "why": "The adrenal medulla secretes adrenaline, noradrenaline and dopamine, which protect vital functions in the immediate response to stress.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/03.webp",
       "lec": "Adrenal medulla hormones",
       "n": 3
      }
@@ -38751,12 +38751,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Feedback acts on tyrosine hydroxylase, which turns tyrosine into dopa.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/05.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/05.webp",
       "lec": "Adrenal medulla hormones",
       "n": 5
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/07.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/07.webp",
       "lec": "Adrenal medulla hormones",
       "n": 7
      }
@@ -38786,12 +38786,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Phenylalanine gives tyrosine, dopa and dopamine. Dopamine beta-hydroxylase makes noradrenaline, which is methylated into adrenaline.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/04.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/04.webp",
       "lec": "Adrenal medulla hormones",
       "n": 4
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/05.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/05.webp",
       "lec": "Adrenal medulla hormones",
       "n": 5
      }
@@ -38821,12 +38821,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Beta2 stimulation relaxes smooth muscle of the bronchi, uterus and bladder wall, while sphincters contract.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/08.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/08.webp",
       "lec": "Adrenal medulla hormones",
       "n": 8
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/11.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/11.webp",
       "lec": "Adrenal medulla hormones",
       "n": 11
      }
@@ -38856,7 +38856,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Through beta receptors catecholamines cause muscle glycogenolysis, lipolysis, hyperkalaemia and thermogenesis.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/13.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/13.webp",
       "lec": "Adrenal medulla hormones",
       "n": 13
      }
@@ -38885,7 +38885,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Adrenal medulla pathology is about two tumours that overproduce catecholamines or their metabolites: pheochromocytoma and neuroblastoma.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/16.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/16.webp",
       "lec": "Adrenal medulla hormones",
       "n": 16
      }
@@ -38917,7 +38917,7 @@ SINA.papers = SINA.papers.concat([
     "why": "The three catecholamines are adrenaline, noradrenaline and dopamine.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/03.webp",
       "lec": "Adrenal medulla hormones",
       "n": 3
      }
@@ -38949,12 +38949,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Dopamine, noradrenaline and adrenaline follow each other in one enzymatic chain, adrenaline being the last step.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/03.webp",
       "lec": "Adrenal medulla hormones",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/05.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/05.webp",
       "lec": "Adrenal medulla hormones",
       "n": 5
      }
@@ -38986,7 +38986,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Catecholamines raise heart rate and force, dilate vessels in muscle and coronaries and constrict splanchnic, renal and skin vessels.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/10.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/10.webp",
       "lec": "Adrenal medulla hormones",
       "n": 10
      }
@@ -39018,7 +39018,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Catecholamines decrease intestinal motility and, through beta2, cause bronchodilation, uterine relaxation and bladder wall relaxation.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/11.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/11.webp",
       "lec": "Adrenal medulla hormones",
       "n": 11
      }
@@ -39046,12 +39046,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Oestrogens are made only from androgens: oestradiol from testosterone, oestrone from androstenedione.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/36.jpg",
+      "src": "files/slides/biochem-steroids/36.webp",
       "lec": "Steroid hormones",
       "n": 36
      },
      {
-      "src": "files/slides/biochem-steroids/39.jpg",
+      "src": "files/slides/biochem-steroids/39.webp",
       "lec": "Steroid hormones",
       "n": 39
      }
@@ -39079,17 +39079,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Before menopause the ovary makes most oestrogen, mainly oestradiol. Progesterone appears at ovulation, after the LH surge.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/09.jpg",
+      "src": "files/slides/biochem-steroids/09.webp",
       "lec": "Steroid hormones",
       "n": 9
      },
      {
-      "src": "files/slides/biochem-steroids/36.jpg",
+      "src": "files/slides/biochem-steroids/36.webp",
       "lec": "Steroid hormones",
       "n": 36
      },
      {
-      "src": "files/slides/biochem-steroids/55.jpg",
+      "src": "files/slides/biochem-steroids/55.webp",
       "lec": "Steroid hormones",
       "n": 55
      }
@@ -39119,7 +39119,7 @@ SINA.papers = SINA.papers.concat([
     "why": "The 4 types of steroid hormones are glucocorticoids, mineralocorticoids, androgens and female hormones.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/03.jpg",
+      "src": "files/slides/biochem-steroids/03.webp",
       "lec": "Steroid hormones",
       "n": 3
      }
@@ -39147,12 +39147,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Cholesterol 20-22 desmolase turns cholesterol into pregnenolone, the first common precursor of all steroids.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/03.jpg",
+      "src": "files/slides/biochem-steroids/03.webp",
       "lec": "Steroid hormones",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-steroids/19.jpg",
+      "src": "files/slides/biochem-steroids/19.webp",
       "lec": "Steroid hormones",
       "n": 19
      }
@@ -39181,17 +39181,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Oestradiol comes from testosterone, predominates in women before menopause and protects bone.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/15.jpg",
+      "src": "files/slides/biochem-steroids/15.webp",
       "lec": "Steroid hormones",
       "n": 15
      },
      {
-      "src": "files/slides/biochem-steroids/36.jpg",
+      "src": "files/slides/biochem-steroids/36.webp",
       "lec": "Steroid hormones",
       "n": 36
      },
      {
-      "src": "files/slides/biochem-steroids/37.jpg",
+      "src": "files/slides/biochem-steroids/37.webp",
       "lec": "Steroid hormones",
       "n": 37
      }
@@ -39218,7 +39218,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Pregnancy raises oestrogen and progesterone to maintain it, cortisol for mother and fetus, and testosterone as the precursor of oestrogen.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/38.jpg",
+      "src": "files/slides/biochem-steroids/38.webp",
       "lec": "Steroid hormones",
       "n": 38
      }
@@ -39247,7 +39247,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Cortisol develops the glycogen function of the fetal liver and helps make pulmonary surfactant.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/43.jpg",
+      "src": "files/slides/biochem-steroids/43.webp",
       "lec": "Steroid hormones",
       "n": 43
      }
@@ -39277,12 +39277,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Cortisol, aldosterone, testosterone, oestradiol and progesterone are the main steroid hormones, all derived from cholesterol.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/03.jpg",
+      "src": "files/slides/biochem-steroids/03.webp",
       "lec": "Steroid hormones",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-steroids/04.jpg",
+      "src": "files/slides/biochem-steroids/04.webp",
       "lec": "Steroid hormones",
       "n": 4
      }
@@ -39314,17 +39314,17 @@ SINA.papers = SINA.papers.concat([
     "why": "The hypothalamus releases CRF, TRH and GnRH, and the anterior pituitary answers with ACTH, TSH, FSH and LH.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/49.jpg",
+      "src": "files/slides/biochem-steroids/49.webp",
       "lec": "Steroid hormones",
       "n": 49
      },
      {
-      "src": "files/slides/biochem-steroids/51.jpg",
+      "src": "files/slides/biochem-steroids/51.webp",
       "lec": "Steroid hormones",
       "n": 51
      },
      {
-      "src": "files/slides/biochem-thyroid/17.jpg",
+      "src": "files/slides/biochem-thyroid/17.webp",
       "lec": "Thyroid hormones",
       "n": 17
      }
@@ -39352,12 +39352,12 @@ SINA.papers = SINA.papers.concat([
     "why": "LH binds the gonads and allows progesterone secretion, while FSH allows oestrogen secretion.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/53.jpg",
+      "src": "files/slides/biochem-steroids/53.webp",
       "lec": "Steroid hormones",
       "n": 53
      },
      {
-      "src": "files/slides/biochem-steroids/55.jpg",
+      "src": "files/slides/biochem-steroids/55.webp",
       "lec": "Steroid hormones",
       "n": 55
      }
@@ -39387,12 +39387,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Cortisol is made in the fascicular zone, develops the fetal liver and lung, and is metabolised in the liver by 11 beta-dehydrogenase into cortisone.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/24.jpg",
+      "src": "files/slides/biochem-steroids/24.webp",
       "lec": "Steroid hormones",
       "n": 24
      },
      {
-      "src": "files/slides/biochem-steroids/43.jpg",
+      "src": "files/slides/biochem-steroids/43.webp",
       "lec": "Steroid hormones",
       "n": 43
      }
@@ -39421,12 +39421,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Without cortisol there is no feedback, ACTH rises, the cortex grows and makes androgens: the virilising adrenal tumour.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/27.jpg",
+      "src": "files/slides/biochem-steroids/27.webp",
       "lec": "Steroid hormones",
       "n": 27
      },
      {
-      "src": "files/slides/biochem-steroids/28.jpg",
+      "src": "files/slides/biochem-steroids/28.webp",
       "lec": "Steroid hormones",
       "n": 28
      }
@@ -39456,12 +39456,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Insulin stores energy: it activates triglyceride and fatty acid synthesis and amino acid uptake, and inhibits gluconeogenesis.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/11.jpg",
+      "src": "files/slides/biochem-insulin/11.webp",
       "lec": "Insulin",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-insulin/12.jpg",
+      "src": "files/slides/biochem-insulin/12.webp",
       "lec": "Insulin",
       "n": 12
      }
@@ -39491,12 +39491,12 @@ SINA.papers = SINA.papers.concat([
     "why": "By an autocrine effect, released insulin binds its own receptor on the beta cell, activates its gene and quickly restores insulin reserves.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/07.jpg",
+      "src": "files/slides/biochem-insulin/07.webp",
       "lec": "Insulin",
       "n": 7
      },
      {
-      "src": "files/slides/biochem-insulin/09.jpg",
+      "src": "files/slides/biochem-insulin/09.webp",
       "lec": "Insulin",
       "n": 9
      }
@@ -39525,17 +39525,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Insulin activates glycolysis, glycogenesis, lipogenesis and protein anabolism, and inhibits glycogenolysis, lipolysis and gluconeogenesis.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/10.jpg",
+      "src": "files/slides/biochem-insulin/10.webp",
       "lec": "Insulin",
       "n": 10
      },
      {
-      "src": "files/slides/biochem-insulin/11.jpg",
+      "src": "files/slides/biochem-insulin/11.webp",
       "lec": "Insulin",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-insulin/12.jpg",
+      "src": "files/slides/biochem-insulin/12.webp",
       "lec": "Insulin",
       "n": 12
      }
@@ -39565,7 +39565,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Insulin has a short A chain and a long B chain joined by 2 disulfide bridges, with a third inside chain A.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/05.jpg",
+      "src": "files/slides/biochem-insulin/05.webp",
       "lec": "Insulin",
       "n": 5
      }
@@ -39595,12 +39595,12 @@ SINA.papers = SINA.papers.concat([
     "why": "The new markers are troponins for acute coronary syndrome, BNP and NT-proBNP for heart failure, and ultrasensitive CRP for cardiovascular risk.",
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/02.jpg",
+      "src": "files/slides/biochem-cardiac/02.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 2
      },
      {
-      "src": "files/slides/biochem-cardiac/05.jpg",
+      "src": "files/slides/biochem-cardiac/05.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 5
      }
@@ -39633,17 +39633,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Troponins T, C and I regulate muscle contraction. The hypersensitive test turns positive 2 hours after chest pain, and troponin also rises in myocarditis or pericarditis.",
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/06.jpg",
+      "src": "files/slides/biochem-cardiac/06.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-cardiac/07.jpg",
+      "src": "files/slides/biochem-cardiac/07.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 7
      },
      {
-      "src": "files/slides/biochem-cardiac/08.jpg",
+      "src": "files/slides/biochem-cardiac/08.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 8
      }
@@ -39672,7 +39672,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Cardiomyocytes cleave proBNP into BNP and NT-proBNP, which rise in heart failure with fluid overload.",
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/09.jpg",
+      "src": "files/slides/biochem-cardiac/09.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 9
      }
@@ -39700,12 +39700,12 @@ SINA.papers = SINA.papers.concat([
     "why": "A low CRP that persists after inflammation settles signals cardiovascular risk, and only the ultrasensitive assay measures it.",
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/04.jpg",
+      "src": "files/slides/biochem-cardiac/04.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 4
      },
      {
-      "src": "files/slides/biochem-cardiac/12.jpg",
+      "src": "files/slides/biochem-cardiac/12.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 12
      }
@@ -39733,12 +39733,12 @@ SINA.papers = SINA.papers.concat([
     "why": "The hypersensitive test detects troponin at very low levels 2 hours after the pain, the classic test only after 4 hours.",
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/06.jpg",
+      "src": "files/slides/biochem-cardiac/06.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-cardiac/08.jpg",
+      "src": "files/slides/biochem-cardiac/08.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 8
      }
@@ -39766,7 +39766,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Natriuretic peptides are diuretic, natriuretic and vasodilator, opposing the renin-angiotensin-aldosterone-vasopressin system.",
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/09.jpg",
+      "src": "files/slides/biochem-cardiac/09.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 9
      }
@@ -39796,17 +39796,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Troponins regulate muscle contraction, turn positive 2 hours after the pain with the hypersensitive test, and also rise in myocarditis or pericarditis.",
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/06.jpg",
+      "src": "files/slides/biochem-cardiac/06.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-cardiac/07.jpg",
+      "src": "files/slides/biochem-cardiac/07.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 7
      },
      {
-      "src": "files/slides/biochem-cardiac/08.jpg",
+      "src": "files/slides/biochem-cardiac/08.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 8
      }
@@ -39835,7 +39835,7 @@ SINA.papers = SINA.papers.concat([
     "why": "The urea cycle is a set of reactions in the liver that turns toxic ammonia from protein breakdown into urea.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/10.jpg",
+      "src": "files/slides/biochem-hepatic/10.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 10
      }
@@ -39865,7 +39865,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Bilirubin is photo-oxidised in light, so the tube is protected, for example with aluminium foil, as soon as it is collected.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/36.jpg",
+      "src": "files/slides/biochem-hepatic/36.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 36
      }
@@ -39897,12 +39897,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Transaminases are intracellular enzymes that rise with hepatocyte lysis, show its degree and let it be followed. AST is mainly in heart and muscle.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/20.jpg",
+      "src": "files/slides/biochem-hepatic/20.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 20
      },
      {
-      "src": "files/slides/biochem-hepatic/22.jpg",
+      "src": "files/slides/biochem-hepatic/22.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 22
      }
@@ -39934,12 +39934,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Cytolysis is explored by AST, ALT and LDH, which leak from damaged or dying cells.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/19.jpg",
+      "src": "files/slides/biochem-hepatic/19.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 19
      },
      {
-      "src": "files/slides/biochem-hepatic/23.jpg",
+      "src": "files/slides/biochem-hepatic/23.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 23
      }
@@ -39971,7 +39971,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Ammonium comes from protein breakdown, is toxic to the brain and is eliminated only by the liver as urea.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/40.jpg",
+      "src": "files/slides/biochem-hepatic/40.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 40
      }
@@ -40004,7 +40004,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Bile contains bile acids, bilirubin, cholesterol, phospholipids, water and electrolytes. Its bicarbonates neutralise chyme and it forms micelles to digest fats.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/15.jpg",
+      "src": "files/slides/biochem-hepatic/15.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 15
      }
@@ -40034,7 +40034,7 @@ SINA.papers = SINA.papers.concat([
     "why": "The liver makes albumin, transport proteins such as transferrin, and clotting factors such as fibrinogen and prothrombin.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/11.jpg",
+      "src": "files/slides/biochem-hepatic/11.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 11
      }
@@ -40063,7 +40063,7 @@ SINA.papers = SINA.papers.concat([
     "why": "The liver eliminates drugs and alcohol, and conjugates toxic free bilirubin.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/12.jpg",
+      "src": "files/slides/biochem-hepatic/12.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 12
      }
@@ -40093,7 +40093,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Bile contains bile acids, bilirubin, cholesterol, phospholipids, water and electrolytes, including bicarbonates.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/15.jpg",
+      "src": "files/slides/biochem-hepatic/15.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 15
      }
@@ -40121,7 +40121,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Bilirubin is photo-oxidised in light, so the tube is protected as soon as it is collected.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/36.jpg",
+      "src": "files/slides/biochem-hepatic/36.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 36
      }
@@ -40151,12 +40151,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Transaminases are intracellular, rise with hepatocyte lysis, show its degree and let it be monitored.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/20.jpg",
+      "src": "files/slides/biochem-hepatic/20.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 20
      },
      {
-      "src": "files/slides/biochem-hepatic/22.jpg",
+      "src": "files/slides/biochem-hepatic/22.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 22
      }
@@ -40185,12 +40185,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Bile neutralises acid chyme with bicarbonates and forms micelles needed to digest and absorb fats.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/15.jpg",
+      "src": "files/slides/biochem-hepatic/15.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 15
      },
      {
-      "src": "files/slides/biochem-hepatic/16.jpg",
+      "src": "files/slides/biochem-hepatic/16.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 16
      }
@@ -40220,7 +40220,7 @@ SINA.papers = SINA.papers.concat([
     "why": "ALP is higher in growing children, where the bone fraction predominates, rises from week 20 of pregnancy, and is higher in men than women.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/31.jpg",
+      "src": "files/slides/biochem-hepatic/31.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 31
      }
@@ -40250,12 +40250,12 @@ SINA.papers = SINA.papers.concat([
     "why": "In cholestasis bile flows back into the blood: conjugated bilirubin rises and the membrane enzymes ALP and GGT are released.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/27.jpg",
+      "src": "files/slides/biochem-hepatic/27.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 27
      },
      {
-      "src": "files/slides/biochem-hepatic/28.jpg",
+      "src": "files/slides/biochem-hepatic/28.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 28
      }
@@ -40283,7 +40283,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Large rises are seen in acute hepatitis, viral, toxic, drug-induced or ischaemic, and moderate ones in most other liver disorders.",
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/22.jpg",
+      "src": "files/slides/biochem-hepatic/22.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 22
      }
@@ -40313,7 +40313,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Creatinine is the catabolite of muscle creatine, reflects muscle mass and reflects glomerular filtration.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/05.jpg",
+      "src": "files/slides/biochem-renal/05.webp",
       "lec": "Renal biochemical exploration",
       "n": 5
      }
@@ -40346,17 +40346,17 @@ SINA.papers = SINA.papers.concat([
     "why": "In chronic renal failure creatinine and uric acid rise, calcium falls and phosphate rises.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/05.jpg",
+      "src": "files/slides/biochem-renal/05.webp",
       "lec": "Renal biochemical exploration",
       "n": 5
      },
      {
-      "src": "files/slides/biochem-renal/08.jpg",
+      "src": "files/slides/biochem-renal/08.webp",
       "lec": "Renal biochemical exploration",
       "n": 8
      },
      {
-      "src": "files/slides/biochem-renal/11.jpg",
+      "src": "files/slides/biochem-renal/11.webp",
       "lec": "Renal biochemical exploration",
       "n": 11
      }
@@ -40388,7 +40388,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Proteinuria is the most common urinary anomaly and may be the only sign of kidney damage. Strips screen it, and a 24-hour assay confirms it.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/13.jpg",
+      "src": "files/slides/biochem-renal/13.webp",
       "lec": "Renal biochemical exploration",
       "n": 13
      }
@@ -40421,7 +40421,7 @@ SINA.papers = SINA.papers.concat([
     "why": "The liver makes urea from ammonia. Its level depends on filtration, but also on fluid intake and protein intake, and it is usually measured with creatinine.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/06.jpg",
+      "src": "files/slides/biochem-renal/06.webp",
       "lec": "Renal biochemical exploration",
       "n": 6
      }
@@ -40453,7 +40453,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Creatinine follows muscle mass and reflects glomerular filtration, and its reference values depend on age, sex, height and weight.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/05.jpg",
+      "src": "files/slides/biochem-renal/05.webp",
       "lec": "Renal biochemical exploration",
       "n": 5
      }
@@ -40486,17 +40486,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Clearance is the volume purified of a substance per unit of time. It is related to body surface, which takes size and weight into account, and grades chronic renal failure.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/17.jpg",
+      "src": "files/slides/biochem-renal/17.webp",
       "lec": "Renal biochemical exploration",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-renal/19.jpg",
+      "src": "files/slides/biochem-renal/19.webp",
       "lec": "Renal biochemical exploration",
       "n": 19
      },
      {
-      "src": "files/slides/biochem-renal/21.jpg",
+      "src": "files/slides/biochem-renal/21.webp",
       "lec": "Renal biochemical exploration",
       "n": 21
      }
@@ -40526,7 +40526,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Normal diuresis is 0.75 to 2 litres. Oliguria, below 0.6 l, can be physiological after water restriction. Anuria, below 0.1 l, occurs in acute renal failure.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/12.jpg",
+      "src": "files/slides/biochem-renal/12.webp",
       "lec": "Renal biochemical exploration",
       "n": 12
      }
@@ -40556,7 +40556,7 @@ SINA.papers = SINA.papers.concat([
     "why": "The failing kidney no longer activates vitamin D. Calcium falls, phosphate and PTH rise, causing osteomalacia and secondary hyperparathyroidism.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/11.jpg",
+      "src": "files/slides/biochem-renal/11.webp",
       "lec": "Renal biochemical exploration",
       "n": 11
      }
@@ -40585,7 +40585,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Microalbuminuria, 30 to 300 mg/24 h, signals glomerular damage and predicts nephropathies, as in diabetes.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/14.jpg",
+      "src": "files/slides/biochem-renal/14.webp",
       "lec": "Renal biochemical exploration",
       "n": 14
      }
@@ -40614,12 +40614,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Creatinine clearance is independent of diuresis and directly measures glomerular filtration, so it grades renal failure.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/18.jpg",
+      "src": "files/slides/biochem-renal/18.webp",
       "lec": "Renal biochemical exploration",
       "n": 18
      },
      {
-      "src": "files/slides/biochem-renal/19.jpg",
+      "src": "files/slides/biochem-renal/19.webp",
       "lec": "Renal biochemical exploration",
       "n": 19
      }
@@ -40648,7 +40648,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Uric acid is the final catabolite of purines. It rises in renal failure and a purine-free diet is needed before the test.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/08.jpg",
+      "src": "files/slides/biochem-renal/08.webp",
       "lec": "Renal biochemical exploration",
       "n": 8
      }
@@ -40678,7 +40678,7 @@ SINA.papers = SINA.papers.concat([
     "why": "The lipid profile includes serum appearance, triglycerides, total cholesterol, HDL cholesterol and LDL cholesterol.",
     "slides": [
      {
-      "src": "files/slides/biochem-lipids/23.jpg",
+      "src": "files/slides/biochem-lipids/23.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 23
      }
@@ -40711,7 +40711,7 @@ SINA.papers = SINA.papers.concat([
     "why": "The core holds triglycerides and cholesterol esters. The outer layer holds phospholipids, free cholesterol and apoproteins.",
     "slides": [
      {
-      "src": "files/slides/biochem-lipids/05.jpg",
+      "src": "files/slides/biochem-lipids/05.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 5
      }
@@ -40744,12 +40744,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Triglycerides come from food or from sugars and alcohol through acetyl-CoA. They store energy in adipocytes, and chylomicrons are the richest in them.",
     "slides": [
      {
-      "src": "files/slides/biochem-lipids/06.jpg",
+      "src": "files/slides/biochem-lipids/06.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-lipids/11.jpg",
+      "src": "files/slides/biochem-lipids/11.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 11
      }
@@ -40782,7 +40782,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Two thirds of cholesterol is made by the liver. It builds cell membranes, gives steroid hormones and bile acids, and is eliminated in bile.",
     "slides": [
      {
-      "src": "files/slides/biochem-lipids/07.jpg",
+      "src": "files/slides/biochem-lipids/07.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 7
      }
@@ -40815,7 +40815,7 @@ SINA.papers = SINA.papers.concat([
     "why": "There are 4 classes of lipoproteins: chylomicrons, VLDL, LDL and HDL.",
     "slides": [
      {
-      "src": "files/slides/biochem-lipids/10.jpg",
+      "src": "files/slides/biochem-lipids/10.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 10
      }
@@ -40844,7 +40844,7 @@ SINA.papers = SINA.papers.concat([
     "why": "A clear serum is normal but does not exclude hypercholesterolaemia. Chylomicrons make it milky and VLDL cloudy.",
     "slides": [
      {
-      "src": "files/slides/biochem-lipids/25.jpg",
+      "src": "files/slides/biochem-lipids/25.webp",
       "lec": "Exploration of a lipid anomaly",
       "n": 25
      }
@@ -40877,7 +40877,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Calcium builds the skeleton and is vital for neuromuscular excitability, enzymes, membrane transport, hormone action and clotting.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/03.jpg",
+      "src": "files/slides/biochem-calcium/03.webp",
       "lec": "Calcium-phosphate balance",
       "n": 3
      }
@@ -40910,12 +40910,12 @@ SINA.papers = SINA.papers.concat([
     "why": "In chronic renal failure calcium and phosphate are measured routinely to assess the bones and the parathyroid glands.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/20.jpg",
+      "src": "files/slides/biochem-calcium/20.webp",
       "lec": "Calcium-phosphate balance",
       "n": 20
      },
      {
-      "src": "files/slides/biochem-renal/11.jpg",
+      "src": "files/slides/biochem-renal/11.webp",
       "lec": "Renal biochemical exploration",
       "n": 11
      }
@@ -40946,7 +40946,7 @@ SINA.papers = SINA.papers.concat([
     "why": "The failing kidney no longer activates vitamin D: calcium falls, phosphate and PTH rise, and bone osteodystrophy follows.",
     "slides": [
      {
-      "src": "files/slides/biochem-renal/11.jpg",
+      "src": "files/slides/biochem-renal/11.webp",
       "lec": "Renal biochemical exploration",
       "n": 11
      }
@@ -40978,7 +40978,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Calcium-phosphate balance is regulated by PTH, calcitriol and calcitonin acting on intestine, bone and kidney.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/13.jpg",
+      "src": "files/slides/biochem-calcium/13.webp",
       "lec": "Calcium-phosphate balance",
       "n": 13
      }
@@ -41011,7 +41011,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Vitamin D3 is hydroxylated in the liver then the kidney into calcitriol, which raises intestinal and renal uptake of calcium and phosphorus.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/18.jpg",
+      "src": "files/slides/biochem-calcium/18.webp",
       "lec": "Calcium-phosphate balance",
       "n": 18
      }
@@ -41040,7 +41040,7 @@ SINA.papers = SINA.papers.concat([
     "why": "The first hydroxylation is in the liver, the second in the kidney.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/18.jpg",
+      "src": "files/slides/biochem-calcium/18.webp",
       "lec": "Calcium-phosphate balance",
       "n": 18
      }
@@ -41069,12 +41069,12 @@ SINA.papers = SINA.papers.concat([
     "why": "PTH, 84 amino acids, is cleaved in the liver and kidney, and its N-terminal fragment carries all the activity. It raises calcium and lowers phosphate.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/15.jpg",
+      "src": "files/slides/biochem-calcium/15.webp",
       "lec": "Calcium-phosphate balance",
       "n": 15
      },
      {
-      "src": "files/slides/biochem-calcium/16.jpg",
+      "src": "files/slides/biochem-calcium/16.webp",
       "lec": "Calcium-phosphate balance",
       "n": 16
      }
@@ -41104,12 +41104,12 @@ SINA.papers = SINA.papers.concat([
     "why": "The three hormones act on three organs: intestine, bone and kidney.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/04.jpg",
+      "src": "files/slides/biochem-calcium/04.webp",
       "lec": "Calcium-phosphate balance",
       "n": 4
      },
      {
-      "src": "files/slides/biochem-calcium/13.jpg",
+      "src": "files/slides/biochem-calcium/13.webp",
       "lec": "Calcium-phosphate balance",
       "n": 13
      }
@@ -41137,12 +41137,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Half of serum calcium is bound to proteins, 80% of it to albumin, so any change in protein level changes calcium.",
     "slides": [
      {
-      "src": "files/slides/biochem-calcium/06.jpg",
+      "src": "files/slides/biochem-calcium/06.webp",
       "lec": "Calcium-phosphate balance",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-calcium/21.jpg",
+      "src": "files/slides/biochem-calcium/21.webp",
       "lec": "Calcium-phosphate balance",
       "n": 21
      }
@@ -41184,7 +41184,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/30.jpg",
+      "src": "files/slides/biochem-thyroid/30.webp",
       "lec": "Thyroid hormones",
       "n": 30
      }
@@ -41216,12 +41216,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/05.jpg",
+      "src": "files/slides/biochem-insulin/05.webp",
       "lec": "Insulin",
       "n": 5
      },
      {
-      "src": "files/slides/biochem-insulin/07.jpg",
+      "src": "files/slides/biochem-insulin/07.webp",
       "lec": "Insulin",
       "n": 7
      }
@@ -41253,12 +41253,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/03.jpg",
+      "src": "files/slides/biochem-insulin/03.webp",
       "lec": "Insulin",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-insulin/04.jpg",
+      "src": "files/slides/biochem-insulin/04.webp",
       "lec": "Insulin",
       "n": 4
      }
@@ -41291,12 +41291,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/09.jpg",
+      "src": "files/slides/biochem-insulin/09.webp",
       "lec": "Insulin",
       "n": 9
      },
      {
-      "src": "files/slides/biochem-insulin/06.jpg",
+      "src": "files/slides/biochem-insulin/06.webp",
       "lec": "Insulin",
       "n": 6
      }
@@ -41328,12 +41328,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/10.jpg",
+      "src": "files/slides/biochem-insulin/10.webp",
       "lec": "Insulin",
       "n": 10
      },
      {
-      "src": "files/slides/biochem-insulin/12.jpg",
+      "src": "files/slides/biochem-insulin/12.webp",
       "lec": "Insulin",
       "n": 12
      }
@@ -41365,12 +41365,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/06.jpg",
+      "src": "files/slides/biochem-steroids/06.webp",
       "lec": "Steroid hormones",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-steroids/14.jpg",
+      "src": "files/slides/biochem-steroids/14.webp",
       "lec": "Steroid hormones",
       "n": 14
      }
@@ -41402,12 +41402,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/38.jpg",
+      "src": "files/slides/biochem-steroids/38.webp",
       "lec": "Steroid hormones",
       "n": 38
      },
      {
-      "src": "files/slides/biochem-steroids/14.jpg",
+      "src": "files/slides/biochem-steroids/14.webp",
       "lec": "Steroid hormones",
       "n": 14
      }
@@ -41440,12 +41440,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/27.jpg",
+      "src": "files/slides/biochem-steroids/27.webp",
       "lec": "Steroid hormones",
       "n": 27
      },
      {
-      "src": "files/slides/biochem-steroids/24.jpg",
+      "src": "files/slides/biochem-steroids/24.webp",
       "lec": "Steroid hormones",
       "n": 24
      }
@@ -41477,7 +41477,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/51.jpg",
+      "src": "files/slides/biochem-steroids/51.webp",
       "lec": "Steroid hormones",
       "n": 51
      }
@@ -41508,7 +41508,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/09.jpg",
+      "src": "files/slides/biochem-steroids/09.webp",
       "lec": "Steroid hormones",
       "n": 9
      }
@@ -41540,12 +41540,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/28.jpg",
+      "src": "files/slides/biochem-steroids/28.webp",
       "lec": "Steroid hormones",
       "n": 28
      },
      {
-      "src": "files/slides/biochem-steroids/63.jpg",
+      "src": "files/slides/biochem-steroids/63.webp",
       "lec": "Steroid hormones",
       "n": 63
      }
@@ -41571,12 +41571,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/55.jpg",
+      "src": "files/slides/biochem-steroids/55.webp",
       "lec": "Steroid hormones",
       "n": 55
      },
      {
-      "src": "files/slides/biochem-steroids/09.jpg",
+      "src": "files/slides/biochem-steroids/09.webp",
       "lec": "Steroid hormones",
       "n": 9
      }
@@ -41607,12 +41607,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/20.jpg",
+      "src": "files/slides/biochem-hepatic/20.webp",
       "lec": "Hepatic exploration",
       "n": 20
      },
      {
-      "src": "files/slides/biochem-hepatic/22.jpg",
+      "src": "files/slides/biochem-hepatic/22.webp",
       "lec": "Hepatic exploration",
       "n": 22
      }
@@ -41638,7 +41638,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/36.jpg",
+      "src": "files/slides/biochem-hepatic/36.webp",
       "lec": "Hepatic exploration",
       "n": 36
      }
@@ -41670,12 +41670,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/40.jpg",
+      "src": "files/slides/biochem-hepatic/40.webp",
       "lec": "Hepatic exploration",
       "n": 40
      },
      {
-      "src": "files/slides/biochem-hepatic/10.jpg",
+      "src": "files/slides/biochem-hepatic/10.webp",
       "lec": "Hepatic exploration",
       "n": 10
      }
@@ -41706,12 +41706,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/28.jpg",
+      "src": "files/slides/biochem-hepatic/28.webp",
       "lec": "Hepatic exploration",
       "n": 28
      },
      {
-      "src": "files/slides/biochem-hepatic/29.jpg",
+      "src": "files/slides/biochem-hepatic/29.webp",
       "lec": "Hepatic exploration",
       "n": 29
      }
@@ -41743,12 +41743,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/20.jpg",
+      "src": "files/slides/biochem-hepatic/20.webp",
       "lec": "Hepatic exploration",
       "n": 20
      },
      {
-      "src": "files/slides/biochem-hepatic/21.jpg",
+      "src": "files/slides/biochem-hepatic/21.webp",
       "lec": "Hepatic exploration",
       "n": 21
      }
@@ -41781,7 +41781,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/15.jpg",
+      "src": "files/slides/biochem-hepatic/15.webp",
       "lec": "Hepatic exploration",
       "n": 15
      }
@@ -41813,12 +41813,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/06.jpg",
+      "src": "files/slides/biochem-cardiac/06.webp",
       "lec": "Cardiac exploration",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-cardiac/07.jpg",
+      "src": "files/slides/biochem-cardiac/07.webp",
       "lec": "Cardiac exploration",
       "n": 7
      }
@@ -41849,7 +41849,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/09.jpg",
+      "src": "files/slides/biochem-cardiac/09.webp",
       "lec": "Cardiac exploration",
       "n": 9
      }
@@ -41881,7 +41881,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/10.jpg",
+      "src": "files/slides/biochem-cardiac/10.webp",
       "lec": "Cardiac exploration",
       "n": 10
      }
@@ -41914,12 +41914,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/11.jpg",
+      "src": "files/slides/biochem-cardiac/11.webp",
       "lec": "Cardiac exploration",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-cardiac/12.jpg",
+      "src": "files/slides/biochem-cardiac/12.webp",
       "lec": "Cardiac exploration",
       "n": 12
      }
@@ -41952,7 +41952,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-renal/10.jpg",
+      "src": "files/slides/biochem-renal/10.webp",
       "lec": "Renal exploration",
       "n": 10
      }
@@ -41985,7 +41985,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-renal/04.jpg",
+      "src": "files/slides/biochem-renal/04.webp",
       "lec": "Renal exploration",
       "n": 4
      }
@@ -42018,12 +42018,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-renal/10.jpg",
+      "src": "files/slides/biochem-renal/10.webp",
       "lec": "Renal exploration",
       "n": 10
      },
      {
-      "src": "files/slides/biochem-renal/24.jpg",
+      "src": "files/slides/biochem-renal/24.webp",
       "lec": "Renal exploration",
       "n": 24
      }
@@ -42055,7 +42055,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-renal/05.jpg",
+      "src": "files/slides/biochem-renal/05.webp",
       "lec": "Renal exploration",
       "n": 5
      }
@@ -42088,12 +42088,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-renal/17.jpg",
+      "src": "files/slides/biochem-renal/17.webp",
       "lec": "Renal exploration",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-renal/18.jpg",
+      "src": "files/slides/biochem-renal/18.webp",
       "lec": "Renal exploration",
       "n": 18
      }
@@ -42126,7 +42126,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-renal/08.jpg",
+      "src": "files/slides/biochem-renal/08.webp",
       "lec": "Renal exploration",
       "n": 8
      }
@@ -42158,12 +42158,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-renal/14.jpg",
+      "src": "files/slides/biochem-renal/14.webp",
       "lec": "Renal exploration",
       "n": 14
      },
      {
-      "src": "files/slides/biochem-renal/13.jpg",
+      "src": "files/slides/biochem-renal/13.webp",
       "lec": "Renal exploration",
       "n": 13
      }
@@ -42204,12 +42204,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Beyond 2 hours, glucose falls and potassium and transaminases rise. Bilirubin breaks down in daylight.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/54.jpg",
+      "src": "files/slides/biochem-preanalytical/54.webp",
       "lec": "Pre-analytical phase",
       "n": 54
      },
      {
-      "src": "files/slides/biochem-preanalytical/56.jpg",
+      "src": "files/slides/biochem-preanalytical/56.webp",
       "lec": "Pre-analytical phase",
       "n": 56
      }
@@ -42242,7 +42242,7 @@ SINA.papers = SINA.papers.concat([
     "why": "A tourniquet close to the puncture point, the turbulence of a syringe and small, distal veins all lyse red cells.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/58.jpg",
+      "src": "files/slides/biochem-preanalytical/58.webp",
       "lec": "Pre-analytical phase",
       "n": 58
      }
@@ -42274,7 +42274,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Lysed red cells release their contents: potassium and intracellular enzymes.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/59.jpg",
+      "src": "files/slides/biochem-preanalytical/59.webp",
       "lec": "Pre-analytical phase",
       "n": 59
      }
@@ -42305,7 +42305,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Creatine kinase, a muscle enzyme, was multiplied by 4 after a jog, which is why 12 hours of rest are advised before sampling.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/33.jpg",
+      "src": "files/slides/biochem-preanalytical/33.webp",
       "lec": "Pre-analytical phase",
       "n": 33
      }
@@ -42339,12 +42339,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Hepatic metabolism speeds up and alkaline phosphatase rises. Proteins fall by haemodilution, and iron and ferritin fall to meet the fetus's needs.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/26.jpg",
+      "src": "files/slides/biochem-preanalytical/26.webp",
       "lec": "Pre-analytical phase",
       "n": 26
      },
      {
-      "src": "files/slides/biochem-preanalytical/27.jpg",
+      "src": "files/slides/biochem-preanalytical/27.webp",
       "lec": "Pre-analytical phase",
       "n": 27
      }
@@ -42376,12 +42376,12 @@ SINA.papers = SINA.papers.concat([
     "why": "The order is dry tube, citrate, clot activator or gel, heparin, then EDTA, to avoid carry-over of additives between tubes.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/43.jpg",
+      "src": "files/slides/biochem-preanalytical/43.webp",
       "lec": "Pre-analytical phase",
       "n": 43
      },
      {
-      "src": "files/slides/biochem-preanalytical/44.jpg",
+      "src": "files/slides/biochem-preanalytical/44.webp",
       "lec": "Pre-analytical phase",
       "n": 44
      }
@@ -42415,17 +42415,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Non-conformities waste about 25% of the sampling equipment budget. Managing them is required by the Moroccan GBEA, which is a law, and by ISO 15189.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/15.jpg",
+      "src": "files/slides/biochem-preanalytical/15.webp",
       "lec": "Pre-analytical phase",
       "n": 15
      },
      {
-      "src": "files/slides/biochem-preanalytical/51.jpg",
+      "src": "files/slides/biochem-preanalytical/51.webp",
       "lec": "Pre-analytical phase",
       "n": 51
      },
      {
-      "src": "files/slides/biochem-preanalytical/52.jpg",
+      "src": "files/slides/biochem-preanalytical/52.webp",
       "lec": "Pre-analytical phase",
       "n": 52
      }
@@ -42458,12 +42458,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Haemolysis releases potassium and intracellular enzymes such as LDH and AST, which is 20 times more concentrated in red cells than in plasma.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/59.jpg",
+      "src": "files/slides/biochem-preanalytical/59.webp",
       "lec": "Pre-analytical phase",
       "n": 59
      },
      {
-      "src": "files/slides/biochem-hepatic/21.jpg",
+      "src": "files/slides/biochem-hepatic/21.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 21
      }
@@ -42496,17 +42496,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Not fasting makes the serum opalescent and raises lipids, pregnancy changes proteins, iron and ALP, and a syringe can lyse red cells.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/27.jpg",
+      "src": "files/slides/biochem-preanalytical/27.webp",
       "lec": "Pre-analytical phase",
       "n": 27
      },
      {
-      "src": "files/slides/biochem-preanalytical/35.jpg",
+      "src": "files/slides/biochem-preanalytical/35.webp",
       "lec": "Pre-analytical phase",
       "n": 35
      },
      {
-      "src": "files/slides/biochem-preanalytical/58.jpg",
+      "src": "files/slides/biochem-preanalytical/58.webp",
       "lec": "Pre-analytical phase",
       "n": 58
      }
@@ -42539,17 +42539,17 @@ SINA.papers = SINA.papers.concat([
     "why": "The pre-analytical phase is complex and causes about 68% of result errors. The clinician writes clinical information and the patient follows precautions.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/16.jpg",
+      "src": "files/slides/biochem-preanalytical/16.webp",
       "lec": "Pre-analytical phase",
       "n": 16
      },
      {
-      "src": "files/slides/biochem-preanalytical/21.jpg",
+      "src": "files/slides/biochem-preanalytical/21.webp",
       "lec": "Pre-analytical phase",
       "n": 21
      },
      {
-      "src": "files/slides/biochem-preanalytical/60.jpg",
+      "src": "files/slides/biochem-preanalytical/60.webp",
       "lec": "Pre-analytical phase",
       "n": 60
      }
@@ -42582,17 +42582,17 @@ SINA.papers = SINA.papers.concat([
     "why": "The tourniquet goes 7 to 10 cm above the site, not too tight, released within 1 minute. Blood is never transferred and tubes are labelled straight after sampling.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/41.jpg",
+      "src": "files/slides/biochem-preanalytical/41.webp",
       "lec": "Pre-analytical phase",
       "n": 41
      },
      {
-      "src": "files/slides/biochem-preanalytical/43.jpg",
+      "src": "files/slides/biochem-preanalytical/43.webp",
       "lec": "Pre-analytical phase",
       "n": 43
      },
      {
-      "src": "files/slides/biochem-preanalytical/50.jpg",
+      "src": "files/slides/biochem-preanalytical/50.webp",
       "lec": "Pre-analytical phase",
       "n": 50
      }
@@ -42626,7 +42626,7 @@ SINA.papers = SINA.papers.concat([
     "why": "A tourniquet too tight, the turbulence of a syringe, and the patient's state, agitation or small veins, lyse red cells.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/58.jpg",
+      "src": "files/slides/biochem-preanalytical/58.webp",
       "lec": "Pre-analytical phase",
       "n": 58
      }
@@ -42658,17 +42658,17 @@ SINA.papers = SINA.papers.concat([
     "why": "The order of tubes and their filling volume must be respected, blood is never transferred, and tubes are labelled straight after sampling.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/43.jpg",
+      "src": "files/slides/biochem-preanalytical/43.webp",
       "lec": "Pre-analytical phase",
       "n": 43
      },
      {
-      "src": "files/slides/biochem-preanalytical/47.jpg",
+      "src": "files/slides/biochem-preanalytical/47.webp",
       "lec": "Pre-analytical phase",
       "n": 47
      },
      {
-      "src": "files/slides/biochem-preanalytical/49.jpg",
+      "src": "files/slides/biochem-preanalytical/49.webp",
       "lec": "Pre-analytical phase",
       "n": 49
      }
@@ -42702,12 +42702,12 @@ SINA.papers = SINA.papers.concat([
     "why": "The stakeholders are the doctor's prescription, the patient, the equipment, the sampling procedure, and the conservation and transport of the sample.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/18.jpg",
+      "src": "files/slides/biochem-preanalytical/18.webp",
       "lec": "Pre-analytical phase",
       "n": 18
      },
      {
-      "src": "files/slides/biochem-preanalytical/19.jpg",
+      "src": "files/slides/biochem-preanalytical/19.webp",
       "lec": "Pre-analytical phase",
       "n": 19
      }
@@ -42741,12 +42741,12 @@ SINA.papers = SINA.papers.concat([
     "why": "The pre-analytical phase covers every step before analysis, causes 68% of result errors, and leads to extra cost and above all risks for the patient.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/16.jpg",
+      "src": "files/slides/biochem-preanalytical/16.webp",
       "lec": "Pre-analytical phase",
       "n": 16
      },
      {
-      "src": "files/slides/biochem-preanalytical/19.jpg",
+      "src": "files/slides/biochem-preanalytical/19.webp",
       "lec": "Pre-analytical phase",
       "n": 19
      }
@@ -42781,17 +42781,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Every pre-analytical step can cause an error: the patient's fasting, pregnancy, equipment that does not meet the norms, the order of tubes and the transport delay.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/19.jpg",
+      "src": "files/slides/biochem-preanalytical/19.webp",
       "lec": "Pre-analytical phase",
       "n": 19
      },
      {
-      "src": "files/slides/biochem-preanalytical/37.jpg",
+      "src": "files/slides/biochem-preanalytical/37.webp",
       "lec": "Pre-analytical phase",
       "n": 37
      },
      {
-      "src": "files/slides/biochem-preanalytical/38.jpg",
+      "src": "files/slides/biochem-preanalytical/38.webp",
       "lec": "Pre-analytical phase",
       "n": 38
      }
@@ -42824,12 +42824,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Sampling uses the opposite arm. If impossible, stop the infusion 2 minutes before, and it is restarted once the sample is taken. The prescription states the infusion and its type.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/28.jpg",
+      "src": "files/slides/biochem-preanalytical/28.webp",
       "lec": "Pre-analytical phase",
       "n": 28
      },
      {
-      "src": "files/slides/biochem-preanalytical/48.jpg",
+      "src": "files/slides/biochem-preanalytical/48.webp",
       "lec": "Pre-analytical phase",
       "n": 48
      }
@@ -42860,17 +42860,17 @@ SINA.papers = SINA.papers.concat([
     "why": "The filling volume keeps the additive-to-blood ratio right, as 1 volume of citrate to 4 of blood.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/41.jpg",
+      "src": "files/slides/biochem-preanalytical/41.webp",
       "lec": "Pre-analytical phase",
       "n": 41
      },
      {
-      "src": "files/slides/biochem-preanalytical/47.jpg",
+      "src": "files/slides/biochem-preanalytical/47.webp",
       "lec": "Pre-analytical phase",
       "n": 47
      },
      {
-      "src": "files/slides/biochem-preanalytical/49.jpg",
+      "src": "files/slides/biochem-preanalytical/49.webp",
       "lec": "Pre-analytical phase",
       "n": 49
      }
@@ -42902,17 +42902,17 @@ SINA.papers = SINA.papers.concat([
     "why": "The pre-analytical phase includes every step before the analysis, from the prescription to transport. It is complex.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/12.jpg",
+      "src": "files/slides/biochem-preanalytical/12.webp",
       "lec": "Pre-analytical phase",
       "n": 12
      },
      {
-      "src": "files/slides/biochem-preanalytical/16.jpg",
+      "src": "files/slides/biochem-preanalytical/16.webp",
       "lec": "Pre-analytical phase",
       "n": 16
      },
      {
-      "src": "files/slides/biochem-preanalytical/17.jpg",
+      "src": "files/slides/biochem-preanalytical/17.webp",
       "lec": "Pre-analytical phase",
       "n": 17
      }
@@ -42946,7 +42946,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Haemolysis comes from the tourniquet, the syringe, the patient's state and long transport or storage times.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/58.jpg",
+      "src": "files/slides/biochem-preanalytical/58.webp",
       "lec": "Pre-analytical phase",
       "n": 58
      }
@@ -42980,17 +42980,17 @@ SINA.papers = SINA.papers.concat([
     "why": "The patient is informed of precautions, tubes travel upright, are kept cool if analysis is delayed and protected from light for bilirubin.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/54.jpg",
+      "src": "files/slides/biochem-preanalytical/54.webp",
       "lec": "Pre-analytical phase",
       "n": 54
      },
      {
-      "src": "files/slides/biochem-preanalytical/55.jpg",
+      "src": "files/slides/biochem-preanalytical/55.webp",
       "lec": "Pre-analytical phase",
       "n": 55
      },
      {
-      "src": "files/slides/biochem-preanalytical/56.jpg",
+      "src": "files/slides/biochem-preanalytical/56.webp",
       "lec": "Pre-analytical phase",
       "n": 56
      }
@@ -43024,22 +43024,22 @@ SINA.papers = SINA.papers.concat([
     "why": "Cortisol and other hormones follow a day-night rhythm, pregnancy changes several parameters, posture changes proteins and calcium, and stress releases prolactin, adrenaline and cortisol.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/23.jpg",
+      "src": "files/slides/biochem-preanalytical/23.webp",
       "lec": "Pre-analytical phase",
       "n": 23
      },
      {
-      "src": "files/slides/biochem-preanalytical/27.jpg",
+      "src": "files/slides/biochem-preanalytical/27.webp",
       "lec": "Pre-analytical phase",
       "n": 27
      },
      {
-      "src": "files/slides/biochem-preanalytical/30.jpg",
+      "src": "files/slides/biochem-preanalytical/30.webp",
       "lec": "Pre-analytical phase",
       "n": 30
      },
      {
-      "src": "files/slides/biochem-preanalytical/36.jpg",
+      "src": "files/slides/biochem-preanalytical/36.webp",
       "lec": "Pre-analytical phase",
       "n": 36
      }
@@ -43072,7 +43072,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Managing non-conformities is required by the Moroccan GBEA and by ISO 15189. The laboratory sets acceptance and rejection criteria.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/52.jpg",
+      "src": "files/slides/biochem-preanalytical/52.webp",
       "lec": "Pre-analytical phase",
       "n": 52
      }
@@ -43105,17 +43105,17 @@ SINA.papers = SINA.papers.concat([
     "why": "The tourniquet is released within 1 minute, tubes follow a precise order and are labelled straight after sampling.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/41.jpg",
+      "src": "files/slides/biochem-preanalytical/41.webp",
       "lec": "Pre-analytical phase",
       "n": 41
      },
      {
-      "src": "files/slides/biochem-preanalytical/43.jpg",
+      "src": "files/slides/biochem-preanalytical/43.webp",
       "lec": "Pre-analytical phase",
       "n": 43
      },
      {
-      "src": "files/slides/biochem-preanalytical/50.jpg",
+      "src": "files/slides/biochem-preanalytical/50.webp",
       "lec": "Pre-analytical phase",
       "n": 50
      }
@@ -43149,12 +43149,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Sampling uses the opposite arm. The infusion is stopped only for the sample, and the request states that the patient is infused and with what.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/28.jpg",
+      "src": "files/slides/biochem-preanalytical/28.webp",
       "lec": "Pre-analytical phase",
       "n": 28
      },
      {
-      "src": "files/slides/biochem-preanalytical/48.jpg",
+      "src": "files/slides/biochem-preanalytical/48.webp",
       "lec": "Pre-analytical phase",
       "n": 48
      }
@@ -43187,7 +43187,7 @@ SINA.papers = SINA.papers.concat([
     "why": "The syringe, small veins and an agitated patient lyse red cells.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/58.jpg",
+      "src": "files/slides/biochem-preanalytical/58.webp",
       "lec": "Pre-analytical phase",
       "n": 58
      }
@@ -43219,17 +43219,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Tubes follow a precise order and are labelled straight after sampling.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/41.jpg",
+      "src": "files/slides/biochem-preanalytical/41.webp",
       "lec": "Pre-analytical phase",
       "n": 41
      },
      {
-      "src": "files/slides/biochem-preanalytical/43.jpg",
+      "src": "files/slides/biochem-preanalytical/43.webp",
       "lec": "Pre-analytical phase",
       "n": 43
      },
      {
-      "src": "files/slides/biochem-preanalytical/50.jpg",
+      "src": "files/slides/biochem-preanalytical/50.webp",
       "lec": "Pre-analytical phase",
       "n": 50
      }
@@ -43262,12 +43262,12 @@ SINA.papers = SINA.papers.concat([
     "why": "The infusion is stopped only for the sample, and the request states that the patient is infused and with what.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/28.jpg",
+      "src": "files/slides/biochem-preanalytical/28.webp",
       "lec": "Pre-analytical phase",
       "n": 28
      },
      {
-      "src": "files/slides/biochem-preanalytical/48.jpg",
+      "src": "files/slides/biochem-preanalytical/48.webp",
       "lec": "Pre-analytical phase",
       "n": 48
      }
@@ -43301,7 +43301,7 @@ SINA.papers = SINA.papers.concat([
     "why": "The syringe, small veins, an agitated patient and long transport all lead to haemolysis.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/58.jpg",
+      "src": "files/slides/biochem-preanalytical/58.webp",
       "lec": "Pre-analytical phase",
       "n": 58
      }
@@ -43335,17 +43335,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Equipment is used within its conditions and limits, blood is never transferred, the filling volume is respected and the sample is checked against the prescription.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/39.jpg",
+      "src": "files/slides/biochem-preanalytical/39.webp",
       "lec": "Pre-analytical phase",
       "n": 39
      },
      {
-      "src": "files/slides/biochem-preanalytical/49.jpg",
+      "src": "files/slides/biochem-preanalytical/49.webp",
       "lec": "Pre-analytical phase",
       "n": 49
      },
      {
-      "src": "files/slides/biochem-preanalytical/50.jpg",
+      "src": "files/slides/biochem-preanalytical/50.webp",
       "lec": "Pre-analytical phase",
       "n": 50
      }
@@ -43378,12 +43378,12 @@ SINA.papers = SINA.papers.concat([
     "why": "The order is dry tube, citrate, clot activator or gel, heparin, then EDTA, to avoid carry-over of additives.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/43.jpg",
+      "src": "files/slides/biochem-preanalytical/43.webp",
       "lec": "Pre-analytical phase",
       "n": 43
      },
      {
-      "src": "files/slides/biochem-preanalytical/44.jpg",
+      "src": "files/slides/biochem-preanalytical/44.webp",
       "lec": "Pre-analytical phase",
       "n": 44
      }
@@ -43418,22 +43418,22 @@ SINA.papers = SINA.papers.concat([
     "why": "Equipment, transport delay, tube position, temperature and light all act on the sample before analysis.",
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/38.jpg",
+      "src": "files/slides/biochem-preanalytical/38.webp",
       "lec": "Pre-analytical phase",
       "n": 38
      },
      {
-      "src": "files/slides/biochem-preanalytical/54.jpg",
+      "src": "files/slides/biochem-preanalytical/54.webp",
       "lec": "Pre-analytical phase",
       "n": 54
      },
      {
-      "src": "files/slides/biochem-preanalytical/55.jpg",
+      "src": "files/slides/biochem-preanalytical/55.webp",
       "lec": "Pre-analytical phase",
       "n": 55
      },
      {
-      "src": "files/slides/biochem-preanalytical/56.jpg",
+      "src": "files/slides/biochem-preanalytical/56.webp",
       "lec": "Pre-analytical phase",
       "n": 56
      }
@@ -43474,12 +43474,12 @@ SINA.papers = SINA.papers.concat([
     "why": "FT4 is high, so this is hyperthyroidism. TSH is collapsed by the feedback of the excess hormone, so the problem is in the thyroid itself.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/17.jpg",
+      "src": "files/slides/biochem-thyroid/17.webp",
       "lec": "Thyroid hormones",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-thyroid/36.jpg",
+      "src": "files/slides/biochem-thyroid/36.webp",
       "lec": "Thyroid hormones",
       "n": 36
      }
@@ -43510,12 +43510,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Graves' disease is the most common hyperthyroidism, mainly in postmenopausal women, autoimmune, with proptosis and tremor.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/26.jpg",
+      "src": "files/slides/biochem-thyroid/26.webp",
       "lec": "Thyroid hormones",
       "n": 26
      },
      {
-      "src": "files/slides/biochem-thyroid/30.jpg",
+      "src": "files/slides/biochem-thyroid/30.webp",
       "lec": "Thyroid hormones",
       "n": 30
      }
@@ -43546,12 +43546,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Graves' disease is caused by antibodies that stimulate the TSH receptor, so measuring them confirms the diagnosis.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/30.jpg",
+      "src": "files/slides/biochem-thyroid/30.webp",
       "lec": "Thyroid hormones",
       "n": 30
      },
      {
-      "src": "files/slides/biochem-thyroid/36.jpg",
+      "src": "files/slides/biochem-thyroid/36.webp",
       "lec": "Thyroid hormones",
       "n": 36
      }
@@ -43582,7 +43582,7 @@ SINA.papers = SINA.papers.concat([
     "why": "High thyroid hormone levels exert negative feedback on the hypothalamus and pituitary, so TSH collapses.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/17.jpg",
+      "src": "files/slides/biochem-thyroid/17.webp",
       "lec": "Thyroid hormones",
       "n": 17
      }
@@ -43615,17 +43615,17 @@ SINA.papers = SINA.papers.concat([
     "why": "T4 makes up 90% of secretion. It circulates bound to proteins, and its small free fraction is the active one.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/12.jpg",
+      "src": "files/slides/biochem-thyroid/12.webp",
       "lec": "Thyroid hormones",
       "n": 12
      },
      {
-      "src": "files/slides/biochem-thyroid/13.jpg",
+      "src": "files/slides/biochem-thyroid/13.webp",
       "lec": "Thyroid hormones",
       "n": 13
      },
      {
-      "src": "files/slides/biochem-thyroid/16.jpg",
+      "src": "files/slides/biochem-thyroid/16.webp",
       "lec": "Thyroid hormones",
       "n": 16
      }
@@ -43657,12 +43657,12 @@ SINA.papers = SINA.papers.concat([
     "why": "A fall in T4 raises TRH and TSH. TSH, from the anterior pituitary, activates every step from iodine uptake to secretion.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/17.jpg",
+      "src": "files/slides/biochem-thyroid/17.webp",
       "lec": "Thyroid hormones",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-thyroid/18.jpg",
+      "src": "files/slides/biochem-thyroid/18.webp",
       "lec": "Thyroid hormones",
       "n": 18
      }
@@ -43695,7 +43695,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Congenital agenesis or ectopia of the thyroid in fetal life deprives the developing nervous system of thyroid hormone, causing cretinism and dwarfism.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/35.jpg",
+      "src": "files/slides/biochem-thyroid/35.webp",
       "lec": "Thyroid hormones",
       "n": 35
      }
@@ -43727,7 +43727,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Cretinism is congenital: agenesis or ectopia of the thyroid during fetal life.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/35.jpg",
+      "src": "files/slides/biochem-thyroid/35.webp",
       "lec": "Thyroid hormones",
       "n": 35
      }
@@ -43759,7 +43759,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Cretinism is congenital: agenesis or ectopia of the thyroid during fetal life.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/35.jpg",
+      "src": "files/slides/biochem-thyroid/35.webp",
       "lec": "Thyroid hormones",
       "n": 35
      }
@@ -43792,7 +43792,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Hashimoto's thyroiditis is autoimmune, with antibodies against thyroglobulin, microsomes and peroxidase.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/34.jpg",
+      "src": "files/slides/biochem-thyroid/34.webp",
       "lec": "Thyroid hormones",
       "n": 34
      }
@@ -43825,7 +43825,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Hashimoto's thyroiditis is autoimmune, with antibodies against thyroglobulin, microsomes and peroxidase.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/34.jpg",
+      "src": "files/slides/biochem-thyroid/34.webp",
       "lec": "Thyroid hormones",
       "n": 34
      }
@@ -43858,12 +43858,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Autoimmune thyroiditis is confirmed by anti-thyroglobulin, anti-microsomal and anti-peroxidase antibodies.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/34.jpg",
+      "src": "files/slides/biochem-thyroid/34.webp",
       "lec": "Thyroid hormones",
       "n": 34
      },
      {
-      "src": "files/slides/biochem-thyroid/36.jpg",
+      "src": "files/slides/biochem-thyroid/36.webp",
       "lec": "Thyroid hormones",
       "n": 36
      }
@@ -43895,17 +43895,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Graves' disease comes from anti-TSH receptor antibodies, Hashimoto from anti-thyroglobulin, anti-microsomal and anti-TPO antibodies, and pregnancy hyperthyroidism from a TSH receptor that binds hCG.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/30.jpg",
+      "src": "files/slides/biochem-thyroid/30.webp",
       "lec": "Thyroid hormones",
       "n": 30
      },
      {
-      "src": "files/slides/biochem-thyroid/31.jpg",
+      "src": "files/slides/biochem-thyroid/31.webp",
       "lec": "Thyroid hormones",
       "n": 31
      },
      {
-      "src": "files/slides/biochem-thyroid/34.jpg",
+      "src": "files/slides/biochem-thyroid/34.webp",
       "lec": "Thyroid hormones",
       "n": 34
      }
@@ -43936,7 +43936,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Antibodies shaped like TSH bind and continuously stimulate the TSH receptor.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/30.jpg",
+      "src": "files/slides/biochem-thyroid/30.webp",
       "lec": "Thyroid hormones",
       "n": 30
      }
@@ -43968,7 +43968,7 @@ SINA.papers = SINA.papers.concat([
     "why": "A mutated TSH receptor also binds hCG, which rises in pregnancy. When hCG falls at the end of pregnancy, the hyperthyroidism disappears.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/31.jpg",
+      "src": "files/slides/biochem-thyroid/31.webp",
       "lec": "Thyroid hormones",
       "n": 31
      }
@@ -44002,17 +44002,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Thyroid hormones bind transport proteins straight after secretion, and only the small free fraction is active and diagnostic. T3 binds peripheral and nuclear receptors with very high affinity.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/13.jpg",
+      "src": "files/slides/biochem-thyroid/13.webp",
       "lec": "Thyroid hormones",
       "n": 13
      },
      {
-      "src": "files/slides/biochem-thyroid/14.jpg",
+      "src": "files/slides/biochem-thyroid/14.webp",
       "lec": "Thyroid hormones",
       "n": 14
      },
      {
-      "src": "files/slides/biochem-thyroid/16.jpg",
+      "src": "files/slides/biochem-thyroid/16.webp",
       "lec": "Thyroid hormones",
       "n": 16
      }
@@ -44045,17 +44045,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Hormones bind proteins at secretion and only the free fraction acts. T3 binds nuclear receptors and drives gene transcription.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/13.jpg",
+      "src": "files/slides/biochem-thyroid/13.webp",
       "lec": "Thyroid hormones",
       "n": 13
      },
      {
-      "src": "files/slides/biochem-thyroid/14.jpg",
+      "src": "files/slides/biochem-thyroid/14.webp",
       "lec": "Thyroid hormones",
       "n": 14
      },
      {
-      "src": "files/slides/biochem-thyroid/16.jpg",
+      "src": "files/slides/biochem-thyroid/16.webp",
       "lec": "Thyroid hormones",
       "n": 16
      }
@@ -44088,17 +44088,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Thyroglobulin is stored in the colloid, its tyrosines are iodinated by TPO, and deiodinase recycles the iodine of MIT and DIT.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/08.jpg",
+      "src": "files/slides/biochem-thyroid/08.webp",
       "lec": "Thyroid hormones",
       "n": 8
      },
      {
-      "src": "files/slides/biochem-thyroid/09.jpg",
+      "src": "files/slides/biochem-thyroid/09.webp",
       "lec": "Thyroid hormones",
       "n": 9
      },
      {
-      "src": "files/slides/biochem-thyroid/11.jpg",
+      "src": "files/slides/biochem-thyroid/11.webp",
       "lec": "Thyroid hormones",
       "n": 11
      }
@@ -44131,17 +44131,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Thyroglobulin is stored in the colloid, its tyrosines are iodinated, and deiodinase recycles iodine from MIT and DIT inside the thyrocyte.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/08.jpg",
+      "src": "files/slides/biochem-thyroid/08.webp",
       "lec": "Thyroid hormones",
       "n": 8
      },
      {
-      "src": "files/slides/biochem-thyroid/09.jpg",
+      "src": "files/slides/biochem-thyroid/09.webp",
       "lec": "Thyroid hormones",
       "n": 9
      },
      {
-      "src": "files/slides/biochem-thyroid/11.jpg",
+      "src": "files/slides/biochem-thyroid/11.webp",
       "lec": "Thyroid hormones",
       "n": 11
      }
@@ -44174,17 +44174,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Iodide is taken up and activated by TPO, thyroglobulin is iodinated, then taken back by endocytosis into lysosomes that free T3 and T4.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/06.jpg",
+      "src": "files/slides/biochem-thyroid/06.webp",
       "lec": "Thyroid hormones",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-thyroid/09.jpg",
+      "src": "files/slides/biochem-thyroid/09.webp",
       "lec": "Thyroid hormones",
       "n": 9
      },
      {
-      "src": "files/slides/biochem-thyroid/11.jpg",
+      "src": "files/slides/biochem-thyroid/11.webp",
       "lec": "Thyroid hormones",
       "n": 11
      }
@@ -44218,17 +44218,17 @@ SINA.papers = SINA.papers.concat([
     "why": "TPO binds iodine to the tyrosines of thyroglobulin, forming MIT and DIT, then couples them into T3 and T4 while still on thyroglobulin.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/07.jpg",
+      "src": "files/slides/biochem-thyroid/07.webp",
       "lec": "Thyroid hormones",
       "n": 7
      },
      {
-      "src": "files/slides/biochem-thyroid/09.jpg",
+      "src": "files/slides/biochem-thyroid/09.webp",
       "lec": "Thyroid hormones",
       "n": 9
      },
      {
-      "src": "files/slides/biochem-thyroid/10.jpg",
+      "src": "files/slides/biochem-thyroid/10.webp",
       "lec": "Thyroid hormones",
       "n": 10
      }
@@ -44262,17 +44262,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Thyroid hormones raise heat production and basal metabolism, drive gene transcription through T3 nuclear receptors and act with GH on bone.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/16.jpg",
+      "src": "files/slides/biochem-thyroid/16.webp",
       "lec": "Thyroid hormones",
       "n": 16
      },
      {
-      "src": "files/slides/biochem-thyroid/23.jpg",
+      "src": "files/slides/biochem-thyroid/23.webp",
       "lec": "Thyroid hormones",
       "n": 23
      },
      {
-      "src": "files/slides/biochem-thyroid/24.jpg",
+      "src": "files/slides/biochem-thyroid/24.webp",
       "lec": "Thyroid hormones",
       "n": 24
      }
@@ -44306,22 +44306,22 @@ SINA.papers = SINA.papers.concat([
     "why": "Thyroid hormones produce heat, act on genes at the cellular level, raise vascular adrenergic receptors and are essential for the development of all cells.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/16.jpg",
+      "src": "files/slides/biochem-thyroid/16.webp",
       "lec": "Thyroid hormones",
       "n": 16
      },
      {
-      "src": "files/slides/biochem-thyroid/22.jpg",
+      "src": "files/slides/biochem-thyroid/22.webp",
       "lec": "Thyroid hormones",
       "n": 22
      },
      {
-      "src": "files/slides/biochem-thyroid/23.jpg",
+      "src": "files/slides/biochem-thyroid/23.webp",
       "lec": "Thyroid hormones",
       "n": 23
      },
      {
-      "src": "files/slides/biochem-thyroid/24.jpg",
+      "src": "files/slides/biochem-thyroid/24.webp",
       "lec": "Thyroid hormones",
       "n": 24
      }
@@ -44356,17 +44356,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Thyroid hormones act on bone with GH, on neural development, on reproduction, on vascular adrenergic receptors, stabilising blood pressure, and on basal metabolism.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/22.jpg",
+      "src": "files/slides/biochem-thyroid/22.webp",
       "lec": "Thyroid hormones",
       "n": 22
      },
      {
-      "src": "files/slides/biochem-thyroid/23.jpg",
+      "src": "files/slides/biochem-thyroid/23.webp",
       "lec": "Thyroid hormones",
       "n": 23
      },
      {
-      "src": "files/slides/biochem-thyroid/24.jpg",
+      "src": "files/slides/biochem-thyroid/24.webp",
       "lec": "Thyroid hormones",
       "n": 24
      }
@@ -44400,17 +44400,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Thyroid hormones act on bone, nervous system, reproduction and basal metabolism, and stabilise blood pressure.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/22.jpg",
+      "src": "files/slides/biochem-thyroid/22.webp",
       "lec": "Thyroid hormones",
       "n": 22
      },
      {
-      "src": "files/slides/biochem-thyroid/23.jpg",
+      "src": "files/slides/biochem-thyroid/23.webp",
       "lec": "Thyroid hormones",
       "n": 23
      },
      {
-      "src": "files/slides/biochem-thyroid/24.jpg",
+      "src": "files/slides/biochem-thyroid/24.webp",
       "lec": "Thyroid hormones",
       "n": 24
      }
@@ -44441,7 +44441,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Iodine binds the tyrosines of thyroglobulin, forming MIT and DIT.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/09.jpg",
+      "src": "files/slides/biochem-thyroid/09.webp",
       "lec": "Thyroid hormones",
       "n": 9
      }
@@ -44472,7 +44472,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Thyroid peroxidase oxidises iodide into active iodine and binds it to thyroglobulin.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/06.jpg",
+      "src": "files/slides/biochem-thyroid/06.webp",
       "lec": "Thyroid hormones",
       "n": 6
      }
@@ -44504,12 +44504,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Only T3, T4 and inactive reverse T3 are secreted, and only T3 and T4 have a hormonal action.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/11.jpg",
+      "src": "files/slides/biochem-thyroid/11.webp",
       "lec": "Thyroid hormones",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-thyroid/12.jpg",
+      "src": "files/slides/biochem-thyroid/12.webp",
       "lec": "Thyroid hormones",
       "n": 12
      }
@@ -44543,12 +44543,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Iodide from food is taken up actively, oxidised by TPO into active iodine and bound to the tyrosines of thyroglobulin.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/06.jpg",
+      "src": "files/slides/biochem-thyroid/06.webp",
       "lec": "Thyroid hormones",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-thyroid/09.jpg",
+      "src": "files/slides/biochem-thyroid/09.webp",
       "lec": "Thyroid hormones",
       "n": 9
      }
@@ -44582,17 +44582,17 @@ SINA.papers = SINA.papers.concat([
     "why": "T4 is 90% of secretion, circulates bound to proteins, and is converted to active T3 in peripheral cells by deiodinase.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/12.jpg",
+      "src": "files/slides/biochem-thyroid/12.webp",
       "lec": "Thyroid hormones",
       "n": 12
      },
      {
-      "src": "files/slides/biochem-thyroid/13.jpg",
+      "src": "files/slides/biochem-thyroid/13.webp",
       "lec": "Thyroid hormones",
       "n": 13
      },
      {
-      "src": "files/slides/biochem-thyroid/16.jpg",
+      "src": "files/slides/biochem-thyroid/16.webp",
       "lec": "Thyroid hormones",
       "n": 16
      }
@@ -44624,7 +44624,7 @@ SINA.papers = SINA.papers.concat([
     "why": "FT4 makes the positive diagnosis of hyper- or hypothyroidism and ultrasensitive TSH locates the problem centrally or peripherally.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/36.jpg",
+      "src": "files/slides/biochem-thyroid/36.webp",
       "lec": "Thyroid hormones",
       "n": 36
      }
@@ -44658,12 +44658,12 @@ SINA.papers = SINA.papers.concat([
     "why": "TSH is an anterior pituitary glycoprotein with a shared alpha chain and a specific beta chain. It binds thyrocyte receptors and activates every step of synthesis. Its receptor signals through adenylate cyclase and phospholipase C, which is not in this year's lecture.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/17.jpg",
+      "src": "files/slides/biochem-thyroid/17.webp",
       "lec": "Thyroid hormones",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-thyroid/18.jpg",
+      "src": "files/slides/biochem-thyroid/18.webp",
       "lec": "Thyroid hormones",
       "n": 18
      }
@@ -44695,12 +44695,12 @@ SINA.papers = SINA.papers.concat([
     "why": "The hypothalamus releases the releasing hormones CRF, TRH and GnRH, and the pituitary answers with the stimulins.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/17.jpg",
+      "src": "files/slides/biochem-thyroid/17.webp",
       "lec": "Thyroid hormones",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-steroids/49.jpg",
+      "src": "files/slides/biochem-steroids/49.webp",
       "lec": "Steroid hormones",
       "n": 49
      }
@@ -44734,12 +44734,12 @@ SINA.papers = SINA.papers.concat([
     "why": "The anterior pituitary secretes the stimulins ACTH, TSH, FSH and LH in response to hypothalamic releasing hormones.",
     "slides": [
      {
-      "src": "files/slides/biochem-thyroid/18.jpg",
+      "src": "files/slides/biochem-thyroid/18.webp",
       "lec": "Thyroid hormones",
       "n": 18
      },
      {
-      "src": "files/slides/biochem-steroids/51.jpg",
+      "src": "files/slides/biochem-steroids/51.webp",
       "lec": "Steroid hormones",
       "n": 51
      }
@@ -44772,12 +44772,12 @@ SINA.papers = SINA.papers.concat([
     "why": "The anterior pituitary secretes ACTH, TSH, FSH and LH. TRH and GnRH are hypothalamic.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/49.jpg",
+      "src": "files/slides/biochem-steroids/49.webp",
       "lec": "Steroid hormones",
       "n": 49
      },
      {
-      "src": "files/slides/biochem-steroids/51.jpg",
+      "src": "files/slides/biochem-steroids/51.webp",
       "lec": "Steroid hormones",
       "n": 51
      }
@@ -44820,12 +44820,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Cortisol, aldosterone, testosterone, oestradiol and progesterone are steroid hormones. Cholesterol and pregnenolone are their precursors.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/03.jpg",
+      "src": "files/slides/biochem-steroids/03.webp",
       "lec": "Steroid hormones",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-steroids/04.jpg",
+      "src": "files/slides/biochem-steroids/04.webp",
       "lec": "Steroid hormones",
       "n": 4
      }
@@ -44859,22 +44859,22 @@ SINA.papers = SINA.papers.concat([
     "why": "In the 1st trimester the corpus luteum makes oestrogen under hCG. Aldosterone acts on the distal tubule. The three cortical zones make different steroids. Oestrogens come only from androgens.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/07.jpg",
+      "src": "files/slides/biochem-steroids/07.webp",
       "lec": "Steroid hormones",
       "n": 7
      },
      {
-      "src": "files/slides/biochem-steroids/36.jpg",
+      "src": "files/slides/biochem-steroids/36.webp",
       "lec": "Steroid hormones",
       "n": 36
      },
      {
-      "src": "files/slides/biochem-steroids/39.jpg",
+      "src": "files/slides/biochem-steroids/39.webp",
       "lec": "Steroid hormones",
       "n": 39
      },
      {
-      "src": "files/slides/biochem-steroids/44.jpg",
+      "src": "files/slides/biochem-steroids/44.webp",
       "lec": "Steroid hormones",
       "n": 44
      }
@@ -44905,12 +44905,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Primary amenorrhoea and virilisation in a girl, baby boys lost to salt-wasting crises and an adrenal mass point to congenital adrenal hyperplasia from 21-hydroxylase deficiency.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/27.jpg",
+      "src": "files/slides/biochem-steroids/27.webp",
       "lec": "Steroid hormones",
       "n": 27
      },
      {
-      "src": "files/slides/biochem-steroids/28.jpg",
+      "src": "files/slides/biochem-steroids/28.webp",
       "lec": "Steroid hormones",
       "n": 28
      }
@@ -44941,7 +44941,7 @@ SINA.papers = SINA.papers.concat([
     "why": "21-hydroxylase deficiency blocks the pathway, so 17-hydroxyprogesterone accumulates and is diverted into DHEA and androgens.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/26.jpg",
+      "src": "files/slides/biochem-steroids/26.webp",
       "lec": "Steroid hormones",
       "n": 26
      }
@@ -44975,17 +44975,17 @@ SINA.papers = SINA.papers.concat([
     "why": "All steroids come from cholesterol through pregnenolone, in the adrenal cortex, the gonads and the placenta.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/03.jpg",
+      "src": "files/slides/biochem-steroids/03.webp",
       "lec": "Steroid hormones",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-steroids/06.jpg",
+      "src": "files/slides/biochem-steroids/06.webp",
       "lec": "Steroid hormones",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-steroids/19.jpg",
+      "src": "files/slides/biochem-steroids/19.webp",
       "lec": "Steroid hormones",
       "n": 19
      }
@@ -45019,12 +45019,12 @@ SINA.papers = SINA.papers.concat([
     "why": "In the uterus progesterone prepares implantation and calms smooth muscle in pregnancy. In the breast it is anti-oestrogenic and opposes lactogenesis. It brakes GnRH and LH.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/47.jpg",
+      "src": "files/slides/biochem-steroids/47.webp",
       "lec": "Steroid hormones",
       "n": 47
      },
      {
-      "src": "files/slides/biochem-steroids/55.jpg",
+      "src": "files/slides/biochem-steroids/55.webp",
       "lec": "Steroid hormones",
       "n": 55
      }
@@ -45058,12 +45058,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Cortisol and aldosterone fall and DHEA rises. Girls are born with ambiguous genitalia and dehydration crises resist rehydration.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/28.jpg",
+      "src": "files/slides/biochem-steroids/28.webp",
       "lec": "Steroid hormones",
       "n": 28
      },
      {
-      "src": "files/slides/biochem-steroids/63.jpg",
+      "src": "files/slides/biochem-steroids/63.webp",
       "lec": "Steroid hormones",
       "n": 63
      }
@@ -45123,17 +45123,17 @@ SINA.papers = SINA.papers.concat([
     "why": "The steroidogenic organs are the adrenal cortex, the gonads and the placenta.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/06.jpg",
+      "src": "files/slides/biochem-steroids/06.webp",
       "lec": "Steroid hormones",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-steroids/08.jpg",
+      "src": "files/slides/biochem-steroids/08.webp",
       "lec": "Steroid hormones",
       "n": 8
      },
      {
-      "src": "files/slides/biochem-steroids/14.jpg",
+      "src": "files/slides/biochem-steroids/14.webp",
       "lec": "Steroid hormones",
       "n": 14
      }
@@ -45166,17 +45166,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Glucocorticoids follow the 17alpha-hydroxypregnenolone pathway. Leydig cells make testosterone from progesterone and androstenedione, not DHEA. The key printed in the copy left out the androgen statement, but the lecture and the 2023 official key count it right.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/13.jpg",
+      "src": "files/slides/biochem-steroids/13.webp",
       "lec": "Steroid hormones",
       "n": 13
      },
      {
-      "src": "files/slides/biochem-steroids/22.jpg",
+      "src": "files/slides/biochem-steroids/22.webp",
       "lec": "Steroid hormones",
       "n": 22
      },
      {
-      "src": "files/slides/biochem-steroids/36.jpg",
+      "src": "files/slides/biochem-steroids/36.webp",
       "lec": "Steroid hormones",
       "n": 36
      }
@@ -45208,12 +45208,12 @@ SINA.papers = SINA.papers.concat([
     "why": "11beta-hydroxylase gives cortisol and corticosterone, on the way to aldosterone.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/24.jpg",
+      "src": "files/slides/biochem-steroids/24.webp",
       "lec": "Steroid hormones",
       "n": 24
      },
      {
-      "src": "files/slides/biochem-steroids/30.jpg",
+      "src": "files/slides/biochem-steroids/30.webp",
       "lec": "Steroid hormones",
       "n": 30
      }
@@ -45246,22 +45246,22 @@ SINA.papers = SINA.papers.concat([
     "why": "Cortisol is anti-inflammatory and needed for fetal surfactant. When its synthesis is blocked, ACTH rises and causes the virilising adrenal tumour.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/24.jpg",
+      "src": "files/slides/biochem-steroids/24.webp",
       "lec": "Steroid hormones",
       "n": 24
      },
      {
-      "src": "files/slides/biochem-steroids/27.jpg",
+      "src": "files/slides/biochem-steroids/27.webp",
       "lec": "Steroid hormones",
       "n": 27
      },
      {
-      "src": "files/slides/biochem-steroids/42.jpg",
+      "src": "files/slides/biochem-steroids/42.webp",
       "lec": "Steroid hormones",
       "n": 42
      },
      {
-      "src": "files/slides/biochem-steroids/43.jpg",
+      "src": "files/slides/biochem-steroids/43.webp",
       "lec": "Steroid hormones",
       "n": 43
      }
@@ -45295,12 +45295,12 @@ SINA.papers = SINA.papers.concat([
     "why": "The main steroid hormones are cortisol, aldosterone, testosterone, oestradiol and progesterone. Pregnenolone is their precursor, as the 2023 official key counts it.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/03.jpg",
+      "src": "files/slides/biochem-steroids/03.webp",
       "lec": "Steroid hormones",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-steroids/04.jpg",
+      "src": "files/slides/biochem-steroids/04.webp",
       "lec": "Steroid hormones",
       "n": 4
      }
@@ -45333,12 +45333,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Theca cells make androgens and granulosa cells turn them into oestradiol, each with its own enzymes.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/05.jpg",
+      "src": "files/slides/biochem-steroids/05.webp",
       "lec": "Steroid hormones",
       "n": 5
      },
      {
-      "src": "files/slides/biochem-steroids/10.jpg",
+      "src": "files/slides/biochem-steroids/10.webp",
       "lec": "Steroid hormones",
       "n": 10
      }
@@ -45371,7 +45371,7 @@ SINA.papers = SINA.papers.concat([
     "why": "In Addison's disease cortisol and aldosterone fall, potassium rises and ACTH and MSH rise. Their urinary metabolites fall with them.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/58.jpg",
+      "src": "files/slides/biochem-steroids/58.webp",
       "lec": "Steroid hormones",
       "n": 58
      }
@@ -45404,12 +45404,12 @@ SINA.papers = SINA.papers.concat([
     "why": "LH gives progesterone, FSH oestrogens, and ACTH cortisol and adrenal androgens. Aldosterone follows blood volume through the renin-angiotensin system.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/52.jpg",
+      "src": "files/slides/biochem-steroids/52.webp",
       "lec": "Steroid hormones",
       "n": 52
      },
      {
-      "src": "files/slides/biochem-steroids/54.jpg",
+      "src": "files/slides/biochem-steroids/54.webp",
       "lec": "Steroid hormones",
       "n": 54
      }
@@ -45443,12 +45443,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Cortisol, aldosterone, oestradiol and testosterone are steroid hormones derived from cholesterol.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/03.jpg",
+      "src": "files/slides/biochem-steroids/03.webp",
       "lec": "Steroid hormones",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-steroids/04.jpg",
+      "src": "files/slides/biochem-steroids/04.webp",
       "lec": "Steroid hormones",
       "n": 4
      }
@@ -45481,12 +45481,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Above a threshold, oestrogens exert positive feedback on the LH cells, causing the LH surge and ovulation, then progesterone secretion. Progesterone brakes GnRH and LH.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/09.jpg",
+      "src": "files/slides/biochem-steroids/09.webp",
       "lec": "Steroid hormones",
       "n": 9
      },
      {
-      "src": "files/slides/biochem-steroids/55.jpg",
+      "src": "files/slides/biochem-steroids/55.webp",
       "lec": "Steroid hormones",
       "n": 55
      }
@@ -45519,7 +45519,7 @@ SINA.papers = SINA.papers.concat([
     "why": "The testis fails, so testosterone and its urinary metabolites, the 17-ketosteroids, fall, and FSH and LH rise.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/66.jpg",
+      "src": "files/slides/biochem-steroids/66.webp",
       "lec": "Steroid hormones",
       "n": 66
      }
@@ -45660,17 +45660,17 @@ SINA.papers = SINA.papers.concat([
     "why": "The type of steroid made depends on cell differentiation and the enzymes specific to each tissue, even between cells of the same organ.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/03.jpg",
+      "src": "files/slides/biochem-steroids/03.webp",
       "lec": "Steroid hormones",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-steroids/05.jpg",
+      "src": "files/slides/biochem-steroids/05.webp",
       "lec": "Steroid hormones",
       "n": 5
      },
      {
-      "src": "files/slides/biochem-steroids/15.jpg",
+      "src": "files/slides/biochem-steroids/15.webp",
       "lec": "Steroid hormones",
       "n": 15
      }
@@ -45704,7 +45704,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Steroid synthesis uses hydroxylases, desmolases and the dehydrogenase-isomerase pair.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/18.jpg",
+      "src": "files/slides/biochem-steroids/18.webp",
       "lec": "Steroid hormones",
       "n": 18
      }
@@ -45737,7 +45737,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Hydroxylases are oxygenases. With desmolases and the dehydrogenase-isomerase pair, they build all steroids.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/18.jpg",
+      "src": "files/slides/biochem-steroids/18.webp",
       "lec": "Steroid hormones",
       "n": 18
      }
@@ -45770,17 +45770,17 @@ SINA.papers = SINA.papers.concat([
     "why": "The steroidogenic organs are the adrenal cortex, the gonads and the placenta.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/06.jpg",
+      "src": "files/slides/biochem-steroids/06.webp",
       "lec": "Steroid hormones",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-steroids/08.jpg",
+      "src": "files/slides/biochem-steroids/08.webp",
       "lec": "Steroid hormones",
       "n": 8
      },
      {
-      "src": "files/slides/biochem-steroids/14.jpg",
+      "src": "files/slides/biochem-steroids/14.webp",
       "lec": "Steroid hormones",
       "n": 14
      }
@@ -45813,22 +45813,22 @@ SINA.papers = SINA.papers.concat([
     "why": "Glucocorticoids follow the 17alpha-hydroxypregnenolone pathway, testosterone comes from androstenedione, and the ovary makes oestrogen in the 1st trimester.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/13.jpg",
+      "src": "files/slides/biochem-steroids/13.webp",
       "lec": "Steroid hormones",
       "n": 13
      },
      {
-      "src": "files/slides/biochem-steroids/22.jpg",
+      "src": "files/slides/biochem-steroids/22.webp",
       "lec": "Steroid hormones",
       "n": 22
      },
      {
-      "src": "files/slides/biochem-steroids/36.jpg",
+      "src": "files/slides/biochem-steroids/36.webp",
       "lec": "Steroid hormones",
       "n": 36
      },
      {
-      "src": "files/slides/biochem-steroids/39.jpg",
+      "src": "files/slides/biochem-steroids/39.webp",
       "lec": "Steroid hormones",
       "n": 39
      }
@@ -45859,12 +45859,12 @@ SINA.papers = SINA.papers.concat([
     "why": "21-hydroxylase deficiency stops cortisol, ACTH rises and the adrenal cortex grows and overproduces androgens.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/27.jpg",
+      "src": "files/slides/biochem-steroids/27.webp",
       "lec": "Steroid hormones",
       "n": 27
      },
      {
-      "src": "files/slides/biochem-steroids/28.jpg",
+      "src": "files/slides/biochem-steroids/28.webp",
       "lec": "Steroid hormones",
       "n": 28
      }
@@ -45896,7 +45896,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Cortisol rises in pregnancy to develop the glycogen function of the fetal liver and pulmonary surfactant.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/43.jpg",
+      "src": "files/slides/biochem-steroids/43.webp",
       "lec": "Steroid hormones",
       "n": 43
      }
@@ -45929,12 +45929,12 @@ SINA.papers = SINA.papers.concat([
     "why": "The abrupt fall in oestrogen after birth stimulates prolactin, which starts milk production. Progesterone opposes lactogenesis during pregnancy, so its fall also lifts that brake.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/46.jpg",
+      "src": "files/slides/biochem-steroids/46.webp",
       "lec": "Steroid hormones",
       "n": 46
      },
      {
-      "src": "files/slides/biochem-steroids/47.jpg",
+      "src": "files/slides/biochem-steroids/47.webp",
       "lec": "Steroid hormones",
       "n": 47
      }
@@ -45967,12 +45967,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Before menopause the ovary makes mostly oestradiol. The LH surge starts progesterone secretion, and progesterone brakes GnRH and LH.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/15.jpg",
+      "src": "files/slides/biochem-steroids/15.webp",
       "lec": "Steroid hormones",
       "n": 15
      },
      {
-      "src": "files/slides/biochem-steroids/55.jpg",
+      "src": "files/slides/biochem-steroids/55.webp",
       "lec": "Steroid hormones",
       "n": 55
      }
@@ -46004,7 +46004,7 @@ SINA.papers = SINA.papers.concat([
     "why": "In this rare genetic disease, the mutated aldosterone receptor recognises progesterone, which rises in pregnancy, as a potent agonist.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/31.jpg",
+      "src": "files/slides/biochem-steroids/31.webp",
       "lec": "Steroid hormones",
       "n": 31
      }
@@ -46092,17 +46092,17 @@ SINA.papers = SINA.papers.concat([
     "why": "All steroids start from cholesterol, turned by 20-22 desmolase, the key enzyme, into pregnenolone. Oestrogens have 18 carbons, androgens 19, progesterone and corticoids 21.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/15.jpg",
+      "src": "files/slides/biochem-steroids/15.webp",
       "lec": "Steroid hormones",
       "n": 15
      },
      {
-      "src": "files/slides/biochem-steroids/16.jpg",
+      "src": "files/slides/biochem-steroids/16.webp",
       "lec": "Steroid hormones",
       "n": 16
      },
      {
-      "src": "files/slides/biochem-steroids/19.jpg",
+      "src": "files/slides/biochem-steroids/19.webp",
       "lec": "Steroid hormones",
       "n": 19
      }
@@ -46135,17 +46135,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Cortisol comes from the fascicular zone through 17alpha-hydroxypregnenolone. When 21-hydroxylase deficiency blocks it, ACTH causes the virilising tumour. The 2026-2027 midterm official key counts the surfactant statement right.",
     "slides": [
      {
-      "src": "files/slides/biochem-steroids/22.jpg",
+      "src": "files/slides/biochem-steroids/22.webp",
       "lec": "Steroid hormones",
       "n": 22
      },
      {
-      "src": "files/slides/biochem-steroids/27.jpg",
+      "src": "files/slides/biochem-steroids/27.webp",
       "lec": "Steroid hormones",
       "n": 27
      },
      {
-      "src": "files/slides/biochem-steroids/43.jpg",
+      "src": "files/slides/biochem-steroids/43.webp",
       "lec": "Steroid hormones",
       "n": 43
      }
@@ -46243,7 +46243,7 @@ SINA.papers = SINA.papers.concat([
     "why": "The three catecholamines are adrenaline, noradrenaline and dopamine.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/03.webp",
       "lec": "Adrenal medulla hormones",
       "n": 3
      }
@@ -46276,17 +46276,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Catecholamines answer stress and exercise. They come from phenylalanine and are made by the adrenal medulla and by nerve cells.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/03.webp",
       "lec": "Adrenal medulla hormones",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/04.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/04.webp",
       "lec": "Adrenal medulla hormones",
       "n": 4
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/05.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/05.webp",
       "lec": "Adrenal medulla hormones",
       "n": 5
      }
@@ -46319,7 +46319,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Neuroblastoma is malignant, appears in early childhood, has non-specific symptoms and lacks PNMT, so dopamine accumulates.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/17.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/17.webp",
       "lec": "Adrenal medulla hormones",
       "n": 17
      }
@@ -46352,12 +46352,12 @@ SINA.papers = SINA.papers.concat([
     "why": "The medulla is a sympathetic ganglion with endocrine function. The three catecholamines are also neurotransmitters, noradrenaline mainly in synaptic vesicles.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/03.webp",
       "lec": "Adrenal medulla hormones",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/04.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/04.webp",
       "lec": "Adrenal medulla hormones",
       "n": 4
      }
@@ -46390,7 +46390,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Secretion answers low blood pressure, hypoxia or hypercapnia, hypoglycaemia, hypothermia, pain, emotion, stress and exercise.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/06.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/06.webp",
       "lec": "Adrenal medulla hormones",
       "n": 6
      }
@@ -46423,7 +46423,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Catecholamines raise heart rate and force, dilate vessels in muscle and coronaries and constrict splanchnic, renal and skin vessels.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/10.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/10.webp",
       "lec": "Adrenal medulla hormones",
       "n": 10
      }
@@ -46454,7 +46454,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Neuroblastoma lacks PNMT, so dopamine accumulates.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/17.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/17.webp",
       "lec": "Adrenal medulla hormones",
       "n": 17
      }
@@ -46485,7 +46485,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Adrenaline is the predominant hormone in the blood, 80% of secretion in adults.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/03.webp",
       "lec": "Adrenal medulla hormones",
       "n": 3
      }
@@ -46518,7 +46518,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Through beta receptors catecholamines cause glycogenolysis, lipolysis, hyperkalaemia and thermogenesis with skin vasoconstriction.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/13.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/13.webp",
       "lec": "Adrenal medulla hormones",
       "n": 13
      }
@@ -46551,12 +46551,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Catecholamines slow the intestine and contract sphincters, and through beta2 relax the bronchi and uterus.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/09.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/09.webp",
       "lec": "Adrenal medulla hormones",
       "n": 9
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/11.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/11.webp",
       "lec": "Adrenal medulla hormones",
       "n": 11
      }
@@ -46589,12 +46589,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Adrenaline causes bronchodilation and bladder wall relaxation, and increases striated muscle tone and delays fatigue.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/11.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/11.webp",
       "lec": "Adrenal medulla hormones",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/12.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/12.webp",
       "lec": "Adrenal medulla hormones",
       "n": 12
      }
@@ -46626,7 +46626,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Pheochromocytoma is benign in 90%, adrenal in 90%, seen in adults, with hypertension and high catecholamines and metanephrines.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/17.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/17.webp",
       "lec": "Adrenal medulla hormones",
       "n": 17
      }
@@ -46659,12 +46659,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Urinary VMA and dopamine explore neuroblastoma. For pheochromocytoma the lecture now uses plasma metanephrines first, while blood catecholamines and urinary metanephrines are the older tests.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/15.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/15.webp",
       "lec": "Adrenal medulla hormones",
       "n": 15
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/19.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/19.webp",
       "lec": "Adrenal medulla hormones",
       "n": 19
      }
@@ -46695,7 +46695,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Adrenaline is 80% of adrenal secretion in adults.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/03.webp",
       "lec": "Adrenal medulla hormones",
       "n": 3
      }
@@ -46728,12 +46728,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Catecholamines dilate vessels in muscle and coronaries, cause lipolysis, hyperkalaemia and thermogenesis, and constrict skin vessels.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/10.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/10.webp",
       "lec": "Adrenal medulla hormones",
       "n": 10
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/13.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/13.webp",
       "lec": "Adrenal medulla hormones",
       "n": 13
      }
@@ -46765,7 +46765,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Plasma metaepinephrine and normetanephrine have very good sensitivity and specificity for pheochromocytoma.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/19.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/19.webp",
       "lec": "Adrenal medulla hormones",
       "n": 19
      }
@@ -46798,7 +46798,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Neuroblastoma is malignant, appears in early childhood and accumulates dopamine because it lacks PNMT.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/17.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/17.webp",
       "lec": "Adrenal medulla hormones",
       "n": 17
      }
@@ -46832,12 +46832,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Neuroblastoma is malignant, seen in children, and diagnosed first by dopamine and VMA in 24-hour urine.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/17.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/17.webp",
       "lec": "Adrenal medulla hormones",
       "n": 17
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/19.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/19.webp",
       "lec": "Adrenal medulla hormones",
       "n": 19
      }
@@ -46870,7 +46870,7 @@ SINA.papers = SINA.papers.concat([
     "why": "First-line tests for neuroblastoma are dopamine and VMA in 24-hour urine.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/19.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/19.webp",
       "lec": "Adrenal medulla hormones",
       "n": 19
      }
@@ -46902,7 +46902,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Dopamine and VMA are measured in 24-hour urine, and NSE in plasma as a tumour marker.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/19.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/19.webp",
       "lec": "Adrenal medulla hormones",
       "n": 19
      }
@@ -46936,7 +46936,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Catecholamines raise glucose, cause lipolysis and hyperkalaemia, and produce heat.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/13.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/13.webp",
       "lec": "Adrenal medulla hormones",
       "n": 13
      }
@@ -46969,7 +46969,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Catecholamines raise glucose, cause hyperkalaemia and produce heat through increased metabolism.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/13.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/13.webp",
       "lec": "Adrenal medulla hormones",
       "n": 13
      }
@@ -47003,7 +47003,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Catecholamines raise glucose, cause lipolysis and hyperkalaemia, and produce heat.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/13.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/13.webp",
       "lec": "Adrenal medulla hormones",
       "n": 13
      }
@@ -47034,7 +47034,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Phenylalanine, an essential amino acid, is hydroxylated into tyrosine, then dopa, dopamine, noradrenaline and adrenaline.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/05.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/05.webp",
       "lec": "Adrenal medulla hormones",
       "n": 5
      }
@@ -47068,17 +47068,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Catecholamines protect vital functions: immediate stress response, blood pressure, blood glucose and thermoregulation.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/03.webp",
       "lec": "Adrenal medulla hormones",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/12.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/12.webp",
       "lec": "Adrenal medulla hormones",
       "n": 12
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/13.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/13.webp",
       "lec": "Adrenal medulla hormones",
       "n": 13
      }
@@ -47112,17 +47112,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Adrenaline, noradrenaline and dopamine keep blood pressure and glucose constant. All three are also neurotransmitters made by nerve cells.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/03.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/03.webp",
       "lec": "Adrenal medulla hormones",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/04.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/04.webp",
       "lec": "Adrenal medulla hormones",
       "n": 4
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/05.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/05.webp",
       "lec": "Adrenal medulla hormones",
       "n": 5
      }
@@ -47156,12 +47156,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Noradrenaline is stored in synaptic vesicles of noradrenergic neurons. Its methylation into adrenaline is the last step of the chain that starts from phenylalanine.",
     "slides": [
      {
-      "src": "files/slides/biochem-adrenal-medulla/04.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/04.webp",
       "lec": "Adrenal medulla hormones",
       "n": 4
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/05.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/05.webp",
       "lec": "Adrenal medulla hormones",
       "n": 5
      }
@@ -47204,17 +47204,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Insulin from the beta cells is secreted with C-peptide. It is the only hypoglycaemic hormone and its absence is fatal.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/03.jpg",
+      "src": "files/slides/biochem-insulin/03.webp",
       "lec": "Insulin",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-insulin/05.jpg",
+      "src": "files/slides/biochem-insulin/05.webp",
       "lec": "Insulin",
       "n": 5
      },
      {
-      "src": "files/slides/biochem-insulin/07.jpg",
+      "src": "files/slides/biochem-insulin/07.webp",
       "lec": "Insulin",
       "n": 7
      }
@@ -47248,7 +47248,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Insulin brings fatty acids and glucose into the adipocyte, builds triglycerides and fatty acids, and inhibits lipolysis.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/11.jpg",
+      "src": "files/slides/biochem-insulin/11.webp",
       "lec": "Insulin",
       "n": 11
      }
@@ -47281,12 +47281,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Insulin stores energy, blocks hepatic glucose output and gluconeogenesis, and stimulates glucose-sodium co-transport.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/10.jpg",
+      "src": "files/slides/biochem-insulin/10.webp",
       "lec": "Insulin",
       "n": 10
      },
      {
-      "src": "files/slides/biochem-insulin/12.jpg",
+      "src": "files/slides/biochem-insulin/12.webp",
       "lec": "Insulin",
       "n": 12
      }
@@ -47320,12 +47320,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Glucose raises ATP, depolarises the cell and opens calcium channels, triggering exocytosis. Released insulin binds its own receptor and activates its gene to restore reserves.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/08.jpg",
+      "src": "files/slides/biochem-insulin/08.webp",
       "lec": "Insulin",
       "n": 8
      },
      {
-      "src": "files/slides/biochem-insulin/09.jpg",
+      "src": "files/slides/biochem-insulin/09.webp",
       "lec": "Insulin",
       "n": 9
      }
@@ -47459,17 +47459,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Insulin, the only hypoglycaemic hormone, comes from beta cells with C-peptide, and its absence is fatal within months.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/03.jpg",
+      "src": "files/slides/biochem-insulin/03.webp",
       "lec": "Insulin",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-insulin/05.jpg",
+      "src": "files/slides/biochem-insulin/05.webp",
       "lec": "Insulin",
       "n": 5
      },
      {
-      "src": "files/slides/biochem-insulin/07.jpg",
+      "src": "files/slides/biochem-insulin/07.webp",
       "lec": "Insulin",
       "n": 7
      }
@@ -47500,7 +47500,7 @@ SINA.papers = SINA.papers.concat([
     "why": "HbA1c, measured every 2 to 3 months, reflects glycaemic balance over that period.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/14.jpg",
+      "src": "files/slides/biochem-insulin/14.webp",
       "lec": "Insulin",
       "n": 14
      }
@@ -47534,12 +47534,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Glucose raises ATP, blocks potassium exit and depolarises the membrane. Calcium triggers exocytosis, and insulin binds its own receptor to restore reserves.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/08.jpg",
+      "src": "files/slides/biochem-insulin/08.webp",
       "lec": "Insulin",
       "n": 8
      },
      {
-      "src": "files/slides/biochem-insulin/09.jpg",
+      "src": "files/slides/biochem-insulin/09.webp",
       "lec": "Insulin",
       "n": 9
      }
@@ -47572,17 +47572,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Insulin inhibits hepatic glucose output, gluconeogenesis and protein catabolism, and stimulates lipogenesis and glucose-sodium co-transport.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/10.jpg",
+      "src": "files/slides/biochem-insulin/10.webp",
       "lec": "Insulin",
       "n": 10
      },
      {
-      "src": "files/slides/biochem-insulin/11.jpg",
+      "src": "files/slides/biochem-insulin/11.webp",
       "lec": "Insulin",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-insulin/12.jpg",
+      "src": "files/slides/biochem-insulin/12.webp",
       "lec": "Insulin",
       "n": 12
      }
@@ -47640,7 +47640,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Fructosamines are glycated serum proteins, the alternative to HbA1c when a haemoglobinopathy distorts it, checked every 15 days. The official key also counts the EDTA tube right.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/14.jpg",
+      "src": "files/slides/biochem-insulin/14.webp",
       "lec": "Insulin",
       "n": 14
      }
@@ -47674,17 +47674,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Proinsulin links insulin to C-peptide until secretion. Insulin is secreted with food in the gut and under hormones, and regulates energy substrates.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/03.jpg",
+      "src": "files/slides/biochem-insulin/03.webp",
       "lec": "Insulin",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-insulin/06.jpg",
+      "src": "files/slides/biochem-insulin/06.webp",
       "lec": "Insulin",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-insulin/07.jpg",
+      "src": "files/slides/biochem-insulin/07.webp",
       "lec": "Insulin",
       "n": 7
      }
@@ -47744,7 +47744,7 @@ SINA.papers = SINA.papers.concat([
     "why": "In the liver insulin activates glycogenesis, glycolysis and the pentose phosphate pathway, and inhibits gluconeogenesis, glycogenolysis and glucose release.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/10.jpg",
+      "src": "files/slides/biochem-insulin/10.webp",
       "lec": "Insulin",
       "n": 10
      }
@@ -47778,12 +47778,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Without insulin, glucose stays outside cells and the pathways insulin normally inhibits, glycogenolysis, gluconeogenesis and lipolysis, run unchecked.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/10.jpg",
+      "src": "files/slides/biochem-insulin/10.webp",
       "lec": "Insulin",
       "n": 10
      },
      {
-      "src": "files/slides/biochem-insulin/11.jpg",
+      "src": "files/slides/biochem-insulin/11.webp",
       "lec": "Insulin",
       "n": 11
      }
@@ -47870,17 +47870,17 @@ SINA.papers = SINA.papers.concat([
     "why": "A proteinase cleaves proinsulin to release C-peptide, and insulin, two chains, is secreted. It is the only hypoglycaemic hormone and vital.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/03.jpg",
+      "src": "files/slides/biochem-insulin/03.webp",
       "lec": "Insulin",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-insulin/05.jpg",
+      "src": "files/slides/biochem-insulin/05.webp",
       "lec": "Insulin",
       "n": 5
      },
      {
-      "src": "files/slides/biochem-insulin/07.jpg",
+      "src": "files/slides/biochem-insulin/07.webp",
       "lec": "Insulin",
       "n": 7
      }
@@ -47914,17 +47914,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Insulin blocks hepatic glucose release, gluconeogenesis, lipolysis and protein catabolism, and stimulates glucose-sodium co-transport.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/10.jpg",
+      "src": "files/slides/biochem-insulin/10.webp",
       "lec": "Insulin",
       "n": 10
      },
      {
-      "src": "files/slides/biochem-insulin/11.jpg",
+      "src": "files/slides/biochem-insulin/11.webp",
       "lec": "Insulin",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-insulin/12.jpg",
+      "src": "files/slides/biochem-insulin/12.webp",
       "lec": "Insulin",
       "n": 12
      }
@@ -47958,12 +47958,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Insulin builds triglycerides and fatty acids, brings amino acids into muscle and inhibits gluconeogenesis and lipolysis.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/11.jpg",
+      "src": "files/slides/biochem-insulin/11.webp",
       "lec": "Insulin",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-insulin/12.jpg",
+      "src": "files/slides/biochem-insulin/12.webp",
       "lec": "Insulin",
       "n": 12
      }
@@ -48103,12 +48103,12 @@ SINA.papers = SINA.papers.concat([
     "why": "More ATP blocks potassium exit and depolarises the membrane. Calcium enters through voltage-gated channels and drives the contractile systems that bring granules to the membrane.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/08.jpg",
+      "src": "files/slides/biochem-insulin/08.webp",
       "lec": "Insulin",
       "n": 8
      },
      {
-      "src": "files/slides/biochem-insulin/09.jpg",
+      "src": "files/slides/biochem-insulin/09.webp",
       "lec": "Insulin",
       "n": 9
      }
@@ -48194,7 +48194,7 @@ SINA.papers = SINA.papers.concat([
     "why": "Insulin has a short A chain and a long B chain linked by 2 disulfide bridges, with a third inside chain A.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/05.jpg",
+      "src": "files/slides/biochem-insulin/05.webp",
       "lec": "Insulin",
       "n": 5
      }
@@ -48255,12 +48255,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Glucose is the main stimulus, with hormones such as glucagon and gut hormones. Adrenaline inhibits secretion. Cortisol raises it mainly by raising glycaemia, which is not in this year's lecture.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/07.jpg",
+      "src": "files/slides/biochem-insulin/07.webp",
       "lec": "Insulin",
       "n": 7
      },
      {
-      "src": "files/slides/biochem-adrenal-medulla/13.jpg",
+      "src": "files/slides/biochem-adrenal-medulla/13.webp",
       "lec": "Adrenal medulla hormones",
       "n": 13
      }
@@ -48323,12 +48323,12 @@ SINA.papers = SINA.papers.concat([
     "why": "Glucose triggers exocytosis, and the released insulin binds its own receptor, activates its gene and restores reserves.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/08.jpg",
+      "src": "files/slides/biochem-insulin/08.webp",
       "lec": "Insulin",
       "n": 8
      },
      {
-      "src": "files/slides/biochem-insulin/09.jpg",
+      "src": "files/slides/biochem-insulin/09.webp",
       "lec": "Insulin",
       "n": 9
      }
@@ -48389,17 +48389,17 @@ SINA.papers = SINA.papers.concat([
     "why": "Proinsulin is cleaved by a proteinase into insulin and C-peptide. Insulin, from beta cells, is the only hypoglycaemic hormone and is vital.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/03.jpg",
+      "src": "files/slides/biochem-insulin/03.webp",
       "lec": "Insulin",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-insulin/05.jpg",
+      "src": "files/slides/biochem-insulin/05.webp",
       "lec": "Insulin",
       "n": 5
      },
      {
-      "src": "files/slides/biochem-insulin/07.jpg",
+      "src": "files/slides/biochem-insulin/07.webp",
       "lec": "Insulin",
       "n": 7
      }
@@ -48461,17 +48461,17 @@ SINA.papers = SINA.papers.concat([
     "why": "The insulin gene on the short arm of chromosome 11 gives pre-pro-insulin, then proinsulin, stored in granules until a proteinase releases C-peptide.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/03.jpg",
+      "src": "files/slides/biochem-insulin/03.webp",
       "lec": "Insulin",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-insulin/06.jpg",
+      "src": "files/slides/biochem-insulin/06.webp",
       "lec": "Insulin",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-insulin/07.jpg",
+      "src": "files/slides/biochem-insulin/07.webp",
       "lec": "Insulin",
       "n": 7
      }
@@ -48557,7 +48557,7 @@ SINA.papers = SINA.papers.concat([
     "why": "HbA1c is measured every 2 to 3 months to follow treatment.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/14.jpg",
+      "src": "files/slides/biochem-insulin/14.webp",
       "lec": "Insulin",
       "n": 14
      }
@@ -48619,22 +48619,22 @@ SINA.papers = SINA.papers.concat([
     "why": "Insulin's gene is on chromosome 11. Proinsulin waits in granules until a proteinase releases C-peptide, and insulin regulates energy substrates.",
     "slides": [
      {
-      "src": "files/slides/biochem-insulin/03.jpg",
+      "src": "files/slides/biochem-insulin/03.webp",
       "lec": "Insulin",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-insulin/05.jpg",
+      "src": "files/slides/biochem-insulin/05.webp",
       "lec": "Insulin",
       "n": 5
      },
      {
-      "src": "files/slides/biochem-insulin/06.jpg",
+      "src": "files/slides/biochem-insulin/06.webp",
       "lec": "Insulin",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-insulin/07.jpg",
+      "src": "files/slides/biochem-insulin/07.webp",
       "lec": "Insulin",
       "n": 7
      }
@@ -49014,7 +49014,7 @@ SINA.papers = SINA.papers.concat([
      "Cancers are a large share of deaths in Morocco.",
      "Communicable diseases dominate there."
     ],
-    "img": "files/papers1/ph-mock-q15.jpg"
+    "img": "files/papers1/ph-mock-q15.webp"
    },
    {
     "q": "A major health system performance challenge in Morocco is:",
@@ -49188,7 +49188,7 @@ SINA.papers = SINA.papers.concat([
      "A histogram includes every value.",
      ""
     ],
-    "img": "files/papers1/ph-mock-q24.jpg"
+    "img": "files/papers1/ph-mock-q24.webp"
    },
    {
     "q": "The Student's test applies when:",
@@ -51088,12 +51088,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-renal/31.jpg",
+      "src": "files/slides/fa-renal/31.webp",
       "lec": "Acute kidney injury",
       "n": 31
      },
      {
-      "src": "files/slides/fa-renal/32.jpg",
+      "src": "files/slides/fa-renal/32.webp",
       "lec": "Acute kidney injury",
       "n": 32
      }
@@ -51122,12 +51122,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-renal/38.jpg",
+      "src": "files/slides/fa-renal/38.webp",
       "lec": "Acute kidney injury",
       "n": 38
      },
      {
-      "src": "files/slides/fa-renal/52.jpg",
+      "src": "files/slides/fa-renal/52.webp",
       "lec": "Renal function: acute kidney injury",
       "n": 52
      }
@@ -51156,7 +51156,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-renal/57.jpg",
+      "src": "files/slides/fa-renal/57.webp",
       "lec": "Acute kidney injury",
       "n": 56
      }
@@ -51185,12 +51185,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-renal/47.jpg",
+      "src": "files/slides/fa-renal/47.webp",
       "lec": "Acute kidney injury",
       "n": 46
      },
      {
-      "src": "files/slides/fa-renal/48.jpg",
+      "src": "files/slides/fa-renal/48.webp",
       "lec": "Acute kidney injury",
       "n": 47
      }
@@ -51219,12 +51219,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-digestive/21.jpg",
+      "src": "files/slides/fa-digestive/21.webp",
       "lec": "Digestive and nutrition function",
       "n": 21
      },
      {
-      "src": "files/slides/fa-digestive/20.jpg",
+      "src": "files/slides/fa-digestive/20.webp",
       "lec": "Digestive and nutrition",
       "n": 20
      }
@@ -51253,12 +51253,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-digestive/03.jpg",
+      "src": "files/slides/fa-digestive/03.webp",
       "lec": "Digestive and nutrition",
       "n": 3
      },
      {
-      "src": "files/slides/fa-digestive/21.jpg",
+      "src": "files/slides/fa-digestive/21.webp",
       "lec": "Digestive and nutrition",
       "n": 21
      }
@@ -51286,12 +51286,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-case-dyspnea/29.jpg",
+      "src": "files/slides/fa-case-dyspnea/29.webp",
       "lec": "Case studies: acute dyspnea",
       "n": 29
      },
      {
-      "src": "files/slides/fa-case-dyspnea/61.jpg",
+      "src": "files/slides/fa-case-dyspnea/61.webp",
       "lec": "Case studies: acute dyspnea",
       "n": 61
      }
@@ -51320,12 +51320,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-digestive/43.jpg",
+      "src": "files/slides/fa-digestive/43.webp",
       "lec": "Digestive and nutrition",
       "n": 43
      },
      {
-      "src": "files/slides/fa-digestive/47.jpg",
+      "src": "files/slides/fa-digestive/47.webp",
       "lec": "Digestive and nutrition",
       "n": 47
      }
@@ -51354,12 +51354,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-endocrine/11.jpg",
+      "src": "files/slides/fa-endocrine/11.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 11
      },
      {
-      "src": "files/slides/fa-endocrine/18.jpg",
+      "src": "files/slides/fa-endocrine/18.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 18
      }
@@ -51388,12 +51388,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-endocrine/17.jpg",
+      "src": "files/slides/fa-endocrine/17.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 17
      },
      {
-      "src": "files/slides/fa-endocrine/21.jpg",
+      "src": "files/slides/fa-endocrine/21.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 21
      }
@@ -51422,7 +51422,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-endocrine/21.jpg",
+      "src": "files/slides/fa-endocrine/21.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 21
      }
@@ -51451,12 +51451,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-endocrine/22.jpg",
+      "src": "files/slides/fa-endocrine/22.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 22
      },
      {
-      "src": "files/slides/fa-endocrine/23.jpg",
+      "src": "files/slides/fa-endocrine/23.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 23
      }
@@ -51485,12 +51485,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-endocrine/24.jpg",
+      "src": "files/slides/fa-endocrine/24.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 24
      },
      {
-      "src": "files/slides/fa-endocrine/21.jpg",
+      "src": "files/slides/fa-endocrine/21.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 21
      }
@@ -51519,7 +51519,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-endocrine/25.jpg",
+      "src": "files/slides/fa-endocrine/25.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 25
      }
@@ -51548,12 +51548,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-endocrine/28.jpg",
+      "src": "files/slides/fa-endocrine/28.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 28
      },
      {
-      "src": "files/slides/fa-endocrine/30.jpg",
+      "src": "files/slides/fa-endocrine/30.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 30
      }
@@ -51582,7 +51582,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-endocrine/31.jpg",
+      "src": "files/slides/fa-endocrine/31.webp",
       "lec": "Endocrine function: endocrine crises",
       "n": 31
      }
@@ -51611,7 +51611,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-immune/35.jpg",
+      "src": "files/slides/fa-immune/35.webp",
       "lec": "Immune function",
       "n": 35
      }
@@ -51640,12 +51640,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-immune/39.jpg",
+      "src": "files/slides/fa-immune/39.webp",
       "lec": "Immune function",
       "n": 39
      },
      {
-      "src": "files/slides/fa-immune/38.jpg",
+      "src": "files/slides/fa-immune/38.webp",
       "lec": "Immune function",
       "n": 38
      }
@@ -51674,12 +51674,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-immune/36.jpg",
+      "src": "files/slides/fa-immune/36.webp",
       "lec": "Immune function",
       "n": 36
      },
      {
-      "src": "files/slides/fa-immune/37.jpg",
+      "src": "files/slides/fa-immune/37.webp",
       "lec": "Immune function",
       "n": 37
      }
@@ -51708,7 +51708,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-trauma-burns/04.jpg",
+      "src": "files/slides/fa-trauma-burns/04.webp",
       "lec": "Trauma injuries and burns",
       "n": 4
      }
@@ -51736,7 +51736,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-cardiac-arrest/22.jpg",
+      "src": "files/slides/fa-cardiac-arrest/22.webp",
       "lec": "Cardiac arrest",
       "n": 22
      }
@@ -51785,7 +51785,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-cardiac-arrest/14.jpg",
+      "src": "files/slides/fa-cardiac-arrest/14.webp",
       "lec": "Cardiac arrest",
       "n": 14
      }
@@ -51814,12 +51814,12 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-cardiac-arrest/26.jpg",
+      "src": "files/slides/fa-cardiac-arrest/26.webp",
       "lec": "Cardiac arrest",
       "n": 26
      },
      {
-      "src": "files/slides/fa-cardiac-arrest/27.jpg",
+      "src": "files/slides/fa-cardiac-arrest/27.webp",
       "lec": "Cardiac arrest",
       "n": 27
      }
@@ -51848,7 +51848,7 @@ SINA.papers = SINA.papers.concat([
     ],
     "slides": [
      {
-      "src": "files/slides/fa-trauma-burns/15.jpg",
+      "src": "files/slides/fa-trauma-burns/15.webp",
       "lec": "Trauma injuries and burns",
       "n": 15
      }

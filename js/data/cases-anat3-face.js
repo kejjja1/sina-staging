@@ -35,12 +35,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-face-osteology/14.jpg",
+      "src": "files/slides/anat3-face-osteology/14.webp",
       "lec": "Osteology of the face",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-face-osteology/21.jpg",
+      "src": "files/slides/anat3-face-osteology/21.webp",
       "lec": "Osteology of the face",
       "n": 21
      }
@@ -64,17 +64,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-orbit/07.jpg",
+      "src": "files/slides/anat3-orbit/07.webp",
       "lec": "The orbit: osteology and myology",
       "n": 7
      },
      {
-      "src": "files/slides/anat3-orbit/10.jpg",
+      "src": "files/slides/anat3-orbit/10.webp",
       "lec": "The orbit: osteology and myology",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-orbit/08.jpg",
+      "src": "files/slides/anat3-orbit/08.webp",
       "lec": "The orbit: osteology and myology",
       "n": 8
      }
@@ -98,37 +98,37 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-orbit/24.jpg",
+      "src": "files/slides/anat3-orbit/24.webp",
       "lec": "The orbit: osteology and myology",
       "n": 24
      },
      {
-      "src": "files/slides/anat3-orbit/27.jpg",
+      "src": "files/slides/anat3-orbit/27.webp",
       "lec": "The orbit: osteology and myology",
       "n": 27
      },
      {
-      "src": "files/slides/anat3-orbit/12.jpg",
+      "src": "files/slides/anat3-orbit/12.webp",
       "lec": "The orbit: osteology and myology",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-orbit/06.jpg",
+      "src": "files/slides/anat3-orbit/06.webp",
       "lec": "The orbit: osteology and myology",
       "n": 6
      },
      {
-      "src": "files/slides/anat3-sinuses/13.jpg",
+      "src": "files/slides/anat3-sinuses/13.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 13
      },
      {
-      "src": "files/slides/anat3-face-osteology/27.jpg",
+      "src": "files/slides/anat3-face-osteology/27.webp",
       "lec": "Osteology of the face",
       "n": 27
      },
      {
-      "src": "files/slides/anat3-pns/10.jpg",
+      "src": "files/slides/anat3-pns/10.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 10
      }
@@ -152,12 +152,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-orbit/06.jpg",
+      "src": "files/slides/anat3-orbit/06.webp",
       "lec": "The orbit: osteology and myology",
       "n": 6
      },
      {
-      "src": "files/slides/anat3-face-osteology/14.jpg",
+      "src": "files/slides/anat3-face-osteology/14.webp",
       "lec": "Osteology of the face",
       "n": 14
      }
@@ -181,12 +181,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/18.jpg",
+      "src": "files/slides/anat3-sinuses/18.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 18
      },
      {
-      "src": "files/slides/anat3-sinuses/24.jpg",
+      "src": "files/slides/anat3-sinuses/24.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 24
      }
@@ -228,17 +228,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-facial-muscles/43.jpg",
+      "src": "files/slides/anat3-facial-muscles/43.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 43
      },
      {
-      "src": "files/slides/anat3-facial-muscles/34.jpg",
+      "src": "files/slides/anat3-facial-muscles/34.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 34
      },
      {
-      "src": "files/slides/anat3-facial-muscles/35.jpg",
+      "src": "files/slides/anat3-facial-muscles/35.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 35
      }
@@ -262,12 +262,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-facial-muscles/34.jpg",
+      "src": "files/slides/anat3-facial-muscles/34.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 34
      },
      {
-      "src": "files/slides/anat3-facial-muscles/36.jpg",
+      "src": "files/slides/anat3-facial-muscles/36.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 36
      }
@@ -291,7 +291,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-facial-muscles/36.jpg",
+      "src": "files/slides/anat3-facial-muscles/36.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 36
      }
@@ -315,17 +315,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-facial-muscles/42.jpg",
+      "src": "files/slides/anat3-facial-muscles/42.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 42
      },
      {
-      "src": "files/slides/anat3-facial-muscles/38.jpg",
+      "src": "files/slides/anat3-facial-muscles/38.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 38
      },
      {
-      "src": "files/slides/anat3-facial-muscles/36.jpg",
+      "src": "files/slides/anat3-facial-muscles/36.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 36
      }
@@ -349,32 +349,32 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-facial-muscles/37.jpg",
+      "src": "files/slides/anat3-facial-muscles/37.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 37
      },
      {
-      "src": "files/slides/anat3-facial-muscles/42.jpg",
+      "src": "files/slides/anat3-facial-muscles/42.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 42
      },
      {
-      "src": "files/slides/anat3-facial-muscles/35.jpg",
+      "src": "files/slides/anat3-facial-muscles/35.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 35
      },
      {
-      "src": "files/slides/anat3-facial-muscles/36.jpg",
+      "src": "files/slides/anat3-facial-muscles/36.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 36
      },
      {
-      "src": "files/slides/anat3-facial-muscles/43.jpg",
+      "src": "files/slides/anat3-facial-muscles/43.webp",
       "lec": "Muscles of the facio-maxillary region",
       "n": 43
      },
      {
-      "src": "files/slides/anat3-pns/10.jpg",
+      "src": "files/slides/anat3-pns/10.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 10
      }
@@ -418,32 +418,32 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply/37.jpg",
+      "src": "files/slides/anat3-blood-supply/37.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 37
      },
      {
-      "src": "files/slides/anat3-blood-supply/34.jpg",
+      "src": "files/slides/anat3-blood-supply/34.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 34
      },
      {
-      "src": "files/slides/anat3-blood-supply/39.jpg",
+      "src": "files/slides/anat3-blood-supply/39.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 39
      },
      {
-      "src": "files/slides/anat3-blood-supply/41.jpg",
+      "src": "files/slides/anat3-blood-supply/41.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 41
      },
      {
-      "src": "files/slides/anat3-blood-supply/42.jpg",
+      "src": "files/slides/anat3-blood-supply/42.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 42
      },
      {
-      "src": "files/slides/anat3-blood-supply/44.jpg",
+      "src": "files/slides/anat3-blood-supply/44.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 44
      }
@@ -467,22 +467,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply/38.jpg",
+      "src": "files/slides/anat3-blood-supply/38.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 38
      },
      {
-      "src": "files/slides/anat3-blood-supply/37.jpg",
+      "src": "files/slides/anat3-blood-supply/37.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 37
      },
      {
-      "src": "files/slides/anat3-blood-supply/42.jpg",
+      "src": "files/slides/anat3-blood-supply/42.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 42
      },
      {
-      "src": "files/slides/anat3-blood-supply/44.jpg",
+      "src": "files/slides/anat3-blood-supply/44.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 44
      }
@@ -506,17 +506,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-clinical/09.jpg",
+      "src": "files/slides/anat3-ocular-clinical/09.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 9
      },
      {
-      "src": "files/slides/anat3-orbit/17.jpg",
+      "src": "files/slides/anat3-orbit/17.webp",
       "lec": "The orbit: osteology and myology",
       "n": 17
      },
      {
-      "src": "files/slides/anat3-blood-supply/37.jpg",
+      "src": "files/slides/anat3-blood-supply/37.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 37
      }
@@ -540,22 +540,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/11.jpg",
+      "src": "files/slides/anat3-eye-innervation/11.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-eye-innervation/33.jpg",
+      "src": "files/slides/anat3-eye-innervation/33.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 33
      },
      {
-      "src": "files/slides/anat3-pns/10.jpg",
+      "src": "files/slides/anat3-pns/10.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-orbit/24.jpg",
+      "src": "files/slides/anat3-orbit/24.webp",
       "lec": "The orbit: osteology and myology",
       "n": 24
      }
@@ -598,27 +598,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-orbit/24.jpg",
+      "src": "files/slides/anat3-orbit/24.webp",
       "lec": "The orbit: osteology and myology",
       "n": 24
      },
      {
-      "src": "files/slides/anat3-orbit/17.jpg",
+      "src": "files/slides/anat3-orbit/17.webp",
       "lec": "The orbit: osteology and myology",
       "n": 17
      },
      {
-      "src": "files/slides/anat3-orbit/10.jpg",
+      "src": "files/slides/anat3-orbit/10.webp",
       "lec": "The orbit: osteology and myology",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-orbit/11.jpg",
+      "src": "files/slides/anat3-orbit/11.webp",
       "lec": "The orbit: osteology and myology",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-orbit/06.jpg",
+      "src": "files/slides/anat3-orbit/06.webp",
       "lec": "The orbit: osteology and myology",
       "n": 6
      }
@@ -642,12 +642,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-orbit/17.jpg",
+      "src": "files/slides/anat3-orbit/17.webp",
       "lec": "The orbit: osteology and myology",
       "n": 17
      },
      {
-      "src": "files/slides/anat3-orbit/24.jpg",
+      "src": "files/slides/anat3-orbit/24.webp",
       "lec": "The orbit: osteology and myology",
       "n": 24
      }
@@ -671,17 +671,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-orbit/30.jpg",
+      "src": "files/slides/anat3-orbit/30.webp",
       "lec": "The orbit: osteology and myology",
       "n": 30
      },
      {
-      "src": "files/slides/anat3-orbit/29.jpg",
+      "src": "files/slides/anat3-orbit/29.webp",
       "lec": "The orbit: osteology and myology",
       "n": 29
      },
      {
-      "src": "files/slides/anat3-pns/10.jpg",
+      "src": "files/slides/anat3-pns/10.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 10
      }
@@ -705,17 +705,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/10.jpg",
+      "src": "files/slides/anat3-eye-innervation/10.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-pns/10.jpg",
+      "src": "files/slides/anat3-pns/10.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/17.jpg",
+      "src": "files/slides/anat3-ocular-muscles/17.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 17
      }
@@ -739,17 +739,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/11.jpg",
+      "src": "files/slides/anat3-eye-innervation/11.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-eye-innervation/33.jpg",
+      "src": "files/slides/anat3-eye-innervation/33.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 33
      },
      {
-      "src": "files/slides/anat3-eyeball-1/17.jpg",
+      "src": "files/slides/anat3-eyeball-1/17.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 17
      }
@@ -792,7 +792,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/36.jpg",
+      "src": "files/slides/anat3-eye-innervation/36.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 36
      }
@@ -816,12 +816,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/36.jpg",
+      "src": "files/slides/anat3-eye-innervation/36.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 36
      },
      {
-      "src": "files/slides/anat3-eye-innervation/11.jpg",
+      "src": "files/slides/anat3-eye-innervation/11.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 11
      }
@@ -845,27 +845,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/36.jpg",
+      "src": "files/slides/anat3-eye-innervation/36.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 36
      },
      {
-      "src": "files/slides/anat3-eye-innervation/37.jpg",
+      "src": "files/slides/anat3-eye-innervation/37.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 37
      },
      {
-      "src": "files/slides/anat3-orbital-appendages/26.jpg",
+      "src": "files/slides/anat3-orbital-appendages/26.webp",
       "lec": "Anatomy of the orbital appendages",
       "n": 26
      },
      {
-      "src": "files/slides/anat3-orbital-appendages/24.jpg",
+      "src": "files/slides/anat3-orbital-appendages/24.webp",
       "lec": "Anatomy of the orbital appendages",
       "n": 24
      },
      {
-      "src": "files/slides/anat3-eye-innervation/11.jpg",
+      "src": "files/slides/anat3-eye-innervation/11.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 11
      }
@@ -889,17 +889,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-orbital-appendages/19.jpg",
+      "src": "files/slides/anat3-orbital-appendages/19.webp",
       "lec": "Anatomy of the orbital appendages",
       "n": 19
      },
      {
-      "src": "files/slides/anat3-orbital-appendages/20.jpg",
+      "src": "files/slides/anat3-orbital-appendages/20.webp",
       "lec": "Anatomy of the orbital appendages",
       "n": 20
      },
      {
-      "src": "files/slides/anat3-orbital-appendages/24.jpg",
+      "src": "files/slides/anat3-orbital-appendages/24.webp",
       "lec": "Anatomy of the orbital appendages",
       "n": 24
      }
@@ -942,17 +942,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eyeball-1/21.jpg",
+      "src": "files/slides/anat3-eyeball-1/21.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 21
      },
      {
-      "src": "files/slides/anat3-eyeball-1/23.jpg",
+      "src": "files/slides/anat3-eyeball-1/23.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-eyeball-1/15.jpg",
+      "src": "files/slides/anat3-eyeball-1/15.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 15
      }
@@ -976,12 +976,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-clinical/14.jpg",
+      "src": "files/slides/anat3-ocular-clinical/14.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-ocular-clinical/15.jpg",
+      "src": "files/slides/anat3-ocular-clinical/15.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 15
      }
@@ -1005,12 +1005,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eyeball-1/17.jpg",
+      "src": "files/slides/anat3-eyeball-1/17.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 17
      },
      {
-      "src": "files/slides/anat3-eyeball-1/28.jpg",
+      "src": "files/slides/anat3-eyeball-1/28.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 28
      }
@@ -1034,22 +1034,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eyeball-1/24.jpg",
+      "src": "files/slides/anat3-eyeball-1/24.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 24
      },
      {
-      "src": "files/slides/anat3-eyeball-1/23.jpg",
+      "src": "files/slides/anat3-eyeball-1/23.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-eyeball-1/21.jpg",
+      "src": "files/slides/anat3-eyeball-1/21.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 21
      },
      {
-      "src": "files/slides/anat3-ocular-clinical/09.jpg",
+      "src": "files/slides/anat3-ocular-clinical/09.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 9
      }
@@ -1073,12 +1073,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eyeball-1/09.jpg",
+      "src": "files/slides/anat3-eyeball-1/09.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 9
      },
      {
-      "src": "files/slides/anat3-eyeball-1/18.jpg",
+      "src": "files/slides/anat3-eyeball-1/18.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 18
      }
@@ -1122,12 +1122,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-muscles/13.jpg",
+      "src": "files/slides/anat3-ocular-muscles/13.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 13
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/17.jpg",
+      "src": "files/slides/anat3-ocular-muscles/17.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 17
      }
@@ -1151,17 +1151,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-muscles/17.jpg",
+      "src": "files/slides/anat3-ocular-muscles/17.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 17
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/12.jpg",
+      "src": "files/slides/anat3-ocular-muscles/12.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-orbit/30.jpg",
+      "src": "files/slides/anat3-orbit/30.webp",
       "lec": "The orbit: osteology and myology",
       "n": 30
      }
@@ -1185,32 +1185,32 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/12.jpg",
+      "src": "files/slides/anat3-eye-innervation/12.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-eye-innervation/10.jpg",
+      "src": "files/slides/anat3-eye-innervation/10.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-orbit/24.jpg",
+      "src": "files/slides/anat3-orbit/24.webp",
       "lec": "The orbit: osteology and myology",
       "n": 24
      },
      {
-      "src": "files/slides/anat3-orbit/17.jpg",
+      "src": "files/slides/anat3-orbit/17.webp",
       "lec": "The orbit: osteology and myology",
       "n": 17
      },
      {
-      "src": "files/slides/anat3-orbit/30.jpg",
+      "src": "files/slides/anat3-orbit/30.webp",
       "lec": "The orbit: osteology and myology",
       "n": 30
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/13.jpg",
+      "src": "files/slides/anat3-ocular-muscles/13.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 13
      }
@@ -1234,27 +1234,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-orbit/24.jpg",
+      "src": "files/slides/anat3-orbit/24.webp",
       "lec": "The orbit: osteology and myology",
       "n": 24
      },
      {
-      "src": "files/slides/anat3-sinuses/22.jpg",
+      "src": "files/slides/anat3-sinuses/22.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 22
      },
      {
-      "src": "files/slides/anat3-eye-innervation/11.jpg",
+      "src": "files/slides/anat3-eye-innervation/11.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-eye-innervation/12.jpg",
+      "src": "files/slides/anat3-eye-innervation/12.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-pns/10.jpg",
+      "src": "files/slides/anat3-pns/10.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 10
      }
@@ -1298,17 +1298,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-muscles/33.jpg",
+      "src": "files/slides/anat3-ocular-muscles/33.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 33
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/32.jpg",
+      "src": "files/slides/anat3-ocular-muscles/32.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 32
      },
      {
-      "src": "files/slides/anat3-eye-innervation/33.jpg",
+      "src": "files/slides/anat3-eye-innervation/33.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 33
      }
@@ -1332,12 +1332,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/22.jpg",
+      "src": "files/slides/anat3-sinuses/22.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 22
      },
      {
-      "src": "files/slides/anat3-sinuses/21.jpg",
+      "src": "files/slides/anat3-sinuses/21.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 21
      }
@@ -1361,12 +1361,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/24.jpg",
+      "src": "files/slides/anat3-sinuses/24.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 24
      },
      {
-      "src": "files/slides/anat3-sinuses/06.jpg",
+      "src": "files/slides/anat3-sinuses/06.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 6
      }
@@ -1390,7 +1390,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/22.jpg",
+      "src": "files/slides/anat3-sinuses/22.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 22
      }
@@ -1434,17 +1434,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-muscles/12.jpg",
+      "src": "files/slides/anat3-ocular-muscles/12.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/13.jpg",
+      "src": "files/slides/anat3-ocular-muscles/13.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 13
      },
      {
-      "src": "files/slides/anat3-ocular-clinical/47.jpg",
+      "src": "files/slides/anat3-ocular-clinical/47.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 47
      }
@@ -1468,17 +1468,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/33.jpg",
+      "src": "files/slides/anat3-eye-innervation/33.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 33
      },
      {
-      "src": "files/slides/anat3-eye-innervation/29.jpg",
+      "src": "files/slides/anat3-eye-innervation/29.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 29
      },
      {
-      "src": "files/slides/anat3-eyeball-1/17.jpg",
+      "src": "files/slides/anat3-eyeball-1/17.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 17
      }
@@ -1502,12 +1502,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/10.jpg",
+      "src": "files/slides/anat3-eye-innervation/10.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-eye-innervation/11.jpg",
+      "src": "files/slides/anat3-eye-innervation/11.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 11
      }
@@ -1531,32 +1531,32 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-muscles/32.jpg",
+      "src": "files/slides/anat3-ocular-muscles/32.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 32
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/33.jpg",
+      "src": "files/slides/anat3-ocular-muscles/33.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 33
      },
      {
-      "src": "files/slides/anat3-ocular-clinical/39.jpg",
+      "src": "files/slides/anat3-ocular-clinical/39.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 39
      },
      {
-      "src": "files/slides/anat3-sinuses/22.jpg",
+      "src": "files/slides/anat3-sinuses/22.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 22
      },
      {
-      "src": "files/slides/anat3-eye-innervation/11.jpg",
+      "src": "files/slides/anat3-eye-innervation/11.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-eye-innervation/33.jpg",
+      "src": "files/slides/anat3-eye-innervation/33.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 33
      }
@@ -1599,12 +1599,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/33.jpg",
+      "src": "files/slides/anat3-eye-innervation/33.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 33
      },
      {
-      "src": "files/slides/anat3-eye-innervation/30.jpg",
+      "src": "files/slides/anat3-eye-innervation/30.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 30
      }
@@ -1628,22 +1628,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/11.jpg",
+      "src": "files/slides/anat3-eye-innervation/11.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-eye-innervation/31.jpg",
+      "src": "files/slides/anat3-eye-innervation/31.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 31
      },
      {
-      "src": "files/slides/anat3-eye-innervation/16.jpg",
+      "src": "files/slides/anat3-eye-innervation/16.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 16
      },
      {
-      "src": "files/slides/anat3-eye-innervation/10.jpg",
+      "src": "files/slides/anat3-eye-innervation/10.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 10
      }
@@ -1667,12 +1667,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/25.jpg",
+      "src": "files/slides/anat3-eye-innervation/25.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 25
      },
      {
-      "src": "files/slides/anat3-eye-innervation/27.jpg",
+      "src": "files/slides/anat3-eye-innervation/27.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 27
      }
@@ -1696,12 +1696,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eyeball-1/17.jpg",
+      "src": "files/slides/anat3-eyeball-1/17.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 17
      },
      {
-      "src": "files/slides/anat3-eye-innervation/11.jpg",
+      "src": "files/slides/anat3-eye-innervation/11.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 11
      }
@@ -1745,17 +1745,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-clinical/18.jpg",
+      "src": "files/slides/anat3-ocular-clinical/18.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 18
      },
      {
-      "src": "files/slides/anat3-orbit/07.jpg",
+      "src": "files/slides/anat3-orbit/07.webp",
       "lec": "The orbit: osteology and myology",
       "n": 7
      },
      {
-      "src": "files/slides/anat3-orbit/08.jpg",
+      "src": "files/slides/anat3-orbit/08.webp",
       "lec": "The orbit: osteology and myology",
       "n": 8
      }
@@ -1779,37 +1779,37 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-clinical/18.jpg",
+      "src": "files/slides/anat3-ocular-clinical/18.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 18
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/12.jpg",
+      "src": "files/slides/anat3-ocular-muscles/12.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-orbit/29.jpg",
+      "src": "files/slides/anat3-orbit/29.webp",
       "lec": "The orbit: osteology and myology",
       "n": 29
      },
      {
-      "src": "files/slides/anat3-eye-innervation/10.jpg",
+      "src": "files/slides/anat3-eye-innervation/10.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/15.jpg",
+      "src": "files/slides/anat3-ocular-muscles/15.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/13.jpg",
+      "src": "files/slides/anat3-ocular-muscles/13.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 13
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/17.jpg",
+      "src": "files/slides/anat3-ocular-muscles/17.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 17
      }
@@ -1833,12 +1833,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-clinical/18.jpg",
+      "src": "files/slides/anat3-ocular-clinical/18.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 18
      },
      {
-      "src": "files/slides/anat3-orbit/12.jpg",
+      "src": "files/slides/anat3-orbit/12.webp",
       "lec": "The orbit: osteology and myology",
       "n": 12
      }
@@ -1862,17 +1862,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-orbit/24.jpg",
+      "src": "files/slides/anat3-orbit/24.webp",
       "lec": "The orbit: osteology and myology",
       "n": 24
      },
      {
-      "src": "files/slides/anat3-orbit/27.jpg",
+      "src": "files/slides/anat3-orbit/27.webp",
       "lec": "The orbit: osteology and myology",
       "n": 27
      },
      {
-      "src": "files/slides/anat3-orbit/17.jpg",
+      "src": "files/slides/anat3-orbit/17.webp",
       "lec": "The orbit: osteology and myology",
       "n": 17
      }
@@ -1917,17 +1917,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-clinical/03.jpg",
+      "src": "files/slides/anat3-ocular-clinical/03.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 3
      },
      {
-      "src": "files/slides/anat3-ocular-clinical/08.jpg",
+      "src": "files/slides/anat3-ocular-clinical/08.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 8
      },
      {
-      "src": "files/slides/anat3-ocular-clinical/05.jpg",
+      "src": "files/slides/anat3-ocular-clinical/05.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 5
      }
@@ -1951,17 +1951,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-orbit/17.jpg",
+      "src": "files/slides/anat3-orbit/17.webp",
       "lec": "The orbit: osteology and myology",
       "n": 17
      },
      {
-      "src": "files/slides/anat3-ocular-clinical/08.jpg",
+      "src": "files/slides/anat3-ocular-clinical/08.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 8
      },
      {
-      "src": "files/slides/anat3-ocular-clinical/04.jpg",
+      "src": "files/slides/anat3-ocular-clinical/04.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 4
      }
@@ -1985,17 +1985,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-muscles/23.jpg",
+      "src": "files/slides/anat3-ocular-muscles/23.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-ocular-clinical/08.jpg",
+      "src": "files/slides/anat3-ocular-clinical/08.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 8
      },
      {
-      "src": "files/slides/anat3-eyeball-1/37.jpg",
+      "src": "files/slides/anat3-eyeball-1/37.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 37
      }
@@ -2019,12 +2019,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eyeball-1/34.jpg",
+      "src": "files/slides/anat3-eyeball-1/34.webp",
       "lec": "Anatomy of the eyeball I",
       "n": 34
      },
      {
-      "src": "files/slides/anat3-ocular-clinical/34.jpg",
+      "src": "files/slides/anat3-ocular-clinical/34.webp",
       "lec": "Clinical and applied anatomy of ocular muscles and eyeball",
       "n": 34
      }
@@ -2066,17 +2066,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/15.jpg",
+      "src": "files/slides/anat3-oral-cavity/15.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-oral-cavity/14.jpg",
+      "src": "files/slides/anat3-oral-cavity/14.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-pns/10.jpg",
+      "src": "files/slides/anat3-pns/10.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 10
      }
@@ -2100,17 +2100,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/15.jpg",
+      "src": "files/slides/anat3-oral-cavity/15.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-oral-cavity/07.jpg",
+      "src": "files/slides/anat3-oral-cavity/07.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 7
      },
      {
-      "src": "files/slides/anat3-pns/10.jpg",
+      "src": "files/slides/anat3-pns/10.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 10
      }
@@ -2134,22 +2134,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/15.jpg",
+      "src": "files/slides/anat3-oral-cavity/15.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-oral-cavity/31.jpg",
+      "src": "files/slides/anat3-oral-cavity/31.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 31
      },
      {
-      "src": "files/slides/anat3-eye-innervation/36.jpg",
+      "src": "files/slides/anat3-eye-innervation/36.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 36
      },
      {
-      "src": "files/slides/anat3-pns/10.jpg",
+      "src": "files/slides/anat3-pns/10.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 10
      }
@@ -2173,12 +2173,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/15.jpg",
+      "src": "files/slides/anat3-oral-cavity/15.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-oral-cavity/23.jpg",
+      "src": "files/slides/anat3-oral-cavity/23.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 23
      }
@@ -2220,27 +2220,27 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/28.jpg",
+      "src": "files/slides/anat3-oral-cavity/28.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 28
      },
      {
-      "src": "files/slides/anat3-oral-cavity/06.jpg",
+      "src": "files/slides/anat3-oral-cavity/06.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 6
      },
      {
-      "src": "files/slides/anat3-oral-cavity/04.jpg",
+      "src": "files/slides/anat3-oral-cavity/04.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 4
      },
      {
-      "src": "files/slides/anat3-oral-cavity/29.jpg",
+      "src": "files/slides/anat3-oral-cavity/29.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 29
      },
      {
-      "src": "files/slides/anat3-oral-cavity/31.jpg",
+      "src": "files/slides/anat3-oral-cavity/31.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 31
      }
@@ -2264,17 +2264,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/31.jpg",
+      "src": "files/slides/anat3-oral-cavity/31.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 31
      },
      {
-      "src": "files/slides/anat3-eye-innervation/36.jpg",
+      "src": "files/slides/anat3-eye-innervation/36.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 36
      },
      {
-      "src": "files/slides/anat3-pns/10.jpg",
+      "src": "files/slides/anat3-pns/10.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 10
      }
@@ -2298,22 +2298,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/27.jpg",
+      "src": "files/slides/anat3-oral-cavity/27.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 27
      },
      {
-      "src": "files/slides/anat3-oral-cavity/29.jpg",
+      "src": "files/slides/anat3-oral-cavity/29.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 29
      },
      {
-      "src": "files/slides/anat3-oral-cavity/25.jpg",
+      "src": "files/slides/anat3-oral-cavity/25.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 25
      },
      {
-      "src": "files/slides/anat3-oral-cavity/31.jpg",
+      "src": "files/slides/anat3-oral-cavity/31.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 31
      }
@@ -2337,22 +2337,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-oral-cavity/06.jpg",
+      "src": "files/slides/anat3-oral-cavity/06.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 6
      },
      {
-      "src": "files/slides/anat3-oral-cavity/29.jpg",
+      "src": "files/slides/anat3-oral-cavity/29.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 29
      },
      {
-      "src": "files/slides/anat3-oral-cavity/05.jpg",
+      "src": "files/slides/anat3-oral-cavity/05.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 5
      },
      {
-      "src": "files/slides/anat3-oral-cavity/27.jpg",
+      "src": "files/slides/anat3-oral-cavity/27.webp",
       "lec": "Oral cavity proper, tongue and palate",
       "n": 27
      }
@@ -2396,12 +2396,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ocular-muscles/11.jpg",
+      "src": "files/slides/anat3-ocular-muscles/11.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/17.jpg",
+      "src": "files/slides/anat3-ocular-muscles/17.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 17
      }
@@ -2425,7 +2425,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/22.jpg",
+      "src": "files/slides/anat3-sinuses/22.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 22
      }
@@ -2449,12 +2449,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/24.jpg",
+      "src": "files/slides/anat3-sinuses/24.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 24
      },
      {
-      "src": "files/slides/anat3-sinuses/16.jpg",
+      "src": "files/slides/anat3-sinuses/16.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 16
      }
@@ -2478,17 +2478,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/13.jpg",
+      "src": "files/slides/anat3-sinuses/13.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 13
      },
      {
-      "src": "files/slides/anat3-sinuses/19.jpg",
+      "src": "files/slides/anat3-sinuses/19.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 19
      },
      {
-      "src": "files/slides/anat3-pns/10.jpg",
+      "src": "files/slides/anat3-pns/10.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 10
      }
@@ -2512,17 +2512,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-eye-innervation/14.jpg",
+      "src": "files/slides/anat3-eye-innervation/14.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-eye-innervation/15.jpg",
+      "src": "files/slides/anat3-eye-innervation/15.webp",
       "lec": "Motor and sensory innervation of the eye and its appendages",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-ocular-muscles/12.jpg",
+      "src": "files/slides/anat3-ocular-muscles/12.webp",
       "lec": "Anatomy of the eyeball II",
       "n": 12
      }
@@ -2565,12 +2565,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/12.jpg",
+      "src": "files/slides/anat3-sinuses/12.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-sinuses/24.jpg",
+      "src": "files/slides/anat3-sinuses/24.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 24
      }
@@ -2594,12 +2594,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/12.jpg",
+      "src": "files/slides/anat3-sinuses/12.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-sinuses/11.jpg",
+      "src": "files/slides/anat3-sinuses/11.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 11
      }
@@ -2623,22 +2623,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-sinuses/13.jpg",
+      "src": "files/slides/anat3-sinuses/13.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 13
      },
      {
-      "src": "files/slides/anat3-sinuses/23.jpg",
+      "src": "files/slides/anat3-sinuses/23.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-sinuses/15.jpg",
+      "src": "files/slides/anat3-sinuses/15.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-sinuses/19.jpg",
+      "src": "files/slides/anat3-sinuses/19.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 19
      }
@@ -2662,17 +2662,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply/46.jpg",
+      "src": "files/slides/anat3-blood-supply/46.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 46
      },
      {
-      "src": "files/slides/anat3-blood-supply/48.jpg",
+      "src": "files/slides/anat3-blood-supply/48.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 48
      },
      {
-      "src": "files/slides/anat3-sinuses/15.jpg",
+      "src": "files/slides/anat3-sinuses/15.webp",
       "lec": "Nose and paranasal sinuses",
       "n": 15
      }

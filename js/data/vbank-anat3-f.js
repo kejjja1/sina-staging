@@ -26,37 +26,37 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ventricles/11.jpg",
+      "src": "files/slides/anat3-ventricles/11.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-ventricles/24.jpg",
+      "src": "files/slides/anat3-ventricles/24.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 24
      },
      {
-      "src": "files/slides/anat3-ventricles/28.jpg",
+      "src": "files/slides/anat3-ventricles/28.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 28
      },
      {
-      "src": "files/slides/anat3-ventricles/34.jpg",
+      "src": "files/slides/anat3-ventricles/34.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 34
      },
      {
-      "src": "files/slides/anat3-ventricles/48.jpg",
+      "src": "files/slides/anat3-ventricles/48.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 48
      },
      {
-      "src": "files/slides/anat3-ventricles/49.jpg",
+      "src": "files/slides/anat3-ventricles/49.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 49
      },
      {
-      "src": "files/slides/anat3-ventricles/54.jpg",
+      "src": "files/slides/anat3-ventricles/54.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 54
      }
@@ -98,27 +98,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ventricles/25.jpg",
+      "src": "files/slides/anat3-ventricles/25.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 25
      },
      {
-      "src": "files/slides/anat3-ventricles/26.jpg",
+      "src": "files/slides/anat3-ventricles/26.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 26
      },
      {
-      "src": "files/slides/anat3-ventricles/28.jpg",
+      "src": "files/slides/anat3-ventricles/28.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 28
      },
      {
-      "src": "files/slides/anat3-ventricles/56.jpg",
+      "src": "files/slides/anat3-ventricles/56.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 56
      },
      {
-      "src": "files/slides/anat3-ventricles/57.jpg",
+      "src": "files/slides/anat3-ventricles/57.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 57
      }
@@ -160,32 +160,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ventricles/19.jpg",
+      "src": "files/slides/anat3-ventricles/19.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 19
      },
      {
-      "src": "files/slides/anat3-ventricles/36.jpg",
+      "src": "files/slides/anat3-ventricles/36.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 36
      },
      {
-      "src": "files/slides/anat3-ventricles/42.jpg",
+      "src": "files/slides/anat3-ventricles/42.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 42
      },
      {
-      "src": "files/slides/anat3-ventricles/49.jpg",
+      "src": "files/slides/anat3-ventricles/49.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 49
      },
      {
-      "src": "files/slides/anat3-ventricles/53.jpg",
+      "src": "files/slides/anat3-ventricles/53.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 53
      },
      {
-      "src": "files/slides/anat3-ventricles/54.jpg",
+      "src": "files/slides/anat3-ventricles/54.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 54
      }
@@ -227,32 +227,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ventricles/34.jpg",
+      "src": "files/slides/anat3-ventricles/34.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 34
      },
      {
-      "src": "files/slides/anat3-ventricles/42.jpg",
+      "src": "files/slides/anat3-ventricles/42.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 42
      },
      {
-      "src": "files/slides/anat3-ventricles/48.jpg",
+      "src": "files/slides/anat3-ventricles/48.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 48
      },
      {
-      "src": "files/slides/anat3-ventricles/49.jpg",
+      "src": "files/slides/anat3-ventricles/49.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 49
      },
      {
-      "src": "files/slides/anat3-ventricles/52.jpg",
+      "src": "files/slides/anat3-ventricles/52.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 52
      },
      {
-      "src": "files/slides/anat3-ventricles/54.jpg",
+      "src": "files/slides/anat3-ventricles/54.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 54
      }
@@ -294,32 +294,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ventricles/34.jpg",
+      "src": "files/slides/anat3-ventricles/34.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 34
      },
      {
-      "src": "files/slides/anat3-ventricles/39.jpg",
+      "src": "files/slides/anat3-ventricles/39.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 39
      },
      {
-      "src": "files/slides/anat3-ventricles/44.jpg",
+      "src": "files/slides/anat3-ventricles/44.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 44
      },
      {
-      "src": "files/slides/anat3-ventricles/48.jpg",
+      "src": "files/slides/anat3-ventricles/48.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 48
      },
      {
-      "src": "files/slides/anat3-ventricles/52.jpg",
+      "src": "files/slides/anat3-ventricles/52.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 52
      },
      {
-      "src": "files/slides/anat3-ventricles/60.jpg",
+      "src": "files/slides/anat3-ventricles/60.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 60
      }
@@ -361,42 +361,42 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ventricles/28.jpg",
+      "src": "files/slides/anat3-ventricles/28.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 28
      },
      {
-      "src": "files/slides/anat3-ventricles/34.jpg",
+      "src": "files/slides/anat3-ventricles/34.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 34
      },
      {
-      "src": "files/slides/anat3-ventricles/44.jpg",
+      "src": "files/slides/anat3-ventricles/44.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 44
      },
      {
-      "src": "files/slides/anat3-ventricles/48.jpg",
+      "src": "files/slides/anat3-ventricles/48.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 48
      },
      {
-      "src": "files/slides/anat3-ventricles/49.jpg",
+      "src": "files/slides/anat3-ventricles/49.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 49
      },
      {
-      "src": "files/slides/anat3-ventricles/54.jpg",
+      "src": "files/slides/anat3-ventricles/54.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 54
      },
      {
-      "src": "files/slides/anat3-ventricles/56.jpg",
+      "src": "files/slides/anat3-ventricles/56.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 56
      },
      {
-      "src": "files/slides/anat3-ventricles/57.jpg",
+      "src": "files/slides/anat3-ventricles/57.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 57
      }
@@ -438,17 +438,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-ventricles/30.jpg",
+      "src": "files/slides/anat3-ventricles/30.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 30
      },
      {
-      "src": "files/slides/anat3-ventricles/32.jpg",
+      "src": "files/slides/anat3-ventricles/32.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 32
      },
      {
-      "src": "files/slides/anat3-ventricles/33.jpg",
+      "src": "files/slides/anat3-ventricles/33.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 33
      }
@@ -484,12 +484,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neuro-intro/23.jpg",
+      "src": "files/slides/anat3-neuro-intro/23.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-neuro-intro/29.jpg",
+      "src": "files/slides/anat3-neuro-intro/29.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 29
      }
@@ -531,22 +531,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neuro-intro/23.jpg",
+      "src": "files/slides/anat3-neuro-intro/23.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-neuro-intro/26.jpg",
+      "src": "files/slides/anat3-neuro-intro/26.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 26
      },
      {
-      "src": "files/slides/anat3-neuro-intro/28.jpg",
+      "src": "files/slides/anat3-neuro-intro/28.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 28
      },
      {
-      "src": "files/slides/anat3-neuro-intro/29.jpg",
+      "src": "files/slides/anat3-neuro-intro/29.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 29
      }
@@ -588,17 +588,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neuro-intro/14.jpg",
+      "src": "files/slides/anat3-neuro-intro/14.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-neuro-intro/19.jpg",
+      "src": "files/slides/anat3-neuro-intro/19.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 19
      },
      {
-      "src": "files/slides/anat3-neuro-intro/21.jpg",
+      "src": "files/slides/anat3-neuro-intro/21.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 21
      }
@@ -640,22 +640,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neuro-intro/12.jpg",
+      "src": "files/slides/anat3-neuro-intro/12.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-neuro-intro/17.jpg",
+      "src": "files/slides/anat3-neuro-intro/17.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 17
      },
      {
-      "src": "files/slides/anat3-neuro-intro/18.jpg",
+      "src": "files/slides/anat3-neuro-intro/18.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 18
      },
      {
-      "src": "files/slides/anat3-spinal-cord/21.jpg",
+      "src": "files/slides/anat3-spinal-cord/21.webp",
       "lec": "Anatomy of the spinal cord",
       "n": 21
      }
@@ -698,37 +698,37 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neuro-intro/21.jpg",
+      "src": "files/slides/anat3-neuro-intro/21.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 21
      },
      {
-      "src": "files/slides/anat3-neuro-intro/22.jpg",
+      "src": "files/slides/anat3-neuro-intro/22.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 22
      },
      {
-      "src": "files/slides/anat3-descending-tracts/21.jpg",
+      "src": "files/slides/anat3-descending-tracts/21.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 21
      },
      {
-      "src": "files/slides/anat3-descending-tracts/23.jpg",
+      "src": "files/slides/anat3-descending-tracts/23.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-descending-tracts/27.jpg",
+      "src": "files/slides/anat3-descending-tracts/27.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 27
      },
      {
-      "src": "files/slides/anat3-descending-tracts/28.jpg",
+      "src": "files/slides/anat3-descending-tracts/28.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 28
      },
      {
-      "src": "files/slides/anat3-descending-tracts/29.jpg",
+      "src": "files/slides/anat3-descending-tracts/29.webp",
       "lec": "Functional anatomy: the descending tracts",
       "n": 29
      }
@@ -770,22 +770,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neuro-intro/23.jpg",
+      "src": "files/slides/anat3-neuro-intro/23.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-neuro-intro/24.jpg",
+      "src": "files/slides/anat3-neuro-intro/24.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 24
      },
      {
-      "src": "files/slides/anat3-neuro-intro/29.jpg",
+      "src": "files/slides/anat3-neuro-intro/29.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 29
      },
      {
-      "src": "files/slides/anat3-neuro-intro/30.jpg",
+      "src": "files/slides/anat3-neuro-intro/30.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 30
      }
@@ -827,27 +827,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-neuro-intro/18.jpg",
+      "src": "files/slides/anat3-neuro-intro/18.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 18
      },
      {
-      "src": "files/slides/anat3-neuro-intro/20.jpg",
+      "src": "files/slides/anat3-neuro-intro/20.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 20
      },
      {
-      "src": "files/slides/anat3-neuro-intro/21.jpg",
+      "src": "files/slides/anat3-neuro-intro/21.webp",
       "lec": "Introduction and embryological development of the CNS",
       "n": 21
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/11.jpg",
+      "src": "files/slides/anat3-ascending-tracts/11.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-ascending-tracts/34.jpg",
+      "src": "files/slides/anat3-ascending-tracts/34.webp",
       "lec": "Functional anatomy: the ascending tracts",
       "n": 34
      }
@@ -883,22 +883,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-skull-tutorial/10.jpg",
+      "src": "files/slides/anat3-skull-tutorial/10.webp",
       "lec": "Neuroanatomy tutorial: osteology of the skull",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-skull-tutorial/12.jpg",
+      "src": "files/slides/anat3-skull-tutorial/12.webp",
       "lec": "Neuroanatomy tutorial: osteology of the skull",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-skull-tutorial/22.jpg",
+      "src": "files/slides/anat3-skull-tutorial/22.webp",
       "lec": "Neuroanatomy tutorial: osteology of the skull",
       "n": 22
      },
      {
-      "src": "files/slides/anat3-ventricles/39.jpg",
+      "src": "files/slides/anat3-ventricles/39.webp",
       "lec": "Anatomy of the ventricles and CSF",
       "n": 39
      }
@@ -940,22 +940,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-skull-tutorial/08.jpg",
+      "src": "files/slides/anat3-skull-tutorial/08.webp",
       "lec": "Neuroanatomy tutorial: osteology of the skull",
       "n": 8
      },
      {
-      "src": "files/slides/anat3-skull-tutorial/10.jpg",
+      "src": "files/slides/anat3-skull-tutorial/10.webp",
       "lec": "Neuroanatomy tutorial: osteology of the skull",
       "n": 10
      },
      {
-      "src": "files/slides/anat3-skull-tutorial/12.jpg",
+      "src": "files/slides/anat3-skull-tutorial/12.webp",
       "lec": "Neuroanatomy tutorial: osteology of the skull",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-skull-tutorial/22.jpg",
+      "src": "files/slides/anat3-skull-tutorial/22.webp",
       "lec": "Neuroanatomy tutorial: osteology of the skull",
       "n": 22
      }
@@ -997,22 +997,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-skull-tutorial/05.jpg",
+      "src": "files/slides/anat3-skull-tutorial/05.webp",
       "lec": "Neuroanatomy tutorial: osteology of the skull",
       "n": 5
      },
      {
-      "src": "files/slides/anat3-skull-tutorial/06.jpg",
+      "src": "files/slides/anat3-skull-tutorial/06.webp",
       "lec": "Neuroanatomy tutorial: osteology of the skull",
       "n": 6
      },
      {
-      "src": "files/slides/anat3-skull-tutorial/15.jpg",
+      "src": "files/slides/anat3-skull-tutorial/15.webp",
       "lec": "Neuroanatomy tutorial: osteology of the skull",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-skull-tutorial/22.jpg",
+      "src": "files/slides/anat3-skull-tutorial/22.webp",
       "lec": "Neuroanatomy tutorial: osteology of the skull",
       "n": 22
      }
@@ -1054,12 +1054,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-skull-tutorial/12.jpg",
+      "src": "files/slides/anat3-skull-tutorial/12.webp",
       "lec": "Neuroanatomy tutorial: osteology of the skull",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/09.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/09.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 9
      }
@@ -1101,22 +1101,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-skull-tutorial/05.jpg",
+      "src": "files/slides/anat3-skull-tutorial/05.webp",
       "lec": "Neuroanatomy tutorial: osteology of the skull",
       "n": 5
      },
      {
-      "src": "files/slides/anat3-skull-tutorial/06.jpg",
+      "src": "files/slides/anat3-skull-tutorial/06.webp",
       "lec": "Neuroanatomy tutorial: osteology of the skull",
       "n": 6
      },
      {
-      "src": "files/slides/anat3-skull-tutorial/15.jpg",
+      "src": "files/slides/anat3-skull-tutorial/15.webp",
       "lec": "Neuroanatomy tutorial: osteology of the skull",
       "n": 15
      },
      {
-      "src": "files/slides/anat3-skull-tutorial/22.jpg",
+      "src": "files/slides/anat3-skull-tutorial/22.webp",
       "lec": "Neuroanatomy tutorial: osteology of the skull",
       "n": 22
      }
@@ -1158,17 +1158,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-skull-tutorial/11.jpg",
+      "src": "files/slides/anat3-skull-tutorial/11.webp",
       "lec": "Neuroanatomy tutorial: osteology of the skull",
       "n": 11
      },
      {
-      "src": "files/slides/anat3-skull-tutorial/12.jpg",
+      "src": "files/slides/anat3-skull-tutorial/12.webp",
       "lec": "Neuroanatomy tutorial: osteology of the skull",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-skull-tutorial/14.jpg",
+      "src": "files/slides/anat3-skull-tutorial/14.webp",
       "lec": "Neuroanatomy tutorial: osteology of the skull",
       "n": 14
      }
@@ -1204,32 +1204,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-skull-tutorial/09.jpg",
+      "src": "files/slides/anat3-skull-tutorial/09.webp",
       "lec": "Neuroanatomy tutorial: osteology of the skull",
       "n": 9
      },
      {
-      "src": "files/slides/anat3-skull-tutorial/05.jpg",
+      "src": "files/slides/anat3-skull-tutorial/05.webp",
       "lec": "Neuroanatomy tutorial: osteology of the skull",
       "n": 5
      },
      {
-      "src": "files/slides/anat3-skull-tutorial/12.jpg",
+      "src": "files/slides/anat3-skull-tutorial/12.webp",
       "lec": "Neuroanatomy tutorial: osteology of the skull",
       "n": 12
      },
      {
-      "src": "files/slides/anat3-skull-tutorial/13.jpg",
+      "src": "files/slides/anat3-skull-tutorial/13.webp",
       "lec": "Neuroanatomy tutorial: osteology of the skull",
       "n": 13
      },
      {
-      "src": "files/slides/anat3-blood-supply/43.jpg",
+      "src": "files/slides/anat3-blood-supply/43.webp",
       "lec": "Blood supply of the facio-maxillary region",
       "n": 43
      },
      {
-      "src": "files/slides/anat3-pns/22.jpg",
+      "src": "files/slides/anat3-pns/22.webp",
       "lec": "Anatomy of the peripheral nervous system",
       "n": 22
      }
@@ -1265,37 +1265,37 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply-cns/14.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/14.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 14
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/16.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/16.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 16
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/17.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/17.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 17
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/24.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/24.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 24
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/26.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/26.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 26
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/40.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/40.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 40
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/52.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/52.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 52
      }
@@ -1337,32 +1337,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/anat3-blood-supply-cns/22.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/22.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 22
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/23.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/23.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 23
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/24.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/24.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 24
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/36.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/36.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 36
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/37.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/37.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 37
      },
      {
-      "src": "files/slides/anat3-blood-supply-cns/40.jpg",
+      "src": "files/slides/anat3-blood-supply-cns/40.webp",
       "lec": "Blood supply of the central nervous system",
       "n": 40
      }

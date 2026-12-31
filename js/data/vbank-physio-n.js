@@ -26,17 +26,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-intro-neuro/39.jpg",
+      "src": "files/slides/physio-intro-neuro/39.webp",
       "lec": "Introduction to neurophysiology",
       "n": 39
      },
      {
-      "src": "files/slides/physio-intro-neuro/40.jpg",
+      "src": "files/slides/physio-intro-neuro/40.webp",
       "lec": "Introduction to neurophysiology",
       "n": 40
      },
      {
-      "src": "files/slides/physio-intro-neuro/31.jpg",
+      "src": "files/slides/physio-intro-neuro/31.webp",
       "lec": "Introduction to neurophysiology",
       "n": 31
      }
@@ -78,17 +78,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-myotatic/35.jpg",
+      "src": "files/slides/physio-myotatic/35.webp",
       "lec": "The myotatic reflexes",
       "n": 35
      },
      {
-      "src": "files/slides/physio-myotatic/17.jpg",
+      "src": "files/slides/physio-myotatic/17.webp",
       "lec": "The myotatic reflexes",
       "n": 17
      },
      {
-      "src": "files/slides/physio-myotatic/21.jpg",
+      "src": "files/slides/physio-myotatic/21.webp",
       "lec": "The myotatic reflexes",
       "n": 21
      }
@@ -130,17 +130,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-myotatic/34.jpg",
+      "src": "files/slides/physio-myotatic/34.webp",
       "lec": "The myotatic reflexes",
       "n": 34
      },
      {
-      "src": "files/slides/physio-myotatic/06.jpg",
+      "src": "files/slides/physio-myotatic/06.webp",
       "lec": "The myotatic reflexes",
       "n": 6
      },
      {
-      "src": "files/slides/physio-myotatic/28.jpg",
+      "src": "files/slides/physio-myotatic/28.webp",
       "lec": "The myotatic reflexes",
       "n": 28
      }
@@ -176,22 +176,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-stress/20.jpg",
+      "src": "files/slides/physio-stress/20.webp",
       "lec": "Physiology of stress, 2025-2026 slides",
       "n": 20
      },
      {
-      "src": "files/slides/physio-stress/10.jpg",
+      "src": "files/slides/physio-stress/10.webp",
       "lec": "Physiology of stress, 2025-2026 slides",
       "n": 10
      },
      {
-      "src": "files/slides/physio-stress/18.jpg",
+      "src": "files/slides/physio-stress/18.webp",
       "lec": "Physiology of stress, 2025-2026 slides",
       "n": 18
      },
      {
-      "src": "files/slides/physio-stress/15.jpg",
+      "src": "files/slides/physio-stress/15.webp",
       "lec": "Physiology of stress, 2025-2026 slides",
       "n": 15
      }
@@ -233,12 +233,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-stress/05.jpg",
+      "src": "files/slides/physio-stress/05.webp",
       "lec": "Physiology of stress, 2025-2026 slides",
       "n": 5
      },
      {
-      "src": "files/slides/physio-stress/09.jpg",
+      "src": "files/slides/physio-stress/09.webp",
       "lec": "Physiology of stress, 2025-2026 slides",
       "n": 9
      }
@@ -280,12 +280,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-vestibular/19.jpg",
+      "src": "files/slides/physio-vestibular/19.webp",
       "lec": "The vestibular system",
       "n": 19
      },
      {
-      "src": "files/slides/physio-vestibular/21.jpg",
+      "src": "files/slides/physio-vestibular/21.webp",
       "lec": "The vestibular system",
       "n": 21
      }
@@ -327,17 +327,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-vestibular/23.jpg",
+      "src": "files/slides/physio-vestibular/23.webp",
       "lec": "The vestibular system",
       "n": 23
      },
      {
-      "src": "files/slides/physio-vestibular/09.jpg",
+      "src": "files/slides/physio-vestibular/09.webp",
       "lec": "The vestibular system",
       "n": 9
      },
      {
-      "src": "files/slides/physio-vestibular/11.jpg",
+      "src": "files/slides/physio-vestibular/11.webp",
       "lec": "The vestibular system",
       "n": 11
      }
@@ -373,27 +373,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-taste-smell/14.jpg",
+      "src": "files/slides/physio-taste-smell/14.webp",
       "lec": "Taste and olfaction",
       "n": 14
      },
      {
-      "src": "files/slides/physio-taste-smell/22.jpg",
+      "src": "files/slides/physio-taste-smell/22.webp",
       "lec": "Taste and olfaction",
       "n": 22
      },
      {
-      "src": "files/slides/physio-taste-smell/23.jpg",
+      "src": "files/slides/physio-taste-smell/23.webp",
       "lec": "Taste and olfaction",
       "n": 23
      },
      {
-      "src": "files/slides/physio-taste-smell/12.jpg",
+      "src": "files/slides/physio-taste-smell/12.webp",
       "lec": "Taste and olfaction",
       "n": 12
      },
      {
-      "src": "files/slides/physio-taste-smell/09.jpg",
+      "src": "files/slides/physio-taste-smell/09.webp",
       "lec": "Taste and olfaction",
       "n": 9
      }
@@ -435,22 +435,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-taste-smell/22.jpg",
+      "src": "files/slides/physio-taste-smell/22.webp",
       "lec": "Taste and olfaction",
       "n": 22
      },
      {
-      "src": "files/slides/physio-taste-smell/19.jpg",
+      "src": "files/slides/physio-taste-smell/19.webp",
       "lec": "Taste and olfaction",
       "n": 19
      },
      {
-      "src": "files/slides/physio-taste-smell/17.jpg",
+      "src": "files/slides/physio-taste-smell/17.webp",
       "lec": "Taste and olfaction",
       "n": 17
      },
      {
-      "src": "files/slides/physio-taste-smell/25.jpg",
+      "src": "files/slides/physio-taste-smell/25.webp",
       "lec": "Taste and olfaction",
       "n": 25
      }
@@ -492,17 +492,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-gfr/20.jpg",
+      "src": "files/slides/physio-renal-gfr/20.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 20
      },
      {
-      "src": "files/slides/physio-renal-gfr/18.jpg",
+      "src": "files/slides/physio-renal-gfr/18.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 18
      },
      {
-      "src": "files/slides/physio-renal-gfr/15.jpg",
+      "src": "files/slides/physio-renal-gfr/15.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 15
      }
@@ -544,22 +544,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-gfr/08.jpg",
+      "src": "files/slides/physio-renal-gfr/08.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 8
      },
      {
-      "src": "files/slides/physio-renal-gfr/10.jpg",
+      "src": "files/slides/physio-renal-gfr/10.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 10
      },
      {
-      "src": "files/slides/physio-renal-gfr/11.jpg",
+      "src": "files/slides/physio-renal-gfr/11.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 11
      },
      {
-      "src": "files/slides/physio-renal-gfr/13.jpg",
+      "src": "files/slides/physio-renal-gfr/13.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 13
      }
@@ -601,12 +601,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-intro/06.jpg",
+      "src": "files/slides/physio-renal-intro/06.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 6
      },
      {
-      "src": "files/slides/physio-renal-intro/05.jpg",
+      "src": "files/slides/physio-renal-intro/05.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 5
      }
@@ -648,22 +648,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-intro/05.jpg",
+      "src": "files/slides/physio-renal-intro/05.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 5
      },
      {
-      "src": "files/slides/physio-renal-intro/09.jpg",
+      "src": "files/slides/physio-renal-intro/09.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 9
      },
      {
-      "src": "files/slides/physio-renal-intro/22.jpg",
+      "src": "files/slides/physio-renal-intro/22.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 22
      },
      {
-      "src": "files/slides/physio-bioen-regulation/36.jpg",
+      "src": "files/slides/physio-bioen-regulation/36.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 36
      }
@@ -705,12 +705,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-intro/06.jpg",
+      "src": "files/slides/physio-renal-intro/06.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 6
      },
      {
-      "src": "files/slides/physio-renal-intro/05.jpg",
+      "src": "files/slides/physio-renal-intro/05.webp",
       "lec": "Renal physiology 1: introduction",
       "n": 5
      }
@@ -752,22 +752,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-nephron/17.jpg",
+      "src": "files/slides/physio-renal-nephron/17.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 17
      },
      {
-      "src": "files/slides/physio-renal-nephron/20.jpg",
+      "src": "files/slides/physio-renal-nephron/20.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 20
      },
      {
-      "src": "files/slides/physio-renal-nephron/23.jpg",
+      "src": "files/slides/physio-renal-nephron/23.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 23
      },
      {
-      "src": "files/slides/physio-renal-reabs/16.jpg",
+      "src": "files/slides/physio-renal-reabs/16.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 16
      }
@@ -809,22 +809,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-nephron/13.jpg",
+      "src": "files/slides/physio-renal-nephron/13.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 13
      },
      {
-      "src": "files/slides/physio-renal-nephron/15.jpg",
+      "src": "files/slides/physio-renal-nephron/15.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 15
      },
      {
-      "src": "files/slides/physio-renal-nephron/21.jpg",
+      "src": "files/slides/physio-renal-nephron/21.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 21
      },
      {
-      "src": "files/slides/physio-renal-nephron/23.jpg",
+      "src": "files/slides/physio-renal-nephron/23.webp",
       "lec": "Renal physiology 2: physiology of the nephron",
       "n": 23
      }
@@ -861,27 +861,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-reabs/13.jpg",
+      "src": "files/slides/physio-renal-reabs/13.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 13
      },
      {
-      "src": "files/slides/physio-renal-reabs/15.jpg",
+      "src": "files/slides/physio-renal-reabs/15.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 15
      },
      {
-      "src": "files/slides/physio-bioen-atp/18.jpg",
+      "src": "files/slides/physio-bioen-atp/18.webp",
       "lec": "Bioenergetics 4: ATP as energy source",
       "n": 18
      },
      {
-      "src": "files/slides/physio-renal-gfr/11.jpg",
+      "src": "files/slides/physio-renal-gfr/11.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 11
      },
      {
-      "src": "files/slides/physio-renal-reabs/37.jpg",
+      "src": "files/slides/physio-renal-reabs/37.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 37
      }
@@ -923,12 +923,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-reabs/07.jpg",
+      "src": "files/slides/physio-renal-reabs/07.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 7
      },
      {
-      "src": "files/slides/physio-renal-reabs/09.jpg",
+      "src": "files/slides/physio-renal-reabs/09.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 9
      }
@@ -964,27 +964,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-acidbase/23.jpg",
+      "src": "files/slides/physio-renal-acidbase/23.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 23
      },
      {
-      "src": "files/slides/physio-renal-acidbase/20.jpg",
+      "src": "files/slides/physio-renal-acidbase/20.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 20
      },
      {
-      "src": "files/slides/physio-renal-acidbase/24.jpg",
+      "src": "files/slides/physio-renal-acidbase/24.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 24
      },
      {
-      "src": "files/slides/physio-renal-acidbase/15.jpg",
+      "src": "files/slides/physio-renal-acidbase/15.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 15
      },
      {
-      "src": "files/slides/physio-renal-acidbase/14.jpg",
+      "src": "files/slides/physio-renal-acidbase/14.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 14
      }
@@ -1026,17 +1026,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-intro/15.jpg",
+      "src": "files/slides/physio-bioen-intro/15.webp",
       "lec": "Bioenergetics 1: introduction",
       "n": 15
      },
      {
-      "src": "files/slides/physio-bioen-intro/14.jpg",
+      "src": "files/slides/physio-bioen-intro/14.webp",
       "lec": "Bioenergetics 1: introduction",
       "n": 14
      },
      {
-      "src": "files/slides/physio-bioen-regulation/32.jpg",
+      "src": "files/slides/physio-bioen-regulation/32.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 32
      }
@@ -1078,12 +1078,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-intro/17.jpg",
+      "src": "files/slides/physio-bioen-intro/17.webp",
       "lec": "Bioenergetics 1: introduction",
       "n": 17
      },
      {
-      "src": "files/slides/physio-bioen-intro/15.jpg",
+      "src": "files/slides/physio-bioen-intro/15.webp",
       "lec": "Bioenergetics 1: introduction",
       "n": 15
      }
@@ -1119,17 +1119,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-intro/07.jpg",
+      "src": "files/slides/physio-bioen-intro/07.webp",
       "lec": "Bioenergetics 1: introduction",
       "n": 7
      },
      {
-      "src": "files/slides/physio-bioen-intro/14.jpg",
+      "src": "files/slides/physio-bioen-intro/14.webp",
       "lec": "Bioenergetics 1: introduction",
       "n": 14
      },
      {
-      "src": "files/slides/physio-bioen-intro/06.jpg",
+      "src": "files/slides/physio-bioen-intro/06.webp",
       "lec": "Bioenergetics 1: introduction",
       "n": 6
      }
@@ -1171,17 +1171,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-regulation/06.jpg",
+      "src": "files/slides/physio-bioen-regulation/06.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 6
      },
      {
-      "src": "files/slides/physio-bioen-regulation/10.jpg",
+      "src": "files/slides/physio-bioen-regulation/10.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 10
      },
      {
-      "src": "files/slides/physio-bioen-regulation/40.jpg",
+      "src": "files/slides/physio-bioen-regulation/40.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 40
      }
@@ -1223,12 +1223,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-lipids/14.jpg",
+      "src": "files/slides/physio-bioen-lipids/14.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 14
      },
      {
-      "src": "files/slides/physio-bioen-lipids/12.jpg",
+      "src": "files/slides/physio-bioen-lipids/12.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 12
      }
@@ -1270,17 +1270,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-lipids/14.jpg",
+      "src": "files/slides/physio-bioen-lipids/14.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 14
      },
      {
-      "src": "files/slides/physio-bioen-lipids/10.jpg",
+      "src": "files/slides/physio-bioen-lipids/10.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 10
      },
      {
-      "src": "files/slides/physio-bioen-lipids/09.jpg",
+      "src": "files/slides/physio-bioen-lipids/09.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 9
      }
@@ -1322,7 +1322,7 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-lipids/02.jpg",
+      "src": "files/slides/physio-bioen-lipids/02.webp",
       "lec": "Bioenergetics 3: lipid metabolism",
       "n": 2
      }
@@ -1358,17 +1358,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-atp/09.jpg",
+      "src": "files/slides/physio-bioen-atp/09.webp",
       "lec": "Bioenergetics 4: ATP as energy source",
       "n": 9
      },
      {
-      "src": "files/slides/physio-bioen-regulation/29.jpg",
+      "src": "files/slides/physio-bioen-regulation/29.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 29
      },
      {
-      "src": "files/slides/physio-bioen-balance/03.jpg",
+      "src": "files/slides/physio-bioen-balance/03.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 3
      }
@@ -1410,17 +1410,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-balance/32.jpg",
+      "src": "files/slides/physio-bioen-balance/32.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 32
      },
      {
-      "src": "files/slides/physio-bioen-balance/14.jpg",
+      "src": "files/slides/physio-bioen-balance/14.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 14
      },
      {
-      "src": "files/slides/physio-bioen-balance/25.jpg",
+      "src": "files/slides/physio-bioen-balance/25.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 25
      }
@@ -1456,17 +1456,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-revision/16.jpg",
+      "src": "files/slides/physio-bioen-revision/16.webp",
       "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
       "n": 16
      },
      {
-      "src": "files/slides/physio-bioen-revision/14.jpg",
+      "src": "files/slides/physio-bioen-revision/14.webp",
       "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
       "n": 14
      },
      {
-      "src": "files/slides/physio-bioen-balance/14.jpg",
+      "src": "files/slides/physio-bioen-balance/14.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 14
      }
@@ -1509,22 +1509,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-revision/04.jpg",
+      "src": "files/slides/physio-bioen-revision/04.webp",
       "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
       "n": 4
      },
      {
-      "src": "files/slides/physio-bioen-balance/14.jpg",
+      "src": "files/slides/physio-bioen-balance/14.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 14
      },
      {
-      "src": "files/slides/physio-bioen-balance/11.jpg",
+      "src": "files/slides/physio-bioen-balance/11.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 11
      },
      {
-      "src": "files/slides/physio-bioen-revision/06.jpg",
+      "src": "files/slides/physio-bioen-revision/06.webp",
       "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
       "n": 6
      }
@@ -1567,22 +1567,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-balance/32.jpg",
+      "src": "files/slides/physio-bioen-balance/32.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 32
      },
      {
-      "src": "files/slides/physio-bioen-balance/18.jpg",
+      "src": "files/slides/physio-bioen-balance/18.webp",
       "lec": "Bioenergetics 5: energy balance",
       "n": 18
      },
      {
-      "src": "files/slides/physio-bioen-revision/13.jpg",
+      "src": "files/slides/physio-bioen-revision/13.webp",
       "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
       "n": 13
      },
      {
-      "src": "files/slides/physio-bioen-revision/04.jpg",
+      "src": "files/slides/physio-bioen-revision/04.webp",
       "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
       "n": 4
      }
@@ -1618,12 +1618,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-revision/03.jpg",
+      "src": "files/slides/physio-bioen-revision/03.webp",
       "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
       "n": 3
      },
      {
-      "src": "files/slides/physio-bioen-revision/02.jpg",
+      "src": "files/slides/physio-bioen-revision/02.webp",
       "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
       "n": 2
      }
@@ -1665,22 +1665,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-onsite/18.jpg",
+      "src": "files/slides/physio-renal-onsite/18.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 18
      },
      {
-      "src": "files/slides/physio-renal-onsite/11.jpg",
+      "src": "files/slides/physio-renal-onsite/11.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 11
      },
      {
-      "src": "files/slides/physio-renal-onsite/09.jpg",
+      "src": "files/slides/physio-renal-onsite/09.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 9
      },
      {
-      "src": "files/slides/physio-renal-onsite/07.jpg",
+      "src": "files/slides/physio-renal-onsite/07.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 7
      }
@@ -1722,17 +1722,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-onsite/15.jpg",
+      "src": "files/slides/physio-renal-onsite/15.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 15
      },
      {
-      "src": "files/slides/physio-renal-onsite/16.jpg",
+      "src": "files/slides/physio-renal-onsite/16.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 16
      },
      {
-      "src": "files/slides/physio-renal-reabs/40.jpg",
+      "src": "files/slides/physio-renal-reabs/40.webp",
       "lec": "Renal physiology 5: tubular reabsorption",
       "n": 40
      }
@@ -1774,22 +1774,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-onsite/09.jpg",
+      "src": "files/slides/physio-renal-onsite/09.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 9
      },
      {
-      "src": "files/slides/physio-renal-onsite/10.jpg",
+      "src": "files/slides/physio-renal-onsite/10.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 10
      },
      {
-      "src": "files/slides/physio-renal-onsite/14.jpg",
+      "src": "files/slides/physio-renal-onsite/14.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 14
      },
      {
-      "src": "files/slides/physio-renal-onsite/16.jpg",
+      "src": "files/slides/physio-renal-onsite/16.webp",
       "lec": "Renal physiology 7: on-site revision (GFR control and RAAS)",
       "n": 16
      }
@@ -1825,12 +1825,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-hearing/13.jpg",
+      "src": "files/slides/physio-hearing/13.webp",
       "lec": "Physiology of hearing",
       "n": 13
      },
      {
-      "src": "files/slides/physio-hearing/14.jpg",
+      "src": "files/slides/physio-hearing/14.webp",
       "lec": "Physiology of hearing",
       "n": 14
      }
@@ -1872,17 +1872,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-hearing/10.jpg",
+      "src": "files/slides/physio-hearing/10.webp",
       "lec": "Physiology of hearing",
       "n": 10
      },
      {
-      "src": "files/slides/physio-hearing/11.jpg",
+      "src": "files/slides/physio-hearing/11.webp",
       "lec": "Physiology of hearing",
       "n": 11
      },
      {
-      "src": "files/slides/physio-hearing/13.jpg",
+      "src": "files/slides/physio-hearing/13.webp",
       "lec": "Physiology of hearing",
       "n": 13
      }
@@ -1924,22 +1924,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-hearing/05.jpg",
+      "src": "files/slides/physio-hearing/05.webp",
       "lec": "Physiology of hearing",
       "n": 5
      },
      {
-      "src": "files/slides/physio-hearing/06.jpg",
+      "src": "files/slides/physio-hearing/06.webp",
       "lec": "Physiology of hearing",
       "n": 6
      },
      {
-      "src": "files/slides/physio-hearing/07.jpg",
+      "src": "files/slides/physio-hearing/07.webp",
       "lec": "Physiology of hearing",
       "n": 7
      },
      {
-      "src": "files/slides/physio-hearing/08.jpg",
+      "src": "files/slides/physio-hearing/08.webp",
       "lec": "Physiology of hearing",
       "n": 8
      }
@@ -1981,17 +1981,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-onsite/50.jpg",
+      "src": "files/slides/physio-bioen-onsite/50.webp",
       "lec": "Bioenergetics 7: on-site revision (appetite and nutrients)",
       "n": 50
      },
      {
-      "src": "files/slides/physio-bioen-onsite/51.jpg",
+      "src": "files/slides/physio-bioen-onsite/51.webp",
       "lec": "Bioenergetics 7: on-site revision (appetite and nutrients)",
       "n": 51
      },
      {
-      "src": "files/slides/physio-bioen-onsite/52.jpg",
+      "src": "files/slides/physio-bioen-onsite/52.webp",
       "lec": "Bioenergetics 7: on-site revision (appetite and nutrients)",
       "n": 52
      }
@@ -2034,17 +2034,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-onsite/49.jpg",
+      "src": "files/slides/physio-bioen-onsite/49.webp",
       "lec": "Bioenergetics 7: on-site revision (appetite and nutrients)",
       "n": 49
      },
      {
-      "src": "files/slides/physio-bioen-regulation/10.jpg",
+      "src": "files/slides/physio-bioen-regulation/10.webp",
       "lec": "Bioenergetics 2: regulation of energy metabolism",
       "n": 10
      },
      {
-      "src": "files/slides/physio-bioen-onsite/51.jpg",
+      "src": "files/slides/physio-bioen-onsite/51.webp",
       "lec": "Bioenergetics 7: on-site revision (appetite and nutrients)",
       "n": 51
      }

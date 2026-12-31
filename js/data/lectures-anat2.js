@@ -180,7 +180,7 @@ SINA.lectures["anat2-abdominal-wall"] = {
    "why": "Camper's is fatty.",
    "slides": [
     {
-     "src": "files/slides/anat2-abdominal-wall/52.jpg",
+     "src": "files/slides/anat2-abdominal-wall/52.webp",
      "lec": "Abdominal wall and inguinal canal",
      "n": 52
     }
@@ -198,12 +198,12 @@ SINA.lectures["anat2-abdominal-wall"] = {
    "why": "External oblique is outermost.",
    "slides": [
     {
-     "src": "files/slides/anat2-abdominal-wall/21.jpg",
+     "src": "files/slides/anat2-abdominal-wall/21.webp",
      "lec": "Abdominal wall and inguinal canal",
      "n": 21
     },
     {
-     "src": "files/slides/anat2-abdominal-wall/25.jpg",
+     "src": "files/slides/anat2-abdominal-wall/25.webp",
      "lec": "Abdominal wall and inguinal canal",
      "n": 25
     }
@@ -221,12 +221,12 @@ SINA.lectures["anat2-abdominal-wall"] = {
    "why": "Its rolled lower edge.",
    "slides": [
     {
-     "src": "files/slides/anat2-abdominal-wall/22.jpg",
+     "src": "files/slides/anat2-abdominal-wall/22.webp",
      "lec": "Abdominal wall and inguinal canal",
      "n": 22
     },
     {
-     "src": "files/slides/anat2-abdominal-wall/25.jpg",
+     "src": "files/slides/anat2-abdominal-wall/25.webp",
      "lec": "Abdominal wall and inguinal canal",
      "n": 25
     }
@@ -244,7 +244,7 @@ SINA.lectures["anat2-abdominal-wall"] = {
    "why": "Surrounds the spermatic cord.",
    "slides": [
     {
-     "src": "files/slides/anat2-abdominal-wall/25.jpg",
+     "src": "files/slides/anat2-abdominal-wall/25.webp",
      "lec": "Abdominal wall and inguinal canal",
      "n": 25
     }
@@ -262,7 +262,7 @@ SINA.lectures["anat2-abdominal-wall"] = {
    "why": "All aponeuroses pass in front.",
    "slides": [
     {
-     "src": "files/slides/anat2-abdominal-wall/52.jpg",
+     "src": "files/slides/anat2-abdominal-wall/52.webp",
      "lec": "Abdominal wall and inguinal canal",
      "n": 52
     }
@@ -280,7 +280,7 @@ SINA.lectures["anat2-abdominal-wall"] = {
    "why": "Urachus → median umbilical ligament.",
    "slides": [
     {
-     "src": "files/slides/anat2-abdominal-wall/38.jpg",
+     "src": "files/slides/anat2-abdominal-wall/38.webp",
      "lec": "Abdominal wall and inguinal canal",
      "n": 38
     }
@@ -298,7 +298,7 @@ SINA.lectures["anat2-abdominal-wall"] = {
    "why": "Above: axillary.",
    "slides": [
     {
-     "src": "files/slides/anat2-abdominal-wall/43.jpg",
+     "src": "files/slides/anat2-abdominal-wall/43.webp",
      "lec": "Abdominal wall and inguinal canal",
      "n": 43
     }
@@ -316,7 +316,7 @@ SINA.lectures["anat2-abdominal-wall"] = {
    "why": "Lateral edge of rectus.",
    "slides": [
     {
-     "src": "files/slides/anat2-abdominal-wall/29.jpg",
+     "src": "files/slides/anat2-abdominal-wall/29.webp",
      "lec": "Abdominal wall and inguinal canal",
      "n": 29
     }
@@ -334,12 +334,12 @@ SINA.lectures["anat2-abdominal-wall"] = {
    "why": "Superficial ring is in the EO.",
    "slides": [
     {
-     "src": "files/slides/anat2-abdominal-wall/34.jpg",
+     "src": "files/slides/anat2-abdominal-wall/34.webp",
      "lec": "Abdominal wall and inguinal canal",
      "n": 34
     },
     {
-     "src": "files/slides/anat2-abdominal-wall/63.jpg",
+     "src": "files/slides/anat2-abdominal-wall/63.webp",
      "lec": "Abdominal wall and inguinal canal",
      "n": 63
     }
@@ -357,7 +357,7 @@ SINA.lectures["anat2-abdominal-wall"] = {
    "why": "Plus lacunar ligament.",
    "slides": [
     {
-     "src": "files/slides/anat2-abdominal-wall/66.jpg",
+     "src": "files/slides/anat2-abdominal-wall/66.webp",
      "lec": "Abdominal wall and inguinal canal",
      "n": 66
     }
@@ -375,7 +375,7 @@ SINA.lectures["anat2-abdominal-wall"] = {
    "why": "Plus ilio-inguinal nerve.",
    "slides": [
     {
-     "src": "files/slides/anat2-abdominal-wall/67.jpg",
+     "src": "files/slides/anat2-abdominal-wall/67.webp",
      "lec": "Abdominal wall and inguinal canal",
      "n": 67
     }
@@ -393,12 +393,12 @@ SINA.lectures["anat2-abdominal-wall"] = {
    "why": "Direct: medial.",
    "slides": [
     {
-     "src": "files/slides/anat2-abdominal-wall/25.jpg",
+     "src": "files/slides/anat2-abdominal-wall/25.webp",
      "lec": "Abdominal wall and inguinal canal",
      "n": 25
     },
     {
-     "src": "files/slides/anat2-abdominal-wall/62.jpg",
+     "src": "files/slides/anat2-abdominal-wall/62.webp",
      "lec": "Abdominal wall and inguinal canal",
      "n": 62
     }
@@ -416,7 +416,7 @@ SINA.lectures["anat2-abdominal-wall"] = {
    "why": "Psoas is medial.",
    "slides": [
     {
-     "src": "files/slides/anat2-abdominal-wall/81.jpg",
+     "src": "files/slides/anat2-abdominal-wall/81.webp",
      "lec": "Abdominal wall and inguinal canal",
      "n": 81
     }
@@ -841,12 +841,12 @@ SINA.lectures["anat2-stomach-oesophagus"] = {
    "why": "From C6 to T11.",
    "slides": [
     {
-     "src": "files/slides/anat2-stomach-oesophagus/04.jpg",
+     "src": "files/slides/anat2-stomach-oesophagus/04.webp",
      "lec": "Oesophagus and stomach",
      "n": 4
     },
     {
-     "src": "files/slides/anat2-stomach-oesophagus/09.jpg",
+     "src": "files/slides/anat2-stomach-oesophagus/09.webp",
      "lec": "Oesophagus and stomach",
      "n": 9
     }
@@ -864,7 +864,7 @@ SINA.lectures["anat2-stomach-oesophagus"] = {
    "why": "Continues from the pharynx.",
    "slides": [
     {
-     "src": "files/slides/anat2-stomach-oesophagus/09.jpg",
+     "src": "files/slides/anat2-stomach-oesophagus/09.webp",
      "lec": "Oesophagus and stomach",
      "n": 9
     }
@@ -882,12 +882,12 @@ SINA.lectures["anat2-stomach-oesophagus"] = {
    "why": "Oesophageal hiatus.",
    "slides": [
     {
-     "src": "files/slides/anat2-stomach-oesophagus/09.jpg",
+     "src": "files/slides/anat2-stomach-oesophagus/09.webp",
      "lec": "Oesophagus and stomach",
      "n": 9
     },
     {
-     "src": "files/slides/anat2-stomach-oesophagus/16.jpg",
+     "src": "files/slides/anat2-stomach-oesophagus/16.webp",
      "lec": "Oesophagus and stomach",
      "n": 16
     }
@@ -905,7 +905,7 @@ SINA.lectures["anat2-stomach-oesophagus"] = {
    "why": "GERD is LES dysfunction with reflux.",
    "slides": [
     {
-     "src": "files/slides/anat2-stomach-oesophagus/10.jpg",
+     "src": "files/slides/anat2-stomach-oesophagus/10.webp",
      "lec": "Oesophagus and stomach",
      "n": 10
     }
@@ -923,7 +923,7 @@ SINA.lectures["anat2-stomach-oesophagus"] = {
    "why": "Resists abrasion.",
    "slides": [
     {
-     "src": "files/slides/anat2-stomach-oesophagus/12.jpg",
+     "src": "files/slides/anat2-stomach-oesophagus/12.webp",
      "lec": "Oesophagus and stomach",
      "n": 12
     }
@@ -941,7 +941,7 @@ SINA.lectures["anat2-stomach-oesophagus"] = {
    "why": "Lower third smooth.",
    "slides": [
     {
-     "src": "files/slides/anat2-stomach-oesophagus/12.jpg",
+     "src": "files/slides/anat2-stomach-oesophagus/12.webp",
      "lec": "Oesophagus and stomach",
      "n": 12
     }
@@ -959,12 +959,12 @@ SINA.lectures["anat2-stomach-oesophagus"] = {
    "why": "Enlarged LA can compress it.",
    "slides": [
     {
-     "src": "files/slides/anat2-stomach-oesophagus/09.jpg",
+     "src": "files/slides/anat2-stomach-oesophagus/09.webp",
      "lec": "Oesophagus and stomach",
      "n": 9
     },
     {
-     "src": "files/slides/anat2-stomach-oesophagus/19.jpg",
+     "src": "files/slides/anat2-stomach-oesophagus/19.webp",
      "lec": "Oesophagus and stomach",
      "n": 19
     }
@@ -982,12 +982,12 @@ SINA.lectures["anat2-stomach-oesophagus"] = {
    "why": "Portosystemic anastomosis site.",
    "slides": [
     {
-     "src": "files/slides/anat2-stomach-oesophagus/22.jpg",
+     "src": "files/slides/anat2-stomach-oesophagus/22.webp",
      "lec": "Oesophagus and stomach",
      "n": 22
     },
     {
-     "src": "files/slides/anat2-stomach-oesophagus/65.jpg",
+     "src": "files/slides/anat2-stomach-oesophagus/65.webp",
      "lec": "Oesophagus and stomach",
      "n": 65
     }
@@ -1005,7 +1005,7 @@ SINA.lectures["anat2-stomach-oesophagus"] = {
    "why": "Part of the lesser omentum.",
    "slides": [
     {
-     "src": "files/slides/anat2-stomach-oesophagus/58.jpg",
+     "src": "files/slides/anat2-stomach-oesophagus/58.webp",
      "lec": "Oesophagus and stomach",
      "n": 58
     }
@@ -1023,7 +1023,7 @@ SINA.lectures["anat2-stomach-oesophagus"] = {
    "why": "Controls liver bleeding.",
    "slides": [
     {
-     "src": "files/slides/anat2-stomach-oesophagus/56.jpg",
+     "src": "files/slides/anat2-stomach-oesophagus/56.webp",
      "lec": "Oesophagus and stomach",
      "n": 56
     }
@@ -1041,17 +1041,17 @@ SINA.lectures["anat2-stomach-oesophagus"] = {
    "why": "From the splenic artery.",
    "slides": [
     {
-     "src": "files/slides/anat2-stomach-oesophagus/62.jpg",
+     "src": "files/slides/anat2-stomach-oesophagus/62.webp",
      "lec": "Oesophagus and stomach",
      "n": 62
     },
     {
-     "src": "files/slides/anat2-stomach-oesophagus/63.jpg",
+     "src": "files/slides/anat2-stomach-oesophagus/63.webp",
      "lec": "Oesophagus and stomach",
      "n": 63
     },
     {
-     "src": "files/slides/anat2-stomach-oesophagus/58.jpg",
+     "src": "files/slides/anat2-stomach-oesophagus/58.webp",
      "lec": "Oesophagus and stomach",
      "n": 58
     }
@@ -1069,12 +1069,12 @@ SINA.lectures["anat2-stomach-oesophagus"] = {
    "why": "Lesser curvature.",
    "slides": [
     {
-     "src": "files/slides/anat2-stomach-oesophagus/62.jpg",
+     "src": "files/slides/anat2-stomach-oesophagus/62.webp",
      "lec": "Oesophagus and stomach",
      "n": 62
     },
     {
-     "src": "files/slides/anat2-stomach-oesophagus/63.jpg",
+     "src": "files/slides/anat2-stomach-oesophagus/63.webp",
      "lec": "Oesophagus and stomach",
      "n": 63
     }
@@ -1092,12 +1092,12 @@ SINA.lectures["anat2-stomach-oesophagus"] = {
    "why": "Greater curvature.",
    "slides": [
     {
-     "src": "files/slides/anat2-stomach-oesophagus/62.jpg",
+     "src": "files/slides/anat2-stomach-oesophagus/62.webp",
      "lec": "Oesophagus and stomach",
      "n": 62
     },
     {
-     "src": "files/slides/anat2-stomach-oesophagus/63.jpg",
+     "src": "files/slides/anat2-stomach-oesophagus/63.webp",
      "lec": "Oesophagus and stomach",
      "n": 63
     }
@@ -1115,7 +1115,7 @@ SINA.lectures["anat2-stomach-oesophagus"] = {
    "why": "Stimulates secretion and motility.",
    "slides": [
     {
-     "src": "files/slides/anat2-stomach-oesophagus/68.jpg",
+     "src": "files/slides/anat2-stomach-oesophagus/68.webp",
      "lec": "Oesophagus and stomach",
      "n": 68
     }
@@ -1520,12 +1520,12 @@ SINA.lectures["anat2-small-intestine"] = {
    "why": "Longest part of the GI tract.",
    "slides": [
     {
-     "src": "files/slides/anat2-small-intestine/06.jpg",
+     "src": "files/slides/anat2-small-intestine/06.webp",
      "lec": "The small intestine",
      "n": 6
     },
     {
-     "src": "files/slides/anat2-small-intestine/07.jpg",
+     "src": "files/slides/anat2-small-intestine/07.webp",
      "lec": "The small intestine",
      "n": 7
     }
@@ -1543,7 +1543,7 @@ SINA.lectures["anat2-small-intestine"] = {
    "why": "Jejunum 2/5.",
    "slides": [
     {
-     "src": "files/slides/anat2-small-intestine/47.jpg",
+     "src": "files/slides/anat2-small-intestine/47.webp",
      "lec": "The small intestine",
      "n": 47
     }
@@ -1561,7 +1561,7 @@ SINA.lectures["anat2-small-intestine"] = {
    "why": "Except its first part.",
    "slides": [
     {
-     "src": "files/slides/anat2-small-intestine/21.jpg",
+     "src": "files/slides/anat2-small-intestine/21.webp",
      "lec": "The small intestine",
      "n": 21
     }
@@ -1579,7 +1579,7 @@ SINA.lectures["anat2-small-intestine"] = {
    "why": "Major duodenal papilla.",
    "slides": [
     {
-     "src": "files/slides/anat2-small-intestine/22.jpg",
+     "src": "files/slides/anat2-small-intestine/22.webp",
      "lec": "The small intestine",
      "n": 22
     }
@@ -1597,7 +1597,7 @@ SINA.lectures["anat2-small-intestine"] = {
    "why": "Horizontal part.",
    "slides": [
     {
-     "src": "files/slides/anat2-small-intestine/45.jpg",
+     "src": "files/slides/anat2-small-intestine/45.webp",
      "lec": "The small intestine",
      "n": 45
     }
@@ -1615,7 +1615,7 @@ SINA.lectures["anat2-small-intestine"] = {
    "why": "Suspensory ligament of the duodenum.",
    "slides": [
     {
-     "src": "files/slides/anat2-small-intestine/26.jpg",
+     "src": "files/slides/anat2-small-intestine/26.webp",
      "lec": "The small intestine",
      "n": 26
     }
@@ -1633,12 +1633,12 @@ SINA.lectures["anat2-small-intestine"] = {
    "why": "Submucosal glands.",
    "slides": [
     {
-     "src": "files/slides/anat2-small-intestine/04.jpg",
+     "src": "files/slides/anat2-small-intestine/04.webp",
      "lec": "The small intestine",
      "n": 4
     },
     {
-     "src": "files/slides/anat2-small-intestine/36.jpg",
+     "src": "files/slides/anat2-small-intestine/36.webp",
      "lec": "The small intestine",
      "n": 36
     }
@@ -1656,7 +1656,7 @@ SINA.lectures["anat2-small-intestine"] = {
    "why": "Aggregated lymphoid follicles.",
    "slides": [
     {
-     "src": "files/slides/anat2-small-intestine/35.jpg",
+     "src": "files/slides/anat2-small-intestine/35.webp",
      "lec": "The small intestine",
      "n": 35
     }
@@ -1674,7 +1674,7 @@ SINA.lectures["anat2-small-intestine"] = {
    "why": "Long vasa recta.",
    "slides": [
     {
-     "src": "files/slides/anat2-small-intestine/42.jpg",
+     "src": "files/slides/anat2-small-intestine/42.webp",
      "lec": "The small intestine",
      "n": 42
     }
@@ -1692,7 +1692,7 @@ SINA.lectures["anat2-small-intestine"] = {
    "why": "15-18 branches.",
    "slides": [
     {
-     "src": "files/slides/anat2-small-intestine/43.jpg",
+     "src": "files/slides/anat2-small-intestine/43.webp",
      "lec": "The small intestine",
      "n": 43
     }
@@ -1710,7 +1710,7 @@ SINA.lectures["anat2-small-intestine"] = {
    "why": "Long in the jejunum.",
    "slides": [
     {
-     "src": "files/slides/anat2-small-intestine/43.jpg",
+     "src": "files/slides/anat2-small-intestine/43.webp",
      "lec": "The small intestine",
      "n": 43
     }
@@ -1728,12 +1728,12 @@ SINA.lectures["anat2-small-intestine"] = {
    "why": "Secrete defensins.",
    "slides": [
     {
-     "src": "files/slides/anat2-small-intestine/04.jpg",
+     "src": "files/slides/anat2-small-intestine/04.webp",
      "lec": "The small intestine",
      "n": 4
     },
     {
-     "src": "files/slides/anat2-small-intestine/11.jpg",
+     "src": "files/slides/anat2-small-intestine/11.webp",
      "lec": "The small intestine",
      "n": 11
     }
@@ -2138,7 +2138,7 @@ SINA.lectures["anat2-colon"] = {
    "why": "That happens in the small intestine.",
    "slides": [
     {
-     "src": "files/slides/anat2-colon/03.jpg",
+     "src": "files/slides/anat2-colon/03.webp",
      "lec": "The colon and appendix",
      "n": 3
     }
@@ -2156,7 +2156,7 @@ SINA.lectures["anat2-colon"] = {
    "why": "Three bands.",
    "slides": [
     {
-     "src": "files/slides/anat2-colon/09.jpg",
+     "src": "files/slides/anat2-colon/09.webp",
      "lec": "The colon and appendix",
      "n": 9
     }
@@ -2174,7 +2174,7 @@ SINA.lectures["anat2-colon"] = {
    "why": "About 75% of people.",
    "slides": [
     {
-     "src": "files/slides/anat2-colon/10.jpg",
+     "src": "files/slides/anat2-colon/10.webp",
      "lec": "The colon and appendix",
      "n": 10
     }
@@ -2192,7 +2192,7 @@ SINA.lectures["anat2-colon"] = {
    "why": "Surgical landmark.",
    "slides": [
     {
-     "src": "files/slides/anat2-colon/13.jpg",
+     "src": "files/slides/anat2-colon/13.webp",
      "lec": "The colon and appendix",
      "n": 13
     }
@@ -2210,7 +2210,7 @@ SINA.lectures["anat2-colon"] = {
    "why": "Blind diverticulum.",
    "slides": [
     {
-     "src": "files/slides/anat2-colon/13.jpg",
+     "src": "files/slides/anat2-colon/13.webp",
      "lec": "The colon and appendix",
      "n": 13
     }
@@ -2228,7 +2228,7 @@ SINA.lectures["anat2-colon"] = {
    "why": "Retrocaecal, pelvic, etc.",
    "slides": [
     {
-     "src": "files/slides/anat2-colon/14.jpg",
+     "src": "files/slides/anat2-colon/14.webp",
      "lec": "The colon and appendix",
      "n": 14
     }
@@ -2246,12 +2246,12 @@ SINA.lectures["anat2-colon"] = {
    "why": "Transverse mesocolon (and sigmoid).",
    "slides": [
     {
-     "src": "files/slides/anat2-colon/09.jpg",
+     "src": "files/slides/anat2-colon/09.webp",
      "lec": "The colon and appendix",
      "n": 9
     },
     {
-     "src": "files/slides/anat2-colon/25.jpg",
+     "src": "files/slides/anat2-colon/25.webp",
      "lec": "The colon and appendix",
      "n": 25
     }
@@ -2269,7 +2269,7 @@ SINA.lectures["anat2-colon"] = {
    "why": "Important in surgery.",
    "slides": [
     {
-     "src": "files/slides/anat2-colon/22.jpg",
+     "src": "files/slides/anat2-colon/22.webp",
      "lec": "The colon and appendix",
      "n": 22
     }
@@ -2287,12 +2287,12 @@ SINA.lectures["anat2-colon"] = {
    "why": "Supplies the transverse colon.",
    "slides": [
     {
-     "src": "files/slides/anat2-colon/09.jpg",
+     "src": "files/slides/anat2-colon/09.webp",
      "lec": "The colon and appendix",
      "n": 9
     },
     {
-     "src": "files/slides/anat2-colon/17.jpg",
+     "src": "files/slides/anat2-colon/17.webp",
      "lec": "The colon and appendix",
      "n": 17
     }
@@ -2344,7 +2344,7 @@ SINA.lectures["anat2-colon"] = {
    "why": "The arrow points to: Superior mesenteric artery. Supplies the caecum, appendix, ascending colon and proximal two thirds of the transverse colon.",
    "slides": [
     {
-     "src": "files/slides/anat2-colon/17.jpg",
+     "src": "files/slides/anat2-colon/17.webp",
      "lec": "The colon and appendix",
      "n": 17
     }
@@ -2788,7 +2788,7 @@ SINA.lectures["anat2-liver"] = {
    "why": "4-5% in infants.",
    "slides": [
     {
-     "src": "files/slides/anat2-liver/02.jpg",
+     "src": "files/slides/anat2-liver/02.webp",
      "lec": "The liver",
      "n": 2
     }
@@ -2806,12 +2806,12 @@ SINA.lectures["anat2-liver"] = {
    "why": "Outflow: hepatic veins and bile ducts.",
    "slides": [
     {
-     "src": "files/slides/anat2-liver/39.jpg",
+     "src": "files/slides/anat2-liver/39.webp",
      "lec": "The liver",
      "n": 39
     },
     {
-     "src": "files/slides/anat2-liver/66.jpg",
+     "src": "files/slides/anat2-liver/66.webp",
      "lec": "The liver",
      "n": 66
     }
@@ -2829,12 +2829,12 @@ SINA.lectures["anat2-liver"] = {
    "why": "To the 6th left rib.",
    "slides": [
     {
-     "src": "files/slides/anat2-liver/07.jpg",
+     "src": "files/slides/anat2-liver/07.webp",
      "lec": "The liver",
      "n": 7
     },
     {
-     "src": "files/slides/anat2-liver/08.jpg",
+     "src": "files/slides/anat2-liver/08.webp",
      "lec": "The liver",
      "n": 8
     }
@@ -2852,7 +2852,7 @@ SINA.lectures["anat2-liver"] = {
    "why": "Not covered by peritoneum.",
    "slides": [
     {
-     "src": "files/slides/anat2-liver/11.jpg",
+     "src": "files/slides/anat2-liver/11.webp",
      "lec": "The liver",
      "n": 11
     }
@@ -2870,12 +2870,12 @@ SINA.lectures["anat2-liver"] = {
    "why": "Ligamentum venosum = ductus venosus.",
    "slides": [
     {
-     "src": "files/slides/anat2-liver/22.jpg",
+     "src": "files/slides/anat2-liver/22.webp",
      "lec": "The liver",
      "n": 22
     },
     {
-     "src": "files/slides/anat2-liver/28.jpg",
+     "src": "files/slides/anat2-liver/28.webp",
      "lec": "The liver",
      "n": 28
     }
@@ -2893,7 +2893,7 @@ SINA.lectures["anat2-liver"] = {
    "why": "Segment 1.",
    "slides": [
     {
-     "src": "files/slides/anat2-liver/55.jpg",
+     "src": "files/slides/anat2-liver/55.webp",
      "lec": "The liver",
      "n": 55
     }
@@ -2911,7 +2911,7 @@ SINA.lectures["anat2-liver"] = {
    "why": "To the porta hepatis.",
    "slides": [
     {
-     "src": "files/slides/anat2-liver/39.jpg",
+     "src": "files/slides/anat2-liver/39.webp",
      "lec": "The liver",
      "n": 39
     }
@@ -2929,7 +2929,7 @@ SINA.lectures["anat2-liver"] = {
    "why": "The fourth is retroperitoneal.",
    "slides": [
     {
-     "src": "files/slides/anat2-liver/42.jpg",
+     "src": "files/slides/anat2-liver/42.webp",
      "lec": "The liver",
      "n": 42
     }
@@ -2947,7 +2947,7 @@ SINA.lectures["anat2-liver"] = {
    "why": "Around the umbilicus.",
    "slides": [
     {
-     "src": "files/slides/anat2-liver/42.jpg",
+     "src": "files/slides/anat2-liver/42.webp",
      "lec": "The liver",
      "n": 42
     }
@@ -2965,7 +2965,7 @@ SINA.lectures["anat2-liver"] = {
    "why": "4 sectors, 2 hemilivers.",
    "slides": [
     {
-     "src": "files/slides/anat2-liver/50.jpg",
+     "src": "files/slides/anat2-liver/50.webp",
      "lec": "The liver",
      "n": 50
     }
@@ -2983,12 +2983,12 @@ SINA.lectures["anat2-liver"] = {
    "why": "Main portal fissure.",
    "slides": [
     {
-     "src": "files/slides/anat2-liver/51.jpg",
+     "src": "files/slides/anat2-liver/51.webp",
      "lec": "The liver",
      "n": 51
     },
     {
-     "src": "files/slides/anat2-liver/52.jpg",
+     "src": "files/slides/anat2-liver/52.webp",
      "lec": "The liver",
      "n": 52
     }
@@ -3006,12 +3006,12 @@ SINA.lectures["anat2-liver"] = {
    "why": "Drains directly into the IVC.",
    "slides": [
     {
-     "src": "files/slides/anat2-liver/30.jpg",
+     "src": "files/slides/anat2-liver/30.webp",
      "lec": "The liver",
      "n": 30
     },
     {
-     "src": "files/slides/anat2-liver/55.jpg",
+     "src": "files/slides/anat2-liver/55.webp",
      "lec": "The liver",
      "n": 55
     }
@@ -3029,7 +3029,7 @@ SINA.lectures["anat2-liver"] = {
    "why": "Somatic innervation.",
    "slides": [
     {
-     "src": "files/slides/anat2-liver/66.jpg",
+     "src": "files/slides/anat2-liver/66.webp",
      "lec": "The liver",
      "n": 66
     }
@@ -3096,7 +3096,7 @@ SINA.lectures["anat2-liver"] = {
    "why": "The arrow points to: Right hepatic vein. Runs in the right portal fissure between right sectors.",
    "slides": [
     {
-     "src": "files/slides/anat2-liver/51.jpg",
+     "src": "files/slides/anat2-liver/51.webp",
      "lec": "The liver",
      "n": 51
     }
@@ -3484,7 +3484,7 @@ SINA.lectures["anat2-biliary"] = {
    "why": "Continuously.",
    "slides": [
     {
-     "src": "files/slides/anat2-biliary/04.jpg",
+     "src": "files/slides/anat2-biliary/04.webp",
      "lec": "The biliary system",
      "n": 4
     }
@@ -3502,7 +3502,7 @@ SINA.lectures["anat2-biliary"] = {
    "why": "Main bile pigment.",
    "slides": [
     {
-     "src": "files/slides/anat2-biliary/04.jpg",
+     "src": "files/slides/anat2-biliary/04.webp",
      "lec": "The biliary system",
      "n": 4
     }
@@ -3520,7 +3520,7 @@ SINA.lectures["anat2-biliary"] = {
    "why": "Enterohepatic circulation.",
    "slides": [
     {
-     "src": "files/slides/anat2-biliary/04.jpg",
+     "src": "files/slides/anat2-biliary/04.webp",
      "lec": "The biliary system",
      "n": 4
     }
@@ -3538,7 +3538,7 @@ SINA.lectures["anat2-biliary"] = {
    "why": "Under the quadrate lobe.",
    "slides": [
     {
-     "src": "files/slides/anat2-biliary/17.jpg",
+     "src": "files/slides/anat2-biliary/17.webp",
      "lec": "The biliary system",
      "n": 17
     }
@@ -3556,12 +3556,12 @@ SINA.lectures["anat2-biliary"] = {
    "why": "In the hepatoduodenal ligament.",
    "slides": [
     {
-     "src": "files/slides/anat2-biliary/19.jpg",
+     "src": "files/slides/anat2-biliary/19.webp",
      "lec": "The biliary system",
      "n": 19
     },
     {
-     "src": "files/slides/anat2-biliary/25.jpg",
+     "src": "files/slides/anat2-biliary/25.webp",
      "lec": "The biliary system",
      "n": 25
     }
@@ -3579,7 +3579,7 @@ SINA.lectures["anat2-biliary"] = {
    "why": "Intrapancreatic part.",
    "slides": [
     {
-     "src": "files/slides/anat2-biliary/32.jpg",
+     "src": "files/slides/anat2-biliary/32.webp",
      "lec": "The biliary system",
      "n": 32
     }
@@ -3597,7 +3597,7 @@ SINA.lectures["anat2-biliary"] = {
    "why": "Major duodenal papilla.",
    "slides": [
     {
-     "src": "files/slides/anat2-biliary/32.jpg",
+     "src": "files/slides/anat2-biliary/32.webp",
      "lec": "The biliary system",
      "n": 32
     }
@@ -3615,7 +3615,7 @@ SINA.lectures["anat2-biliary"] = {
    "why": "At the papilla.",
    "slides": [
     {
-     "src": "files/slides/anat2-biliary/33.jpg",
+     "src": "files/slides/anat2-biliary/33.webp",
      "lec": "The biliary system",
      "n": 33
     }
@@ -3633,7 +3633,7 @@ SINA.lectures["anat2-biliary"] = {
    "why": "Above the first part of duodenum.",
    "slides": [
     {
-     "src": "files/slides/anat2-biliary/23.jpg",
+     "src": "files/slides/anat2-biliary/23.webp",
      "lec": "The biliary system",
      "n": 23
     }
@@ -3651,7 +3651,7 @@ SINA.lectures["anat2-biliary"] = {
    "why": "Spiral folds.",
    "slides": [
     {
-     "src": "files/slides/anat2-biliary/25.jpg",
+     "src": "files/slides/anat2-biliary/25.webp",
      "lec": "The biliary system",
      "n": 25
     }
@@ -3669,7 +3669,7 @@ SINA.lectures["anat2-biliary"] = {
    "why": "Must be identified in cholecystectomy.",
    "slides": [
     {
-     "src": "files/slides/anat2-biliary/28.jpg",
+     "src": "files/slides/anat2-biliary/28.webp",
      "lec": "The biliary system",
      "n": 28
     }
@@ -3687,12 +3687,12 @@ SINA.lectures["anat2-biliary"] = {
    "why": "C3-C5.",
    "slides": [
     {
-     "src": "files/slides/anat2-biliary/05.jpg",
+     "src": "files/slides/anat2-biliary/05.webp",
      "lec": "The biliary system",
      "n": 5
     },
     {
-     "src": "files/slides/anat2-biliary/38.jpg",
+     "src": "files/slides/anat2-biliary/38.webp",
      "lec": "The biliary system",
      "n": 38
     }
@@ -3771,7 +3771,7 @@ SINA.lectures["anat2-biliary"] = {
    "why": "The arrow points to: Ampulla. Joins the pancreatic duct and opens at the major duodenal papilla; the sphincter of Oddi controls release.",
    "slides": [
     {
-     "src": "files/slides/anat2-biliary/33.jpg",
+     "src": "files/slides/anat2-biliary/33.webp",
      "lec": "The biliary system",
      "n": 33
     }
@@ -4138,7 +4138,7 @@ SINA.lectures["anat2-pancreas"] = {
    "why": "Retroperitoneal.",
    "slides": [
     {
-     "src": "files/slides/anat2-pancreas/02.jpg",
+     "src": "files/slides/anat2-pancreas/02.webp",
      "lec": "The pancreas",
      "n": 2
     }
@@ -4156,7 +4156,7 @@ SINA.lectures["anat2-pancreas"] = {
    "why": "Endocrine part.",
    "slides": [
     {
-     "src": "files/slides/anat2-pancreas/02.jpg",
+     "src": "files/slides/anat2-pancreas/02.webp",
      "lec": "The pancreas",
      "n": 2
     }
@@ -4174,12 +4174,12 @@ SINA.lectures["anat2-pancreas"] = {
    "why": "CBD behind it.",
    "slides": [
     {
-     "src": "files/slides/anat2-pancreas/08.jpg",
+     "src": "files/slides/anat2-pancreas/08.webp",
      "lec": "The pancreas",
      "n": 8
     },
     {
-     "src": "files/slides/anat2-pancreas/17.jpg",
+     "src": "files/slides/anat2-pancreas/17.webp",
      "lec": "The pancreas",
      "n": 17
     }
@@ -4197,12 +4197,12 @@ SINA.lectures["anat2-pancreas"] = {
    "why": "Hooks medially.",
    "slides": [
     {
-     "src": "files/slides/anat2-pancreas/11.jpg",
+     "src": "files/slides/anat2-pancreas/11.webp",
      "lec": "The pancreas",
      "n": 11
     },
     {
-     "src": "files/slides/anat2-pancreas/16.jpg",
+     "src": "files/slides/anat2-pancreas/16.webp",
      "lec": "The pancreas",
      "n": 16
     }
@@ -4220,7 +4220,7 @@ SINA.lectures["anat2-pancreas"] = {
    "why": "SMV + splenic vein.",
    "slides": [
     {
-     "src": "files/slides/anat2-pancreas/13.jpg",
+     "src": "files/slides/anat2-pancreas/13.webp",
      "lec": "The pancreas",
      "n": 13
     }
@@ -4238,7 +4238,7 @@ SINA.lectures["anat2-pancreas"] = {
    "why": "With splenic vessels.",
    "slides": [
     {
-     "src": "files/slides/anat2-pancreas/19.jpg",
+     "src": "files/slides/anat2-pancreas/19.webp",
      "lec": "The pancreas",
      "n": 19
     }
@@ -4256,7 +4256,7 @@ SINA.lectures["anat2-pancreas"] = {
    "why": "Joins the CBD.",
    "slides": [
     {
-     "src": "files/slides/anat2-pancreas/25.jpg",
+     "src": "files/slides/anat2-pancreas/25.webp",
      "lec": "The pancreas",
      "n": 25
     }
@@ -4274,7 +4274,7 @@ SINA.lectures["anat2-pancreas"] = {
    "why": "Duct of Santorini.",
    "slides": [
     {
-     "src": "files/slides/anat2-pancreas/28.jpg",
+     "src": "files/slides/anat2-pancreas/28.webp",
      "lec": "The pancreas",
      "n": 28
     }
@@ -4292,7 +4292,7 @@ SINA.lectures["anat2-pancreas"] = {
    "why": "Ring around D2.",
    "slides": [
     {
-     "src": "files/slides/anat2-pancreas/24.jpg",
+     "src": "files/slides/anat2-pancreas/24.webp",
      "lec": "The pancreas",
      "n": 24
     }
@@ -4310,12 +4310,12 @@ SINA.lectures["anat2-pancreas"] = {
    "why": "Dorsal duct drains via minor papilla.",
    "slides": [
     {
-     "src": "files/slides/anat2-pancreas/28.jpg",
+     "src": "files/slides/anat2-pancreas/28.webp",
      "lec": "The pancreas",
      "n": 28
     },
     {
-     "src": "files/slides/anat2-pancreas/29.jpg",
+     "src": "files/slides/anat2-pancreas/29.webp",
      "lec": "The pancreas",
      "n": 29
     }
@@ -4333,7 +4333,7 @@ SINA.lectures["anat2-pancreas"] = {
    "why": "Superior ones from the GDA.",
    "slides": [
     {
-     "src": "files/slides/anat2-pancreas/35.jpg",
+     "src": "files/slides/anat2-pancreas/35.webp",
      "lec": "The pancreas",
      "n": 35
     }
@@ -4351,7 +4351,7 @@ SINA.lectures["anat2-pancreas"] = {
    "why": "Dorsal, greater pancreatic arteries.",
    "slides": [
     {
-     "src": "files/slides/anat2-pancreas/37.jpg",
+     "src": "files/slides/anat2-pancreas/37.webp",
      "lec": "The pancreas",
      "n": 37
     }
@@ -4369,12 +4369,12 @@ SINA.lectures["anat2-pancreas"] = {
    "why": "Head: SMV and portal.",
    "slides": [
     {
-     "src": "files/slides/anat2-pancreas/13.jpg",
+     "src": "files/slides/anat2-pancreas/13.webp",
      "lec": "The pancreas",
      "n": 13
     },
     {
-     "src": "files/slides/anat2-pancreas/38.jpg",
+     "src": "files/slides/anat2-pancreas/38.webp",
      "lec": "The pancreas",
      "n": 38
     }
@@ -4393,7 +4393,7 @@ SINA.lectures["anat2-pancreas"] = {
    "why": "The arrow points to: Head. Embraced by the C of the duodenum, right of the SMV; rests on the IVC and left renal vein; the bile duct grooves its posterosuperior surface.",
    "slides": [
     {
-     "src": "files/slides/anat2-pancreas/08.jpg",
+     "src": "files/slides/anat2-pancreas/08.webp",
      "lec": "The pancreas",
      "n": 8
     }
@@ -4424,7 +4424,7 @@ SINA.lectures["anat2-pancreas"] = {
    "why": "The arrow points to: Neck. Short; the portal vein forms behind it from the SMV and splenic vein.",
    "slides": [
     {
-     "src": "files/slides/anat2-pancreas/13.jpg",
+     "src": "files/slides/anat2-pancreas/13.webp",
      "lec": "The pancreas",
      "n": 13
     }
@@ -4819,7 +4819,7 @@ SINA.lectures["anat2-spleen"] = {
    "why": "10-12 cm long.",
    "slides": [
     {
-     "src": "files/slides/anat2-spleen/02.jpg",
+     "src": "files/slides/anat2-spleen/02.webp",
      "lec": "The spleen",
      "n": 2
     }
@@ -4837,7 +4837,7 @@ SINA.lectures["anat2-spleen"] = {
    "why": "Suspended by ligaments.",
    "slides": [
     {
-     "src": "files/slides/anat2-spleen/02.jpg",
+     "src": "files/slides/anat2-spleen/02.webp",
      "lec": "The spleen",
      "n": 2
     }
@@ -4855,7 +4855,7 @@ SINA.lectures["anat2-spleen"] = {
    "why": "Long axis along rib 10.",
    "slides": [
     {
-     "src": "files/slides/anat2-spleen/04.jpg",
+     "src": "files/slides/anat2-spleen/04.webp",
      "lec": "The spleen",
      "n": 4
     }
@@ -4873,12 +4873,12 @@ SINA.lectures["anat2-spleen"] = {
    "why": "Splenomegaly.",
    "slides": [
     {
-     "src": "files/slides/anat2-spleen/14.jpg",
+     "src": "files/slides/anat2-spleen/14.webp",
      "lec": "The spleen",
      "n": 14
     },
     {
-     "src": "files/slides/anat2-spleen/19.jpg",
+     "src": "files/slides/anat2-spleen/19.webp",
      "lec": "The spleen",
      "n": 19
     }
@@ -4896,7 +4896,7 @@ SINA.lectures["anat2-spleen"] = {
    "why": "From the greater curvature.",
    "slides": [
     {
-     "src": "files/slides/anat2-spleen/14.jpg",
+     "src": "files/slides/anat2-spleen/14.webp",
      "lec": "The spleen",
      "n": 14
     }
@@ -4914,7 +4914,7 @@ SINA.lectures["anat2-spleen"] = {
    "why": "With the splenic vessels.",
    "slides": [
     {
-     "src": "files/slides/anat2-spleen/14.jpg",
+     "src": "files/slides/anat2-spleen/14.webp",
      "lec": "The spleen",
      "n": 14
     }
@@ -4932,7 +4932,7 @@ SINA.lectures["anat2-spleen"] = {
    "why": "Tortuous course.",
    "slides": [
     {
-     "src": "files/slides/anat2-spleen/19.jpg",
+     "src": "files/slides/anat2-spleen/19.webp",
      "lec": "The spleen",
      "n": 19
     }
@@ -4950,7 +4950,7 @@ SINA.lectures["anat2-spleen"] = {
    "why": "Behind the lesser sac.",
    "slides": [
     {
-     "src": "files/slides/anat2-spleen/19.jpg",
+     "src": "files/slides/anat2-spleen/19.webp",
      "lec": "The spleen",
      "n": 19
     }
@@ -4968,7 +4968,7 @@ SINA.lectures["anat2-spleen"] = {
    "why": "Spleen preservation.",
    "slides": [
     {
-     "src": "files/slides/anat2-spleen/20.jpg",
+     "src": "files/slides/anat2-spleen/20.webp",
      "lec": "The spleen",
      "n": 20
     }
@@ -4986,7 +4986,7 @@ SINA.lectures["anat2-spleen"] = {
    "why": "Behind the pancreatic neck.",
    "slides": [
     {
-     "src": "files/slides/anat2-spleen/23.jpg",
+     "src": "files/slides/anat2-spleen/23.webp",
      "lec": "The spleen",
      "n": 23
     }
@@ -5004,7 +5004,7 @@ SINA.lectures["anat2-spleen"] = {
    "why": "Rib fractures can injure pleura and spleen.",
    "slides": [
     {
-     "src": "files/slides/anat2-spleen/04.jpg",
+     "src": "files/slides/anat2-spleen/04.webp",
      "lec": "The spleen",
      "n": 4
     }
@@ -5035,7 +5035,7 @@ SINA.lectures["anat2-spleen"] = {
    "why": "The arrow points to: Gastrosplenic ligament. From the greater curvature; carries the short gastric and left gastroepiploic vessels.",
    "slides": [
     {
-     "src": "files/slides/anat2-spleen/14.jpg",
+     "src": "files/slides/anat2-spleen/14.webp",
      "lec": "The spleen",
      "n": 14
     }
@@ -5054,7 +5054,7 @@ SINA.lectures["anat2-spleen"] = {
    "why": "The arrow points to: Splenorenal ligament. From the left kidney; carries the splenic vessels and the tail of the pancreas.",
    "slides": [
     {
-     "src": "files/slides/anat2-spleen/14.jpg",
+     "src": "files/slides/anat2-spleen/14.webp",
      "lec": "The spleen",
      "n": 14
     }
@@ -5073,7 +5073,7 @@ SINA.lectures["anat2-spleen"] = {
    "why": "The arrow points to: Splenophrenic ligament. To the diaphragm.",
    "slides": [
     {
-     "src": "files/slides/anat2-spleen/14.jpg",
+     "src": "files/slides/anat2-spleen/14.webp",
      "lec": "The spleen",
      "n": 14
     }
@@ -5092,7 +5092,7 @@ SINA.lectures["anat2-spleen"] = {
    "why": "The arrow points to: Splenocolic and phrenicocolic ligaments. Parts of the greater omentum; the phrenicocolic ligament supports the lower pole.",
    "slides": [
     {
-     "src": "files/slides/anat2-spleen/14.jpg",
+     "src": "files/slides/anat2-spleen/14.webp",
      "lec": "The spleen",
      "n": 14
     }
@@ -5111,7 +5111,7 @@ SINA.lectures["anat2-spleen"] = {
    "why": "The arrow points to: Pancreatic ligaments. Pancreaticosplenic and pancreaticocolic (mesocolon) folds.",
    "slides": [
     {
-     "src": "files/slides/anat2-spleen/14.jpg",
+     "src": "files/slides/anat2-spleen/14.webp",
      "lec": "The spleen",
      "n": 14
     }
@@ -5462,7 +5462,7 @@ SINA.lectures["anat2-vessels"] = {
    "why": "Into the common iliac arteries.",
    "slides": [
     {
-     "src": "files/slides/anat2-vessels/03.jpg",
+     "src": "files/slides/anat2-vessels/03.webp",
      "lec": "Blood vessels of the abdomen",
      "n": 3
     }
@@ -5480,7 +5480,7 @@ SINA.lectures["anat2-vessels"] = {
    "why": "Supplies the foregut.",
    "slides": [
     {
-     "src": "files/slides/anat2-vessels/06.jpg",
+     "src": "files/slides/anat2-vessels/06.webp",
      "lec": "Blood vessels of the abdomen",
      "n": 6
     }
@@ -5498,7 +5498,7 @@ SINA.lectures["anat2-vessels"] = {
    "why": "Midgut.",
    "slides": [
     {
-     "src": "files/slides/anat2-vessels/08.jpg",
+     "src": "files/slides/anat2-vessels/08.webp",
      "lec": "Blood vessels of the abdomen",
      "n": 8
     }
@@ -5516,7 +5516,7 @@ SINA.lectures["anat2-vessels"] = {
    "why": "Hindgut.",
    "slides": [
     {
-     "src": "files/slides/anat2-vessels/10.jpg",
+     "src": "files/slides/anat2-vessels/10.webp",
      "lec": "Blood vessels of the abdomen",
      "n": 10
     }
@@ -5534,12 +5534,12 @@ SINA.lectures["anat2-vessels"] = {
    "why": "Middle colic comes from the SMA.",
    "slides": [
     {
-     "src": "files/slides/anat2-vessels/08.jpg",
+     "src": "files/slides/anat2-vessels/08.webp",
      "lec": "Blood vessels of the abdomen",
      "n": 8
     },
     {
-     "src": "files/slides/anat2-vessels/09.jpg",
+     "src": "files/slides/anat2-vessels/09.webp",
      "lec": "Blood vessels of the abdomen",
      "n": 9
     }
@@ -5557,7 +5557,7 @@ SINA.lectures["anat2-vessels"] = {
    "why": "Duodenum shared with coeliac.",
    "slides": [
     {
-     "src": "files/slides/anat2-vessels/08.jpg",
+     "src": "files/slides/anat2-vessels/08.webp",
      "lec": "Blood vessels of the abdomen",
      "n": 8
     }
@@ -5575,12 +5575,12 @@ SINA.lectures["anat2-vessels"] = {
    "why": "Lateral branches.",
    "slides": [
     {
-     "src": "files/slides/anat2-vessels/13.jpg",
+     "src": "files/slides/anat2-vessels/13.webp",
      "lec": "Blood vessels of the abdomen",
      "n": 13
     },
     {
-     "src": "files/slides/anat2-vessels/17.jpg",
+     "src": "files/slides/anat2-vessels/17.webp",
      "lec": "Blood vessels of the abdomen",
      "n": 17
     }
@@ -5598,7 +5598,7 @@ SINA.lectures["anat2-vessels"] = {
    "why": "Run on psoas.",
    "slides": [
     {
-     "src": "files/slides/anat2-vessels/13.jpg",
+     "src": "files/slides/anat2-vessels/13.webp",
      "lec": "Blood vessels of the abdomen",
      "n": 13
     }
@@ -5616,7 +5616,7 @@ SINA.lectures["anat2-vessels"] = {
    "why": "Union of common iliac veins.",
    "slides": [
     {
-     "src": "files/slides/anat2-vessels/23.jpg",
+     "src": "files/slides/anat2-vessels/23.webp",
      "lec": "Blood vessels of the abdomen",
      "n": 23
     }
@@ -5634,7 +5634,7 @@ SINA.lectures["anat2-vessels"] = {
    "why": "Central tendon.",
    "slides": [
     {
-     "src": "files/slides/anat2-vessels/23.jpg",
+     "src": "files/slides/anat2-vessels/23.webp",
      "lec": "Blood vessels of the abdomen",
      "n": 23
     }
@@ -5652,12 +5652,12 @@ SINA.lectures["anat2-vessels"] = {
    "why": "The right drains into the IVC.",
    "slides": [
     {
-     "src": "files/slides/anat2-vessels/24.jpg",
+     "src": "files/slides/anat2-vessels/24.webp",
      "lec": "Blood vessels of the abdomen",
      "n": 24
     },
     {
-     "src": "files/slides/anat2-vessels/27.jpg",
+     "src": "files/slides/anat2-vessels/27.webp",
      "lec": "Blood vessels of the abdomen",
      "n": 27
     }
@@ -5675,17 +5675,17 @@ SINA.lectures["anat2-vessels"] = {
    "why": "They go to the portal vein.",
    "slides": [
     {
-     "src": "files/slides/anat2-vessels/23.jpg",
+     "src": "files/slides/anat2-vessels/23.webp",
      "lec": "Blood vessels of the abdomen",
      "n": 23
     },
     {
-     "src": "files/slides/anat2-vessels/27.jpg",
+     "src": "files/slides/anat2-vessels/27.webp",
      "lec": "Blood vessels of the abdomen",
      "n": 27
     },
     {
-     "src": "files/slides/anat2-vessels/24.jpg",
+     "src": "files/slides/anat2-vessels/24.webp",
      "lec": "Blood vessels of the abdomen",
      "n": 24
     }
@@ -5703,7 +5703,7 @@ SINA.lectures["anat2-vessels"] = {
    "why": "Then portal vein.",
    "slides": [
     {
-     "src": "files/slides/anat2-vessels/27.jpg",
+     "src": "files/slides/anat2-vessels/27.webp",
      "lec": "Blood vessels of the abdomen",
      "n": 27
     }
@@ -5721,7 +5721,7 @@ SINA.lectures["anat2-vessels"] = {
    "why": "Transjugular intrahepatic portosystemic shunt.",
    "slides": [
     {
-     "src": "files/slides/anat2-vessels/32.jpg",
+     "src": "files/slides/anat2-vessels/32.webp",
      "lec": "Blood vessels of the abdomen",
      "n": 32
     }
@@ -5740,7 +5740,7 @@ SINA.lectures["anat2-vessels"] = {
    "why": "The arrow points to: Coeliac trunk. Short, thick artery at T12; left gastric, common hepatic, splenic arteries; foregut.",
    "slides": [
     {
-     "src": "files/slides/anat2-vessels/06.jpg",
+     "src": "files/slides/anat2-vessels/06.webp",
      "lec": "Blood vessels of the abdomen",
      "n": 6
     }
@@ -5771,7 +5771,7 @@ SINA.lectures["anat2-vessels"] = {
    "why": "The arrow points to: Inferior mesenteric artery. At L3; left colic, sigmoid, superior rectal; hindgut.",
    "slides": [
     {
-     "src": "files/slides/anat2-vessels/10.jpg",
+     "src": "files/slides/anat2-vessels/10.webp",
      "lec": "Blood vessels of the abdomen",
      "n": 10
     }
@@ -6151,12 +6151,12 @@ SINA.lectures["anat2-lymph-nerves"] = {
    "why": "At the left venous angle.",
    "slides": [
     {
-     "src": "files/slides/anat2-lymph-nerves/07.jpg",
+     "src": "files/slides/anat2-lymph-nerves/07.webp",
      "lec": "Lymphatics and innervation of the",
      "n": 7
     },
     {
-     "src": "files/slides/anat2-lymph-nerves/08.jpg",
+     "src": "files/slides/anat2-lymph-nerves/08.webp",
      "lec": "Lymphatics and innervation of the",
      "n": 8
     }
@@ -6174,7 +6174,7 @@ SINA.lectures["anat2-lymph-nerves"] = {
    "why": "Parietal lymphatics follow veins.",
    "slides": [
     {
-     "src": "files/slides/anat2-lymph-nerves/09.jpg",
+     "src": "files/slides/anat2-lymph-nerves/09.webp",
      "lec": "Lymphatics and innervation of the",
      "n": 9
     }
@@ -6192,12 +6192,12 @@ SINA.lectures["anat2-lymph-nerves"] = {
    "why": "Foregut → coeliac.",
    "slides": [
     {
-     "src": "files/slides/anat2-lymph-nerves/14.jpg",
+     "src": "files/slides/anat2-lymph-nerves/14.webp",
      "lec": "Lymphatics and innervation of the",
      "n": 14
     },
     {
-     "src": "files/slides/anat2-lymph-nerves/15.jpg",
+     "src": "files/slides/anat2-lymph-nerves/15.webp",
      "lec": "Lymphatics and innervation of the",
      "n": 15
     }
@@ -6215,7 +6215,7 @@ SINA.lectures["anat2-lymph-nerves"] = {
    "why": "5-7 cm sac.",
    "slides": [
     {
-     "src": "files/slides/anat2-lymph-nerves/17.jpg",
+     "src": "files/slides/anat2-lymph-nerves/17.webp",
      "lec": "Lymphatics and innervation of the",
      "n": 17
     }
@@ -6233,7 +6233,7 @@ SINA.lectures["anat2-lymph-nerves"] = {
    "why": "Middle third → mediastinal.",
    "slides": [
     {
-     "src": "files/slides/anat2-lymph-nerves/21.jpg",
+     "src": "files/slides/anat2-lymph-nerves/21.webp",
      "lec": "Lymphatics and innervation of the",
      "n": 21
     }
@@ -6251,7 +6251,7 @@ SINA.lectures["anat2-lymph-nerves"] = {
    "why": "Bidirectional flow.",
    "slides": [
     {
-     "src": "files/slides/anat2-lymph-nerves/20.jpg",
+     "src": "files/slides/anat2-lymph-nerves/20.webp",
      "lec": "Lymphatics and innervation of the",
      "n": 20
     }
@@ -6269,7 +6269,7 @@ SINA.lectures["anat2-lymph-nerves"] = {
    "why": "L1.",
    "slides": [
     {
-     "src": "files/slides/anat2-lymph-nerves/38.jpg",
+     "src": "files/slides/anat2-lymph-nerves/38.webp",
      "lec": "Lymphatics and innervation of the",
      "n": 38
     }
@@ -6287,7 +6287,7 @@ SINA.lectures["anat2-lymph-nerves"] = {
    "why": "And scrotal/labial skin.",
    "slides": [
     {
-     "src": "files/slides/anat2-lymph-nerves/38.jpg",
+     "src": "files/slides/anat2-lymph-nerves/38.webp",
      "lec": "Lymphatics and innervation of the",
      "n": 38
     }
@@ -6305,7 +6305,7 @@ SINA.lectures["anat2-lymph-nerves"] = {
    "why": "Foregut.",
    "slides": [
     {
-     "src": "files/slides/anat2-lymph-nerves/43.jpg",
+     "src": "files/slides/anat2-lymph-nerves/43.webp",
      "lec": "Lymphatics and innervation of the",
      "n": 43
     }
@@ -6323,7 +6323,7 @@ SINA.lectures["anat2-lymph-nerves"] = {
    "why": "Hindgut.",
    "slides": [
     {
-     "src": "files/slides/anat2-lymph-nerves/45.jpg",
+     "src": "files/slides/anat2-lymph-nerves/45.webp",
      "lec": "Lymphatics and innervation of the",
      "n": 45
     }
@@ -6341,7 +6341,7 @@ SINA.lectures["anat2-lymph-nerves"] = {
    "why": "Midgut boundary.",
    "slides": [
     {
-     "src": "files/slides/anat2-lymph-nerves/45.jpg",
+     "src": "files/slides/anat2-lymph-nerves/45.webp",
      "lec": "Lymphatics and innervation of the",
      "n": 45
     }
@@ -6359,12 +6359,12 @@ SINA.lectures["anat2-lymph-nerves"] = {
    "why": "Fight or flight.",
    "slides": [
     {
-     "src": "files/slides/anat2-lymph-nerves/42.jpg",
+     "src": "files/slides/anat2-lymph-nerves/42.webp",
      "lec": "Lymphatics and innervation of the",
      "n": 42
     },
     {
-     "src": "files/slides/anat2-lymph-nerves/48.jpg",
+     "src": "files/slides/anat2-lymph-nerves/48.webp",
      "lec": "Lymphatics and innervation of the",
      "n": 48
     }
@@ -6382,7 +6382,7 @@ SINA.lectures["anat2-lymph-nerves"] = {
    "why": "Between muscle layers.",
    "slides": [
     {
-     "src": "files/slides/anat2-lymph-nerves/46.jpg",
+     "src": "files/slides/anat2-lymph-nerves/46.webp",
      "lec": "Lymphatics and innervation of the",
      "n": 46
     }
@@ -6401,7 +6401,7 @@ SINA.lectures["anat2-lymph-nerves"] = {
    "why": "The arrow points to: Greater splanchnic nerve. Preganglionic sympathetic fibres from T5-T9 synapsing in the coeliac ganglion (foregut).",
    "slides": [
     {
-     "src": "files/slides/anat2-lymph-nerves/43.jpg",
+     "src": "files/slides/anat2-lymph-nerves/43.webp",
      "lec": "Lymphatics and innervation of the abdomen",
      "n": 43
     }
@@ -6420,7 +6420,7 @@ SINA.lectures["anat2-lymph-nerves"] = {
    "why": "The arrow points to: Lesser and least splanchnic nerves. T10-T11 to the superior mesenteric ganglion (midgut); T12 to the aorticorenal ganglion (kidney).",
    "slides": [
     {
-     "src": "files/slides/anat2-lymph-nerves/43.jpg",
+     "src": "files/slides/anat2-lymph-nerves/43.webp",
      "lec": "Lymphatics and innervation of the abdomen",
      "n": 43
     }
@@ -6439,7 +6439,7 @@ SINA.lectures["anat2-lymph-nerves"] = {
    "why": "The arrow points to: Lumbar splanchnic nerves. L1-L2 to the inferior mesenteric ganglion and hypogastric plexuses (hindgut, pelvis).",
    "slides": [
     {
-     "src": "files/slides/anat2-lymph-nerves/43.jpg",
+     "src": "files/slides/anat2-lymph-nerves/43.webp",
      "lec": "Lymphatics and innervation of the abdomen",
      "n": 43
     }
@@ -6458,7 +6458,7 @@ SINA.lectures["anat2-lymph-nerves"] = {
    "why": "The arrow points to: Vagus nerve. Parasympathetic to the foregut and midgut up to the proximal two thirds of the transverse colon.",
    "slides": [
     {
-     "src": "files/slides/anat2-lymph-nerves/45.jpg",
+     "src": "files/slides/anat2-lymph-nerves/45.webp",
      "lec": "Lymphatics and innervation of the abdomen",
      "n": 45
     }
@@ -6477,7 +6477,7 @@ SINA.lectures["anat2-lymph-nerves"] = {
    "why": "The arrow points to: Pelvic splanchnic nerves. S2-S4 parasympathetic to the distal transverse colon, descending and sigmoid colon, rectum, bladder and reproductive organs.",
    "slides": [
     {
-     "src": "files/slides/anat2-lymph-nerves/45.jpg",
+     "src": "files/slides/anat2-lymph-nerves/45.webp",
      "lec": "Lymphatics and innervation of the abdomen",
      "n": 45
     }
@@ -6804,7 +6804,7 @@ SINA.lectures["anat2-pelvic-vessels"] = {
    "why": "Aorta bifurcates at L4.",
    "slides": [
     {
-     "src": "files/slides/anat2-pelvic-vessels/05.jpg",
+     "src": "files/slides/anat2-pelvic-vessels/05.webp",
      "lec": "Pelvic vessels, lymphatics and",
      "n": 5
     }
@@ -6822,7 +6822,7 @@ SINA.lectures["anat2-pelvic-vessels"] = {
    "why": "Under the inguinal ligament.",
    "slides": [
     {
-     "src": "files/slides/anat2-pelvic-vessels/05.jpg",
+     "src": "files/slides/anat2-pelvic-vessels/05.webp",
      "lec": "Pelvic vessels, lymphatics and",
      "n": 5
     }
@@ -6840,12 +6840,12 @@ SINA.lectures["anat2-pelvic-vessels"] = {
    "why": "Also iliolumbar and lateral sacral.",
    "slides": [
     {
-     "src": "files/slides/anat2-pelvic-vessels/15.jpg",
+     "src": "files/slides/anat2-pelvic-vessels/15.webp",
      "lec": "Pelvic vessels, lymphatics and",
      "n": 15
     },
     {
-     "src": "files/slides/anat2-pelvic-vessels/16.jpg",
+     "src": "files/slides/anat2-pelvic-vessels/16.webp",
      "lec": "Pelvic vessels, lymphatics and",
      "n": 16
     }
@@ -6863,7 +6863,7 @@ SINA.lectures["anat2-pelvic-vessels"] = {
    "why": "Superior vesical arises from its patent part.",
    "slides": [
     {
-     "src": "files/slides/anat2-pelvic-vessels/08.jpg",
+     "src": "files/slides/anat2-pelvic-vessels/08.webp",
      "lec": "Pelvic vessels, lymphatics and",
      "n": 8
     }
@@ -6881,7 +6881,7 @@ SINA.lectures["anat2-pelvic-vessels"] = {
    "why": "'Water under the bridge'.",
    "slides": [
     {
-     "src": "files/slides/anat2-pelvic-vessels/10.jpg",
+     "src": "files/slides/anat2-pelvic-vessels/10.webp",
      "lec": "Pelvic vessels, lymphatics and",
      "n": 10
     }
@@ -6899,7 +6899,7 @@ SINA.lectures["anat2-pelvic-vessels"] = {
    "why": "Returns through the lesser.",
    "slides": [
     {
-     "src": "files/slides/anat2-pelvic-vessels/13.jpg",
+     "src": "files/slides/anat2-pelvic-vessels/13.webp",
      "lec": "Pelvic vessels, lymphatics and",
      "n": 13
     }
@@ -6917,7 +6917,7 @@ SINA.lectures["anat2-pelvic-vessels"] = {
    "why": "IMA and pudendal territories.",
    "slides": [
     {
-     "src": "files/slides/anat2-pelvic-vessels/11.jpg",
+     "src": "files/slides/anat2-pelvic-vessels/11.webp",
      "lec": "Pelvic vessels, lymphatics and",
      "n": 11
     }
@@ -6935,7 +6935,7 @@ SINA.lectures["anat2-pelvic-vessels"] = {
    "why": "Portosystemic anastomosis.",
    "slides": [
     {
-     "src": "files/slides/anat2-pelvic-vessels/19.jpg",
+     "src": "files/slides/anat2-pelvic-vessels/19.webp",
      "lec": "Pelvic vessels, lymphatics and",
      "n": 19
     }
@@ -6953,7 +6953,7 @@ SINA.lectures["anat2-pelvic-vessels"] = {
    "why": "In the obturator fossa.",
    "slides": [
     {
-     "src": "files/slides/anat2-pelvic-vessels/21.jpg",
+     "src": "files/slides/anat2-pelvic-vessels/21.webp",
      "lec": "Pelvic vessels, lymphatics and",
      "n": 21
     }
@@ -6971,7 +6971,7 @@ SINA.lectures["anat2-pelvic-vessels"] = {
    "why": "Purely sympathetic.",
    "slides": [
     {
-     "src": "files/slides/anat2-pelvic-vessels/26.jpg",
+     "src": "files/slides/anat2-pelvic-vessels/26.webp",
      "lec": "Pelvic vessels, lymphatics and",
      "n": 26
     }
@@ -6989,7 +6989,7 @@ SINA.lectures["anat2-pelvic-vessels"] = {
    "why": "Nervi erigentes.",
    "slides": [
     {
-     "src": "files/slides/anat2-pelvic-vessels/28.jpg",
+     "src": "files/slides/anat2-pelvic-vessels/28.webp",
      "lec": "Pelvic vessels, lymphatics and",
      "n": 28
     }
@@ -7007,12 +7007,12 @@ SINA.lectures["anat2-pelvic-vessels"] = {
    "why": "Point and shoot.",
    "slides": [
     {
-     "src": "files/slides/anat2-pelvic-vessels/25.jpg",
+     "src": "files/slides/anat2-pelvic-vessels/25.webp",
      "lec": "Pelvic vessels, lymphatics and",
      "n": 25
     },
     {
-     "src": "files/slides/anat2-pelvic-vessels/27.jpg",
+     "src": "files/slides/anat2-pelvic-vessels/27.webp",
      "lec": "Pelvic vessels, lymphatics and",
      "n": 27
     }
@@ -7030,7 +7030,7 @@ SINA.lectures["anat2-pelvic-vessels"] = {
    "why": "Also bladder neck closure.",
    "slides": [
     {
-     "src": "files/slides/anat2-pelvic-vessels/26.jpg",
+     "src": "files/slides/anat2-pelvic-vessels/26.webp",
      "lec": "Pelvic vessels, lymphatics and",
      "n": 26
     }
@@ -7048,7 +7048,7 @@ SINA.lectures["anat2-pelvic-vessels"] = {
    "why": "Lower motor neurone.",
    "slides": [
     {
-     "src": "files/slides/anat2-pelvic-vessels/31.jpg",
+     "src": "files/slides/anat2-pelvic-vessels/31.webp",
      "lec": "Pelvic vessels, lymphatics and",
      "n": 31
     }
@@ -7067,7 +7067,7 @@ SINA.lectures["anat2-pelvic-vessels"] = {
    "why": "The arrow points to: Internal iliac artery. Arises at the sacroiliac joint (L5/S1), about 4 cm long, and divides into anterior and posterior divisions.",
    "slides": [
     {
-     "src": "files/slides/anat2-pelvic-vessels/05.jpg",
+     "src": "files/slides/anat2-pelvic-vessels/05.webp",
      "lec": "Pelvic vessels, lymphatics and autonomic nerves",
      "n": 5
     }
@@ -7098,7 +7098,7 @@ SINA.lectures["anat2-pelvic-vessels"] = {
    "why": "The arrow points to: Anterior division, other branches. Obturator (through the obturator canal to the medial thigh), internal pudendal (out through the greater, back through the lesser sciatic foramen to the perineum), inferior gluteal.",
    "slides": [
     {
-     "src": "files/slides/anat2-pelvic-vessels/13.jpg",
+     "src": "files/slides/anat2-pelvic-vessels/13.webp",
      "lec": "Pelvic vessels, lymphatics and autonomic nerves",
      "n": 13
     }
@@ -7432,12 +7432,12 @@ SINA.lectures["anat2-perineum"] = {
    "why": "Pelvic diaphragm.",
    "slides": [
     {
-     "src": "files/slides/anat2-perineum/06.jpg",
+     "src": "files/slides/anat2-perineum/06.webp",
      "lec": "Perineum and pelvic floor",
      "n": 6
     },
     {
-     "src": "files/slides/anat2-perineum/27.jpg",
+     "src": "files/slides/anat2-perineum/27.webp",
      "lec": "Perineum and pelvic floor",
      "n": 27
     }
@@ -7455,7 +7455,7 @@ SINA.lectures["anat2-perineum"] = {
    "why": "Soft tissues below.",
    "slides": [
     {
-     "src": "files/slides/anat2-perineum/08.jpg",
+     "src": "files/slides/anat2-perineum/08.webp",
      "lec": "Perineum and pelvic floor",
      "n": 8
     }
@@ -7473,7 +7473,7 @@ SINA.lectures["anat2-perineum"] = {
    "why": "Urogenital and anal.",
    "slides": [
     {
-     "src": "files/slides/anat2-perineum/09.jpg",
+     "src": "files/slides/anat2-perineum/09.webp",
      "lec": "Perineum and pelvic floor",
      "n": 9
     }
@@ -7491,12 +7491,12 @@ SINA.lectures["anat2-perineum"] = {
    "why": "Also ischiocavernosus.",
    "slides": [
     {
-     "src": "files/slides/anat2-perineum/19.jpg",
+     "src": "files/slides/anat2-perineum/19.webp",
      "lec": "Perineum and pelvic floor",
      "n": 19
     },
     {
-     "src": "files/slides/anat2-perineum/20.jpg",
+     "src": "files/slides/anat2-perineum/20.webp",
      "lec": "Perineum and pelvic floor",
      "n": 20
     }
@@ -7514,12 +7514,12 @@ SINA.lectures["anat2-perineum"] = {
    "why": "With the deep transverse perineal muscle.",
    "slides": [
     {
-     "src": "files/slides/anat2-perineum/13.jpg",
+     "src": "files/slides/anat2-perineum/13.webp",
      "lec": "Perineum and pelvic floor",
      "n": 13
     },
     {
-     "src": "files/slides/anat2-perineum/14.jpg",
+     "src": "files/slides/anat2-perineum/14.webp",
      "lec": "Perineum and pelvic floor",
      "n": 14
     }
@@ -7537,12 +7537,12 @@ SINA.lectures["anat2-perineum"] = {
    "why": "Posterior triangle.",
    "slides": [
     {
-     "src": "files/slides/anat2-perineum/09.jpg",
+     "src": "files/slides/anat2-perineum/09.webp",
      "lec": "Perineum and pelvic floor",
      "n": 9
     },
     {
-     "src": "files/slides/anat2-perineum/13.jpg",
+     "src": "files/slides/anat2-perineum/13.webp",
      "lec": "Perineum and pelvic floor",
      "n": 13
     }
@@ -7571,12 +7571,12 @@ SINA.lectures["anat2-perineum"] = {
    "why": "Maintains continence.",
    "slides": [
     {
-     "src": "files/slides/anat2-perineum/29.jpg",
+     "src": "files/slides/anat2-perineum/29.webp",
      "lec": "Perineum and pelvic floor",
      "n": 29
     },
     {
-     "src": "files/slides/anat2-perineum/30.jpg",
+     "src": "files/slides/anat2-perineum/30.webp",
      "lec": "Perineum and pelvic floor",
      "n": 30
     }
@@ -7594,7 +7594,7 @@ SINA.lectures["anat2-perineum"] = {
    "why": "Childbirth, ageing.",
    "slides": [
     {
-     "src": "files/slides/anat2-perineum/02.jpg",
+     "src": "files/slides/anat2-perineum/02.webp",
      "lec": "Perineum and pelvic floor",
      "n": 2
     }
@@ -7612,12 +7612,12 @@ SINA.lectures["anat2-perineum"] = {
    "why": "Female perineum.",
    "slides": [
     {
-     "src": "files/slides/anat2-perineum/16.jpg",
+     "src": "files/slides/anat2-perineum/16.webp",
      "lec": "Perineum and pelvic floor",
      "n": 16
     },
     {
-     "src": "files/slides/anat2-perineum/17.jpg",
+     "src": "files/slides/anat2-perineum/17.webp",
      "lec": "Perineum and pelvic floor",
      "n": 17
     }
@@ -7873,12 +7873,12 @@ SINA.lectures["anat2-peritoneum"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/anat2-peritoneum/06.jpg",
+     "src": "files/slides/anat2-peritoneum/06.webp",
      "lec": "Peritoneum",
      "n": 6
     },
     {
-     "src": "files/slides/anat2-peritoneum/13.jpg",
+     "src": "files/slides/anat2-peritoneum/13.webp",
      "lec": "Peritoneum",
      "n": 13
     }
@@ -7908,7 +7908,7 @@ SINA.lectures["anat2-peritoneum"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/anat2-peritoneum/20.jpg",
+     "src": "files/slides/anat2-peritoneum/20.webp",
      "lec": "Peritoneum",
      "n": 20
     }
@@ -7938,12 +7938,12 @@ SINA.lectures["anat2-peritoneum"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/anat2-peritoneum/16.jpg",
+     "src": "files/slides/anat2-peritoneum/16.webp",
      "lec": "Peritoneum",
      "n": 16
     },
     {
-     "src": "files/slides/anat2-peritoneum/25.jpg",
+     "src": "files/slides/anat2-peritoneum/25.webp",
      "lec": "Peritoneum",
      "n": 25
     }
@@ -7973,12 +7973,12 @@ SINA.lectures["anat2-peritoneum"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/anat2-peritoneum/24.jpg",
+     "src": "files/slides/anat2-peritoneum/24.webp",
      "lec": "Peritoneum",
      "n": 24
     },
     {
-     "src": "files/slides/anat2-peritoneum/26.jpg",
+     "src": "files/slides/anat2-peritoneum/26.webp",
      "lec": "Peritoneum",
      "n": 26
     }
@@ -8008,12 +8008,12 @@ SINA.lectures["anat2-peritoneum"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/anat2-peritoneum/29.jpg",
+     "src": "files/slides/anat2-peritoneum/29.webp",
      "lec": "Peritoneum",
      "n": 29
     },
     {
-     "src": "files/slides/anat2-peritoneum/40.jpg",
+     "src": "files/slides/anat2-peritoneum/40.webp",
      "lec": "Peritoneum",
      "n": 40
     }
@@ -8043,7 +8043,7 @@ SINA.lectures["anat2-peritoneum"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/anat2-peritoneum/30.jpg",
+     "src": "files/slides/anat2-peritoneum/30.webp",
      "lec": "Peritoneum",
      "n": 30
     }
@@ -8073,12 +8073,12 @@ SINA.lectures["anat2-peritoneum"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/anat2-peritoneum/30.jpg",
+     "src": "files/slides/anat2-peritoneum/30.webp",
      "lec": "Peritoneum",
      "n": 30
     },
     {
-     "src": "files/slides/anat2-peritoneum/61.jpg",
+     "src": "files/slides/anat2-peritoneum/61.webp",
      "lec": "Peritoneum",
      "n": 61
     }
@@ -8108,7 +8108,7 @@ SINA.lectures["anat2-peritoneum"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/anat2-peritoneum/33.jpg",
+     "src": "files/slides/anat2-peritoneum/33.webp",
      "lec": "Peritoneum",
      "n": 33
     }
@@ -8138,12 +8138,12 @@ SINA.lectures["anat2-peritoneum"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/anat2-peritoneum/35.jpg",
+     "src": "files/slides/anat2-peritoneum/35.webp",
      "lec": "Peritoneum",
      "n": 35
     },
     {
-     "src": "files/slides/anat2-peritoneum/55.jpg",
+     "src": "files/slides/anat2-peritoneum/55.webp",
      "lec": "Peritoneum",
      "n": 55
     }
@@ -8173,17 +8173,17 @@ SINA.lectures["anat2-peritoneum"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/anat2-peritoneum/40.jpg",
+     "src": "files/slides/anat2-peritoneum/40.webp",
      "lec": "Peritoneum",
      "n": 40
     },
     {
-     "src": "files/slides/anat2-peritoneum/45.jpg",
+     "src": "files/slides/anat2-peritoneum/45.webp",
      "lec": "Peritoneum",
      "n": 45
     },
     {
-     "src": "files/slides/anat2-peritoneum/48.jpg",
+     "src": "files/slides/anat2-peritoneum/48.webp",
      "lec": "Peritoneum",
      "n": 48
     }
@@ -8213,12 +8213,12 @@ SINA.lectures["anat2-peritoneum"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/anat2-peritoneum/40.jpg",
+     "src": "files/slides/anat2-peritoneum/40.webp",
      "lec": "Peritoneum",
      "n": 40
     },
     {
-     "src": "files/slides/anat2-peritoneum/44.jpg",
+     "src": "files/slides/anat2-peritoneum/44.webp",
      "lec": "Peritoneum",
      "n": 44
     }
@@ -8248,7 +8248,7 @@ SINA.lectures["anat2-peritoneum"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/anat2-peritoneum/48.jpg",
+     "src": "files/slides/anat2-peritoneum/48.webp",
      "lec": "Peritoneum",
      "n": 48
     }
@@ -8278,12 +8278,12 @@ SINA.lectures["anat2-peritoneum"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/anat2-peritoneum/56.jpg",
+     "src": "files/slides/anat2-peritoneum/56.webp",
      "lec": "Peritoneum",
      "n": 56
     },
     {
-     "src": "files/slides/anat2-peritoneum/68.jpg",
+     "src": "files/slides/anat2-peritoneum/68.webp",
      "lec": "Peritoneum",
      "n": 68
     }
@@ -8313,7 +8313,7 @@ SINA.lectures["anat2-peritoneum"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/anat2-peritoneum/62.jpg",
+     "src": "files/slides/anat2-peritoneum/62.webp",
      "lec": "Peritoneum",
      "n": 62
     }
@@ -8343,7 +8343,7 @@ SINA.lectures["anat2-peritoneum"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/anat2-peritoneum/58.jpg",
+     "src": "files/slides/anat2-peritoneum/58.webp",
      "lec": "Peritoneum",
      "n": 58
     }
@@ -8373,7 +8373,7 @@ SINA.lectures["anat2-peritoneum"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/anat2-peritoneum/61.jpg",
+     "src": "files/slides/anat2-peritoneum/61.webp",
      "lec": "Peritoneum",
      "n": 61
     }
@@ -8403,7 +8403,7 @@ SINA.lectures["anat2-peritoneum"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/anat2-peritoneum/62.jpg",
+     "src": "files/slides/anat2-peritoneum/62.webp",
      "lec": "Peritoneum",
      "n": 62
     }
@@ -8433,7 +8433,7 @@ SINA.lectures["anat2-peritoneum"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/anat2-peritoneum/69.jpg",
+     "src": "files/slides/anat2-peritoneum/69.webp",
      "lec": "Peritoneum",
      "n": 69
     }
@@ -8463,7 +8463,7 @@ SINA.lectures["anat2-peritoneum"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/anat2-peritoneum/68.jpg",
+     "src": "files/slides/anat2-peritoneum/68.webp",
      "lec": "Peritoneum",
      "n": 68
     }
@@ -8493,7 +8493,7 @@ SINA.lectures["anat2-peritoneum"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/anat2-peritoneum/71.jpg",
+     "src": "files/slides/anat2-peritoneum/71.webp",
      "lec": "Peritoneum",
      "n": 71
     }
@@ -8634,7 +8634,7 @@ SINA.lectures["anat2-lower-limb-skeleton"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/anat2-lower-limb-skeleton/01.jpg",
+     "src": "files/slides/anat2-lower-limb-skeleton/01.webp",
      "lec": "Lower limb skeleton",
      "n": 1
     }
@@ -8664,12 +8664,12 @@ SINA.lectures["anat2-lower-limb-skeleton"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/anat2-lower-limb-skeleton/01.jpg",
+     "src": "files/slides/anat2-lower-limb-skeleton/01.webp",
      "lec": "Lower limb skeleton",
      "n": 1
     },
     {
-     "src": "files/slides/anat2-lower-limb-skeleton/02.jpg",
+     "src": "files/slides/anat2-lower-limb-skeleton/02.webp",
      "lec": "Lower limb skeleton",
      "n": 2
     }
@@ -8699,12 +8699,12 @@ SINA.lectures["anat2-lower-limb-skeleton"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/anat2-lower-limb-skeleton/01.jpg",
+     "src": "files/slides/anat2-lower-limb-skeleton/01.webp",
      "lec": "Lower limb skeleton",
      "n": 1
     },
     {
-     "src": "files/slides/anat2-lower-limb-skeleton/02.jpg",
+     "src": "files/slides/anat2-lower-limb-skeleton/02.webp",
      "lec": "Lower limb skeleton",
      "n": 2
     }
@@ -8734,7 +8734,7 @@ SINA.lectures["anat2-lower-limb-skeleton"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/anat2-lower-limb-skeleton/03.jpg",
+     "src": "files/slides/anat2-lower-limb-skeleton/03.webp",
      "lec": "Lower limb skeleton",
      "n": 3
     }
@@ -8764,7 +8764,7 @@ SINA.lectures["anat2-lower-limb-skeleton"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/anat2-lower-limb-skeleton/03.jpg",
+     "src": "files/slides/anat2-lower-limb-skeleton/03.webp",
      "lec": "Lower limb skeleton",
      "n": 3
     }
@@ -8794,7 +8794,7 @@ SINA.lectures["anat2-lower-limb-skeleton"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/anat2-lower-limb-skeleton/03.jpg",
+     "src": "files/slides/anat2-lower-limb-skeleton/03.webp",
      "lec": "Lower limb skeleton",
      "n": 3
     }
@@ -8824,7 +8824,7 @@ SINA.lectures["anat2-lower-limb-skeleton"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/anat2-lower-limb-skeleton/03.jpg",
+     "src": "files/slides/anat2-lower-limb-skeleton/03.webp",
      "lec": "Lower limb skeleton",
      "n": 3
     }
@@ -8854,7 +8854,7 @@ SINA.lectures["anat2-lower-limb-skeleton"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/anat2-lower-limb-skeleton/05.jpg",
+     "src": "files/slides/anat2-lower-limb-skeleton/05.webp",
      "lec": "Lower limb skeleton",
      "n": 5
     }
@@ -8884,7 +8884,7 @@ SINA.lectures["anat2-lower-limb-skeleton"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/anat2-lower-limb-skeleton/05.jpg",
+     "src": "files/slides/anat2-lower-limb-skeleton/05.webp",
      "lec": "Lower limb skeleton",
      "n": 5
     }
@@ -8914,7 +8914,7 @@ SINA.lectures["anat2-lower-limb-skeleton"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/anat2-lower-limb-skeleton/05.jpg",
+     "src": "files/slides/anat2-lower-limb-skeleton/05.webp",
      "lec": "Lower limb skeleton",
      "n": 5
     }
@@ -8944,7 +8944,7 @@ SINA.lectures["anat2-lower-limb-skeleton"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/anat2-lower-limb-skeleton/06.jpg",
+     "src": "files/slides/anat2-lower-limb-skeleton/06.webp",
      "lec": "Lower limb skeleton",
      "n": 6
     }
@@ -8974,7 +8974,7 @@ SINA.lectures["anat2-lower-limb-skeleton"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/anat2-lower-limb-skeleton/06.jpg",
+     "src": "files/slides/anat2-lower-limb-skeleton/06.webp",
      "lec": "Lower limb skeleton",
      "n": 6
     }
@@ -9004,7 +9004,7 @@ SINA.lectures["anat2-lower-limb-skeleton"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/anat2-lower-limb-skeleton/09.jpg",
+     "src": "files/slides/anat2-lower-limb-skeleton/09.webp",
      "lec": "Lower limb skeleton",
      "n": 9
     }
@@ -9034,7 +9034,7 @@ SINA.lectures["anat2-lower-limb-skeleton"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/anat2-lower-limb-skeleton/09.jpg",
+     "src": "files/slides/anat2-lower-limb-skeleton/09.webp",
      "lec": "Lower limb skeleton",
      "n": 9
     }
@@ -9064,7 +9064,7 @@ SINA.lectures["anat2-lower-limb-skeleton"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/anat2-lower-limb-skeleton/09.jpg",
+     "src": "files/slides/anat2-lower-limb-skeleton/09.webp",
      "lec": "Lower limb skeleton",
      "n": 9
     }
@@ -9094,7 +9094,7 @@ SINA.lectures["anat2-lower-limb-skeleton"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/anat2-lower-limb-skeleton/10.jpg",
+     "src": "files/slides/anat2-lower-limb-skeleton/10.webp",
      "lec": "Lower limb skeleton",
      "n": 10
     }
@@ -9124,7 +9124,7 @@ SINA.lectures["anat2-lower-limb-skeleton"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/anat2-lower-limb-skeleton/10.jpg",
+     "src": "files/slides/anat2-lower-limb-skeleton/10.webp",
      "lec": "Lower limb skeleton",
      "n": 10
     }
@@ -9154,7 +9154,7 @@ SINA.lectures["anat2-lower-limb-skeleton"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/anat2-lower-limb-skeleton/13.jpg",
+     "src": "files/slides/anat2-lower-limb-skeleton/13.webp",
      "lec": "Lower limb skeleton",
      "n": 13
     }
@@ -9184,7 +9184,7 @@ SINA.lectures["anat2-lower-limb-skeleton"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/anat2-lower-limb-skeleton/13.jpg",
+     "src": "files/slides/anat2-lower-limb-skeleton/13.webp",
      "lec": "Lower limb skeleton",
      "n": 13
     }
@@ -9214,12 +9214,12 @@ SINA.lectures["anat2-lower-limb-skeleton"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/anat2-lower-limb-skeleton/13.jpg",
+     "src": "files/slides/anat2-lower-limb-skeleton/13.webp",
      "lec": "Lower limb skeleton",
      "n": 13
     },
     {
-     "src": "files/slides/anat2-lower-limb-skeleton/14.jpg",
+     "src": "files/slides/anat2-lower-limb-skeleton/14.webp",
      "lec": "Lower limb skeleton",
      "n": 14
     }
@@ -9249,7 +9249,7 @@ SINA.lectures["anat2-lower-limb-skeleton"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/anat2-lower-limb-skeleton/14.jpg",
+     "src": "files/slides/anat2-lower-limb-skeleton/14.webp",
      "lec": "Lower limb skeleton",
      "n": 14
     }

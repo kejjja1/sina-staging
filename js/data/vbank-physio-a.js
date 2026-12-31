@@ -26,17 +26,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-intro-neuro/29.jpg",
+      "src": "files/slides/physio-intro-neuro/29.webp",
       "lec": "Introduction to neurophysiology",
       "n": 29
      },
      {
-      "src": "files/slides/physio-intro-neuro/26.jpg",
+      "src": "files/slides/physio-intro-neuro/26.webp",
       "lec": "Introduction to neurophysiology",
       "n": 26
      },
      {
-      "src": "files/slides/physio-intro-neuro/28.jpg",
+      "src": "files/slides/physio-intro-neuro/28.webp",
       "lec": "Introduction to neurophysiology",
       "n": 28
      }
@@ -78,17 +78,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-intro-neuro/48.jpg",
+      "src": "files/slides/physio-intro-neuro/48.webp",
       "lec": "Introduction to neurophysiology",
       "n": 48
      },
      {
-      "src": "files/slides/physio-intro-neuro/54.jpg",
+      "src": "files/slides/physio-intro-neuro/54.webp",
       "lec": "Introduction to neurophysiology",
       "n": 54
      },
      {
-      "src": "files/slides/physio-intro-neuro/56.jpg",
+      "src": "files/slides/physio-intro-neuro/56.webp",
       "lec": "Introduction to neurophysiology",
       "n": 56
      }
@@ -130,12 +130,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-intro-neuro/40.jpg",
+      "src": "files/slides/physio-intro-neuro/40.webp",
       "lec": "Introduction to neurophysiology",
       "n": 40
      },
      {
-      "src": "files/slides/physio-intro-neuro/31.jpg",
+      "src": "files/slides/physio-intro-neuro/31.webp",
       "lec": "Introduction to neurophysiology",
       "n": 31
      }
@@ -177,17 +177,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-neurons/69.jpg",
+      "src": "files/slides/physio-neurons/69.webp",
       "lec": "Neurons and electrical communication",
       "n": 69
      },
      {
-      "src": "files/slides/physio-neurons/72.jpg",
+      "src": "files/slides/physio-neurons/72.webp",
       "lec": "Neurons and electrical communication",
       "n": 72
      },
      {
-      "src": "files/slides/physio-neurons/71.jpg",
+      "src": "files/slides/physio-neurons/71.webp",
       "lec": "Neurons and electrical communication",
       "n": 71
      }
@@ -229,22 +229,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-neurons/81.jpg",
+      "src": "files/slides/physio-neurons/81.webp",
       "lec": "Neurons and electrical communication",
       "n": 81
      },
      {
-      "src": "files/slides/physio-neurons/85.jpg",
+      "src": "files/slides/physio-neurons/85.webp",
       "lec": "Neurons and electrical communication",
       "n": 85
      },
      {
-      "src": "files/slides/physio-neurons/78.jpg",
+      "src": "files/slides/physio-neurons/78.webp",
       "lec": "Neurons and electrical communication",
       "n": 78
      },
      {
-      "src": "files/slides/physio-neurons/83.jpg",
+      "src": "files/slides/physio-neurons/83.webp",
       "lec": "Neurons and electrical communication",
       "n": 83
      }
@@ -286,27 +286,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-neurons/48.jpg",
+      "src": "files/slides/physio-neurons/48.webp",
       "lec": "Neurons and electrical communication",
       "n": 48
      },
      {
-      "src": "files/slides/physio-neurons/51.jpg",
+      "src": "files/slides/physio-neurons/51.webp",
       "lec": "Neurons and electrical communication",
       "n": 51
      },
      {
-      "src": "files/slides/physio-neurons/52.jpg",
+      "src": "files/slides/physio-neurons/52.webp",
       "lec": "Neurons and electrical communication",
       "n": 52
      },
      {
-      "src": "files/slides/physio-neurons/72.jpg",
+      "src": "files/slides/physio-neurons/72.webp",
       "lec": "Neurons and electrical communication",
       "n": 72
      },
      {
-      "src": "files/slides/physio-neurons/73.jpg",
+      "src": "files/slides/physio-neurons/73.webp",
       "lec": "Neurons and electrical communication",
       "n": 73
      }
@@ -348,27 +348,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-neurons/25.jpg",
+      "src": "files/slides/physio-neurons/25.webp",
       "lec": "Neurons and electrical communication",
       "n": 25
      },
      {
-      "src": "files/slides/physio-neurons/20.jpg",
+      "src": "files/slides/physio-neurons/20.webp",
       "lec": "Neurons and electrical communication",
       "n": 20
      },
      {
-      "src": "files/slides/physio-neurons/22.jpg",
+      "src": "files/slides/physio-neurons/22.webp",
       "lec": "Neurons and electrical communication",
       "n": 22
      },
      {
-      "src": "files/slides/physio-neurons/23.jpg",
+      "src": "files/slides/physio-neurons/23.webp",
       "lec": "Neurons and electrical communication",
       "n": 23
      },
      {
-      "src": "files/slides/physio-neurons/24.jpg",
+      "src": "files/slides/physio-neurons/24.webp",
       "lec": "Neurons and electrical communication",
       "n": 24
      }
@@ -411,12 +411,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-neurons/78.jpg",
+      "src": "files/slides/physio-neurons/78.webp",
       "lec": "Neurons and electrical communication",
       "n": 78
      },
      {
-      "src": "files/slides/physio-intro-neuro/58.jpg",
+      "src": "files/slides/physio-intro-neuro/58.webp",
       "lec": "Introduction to neurophysiology",
       "n": 58
      }
@@ -458,27 +458,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-neurons/89.jpg",
+      "src": "files/slides/physio-neurons/89.webp",
       "lec": "Neurons and electrical communication",
       "n": 89
      },
      {
-      "src": "files/slides/physio-neurons/60.jpg",
+      "src": "files/slides/physio-neurons/60.webp",
       "lec": "Neurons and electrical communication",
       "n": 60
      },
      {
-      "src": "files/slides/physio-neurons/58.jpg",
+      "src": "files/slides/physio-neurons/58.webp",
       "lec": "Neurons and electrical communication",
       "n": 58
      },
      {
-      "src": "files/slides/physio-neurons/63.jpg",
+      "src": "files/slides/physio-neurons/63.webp",
       "lec": "Neurons and electrical communication",
       "n": 63
      },
      {
-      "src": "files/slides/physio-neurons/65.jpg",
+      "src": "files/slides/physio-neurons/65.webp",
       "lec": "Neurons and electrical communication",
       "n": 65
      }
@@ -514,22 +514,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-neurons/73.jpg",
+      "src": "files/slides/physio-neurons/73.webp",
       "lec": "Neurons and electrical communication",
       "n": 73
      },
      {
-      "src": "files/slides/physio-neurons/74.jpg",
+      "src": "files/slides/physio-neurons/74.webp",
       "lec": "Neurons and electrical communication",
       "n": 74
      },
      {
-      "src": "files/slides/physio-neurons/72.jpg",
+      "src": "files/slides/physio-neurons/72.webp",
       "lec": "Neurons and electrical communication",
       "n": 72
      },
      {
-      "src": "files/slides/physio-neurons/71.jpg",
+      "src": "files/slides/physio-neurons/71.webp",
       "lec": "Neurons and electrical communication",
       "n": 71
      }
@@ -565,37 +565,37 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-chemical/20.jpg",
+      "src": "files/slides/physio-chemical/20.webp",
       "lec": "Synapses and chemical communication",
       "n": 20
      },
      {
-      "src": "files/slides/physio-chemical/30.jpg",
+      "src": "files/slides/physio-chemical/30.webp",
       "lec": "Synapses and chemical communication",
       "n": 30
      },
      {
-      "src": "files/slides/physio-chemical/26.jpg",
+      "src": "files/slides/physio-chemical/26.webp",
       "lec": "Synapses and chemical communication",
       "n": 26
      },
      {
-      "src": "files/slides/physio-chemical/23.jpg",
+      "src": "files/slides/physio-chemical/23.webp",
       "lec": "Synapses and chemical communication",
       "n": 23
      },
      {
-      "src": "files/slides/physio-chemical/28.jpg",
+      "src": "files/slides/physio-chemical/28.webp",
       "lec": "Synapses and chemical communication",
       "n": 28
      },
      {
-      "src": "files/slides/physio-chemical/38.jpg",
+      "src": "files/slides/physio-chemical/38.webp",
       "lec": "Synapses and chemical communication",
       "n": 38
      },
      {
-      "src": "files/slides/physio-neurons/46.jpg",
+      "src": "files/slides/physio-neurons/46.webp",
       "lec": "Neurons and electrical communication",
       "n": 46
      }
@@ -638,32 +638,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-chemical/30.jpg",
+      "src": "files/slides/physio-chemical/30.webp",
       "lec": "Synapses and chemical communication",
       "n": 30
      },
      {
-      "src": "files/slides/physio-chemical/28.jpg",
+      "src": "files/slides/physio-chemical/28.webp",
       "lec": "Synapses and chemical communication",
       "n": 28
      },
      {
-      "src": "files/slides/physio-chemical/34.jpg",
+      "src": "files/slides/physio-chemical/34.webp",
       "lec": "Synapses and chemical communication",
       "n": 34
      },
      {
-      "src": "files/slides/physio-intro-neuro/31.jpg",
+      "src": "files/slides/physio-intro-neuro/31.webp",
       "lec": "Introduction to neurophysiology",
       "n": 31
      },
      {
-      "src": "files/slides/physio-intro-neuro/37.jpg",
+      "src": "files/slides/physio-intro-neuro/37.webp",
       "lec": "Introduction to neurophysiology",
       "n": 37
      },
      {
-      "src": "files/slides/physio-intro-neuro/39.jpg",
+      "src": "files/slides/physio-intro-neuro/39.webp",
       "lec": "Introduction to neurophysiology",
       "n": 39
      }
@@ -705,22 +705,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-chemical/38.jpg",
+      "src": "files/slides/physio-chemical/38.webp",
       "lec": "Synapses and chemical communication",
       "n": 38
      },
      {
-      "src": "files/slides/physio-chemical/34.jpg",
+      "src": "files/slides/physio-chemical/34.webp",
       "lec": "Synapses and chemical communication",
       "n": 34
      },
      {
-      "src": "files/slides/physio-chemical/33.jpg",
+      "src": "files/slides/physio-chemical/33.webp",
       "lec": "Synapses and chemical communication",
       "n": 33
      },
      {
-      "src": "files/slides/physio-chemical/14.jpg",
+      "src": "files/slides/physio-chemical/14.webp",
       "lec": "Synapses and chemical communication",
       "n": 14
      }
@@ -762,22 +762,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-chemical/55.jpg",
+      "src": "files/slides/physio-chemical/55.webp",
       "lec": "Synapses and chemical communication",
       "n": 55
      },
      {
-      "src": "files/slides/physio-chemical/70.jpg",
+      "src": "files/slides/physio-chemical/70.webp",
       "lec": "Synapses and chemical communication",
       "n": 70
      },
      {
-      "src": "files/slides/physio-chemical/69.jpg",
+      "src": "files/slides/physio-chemical/69.webp",
       "lec": "Synapses and chemical communication",
       "n": 69
      },
      {
-      "src": "files/slides/physio-chemical/54.jpg",
+      "src": "files/slides/physio-chemical/54.webp",
       "lec": "Synapses and chemical communication",
       "n": 54
      }
@@ -819,27 +819,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-chemical/58.jpg",
+      "src": "files/slides/physio-chemical/58.webp",
       "lec": "Synapses and chemical communication",
       "n": 58
      },
      {
-      "src": "files/slides/physio-chemical/59.jpg",
+      "src": "files/slides/physio-chemical/59.webp",
       "lec": "Synapses and chemical communication",
       "n": 59
      },
      {
-      "src": "files/slides/physio-chemical/60.jpg",
+      "src": "files/slides/physio-chemical/60.webp",
       "lec": "Synapses and chemical communication",
       "n": 60
      },
      {
-      "src": "files/slides/physio-chemical/50.jpg",
+      "src": "files/slides/physio-chemical/50.webp",
       "lec": "Synapses and chemical communication",
       "n": 50
      },
      {
-      "src": "files/slides/physio-chemical/73.jpg",
+      "src": "files/slides/physio-chemical/73.webp",
       "lec": "Synapses and chemical communication",
       "n": 73
      }
@@ -875,22 +875,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-chemical/86.jpg",
+      "src": "files/slides/physio-chemical/86.webp",
       "lec": "Synapses and chemical communication",
       "n": 86
      },
      {
-      "src": "files/slides/physio-chemical/87.jpg",
+      "src": "files/slides/physio-chemical/87.webp",
       "lec": "Synapses and chemical communication",
       "n": 87
      },
      {
-      "src": "files/slides/physio-chemical/84.jpg",
+      "src": "files/slides/physio-chemical/84.webp",
       "lec": "Synapses and chemical communication",
       "n": 84
      },
      {
-      "src": "files/slides/physio-intro-neuro/58.jpg",
+      "src": "files/slides/physio-intro-neuro/58.webp",
       "lec": "Introduction to neurophysiology",
       "n": 58
      }
@@ -927,22 +927,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-chemical/56.jpg",
+      "src": "files/slides/physio-chemical/56.webp",
       "lec": "Synapses and chemical communication",
       "n": 56
      },
      {
-      "src": "files/slides/physio-chemical/50.jpg",
+      "src": "files/slides/physio-chemical/50.webp",
       "lec": "Synapses and chemical communication",
       "n": 50
      },
      {
-      "src": "files/slides/physio-neurons/65.jpg",
+      "src": "files/slides/physio-neurons/65.webp",
       "lec": "Neurons and electrical communication",
       "n": 65
      },
      {
-      "src": "files/slides/physio-neurons/78.jpg",
+      "src": "files/slides/physio-neurons/78.webp",
       "lec": "Neurons and electrical communication",
       "n": 78
      }
@@ -978,12 +978,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-myotatic/21.jpg",
+      "src": "files/slides/physio-myotatic/21.webp",
       "lec": "The myotatic reflexes",
       "n": 21
      },
      {
-      "src": "files/slides/physio-myotatic/17.jpg",
+      "src": "files/slides/physio-myotatic/17.webp",
       "lec": "The myotatic reflexes",
       "n": 17
      }
@@ -1025,22 +1025,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-myotatic/28.jpg",
+      "src": "files/slides/physio-myotatic/28.webp",
       "lec": "The myotatic reflexes",
       "n": 28
      },
      {
-      "src": "files/slides/physio-myotatic/29.jpg",
+      "src": "files/slides/physio-myotatic/29.webp",
       "lec": "The myotatic reflexes",
       "n": 29
      },
      {
-      "src": "files/slides/physio-myotatic/39.jpg",
+      "src": "files/slides/physio-myotatic/39.webp",
       "lec": "The myotatic reflexes",
       "n": 39
      },
      {
-      "src": "files/slides/physio-myotatic/37.jpg",
+      "src": "files/slides/physio-myotatic/37.webp",
       "lec": "The myotatic reflexes",
       "n": 37
      }
@@ -1083,27 +1083,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-myotatic/17.jpg",
+      "src": "files/slides/physio-myotatic/17.webp",
       "lec": "The myotatic reflexes",
       "n": 17
      },
      {
-      "src": "files/slides/physio-myotatic/47.jpg",
+      "src": "files/slides/physio-myotatic/47.webp",
       "lec": "The myotatic reflexes",
       "n": 47
      },
      {
-      "src": "files/slides/physio-myotatic/49.jpg",
+      "src": "files/slides/physio-myotatic/49.webp",
       "lec": "The myotatic reflexes",
       "n": 49
      },
      {
-      "src": "files/slides/physio-myotatic/51.jpg",
+      "src": "files/slides/physio-myotatic/51.webp",
       "lec": "The myotatic reflexes",
       "n": 51
      },
      {
-      "src": "files/slides/physio-chemical/59.jpg",
+      "src": "files/slides/physio-chemical/59.webp",
       "lec": "Synapses and chemical communication",
       "n": 59
      }
@@ -1145,27 +1145,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-myotatic/48.jpg",
+      "src": "files/slides/physio-myotatic/48.webp",
       "lec": "The myotatic reflexes",
       "n": 48
      },
      {
-      "src": "files/slides/physio-myotatic/47.jpg",
+      "src": "files/slides/physio-myotatic/47.webp",
       "lec": "The myotatic reflexes",
       "n": 47
      },
      {
-      "src": "files/slides/physio-myotatic/28.jpg",
+      "src": "files/slides/physio-myotatic/28.webp",
       "lec": "The myotatic reflexes",
       "n": 28
      },
      {
-      "src": "files/slides/physio-myotatic/51.jpg",
+      "src": "files/slides/physio-myotatic/51.webp",
       "lec": "The myotatic reflexes",
       "n": 51
      },
      {
-      "src": "files/slides/physio-myotatic/04.jpg",
+      "src": "files/slides/physio-myotatic/04.webp",
       "lec": "The myotatic reflexes",
       "n": 4
      }

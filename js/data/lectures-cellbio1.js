@@ -266,12 +266,12 @@ SINA.lectures["cellbio1-methods"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/25.jpg",
+     "src": "files/slides/cellbio1-methods/25.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 25
     },
     {
-     "src": "files/slides/cellbio1-methods/31.jpg",
+     "src": "files/slides/cellbio1-methods/31.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 31
     }
@@ -319,12 +319,12 @@ SINA.lectures["cellbio1-methods"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/22.jpg",
+     "src": "files/slides/cellbio1-methods/22.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 22
     },
     {
-     "src": "files/slides/cellbio1-methods/31.jpg",
+     "src": "files/slides/cellbio1-methods/31.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 31
     }
@@ -378,7 +378,7 @@ SINA.lectures["cellbio1-methods"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/41.jpg",
+     "src": "files/slides/cellbio1-methods/41.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 41
     }
@@ -419,7 +419,7 @@ SINA.lectures["cellbio1-methods"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/39.jpg",
+     "src": "files/slides/cellbio1-methods/39.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 39
     }
@@ -464,12 +464,12 @@ SINA.lectures["cellbio1-methods"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/07.jpg",
+     "src": "files/slides/cellbio1-methods/07.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 7
     },
     {
-     "src": "files/slides/cellbio1-methods/31.jpg",
+     "src": "files/slides/cellbio1-methods/31.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 31
     }
@@ -517,12 +517,12 @@ SINA.lectures["cellbio1-methods"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/15.jpg",
+     "src": "files/slides/cellbio1-methods/15.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 15
     },
     {
-     "src": "files/slides/cellbio1-methods/31.jpg",
+     "src": "files/slides/cellbio1-methods/31.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 31
     }
@@ -572,7 +572,7 @@ SINA.lectures["cellbio1-methods"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/31.jpg",
+     "src": "files/slides/cellbio1-methods/31.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 31
     }
@@ -620,12 +620,12 @@ SINA.lectures["cellbio1-methods"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/24.jpg",
+     "src": "files/slides/cellbio1-methods/24.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 24
     },
     {
-     "src": "files/slides/cellbio1-methods/31.jpg",
+     "src": "files/slides/cellbio1-methods/31.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 31
     }
@@ -674,7 +674,7 @@ SINA.lectures["cellbio1-methods"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/25.jpg",
+     "src": "files/slides/cellbio1-methods/25.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 25
     }
@@ -722,12 +722,12 @@ SINA.lectures["cellbio1-methods"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/28.jpg",
+     "src": "files/slides/cellbio1-methods/28.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 28
     },
     {
-     "src": "files/slides/cellbio1-methods/31.jpg",
+     "src": "files/slides/cellbio1-methods/31.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 31
     }
@@ -776,12 +776,12 @@ SINA.lectures["cellbio1-methods"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/07.jpg",
+     "src": "files/slides/cellbio1-methods/07.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 7
     },
     {
-     "src": "files/slides/cellbio1-methods/15.jpg",
+     "src": "files/slides/cellbio1-methods/15.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 15
     }
@@ -871,7 +871,7 @@ SINA.lectures["cellbio1-methods"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/39.jpg",
+     "src": "files/slides/cellbio1-methods/39.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 39
     }
@@ -919,7 +919,7 @@ SINA.lectures["cellbio1-methods"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/40.jpg",
+     "src": "files/slides/cellbio1-methods/40.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 40
     }
@@ -964,7 +964,7 @@ SINA.lectures["cellbio1-methods"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/44.jpg",
+     "src": "files/slides/cellbio1-methods/44.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 44
     }
@@ -1010,12 +1010,12 @@ SINA.lectures["cellbio1-methods"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/43.jpg",
+     "src": "files/slides/cellbio1-methods/43.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 43
     },
     {
-     "src": "files/slides/cellbio1-methods/44.jpg",
+     "src": "files/slides/cellbio1-methods/44.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 44
     }
@@ -1065,7 +1065,7 @@ SINA.lectures["cellbio1-methods"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/55.jpg",
+     "src": "files/slides/cellbio1-methods/55.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 55
     }
@@ -1115,12 +1115,12 @@ SINA.lectures["cellbio1-methods"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/53.jpg",
+     "src": "files/slides/cellbio1-methods/53.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 53
     },
     {
-     "src": "files/slides/cellbio1-methods/55.jpg",
+     "src": "files/slides/cellbio1-methods/55.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 55
     }
@@ -1169,7 +1169,7 @@ SINA.lectures["cellbio1-methods"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/53.jpg",
+     "src": "files/slides/cellbio1-methods/53.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 53
     }
@@ -1215,7 +1215,7 @@ SINA.lectures["cellbio1-methods"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/63.jpg",
+     "src": "files/slides/cellbio1-methods/63.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 63
     }
@@ -1265,12 +1265,12 @@ SINA.lectures["cellbio1-methods"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/53.jpg",
+     "src": "files/slides/cellbio1-methods/53.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 53
     },
     {
-     "src": "files/slides/cellbio1-methods/55.jpg",
+     "src": "files/slides/cellbio1-methods/55.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 55
     }
@@ -1312,7 +1312,7 @@ SINA.lectures["cellbio1-methods"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/02.jpg",
+     "src": "files/slides/cellbio1-methods/02.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 2
     }
@@ -1347,7 +1347,7 @@ SINA.lectures["cellbio1-methods"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/07.jpg",
+     "src": "files/slides/cellbio1-methods/07.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 7
     }
@@ -1383,7 +1383,7 @@ SINA.lectures["cellbio1-methods"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/15.jpg",
+     "src": "files/slides/cellbio1-methods/15.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 15
     }
@@ -1449,7 +1449,7 @@ SINA.lectures["cellbio1-methods"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/40.jpg",
+     "src": "files/slides/cellbio1-methods/40.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 40
     }
@@ -1484,7 +1484,7 @@ SINA.lectures["cellbio1-methods"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/25.jpg",
+     "src": "files/slides/cellbio1-methods/25.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 25
     }
@@ -1528,7 +1528,7 @@ SINA.lectures["cellbio1-methods"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/28.jpg",
+     "src": "files/slides/cellbio1-methods/28.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 28
     }
@@ -1564,7 +1564,7 @@ SINA.lectures["cellbio1-methods"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/36.jpg",
+     "src": "files/slides/cellbio1-methods/36.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 36
     }
@@ -1601,7 +1601,7 @@ SINA.lectures["cellbio1-methods"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/41.jpg",
+     "src": "files/slides/cellbio1-methods/41.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 41
     }
@@ -1636,7 +1636,7 @@ SINA.lectures["cellbio1-methods"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/43.jpg",
+     "src": "files/slides/cellbio1-methods/43.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 43
     }
@@ -1672,7 +1672,7 @@ SINA.lectures["cellbio1-methods"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/55.jpg",
+     "src": "files/slides/cellbio1-methods/55.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 55
     }
@@ -1709,7 +1709,7 @@ SINA.lectures["cellbio1-methods"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/53.jpg",
+     "src": "files/slides/cellbio1-methods/53.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 53
     }
@@ -1745,7 +1745,7 @@ SINA.lectures["cellbio1-methods"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/50.jpg",
+     "src": "files/slides/cellbio1-methods/50.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 50
     }
@@ -1782,7 +1782,7 @@ SINA.lectures["cellbio1-methods"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/07.jpg",
+     "src": "files/slides/cellbio1-methods/07.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 7
     }
@@ -1939,7 +1939,7 @@ SINA.lectures["cellbio1-methods"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/28.jpg",
+     "src": "files/slides/cellbio1-methods/28.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 28
     }
@@ -2374,7 +2374,7 @@ SINA.lectures["cellbio1-membrane"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/39.jpg",
+     "src": "files/slides/cellbio1-membrane/39.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 39
     }
@@ -2422,7 +2422,7 @@ SINA.lectures["cellbio1-membrane"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/37.jpg",
+     "src": "files/slides/cellbio1-membrane/37.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 37
     }
@@ -2478,7 +2478,7 @@ SINA.lectures["cellbio1-membrane"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/45.jpg",
+     "src": "files/slides/cellbio1-membrane/45.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 45
     }
@@ -2527,7 +2527,7 @@ SINA.lectures["cellbio1-membrane"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/45.jpg",
+     "src": "files/slides/cellbio1-membrane/45.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 45
     }
@@ -2594,7 +2594,7 @@ SINA.lectures["cellbio1-membrane"] = {
    },
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/52.jpg",
+     "src": "files/slides/cellbio1-membrane/52.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 52
     }
@@ -2636,12 +2636,12 @@ SINA.lectures["cellbio1-membrane"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/12.jpg",
+     "src": "files/slides/cellbio1-membrane/12.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 12
     },
     {
-     "src": "files/slides/cellbio1-membrane/13.jpg",
+     "src": "files/slides/cellbio1-membrane/13.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 13
     }
@@ -2691,7 +2691,7 @@ SINA.lectures["cellbio1-membrane"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/19.jpg",
+     "src": "files/slides/cellbio1-membrane/19.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 19
     }
@@ -2747,7 +2747,7 @@ SINA.lectures["cellbio1-membrane"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/25.jpg",
+     "src": "files/slides/cellbio1-membrane/25.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 25
     }
@@ -2796,7 +2796,7 @@ SINA.lectures["cellbio1-membrane"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/25.jpg",
+     "src": "files/slides/cellbio1-membrane/25.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 25
     }
@@ -2846,7 +2846,7 @@ SINA.lectures["cellbio1-membrane"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/17.jpg",
+     "src": "files/slides/cellbio1-membrane/17.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 17
     }
@@ -2937,17 +2937,17 @@ SINA.lectures["cellbio1-membrane"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/03.jpg",
+     "src": "files/slides/cellbio1-membrane/03.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 3
     },
     {
-     "src": "files/slides/cellbio1-membrane/05.jpg",
+     "src": "files/slides/cellbio1-membrane/05.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 5
     },
     {
-     "src": "files/slides/cellbio1-membrane/07.jpg",
+     "src": "files/slides/cellbio1-membrane/07.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 7
     }
@@ -2996,7 +2996,7 @@ SINA.lectures["cellbio1-membrane"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/12.jpg",
+     "src": "files/slides/cellbio1-membrane/12.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 12
     }
@@ -3045,12 +3045,12 @@ SINA.lectures["cellbio1-membrane"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/14.jpg",
+     "src": "files/slides/cellbio1-membrane/14.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 14
     },
     {
-     "src": "files/slides/cellbio1-membrane/16.jpg",
+     "src": "files/slides/cellbio1-membrane/16.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 16
     }
@@ -3099,7 +3099,7 @@ SINA.lectures["cellbio1-membrane"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/16.jpg",
+     "src": "files/slides/cellbio1-membrane/16.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 16
     }
@@ -3148,7 +3148,7 @@ SINA.lectures["cellbio1-membrane"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/19.jpg",
+     "src": "files/slides/cellbio1-membrane/19.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 19
     }
@@ -3202,7 +3202,7 @@ SINA.lectures["cellbio1-membrane"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/22.jpg",
+     "src": "files/slides/cellbio1-membrane/22.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 22
     }
@@ -3250,7 +3250,7 @@ SINA.lectures["cellbio1-membrane"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/24.jpg",
+     "src": "files/slides/cellbio1-membrane/24.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 24
     }
@@ -3305,7 +3305,7 @@ SINA.lectures["cellbio1-membrane"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/25.jpg",
+     "src": "files/slides/cellbio1-membrane/25.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 25
     }
@@ -3354,7 +3354,7 @@ SINA.lectures["cellbio1-membrane"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/24.jpg",
+     "src": "files/slides/cellbio1-membrane/24.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 24
     }
@@ -3401,7 +3401,7 @@ SINA.lectures["cellbio1-membrane"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/03.jpg",
+     "src": "files/slides/cellbio1-membrane/03.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 3
     }
@@ -3446,7 +3446,7 @@ SINA.lectures["cellbio1-membrane"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/04.jpg",
+     "src": "files/slides/cellbio1-membrane/04.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 4
     }
@@ -3489,7 +3489,7 @@ SINA.lectures["cellbio1-membrane"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/05.jpg",
+     "src": "files/slides/cellbio1-membrane/05.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 5
     }
@@ -3525,7 +3525,7 @@ SINA.lectures["cellbio1-membrane"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/06.jpg",
+     "src": "files/slides/cellbio1-membrane/06.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 6
     }
@@ -3561,7 +3561,7 @@ SINA.lectures["cellbio1-membrane"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/07.jpg",
+     "src": "files/slides/cellbio1-membrane/07.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 7
     }
@@ -3605,7 +3605,7 @@ SINA.lectures["cellbio1-membrane"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/12.jpg",
+     "src": "files/slides/cellbio1-membrane/12.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 12
     }
@@ -3641,7 +3641,7 @@ SINA.lectures["cellbio1-membrane"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/19.jpg",
+     "src": "files/slides/cellbio1-membrane/19.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 19
     }
@@ -3678,7 +3678,7 @@ SINA.lectures["cellbio1-membrane"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/65.jpg",
+     "src": "files/slides/cellbio1-membrane/65.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 65
     }
@@ -3713,7 +3713,7 @@ SINA.lectures["cellbio1-membrane"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/24.jpg",
+     "src": "files/slides/cellbio1-membrane/24.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 24
     }
@@ -3749,7 +3749,7 @@ SINA.lectures["cellbio1-membrane"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/37.jpg",
+     "src": "files/slides/cellbio1-membrane/37.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 37
     }
@@ -3785,7 +3785,7 @@ SINA.lectures["cellbio1-membrane"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/39.jpg",
+     "src": "files/slides/cellbio1-membrane/39.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 39
     }
@@ -3822,7 +3822,7 @@ SINA.lectures["cellbio1-membrane"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/56.jpg",
+     "src": "files/slides/cellbio1-membrane/56.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 56
     }
@@ -3887,7 +3887,7 @@ SINA.lectures["cellbio1-membrane"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/66.jpg",
+     "src": "files/slides/cellbio1-membrane/66.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 66
     }
@@ -3923,7 +3923,7 @@ SINA.lectures["cellbio1-membrane"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/67.jpg",
+     "src": "files/slides/cellbio1-membrane/67.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 67
     }
@@ -4050,7 +4050,7 @@ SINA.lectures["cellbio1-membrane"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/24.jpg",
+     "src": "files/slides/cellbio1-membrane/24.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 24
     }
@@ -4087,7 +4087,7 @@ SINA.lectures["cellbio1-membrane"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/cellbio1-membrane/25.jpg",
+     "src": "files/slides/cellbio1-membrane/25.webp",
      "lec": "The plasma membrane: structure, exchanges and signalling",
      "n": 25
     }
@@ -4691,7 +4691,7 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cytoskeleton/03.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/03.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 3
     }
@@ -4735,7 +4735,7 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cytoskeleton/03.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/03.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 3
     }
@@ -4780,7 +4780,7 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/cellbio1-cytoskeleton/06.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/06.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 6
     }
@@ -4815,7 +4815,7 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cytoskeleton/04.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/04.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 4
     }
@@ -4851,7 +4851,7 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cytoskeleton/08.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/08.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 8
     }
@@ -4887,12 +4887,12 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cytoskeleton/08.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/08.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 8
     },
     {
-     "src": "files/slides/cellbio1-cytoskeleton/17.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/17.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 17
     }
@@ -4965,7 +4965,7 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cytoskeleton/14.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/14.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 14
     }
@@ -5001,7 +5001,7 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cytoskeleton/17.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/17.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 17
     }
@@ -5037,7 +5037,7 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cytoskeleton/17.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/17.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 17
     }
@@ -5073,7 +5073,7 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cytoskeleton/17.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/17.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 17
     }
@@ -5109,7 +5109,7 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cytoskeleton/17.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/17.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 17
     }
@@ -5152,7 +5152,7 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cytoskeleton/22.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/22.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 22
     }
@@ -5188,7 +5188,7 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cytoskeleton/22.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/22.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 22
     }
@@ -5232,7 +5232,7 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cytoskeleton/04.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/04.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 4
     }
@@ -5282,7 +5282,7 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cytoskeleton/30.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/30.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 30
     }
@@ -5330,7 +5330,7 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cytoskeleton/34.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/34.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 34
     }
@@ -5379,7 +5379,7 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cytoskeleton/17.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/17.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 17
     }
@@ -5420,12 +5420,12 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cytoskeleton/25.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/25.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 25
     },
     {
-     "src": "files/slides/cellbio1-cytoskeleton/26.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/26.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 26
     }
@@ -5461,7 +5461,7 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cytoskeleton/30.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/30.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 30
     }
@@ -5505,7 +5505,7 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cytoskeleton/28.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/28.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 28
     }
@@ -5541,7 +5541,7 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cytoskeleton/30.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/30.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 30
     }
@@ -5585,7 +5585,7 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cytoskeleton/30.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/30.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 30
     }
@@ -5621,7 +5621,7 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cytoskeleton/37.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/37.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 37
     }
@@ -5657,7 +5657,7 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cytoskeleton/37.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/37.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 37
     }
@@ -5693,7 +5693,7 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cytoskeleton/34.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/34.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 34
     }
@@ -5737,7 +5737,7 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cytoskeleton/39.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/39.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 39
     }
@@ -5774,7 +5774,7 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/cellbio1-cytoskeleton/41.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/41.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 41
     }
@@ -5809,7 +5809,7 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cytoskeleton/40.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/40.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 40
     }
@@ -5853,7 +5853,7 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cytoskeleton/40.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/40.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 40
     }
@@ -5920,7 +5920,7 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/cellbio1-cytoskeleton/08.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/08.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 8
     }
@@ -6131,7 +6131,7 @@ SINA.lectures["cellbio1-cytoskeleton"] = {
    },
    "slides": [
     {
-     "src": "files/slides/cellbio1-cytoskeleton/37.jpg",
+     "src": "files/slides/cellbio1-cytoskeleton/37.webp",
      "lec": "The cytosol and the cytoskeleton",
      "n": 37
     }
@@ -6703,7 +6703,7 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/03.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/03.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 3
     }
@@ -6739,7 +6739,7 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/03.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/03.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 3
     }
@@ -6782,7 +6782,7 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/05.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/05.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 5
     }
@@ -6818,7 +6818,7 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/05.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/05.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 5
     }
@@ -6854,7 +6854,7 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/05.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/05.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 5
     }
@@ -6890,7 +6890,7 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/05.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/05.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 5
     }
@@ -6926,7 +6926,7 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/06.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/06.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 6
     }
@@ -6969,12 +6969,12 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/05.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/05.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 5
     },
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/06.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/06.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 6
     }
@@ -7029,7 +7029,7 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/10.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/10.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 10
     }
@@ -7094,7 +7094,7 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/10.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/10.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 10
     }
@@ -7130,7 +7130,7 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/10.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/10.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 10
     }
@@ -7173,7 +7173,7 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/10.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/10.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 10
     }
@@ -7228,7 +7228,7 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/48.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/48.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 48
     }
@@ -7314,7 +7314,7 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/13.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/13.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 13
     }
@@ -7357,12 +7357,12 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/14.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/14.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 14
     },
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/24.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/24.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 24
     }
@@ -7398,7 +7398,7 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/25.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/25.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 25
     }
@@ -7434,7 +7434,7 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/14.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/14.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 14
     }
@@ -7479,7 +7479,7 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/18.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/18.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 18
     }
@@ -7515,7 +7515,7 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/14.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/14.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 14
     }
@@ -7559,7 +7559,7 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/14.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/14.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 14
     }
@@ -7600,7 +7600,7 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/14.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/14.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 14
     }
@@ -7636,7 +7636,7 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/14.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/14.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 14
     }
@@ -7702,7 +7702,7 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/28.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/28.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 28
     }
@@ -7746,7 +7746,7 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/29.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/29.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 29
     }
@@ -7789,7 +7789,7 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/32.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/32.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 32
     }
@@ -7825,7 +7825,7 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/32.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/32.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 32
     }
@@ -7861,7 +7861,7 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/35.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/35.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 35
     }
@@ -7897,7 +7897,7 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/35.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/35.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 35
     }
@@ -8055,7 +8055,7 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/05.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/05.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 5
     }
@@ -8092,7 +8092,7 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/05.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/05.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 5
     }
@@ -8245,7 +8245,7 @@ SINA.lectures["cellbio1-cycle-nucleus"] = {
    },
    "slides": [
     {
-     "src": "files/slides/cellbio1-cycle-nucleus/34.jpg",
+     "src": "files/slides/cellbio1-cycle-nucleus/34.webp",
      "lec": "The cell cycle and the nucleus",
      "n": 34
     }
@@ -8485,12 +8485,12 @@ SINA.lectures["cellbio1-organelles"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-organelles/02.jpg",
+     "src": "files/slides/cellbio1-organelles/02.webp",
      "lec": "Cell organelles",
      "n": 2
     },
     {
-     "src": "files/slides/cellbio1-organelles/04.jpg",
+     "src": "files/slides/cellbio1-organelles/04.webp",
      "lec": "Cell organelles",
      "n": 4
     }
@@ -8520,7 +8520,7 @@ SINA.lectures["cellbio1-organelles"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-organelles/05.jpg",
+     "src": "files/slides/cellbio1-organelles/05.webp",
      "lec": "Cell organelles",
      "n": 5
     }
@@ -8550,7 +8550,7 @@ SINA.lectures["cellbio1-organelles"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-organelles/06.jpg",
+     "src": "files/slides/cellbio1-organelles/06.webp",
      "lec": "Cell organelles",
      "n": 6
     }
@@ -8580,12 +8580,12 @@ SINA.lectures["cellbio1-organelles"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-organelles/09.jpg",
+     "src": "files/slides/cellbio1-organelles/09.webp",
      "lec": "Cell organelles",
      "n": 9
     },
     {
-     "src": "files/slides/cellbio1-organelles/10.jpg",
+     "src": "files/slides/cellbio1-organelles/10.webp",
      "lec": "Cell organelles",
      "n": 10
     }
@@ -8615,7 +8615,7 @@ SINA.lectures["cellbio1-organelles"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-organelles/09.jpg",
+     "src": "files/slides/cellbio1-organelles/09.webp",
      "lec": "Cell organelles",
      "n": 9
     }
@@ -8645,12 +8645,12 @@ SINA.lectures["cellbio1-organelles"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-organelles/07.jpg",
+     "src": "files/slides/cellbio1-organelles/07.webp",
      "lec": "Cell organelles",
      "n": 7
     },
     {
-     "src": "files/slides/cellbio1-organelles/11.jpg",
+     "src": "files/slides/cellbio1-organelles/11.webp",
      "lec": "Cell organelles",
      "n": 11
     }
@@ -8680,12 +8680,12 @@ SINA.lectures["cellbio1-organelles"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-organelles/12.jpg",
+     "src": "files/slides/cellbio1-organelles/12.webp",
      "lec": "Cell organelles",
      "n": 12
     },
     {
-     "src": "files/slides/cellbio1-organelles/13.jpg",
+     "src": "files/slides/cellbio1-organelles/13.webp",
      "lec": "Cell organelles",
      "n": 13
     }
@@ -8715,12 +8715,12 @@ SINA.lectures["cellbio1-organelles"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-organelles/12.jpg",
+     "src": "files/slides/cellbio1-organelles/12.webp",
      "lec": "Cell organelles",
      "n": 12
     },
     {
-     "src": "files/slides/cellbio1-organelles/13.jpg",
+     "src": "files/slides/cellbio1-organelles/13.webp",
      "lec": "Cell organelles",
      "n": 13
     }
@@ -8750,12 +8750,12 @@ SINA.lectures["cellbio1-organelles"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-organelles/15.jpg",
+     "src": "files/slides/cellbio1-organelles/15.webp",
      "lec": "Cell organelles",
      "n": 15
     },
     {
-     "src": "files/slides/cellbio1-organelles/16.jpg",
+     "src": "files/slides/cellbio1-organelles/16.webp",
      "lec": "Cell organelles",
      "n": 16
     }
@@ -8785,12 +8785,12 @@ SINA.lectures["cellbio1-organelles"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-organelles/15.jpg",
+     "src": "files/slides/cellbio1-organelles/15.webp",
      "lec": "Cell organelles",
      "n": 15
     },
     {
-     "src": "files/slides/cellbio1-organelles/16.jpg",
+     "src": "files/slides/cellbio1-organelles/16.webp",
      "lec": "Cell organelles",
      "n": 16
     }
@@ -8820,7 +8820,7 @@ SINA.lectures["cellbio1-organelles"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-organelles/18.jpg",
+     "src": "files/slides/cellbio1-organelles/18.webp",
      "lec": "Cell organelles",
      "n": 18
     }
@@ -8850,7 +8850,7 @@ SINA.lectures["cellbio1-organelles"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-organelles/19.jpg",
+     "src": "files/slides/cellbio1-organelles/19.webp",
      "lec": "Cell organelles",
      "n": 19
     }
@@ -8880,7 +8880,7 @@ SINA.lectures["cellbio1-organelles"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-organelles/20.jpg",
+     "src": "files/slides/cellbio1-organelles/20.webp",
      "lec": "Cell organelles",
      "n": 20
     }
@@ -8910,7 +8910,7 @@ SINA.lectures["cellbio1-organelles"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-organelles/22.jpg",
+     "src": "files/slides/cellbio1-organelles/22.webp",
      "lec": "Cell organelles",
      "n": 22
     }
@@ -8940,7 +8940,7 @@ SINA.lectures["cellbio1-organelles"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/cellbio1-organelles/24.jpg",
+     "src": "files/slides/cellbio1-organelles/24.webp",
      "lec": "Cell organelles",
      "n": 24
     }
@@ -8970,12 +8970,12 @@ SINA.lectures["cellbio1-organelles"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/cellbio1-organelles/25.jpg",
+     "src": "files/slides/cellbio1-organelles/25.webp",
      "lec": "Cell organelles",
      "n": 25
     },
     {
-     "src": "files/slides/cellbio1-organelles/26.jpg",
+     "src": "files/slides/cellbio1-organelles/26.webp",
      "lec": "Cell organelles",
      "n": 26
     }
@@ -9005,12 +9005,12 @@ SINA.lectures["cellbio1-organelles"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/cellbio1-organelles/26.jpg",
+     "src": "files/slides/cellbio1-organelles/26.webp",
      "lec": "Cell organelles",
      "n": 26
     },
     {
-     "src": "files/slides/cellbio1-organelles/29.jpg",
+     "src": "files/slides/cellbio1-organelles/29.webp",
      "lec": "Cell organelles",
      "n": 29
     }
@@ -9040,7 +9040,7 @@ SINA.lectures["cellbio1-organelles"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/cellbio1-organelles/41.jpg",
+     "src": "files/slides/cellbio1-organelles/41.webp",
      "lec": "Cell organelles",
      "n": 41
     }
@@ -9070,7 +9070,7 @@ SINA.lectures["cellbio1-organelles"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/cellbio1-organelles/46.jpg",
+     "src": "files/slides/cellbio1-organelles/46.webp",
      "lec": "Cell organelles",
      "n": 46
     }
@@ -9100,7 +9100,7 @@ SINA.lectures["cellbio1-organelles"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/cellbio1-organelles/47.jpg",
+     "src": "files/slides/cellbio1-organelles/47.webp",
      "lec": "Cell organelles",
      "n": 47
     }
@@ -9130,7 +9130,7 @@ SINA.lectures["cellbio1-organelles"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/cellbio1-organelles/48.jpg",
+     "src": "files/slides/cellbio1-organelles/48.webp",
      "lec": "Cell organelles",
      "n": 48
     }
@@ -9160,17 +9160,17 @@ SINA.lectures["cellbio1-organelles"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/cellbio1-organelles/49.jpg",
+     "src": "files/slides/cellbio1-organelles/49.webp",
      "lec": "Cell organelles",
      "n": 49
     },
     {
-     "src": "files/slides/cellbio1-organelles/50.jpg",
+     "src": "files/slides/cellbio1-organelles/50.webp",
      "lec": "Cell organelles",
      "n": 50
     },
     {
-     "src": "files/slides/cellbio1-organelles/52.jpg",
+     "src": "files/slides/cellbio1-organelles/52.webp",
      "lec": "Cell organelles",
      "n": 52
     }
@@ -9310,17 +9310,17 @@ SINA.lectures["cellbio1-apoptosis-aging"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-apoptosis-aging/48.jpg",
+     "src": "files/slides/cellbio1-apoptosis-aging/48.webp",
      "lec": "Apoptosis and aging",
      "n": 48
     },
     {
-     "src": "files/slides/cellbio1-apoptosis-aging/49.jpg",
+     "src": "files/slides/cellbio1-apoptosis-aging/49.webp",
      "lec": "Apoptosis and aging",
      "n": 49
     },
     {
-     "src": "files/slides/cellbio1-apoptosis-aging/51.jpg",
+     "src": "files/slides/cellbio1-apoptosis-aging/51.webp",
      "lec": "Apoptosis and aging",
      "n": 51
     }
@@ -9350,7 +9350,7 @@ SINA.lectures["cellbio1-apoptosis-aging"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-apoptosis-aging/49.jpg",
+     "src": "files/slides/cellbio1-apoptosis-aging/49.webp",
      "lec": "Apoptosis and aging",
      "n": 49
     }
@@ -9380,7 +9380,7 @@ SINA.lectures["cellbio1-apoptosis-aging"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-apoptosis-aging/49.jpg",
+     "src": "files/slides/cellbio1-apoptosis-aging/49.webp",
      "lec": "Apoptosis and aging",
      "n": 49
     }
@@ -9410,17 +9410,17 @@ SINA.lectures["cellbio1-apoptosis-aging"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-apoptosis-aging/50.jpg",
+     "src": "files/slides/cellbio1-apoptosis-aging/50.webp",
      "lec": "Apoptosis and aging",
      "n": 50
     },
     {
-     "src": "files/slides/cellbio1-apoptosis-aging/51.jpg",
+     "src": "files/slides/cellbio1-apoptosis-aging/51.webp",
      "lec": "Apoptosis and aging",
      "n": 51
     },
     {
-     "src": "files/slides/cellbio1-apoptosis-aging/52.jpg",
+     "src": "files/slides/cellbio1-apoptosis-aging/52.webp",
      "lec": "Apoptosis and aging",
      "n": 52
     }
@@ -9450,12 +9450,12 @@ SINA.lectures["cellbio1-apoptosis-aging"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-apoptosis-aging/50.jpg",
+     "src": "files/slides/cellbio1-apoptosis-aging/50.webp",
      "lec": "Apoptosis and aging",
      "n": 50
     },
     {
-     "src": "files/slides/cellbio1-apoptosis-aging/51.jpg",
+     "src": "files/slides/cellbio1-apoptosis-aging/51.webp",
      "lec": "Apoptosis and aging",
      "n": 51
     }
@@ -9485,7 +9485,7 @@ SINA.lectures["cellbio1-apoptosis-aging"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-apoptosis-aging/53.jpg",
+     "src": "files/slides/cellbio1-apoptosis-aging/53.webp",
      "lec": "Apoptosis and aging",
      "n": 53
     }
@@ -9515,7 +9515,7 @@ SINA.lectures["cellbio1-apoptosis-aging"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-apoptosis-aging/55.jpg",
+     "src": "files/slides/cellbio1-apoptosis-aging/55.webp",
      "lec": "Apoptosis and aging",
      "n": 55
     }
@@ -9545,7 +9545,7 @@ SINA.lectures["cellbio1-apoptosis-aging"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-apoptosis-aging/56.jpg",
+     "src": "files/slides/cellbio1-apoptosis-aging/56.webp",
      "lec": "Apoptosis and aging",
      "n": 56
     }
@@ -9575,7 +9575,7 @@ SINA.lectures["cellbio1-apoptosis-aging"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-apoptosis-aging/57.jpg",
+     "src": "files/slides/cellbio1-apoptosis-aging/57.webp",
      "lec": "Apoptosis and aging",
      "n": 57
     }
@@ -9605,7 +9605,7 @@ SINA.lectures["cellbio1-apoptosis-aging"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-apoptosis-aging/58.jpg",
+     "src": "files/slides/cellbio1-apoptosis-aging/58.webp",
      "lec": "Apoptosis and aging",
      "n": 58
     }
@@ -9635,7 +9635,7 @@ SINA.lectures["cellbio1-apoptosis-aging"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-apoptosis-aging/60.jpg",
+     "src": "files/slides/cellbio1-apoptosis-aging/60.webp",
      "lec": "Apoptosis and aging",
      "n": 60
     }
@@ -9665,12 +9665,12 @@ SINA.lectures["cellbio1-apoptosis-aging"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-apoptosis-aging/62.jpg",
+     "src": "files/slides/cellbio1-apoptosis-aging/62.webp",
      "lec": "Apoptosis and aging",
      "n": 62
     },
     {
-     "src": "files/slides/cellbio1-apoptosis-aging/64.jpg",
+     "src": "files/slides/cellbio1-apoptosis-aging/64.webp",
      "lec": "Apoptosis and aging",
      "n": 64
     }
@@ -9700,7 +9700,7 @@ SINA.lectures["cellbio1-apoptosis-aging"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-apoptosis-aging/55.jpg",
+     "src": "files/slides/cellbio1-apoptosis-aging/55.webp",
      "lec": "Apoptosis and aging",
      "n": 55
     }
@@ -9825,17 +9825,17 @@ SINA.lectures["cellbio1-tutorial-1"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-tutorial-1/02.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/02.webp",
      "lec": "Cell biology tutorial 1",
      "n": 2
     },
     {
-     "src": "files/slides/cellbio1-tutorial-1/03.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/03.webp",
      "lec": "Cell biology tutorial 1",
      "n": 3
     },
     {
-     "src": "files/slides/cellbio1-tutorial-1/04.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/04.webp",
      "lec": "Cell biology tutorial 1",
      "n": 4
     }
@@ -9869,17 +9869,17 @@ SINA.lectures["cellbio1-tutorial-1"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-tutorial-1/02.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/02.webp",
      "lec": "Cell biology tutorial 1",
      "n": 2
     },
     {
-     "src": "files/slides/cellbio1-tutorial-1/03.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/03.webp",
      "lec": "Cell biology tutorial 1",
      "n": 3
     },
     {
-     "src": "files/slides/cellbio1-tutorial-1/05.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/05.webp",
      "lec": "Cell biology tutorial 1",
      "n": 5
     }
@@ -9913,17 +9913,17 @@ SINA.lectures["cellbio1-tutorial-1"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-tutorial-1/02.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/02.webp",
      "lec": "Cell biology tutorial 1",
      "n": 2
     },
     {
-     "src": "files/slides/cellbio1-tutorial-1/03.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/03.webp",
      "lec": "Cell biology tutorial 1",
      "n": 3
     },
     {
-     "src": "files/slides/cellbio1-tutorial-1/06.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/06.webp",
      "lec": "Cell biology tutorial 1",
      "n": 6
     }
@@ -9957,7 +9957,7 @@ SINA.lectures["cellbio1-tutorial-1"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-tutorial-1/07.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/07.webp",
      "lec": "Cell biology tutorial 1",
      "n": 7
     }
@@ -9992,12 +9992,12 @@ SINA.lectures["cellbio1-tutorial-1"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-tutorial-1/02.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/02.webp",
      "lec": "Cell biology tutorial 1",
      "n": 2
     },
     {
-     "src": "files/slides/cellbio1-tutorial-1/03.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/03.webp",
      "lec": "Cell biology tutorial 1",
      "n": 3
     }
@@ -10027,12 +10027,12 @@ SINA.lectures["cellbio1-tutorial-1"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-tutorial-1/08.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/08.webp",
      "lec": "Cell biology tutorial 1",
      "n": 8
     },
     {
-     "src": "files/slides/cellbio1-tutorial-1/09.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/09.webp",
      "lec": "Cell biology tutorial 1",
      "n": 9
     }
@@ -10062,12 +10062,12 @@ SINA.lectures["cellbio1-tutorial-1"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-tutorial-1/10.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/10.webp",
      "lec": "Cell biology tutorial 1",
      "n": 10
     },
     {
-     "src": "files/slides/cellbio1-tutorial-1/12.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/12.webp",
      "lec": "Cell biology tutorial 1",
      "n": 12
     }
@@ -10102,12 +10102,12 @@ SINA.lectures["cellbio1-tutorial-1"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-tutorial-1/10.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/10.webp",
      "lec": "Cell biology tutorial 1",
      "n": 10
     },
     {
-     "src": "files/slides/cellbio1-tutorial-1/13.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/13.webp",
      "lec": "Cell biology tutorial 1",
      "n": 13
     }
@@ -10141,12 +10141,12 @@ SINA.lectures["cellbio1-tutorial-1"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-tutorial-1/10.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/10.webp",
      "lec": "Cell biology tutorial 1",
      "n": 10
     },
     {
-     "src": "files/slides/cellbio1-tutorial-1/11.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/11.webp",
      "lec": "Cell biology tutorial 1",
      "n": 11
     }
@@ -10176,12 +10176,12 @@ SINA.lectures["cellbio1-tutorial-1"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-tutorial-1/10.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/10.webp",
      "lec": "Cell biology tutorial 1",
      "n": 10
     },
     {
-     "src": "files/slides/cellbio1-tutorial-1/11.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/11.webp",
      "lec": "Cell biology tutorial 1",
      "n": 11
     }
@@ -10211,12 +10211,12 @@ SINA.lectures["cellbio1-tutorial-1"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-tutorial-1/17.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/17.webp",
      "lec": "Cell biology tutorial 1",
      "n": 17
     },
     {
-     "src": "files/slides/cellbio1-tutorial-1/20.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/20.webp",
      "lec": "Cell biology tutorial 1",
      "n": 20
     }
@@ -10251,12 +10251,12 @@ SINA.lectures["cellbio1-tutorial-1"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-tutorial-1/19.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/19.webp",
      "lec": "Cell biology tutorial 1",
      "n": 19
     },
     {
-     "src": "files/slides/cellbio1-tutorial-1/21.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/21.webp",
      "lec": "Cell biology tutorial 1",
      "n": 21
     }
@@ -10291,12 +10291,12 @@ SINA.lectures["cellbio1-tutorial-1"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-tutorial-1/15.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/15.webp",
      "lec": "Cell biology tutorial 1",
      "n": 15
     },
     {
-     "src": "files/slides/cellbio1-tutorial-1/22.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/22.webp",
      "lec": "Cell biology tutorial 1",
      "n": 22
     }
@@ -10331,7 +10331,7 @@ SINA.lectures["cellbio1-tutorial-1"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-tutorial-1/17.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/17.webp",
      "lec": "Cell biology tutorial 1",
      "n": 17
     }
@@ -10361,7 +10361,7 @@ SINA.lectures["cellbio1-tutorial-1"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/cellbio1-tutorial-1/30.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/30.webp",
      "lec": "Cell biology tutorial 1",
      "n": 30
     }
@@ -10391,7 +10391,7 @@ SINA.lectures["cellbio1-tutorial-1"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/cellbio1-tutorial-1/37.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/37.webp",
      "lec": "Cell biology tutorial 1",
      "n": 37
     }
@@ -10421,7 +10421,7 @@ SINA.lectures["cellbio1-tutorial-1"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/cellbio1-tutorial-1/49.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/49.webp",
      "lec": "Cell biology tutorial 1",
      "n": 49
     }
@@ -10451,12 +10451,12 @@ SINA.lectures["cellbio1-tutorial-1"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/cellbio1-tutorial-1/50.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/50.webp",
      "lec": "Cell biology tutorial 1",
      "n": 50
     },
     {
-     "src": "files/slides/cellbio1-tutorial-1/52.jpg",
+     "src": "files/slides/cellbio1-tutorial-1/52.webp",
      "lec": "Cell biology tutorial 1",
      "n": 52
     }
@@ -10574,7 +10574,7 @@ SINA.lectures["cellbio1-practical-1"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practical-1/01.jpg",
+     "src": "files/slides/cellbio1-practical-1/01.webp",
      "lec": "Practical work 1",
      "n": 1
     }
@@ -10604,7 +10604,7 @@ SINA.lectures["cellbio1-practical-1"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practical-1/01.jpg",
+     "src": "files/slides/cellbio1-practical-1/01.webp",
      "lec": "Practical work 1",
      "n": 1
     }
@@ -10634,7 +10634,7 @@ SINA.lectures["cellbio1-practical-1"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practical-1/01.jpg",
+     "src": "files/slides/cellbio1-practical-1/01.webp",
      "lec": "Practical work 1",
      "n": 1
     }
@@ -10664,7 +10664,7 @@ SINA.lectures["cellbio1-practical-1"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practical-1/01.jpg",
+     "src": "files/slides/cellbio1-practical-1/01.webp",
      "lec": "Practical work 1",
      "n": 1
     }
@@ -10694,7 +10694,7 @@ SINA.lectures["cellbio1-practical-1"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practical-1/01.jpg",
+     "src": "files/slides/cellbio1-practical-1/01.webp",
      "lec": "Practical work 1",
      "n": 1
     }
@@ -10724,7 +10724,7 @@ SINA.lectures["cellbio1-practical-1"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practical-1/02.jpg",
+     "src": "files/slides/cellbio1-practical-1/02.webp",
      "lec": "Practical work 1",
      "n": 2
     }
@@ -10754,7 +10754,7 @@ SINA.lectures["cellbio1-practical-1"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practical-1/02.jpg",
+     "src": "files/slides/cellbio1-practical-1/02.webp",
      "lec": "Practical work 1",
      "n": 2
     }
@@ -10784,7 +10784,7 @@ SINA.lectures["cellbio1-practical-1"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practical-1/02.jpg",
+     "src": "files/slides/cellbio1-practical-1/02.webp",
      "lec": "Practical work 1",
      "n": 2
     }
@@ -10898,7 +10898,7 @@ SINA.lectures["cellbio1-tutorial-2"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-tutorial-2/03.jpg",
+     "src": "files/slides/cellbio1-tutorial-2/03.webp",
      "lec": "Cell biology tutorial 2",
      "n": 3
     }
@@ -10928,12 +10928,12 @@ SINA.lectures["cellbio1-tutorial-2"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-tutorial-2/03.jpg",
+     "src": "files/slides/cellbio1-tutorial-2/03.webp",
      "lec": "Cell biology tutorial 2",
      "n": 3
     },
     {
-     "src": "files/slides/cellbio1-tutorial-2/06.jpg",
+     "src": "files/slides/cellbio1-tutorial-2/06.webp",
      "lec": "Cell biology tutorial 2",
      "n": 6
     }
@@ -10963,7 +10963,7 @@ SINA.lectures["cellbio1-tutorial-2"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-tutorial-2/03.jpg",
+     "src": "files/slides/cellbio1-tutorial-2/03.webp",
      "lec": "Cell biology tutorial 2",
      "n": 3
     }
@@ -10993,7 +10993,7 @@ SINA.lectures["cellbio1-tutorial-2"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-tutorial-2/03.jpg",
+     "src": "files/slides/cellbio1-tutorial-2/03.webp",
      "lec": "Cell biology tutorial 2",
      "n": 3
     }
@@ -11023,7 +11023,7 @@ SINA.lectures["cellbio1-tutorial-2"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-tutorial-2/09.jpg",
+     "src": "files/slides/cellbio1-tutorial-2/09.webp",
      "lec": "Cell biology tutorial 2",
      "n": 9
     }
@@ -11053,7 +11053,7 @@ SINA.lectures["cellbio1-tutorial-2"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/cellbio1-tutorial-2/10.jpg",
+     "src": "files/slides/cellbio1-tutorial-2/10.webp",
      "lec": "Cell biology tutorial 2",
      "n": 10
     }
@@ -11083,12 +11083,12 @@ SINA.lectures["cellbio1-tutorial-2"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-tutorial-2/16.jpg",
+     "src": "files/slides/cellbio1-tutorial-2/16.webp",
      "lec": "Cell biology tutorial 2",
      "n": 16
     },
     {
-     "src": "files/slides/cellbio1-tutorial-2/19.jpg",
+     "src": "files/slides/cellbio1-tutorial-2/19.webp",
      "lec": "Cell biology tutorial 2",
      "n": 19
     }
@@ -11118,12 +11118,12 @@ SINA.lectures["cellbio1-tutorial-2"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-tutorial-2/16.jpg",
+     "src": "files/slides/cellbio1-tutorial-2/16.webp",
      "lec": "Cell biology tutorial 2",
      "n": 16
     },
     {
-     "src": "files/slides/cellbio1-tutorial-2/19.jpg",
+     "src": "files/slides/cellbio1-tutorial-2/19.webp",
      "lec": "Cell biology tutorial 2",
      "n": 19
     }
@@ -11153,12 +11153,12 @@ SINA.lectures["cellbio1-tutorial-2"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-tutorial-2/16.jpg",
+     "src": "files/slides/cellbio1-tutorial-2/16.webp",
      "lec": "Cell biology tutorial 2",
      "n": 16
     },
     {
-     "src": "files/slides/cellbio1-tutorial-2/20.jpg",
+     "src": "files/slides/cellbio1-tutorial-2/20.webp",
      "lec": "Cell biology tutorial 2",
      "n": 20
     }
@@ -11188,12 +11188,12 @@ SINA.lectures["cellbio1-tutorial-2"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/cellbio1-tutorial-2/16.jpg",
+     "src": "files/slides/cellbio1-tutorial-2/16.webp",
      "lec": "Cell biology tutorial 2",
      "n": 16
     },
     {
-     "src": "files/slides/cellbio1-tutorial-2/17.jpg",
+     "src": "files/slides/cellbio1-tutorial-2/17.webp",
      "lec": "Cell biology tutorial 2",
      "n": 17
     }
@@ -11223,7 +11223,7 @@ SINA.lectures["cellbio1-tutorial-2"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/cellbio1-tutorial-2/21.jpg",
+     "src": "files/slides/cellbio1-tutorial-2/21.webp",
      "lec": "Cell biology tutorial 2",
      "n": 21
     }
@@ -11253,7 +11253,7 @@ SINA.lectures["cellbio1-tutorial-2"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/cellbio1-tutorial-2/21.jpg",
+     "src": "files/slides/cellbio1-tutorial-2/21.webp",
      "lec": "Cell biology tutorial 2",
      "n": 21
     }
@@ -11283,7 +11283,7 @@ SINA.lectures["cellbio1-tutorial-2"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/cellbio1-tutorial-2/21.jpg",
+     "src": "files/slides/cellbio1-tutorial-2/21.webp",
      "lec": "Cell biology tutorial 2",
      "n": 21
     }
@@ -11313,7 +11313,7 @@ SINA.lectures["cellbio1-tutorial-2"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/cellbio1-tutorial-2/21.jpg",
+     "src": "files/slides/cellbio1-tutorial-2/21.webp",
      "lec": "Cell biology tutorial 2",
      "n": 21
     }
@@ -11416,7 +11416,7 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practice-mcqs/01.jpg",
+     "src": "files/slides/cellbio1-practice-mcqs/01.webp",
      "lec": "Cell biology practice MCQs",
      "n": 1
     }
@@ -11450,7 +11450,7 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practice-mcqs/02.jpg",
+     "src": "files/slides/cellbio1-practice-mcqs/02.webp",
      "lec": "Cell biology practice MCQs",
      "n": 2
     }
@@ -11484,7 +11484,7 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practice-mcqs/03.jpg",
+     "src": "files/slides/cellbio1-practice-mcqs/03.webp",
      "lec": "Cell biology practice MCQs",
      "n": 3
     }
@@ -11518,7 +11518,7 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practice-mcqs/04.jpg",
+     "src": "files/slides/cellbio1-practice-mcqs/04.webp",
      "lec": "Cell biology practice MCQs",
      "n": 4
     }
@@ -11552,7 +11552,7 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practice-mcqs/05.jpg",
+     "src": "files/slides/cellbio1-practice-mcqs/05.webp",
      "lec": "Cell biology practice MCQs",
      "n": 5
     }
@@ -11586,7 +11586,7 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practice-mcqs/06.jpg",
+     "src": "files/slides/cellbio1-practice-mcqs/06.webp",
      "lec": "Cell biology practice MCQs",
      "n": 6
     }
@@ -11621,7 +11621,7 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practice-mcqs/07.jpg",
+     "src": "files/slides/cellbio1-practice-mcqs/07.webp",
      "lec": "Cell biology practice MCQs",
      "n": 7
     }
@@ -11656,7 +11656,7 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practice-mcqs/08.jpg",
+     "src": "files/slides/cellbio1-practice-mcqs/08.webp",
      "lec": "Cell biology practice MCQs",
      "n": 8
     }
@@ -11691,7 +11691,7 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practice-mcqs/11.jpg",
+     "src": "files/slides/cellbio1-practice-mcqs/11.webp",
      "lec": "Cell biology practice MCQs",
      "n": 11
     }
@@ -11726,7 +11726,7 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practice-mcqs/13.jpg",
+     "src": "files/slides/cellbio1-practice-mcqs/13.webp",
      "lec": "Cell biology practice MCQs",
      "n": 13
     }
@@ -11761,7 +11761,7 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practice-mcqs/14.jpg",
+     "src": "files/slides/cellbio1-practice-mcqs/14.webp",
      "lec": "Cell biology practice MCQs",
      "n": 14
     }
@@ -11795,7 +11795,7 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practice-mcqs/17.jpg",
+     "src": "files/slides/cellbio1-practice-mcqs/17.webp",
      "lec": "Cell biology practice MCQs",
      "n": 17
     }
@@ -11829,7 +11829,7 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practice-mcqs/18.jpg",
+     "src": "files/slides/cellbio1-practice-mcqs/18.webp",
      "lec": "Cell biology practice MCQs",
      "n": 18
     }
@@ -11863,7 +11863,7 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practice-mcqs/19.jpg",
+     "src": "files/slides/cellbio1-practice-mcqs/19.webp",
      "lec": "Cell biology practice MCQs",
      "n": 19
     }
@@ -11897,7 +11897,7 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practice-mcqs/20.jpg",
+     "src": "files/slides/cellbio1-practice-mcqs/20.webp",
      "lec": "Cell biology practice MCQs",
      "n": 20
     }
@@ -11931,7 +11931,7 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practice-mcqs/21.jpg",
+     "src": "files/slides/cellbio1-practice-mcqs/21.webp",
      "lec": "Cell biology practice MCQs",
      "n": 21
     }
@@ -11966,7 +11966,7 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practice-mcqs/24.jpg",
+     "src": "files/slides/cellbio1-practice-mcqs/24.webp",
      "lec": "Cell biology practice MCQs",
      "n": 24
     }
@@ -12001,12 +12001,12 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practice-mcqs/31.jpg",
+     "src": "files/slides/cellbio1-practice-mcqs/31.webp",
      "lec": "Cell biology practice MCQs",
      "n": 31
     },
     {
-     "src": "files/slides/cellbio1-practice-mcqs/32.jpg",
+     "src": "files/slides/cellbio1-practice-mcqs/32.webp",
      "lec": "Cell biology practice MCQs",
      "n": 32
     }
@@ -12041,7 +12041,7 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practice-mcqs/37.jpg",
+     "src": "files/slides/cellbio1-practice-mcqs/37.webp",
      "lec": "Cell biology practice MCQs",
      "n": 37
     }
@@ -12076,7 +12076,7 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practice-mcqs/39.jpg",
+     "src": "files/slides/cellbio1-practice-mcqs/39.webp",
      "lec": "Cell biology practice MCQs",
      "n": 39
     }
@@ -12111,7 +12111,7 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practice-mcqs/40.jpg",
+     "src": "files/slides/cellbio1-practice-mcqs/40.webp",
      "lec": "Cell biology practice MCQs",
      "n": 40
     }
@@ -12146,12 +12146,12 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practice-mcqs/45.jpg",
+     "src": "files/slides/cellbio1-practice-mcqs/45.webp",
      "lec": "Cell biology practice MCQs",
      "n": 45
     },
     {
-     "src": "files/slides/cellbio1-practice-mcqs/46.jpg",
+     "src": "files/slides/cellbio1-practice-mcqs/46.webp",
      "lec": "Cell biology practice MCQs",
      "n": 46
     }
@@ -12186,7 +12186,7 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practice-mcqs/48.jpg",
+     "src": "files/slides/cellbio1-practice-mcqs/48.webp",
      "lec": "Cell biology practice MCQs",
      "n": 48
     }
@@ -12220,7 +12220,7 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practice-mcqs/52.jpg",
+     "src": "files/slides/cellbio1-practice-mcqs/52.webp",
      "lec": "Cell biology practice MCQs",
      "n": 52
     }
@@ -12255,7 +12255,7 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practice-mcqs/54.jpg",
+     "src": "files/slides/cellbio1-practice-mcqs/54.webp",
      "lec": "Cell biology practice MCQs",
      "n": 54
     }
@@ -12290,7 +12290,7 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practice-mcqs/58.jpg",
+     "src": "files/slides/cellbio1-practice-mcqs/58.webp",
      "lec": "Cell biology practice MCQs",
      "n": 58
     }
@@ -12325,7 +12325,7 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practice-mcqs/60.jpg",
+     "src": "files/slides/cellbio1-practice-mcqs/60.webp",
      "lec": "Cell biology practice MCQs",
      "n": 60
     }
@@ -12360,12 +12360,12 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-practice-mcqs/64.jpg",
+     "src": "files/slides/cellbio1-practice-mcqs/64.webp",
      "lec": "Cell biology practice MCQs",
      "n": 64
     },
     {
-     "src": "files/slides/cellbio1-practice-mcqs/65.jpg",
+     "src": "files/slides/cellbio1-practice-mcqs/65.webp",
      "lec": "Cell biology practice MCQs",
      "n": 65
     }
@@ -12450,7 +12450,7 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/31.jpg",
+     "src": "files/slides/cellbio1-methods/31.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 31
     }
@@ -12486,7 +12486,7 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/31.jpg",
+     "src": "files/slides/cellbio1-methods/31.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 31
     }
@@ -12520,7 +12520,7 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/36.jpg",
+     "src": "files/slides/cellbio1-methods/36.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 36
     }
@@ -12613,7 +12613,7 @@ SINA.lectures["cellbio1-practice-mcqs"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/cellbio1-methods/55.jpg",
+     "src": "files/slides/cellbio1-methods/55.webp",
      "lec": "Cell study methods: microscopy, histology and cell culture",
      "n": 55
     }

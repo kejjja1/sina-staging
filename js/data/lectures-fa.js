@@ -225,7 +225,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/03.jpg",
+     "src": "files/slides/fa-protection/03.webp",
      "lec": "Protection and alert",
      "n": 3
     }
@@ -270,7 +270,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/03.jpg",
+     "src": "files/slides/fa-protection/03.webp",
      "lec": "Protection and alert",
      "n": 3
     }
@@ -333,7 +333,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/04.jpg",
+     "src": "files/slides/fa-protection/04.webp",
      "lec": "Protection and alert",
      "n": 4
     }
@@ -378,7 +378,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/06.jpg",
+     "src": "files/slides/fa-protection/06.webp",
      "lec": "Protection and alert",
      "n": 6
     }
@@ -431,7 +431,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/06.jpg",
+     "src": "files/slides/fa-protection/06.webp",
      "lec": "Protection and alert",
      "n": 6
     }
@@ -467,7 +467,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/07.jpg",
+     "src": "files/slides/fa-protection/07.webp",
      "lec": "Protection and alert",
      "n": 7
     }
@@ -512,7 +512,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/07.jpg",
+     "src": "files/slides/fa-protection/07.webp",
      "lec": "Protection and alert",
      "n": 7
     }
@@ -576,7 +576,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/08.jpg",
+     "src": "files/slides/fa-protection/08.webp",
      "lec": "Protection and alert",
      "n": 8
     }
@@ -611,7 +611,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/09.jpg",
+     "src": "files/slides/fa-protection/09.webp",
      "lec": "Protection and alert",
      "n": 9
     }
@@ -650,7 +650,7 @@ SINA.lectures["fa-protection"] = {
    "level": "recall",
    "slides": [
     {
-     "src": "files/slides/fa-protection/08.jpg",
+     "src": "files/slides/fa-protection/08.webp",
      "lec": "Protection and alert",
      "n": 8
     }
@@ -694,12 +694,12 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/10.jpg",
+     "src": "files/slides/fa-protection/10.webp",
      "lec": "Protection and alert",
      "n": 10
     },
     {
-     "src": "files/slides/fa-protection/11.jpg",
+     "src": "files/slides/fa-protection/11.webp",
      "lec": "Protection and alert",
      "n": 11
     }
@@ -752,7 +752,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/12.jpg",
+     "src": "files/slides/fa-protection/12.webp",
      "lec": "Protection and alert",
      "n": 12
     }
@@ -797,7 +797,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/12.jpg",
+     "src": "files/slides/fa-protection/12.webp",
      "lec": "Protection and alert",
      "n": 12
     }
@@ -842,7 +842,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/13.jpg",
+     "src": "files/slides/fa-protection/13.webp",
      "lec": "Protection and alert",
      "n": 13
     }
@@ -888,12 +888,12 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/12.jpg",
+     "src": "files/slides/fa-protection/12.webp",
      "lec": "Protection and alert",
      "n": 12
     },
     {
-     "src": "files/slides/fa-protection/13.jpg",
+     "src": "files/slides/fa-protection/13.webp",
      "lec": "Protection and alert",
      "n": 13
     }
@@ -938,7 +938,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/14.jpg",
+     "src": "files/slides/fa-protection/14.webp",
      "lec": "Protection and alert",
      "n": 14
     }
@@ -983,7 +983,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/14.jpg",
+     "src": "files/slides/fa-protection/14.webp",
      "lec": "Protection and alert",
      "n": 14
     }
@@ -1028,7 +1028,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/14.jpg",
+     "src": "files/slides/fa-protection/14.webp",
      "lec": "Protection and alert",
      "n": 14
     }
@@ -1095,7 +1095,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/15.jpg",
+     "src": "files/slides/fa-protection/15.webp",
      "lec": "Protection and alert",
      "n": 15
     }
@@ -1140,7 +1140,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/15.jpg",
+     "src": "files/slides/fa-protection/15.webp",
      "lec": "Protection and alert",
      "n": 15
     }
@@ -1185,7 +1185,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/16.jpg",
+     "src": "files/slides/fa-protection/16.webp",
      "lec": "Protection and alert",
      "n": 16
     }
@@ -1223,7 +1223,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/17.jpg",
+     "src": "files/slides/fa-protection/17.webp",
      "lec": "Protection and alert",
      "n": 17
     }
@@ -1280,7 +1280,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/26.jpg",
+     "src": "files/slides/fa-protection/26.webp",
      "lec": "Protection and alert",
      "n": 26
     }
@@ -1325,7 +1325,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/21.jpg",
+     "src": "files/slides/fa-protection/21.webp",
      "lec": "Protection and alert",
      "n": 21
     }
@@ -1380,7 +1380,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/21.jpg",
+     "src": "files/slides/fa-protection/21.webp",
      "lec": "Protection and alert",
      "n": 21
     }
@@ -1435,7 +1435,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/22.jpg",
+     "src": "files/slides/fa-protection/22.webp",
      "lec": "Protection and alert",
      "n": 22
     }
@@ -1493,7 +1493,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/35.jpg",
+     "src": "files/slides/fa-protection/35.webp",
      "lec": "Protection and alert",
      "n": 35
     }
@@ -1538,7 +1538,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/35.jpg",
+     "src": "files/slides/fa-protection/35.webp",
      "lec": "Protection and alert",
      "n": 35
     }
@@ -1553,7 +1553,7 @@ SINA.lectures["fa-protection"] = {
      "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
     }
    ],
-   "img": "files/slides/fa-protection/q-recovery.jpg"
+   "img": "files/slides/fa-protection/q-recovery.webp"
   },
   {
    "q": "Why should an unconscious victim not be left lying flat on the back?",
@@ -1594,7 +1594,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/32.jpg",
+     "src": "files/slides/fa-protection/32.webp",
      "lec": "Protection and alert",
      "n": 32
     }
@@ -1644,7 +1644,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/34.jpg",
+     "src": "files/slides/fa-protection/34.webp",
      "lec": "Protection and alert",
      "n": 34
     }
@@ -1679,7 +1679,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/35.jpg",
+     "src": "files/slides/fa-protection/35.webp",
      "lec": "Protection and alert",
      "n": 35
     }
@@ -1729,7 +1729,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/24.jpg",
+     "src": "files/slides/fa-protection/24.webp",
      "lec": "Protection and alert",
      "n": 24
     }
@@ -1782,7 +1782,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/26.jpg",
+     "src": "files/slides/fa-protection/26.webp",
      "lec": "Protection and alert",
      "n": 26
     }
@@ -1827,7 +1827,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/26.jpg",
+     "src": "files/slides/fa-protection/26.webp",
      "lec": "Protection and alert",
      "n": 26
     }
@@ -1866,7 +1866,7 @@ SINA.lectures["fa-protection"] = {
    "level": "recall",
    "slides": [
     {
-     "src": "files/slides/fa-protection/27.jpg",
+     "src": "files/slides/fa-protection/27.webp",
      "lec": "Protection and alert",
      "n": 27
     }
@@ -1901,7 +1901,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/27.jpg",
+     "src": "files/slides/fa-protection/27.webp",
      "lec": "Protection and alert",
      "n": 27
     }
@@ -1947,7 +1947,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/27.jpg",
+     "src": "files/slides/fa-protection/27.webp",
      "lec": "Protection and alert",
      "n": 27
     }
@@ -1962,7 +1962,7 @@ SINA.lectures["fa-protection"] = {
      "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
     }
    ],
-   "img": "files/slides/fa-protection/q-headtilt.jpg"
+   "img": "files/slides/fa-protection/q-headtilt.webp"
   },
   {
    "q": "Which can you use to open the airway of an unresponsive victim? (choose all)",
@@ -2001,12 +2001,12 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/27.jpg",
+     "src": "files/slides/fa-protection/27.webp",
      "lec": "Protection and alert",
      "n": 27
     },
     {
-     "src": "files/slides/fa-protection/41.jpg",
+     "src": "files/slides/fa-protection/41.webp",
      "lec": "Protection and alert",
      "n": 41
     }
@@ -2061,7 +2061,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/31.jpg",
+     "src": "files/slides/fa-protection/31.webp",
      "lec": "Protection and alert",
      "n": 31
     }
@@ -2096,7 +2096,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/36.jpg",
+     "src": "files/slides/fa-protection/36.webp",
      "lec": "Protection and alert",
      "n": 36
     }
@@ -2141,7 +2141,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/37.jpg",
+     "src": "files/slides/fa-protection/37.webp",
      "lec": "Protection and alert",
      "n": 37
     }
@@ -2190,7 +2190,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/37.jpg",
+     "src": "files/slides/fa-protection/37.webp",
      "lec": "Protection and alert",
      "n": 37
     }
@@ -2245,7 +2245,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/38.jpg",
+     "src": "files/slides/fa-protection/38.webp",
      "lec": "Protection and alert",
      "n": 38
     }
@@ -2302,12 +2302,12 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/39.jpg",
+     "src": "files/slides/fa-protection/39.webp",
      "lec": "Protection and alert",
      "n": 39
     },
     {
-     "src": "files/slides/fa-protection/38.jpg",
+     "src": "files/slides/fa-protection/38.webp",
      "lec": "Protection and alert",
      "n": 38
     }
@@ -2353,12 +2353,12 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/39.jpg",
+     "src": "files/slides/fa-protection/39.webp",
      "lec": "Protection and alert",
      "n": 39
     },
     {
-     "src": "files/slides/fa-protection/41.jpg",
+     "src": "files/slides/fa-protection/41.webp",
      "lec": "Protection and alert",
      "n": 41
     }
@@ -2373,7 +2373,7 @@ SINA.lectures["fa-protection"] = {
      "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
     }
    ],
-   "img": "files/slides/fa-protection/q-choking.jpg"
+   "img": "files/slides/fa-protection/q-choking.webp"
   },
   {
    "q": "How many back blows does the lecture give for an adult choking victim?",
@@ -2404,7 +2404,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/41.jpg",
+     "src": "files/slides/fa-protection/41.webp",
      "lec": "Protection and alert",
      "n": 41
     }
@@ -2449,7 +2449,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/41.jpg",
+     "src": "files/slides/fa-protection/41.webp",
      "lec": "Protection and alert",
      "n": 41
     }
@@ -2494,7 +2494,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/41.jpg",
+     "src": "files/slides/fa-protection/41.webp",
      "lec": "Protection and alert",
      "n": 41
     }
@@ -2539,7 +2539,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/41.jpg",
+     "src": "files/slides/fa-protection/41.webp",
      "lec": "Protection and alert",
      "n": 41
     }
@@ -2584,7 +2584,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/46.jpg",
+     "src": "files/slides/fa-protection/46.webp",
      "lec": "Protection and alert",
      "n": 46
     }
@@ -2629,7 +2629,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/44.jpg",
+     "src": "files/slides/fa-protection/44.webp",
      "lec": "Protection and alert",
      "n": 44
     }
@@ -2696,7 +2696,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/44.jpg",
+     "src": "files/slides/fa-protection/44.webp",
      "lec": "Protection and alert",
      "n": 44
     }
@@ -2741,7 +2741,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/44.jpg",
+     "src": "files/slides/fa-protection/44.webp",
      "lec": "Protection and alert",
      "n": 44
     }
@@ -2756,7 +2756,7 @@ SINA.lectures["fa-protection"] = {
      "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
     }
    ],
-   "img": "files/slides/fa-protection/q-infant.jpg"
+   "img": "files/slides/fa-protection/q-infant.webp"
   },
   {
    "q": "For an obese or pregnant choking victim, thrusts are applied:",
@@ -2787,7 +2787,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/46.jpg",
+     "src": "files/slides/fa-protection/46.webp",
      "lec": "Protection and alert",
      "n": 46
     }
@@ -2832,7 +2832,7 @@ SINA.lectures["fa-protection"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-protection/46.jpg",
+     "src": "files/slides/fa-protection/46.webp",
      "lec": "Protection and alert",
      "n": 46
     }
@@ -2847,18 +2847,18 @@ SINA.lectures["fa-protection"] = {
      "u": "https://www.erc.edu/science-research/guidelines/guidelines-2025/guidelines-2025-english"
     }
    ],
-   "img": "files/slides/fa-protection/q-chestthrust.jpg"
+   "img": "files/slides/fa-protection/q-chestthrust.webp"
   },
   {
    "q": "A woman 34 weeks pregnant is eating in a restaurant when a piece of meat goes down the wrong way. At first she coughs hard and says she is fine. A minute later she cannot speak or cough, makes no sound, holds her throat with both hands, and her lips are turning blue. Which statements about her care are right?",
    "slides": [
     {
-     "src": "files/slides/fa-protection/41.jpg",
+     "src": "files/slides/fa-protection/41.webp",
      "lec": "Protection and alert",
      "n": 41
     },
     {
-     "src": "files/slides/fa-protection/38.jpg",
+     "src": "files/slides/fa-protection/38.webp",
      "lec": "Protection and alert",
      "n": 38
     }
@@ -2927,12 +2927,12 @@ SINA.lectures["fa-protection"] = {
    "q": "In a workshop, a man lies motionless next to a frayed power cable in a pool of water. A colleague shouts that he is not breathing and runs towards him to pull him clear. You are the first trained person there. What is your first action?",
    "slides": [
     {
-     "src": "files/slides/fa-protection/10.jpg",
+     "src": "files/slides/fa-protection/10.webp",
      "lec": "Protection and alert",
      "n": 10
     },
     {
-     "src": "files/slides/fa-protection/07.jpg",
+     "src": "files/slides/fa-protection/07.webp",
      "lec": "Protection and alert",
      "n": 7
     }
@@ -2993,12 +2993,12 @@ SINA.lectures["fa-protection"] = {
    "q": "A young man is found at the foot of a staircase after a fall. He does not respond, lies on his back, breathes with a loud snoring sound, and there is vomit in his mouth. The area is safe and 15 has been called. Which actions are right?",
    "slides": [
     {
-     "src": "files/slides/fa-protection/20.jpg",
+     "src": "files/slides/fa-protection/20.webp",
      "lec": "Protection and alert",
      "n": 20
     },
     {
-     "src": "files/slides/fa-protection/31.jpg",
+     "src": "files/slides/fa-protection/31.webp",
      "lec": "Protection and alert",
      "n": 31
     }
@@ -3068,12 +3068,12 @@ SINA.lectures["fa-protection"] = {
    "q": "A man is led out of a smoky kitchen fire. He is awake and talks in a hoarse voice, but each breath in makes a high-pitched noise, his lips look bluish, and the back of one hand is red and blistered. The scene is now safe. What does the primary survey make your priority?",
    "slides": [
     {
-     "src": "files/slides/fa-protection/21.jpg",
+     "src": "files/slides/fa-protection/21.webp",
      "lec": "Protection and alert",
      "n": 21
     },
     {
-     "src": "files/slides/fa-protection/14.jpg",
+     "src": "files/slides/fa-protection/14.webp",
      "lec": "Protection and alert",
      "n": 14
     }
@@ -3559,7 +3559,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/02.jpg",
+     "src": "files/slides/fa-cardiac-arrest/02.webp",
      "lec": "Cardiac arrest",
      "n": 2
     }
@@ -3601,7 +3601,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/03.jpg",
+     "src": "files/slides/fa-cardiac-arrest/03.webp",
      "lec": "Cardiac arrest",
      "n": 3
     }
@@ -3636,7 +3636,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/05.jpg",
+     "src": "files/slides/fa-cardiac-arrest/05.webp",
      "lec": "Cardiac arrest",
      "n": 5
     }
@@ -3677,7 +3677,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/05.jpg",
+     "src": "files/slides/fa-cardiac-arrest/05.webp",
      "lec": "Cardiac arrest",
      "n": 5
     }
@@ -3713,7 +3713,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/06.jpg",
+     "src": "files/slides/fa-cardiac-arrest/06.webp",
      "lec": "Cardiac arrest",
      "n": 6
     }
@@ -3749,7 +3749,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/06.jpg",
+     "src": "files/slides/fa-cardiac-arrest/06.webp",
      "lec": "Cardiac arrest",
      "n": 6
     }
@@ -3789,7 +3789,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/06.jpg",
+     "src": "files/slides/fa-cardiac-arrest/06.webp",
      "lec": "Cardiac arrest",
      "n": 6
     }
@@ -3830,7 +3830,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/06.jpg",
+     "src": "files/slides/fa-cardiac-arrest/06.webp",
      "lec": "Cardiac arrest",
      "n": 6
     }
@@ -3866,7 +3866,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/13.jpg",
+     "src": "files/slides/fa-cardiac-arrest/13.webp",
      "lec": "Cardiac arrest",
      "n": 13
     }
@@ -3902,7 +3902,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/10.jpg",
+     "src": "files/slides/fa-cardiac-arrest/10.webp",
      "lec": "Cardiac arrest",
      "n": 10
     }
@@ -3943,12 +3943,12 @@ SINA.lectures["fa-cardiac-arrest"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/10.jpg",
+     "src": "files/slides/fa-cardiac-arrest/10.webp",
      "lec": "Cardiac arrest",
      "n": 10
     },
     {
-     "src": "files/slides/fa-cardiac-arrest/13.jpg",
+     "src": "files/slides/fa-cardiac-arrest/13.webp",
      "lec": "Cardiac arrest",
      "n": 13
     }
@@ -3984,7 +3984,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/09.jpg",
+     "src": "files/slides/fa-cardiac-arrest/09.webp",
      "lec": "Cardiac arrest",
      "n": 9
     }
@@ -4020,12 +4020,12 @@ SINA.lectures["fa-cardiac-arrest"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/11.jpg",
+     "src": "files/slides/fa-cardiac-arrest/11.webp",
      "lec": "Cardiac arrest",
      "n": 11
     },
     {
-     "src": "files/slides/fa-cardiac-arrest/13.jpg",
+     "src": "files/slides/fa-cardiac-arrest/13.webp",
      "lec": "Cardiac arrest",
      "n": 13
     }
@@ -4066,7 +4066,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/13.jpg",
+     "src": "files/slides/fa-cardiac-arrest/13.webp",
      "lec": "Cardiac arrest",
      "n": 13
     }
@@ -4102,7 +4102,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/13.jpg",
+     "src": "files/slides/fa-cardiac-arrest/13.webp",
      "lec": "Cardiac arrest",
      "n": 13
     }
@@ -4138,7 +4138,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/12.jpg",
+     "src": "files/slides/fa-cardiac-arrest/12.webp",
      "lec": "Cardiac arrest",
      "n": 12
     }
@@ -4179,7 +4179,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/13.jpg",
+     "src": "files/slides/fa-cardiac-arrest/13.webp",
      "lec": "Cardiac arrest",
      "n": 13
     }
@@ -4215,7 +4215,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/14.jpg",
+     "src": "files/slides/fa-cardiac-arrest/14.webp",
      "lec": "Cardiac arrest",
      "n": 14
     }
@@ -4255,7 +4255,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/14.jpg",
+     "src": "files/slides/fa-cardiac-arrest/14.webp",
      "lec": "Cardiac arrest",
      "n": 14
     }
@@ -4291,7 +4291,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/22.jpg",
+     "src": "files/slides/fa-cardiac-arrest/22.webp",
      "lec": "Cardiac arrest",
      "n": 22
     }
@@ -4327,7 +4327,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/22.jpg",
+     "src": "files/slides/fa-cardiac-arrest/22.webp",
      "lec": "Cardiac arrest",
      "n": 22
     }
@@ -4363,7 +4363,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/20.jpg",
+     "src": "files/slides/fa-cardiac-arrest/20.webp",
      "lec": "Cardiac arrest",
      "n": 20
     }
@@ -4400,7 +4400,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/21.jpg",
+     "src": "files/slides/fa-cardiac-arrest/21.webp",
      "lec": "Cardiac arrest",
      "n": 21
     }
@@ -4435,7 +4435,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/22.jpg",
+     "src": "files/slides/fa-cardiac-arrest/22.webp",
      "lec": "Cardiac arrest",
      "n": 22
     }
@@ -4481,12 +4481,12 @@ SINA.lectures["fa-cardiac-arrest"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/17.jpg",
+     "src": "files/slides/fa-cardiac-arrest/17.webp",
      "lec": "Cardiac arrest",
      "n": 17
     },
     {
-     "src": "files/slides/fa-cardiac-arrest/20.jpg",
+     "src": "files/slides/fa-cardiac-arrest/20.webp",
      "lec": "Cardiac arrest",
      "n": 20
     }
@@ -4533,7 +4533,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/14.jpg",
+     "src": "files/slides/fa-cardiac-arrest/14.webp",
      "lec": "Cardiac arrest",
      "n": 14
     }
@@ -4580,7 +4580,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/14.jpg",
+     "src": "files/slides/fa-cardiac-arrest/14.webp",
      "lec": "Cardiac arrest",
      "n": 14
     }
@@ -4627,7 +4627,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/24.jpg",
+     "src": "files/slides/fa-cardiac-arrest/24.webp",
      "lec": "Cardiac arrest",
      "n": 24
     }
@@ -4663,7 +4663,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/24.jpg",
+     "src": "files/slides/fa-cardiac-arrest/24.webp",
      "lec": "Cardiac arrest",
      "n": 24
     }
@@ -4703,7 +4703,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/25.jpg",
+     "src": "files/slides/fa-cardiac-arrest/25.webp",
      "lec": "Cardiac arrest",
      "n": 25
     }
@@ -4739,7 +4739,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/10.jpg",
+     "src": "files/slides/fa-cardiac-arrest/10.webp",
      "lec": "Cardiac arrest",
      "n": 10
     }
@@ -4779,12 +4779,12 @@ SINA.lectures["fa-cardiac-arrest"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/26.jpg",
+     "src": "files/slides/fa-cardiac-arrest/26.webp",
      "lec": "Cardiac arrest",
      "n": 26
     },
     {
-     "src": "files/slides/fa-cardiac-arrest/27.jpg",
+     "src": "files/slides/fa-cardiac-arrest/27.webp",
      "lec": "Cardiac arrest",
      "n": 27
     }
@@ -4831,12 +4831,12 @@ SINA.lectures["fa-cardiac-arrest"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/26.jpg",
+     "src": "files/slides/fa-cardiac-arrest/26.webp",
      "lec": "Cardiac arrest",
      "n": 26
     },
     {
-     "src": "files/slides/fa-cardiac-arrest/27.jpg",
+     "src": "files/slides/fa-cardiac-arrest/27.webp",
      "lec": "Cardiac arrest",
      "n": 27
     }
@@ -4872,7 +4872,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/27.jpg",
+     "src": "files/slides/fa-cardiac-arrest/27.webp",
      "lec": "Cardiac arrest",
      "n": 27
     }
@@ -5000,7 +5000,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/22.jpg",
+     "src": "files/slides/fa-cardiac-arrest/22.webp",
      "lec": "Cardiac arrest",
      "n": 22
     }
@@ -5070,12 +5070,12 @@ SINA.lectures["fa-cardiac-arrest"] = {
    "q": "A 56-year-old man collapses in a supermarket. For about 20 seconds his arms and legs jerk; then he lies still. He does not respond when you tap his shoulders and shout, and every few seconds he takes a slow, irregular gasp. A bystander says it was an epileptic fit and he should be put on his side. 15 has been called on speaker. What do you do now?",
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/13.jpg",
+     "src": "files/slides/fa-cardiac-arrest/13.webp",
      "lec": "Cardiac arrest",
      "n": 13
     },
     {
-     "src": "files/slides/fa-cardiac-arrest/11.jpg",
+     "src": "files/slides/fa-cardiac-arrest/11.webp",
      "lec": "Cardiac arrest",
      "n": 11
     }
@@ -5136,12 +5136,12 @@ SINA.lectures["fa-cardiac-arrest"] = {
    "q": "Two bystanders give CPR to a woman who collapsed at a bus stop. The AED analyses her rhythm and announces that no shock is advised. She is still unresponsive and not breathing normally. One bystander stops compressing and says the AED has found her heart is fine. What is right?",
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/27.jpg",
+     "src": "files/slides/fa-cardiac-arrest/27.webp",
      "lec": "Cardiac arrest",
      "n": 27
     },
     {
-     "src": "files/slides/fa-cardiac-arrest/26.jpg",
+     "src": "files/slides/fa-cardiac-arrest/26.webp",
      "lec": "Cardiac arrest",
      "n": 26
     }
@@ -5202,7 +5202,7 @@ SINA.lectures["fa-cardiac-arrest"] = {
    "q": "A man collapses in his bedroom and his wife starts CPR on the soft mattress. She pushes about 3 to 4 cm deep, at about 140 a minute, leans on his chest between pushes, and stops every 15 compressions to listen for breathing. Which corrections are right?",
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/14.jpg",
+     "src": "files/slides/fa-cardiac-arrest/14.webp",
      "lec": "Cardiac arrest",
      "n": 14
     }
@@ -5271,12 +5271,12 @@ SINA.lectures["fa-cardiac-arrest"] = {
    "q": "A man is pulled from a swimming pool unresponsive and not breathing normally. CPR is under way when an AED arrives. His chest is wet and he is wearing a T-shirt. Before the AED analyses his rhythm, which preparation is right?",
    "slides": [
     {
-     "src": "files/slides/fa-cardiac-arrest/25.jpg",
+     "src": "files/slides/fa-cardiac-arrest/25.webp",
      "lec": "Cardiac arrest",
      "n": 25
     },
     {
-     "src": "files/slides/fa-cardiac-arrest/24.jpg",
+     "src": "files/slides/fa-cardiac-arrest/24.webp",
      "lec": "Cardiac arrest",
      "n": 24
     }
@@ -5749,7 +5749,7 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/04.jpg",
+     "src": "files/slides/fa-bleeding/04.webp",
      "lec": "Bleeding",
      "n": 4
     }
@@ -5794,7 +5794,7 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/04.jpg",
+     "src": "files/slides/fa-bleeding/04.webp",
      "lec": "Bleeding",
      "n": 4
     }
@@ -5839,7 +5839,7 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/04.jpg",
+     "src": "files/slides/fa-bleeding/04.webp",
      "lec": "Bleeding",
      "n": 4
     }
@@ -5884,7 +5884,7 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/04.jpg",
+     "src": "files/slides/fa-bleeding/04.webp",
      "lec": "Bleeding",
      "n": 4
     }
@@ -5930,12 +5930,12 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/04.jpg",
+     "src": "files/slides/fa-bleeding/04.webp",
      "lec": "Bleeding",
      "n": 4
     },
     {
-     "src": "files/slides/fa-bleeding/05.jpg",
+     "src": "files/slides/fa-bleeding/05.webp",
      "lec": "Bleeding",
      "n": 5
     }
@@ -5980,7 +5980,7 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/10.jpg",
+     "src": "files/slides/fa-bleeding/10.webp",
      "lec": "Bleeding",
      "n": 10
     }
@@ -6035,7 +6035,7 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/06.jpg",
+     "src": "files/slides/fa-bleeding/06.webp",
      "lec": "Bleeding",
      "n": 6
     }
@@ -6092,7 +6092,7 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/10.jpg",
+     "src": "files/slides/fa-bleeding/10.webp",
      "lec": "Bleeding",
      "n": 10
     }
@@ -6148,7 +6148,7 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/10.jpg",
+     "src": "files/slides/fa-bleeding/10.webp",
      "lec": "Bleeding",
      "n": 10
     }
@@ -6193,7 +6193,7 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/08.jpg",
+     "src": "files/slides/fa-bleeding/08.webp",
      "lec": "Bleeding",
      "n": 8
     }
@@ -6238,7 +6238,7 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/08.jpg",
+     "src": "files/slides/fa-bleeding/08.webp",
      "lec": "Bleeding",
      "n": 8
     }
@@ -6283,7 +6283,7 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/10.jpg",
+     "src": "files/slides/fa-bleeding/10.webp",
      "lec": "Bleeding",
      "n": 10
     }
@@ -6328,7 +6328,7 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/10.jpg",
+     "src": "files/slides/fa-bleeding/10.webp",
      "lec": "Bleeding",
      "n": 10
     }
@@ -6395,7 +6395,7 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/10.jpg",
+     "src": "files/slides/fa-bleeding/10.webp",
      "lec": "Bleeding",
      "n": 10
     }
@@ -6440,12 +6440,12 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/08.jpg",
+     "src": "files/slides/fa-bleeding/08.webp",
      "lec": "Bleeding",
      "n": 8
     },
     {
-     "src": "files/slides/fa-bleeding/10.jpg",
+     "src": "files/slides/fa-bleeding/10.webp",
      "lec": "Bleeding",
      "n": 10
     }
@@ -6460,7 +6460,7 @@ SINA.lectures["fa-bleeding"] = {
      "u": "https://www.msdmanuals.com/professional/injuries-poisoning/approach-to-the-trauma-patient/approach-to-the-trauma-patient"
     }
    ],
-   "img": "files/slides/fa-bleeding/q-tourniquet.jpg"
+   "img": "files/slides/fa-bleeding/q-tourniquet.webp"
   },
   {
    "q": "Which materials does the lecture say a tourniquet can be improvised from? (choose all)",
@@ -6499,7 +6499,7 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/10.jpg",
+     "src": "files/slides/fa-bleeding/10.webp",
      "lec": "Bleeding",
      "n": 10
     }
@@ -6548,7 +6548,7 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/11.jpg",
+     "src": "files/slides/fa-bleeding/11.webp",
      "lec": "Bleeding",
      "n": 11
     }
@@ -6593,7 +6593,7 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/11.jpg",
+     "src": "files/slides/fa-bleeding/11.webp",
      "lec": "Bleeding",
      "n": 11
     }
@@ -6638,7 +6638,7 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/11.jpg",
+     "src": "files/slides/fa-bleeding/11.webp",
      "lec": "Bleeding",
      "n": 11
     }
@@ -6705,7 +6705,7 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/11.jpg",
+     "src": "files/slides/fa-bleeding/11.webp",
      "lec": "Bleeding",
      "n": 11
     }
@@ -6750,7 +6750,7 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/11.jpg",
+     "src": "files/slides/fa-bleeding/11.webp",
      "lec": "Bleeding",
      "n": 11
     }
@@ -6803,12 +6803,12 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/11.jpg",
+     "src": "files/slides/fa-bleeding/11.webp",
      "lec": "Bleeding",
      "n": 11
     },
     {
-     "src": "files/slides/fa-bleeding/12.jpg",
+     "src": "files/slides/fa-bleeding/12.webp",
      "lec": "Bleeding",
      "n": 12
     }
@@ -6853,7 +6853,7 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/12.jpg",
+     "src": "files/slides/fa-bleeding/12.webp",
      "lec": "Bleeding",
      "n": 12
     }
@@ -6898,7 +6898,7 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/12.jpg",
+     "src": "files/slides/fa-bleeding/12.webp",
      "lec": "Bleeding",
      "n": 12
     }
@@ -6943,7 +6943,7 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/12.jpg",
+     "src": "files/slides/fa-bleeding/12.webp",
      "lec": "Bleeding",
      "n": 12
     }
@@ -7010,7 +7010,7 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/12.jpg",
+     "src": "files/slides/fa-bleeding/12.webp",
      "lec": "Bleeding",
      "n": 12
     }
@@ -7055,7 +7055,7 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/12.jpg",
+     "src": "files/slides/fa-bleeding/12.webp",
      "lec": "Bleeding",
      "n": 12
     }
@@ -7100,7 +7100,7 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/16.jpg",
+     "src": "files/slides/fa-bleeding/16.webp",
      "lec": "Bleeding",
      "n": 16
     }
@@ -7145,7 +7145,7 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/16.jpg",
+     "src": "files/slides/fa-bleeding/16.webp",
      "lec": "Bleeding",
      "n": 16
     }
@@ -7190,7 +7190,7 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/16.jpg",
+     "src": "files/slides/fa-bleeding/16.webp",
      "lec": "Bleeding",
      "n": 16
     }
@@ -7235,7 +7235,7 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/16.jpg",
+     "src": "files/slides/fa-bleeding/16.webp",
      "lec": "Bleeding",
      "n": 16
     }
@@ -7250,7 +7250,7 @@ SINA.lectures["fa-bleeding"] = {
      "u": "https://en.wikipedia.org/wiki/Pelvic_fracture"
     }
    ],
-   "img": "files/slides/fa-bleeding/q-pelvic.jpg"
+   "img": "files/slides/fa-bleeding/q-pelvic.webp"
   },
   {
    "q": "Identify the bleeding step marked by the arrow.",
@@ -7303,7 +7303,7 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/16.jpg",
+     "src": "files/slides/fa-bleeding/16.webp",
      "lec": "Bleeding",
      "n": 16
     }
@@ -7348,7 +7348,7 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/16.jpg",
+     "src": "files/slides/fa-bleeding/16.webp",
      "lec": "Bleeding",
      "n": 16
     }
@@ -7393,7 +7393,7 @@ SINA.lectures["fa-bleeding"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-bleeding/16.jpg",
+     "src": "files/slides/fa-bleeding/16.webp",
      "lec": "Bleeding",
      "n": 16
     }
@@ -7433,7 +7433,7 @@ SINA.lectures["fa-bleeding"] = {
   },
   {
    "q": "At 10:05 a bystander puts an improvised tourniquet on a man's thigh after direct pressure and packing have failed, and notes the time. The ambulance arrives at 10:40. What should happen to the tourniquet before the handover?",
-   "slides": [{"src": "files/slides/fa-bleeding/12.jpg", "lec": "Bleeding", "n": 12}],
+   "slides": [{"src": "files/slides/fa-bleeding/12.webp", "lec": "Bleeding", "n": 12}],
    "options": [
     "Loosen it slowly at 10:35, after 30 minutes, while pressing on the wound",
     "Leave it tight, and tell the crew the time it was applied",
@@ -7463,7 +7463,7 @@ SINA.lectures["fa-bleeding"] = {
   },
   {
    "q": "A glazier cuts his forearm on a pane of glass. Bright red blood spurts from the wound in time with his pulse. A co-worker pulls off his own belt to make a tourniquet at once. The scene is safe and you have gloves. What is the right sequence?",
-   "slides": [{"src": "files/slides/fa-bleeding/06.jpg", "lec": "Bleeding", "n": 6}, {"src": "files/slides/fa-bleeding/10.jpg", "lec": "Bleeding", "n": 10}],
+   "slides": [{"src": "files/slides/fa-bleeding/06.webp", "lec": "Bleeding", "n": 6}, {"src": "files/slides/fa-bleeding/10.webp", "lec": "Bleeding", "n": 10}],
    "options": [
     "Belt tourniquet first, since spurting blood is arterial, then call 15",
     "Call 15, then wait for the crew to arrive, since a tourniquet needs training",
@@ -7518,7 +7518,7 @@ SINA.lectures["fa-bleeding"] = {
   },
   {
    "q": "A motorcyclist has hit a wall. He is conscious, pale and sweaty, with a fast pulse, pain in his pelvis and no visible wound. He wears a heavy belt and has keys and a phone in his trouser pockets. A pelvic sling is to be improvised from a sheet. Which steps are right?",
-   "slides": [{"src": "files/slides/fa-bleeding/16.jpg", "lec": "Bleeding", "n": 16}],
+   "slides": [{"src": "files/slides/fa-bleeding/16.webp", "lec": "Bleeding", "n": 16}],
    "options": [
     "Remove the belt and empty his pockets first",
     "Centre the sheet on the iliac crests, where the pelvis is widest",
@@ -7581,7 +7581,7 @@ SINA.lectures["fa-bleeding"] = {
   },
   {
    "q": "A cyclist's thigh is gashed by a car door. Blood keeps pouring out despite firm pressure and packing, and help is 20 minutes away. Bystanders offer four things for the band of a tourniquet, to be tightened with a stick. Which choice and placement are right?",
-   "slides": [{"src": "files/slides/fa-bleeding/11.jpg", "lec": "Bleeding", "n": 11}],
+   "slides": [{"src": "files/slides/fa-bleeding/11.webp", "lec": "Bleeding", "n": 11}],
    "options": [
     "A thin phone-charging cable, wound tightly close above the wound",
     "A crepe elastic bandage, wound tightly a hand's width below the wound",
@@ -8032,7 +8032,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/03.jpg",
+     "src": "files/slides/fa-trauma-burns/03.webp",
      "lec": "Trauma injuries and burns",
      "n": 3
     }
@@ -8087,7 +8087,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/02.jpg",
+     "src": "files/slides/fa-trauma-burns/02.webp",
      "lec": "Trauma injuries and burns",
      "n": 2
     }
@@ -8122,7 +8122,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/04.jpg",
+     "src": "files/slides/fa-trauma-burns/04.webp",
      "lec": "Trauma injuries and burns",
      "n": 4
     }
@@ -8169,7 +8169,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/04.jpg",
+     "src": "files/slides/fa-trauma-burns/04.webp",
      "lec": "Trauma injuries and burns",
      "n": 4
     }
@@ -8211,7 +8211,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/05.jpg",
+     "src": "files/slides/fa-trauma-burns/05.webp",
      "lec": "Trauma injuries and burns",
      "n": 5
     }
@@ -8257,7 +8257,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/05.jpg",
+     "src": "files/slides/fa-trauma-burns/05.webp",
      "lec": "Trauma injuries and burns",
      "n": 5
     }
@@ -8304,7 +8304,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/05.jpg",
+     "src": "files/slides/fa-trauma-burns/05.webp",
      "lec": "Trauma injuries and burns",
      "n": 5
     }
@@ -8346,7 +8346,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/05.jpg",
+     "src": "files/slides/fa-trauma-burns/05.webp",
      "lec": "Trauma injuries and burns",
      "n": 5
     }
@@ -8390,7 +8390,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/04.jpg",
+     "src": "files/slides/fa-trauma-burns/04.webp",
      "lec": "Trauma injuries and burns",
      "n": 4
     }
@@ -8430,7 +8430,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/06.jpg",
+     "src": "files/slides/fa-trauma-burns/06.webp",
      "lec": "Trauma injuries and burns",
      "n": 6
     }
@@ -8472,7 +8472,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/06.jpg",
+     "src": "files/slides/fa-trauma-burns/06.webp",
      "lec": "Trauma injuries and burns",
      "n": 6
     }
@@ -8489,7 +8489,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "q": "A cyclist lies unresponsive on his back after a crash, and you suspect a neck injury. How do you stabilise his head and neck by hand?",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/07.jpg",
+     "src": "files/slides/fa-trauma-burns/07.webp",
      "lec": "Trauma injuries and burns",
      "n": 7
     }
@@ -8569,7 +8569,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/11.jpg",
+     "src": "files/slides/fa-trauma-burns/11.webp",
      "lec": "Trauma injuries and burns",
      "n": 11
     }
@@ -8606,7 +8606,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/06.jpg",
+     "src": "files/slides/fa-trauma-burns/06.webp",
      "lec": "Trauma injuries and burns",
      "n": 6
     }
@@ -8646,7 +8646,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/15.jpg",
+     "src": "files/slides/fa-trauma-burns/15.webp",
      "lec": "Trauma injuries and burns",
      "n": 15
     }
@@ -8692,7 +8692,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/15.jpg",
+     "src": "files/slides/fa-trauma-burns/15.webp",
      "lec": "Trauma injuries and burns",
      "n": 15
     }
@@ -8734,7 +8734,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/15.jpg",
+     "src": "files/slides/fa-trauma-burns/15.webp",
      "lec": "Trauma injuries and burns",
      "n": 15
     }
@@ -8778,7 +8778,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/15.jpg",
+     "src": "files/slides/fa-trauma-burns/15.webp",
      "lec": "Trauma injuries and burns",
      "n": 15
     }
@@ -8788,7 +8788,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "q": "Why should motorcycle and motorsport helmets be removed in the prehospital setting?",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/19.jpg",
+     "src": "files/slides/fa-trauma-burns/19.webp",
      "lec": "Trauma injuries and burns",
      "n": 19
     }
@@ -8864,7 +8864,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/20.jpg",
+     "src": "files/slides/fa-trauma-burns/20.webp",
      "lec": "Trauma injuries and burns",
      "n": 20
     }
@@ -8906,7 +8906,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/20.jpg",
+     "src": "files/slides/fa-trauma-burns/20.webp",
      "lec": "Trauma injuries and burns",
      "n": 20
     }
@@ -8948,7 +8948,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/20.jpg",
+     "src": "files/slides/fa-trauma-burns/20.webp",
      "lec": "Trauma injuries and burns",
      "n": 20
     }
@@ -8965,7 +8965,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "q": "Two rescuers remove a motorcycle helmet. What does the first rescuer do while the second cuts or loosens the strap?",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/21.jpg",
+     "src": "files/slides/fa-trauma-burns/21.webp",
      "lec": "Trauma injuries and burns",
      "n": 21
     }
@@ -9007,7 +9007,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "q": "During helmet removal, why does the rescuer holding the helmet place the fingers on the victim's mandible?",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/21.jpg",
+     "src": "files/slides/fa-trauma-burns/21.webp",
      "lec": "Trauma injuries and burns",
      "n": 21
     }
@@ -9079,7 +9079,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/22.jpg",
+     "src": "files/slides/fa-trauma-burns/22.webp",
      "lec": "Trauma injuries and burns",
      "n": 22
     }
@@ -9126,7 +9126,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/22.jpg",
+     "src": "files/slides/fa-trauma-burns/22.webp",
      "lec": "Trauma injuries and burns",
      "n": 22
     }
@@ -9203,7 +9203,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/24.jpg",
+     "src": "files/slides/fa-trauma-burns/24.webp",
      "lec": "Trauma injuries and burns",
      "n": 24
     }
@@ -9245,7 +9245,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/24.jpg",
+     "src": "files/slides/fa-trauma-burns/24.webp",
      "lec": "Trauma injuries and burns",
      "n": 24
     }
@@ -9287,7 +9287,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/24.jpg",
+     "src": "files/slides/fa-trauma-burns/24.webp",
      "lec": "Trauma injuries and burns",
      "n": 24
     }
@@ -9364,7 +9364,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/25.jpg",
+     "src": "files/slides/fa-trauma-burns/25.webp",
      "lec": "Trauma injuries and burns",
      "n": 25
     }
@@ -9410,7 +9410,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/25.jpg",
+     "src": "files/slides/fa-trauma-burns/25.webp",
      "lec": "Trauma injuries and burns",
      "n": 25
     }
@@ -9456,7 +9456,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/25.jpg",
+     "src": "files/slides/fa-trauma-burns/25.webp",
      "lec": "Trauma injuries and burns",
      "n": 25
     }
@@ -9506,7 +9506,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/25.jpg",
+     "src": "files/slides/fa-trauma-burns/25.webp",
      "lec": "Trauma injuries and burns",
      "n": 25
     }
@@ -9552,7 +9552,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/25.jpg",
+     "src": "files/slides/fa-trauma-burns/25.webp",
      "lec": "Trauma injuries and burns",
      "n": 25
     }
@@ -9603,7 +9603,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/26.jpg",
+     "src": "files/slides/fa-trauma-burns/26.webp",
      "lec": "Trauma injuries and burns",
      "n": 26
     }
@@ -9649,7 +9649,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/26.jpg",
+     "src": "files/slides/fa-trauma-burns/26.webp",
      "lec": "Trauma injuries and burns",
      "n": 26
     }
@@ -9700,7 +9700,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/26.jpg",
+     "src": "files/slides/fa-trauma-burns/26.webp",
      "lec": "Trauma injuries and burns",
      "n": 26
     }
@@ -9751,7 +9751,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/27.jpg",
+     "src": "files/slides/fa-trauma-burns/27.webp",
      "lec": "Trauma injuries and burns",
      "n": 27
     }
@@ -9797,7 +9797,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/27.jpg",
+     "src": "files/slides/fa-trauma-burns/27.webp",
      "lec": "Trauma injuries and burns",
      "n": 27
     }
@@ -9843,7 +9843,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/27.jpg",
+     "src": "files/slides/fa-trauma-burns/27.webp",
      "lec": "Trauma injuries and burns",
      "n": 27
     }
@@ -9889,7 +9889,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/27.jpg",
+     "src": "files/slides/fa-trauma-burns/27.webp",
      "lec": "Trauma injuries and burns",
      "n": 27
     }
@@ -9935,7 +9935,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/27.jpg",
+     "src": "files/slides/fa-trauma-burns/27.webp",
      "lec": "Trauma injuries and burns",
      "n": 27
     }
@@ -10037,7 +10037,7 @@ SINA.lectures["fa-trauma-burns"] = {
    },
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/05.jpg",
+     "src": "files/slides/fa-trauma-burns/05.webp",
      "lec": "Trauma injuries and burns",
      "n": 5
     }
@@ -10047,7 +10047,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "q": "Two trained first aiders start to remove the full-face helmet of a motorcyclist who is breathing and drowsy. The second rescuer has cut the strap and holds the head in line from below. As the first spreads the helmet over the ears, the rider says that both his arms are tingling. What now?",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/20.jpg",
+     "src": "files/slides/fa-trauma-burns/20.webp",
      "lec": "Trauma injuries and burns",
      "n": 20
     }
@@ -10108,7 +10108,7 @@ SINA.lectures["fa-trauma-burns"] = {
    "q": "A skateboarder falls on his outstretched arm. His forearm is swollen and deformed halfway between the elbow and the wrist, no blood shows, and his sleeve covers it. You have a padded splint. Which actions are right?",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/15.jpg",
+     "src": "files/slides/fa-trauma-burns/15.webp",
      "lec": "Trauma injuries and burns",
      "n": 15
     }
@@ -10177,12 +10177,12 @@ SINA.lectures["fa-trauma-burns"] = {
    "q": "A man has been rolled on the ground to put out his burning shirt, and his clothes are no longer burning. He had been in a smoke-filled garage. Both forearms and hands are red and blistered, and he wears a wedding ring and a metal watch. Which steps are right?",
    "slides": [
     {
-     "src": "files/slides/fa-trauma-burns/27.jpg",
+     "src": "files/slides/fa-trauma-burns/27.webp",
      "lec": "Trauma injuries and burns",
      "n": 27
     },
     {
-     "src": "files/slides/fa-trauma-burns/25.jpg",
+     "src": "files/slides/fa-trauma-burns/25.webp",
      "lec": "Trauma injuries and burns",
      "n": 25
     }
@@ -10677,7 +10677,7 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/16.jpg",
+     "src": "files/slides/fa-neural-26/16.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 16
     }
@@ -10723,17 +10723,17 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/26.jpg",
+     "src": "files/slides/fa-neural-26/26.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 26
     },
     {
-     "src": "files/slides/fa-neural-26/28.jpg",
+     "src": "files/slides/fa-neural-26/28.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 28
     },
     {
-     "src": "files/slides/fa-neural/44.jpg",
+     "src": "files/slides/fa-neural/44.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 44
     }
@@ -10779,22 +10779,22 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/39.jpg",
+     "src": "files/slides/fa-neural-26/39.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 39
     },
     {
-     "src": "files/slides/fa-neural-26/42.jpg",
+     "src": "files/slides/fa-neural-26/42.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 42
     },
     {
-     "src": "files/slides/fa-neural-26/44.jpg",
+     "src": "files/slides/fa-neural-26/44.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 44
     },
     {
-     "src": "files/slides/fa-neural-26/47.jpg",
+     "src": "files/slides/fa-neural-26/47.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 47
     }
@@ -10839,7 +10839,7 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/19.jpg",
+     "src": "files/slides/fa-neural-26/19.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 19
     }
@@ -10884,12 +10884,12 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/37.jpg",
+     "src": "files/slides/fa-neural-26/37.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 37
     },
     {
-     "src": "files/slides/fa-neural-26/38.jpg",
+     "src": "files/slides/fa-neural-26/38.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 38
     }
@@ -10940,7 +10940,7 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/34.jpg",
+     "src": "files/slides/fa-neural-26/34.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 34
     }
@@ -10985,7 +10985,7 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/17.jpg",
+     "src": "files/slides/fa-neural-26/17.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 17
     }
@@ -11030,7 +11030,7 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/20.jpg",
+     "src": "files/slides/fa-neural-26/20.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 20
     }
@@ -11076,7 +11076,7 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/37.jpg",
+     "src": "files/slides/fa-neural-26/37.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 37
     }
@@ -11123,7 +11123,7 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/07.jpg",
+     "src": "files/slides/fa-neural-26/07.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 7
     }
@@ -11159,12 +11159,12 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/49.jpg",
+     "src": "files/slides/fa-neural-26/49.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 49
     },
     {
-     "src": "files/slides/fa-neural-26/07.jpg",
+     "src": "files/slides/fa-neural-26/07.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 7
     }
@@ -11205,7 +11205,7 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/08.jpg",
+     "src": "files/slides/fa-neural-26/08.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 8
     }
@@ -11245,12 +11245,12 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/13.jpg",
+     "src": "files/slides/fa-neural-26/13.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 13
     },
     {
-     "src": "files/slides/fa-neural-26/08.jpg",
+     "src": "files/slides/fa-neural-26/08.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 8
     }
@@ -11291,7 +11291,7 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/14.jpg",
+     "src": "files/slides/fa-neural-26/14.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 14
     }
@@ -11332,12 +11332,12 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/15.jpg",
+     "src": "files/slides/fa-neural-26/15.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 15
     },
     {
-     "src": "files/slides/fa-neural-26/29.jpg",
+     "src": "files/slides/fa-neural-26/29.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 29
     }
@@ -11377,12 +11377,12 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/19.jpg",
+     "src": "files/slides/fa-neural-26/19.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 19
     },
     {
-     "src": "files/slides/fa-neural-26/41.jpg",
+     "src": "files/slides/fa-neural-26/41.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 41
     }
@@ -11422,7 +11422,7 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/23.jpg",
+     "src": "files/slides/fa-neural-26/23.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 23
     }
@@ -11462,7 +11462,7 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/22.jpg",
+     "src": "files/slides/fa-neural-26/22.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 22
     }
@@ -11498,7 +11498,7 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/24.jpg",
+     "src": "files/slides/fa-neural-26/24.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 24
     }
@@ -11534,12 +11534,12 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/49.jpg",
+     "src": "files/slides/fa-neural-26/49.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 49
     },
     {
-     "src": "files/slides/fa-neural-26/28.jpg",
+     "src": "files/slides/fa-neural-26/28.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 28
     }
@@ -11600,12 +11600,12 @@ SINA.lectures["fa-neural"] = {
    },
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/21.jpg",
+     "src": "files/slides/fa-neural-26/21.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 21
     },
     {
-     "src": "files/slides/fa-neural-26/20.jpg",
+     "src": "files/slides/fa-neural-26/20.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 20
     }
@@ -11641,12 +11641,12 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/40.jpg",
+     "src": "files/slides/fa-neural-26/40.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 40
     },
     {
-     "src": "files/slides/fa-neural-26/41.jpg",
+     "src": "files/slides/fa-neural-26/41.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 41
     }
@@ -11682,7 +11682,7 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/28.jpg",
+     "src": "files/slides/fa-neural-26/28.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 28
     }
@@ -11723,22 +11723,22 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/29.jpg",
+     "src": "files/slides/fa-neural-26/29.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 29
     },
     {
-     "src": "files/slides/fa-neural-26/30.jpg",
+     "src": "files/slides/fa-neural-26/30.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 30
     },
     {
-     "src": "files/slides/fa-neural/30.jpg",
+     "src": "files/slides/fa-neural/30.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 30
     },
     {
-     "src": "files/slides/fa-neural-26/33.jpg",
+     "src": "files/slides/fa-neural-26/33.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 33
     }
@@ -11778,12 +11778,12 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/29.jpg",
+     "src": "files/slides/fa-neural-26/29.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 29
     },
     {
-     "src": "files/slides/fa-neural-26/30.jpg",
+     "src": "files/slides/fa-neural-26/30.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 30
     }
@@ -11819,12 +11819,12 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/30.jpg",
+     "src": "files/slides/fa-neural-26/30.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 30
     },
     {
-     "src": "files/slides/fa-neural-26/29.jpg",
+     "src": "files/slides/fa-neural-26/29.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 29
     }
@@ -11860,7 +11860,7 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/33.jpg",
+     "src": "files/slides/fa-neural-26/33.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 33
     }
@@ -11896,12 +11896,12 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/35.jpg",
+     "src": "files/slides/fa-neural-26/35.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 35
     },
     {
-     "src": "files/slides/fa-neural-26/47.jpg",
+     "src": "files/slides/fa-neural-26/47.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 47
     }
@@ -11942,7 +11942,7 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/35.jpg",
+     "src": "files/slides/fa-neural-26/35.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 35
     }
@@ -11983,7 +11983,7 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/27.jpg",
+     "src": "files/slides/fa-neural-26/27.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 27
     }
@@ -12024,7 +12024,7 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural/44.jpg",
+     "src": "files/slides/fa-neural/44.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 44
     }
@@ -12065,7 +12065,7 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/36.jpg",
+     "src": "files/slides/fa-neural-26/36.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 36
     }
@@ -12106,12 +12106,12 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/37.jpg",
+     "src": "files/slides/fa-neural-26/37.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 37
     },
     {
-     "src": "files/slides/fa-neural-26/38.jpg",
+     "src": "files/slides/fa-neural-26/38.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 38
     }
@@ -12147,7 +12147,7 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/03.jpg",
+     "src": "files/slides/fa-neural-26/03.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 3
     }
@@ -12183,7 +12183,7 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/44.jpg",
+     "src": "files/slides/fa-neural-26/44.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 44
     }
@@ -12224,7 +12224,7 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/39.jpg",
+     "src": "files/slides/fa-neural-26/39.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 39
     }
@@ -12265,7 +12265,7 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/43.jpg",
+     "src": "files/slides/fa-neural-26/43.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 43
     }
@@ -12305,7 +12305,7 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/43.jpg",
+     "src": "files/slides/fa-neural-26/43.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 43
     }
@@ -12346,17 +12346,17 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/46.jpg",
+     "src": "files/slides/fa-neural-26/46.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 46
     },
     {
-     "src": "files/slides/fa-neural-26/47.jpg",
+     "src": "files/slides/fa-neural-26/47.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 47
     },
     {
-     "src": "files/slides/fa-neural-26/44.jpg",
+     "src": "files/slides/fa-neural-26/44.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 44
     }
@@ -12396,7 +12396,7 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/40.jpg",
+     "src": "files/slides/fa-neural-26/40.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 40
     }
@@ -12437,7 +12437,7 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/42.jpg",
+     "src": "files/slides/fa-neural-26/42.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 42
     }
@@ -12478,27 +12478,27 @@ SINA.lectures["fa-neural"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-neural-26/17.jpg",
+     "src": "files/slides/fa-neural-26/17.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 17
     },
     {
-     "src": "files/slides/fa-neural-26/40.jpg",
+     "src": "files/slides/fa-neural-26/40.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 40
     },
     {
-     "src": "files/slides/fa-neural-26/42.jpg",
+     "src": "files/slides/fa-neural-26/42.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 42
     },
     {
-     "src": "files/slides/fa-neural-26/46.jpg",
+     "src": "files/slides/fa-neural-26/46.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 46
     },
     {
-     "src": "files/slides/fa-neural-26/49.jpg",
+     "src": "files/slides/fa-neural-26/49.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 49
     }
@@ -12681,7 +12681,7 @@ SINA.lectures["fa-neural"] = {
   },
   {
    "q": "After a fall, a 40-year-old man has an ICP monitor reading 30 mmHg and a blood pressure of 100/60 mmHg. Taking MAP as the diastolic plus one third of the difference between systolic and diastolic, what is his CPP, and what does it mean?",
-   "slides": [{"src": "files/slides/fa-neural/17.jpg", "lec": "Neural function: intracranial pressure", "n": 17}, {"src": "files/slides/fa-neural/19.jpg", "lec": "Neural function: intracranial pressure", "n": 19}],
+   "slides": [{"src": "files/slides/fa-neural/17.webp", "lec": "Neural function: intracranial pressure", "n": 17}, {"src": "files/slides/fa-neural/19.webp", "lec": "Neural function: intracranial pressure", "n": 19}],
    "options": [
     "About 43 mmHg: below 60, so flow falls with pressure and the brain is ischaemic",
     "About 50 mmHg: below 60, so flow falls with pressure and the brain is ischaemic",
@@ -12846,7 +12846,7 @@ SINA.lectures["fa-neural"] = {
   },
   {
    "q": "Two patients have raised ICP from brain swelling. Patient A has a brain tumour with swelling around it. Patient B has a large ischaemic stroke. For which patient does the lecture support steroids, and why?",
-   "slides": [{"src": "files/slides/fa-neural/40.jpg", "lec": "Neural function: intracranial pressure", "n": 40}],
+   "slides": [{"src": "files/slides/fa-neural/40.webp", "lec": "Neural function: intracranial pressure", "n": 40}],
    "options": [
     "Patient A: steroids restore membrane permeability in vasogenic oedema",
     "Patient B: steroids restart the failing sodium pump in cytotoxic oedema",
@@ -13389,12 +13389,12 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/09.jpg",
+     "src": "files/slides/fa-cardiovascular-26/09.webp",
      "lec": "Cardiovascular function: shock",
      "n": 9
     },
     {
-     "src": "files/slides/fa-cardiovascular-26/10.jpg",
+     "src": "files/slides/fa-cardiovascular-26/10.webp",
      "lec": "Cardiovascular function: shock",
      "n": 10
     }
@@ -13439,12 +13439,12 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/15.jpg",
+     "src": "files/slides/fa-cardiovascular-26/15.webp",
      "lec": "Cardiovascular function: shock",
      "n": 15
     },
     {
-     "src": "files/slides/fa-cardiovascular-26/36.jpg",
+     "src": "files/slides/fa-cardiovascular-26/36.webp",
      "lec": "Cardiovascular function: shock",
      "n": 36
     }
@@ -13490,7 +13490,7 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/21.jpg",
+     "src": "files/slides/fa-cardiovascular-26/21.webp",
      "lec": "Cardiovascular function: shock",
      "n": 21
     }
@@ -13541,7 +13541,7 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/33.jpg",
+     "src": "files/slides/fa-cardiovascular-26/33.webp",
      "lec": "Cardiovascular function: shock",
      "n": 33
     }
@@ -13592,7 +13592,7 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/22.jpg",
+     "src": "files/slides/fa-cardiovascular-26/22.webp",
      "lec": "Cardiovascular function: shock",
      "n": 22
     }
@@ -13637,12 +13637,12 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/34.jpg",
+     "src": "files/slides/fa-cardiovascular-26/34.webp",
      "lec": "Cardiovascular function: shock",
      "n": 34
     },
     {
-     "src": "files/slides/fa-cardiovascular-26/38.jpg",
+     "src": "files/slides/fa-cardiovascular-26/38.webp",
      "lec": "Cardiovascular function: shock",
      "n": 38
     }
@@ -13688,12 +13688,12 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/22.jpg",
+     "src": "files/slides/fa-cardiovascular-26/22.webp",
      "lec": "Cardiovascular function: shock",
      "n": 22
     },
     {
-     "src": "files/slides/fa-cardiovascular-26/32.jpg",
+     "src": "files/slides/fa-cardiovascular-26/32.webp",
      "lec": "Cardiovascular function: shock",
      "n": 32
     }
@@ -13738,7 +13738,7 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/20.jpg",
+     "src": "files/slides/fa-cardiovascular-26/20.webp",
      "lec": "Cardiovascular function: shock",
      "n": 20
     }
@@ -13785,12 +13785,12 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/03.jpg",
+     "src": "files/slides/fa-cardiovascular-26/03.webp",
      "lec": "Cardiovascular function: shock",
      "n": 3
     },
     {
-     "src": "files/slides/fa-cardiovascular-26/07.jpg",
+     "src": "files/slides/fa-cardiovascular-26/07.webp",
      "lec": "Cardiovascular function: shock",
      "n": 7
     }
@@ -13830,7 +13830,7 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/03.jpg",
+     "src": "files/slides/fa-cardiovascular-26/03.webp",
      "lec": "Cardiovascular function: shock",
      "n": 3
     }
@@ -13870,7 +13870,7 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/08.jpg",
+     "src": "files/slides/fa-cardiovascular-26/08.webp",
      "lec": "Cardiovascular function: shock",
      "n": 8
     }
@@ -13906,7 +13906,7 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/20.jpg",
+     "src": "files/slides/fa-cardiovascular-26/20.webp",
      "lec": "Cardiovascular function: shock",
      "n": 20
     }
@@ -13947,12 +13947,12 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/20.jpg",
+     "src": "files/slides/fa-cardiovascular-26/20.webp",
      "lec": "Cardiovascular function: shock",
      "n": 20
     },
     {
-     "src": "files/slides/fa-cardiovascular-26/22.jpg",
+     "src": "files/slides/fa-cardiovascular-26/22.webp",
      "lec": "Cardiovascular function: shock",
      "n": 22
     }
@@ -13988,7 +13988,7 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/21.jpg",
+     "src": "files/slides/fa-cardiovascular-26/21.webp",
      "lec": "Cardiovascular function: shock",
      "n": 21
     }
@@ -14029,7 +14029,7 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/07.jpg",
+     "src": "files/slides/fa-cardiovascular-26/07.webp",
      "lec": "Cardiovascular function: shock",
      "n": 7
     }
@@ -14069,7 +14069,7 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/09.jpg",
+     "src": "files/slides/fa-cardiovascular-26/09.webp",
      "lec": "Cardiovascular function: shock",
      "n": 9
     }
@@ -14109,7 +14109,7 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/10.jpg",
+     "src": "files/slides/fa-cardiovascular-26/10.webp",
      "lec": "Cardiovascular function: shock",
      "n": 10
     }
@@ -14145,7 +14145,7 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/11.jpg",
+     "src": "files/slides/fa-cardiovascular-26/11.webp",
      "lec": "Cardiovascular function: shock",
      "n": 11
     }
@@ -14186,12 +14186,12 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/13.jpg",
+     "src": "files/slides/fa-cardiovascular-26/13.webp",
      "lec": "Cardiovascular function: shock",
      "n": 13
     },
     {
-     "src": "files/slides/fa-cardiovascular-26/17.jpg",
+     "src": "files/slides/fa-cardiovascular-26/17.webp",
      "lec": "Cardiovascular function: shock",
      "n": 17
     }
@@ -14231,7 +14231,7 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/17.jpg",
+     "src": "files/slides/fa-cardiovascular-26/17.webp",
      "lec": "Cardiovascular function: shock",
      "n": 17
     }
@@ -14272,7 +14272,7 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/15.jpg",
+     "src": "files/slides/fa-cardiovascular-26/15.webp",
      "lec": "Cardiovascular function: shock",
      "n": 15
     }
@@ -14312,7 +14312,7 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/19.jpg",
+     "src": "files/slides/fa-cardiovascular-26/19.webp",
      "lec": "Cardiovascular function: shock",
      "n": 19
     }
@@ -14353,7 +14353,7 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/22.jpg",
+     "src": "files/slides/fa-cardiovascular-26/22.webp",
      "lec": "Cardiovascular function: shock",
      "n": 22
     }
@@ -14393,7 +14393,7 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/23.jpg",
+     "src": "files/slides/fa-cardiovascular-26/23.webp",
      "lec": "Cardiovascular function: shock",
      "n": 23
     }
@@ -14433,7 +14433,7 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/33.jpg",
+     "src": "files/slides/fa-cardiovascular-26/33.webp",
      "lec": "Cardiovascular function: shock",
      "n": 33
     }
@@ -14474,7 +14474,7 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/36.jpg",
+     "src": "files/slides/fa-cardiovascular-26/36.webp",
      "lec": "Cardiovascular function: shock",
      "n": 36
     }
@@ -14514,7 +14514,7 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/38.jpg",
+     "src": "files/slides/fa-cardiovascular-26/38.webp",
      "lec": "Cardiovascular function: shock",
      "n": 38
     }
@@ -14554,7 +14554,7 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/36.jpg",
+     "src": "files/slides/fa-cardiovascular-26/36.webp",
      "lec": "Cardiovascular function: shock",
      "n": 36
     }
@@ -14590,7 +14590,7 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/34.jpg",
+     "src": "files/slides/fa-cardiovascular-26/34.webp",
      "lec": "Cardiovascular function: shock",
      "n": 34
     }
@@ -14626,7 +14626,7 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/33.jpg",
+     "src": "files/slides/fa-cardiovascular-26/33.webp",
      "lec": "Cardiovascular function: shock",
      "n": 33
     }
@@ -14666,12 +14666,12 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/38.jpg",
+     "src": "files/slides/fa-cardiovascular-26/38.webp",
      "lec": "Cardiovascular function: shock",
      "n": 38
     },
     {
-     "src": "files/slides/fa-cardiovascular-26/32.jpg",
+     "src": "files/slides/fa-cardiovascular-26/32.webp",
      "lec": "Cardiovascular function: shock",
      "n": 32
     }
@@ -14711,7 +14711,7 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/32.jpg",
+     "src": "files/slides/fa-cardiovascular-26/32.webp",
      "lec": "Cardiovascular function: shock",
      "n": 32
     }
@@ -14748,12 +14748,12 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/32.jpg",
+     "src": "files/slides/fa-cardiovascular-26/32.webp",
      "lec": "Cardiovascular function: shock",
      "n": 32
     },
     {
-     "src": "files/slides/fa-cardiovascular-26/39.jpg",
+     "src": "files/slides/fa-cardiovascular-26/39.webp",
      "lec": "Cardiovascular function: shock",
      "n": 39
     }
@@ -14789,7 +14789,7 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/24.jpg",
+     "src": "files/slides/fa-cardiovascular-26/24.webp",
      "lec": "Cardiovascular function: shock",
      "n": 24
     }
@@ -14825,7 +14825,7 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/40.jpg",
+     "src": "files/slides/fa-cardiovascular-26/40.webp",
      "lec": "Cardiovascular function: shock",
      "n": 40
     }
@@ -14865,12 +14865,12 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/40.jpg",
+     "src": "files/slides/fa-cardiovascular-26/40.webp",
      "lec": "Cardiovascular function: shock",
      "n": 40
     },
     {
-     "src": "files/slides/fa-cardiovascular-26/41.jpg",
+     "src": "files/slides/fa-cardiovascular-26/41.webp",
      "lec": "Cardiovascular function: shock",
      "n": 41
     }
@@ -14910,7 +14910,7 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/40.jpg",
+     "src": "files/slides/fa-cardiovascular-26/40.webp",
      "lec": "Cardiovascular function: shock",
      "n": 40
     }
@@ -14950,7 +14950,7 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/41.jpg",
+     "src": "files/slides/fa-cardiovascular-26/41.webp",
      "lec": "Cardiovascular function: shock",
      "n": 41
     }
@@ -14987,12 +14987,12 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/39.jpg",
+     "src": "files/slides/fa-cardiovascular-26/39.webp",
      "lec": "Cardiovascular function: shock",
      "n": 39
     },
     {
-     "src": "files/slides/fa-cardiovascular-26/41.jpg",
+     "src": "files/slides/fa-cardiovascular-26/41.webp",
      "lec": "Cardiovascular function: shock",
      "n": 41
     }
@@ -15028,12 +15028,12 @@ SINA.lectures["fa-cardiovascular"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular-26/39.jpg",
+     "src": "files/slides/fa-cardiovascular-26/39.webp",
      "lec": "Cardiovascular function: shock",
      "n": 39
     },
     {
-     "src": "files/slides/fa-cardiovascular-26/41.jpg",
+     "src": "files/slides/fa-cardiovascular-26/41.webp",
      "lec": "Cardiovascular function: shock",
      "n": 41
     }
@@ -15101,7 +15101,7 @@ SINA.lectures["fa-cardiovascular"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular/28.jpg",
+     "src": "files/slides/fa-cardiovascular/28.webp",
      "lec": "Cardiovascular function: shock",
      "n": 28
     }
@@ -15198,7 +15198,7 @@ SINA.lectures["fa-cardiovascular"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular/34.jpg",
+     "src": "files/slides/fa-cardiovascular/34.webp",
      "lec": "Cardiovascular function: shock",
      "n": 34
     }
@@ -15235,7 +15235,7 @@ SINA.lectures["fa-cardiovascular"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-cardiovascular/20.jpg",
+     "src": "files/slides/fa-cardiovascular/20.webp",
      "lec": "Cardiovascular function: shock",
      "n": 20
     }
@@ -15243,7 +15243,7 @@ SINA.lectures["fa-cardiovascular"] = {
   },
   {
    "q": "A 25-year-old with a closed femur fracture after a motorbike crash has a blood pressure of 118/76 mmHg, a heart rate of 124 a minute, cold pale hands, a capillary refill of 4 seconds and a lactate of 3.6 mmol/L. His neck veins are flat. A colleague says his normal pressure rules out shock. What is the right reading?",
-   "slides": [{"src": "files/slides/fa-cardiovascular/20.jpg", "lec": "Cardiovascular function: shock", "n": 20}, {"src": "files/slides/fa-cardiovascular/15.jpg", "lec": "Cardiovascular function: shock", "n": 15}],
+   "slides": [{"src": "files/slides/fa-cardiovascular/20.webp", "lec": "Cardiovascular function: shock", "n": 20}, {"src": "files/slides/fa-cardiovascular/15.webp", "lec": "Cardiovascular function: shock", "n": 15}],
    "options": [
     "No shock yet: his MAP is well above 65 mmHg, so his tissues are perfused",
     "Compensated hypovolaemic shock: reflexes hold the pressure as flow falls",
@@ -15298,7 +15298,7 @@ SINA.lectures["fa-cardiovascular"] = {
   },
   {
    "q": "A 70 kg woman with pneumonia has a temperature of 39.4 °C, a blood pressure of 84/44 mmHg with a MAP of 57 mmHg, warm hands, a bounding pulse and a lactate of 4.2 mmol/L. She has passed 60 mL of urine in the last 3 hours. Which statements are right?",
-   "slides": [{"src": "files/slides/fa-cardiovascular/33.jpg", "lec": "Cardiovascular function: shock", "n": 33}],
+   "slides": [{"src": "files/slides/fa-cardiovascular/33.webp", "lec": "Cardiovascular function: shock", "n": 33}],
    "beyond": true,
    "options": [
     "Her urine output is about 0.3 mL/kg/h, a sign of renal hypoperfusion",
@@ -15362,7 +15362,7 @@ SINA.lectures["fa-cardiovascular"] = {
   },
   {
    "q": "Two patients have a blood pressure of 80/50 mmHg, a heart rate of 120 a minute and cold skin. Patient A has had severe vomiting and diarrhoea for two days, with flat neck veins and clear lungs. Patient B had crushing chest pain this morning, with distended neck veins and crackles in both lungs. Who should get large volumes of fluid?",
-   "slides": [{"src": "files/slides/fa-cardiovascular/29.jpg", "lec": "Cardiovascular function: shock", "n": 29}, {"src": "files/slides/fa-cardiovascular/28.jpg", "lec": "Cardiovascular function: shock", "n": 28}],
+   "slides": [{"src": "files/slides/fa-cardiovascular/29.webp", "lec": "Cardiovascular function: shock", "n": 29}, {"src": "files/slides/fa-cardiovascular/28.webp", "lec": "Cardiovascular function: shock", "n": 28}],
    "beyond": true,
    "options": [
     "Both, since their blood pressure and heart rate are the same",
@@ -15418,7 +15418,7 @@ SINA.lectures["fa-cardiovascular"] = {
   },
   {
    "q": "Two patients in shock both have a lactate of 5 mmol/L. Patient A is bleeding from a duodenal ulcer and has an SvO₂ of 50%. Patient B has septic shock and an SvO₂ of 80%. A resident says B's tissues must be getting enough oxygen. What is the right reading?",
-   "slides": [{"src": "files/slides/fa-cardiovascular/33.jpg", "lec": "Cardiovascular function: shock", "n": 33}, {"src": "files/slides/fa-cardiovascular/13.jpg", "lec": "Cardiovascular function: shock", "n": 13}],
+   "slides": [{"src": "files/slides/fa-cardiovascular/33.webp", "lec": "Cardiovascular function: shock", "n": 33}, {"src": "files/slides/fa-cardiovascular/13.webp", "lec": "Cardiovascular function: shock", "n": 13}],
    "options": [
     "In B, extraction fails: the high SvO₂ hides cells still short of O₂",
     "B is adequately perfused, since an SvO₂ above 70 to 75% is normal",
@@ -15957,7 +15957,7 @@ SINA.lectures["fa-respiratory"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-respiratory/14.jpg",
+     "src": "files/slides/fa-respiratory/14.webp",
      "lec": "Respiratory function: hypoxaemia and hypercapnia",
      "n": 14
     }
@@ -16419,7 +16419,7 @@ SINA.lectures["fa-respiratory"] = {
     ],
     "slides": [
      {
-      "src": "files/slides/fa-respiratory/66.jpg",
+      "src": "files/slides/fa-respiratory/66.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 66
      }
@@ -16463,7 +16463,7 @@ SINA.lectures["fa-respiratory"] = {
    "why": "The arrow points to: alveoli and capillaries. Pneumonia, pulmonary oedema, fibrosis, embolism.",
    "slides": [
     {
-     "src": "files/slides/fa-respiratory/03.jpg",
+     "src": "files/slides/fa-respiratory/03.webp",
      "lec": "Respiratory function: hypoxaemia and hypercapnia",
      "n": 3
     }
@@ -16494,7 +16494,7 @@ SINA.lectures["fa-respiratory"] = {
    "why": "The arrow points to: the A–a gradient. Normal → hypoventilation; high → V/Q mismatch, shunt or diffusion.",
    "slides": [
     {
-     "src": "files/slides/fa-respiratory/67.jpg",
+     "src": "files/slides/fa-respiratory/67.webp",
      "lec": "Respiratory function: hypoxaemia and hypercapnia",
      "n": 67
     }
@@ -16518,12 +16518,12 @@ SINA.lectures["fa-respiratory"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-respiratory/62.jpg",
+     "src": "files/slides/fa-respiratory/62.webp",
      "lec": "Respiratory function: hypoxaemia and hypercapnia",
      "n": 62
     },
     {
-     "src": "files/slides/fa-respiratory/11.jpg",
+     "src": "files/slides/fa-respiratory/11.webp",
      "lec": "Respiratory function: hypoxaemia and hypercapnia",
      "n": 11
     }
@@ -16683,7 +16683,7 @@ SINA.lectures["fa-respiratory"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-respiratory/38.jpg",
+     "src": "files/slides/fa-respiratory/38.webp",
      "lec": "Respiratory function: hypoxaemia and hypercapnia",
      "n": 38
     }
@@ -17220,12 +17220,12 @@ SINA.lectures["fa-respiratory"] = {
     ],
     "slides": [
      {
-      "src": "files/slides/fa-respiratory/66.jpg",
+      "src": "files/slides/fa-respiratory/66.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 66
      },
      {
-      "src": "files/slides/fa-respiratory/59.jpg",
+      "src": "files/slides/fa-respiratory/59.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 59
      }
@@ -17279,7 +17279,7 @@ SINA.lectures["fa-respiratory"] = {
     ],
     "slides": [
      {
-      "src": "files/slides/fa-respiratory/66.jpg",
+      "src": "files/slides/fa-respiratory/66.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 66
      }
@@ -17478,12 +17478,12 @@ SINA.lectures["fa-respiratory"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-respiratory/52.jpg",
+     "src": "files/slides/fa-respiratory/52.webp",
      "lec": "Respiratory function: hypoxaemia and hypercapnia",
      "n": 52
     },
     {
-     "src": "files/slides/fa-respiratory/64.jpg",
+     "src": "files/slides/fa-respiratory/64.webp",
      "lec": "Respiratory function: hypoxaemia and hypercapnia",
      "n": 64
     }
@@ -17505,7 +17505,7 @@ SINA.lectures["fa-respiratory"] = {
     ],
     "slides": [
      {
-      "src": "files/slides/fa-respiratory/67.jpg",
+      "src": "files/slides/fa-respiratory/67.webp",
       "lec": "Respiratory function: hypoxaemia and hypercapnia",
       "n": 67
      }
@@ -17530,12 +17530,12 @@ SINA.lectures["fa-respiratory"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-respiratory/44.jpg",
+     "src": "files/slides/fa-respiratory/44.webp",
      "lec": "Respiratory function: hypoxaemia and hypercapnia",
      "n": 44
     },
     {
-     "src": "files/slides/fa-neural-26/41.jpg",
+     "src": "files/slides/fa-neural-26/41.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 41
     }
@@ -17543,7 +17543,7 @@ SINA.lectures["fa-respiratory"] = {
   },
   {
    "q": "A 35-year-old with Guillain–Barré syndrome breathes 30 times a minute with small breaths. On room air his PaCO₂ is 60 mmHg and his PaO₂ is 70 mmHg. With PAO₂ = 150 − PaCO₂ / 0.8, what are his A–a gradient and the mechanism?",
-   "slides": [{"src": "files/slides/fa-respiratory/56.jpg", "lec": "Respiratory function: hypoxaemia and hypercapnia", "n": 56}, {"src": "files/slides/fa-respiratory/03.jpg", "lec": "Respiratory function: hypoxaemia and hypercapnia", "n": 3}],
+   "slides": [{"src": "files/slides/fa-respiratory/56.webp", "lec": "Respiratory function: hypoxaemia and hypercapnia", "n": 56}, {"src": "files/slides/fa-respiratory/03.webp", "lec": "Respiratory function: hypoxaemia and hypercapnia", "n": 3}],
    "options": [
     "About 5 mmHg: normal, so pump failure with hypoventilation",
     "About 80 mmHg: high, so a shunt from aspiration pneumonia",
@@ -17598,7 +17598,7 @@ SINA.lectures["fa-respiratory"] = {
   },
   {
    "q": "A 22-year-old in a severe asthma attack had a PaCO₂ of 30 mmHg on arrival. Two hours later, despite salbutamol and ipratropium, she is exhausted, her wheeze is quieter, her SpO₂ is 93% on oxygen and her PaCO₂ is now 44 mmHg. What does this change mean?",
-   "slides": [{"src": "files/slides/fa-respiratory/60.jpg", "lec": "Respiratory function: hypoxaemia and hypercapnia", "n": 60}, {"src": "files/slides/fa-respiratory/64.jpg", "lec": "Respiratory function: hypoxaemia and hypercapnia", "n": 64}],
+   "slides": [{"src": "files/slides/fa-respiratory/60.webp", "lec": "Respiratory function: hypoxaemia and hypercapnia", "n": 60}, {"src": "files/slides/fa-respiratory/64.webp", "lec": "Respiratory function: hypoxaemia and hypercapnia", "n": 64}],
    "options": [
     "Recovery: her PaCO₂ is back in the normal range and her wheeze is fading",
     "Fatigue: a rising, now normal PaCO₂ is a danger sign; escalate early",
@@ -17653,7 +17653,7 @@ SINA.lectures["fa-respiratory"] = {
   },
   {
    "q": "A 30-year-old man has had a worsening sore throat for a day. He now sits forward drooling, cannot swallow his saliva, and makes a harsh high-pitched noise on every breath in, even at rest. His SpO₂ is 95%. A colleague prepares nebulised salbutamol for his noisy breathing. What is the right reading?",
-   "slides": [{"src": "files/slides/fa-respiratory/11.jpg", "lec": "Respiratory function: hypoxaemia and hypercapnia", "n": 11}, {"src": "files/slides/fa-respiratory/65.jpg", "lec": "Respiratory function: hypoxaemia and hypercapnia", "n": 65}],
+   "slides": [{"src": "files/slides/fa-respiratory/11.webp", "lec": "Respiratory function: hypoxaemia and hypercapnia", "n": 11}, {"src": "files/slides/fa-respiratory/65.webp", "lec": "Respiratory function: hypoxaemia and hypercapnia", "n": 65}],
    "options": [
     "Lower airway narrowing: salbutamol and ipratropium will open it up again",
     "Reassuring: an SpO₂ of 95% shows that his breathing is adequate",
@@ -17708,7 +17708,7 @@ SINA.lectures["fa-respiratory"] = {
   },
   {
    "q": "A 72-year-old with COPD and known CO₂ retention comes in with a chest infection. On room air his SpO₂ is 84%. A nurse proposes high-flow oxygen to bring it up to 99%. Which statements are right?",
-   "slides": [{"src": "files/slides/fa-respiratory/64.jpg", "lec": "Respiratory function: hypoxaemia and hypercapnia", "n": 64}, {"src": "files/slides/fa-respiratory/52.jpg", "lec": "Respiratory function: hypoxaemia and hypercapnia", "n": 52}],
+   "slides": [{"src": "files/slides/fa-respiratory/64.webp", "lec": "Respiratory function: hypoxaemia and hypercapnia", "n": 64}, {"src": "files/slides/fa-respiratory/52.webp", "lec": "Respiratory function: hypoxaemia and hypercapnia", "n": 52}],
    "options": [
     "His SpO₂ target is 88 to 92%",
     "Oxygen should be withheld, to protect his drive to breathe",
@@ -18235,7 +18235,7 @@ SINA.lectures["fa-renal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-renal/05.jpg",
+     "src": "files/slides/fa-renal/05.webp",
      "lec": "Acute kidney injury",
      "n": 5
     }
@@ -18275,7 +18275,7 @@ SINA.lectures["fa-renal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-renal/05.jpg",
+     "src": "files/slides/fa-renal/05.webp",
      "lec": "Acute kidney injury",
      "n": 5
     }
@@ -18286,7 +18286,7 @@ SINA.lectures["fa-renal"] = {
    "q": "The kidneys produce or activate:",
    "slides": [
     {
-     "src": "files/slides/fa-renal/15.jpg",
+     "src": "files/slides/fa-renal/15.webp",
      "lec": "Renal function: acute kidney injury",
      "n": 15
     }
@@ -18354,7 +18354,7 @@ SINA.lectures["fa-renal"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-renal/14.jpg",
+     "src": "files/slides/fa-renal/14.webp",
      "lec": "Renal function: acute kidney injury",
      "n": 14
     }
@@ -18394,7 +18394,7 @@ SINA.lectures["fa-renal"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-renal/11.jpg",
+     "src": "files/slides/fa-renal/11.webp",
      "lec": "Acute kidney injury",
      "n": 11
     }
@@ -18433,7 +18433,7 @@ SINA.lectures["fa-renal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-renal/14.jpg",
+     "src": "files/slides/fa-renal/14.webp",
      "lec": "Acute kidney injury",
      "n": 14
     }
@@ -18469,7 +18469,7 @@ SINA.lectures["fa-renal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-renal/14.jpg",
+     "src": "files/slides/fa-renal/14.webp",
      "lec": "Acute kidney injury",
      "n": 14
     }
@@ -18510,7 +18510,7 @@ SINA.lectures["fa-renal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-renal/15.jpg",
+     "src": "files/slides/fa-renal/15.webp",
      "lec": "Acute kidney injury",
      "n": 15
     }
@@ -18546,7 +18546,7 @@ SINA.lectures["fa-renal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-renal/17.jpg",
+     "src": "files/slides/fa-renal/17.webp",
      "lec": "Acute kidney injury",
      "n": 17
     }
@@ -18586,7 +18586,7 @@ SINA.lectures["fa-renal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-renal/17.jpg",
+     "src": "files/slides/fa-renal/17.webp",
      "lec": "Acute kidney injury",
      "n": 17
     }
@@ -18627,7 +18627,7 @@ SINA.lectures["fa-renal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-renal/24.jpg",
+     "src": "files/slides/fa-renal/24.webp",
      "lec": "Acute kidney injury",
      "n": 24
     }
@@ -18638,12 +18638,12 @@ SINA.lectures["fa-renal"] = {
    "q": "Acute kidney injury:",
    "slides": [
     {
-     "src": "files/slides/fa-renal/53.jpg",
+     "src": "files/slides/fa-renal/53.webp",
      "lec": "Renal function: acute kidney injury",
      "n": 53
     },
     {
-     "src": "files/slides/fa-renal/29.jpg",
+     "src": "files/slides/fa-renal/29.webp",
      "lec": "Renal function: acute kidney injury",
      "n": 29
     }
@@ -18714,7 +18714,7 @@ SINA.lectures["fa-renal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-renal/38.jpg",
+     "src": "files/slides/fa-renal/38.webp",
      "lec": "Acute kidney injury",
      "n": 38
     }
@@ -18759,12 +18759,12 @@ SINA.lectures["fa-renal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-renal/31.jpg",
+     "src": "files/slides/fa-renal/31.webp",
      "lec": "Acute kidney injury",
      "n": 31
     },
     {
-     "src": "files/slides/fa-renal/32.jpg",
+     "src": "files/slides/fa-renal/32.webp",
      "lec": "Acute kidney injury",
      "n": 32
     }
@@ -18805,7 +18805,7 @@ SINA.lectures["fa-renal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-renal/31.jpg",
+     "src": "files/slides/fa-renal/31.webp",
      "lec": "Acute kidney injury",
      "n": 31
     }
@@ -18846,7 +18846,7 @@ SINA.lectures["fa-renal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-renal/31.jpg",
+     "src": "files/slides/fa-renal/31.webp",
      "lec": "Acute kidney injury",
      "n": 31
     }
@@ -18887,7 +18887,7 @@ SINA.lectures["fa-renal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-renal/32.jpg",
+     "src": "files/slides/fa-renal/32.webp",
      "lec": "Acute kidney injury",
      "n": 32
     }
@@ -18927,7 +18927,7 @@ SINA.lectures["fa-renal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-renal/32.jpg",
+     "src": "files/slides/fa-renal/32.webp",
      "lec": "Acute kidney injury",
      "n": 32
     }
@@ -18963,7 +18963,7 @@ SINA.lectures["fa-renal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-renal/31.jpg",
+     "src": "files/slides/fa-renal/31.webp",
      "lec": "Acute kidney injury",
      "n": 31
     }
@@ -18999,7 +18999,7 @@ SINA.lectures["fa-renal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-renal/34.jpg",
+     "src": "files/slides/fa-renal/34.webp",
      "lec": "Acute kidney injury",
      "n": 34
     }
@@ -19040,7 +19040,7 @@ SINA.lectures["fa-renal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-renal/34.jpg",
+     "src": "files/slides/fa-renal/34.webp",
      "lec": "Acute kidney injury",
      "n": 34
     }
@@ -19051,7 +19051,7 @@ SINA.lectures["fa-renal"] = {
    "q": "Endogenous toxins that cause intrinsic AKI include:",
    "slides": [
     {
-     "src": "files/slides/fa-renal/36.jpg",
+     "src": "files/slides/fa-renal/36.webp",
      "lec": "Renal function: acute kidney injury",
      "n": 36
     }
@@ -19092,7 +19092,7 @@ SINA.lectures["fa-renal"] = {
    "q": "Small-vessel causes of intrinsic AKI include:",
    "slides": [
     {
-     "src": "files/slides/fa-renal/30.jpg",
+     "src": "files/slides/fa-renal/30.webp",
      "lec": "Renal function: acute kidney injury",
      "n": 30
     }
@@ -19162,7 +19162,7 @@ SINA.lectures["fa-renal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-renal/40.jpg",
+     "src": "files/slides/fa-renal/40.webp",
      "lec": "Acute kidney injury",
      "n": 40
     }
@@ -19173,7 +19173,7 @@ SINA.lectures["fa-renal"] = {
    "q": "Which block the ureters from within the lumen?",
    "slides": [
     {
-     "src": "files/slides/fa-renal/39.jpg",
+     "src": "files/slides/fa-renal/39.webp",
      "lec": "Renal function: acute kidney injury",
      "n": 39
     }
@@ -19214,12 +19214,12 @@ SINA.lectures["fa-renal"] = {
    "q": "Regarding the effects of AKI beyond the kidney:",
    "slides": [
     {
-     "src": "files/slides/fa-renal/53.jpg",
+     "src": "files/slides/fa-renal/53.webp",
      "lec": "Renal function: acute kidney injury",
      "n": 53
     },
     {
-     "src": "files/slides/fa-renal/54.jpg",
+     "src": "files/slides/fa-renal/54.webp",
      "lec": "Renal function: acute kidney injury",
      "n": 54
     }
@@ -19290,12 +19290,12 @@ SINA.lectures["fa-renal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-renal/47.jpg",
+     "src": "files/slides/fa-renal/47.webp",
      "lec": "Acute kidney injury",
      "n": 46
     },
     {
-     "src": "files/slides/fa-renal/48.jpg",
+     "src": "files/slides/fa-renal/48.webp",
      "lec": "Acute kidney injury",
      "n": 47
     }
@@ -19341,7 +19341,7 @@ SINA.lectures["fa-renal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-renal/57.jpg",
+     "src": "files/slides/fa-renal/57.webp",
      "lec": "Acute kidney injury",
      "n": 56
     }
@@ -19389,7 +19389,7 @@ SINA.lectures["fa-renal"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-renal/45.jpg",
+     "src": "files/slides/fa-renal/45.webp",
      "lec": "Acute kidney injury",
      "n": 45
     }
@@ -19428,7 +19428,7 @@ SINA.lectures["fa-renal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-renal/47.jpg",
+     "src": "files/slides/fa-renal/47.webp",
      "lec": "Acute kidney injury",
      "n": 46
     }
@@ -19469,7 +19469,7 @@ SINA.lectures["fa-renal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-renal/48.jpg",
+     "src": "files/slides/fa-renal/48.webp",
      "lec": "Acute kidney injury",
      "n": 47
     }
@@ -19505,7 +19505,7 @@ SINA.lectures["fa-renal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-renal/48.jpg",
+     "src": "files/slides/fa-renal/48.webp",
      "lec": "Acute kidney injury",
      "n": 47
     }
@@ -19545,7 +19545,7 @@ SINA.lectures["fa-renal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-renal/48.jpg",
+     "src": "files/slides/fa-renal/48.webp",
      "lec": "Acute kidney injury",
      "n": 47
     }
@@ -19581,7 +19581,7 @@ SINA.lectures["fa-renal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-renal/40.jpg",
+     "src": "files/slides/fa-renal/40.webp",
      "lec": "Acute kidney injury",
      "n": 40
     }
@@ -19592,7 +19592,7 @@ SINA.lectures["fa-renal"] = {
    "q": "Which pairings of AKI type and treatment are correct?",
    "slides": [
     {
-     "src": "files/slides/fa-renal/52.jpg",
+     "src": "files/slides/fa-renal/52.webp",
      "lec": "Renal function: acute kidney injury",
      "n": 52
     }
@@ -19632,7 +19632,7 @@ SINA.lectures["fa-renal"] = {
    "q": "The cornerstones of AKI therapy include:",
    "slides": [
     {
-     "src": "files/slides/fa-renal/50.jpg",
+     "src": "files/slides/fa-renal/50.webp",
      "lec": "Renal function: acute kidney injury",
      "n": 50
     }
@@ -19697,7 +19697,7 @@ SINA.lectures["fa-renal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-renal/51.jpg",
+     "src": "files/slides/fa-renal/51.webp",
      "lec": "Acute kidney injury",
      "n": 50
     }
@@ -19733,7 +19733,7 @@ SINA.lectures["fa-renal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-renal/51.jpg",
+     "src": "files/slides/fa-renal/51.webp",
      "lec": "Acute kidney injury",
      "n": 50
     }
@@ -19773,7 +19773,7 @@ SINA.lectures["fa-renal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-renal/53.jpg",
+     "src": "files/slides/fa-renal/53.webp",
      "lec": "Acute kidney injury",
      "n": 52
     }
@@ -19813,7 +19813,7 @@ SINA.lectures["fa-renal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-renal/54.jpg",
+     "src": "files/slides/fa-renal/54.webp",
      "lec": "Acute kidney injury",
      "n": 53
     }
@@ -19853,12 +19853,12 @@ SINA.lectures["fa-renal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-renal/54.jpg",
+     "src": "files/slides/fa-renal/54.webp",
      "lec": "Acute kidney injury",
      "n": 53
     },
     {
-     "src": "files/slides/fa-renal/56.jpg",
+     "src": "files/slides/fa-renal/56.webp",
      "lec": "Acute kidney injury",
      "n": 55
     }
@@ -19894,7 +19894,7 @@ SINA.lectures["fa-renal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-renal/56.jpg",
+     "src": "files/slides/fa-renal/56.webp",
      "lec": "Acute kidney injury",
      "n": 55
     }
@@ -19905,7 +19905,7 @@ SINA.lectures["fa-renal"] = {
    "q": "To prevent ischaemic AKI in critically ill and high-risk patients:",
    "slides": [
     {
-     "src": "files/slides/fa-renal/58.jpg",
+     "src": "files/slides/fa-renal/58.webp",
      "lec": "Renal function: acute kidney injury",
      "n": 58
     }
@@ -20062,7 +20062,7 @@ SINA.lectures["fa-renal"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-renal/15.jpg",
+     "src": "files/slides/fa-renal/15.webp",
      "lec": "Renal function: acute kidney injury",
      "n": 15
     }
@@ -20099,7 +20099,7 @@ SINA.lectures["fa-renal"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-renal/14.jpg",
+     "src": "files/slides/fa-renal/14.webp",
      "lec": "Renal function: acute kidney injury",
      "n": 14
     }
@@ -20139,12 +20139,12 @@ SINA.lectures["fa-renal"] = {
    "q": "A 45-year-old woman gave one of her kidneys to her brother years ago. She now has sudden severe flank pain, has passed almost no urine for 18 hours, and her creatinine has tripled. Ultrasound shows a stone blocking the ureter of her remaining kidney. A student says that one blocked ureter cannot cause AKI. What is right?",
    "slides": [
     {
-     "src": "files/slides/fa-renal/38.jpg",
+     "src": "files/slides/fa-renal/38.webp",
      "lec": "Renal function: acute kidney injury",
      "n": 38
     },
     {
-     "src": "files/slides/fa-renal/52.jpg",
+     "src": "files/slides/fa-renal/52.webp",
      "lec": "Renal function: acute kidney injury",
      "n": 52
     }
@@ -20205,12 +20205,12 @@ SINA.lectures["fa-renal"] = {
    "q": "A 68-year-old man had severe diarrhoea for 4 days and arrived with a blood pressure of 75/40 mmHg. After 24 hours of fluid resuscitation his blood pressure is 130/75 mmHg and his neck veins are normal, but he is still oliguric and his creatinine keeps rising. What best explains this?",
    "slides": [
     {
-     "src": "files/slides/fa-renal/32.jpg",
+     "src": "files/slides/fa-renal/32.webp",
      "lec": "Renal function: acute kidney injury",
      "n": 32
     },
     {
-     "src": "files/slides/fa-renal/34.jpg",
+     "src": "files/slides/fa-renal/34.webp",
      "lec": "Renal function: acute kidney injury",
      "n": 34
     }
@@ -20271,12 +20271,12 @@ SINA.lectures["fa-renal"] = {
    "q": "On day 5 of an AKI, a 60-year-old has chest pain and a pericardial rub from uraemic pericarditis. His ankle oedema is going down well on a diuretic. His creatinine has doubled since admission, his blood gas shows a severe metabolic acidosis with a pH of 7.05, and he passed 350 mL of urine yesterday. Which findings are indications for renal replacement therapy?",
    "slides": [
     {
-     "src": "files/slides/fa-renal/53.jpg",
+     "src": "files/slides/fa-renal/53.webp",
      "lec": "Renal function: acute kidney injury",
      "n": 53
     },
     {
-     "src": "files/slides/fa-renal/56.jpg",
+     "src": "files/slides/fa-renal/56.webp",
      "lec": "Renal function: acute kidney injury",
      "n": 56
     }
@@ -20344,12 +20344,12 @@ SINA.lectures["fa-renal"] = {
    "q": "A 60 kg woman has AKI after a week of vomiting. She has dry mucous membranes, cool hands, an orthostatic fall in blood pressure and no oedema. She passed 108 mL of urine in the last 6 hours, and she has been taking ibuprofen for back pain. Which proposed order would harm her?",
    "slides": [
     {
-     "src": "files/slides/fa-renal/51.jpg",
+     "src": "files/slides/fa-renal/51.webp",
      "lec": "Renal function: acute kidney injury",
      "n": 51
     },
     {
-     "src": "files/slides/fa-renal/47.jpg",
+     "src": "files/slides/fa-renal/47.webp",
      "lec": "Renal function: acute kidney injury",
      "n": 47
     }
@@ -20884,7 +20884,7 @@ SINA.lectures["fa-endocrine"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/02.jpg",
+     "src": "files/slides/fa-endocrine/02.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 2
     }
@@ -20919,7 +20919,7 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/06.jpg",
+     "src": "files/slides/fa-endocrine/06.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 6
     }
@@ -20960,7 +20960,7 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/11.jpg",
+     "src": "files/slides/fa-endocrine/11.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 11
     }
@@ -20996,7 +20996,7 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/11.jpg",
+     "src": "files/slides/fa-endocrine/11.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 11
     }
@@ -21037,12 +21037,12 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/17.jpg",
+     "src": "files/slides/fa-endocrine/17.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 17
     },
     {
-     "src": "files/slides/fa-endocrine/18.jpg",
+     "src": "files/slides/fa-endocrine/18.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 18
     }
@@ -21078,7 +21078,7 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/18.jpg",
+     "src": "files/slides/fa-endocrine/18.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 18
     }
@@ -21114,7 +21114,7 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/19.jpg",
+     "src": "files/slides/fa-endocrine/19.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 19
     }
@@ -21125,12 +21125,12 @@ SINA.lectures["fa-endocrine"] = {
    "q": "Which are listed causes of chronic adrenal insufficiency?",
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/20.jpg",
+     "src": "files/slides/fa-endocrine/20.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 20
     },
     {
-     "src": "files/slides/fa-endocrine/21.jpg",
+     "src": "files/slides/fa-endocrine/21.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 21
     }
@@ -21201,7 +21201,7 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/21.jpg",
+     "src": "files/slides/fa-endocrine/21.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 21
     }
@@ -21237,7 +21237,7 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/21.jpg",
+     "src": "files/slides/fa-endocrine/21.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 21
     }
@@ -21273,7 +21273,7 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/22.jpg",
+     "src": "files/slides/fa-endocrine/22.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 22
     }
@@ -21308,7 +21308,7 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/22.jpg",
+     "src": "files/slides/fa-endocrine/22.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 22
     }
@@ -21350,7 +21350,7 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/23.jpg",
+     "src": "files/slides/fa-endocrine/23.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 23
     }
@@ -21391,17 +21391,17 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/22.jpg",
+     "src": "files/slides/fa-endocrine/22.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 22
     },
     {
-     "src": "files/slides/fa-endocrine/23.jpg",
+     "src": "files/slides/fa-endocrine/23.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 23
     },
     {
-     "src": "files/slides/fa-endocrine/24.jpg",
+     "src": "files/slides/fa-endocrine/24.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 24
     }
@@ -21437,7 +21437,7 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/24.jpg",
+     "src": "files/slides/fa-endocrine/24.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 24
     }
@@ -21472,7 +21472,7 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/25.jpg",
+     "src": "files/slides/fa-endocrine/25.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 25
     }
@@ -21519,7 +21519,7 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/27.jpg",
+     "src": "files/slides/fa-endocrine/27.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 27
     }
@@ -21530,7 +21530,7 @@ SINA.lectures["fa-endocrine"] = {
    "q": "Which effects of insulin on lipid metabolism are correct?",
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/29.jpg",
+     "src": "files/slides/fa-endocrine/29.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 29
     }
@@ -21601,7 +21601,7 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/30.jpg",
+     "src": "files/slides/fa-endocrine/30.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 30
     }
@@ -21642,7 +21642,7 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/31.jpg",
+     "src": "files/slides/fa-endocrine/31.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 31
     }
@@ -21683,7 +21683,7 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/32.jpg",
+     "src": "files/slides/fa-endocrine/32.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 32
     }
@@ -21723,7 +21723,7 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/32.jpg",
+     "src": "files/slides/fa-endocrine/32.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 32
     }
@@ -21764,7 +21764,7 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/35.jpg",
+     "src": "files/slides/fa-endocrine/35.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 35
     }
@@ -21800,12 +21800,12 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/31.jpg",
+     "src": "files/slides/fa-endocrine/31.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 31
     },
     {
-     "src": "files/slides/fa-endocrine/35.jpg",
+     "src": "files/slides/fa-endocrine/35.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 35
     }
@@ -21848,7 +21848,7 @@ SINA.lectures["fa-endocrine"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/37.jpg",
+     "src": "files/slides/fa-endocrine/37.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 37
     }
@@ -21858,7 +21858,7 @@ SINA.lectures["fa-endocrine"] = {
    "q": "Which are listed causes of thyrotoxicosis?",
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/38.jpg",
+     "src": "files/slides/fa-endocrine/38.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 38
     }
@@ -21929,7 +21929,7 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/40.jpg",
+     "src": "files/slides/fa-endocrine/40.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 40
     }
@@ -21940,7 +21940,7 @@ SINA.lectures["fa-endocrine"] = {
    "q": "Which vital signs fit the classic presentation of thyroid storm?",
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/41.jpg",
+     "src": "files/slides/fa-endocrine/41.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 41
     }
@@ -21976,7 +21976,7 @@ SINA.lectures["fa-endocrine"] = {
    "q": "Which findings belong to the critical presentation of thyroid storm?",
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/41.jpg",
+     "src": "files/slides/fa-endocrine/41.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 41
     }
@@ -22046,7 +22046,7 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/42.jpg",
+     "src": "files/slides/fa-endocrine/42.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 42
     }
@@ -22087,7 +22087,7 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/42.jpg",
+     "src": "files/slides/fa-endocrine/42.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 42
     }
@@ -22127,17 +22127,17 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/25.jpg",
+     "src": "files/slides/fa-endocrine/25.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 25
     },
     {
-     "src": "files/slides/fa-endocrine/35.jpg",
+     "src": "files/slides/fa-endocrine/35.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 35
     },
     {
-     "src": "files/slides/fa-endocrine/42.jpg",
+     "src": "files/slides/fa-endocrine/42.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 42
     }
@@ -22177,7 +22177,7 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/17.jpg",
+     "src": "files/slides/fa-endocrine/17.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 17
     }
@@ -22222,7 +22222,7 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/25.jpg",
+     "src": "files/slides/fa-endocrine/25.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 25
     }
@@ -22267,7 +22267,7 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/31.jpg",
+     "src": "files/slides/fa-endocrine/31.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 31
     }
@@ -22318,7 +22318,7 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/28.jpg",
+     "src": "files/slides/fa-endocrine/28.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 28
     }
@@ -22363,12 +22363,12 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/11.jpg",
+     "src": "files/slides/fa-endocrine/11.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 11
     },
     {
-     "src": "files/slides/fa-endocrine/18.jpg",
+     "src": "files/slides/fa-endocrine/18.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 18
     }
@@ -22413,7 +22413,7 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/21.jpg",
+     "src": "files/slides/fa-endocrine/21.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 21
     }
@@ -22458,7 +22458,7 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/24.jpg",
+     "src": "files/slides/fa-endocrine/24.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 24
     }
@@ -22503,12 +22503,12 @@ SINA.lectures["fa-endocrine"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/22.jpg",
+     "src": "files/slides/fa-endocrine/22.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 22
     },
     {
-     "src": "files/slides/fa-endocrine/23.jpg",
+     "src": "files/slides/fa-endocrine/23.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 23
     }
@@ -22611,7 +22611,7 @@ SINA.lectures["fa-endocrine"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/31.jpg",
+     "src": "files/slides/fa-endocrine/31.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 31
     }
@@ -22678,7 +22678,7 @@ SINA.lectures["fa-endocrine"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/25.jpg",
+     "src": "files/slides/fa-endocrine/25.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 25
     }
@@ -22748,12 +22748,12 @@ SINA.lectures["fa-endocrine"] = {
    "q": "A 58-year-old woman has taken prednisone 10 mg a day for 8 months for arthritis. After 2 days of vomiting she is confused, with a blood pressure of 72/40 mmHg despite 3 litres of saline and a rising dose of noradrenaline, and a heart rate of 84. Her sodium is 127 mmol/L and her glucose 3.0 mmol/L. Blood cultures are taken and antibiotics started. What is the next step?",
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/25.jpg",
+     "src": "files/slides/fa-endocrine/25.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 25
     },
     {
-     "src": "files/slides/fa-endocrine/22.jpg",
+     "src": "files/slides/fa-endocrine/22.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 22
     }
@@ -22814,12 +22814,12 @@ SINA.lectures["fa-endocrine"] = {
    "q": "A 19-year-old with type 1 diabetes has polyuria, vomiting and deep, sighing breaths. His glucose is 30 mmol/L, his urine ketones are strongly positive, and his serum potassium is 3.2 mmol/L before any treatment. A colleague wants to start intravenous insulin straight away. What does the potassium tell you?",
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/31.jpg",
+     "src": "files/slides/fa-endocrine/31.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 31
     },
     {
-     "src": "files/slides/fa-endocrine/35.jpg",
+     "src": "files/slides/fa-endocrine/35.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 35
     }
@@ -22880,12 +22880,12 @@ SINA.lectures["fa-endocrine"] = {
    "q": "A 40-year-old woman with Graves disease is brought in a day after a car crash in which she hurt her neck. She is agitated and confused, at 40.8 °C, in atrial fibrillation at 160 a minute. Which belong to her management?",
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/42.jpg",
+     "src": "files/slides/fa-endocrine/42.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 42
     },
     {
-     "src": "files/slides/fa-endocrine/40.jpg",
+     "src": "files/slides/fa-endocrine/40.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 40
     }
@@ -22954,12 +22954,12 @@ SINA.lectures["fa-endocrine"] = {
    "q": "A 30-year-old woman is brought in with vomiting, abdominal pain, confusion and a blood pressure of 80/50 mmHg. Her serum potassium is 5.9 mmol/L. The team is weighing adrenal crisis against diabetic ketoacidosis. Which single result would point most clearly to adrenal crisis?",
    "slides": [
     {
-     "src": "files/slides/fa-endocrine/24.jpg",
+     "src": "files/slides/fa-endocrine/24.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 24
     },
     {
-     "src": "files/slides/fa-endocrine/31.jpg",
+     "src": "files/slides/fa-endocrine/31.webp",
      "lec": "Endocrine function: endocrine crises",
      "n": 31
     }
@@ -23549,7 +23549,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/44.jpg",
+     "src": "files/slides/fa-immune/44.webp",
      "lec": "Immune function",
      "n": 44
     }
@@ -23590,7 +23590,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/24.jpg",
+     "src": "files/slides/fa-immune/24.webp",
      "lec": "Immune function",
      "n": 24
     }
@@ -23630,7 +23630,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/10.jpg",
+     "src": "files/slides/fa-immune/10.webp",
      "lec": "Immune function",
      "n": 10
     }
@@ -23666,7 +23666,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/10.jpg",
+     "src": "files/slides/fa-immune/10.webp",
      "lec": "Immune function",
      "n": 10
     }
@@ -23706,7 +23706,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/10.jpg",
+     "src": "files/slides/fa-immune/10.webp",
      "lec": "Immune function",
      "n": 10
     }
@@ -23746,7 +23746,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/11.jpg",
+     "src": "files/slides/fa-immune/11.webp",
      "lec": "Immune function",
      "n": 11
     }
@@ -23787,7 +23787,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/12.jpg",
+     "src": "files/slides/fa-immune/12.webp",
      "lec": "Immune function",
      "n": 12
     }
@@ -23823,7 +23823,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/14.jpg",
+     "src": "files/slides/fa-immune/14.webp",
      "lec": "Immune function",
      "n": 14
     }
@@ -23864,7 +23864,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/14.jpg",
+     "src": "files/slides/fa-immune/14.webp",
      "lec": "Immune function",
      "n": 14
     }
@@ -23904,7 +23904,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/15.jpg",
+     "src": "files/slides/fa-immune/15.webp",
      "lec": "Immune function",
      "n": 15
     }
@@ -23944,7 +23944,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/24.jpg",
+     "src": "files/slides/fa-immune/24.webp",
      "lec": "Immune function",
      "n": 24
     }
@@ -23980,7 +23980,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/24.jpg",
+     "src": "files/slides/fa-immune/24.webp",
      "lec": "Immune function",
      "n": 24
     }
@@ -24020,7 +24020,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/28.jpg",
+     "src": "files/slides/fa-immune/28.webp",
      "lec": "Immune function",
      "n": 28
     }
@@ -24060,7 +24060,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/28.jpg",
+     "src": "files/slides/fa-immune/28.webp",
      "lec": "Immune function",
      "n": 28
     }
@@ -24101,7 +24101,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/29.jpg",
+     "src": "files/slides/fa-immune/29.webp",
      "lec": "Immune function",
      "n": 29
     }
@@ -24137,7 +24137,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/30.jpg",
+     "src": "files/slides/fa-immune/30.webp",
      "lec": "Immune function",
      "n": 30
     }
@@ -24178,7 +24178,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/30.jpg",
+     "src": "files/slides/fa-immune/30.webp",
      "lec": "Immune function",
      "n": 30
     }
@@ -24218,7 +24218,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/30.jpg",
+     "src": "files/slides/fa-immune/30.webp",
      "lec": "Immune function",
      "n": 30
     }
@@ -24258,7 +24258,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/30.jpg",
+     "src": "files/slides/fa-immune/30.webp",
      "lec": "Immune function",
      "n": 30
     }
@@ -24298,7 +24298,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/31.jpg",
+     "src": "files/slides/fa-immune/31.webp",
      "lec": "Immune function",
      "n": 31
     }
@@ -24334,7 +24334,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/31.jpg",
+     "src": "files/slides/fa-immune/31.webp",
      "lec": "Immune function",
      "n": 31
     }
@@ -24375,7 +24375,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/32.jpg",
+     "src": "files/slides/fa-immune/32.webp",
      "lec": "Immune function",
      "n": 32
     }
@@ -24415,7 +24415,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/32.jpg",
+     "src": "files/slides/fa-immune/32.webp",
      "lec": "Immune function",
      "n": 32
     }
@@ -24451,7 +24451,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/33.jpg",
+     "src": "files/slides/fa-immune/33.webp",
      "lec": "Immune function",
      "n": 33
     }
@@ -24487,7 +24487,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/34.jpg",
+     "src": "files/slides/fa-immune/34.webp",
      "lec": "Immune function",
      "n": 34
     }
@@ -24528,7 +24528,7 @@ SINA.lectures["fa-immune"] = {
    "multi": true,
    "slides": [
     {
-     "src": "files/slides/fa-immune/35.jpg",
+     "src": "files/slides/fa-immune/35.webp",
      "lec": "Immune function",
      "n": 35
     }
@@ -24569,7 +24569,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/35.jpg",
+     "src": "files/slides/fa-immune/35.webp",
      "lec": "Immune function",
      "n": 35
     }
@@ -24620,7 +24620,7 @@ SINA.lectures["fa-immune"] = {
    },
    "slides": [
     {
-     "src": "files/slides/fa-immune/35.jpg",
+     "src": "files/slides/fa-immune/35.webp",
      "lec": "Immune function",
      "n": 35
     }
@@ -24661,7 +24661,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/37.jpg",
+     "src": "files/slides/fa-immune/37.webp",
      "lec": "Immune function",
      "n": 37
     }
@@ -24706,7 +24706,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/36.jpg",
+     "src": "files/slides/fa-immune/36.webp",
      "lec": "Immune function",
      "n": 36
     }
@@ -24746,7 +24746,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/38.jpg",
+     "src": "files/slides/fa-immune/38.webp",
      "lec": "Immune function",
      "n": 38
     }
@@ -24791,7 +24791,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/39.jpg",
+     "src": "files/slides/fa-immune/39.webp",
      "lec": "Immune function",
      "n": 39
     }
@@ -24832,7 +24832,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/39.jpg",
+     "src": "files/slides/fa-immune/39.webp",
      "lec": "Immune function",
      "n": 39
     }
@@ -24872,7 +24872,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/40.jpg",
+     "src": "files/slides/fa-immune/40.webp",
      "lec": "Immune function",
      "n": 40
     }
@@ -24908,7 +24908,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/40.jpg",
+     "src": "files/slides/fa-immune/40.webp",
      "lec": "Immune function",
      "n": 40
     }
@@ -24948,7 +24948,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/41.jpg",
+     "src": "files/slides/fa-immune/41.webp",
      "lec": "Immune function",
      "n": 41
     }
@@ -24984,7 +24984,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/42.jpg",
+     "src": "files/slides/fa-immune/42.webp",
      "lec": "Immune function",
      "n": 42
     }
@@ -25024,7 +25024,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/42.jpg",
+     "src": "files/slides/fa-immune/42.webp",
      "lec": "Immune function",
      "n": 42
     }
@@ -25064,7 +25064,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/43.jpg",
+     "src": "files/slides/fa-immune/43.webp",
      "lec": "Immune function",
      "n": 43
     }
@@ -25105,7 +25105,7 @@ SINA.lectures["fa-immune"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-immune/43.jpg",
+     "src": "files/slides/fa-immune/43.webp",
      "lec": "Immune function",
      "n": 43
     }
@@ -25406,7 +25406,7 @@ SINA.lectures["fa-immune"] = {
    },
    "slides": [
     {
-     "src": "files/slides/fa-immune/35.jpg",
+     "src": "files/slides/fa-immune/35.webp",
      "lec": "Immune function",
      "n": 35
     }
@@ -25475,7 +25475,7 @@ SINA.lectures["fa-immune"] = {
    },
    "slides": [
     {
-     "src": "files/slides/fa-immune/34.jpg",
+     "src": "files/slides/fa-immune/34.webp",
      "lec": "Immune function",
      "n": 34
     }
@@ -25536,7 +25536,7 @@ SINA.lectures["fa-immune"] = {
    },
    "slides": [
     {
-     "src": "files/slides/fa-immune/42.jpg",
+     "src": "files/slides/fa-immune/42.webp",
      "lec": "Immune function",
      "n": 42
     }
@@ -25597,7 +25597,7 @@ SINA.lectures["fa-immune"] = {
    },
    "slides": [
     {
-     "src": "files/slides/fa-immune/31.jpg",
+     "src": "files/slides/fa-immune/31.webp",
      "lec": "Immune function",
      "n": 31
     }
@@ -26091,7 +26091,7 @@ SINA.lectures["fa-digestive"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-digestive/08.jpg",
+     "src": "files/slides/fa-digestive/08.webp",
      "lec": "Digestive and nutrition",
      "n": 8
     }
@@ -26126,7 +26126,7 @@ SINA.lectures["fa-digestive"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-digestive/12.jpg",
+     "src": "files/slides/fa-digestive/12.webp",
      "lec": "Digestive and nutrition",
      "n": 12
     }
@@ -26167,7 +26167,7 @@ SINA.lectures["fa-digestive"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-digestive/12.jpg",
+     "src": "files/slides/fa-digestive/12.webp",
      "lec": "Digestive and nutrition",
      "n": 12
     }
@@ -26203,7 +26203,7 @@ SINA.lectures["fa-digestive"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-digestive/12.jpg",
+     "src": "files/slides/fa-digestive/12.webp",
      "lec": "Digestive and nutrition",
      "n": 12
     }
@@ -26245,7 +26245,7 @@ SINA.lectures["fa-digestive"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-digestive/48.jpg",
+     "src": "files/slides/fa-digestive/48.webp",
      "lec": "Digestive and nutrition function",
      "n": 48
     }
@@ -26285,7 +26285,7 @@ SINA.lectures["fa-digestive"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-digestive/15.jpg",
+     "src": "files/slides/fa-digestive/15.webp",
      "lec": "Digestive and nutrition",
      "n": 15
     }
@@ -26296,7 +26296,7 @@ SINA.lectures["fa-digestive"] = {
    "q": "Which are metabolic functions of the liver?",
    "slides": [
     {
-     "src": "files/slides/fa-digestive/18.jpg",
+     "src": "files/slides/fa-digestive/18.webp",
      "lec": "Digestive and nutrition function",
      "n": 18
     }
@@ -26362,7 +26362,7 @@ SINA.lectures["fa-digestive"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-digestive/19.jpg",
+     "src": "files/slides/fa-digestive/19.webp",
      "lec": "Digestive and nutrition",
      "n": 19
     }
@@ -26398,12 +26398,12 @@ SINA.lectures["fa-digestive"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-digestive/03.jpg",
+     "src": "files/slides/fa-digestive/03.webp",
      "lec": "Digestive and nutrition",
      "n": 3
     },
     {
-     "src": "files/slides/fa-digestive/21.jpg",
+     "src": "files/slides/fa-digestive/21.webp",
      "lec": "Digestive and nutrition",
      "n": 21
     }
@@ -26444,7 +26444,7 @@ SINA.lectures["fa-digestive"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-digestive/20.jpg",
+     "src": "files/slides/fa-digestive/20.webp",
      "lec": "Digestive and nutrition",
      "n": 20
     }
@@ -26485,7 +26485,7 @@ SINA.lectures["fa-digestive"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-digestive/21.jpg",
+     "src": "files/slides/fa-digestive/21.webp",
      "lec": "Digestive and nutrition",
      "n": 21
     }
@@ -26521,7 +26521,7 @@ SINA.lectures["fa-digestive"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-digestive/22.jpg",
+     "src": "files/slides/fa-digestive/22.webp",
      "lec": "Digestive and nutrition",
      "n": 22
     }
@@ -26557,7 +26557,7 @@ SINA.lectures["fa-digestive"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-digestive/22.jpg",
+     "src": "files/slides/fa-digestive/22.webp",
      "lec": "Digestive and nutrition",
      "n": 22
     }
@@ -26598,7 +26598,7 @@ SINA.lectures["fa-digestive"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-digestive/22.jpg",
+     "src": "files/slides/fa-digestive/22.webp",
      "lec": "Digestive and nutrition",
      "n": 22
     }
@@ -26609,7 +26609,7 @@ SINA.lectures["fa-digestive"] = {
    "q": "Which are indications for upper GI endoscopy?",
    "slides": [
     {
-     "src": "files/slides/fa-digestive/23.jpg",
+     "src": "files/slides/fa-digestive/23.webp",
      "lec": "Digestive and nutrition function",
      "n": 23
     }
@@ -26682,7 +26682,7 @@ SINA.lectures["fa-digestive"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-digestive/24.jpg",
+     "src": "files/slides/fa-digestive/24.webp",
      "lec": "Digestive and nutrition",
      "n": 24
     }
@@ -26722,7 +26722,7 @@ SINA.lectures["fa-digestive"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-digestive/26.jpg",
+     "src": "files/slides/fa-digestive/26.webp",
      "lec": "Digestive and nutrition",
      "n": 26
     }
@@ -26758,7 +26758,7 @@ SINA.lectures["fa-digestive"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-digestive/29.jpg",
+     "src": "files/slides/fa-digestive/29.webp",
      "lec": "Digestive and nutrition",
      "n": 29
     }
@@ -26799,7 +26799,7 @@ SINA.lectures["fa-digestive"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-digestive/29.jpg",
+     "src": "files/slides/fa-digestive/29.webp",
      "lec": "Digestive and nutrition",
      "n": 29
     }
@@ -26835,7 +26835,7 @@ SINA.lectures["fa-digestive"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-digestive/31.jpg",
+     "src": "files/slides/fa-digestive/31.webp",
      "lec": "Digestive and nutrition",
      "n": 31
     }
@@ -26871,7 +26871,7 @@ SINA.lectures["fa-digestive"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-digestive/32.jpg",
+     "src": "files/slides/fa-digestive/32.webp",
      "lec": "Digestive and nutrition",
      "n": 32
     }
@@ -26912,7 +26912,7 @@ SINA.lectures["fa-digestive"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-digestive/34.jpg",
+     "src": "files/slides/fa-digestive/34.webp",
      "lec": "Digestive and nutrition",
      "n": 34
     }
@@ -26953,7 +26953,7 @@ SINA.lectures["fa-digestive"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-digestive/35.jpg",
+     "src": "files/slides/fa-digestive/35.webp",
      "lec": "Digestive and nutrition",
      "n": 35
     }
@@ -26989,7 +26989,7 @@ SINA.lectures["fa-digestive"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-digestive/35.jpg",
+     "src": "files/slides/fa-digestive/35.webp",
      "lec": "Digestive and nutrition",
      "n": 35
     }
@@ -27025,7 +27025,7 @@ SINA.lectures["fa-digestive"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-digestive/36.jpg",
+     "src": "files/slides/fa-digestive/36.webp",
      "lec": "Digestive and nutrition",
      "n": 36
     }
@@ -27036,7 +27036,7 @@ SINA.lectures["fa-digestive"] = {
    "q": "Where does an untreated superior mesenteric artery occlusion lead?",
    "slides": [
     {
-     "src": "files/slides/fa-digestive/37.jpg",
+     "src": "files/slides/fa-digestive/37.webp",
      "lec": "Digestive and nutrition function",
      "n": 37
     }
@@ -27102,7 +27102,7 @@ SINA.lectures["fa-digestive"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-digestive/39.jpg",
+     "src": "files/slides/fa-digestive/39.webp",
      "lec": "Digestive and nutrition",
      "n": 39
     }
@@ -27138,7 +27138,7 @@ SINA.lectures["fa-digestive"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-digestive/41.jpg",
+     "src": "files/slides/fa-digestive/41.webp",
      "lec": "Digestive and nutrition",
      "n": 41
     }
@@ -27179,7 +27179,7 @@ SINA.lectures["fa-digestive"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-digestive/41.jpg",
+     "src": "files/slides/fa-digestive/41.webp",
      "lec": "Digestive and nutrition",
      "n": 41
     }
@@ -27215,7 +27215,7 @@ SINA.lectures["fa-digestive"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-digestive/43.jpg",
+     "src": "files/slides/fa-digestive/43.webp",
      "lec": "Digestive and nutrition",
      "n": 43
     }
@@ -27226,12 +27226,12 @@ SINA.lectures["fa-digestive"] = {
    "q": "Which features do acute liver failure, mesenteric ischaemia and acute pancreatitis share?",
    "slides": [
     {
-     "src": "files/slides/fa-digestive/37.jpg",
+     "src": "files/slides/fa-digestive/37.webp",
      "lec": "Digestive and nutrition function",
      "n": 37
     },
     {
-     "src": "files/slides/fa-digestive/43.jpg",
+     "src": "files/slides/fa-digestive/43.webp",
      "lec": "Digestive and nutrition function",
      "n": 43
     }
@@ -27273,7 +27273,7 @@ SINA.lectures["fa-digestive"] = {
    "q": "What does supportive care in these emergencies include?",
    "slides": [
     {
-     "src": "files/slides/fa-digestive/44.jpg",
+     "src": "files/slides/fa-digestive/44.webp",
      "lec": "Digestive and nutrition function",
      "n": 44
     }
@@ -27314,7 +27314,7 @@ SINA.lectures["fa-digestive"] = {
    "q": "Which are goals of treating acute mesenteric ischaemia?",
    "slides": [
     {
-     "src": "files/slides/fa-digestive/46.jpg",
+     "src": "files/slides/fa-digestive/46.webp",
      "lec": "Digestive and nutrition function",
      "n": 46
     }
@@ -27355,7 +27355,7 @@ SINA.lectures["fa-digestive"] = {
    "q": "CT angiography shows an occluded superior mesenteric artery and the bowel is not yet necrotic. Which treatment does the lecture favour?",
    "slides": [
     {
-     "src": "files/slides/fa-digestive/46.jpg",
+     "src": "files/slides/fa-digestive/46.webp",
      "lec": "Digestive and nutrition function",
      "n": 46
     }
@@ -27420,7 +27420,7 @@ SINA.lectures["fa-digestive"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-digestive/45.jpg",
+     "src": "files/slides/fa-digestive/45.webp",
      "lec": "Digestive and nutrition",
      "n": 45
     }
@@ -27472,7 +27472,7 @@ SINA.lectures["fa-digestive"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-digestive/29.jpg",
+     "src": "files/slides/fa-digestive/29.webp",
      "lec": "Digestive and nutrition",
      "n": 29
     }
@@ -27518,17 +27518,17 @@ SINA.lectures["fa-digestive"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-digestive/30.jpg",
+     "src": "files/slides/fa-digestive/30.webp",
      "lec": "Digestive and nutrition",
      "n": 30
     },
     {
-     "src": "files/slides/fa-digestive/31.jpg",
+     "src": "files/slides/fa-digestive/31.webp",
      "lec": "Digestive and nutrition",
      "n": 31
     },
     {
-     "src": "files/slides/fa-digestive/32.jpg",
+     "src": "files/slides/fa-digestive/32.webp",
      "lec": "Digestive and nutrition",
      "n": 32
     }
@@ -27579,12 +27579,12 @@ SINA.lectures["fa-digestive"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-digestive/43.jpg",
+     "src": "files/slides/fa-digestive/43.webp",
      "lec": "Digestive and nutrition",
      "n": 43
     },
     {
-     "src": "files/slides/fa-digestive/47.jpg",
+     "src": "files/slides/fa-digestive/47.webp",
      "lec": "Digestive and nutrition",
      "n": 47
     }
@@ -27629,12 +27629,12 @@ SINA.lectures["fa-digestive"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-digestive/29.jpg",
+     "src": "files/slides/fa-digestive/29.webp",
      "lec": "Digestive and nutrition",
      "n": 29
     },
     {
-     "src": "files/slides/fa-digestive/45.jpg",
+     "src": "files/slides/fa-digestive/45.webp",
      "lec": "Digestive and nutrition",
      "n": 45
     }
@@ -27679,12 +27679,12 @@ SINA.lectures["fa-digestive"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-digestive/20.jpg",
+     "src": "files/slides/fa-digestive/20.webp",
      "lec": "Digestive and nutrition",
      "n": 20
     },
     {
-     "src": "files/slides/fa-digestive/21.jpg",
+     "src": "files/slides/fa-digestive/21.webp",
      "lec": "Digestive and nutrition",
      "n": 21
     }
@@ -27729,7 +27729,7 @@ SINA.lectures["fa-digestive"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/fa-digestive/03.jpg",
+     "src": "files/slides/fa-digestive/03.webp",
      "lec": "Digestive and nutrition",
      "n": 3
     }
@@ -27772,7 +27772,7 @@ SINA.lectures["fa-digestive"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-digestive/12.jpg",
+     "src": "files/slides/fa-digestive/12.webp",
      "lec": "Digestive and nutrition function",
      "n": 12
     }
@@ -27809,7 +27809,7 @@ SINA.lectures["fa-digestive"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/fa-digestive/21.jpg",
+     "src": "files/slides/fa-digestive/21.webp",
      "lec": "Digestive and nutrition function",
      "n": 21
     }
@@ -27969,7 +27969,7 @@ SINA.lectures["fa-digestive"] = {
    "q": "A 45-year-old man who drinks heavily has had severe epigastric pain going through to his back for 6 days, and only now comes to hospital. His amylase is normal; his lipase is five times the upper limit. A junior says the normal amylase rules out pancreatitis. What is the right reading?",
    "slides": [
     {
-     "src": "files/slides/fa-digestive/22.jpg",
+     "src": "files/slides/fa-digestive/22.webp",
      "lec": "Digestive and nutrition function",
      "n": 22
     }
@@ -28030,7 +28030,7 @@ SINA.lectures["fa-digestive"] = {
    "q": "Two patients have drug-induced liver injury. Patient A has an ALT of 2,400 IU/L, a normal prothrombin time and a normal albumin, and is alert. Patient B has an ALT of 600 IU/L and a markedly prolonged prothrombin time, and is drowsy and confused. Who has the worse liver function, and why?",
    "slides": [
     {
-     "src": "files/slides/fa-digestive/21.jpg",
+     "src": "files/slides/fa-digestive/21.webp",
      "lec": "Digestive and nutrition function",
      "n": 21
     }
@@ -28091,12 +28091,12 @@ SINA.lectures["fa-digestive"] = {
    "q": "A 74-year-old man has had sudden, severe, crampy central abdominal pain for 3 hours. He is writhing, yet his abdomen is soft and only mildly tender, with no guarding. Which statements are right?",
    "slides": [
     {
-     "src": "files/slides/fa-digestive/35.jpg",
+     "src": "files/slides/fa-digestive/35.webp",
      "lec": "Digestive and nutrition function",
      "n": 35
     },
     {
-     "src": "files/slides/fa-digestive/39.jpg",
+     "src": "files/slides/fa-digestive/39.webp",
      "lec": "Digestive and nutrition function",
      "n": 39
     }
@@ -28165,12 +28165,12 @@ SINA.lectures["fa-digestive"] = {
    "q": "A 50-year-old woman has acute pancreatitis. She is jaundiced, ultrasound shows gallstones with a dilated common bile duct, and an MRCP confirms a stone stuck in the lower end of the duct. Supportive care has begun. Which procedure treats the cause?",
    "slides": [
     {
-     "src": "files/slides/fa-digestive/47.jpg",
+     "src": "files/slides/fa-digestive/47.webp",
      "lec": "Digestive and nutrition function",
      "n": 47
     },
     {
-     "src": "files/slides/fa-digestive/43.jpg",
+     "src": "files/slides/fa-digestive/43.webp",
      "lec": "Digestive and nutrition function",
      "n": 43
     }
@@ -28526,7 +28526,7 @@ SINA.lectures["fa-case-gi-bleeding"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/fa-case-gi-bleeding/05.jpg",
+     "src": "files/slides/fa-case-gi-bleeding/05.webp",
      "lec": "Case study: massive GI bleeding",
      "n": 5
     }
@@ -28556,7 +28556,7 @@ SINA.lectures["fa-case-gi-bleeding"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/fa-case-gi-bleeding/05.jpg",
+     "src": "files/slides/fa-case-gi-bleeding/05.webp",
      "lec": "Case study: massive GI bleeding",
      "n": 5
     }
@@ -28586,7 +28586,7 @@ SINA.lectures["fa-case-gi-bleeding"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/fa-case-gi-bleeding/09.jpg",
+     "src": "files/slides/fa-case-gi-bleeding/09.webp",
      "lec": "Case study: massive GI bleeding",
      "n": 9
     }
@@ -28616,7 +28616,7 @@ SINA.lectures["fa-case-gi-bleeding"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/fa-case-gi-bleeding/09.jpg",
+     "src": "files/slides/fa-case-gi-bleeding/09.webp",
      "lec": "Case study: massive GI bleeding",
      "n": 9
     }
@@ -28646,12 +28646,12 @@ SINA.lectures["fa-case-gi-bleeding"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/fa-case-gi-bleeding/09.jpg",
+     "src": "files/slides/fa-case-gi-bleeding/09.webp",
      "lec": "Case study: massive GI bleeding",
      "n": 9
     },
     {
-     "src": "files/slides/fa-case-gi-bleeding/29.jpg",
+     "src": "files/slides/fa-case-gi-bleeding/29.webp",
      "lec": "Case study: massive GI bleeding",
      "n": 29
     }
@@ -28681,7 +28681,7 @@ SINA.lectures["fa-case-gi-bleeding"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/fa-case-gi-bleeding/11.jpg",
+     "src": "files/slides/fa-case-gi-bleeding/11.webp",
      "lec": "Case study: massive GI bleeding",
      "n": 11
     }
@@ -28711,7 +28711,7 @@ SINA.lectures["fa-case-gi-bleeding"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/fa-case-gi-bleeding/11.jpg",
+     "src": "files/slides/fa-case-gi-bleeding/11.webp",
      "lec": "Case study: massive GI bleeding",
      "n": 11
     }
@@ -28741,7 +28741,7 @@ SINA.lectures["fa-case-gi-bleeding"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/fa-case-gi-bleeding/11.jpg",
+     "src": "files/slides/fa-case-gi-bleeding/11.webp",
      "lec": "Case study: massive GI bleeding",
      "n": 11
     }
@@ -28771,12 +28771,12 @@ SINA.lectures["fa-case-gi-bleeding"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/fa-case-gi-bleeding/14.jpg",
+     "src": "files/slides/fa-case-gi-bleeding/14.webp",
      "lec": "Case study: massive GI bleeding",
      "n": 14
     },
     {
-     "src": "files/slides/fa-case-gi-bleeding/17.jpg",
+     "src": "files/slides/fa-case-gi-bleeding/17.webp",
      "lec": "Case study: massive GI bleeding",
      "n": 17
     }
@@ -28806,12 +28806,12 @@ SINA.lectures["fa-case-gi-bleeding"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/fa-case-gi-bleeding/14.jpg",
+     "src": "files/slides/fa-case-gi-bleeding/14.webp",
      "lec": "Case study: massive GI bleeding",
      "n": 14
     },
     {
-     "src": "files/slides/fa-case-gi-bleeding/17.jpg",
+     "src": "files/slides/fa-case-gi-bleeding/17.webp",
      "lec": "Case study: massive GI bleeding",
      "n": 17
     }
@@ -28841,7 +28841,7 @@ SINA.lectures["fa-case-gi-bleeding"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/fa-case-gi-bleeding/17.jpg",
+     "src": "files/slides/fa-case-gi-bleeding/17.webp",
      "lec": "Case study: massive GI bleeding",
      "n": 17
     }
@@ -28871,12 +28871,12 @@ SINA.lectures["fa-case-gi-bleeding"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/fa-case-gi-bleeding/15.jpg",
+     "src": "files/slides/fa-case-gi-bleeding/15.webp",
      "lec": "Case study: massive GI bleeding",
      "n": 15
     },
     {
-     "src": "files/slides/fa-case-gi-bleeding/18.jpg",
+     "src": "files/slides/fa-case-gi-bleeding/18.webp",
      "lec": "Case study: massive GI bleeding",
      "n": 18
     }
@@ -28906,7 +28906,7 @@ SINA.lectures["fa-case-gi-bleeding"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/fa-case-gi-bleeding/16.jpg",
+     "src": "files/slides/fa-case-gi-bleeding/16.webp",
      "lec": "Case study: massive GI bleeding",
      "n": 16
     }
@@ -28936,7 +28936,7 @@ SINA.lectures["fa-case-gi-bleeding"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/fa-case-gi-bleeding/20.jpg",
+     "src": "files/slides/fa-case-gi-bleeding/20.webp",
      "lec": "Case study: massive GI bleeding",
      "n": 20
     }
@@ -28974,7 +28974,7 @@ SINA.lectures["fa-case-gi-bleeding"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/fa-case-gi-bleeding/20.jpg",
+     "src": "files/slides/fa-case-gi-bleeding/20.webp",
      "lec": "Case study: massive GI bleeding",
      "n": 20
     }
@@ -29004,7 +29004,7 @@ SINA.lectures["fa-case-gi-bleeding"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/fa-case-gi-bleeding/23.jpg",
+     "src": "files/slides/fa-case-gi-bleeding/23.webp",
      "lec": "Case study: massive GI bleeding",
      "n": 23
     }
@@ -29034,7 +29034,7 @@ SINA.lectures["fa-case-gi-bleeding"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/fa-case-gi-bleeding/23.jpg",
+     "src": "files/slides/fa-case-gi-bleeding/23.webp",
      "lec": "Case study: massive GI bleeding",
      "n": 23
     }
@@ -29064,7 +29064,7 @@ SINA.lectures["fa-case-gi-bleeding"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/fa-case-gi-bleeding/23.jpg",
+     "src": "files/slides/fa-case-gi-bleeding/23.webp",
      "lec": "Case study: massive GI bleeding",
      "n": 23
     }
@@ -29094,7 +29094,7 @@ SINA.lectures["fa-case-gi-bleeding"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/fa-case-gi-bleeding/25.jpg",
+     "src": "files/slides/fa-case-gi-bleeding/25.webp",
      "lec": "Case study: massive GI bleeding",
      "n": 25
     }
@@ -29124,7 +29124,7 @@ SINA.lectures["fa-case-gi-bleeding"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/fa-case-gi-bleeding/25.jpg",
+     "src": "files/slides/fa-case-gi-bleeding/25.webp",
      "lec": "Case study: massive GI bleeding",
      "n": 25
     }
@@ -29154,7 +29154,7 @@ SINA.lectures["fa-case-gi-bleeding"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/fa-case-gi-bleeding/25.jpg",
+     "src": "files/slides/fa-case-gi-bleeding/25.webp",
      "lec": "Case study: massive GI bleeding",
      "n": 25
     }
@@ -29184,7 +29184,7 @@ SINA.lectures["fa-case-gi-bleeding"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/fa-case-gi-bleeding/27.jpg",
+     "src": "files/slides/fa-case-gi-bleeding/27.webp",
      "lec": "Case study: massive GI bleeding",
      "n": 27
     }
@@ -29214,7 +29214,7 @@ SINA.lectures["fa-case-gi-bleeding"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/fa-case-gi-bleeding/27.jpg",
+     "src": "files/slides/fa-case-gi-bleeding/27.webp",
      "lec": "Case study: massive GI bleeding",
      "n": 27
     }
@@ -29244,7 +29244,7 @@ SINA.lectures["fa-case-gi-bleeding"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/fa-case-gi-bleeding/28.jpg",
+     "src": "files/slides/fa-case-gi-bleeding/28.webp",
      "lec": "Case study: massive GI bleeding",
      "n": 28
     }
@@ -29282,7 +29282,7 @@ SINA.lectures["fa-case-gi-bleeding"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/fa-case-gi-bleeding/28.jpg",
+     "src": "files/slides/fa-case-gi-bleeding/28.webp",
      "lec": "Case study: massive GI bleeding",
      "n": 28
     }
@@ -29428,7 +29428,7 @@ SINA.lectures["fa-case-dyspnea"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/fa-case-dyspnea/02.jpg",
+     "src": "files/slides/fa-case-dyspnea/02.webp",
      "lec": "Case studies: acute dyspnea",
      "n": 2
     }
@@ -29458,12 +29458,12 @@ SINA.lectures["fa-case-dyspnea"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/fa-case-dyspnea/07.jpg",
+     "src": "files/slides/fa-case-dyspnea/07.webp",
      "lec": "Case studies: acute dyspnea",
      "n": 7
     },
     {
-     "src": "files/slides/fa-case-dyspnea/09.jpg",
+     "src": "files/slides/fa-case-dyspnea/09.webp",
      "lec": "Case studies: acute dyspnea",
      "n": 9
     }
@@ -29501,7 +29501,7 @@ SINA.lectures["fa-case-dyspnea"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/fa-case-dyspnea/09.jpg",
+     "src": "files/slides/fa-case-dyspnea/09.webp",
      "lec": "Case studies: acute dyspnea",
      "n": 9
     }
@@ -29531,7 +29531,7 @@ SINA.lectures["fa-case-dyspnea"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/fa-case-dyspnea/13.jpg",
+     "src": "files/slides/fa-case-dyspnea/13.webp",
      "lec": "Case studies: acute dyspnea",
      "n": 13
     }
@@ -29561,7 +29561,7 @@ SINA.lectures["fa-case-dyspnea"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/fa-case-dyspnea/11.jpg",
+     "src": "files/slides/fa-case-dyspnea/11.webp",
      "lec": "Case studies: acute dyspnea",
      "n": 11
     }
@@ -29591,12 +29591,12 @@ SINA.lectures["fa-case-dyspnea"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/fa-case-dyspnea/12.jpg",
+     "src": "files/slides/fa-case-dyspnea/12.webp",
      "lec": "Case studies: acute dyspnea",
      "n": 12
     },
     {
-     "src": "files/slides/fa-case-dyspnea/19.jpg",
+     "src": "files/slides/fa-case-dyspnea/19.webp",
      "lec": "Case studies: acute dyspnea",
      "n": 19
     }
@@ -29626,7 +29626,7 @@ SINA.lectures["fa-case-dyspnea"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/fa-case-dyspnea/17.jpg",
+     "src": "files/slides/fa-case-dyspnea/17.webp",
      "lec": "Case studies: acute dyspnea",
      "n": 17
     }
@@ -29656,7 +29656,7 @@ SINA.lectures["fa-case-dyspnea"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/fa-case-dyspnea/19.jpg",
+     "src": "files/slides/fa-case-dyspnea/19.webp",
      "lec": "Case studies: acute dyspnea",
      "n": 19
     }
@@ -29686,7 +29686,7 @@ SINA.lectures["fa-case-dyspnea"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/fa-case-dyspnea/19.jpg",
+     "src": "files/slides/fa-case-dyspnea/19.webp",
      "lec": "Case studies: acute dyspnea",
      "n": 19
     }
@@ -29716,12 +29716,12 @@ SINA.lectures["fa-case-dyspnea"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/fa-case-dyspnea/20.jpg",
+     "src": "files/slides/fa-case-dyspnea/20.webp",
      "lec": "Case studies: acute dyspnea",
      "n": 20
     },
     {
-     "src": "files/slides/fa-case-dyspnea/22.jpg",
+     "src": "files/slides/fa-case-dyspnea/22.webp",
      "lec": "Case studies: acute dyspnea",
      "n": 22
     }
@@ -29751,7 +29751,7 @@ SINA.lectures["fa-case-dyspnea"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/fa-case-dyspnea/29.jpg",
+     "src": "files/slides/fa-case-dyspnea/29.webp",
      "lec": "Case studies: acute dyspnea",
      "n": 29
     }
@@ -29781,12 +29781,12 @@ SINA.lectures["fa-case-dyspnea"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/fa-case-dyspnea/34.jpg",
+     "src": "files/slides/fa-case-dyspnea/34.webp",
      "lec": "Case studies: acute dyspnea",
      "n": 34
     },
     {
-     "src": "files/slides/fa-case-dyspnea/35.jpg",
+     "src": "files/slides/fa-case-dyspnea/35.webp",
      "lec": "Case studies: acute dyspnea",
      "n": 35
     }
@@ -29816,7 +29816,7 @@ SINA.lectures["fa-case-dyspnea"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/fa-case-dyspnea/35.jpg",
+     "src": "files/slides/fa-case-dyspnea/35.webp",
      "lec": "Case studies: acute dyspnea",
      "n": 35
     }
@@ -29846,7 +29846,7 @@ SINA.lectures["fa-case-dyspnea"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/fa-case-dyspnea/31.jpg",
+     "src": "files/slides/fa-case-dyspnea/31.webp",
      "lec": "Case studies: acute dyspnea",
      "n": 31
     }
@@ -29876,7 +29876,7 @@ SINA.lectures["fa-case-dyspnea"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/fa-case-dyspnea/39.jpg",
+     "src": "files/slides/fa-case-dyspnea/39.webp",
      "lec": "Case studies: acute dyspnea",
      "n": 39
     }
@@ -29906,7 +29906,7 @@ SINA.lectures["fa-case-dyspnea"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/fa-case-dyspnea/37.jpg",
+     "src": "files/slides/fa-case-dyspnea/37.webp",
      "lec": "Case studies: acute dyspnea",
      "n": 37
     }
@@ -29944,7 +29944,7 @@ SINA.lectures["fa-case-dyspnea"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/fa-case-dyspnea/41.jpg",
+     "src": "files/slides/fa-case-dyspnea/41.webp",
      "lec": "Case studies: acute dyspnea",
      "n": 41
     }
@@ -29974,7 +29974,7 @@ SINA.lectures["fa-case-dyspnea"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/fa-case-dyspnea/43.jpg",
+     "src": "files/slides/fa-case-dyspnea/43.webp",
      "lec": "Case studies: acute dyspnea",
      "n": 43
     }
@@ -30004,12 +30004,12 @@ SINA.lectures["fa-case-dyspnea"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/fa-case-dyspnea/61.jpg",
+     "src": "files/slides/fa-case-dyspnea/61.webp",
      "lec": "Case studies: acute dyspnea",
      "n": 61
     },
     {
-     "src": "files/slides/fa-case-dyspnea/62.jpg",
+     "src": "files/slides/fa-case-dyspnea/62.webp",
      "lec": "Case studies: acute dyspnea",
      "n": 62
     }
@@ -30039,12 +30039,12 @@ SINA.lectures["fa-case-dyspnea"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/fa-case-dyspnea/52.jpg",
+     "src": "files/slides/fa-case-dyspnea/52.webp",
      "lec": "Case studies: acute dyspnea",
      "n": 52
     },
     {
-     "src": "files/slides/fa-case-dyspnea/53.jpg",
+     "src": "files/slides/fa-case-dyspnea/53.webp",
      "lec": "Case studies: acute dyspnea",
      "n": 53
     }
@@ -30074,12 +30074,12 @@ SINA.lectures["fa-case-dyspnea"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/fa-case-dyspnea/53.jpg",
+     "src": "files/slides/fa-case-dyspnea/53.webp",
      "lec": "Case studies: acute dyspnea",
      "n": 53
     },
     {
-     "src": "files/slides/fa-case-dyspnea/55.jpg",
+     "src": "files/slides/fa-case-dyspnea/55.webp",
      "lec": "Case studies: acute dyspnea",
      "n": 55
     }
@@ -30109,12 +30109,12 @@ SINA.lectures["fa-case-dyspnea"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/fa-case-dyspnea/57.jpg",
+     "src": "files/slides/fa-case-dyspnea/57.webp",
      "lec": "Case studies: acute dyspnea",
      "n": 57
     },
     {
-     "src": "files/slides/fa-case-dyspnea/59.jpg",
+     "src": "files/slides/fa-case-dyspnea/59.webp",
      "lec": "Case studies: acute dyspnea",
      "n": 59
     }
@@ -30144,7 +30144,7 @@ SINA.lectures["fa-case-dyspnea"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/fa-case-dyspnea/61.jpg",
+     "src": "files/slides/fa-case-dyspnea/61.webp",
      "lec": "Case studies: acute dyspnea",
      "n": 61
     }
@@ -30173,12 +30173,12 @@ SINA.lectures["fa-case-dyspnea"] = {
   ],
   "slides": [
    {
-    "src": "files/slides/fa-case-dyspnea/29.jpg",
+    "src": "files/slides/fa-case-dyspnea/29.webp",
     "lec": "Case studies: acute dyspnea",
     "n": 29
    },
    {
-    "src": "files/slides/fa-case-dyspnea/61.jpg",
+    "src": "files/slides/fa-case-dyspnea/61.webp",
     "lec": "Case studies: acute dyspnea",
     "n": 61
    }
@@ -30303,7 +30303,7 @@ SINA.lectures["fa-case-brain-abscess"] = {
    "q": "He was well last week and is comatose today. This means:",
    "slides": [
     {
-     "src": "files/slides/fa-neural/23.jpg",
+     "src": "files/slides/fa-neural/23.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 23
     }
@@ -30333,7 +30333,7 @@ SINA.lectures["fa-case-brain-abscess"] = {
    "q": "What does a convulsion do to ICP in a patient with a brain mass?",
    "slides": [
     {
-     "src": "files/slides/fa-neural/14.jpg",
+     "src": "files/slides/fa-neural/14.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 14
     }
@@ -30364,7 +30364,7 @@ SINA.lectures["fa-case-brain-abscess"] = {
    "q": "Why does the pupil on the side of the mass dilate first?",
    "slides": [
     {
-     "src": "files/slides/anat3-eye-innervation/08.jpg",
+     "src": "files/slides/anat3-eye-innervation/08.webp",
      "lec": "Motor and sensory innervation of the eye and its appendages",
      "n": 8
     }
@@ -30395,12 +30395,12 @@ SINA.lectures["fa-case-brain-abscess"] = {
    "q": "BP 120/60 mmHg, ICP 30 mmHg. His cerebral perfusion pressure is:",
    "slides": [
     {
-     "src": "files/slides/fa-neural/17.jpg",
+     "src": "files/slides/fa-neural/17.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 17
     },
     {
-     "src": "files/slides/fa-neural/19.jpg",
+     "src": "files/slides/fa-neural/19.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 19
     }
@@ -30479,7 +30479,7 @@ SINA.lectures["fa-case-brain-abscess"] = {
    "q": "Dexamethasone helps here but not in head trauma because:",
    "slides": [
     {
-     "src": "files/slides/fa-neural/40.jpg",
+     "src": "files/slides/fa-neural/40.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 40
     }
@@ -30510,12 +30510,12 @@ SINA.lectures["fa-case-brain-abscess"] = {
    "q": "Why does the abscess need surgical drainage as well as antibiotics?",
    "slides": [
     {
-     "src": "files/slides/fa-neural/42.jpg",
+     "src": "files/slides/fa-neural/42.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 42
     },
     {
-     "src": "files/slides/fa-neural/14.jpg",
+     "src": "files/slides/fa-neural/14.webp",
      "lec": "Neural function: intracranial pressure",
      "n": 14
     }

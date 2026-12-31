@@ -281,7 +281,7 @@ SINA.lectures["history-physiology"] = {
    "why": "Natural spirit in the liver, vital spirit in the lungs (blood + air), animal spirit in the brain (source of motion).",
    "slides": [
     {
-     "src": "files/slides/history-physiology/13.jpg",
+     "src": "files/slides/history-physiology/13.webp",
      "lec": "History of physiology",
      "n": 13
     }
@@ -299,7 +299,7 @@ SINA.lectures["history-physiology"] = {
    "why": "His work remained unknown in Europe until translated; Servetus was burned in 1553 for describing it.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/17.jpg",
+     "src": "files/slides/history-physiology/17.webp",
      "lec": "History of physiology",
      "n": 17
     }
@@ -317,7 +317,7 @@ SINA.lectures["history-physiology"] = {
    "why": "Using mathematics and experiment, he mounted the first serious challenge to Galen.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/18.jpg",
+     "src": "files/slides/history-physiology/18.webp",
      "lec": "History of physiology",
      "n": 18
     }
@@ -335,7 +335,7 @@ SINA.lectures["history-physiology"] = {
    "why": "Cartesian dualism: the soul is only human and resides in the pineal gland, separate from bodily mechanics.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/20.jpg",
+     "src": "files/slides/history-physiology/20.webp",
      "lec": "History of physiology",
      "n": 20
     }
@@ -353,12 +353,12 @@ SINA.lectures["history-physiology"] = {
    "why": "Body functioning was explained by similarities with mechanics — the human as a clock.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/21.jpg",
+     "src": "files/slides/history-physiology/21.webp",
      "lec": "History of physiology",
      "n": 21
     },
     {
-     "src": "files/slides/history-physiology/22.jpg",
+     "src": "files/slides/history-physiology/22.webp",
      "lec": "History of physiology",
      "n": 22
     }
@@ -376,7 +376,7 @@ SINA.lectures["history-physiology"] = {
    "why": "Breathable air and burnable air are identical: life as combustion of carbon in oxygen (iatrochemistry).",
    "slides": [
     {
-     "src": "files/slides/history-physiology/25.jpg",
+     "src": "files/slides/history-physiology/25.webp",
      "lec": "History of physiology",
      "n": 25
     }
@@ -394,7 +394,7 @@ SINA.lectures["history-physiology"] = {
    "why": "Galvani (18th c.) showed electric current could produce a reflex movement.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/26.jpg",
+     "src": "files/slides/history-physiology/26.webp",
      "lec": "History of physiology",
      "n": 26
     }
@@ -412,7 +412,7 @@ SINA.lectures["history-physiology"] = {
    "why": "It distinguished motor and sensory nerves; Legallois located the respiratory centre in the medulla.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/28.jpg",
+     "src": "files/slides/history-physiology/28.webp",
      "lec": "History of physiology",
      "n": 28
     }
@@ -430,7 +430,7 @@ SINA.lectures["history-physiology"] = {
    "why": "Bernard recognised that organisms maintain a constant internal environment (homeostasis).",
    "slides": [
     {
-     "src": "files/slides/history-physiology/30.jpg",
+     "src": "files/slides/history-physiology/30.webp",
      "lec": "History of physiology",
      "n": 30
     }
@@ -448,7 +448,7 @@ SINA.lectures["history-physiology"] = {
    "why": "His awareness of research elsewhere let him exploit this 'accident' — discovery favours the prepared mind.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/32.jpg",
+     "src": "files/slides/history-physiology/32.webp",
      "lec": "History of physiology",
      "n": 32
     }
@@ -466,12 +466,12 @@ SINA.lectures["history-physiology"] = {
    "why": "1821: Magendie's journal; 1947: Nuremberg Code; 1968: Declaration of Helsinki.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/29.jpg",
+     "src": "files/slides/history-physiology/29.webp",
      "lec": "History of physiology",
      "n": 29
     },
     {
-     "src": "files/slides/history-physiology/35.jpg",
+     "src": "files/slides/history-physiology/35.webp",
      "lec": "History of physiology",
      "n": 35
     }
@@ -489,7 +489,7 @@ SINA.lectures["history-physiology"] = {
    "why": "The Code was written after Nazi experiments on prisoners; consent is its cornerstone.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/36.jpg",
+     "src": "files/slides/history-physiology/36.webp",
      "lec": "History of physiology",
      "n": 36
     }
@@ -507,7 +507,7 @@ SINA.lectures["history-physiology"] = {
    "why": "Comte's positivism framed the experimental, measurable approach that still prevails.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/27.jpg",
+     "src": "files/slides/history-physiology/27.webp",
      "lec": "History of physiology",
      "n": 27
     }
@@ -525,12 +525,12 @@ SINA.lectures["history-physiology"] = {
    "why": "The three dualisms: vitalism/mechanism (concept of life), teleology/empiricism (method), speculation/experimentation (strategy).",
    "slides": [
     {
-     "src": "files/slides/history-physiology/07.jpg",
+     "src": "files/slides/history-physiology/07.webp",
      "lec": "History of physiology",
      "n": 7
     },
     {
-     "src": "files/slides/history-physiology/08.jpg",
+     "src": "files/slides/history-physiology/08.webp",
      "lec": "History of physiology",
      "n": 8
     }
@@ -548,7 +548,7 @@ SINA.lectures["history-physiology"] = {
    "why": "It studies the function of living beings.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/04.jpg",
+     "src": "files/slides/history-physiology/04.webp",
      "lec": "History of physiology",
      "n": 4
     }
@@ -566,7 +566,7 @@ SINA.lectures["history-physiology"] = {
    "why": "Alimentation, transportation, metabolism, growth and repair, excretion.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/05.jpg",
+     "src": "files/slides/history-physiology/05.webp",
      "lec": "History of physiology",
      "n": 5
     }
@@ -584,7 +584,7 @@ SINA.lectures["history-physiology"] = {
    "why": "Related to theological notions of spirit and soul; mechanism is the materialist opposite.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/07.jpg",
+     "src": "files/slides/history-physiology/07.webp",
      "lec": "History of physiology",
      "n": 7
     }
@@ -602,7 +602,7 @@ SINA.lectures["history-physiology"] = {
    "why": "Empiricism is knowledge without theoretical bias of higher purpose.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/08.jpg",
+     "src": "files/slides/history-physiology/08.webp",
      "lec": "History of physiology",
      "n": 8
     }
@@ -620,7 +620,7 @@ SINA.lectures["history-physiology"] = {
    "why": "Natural spirit: liver; animal spirit: brain.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/13.jpg",
+     "src": "files/slides/history-physiology/13.webp",
      "lec": "History of physiology",
      "n": 13
     }
@@ -638,7 +638,7 @@ SINA.lectures["history-physiology"] = {
    "why": "He worked within a teleological framework of organ faculties.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/14.jpg",
+     "src": "files/slides/history-physiology/14.webp",
      "lec": "History of physiology",
      "n": 14
     }
@@ -656,7 +656,7 @@ SINA.lectures["history-physiology"] = {
    "why": "A teleological framework.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/14.jpg",
+     "src": "files/slides/history-physiology/14.webp",
      "lec": "History of physiology",
      "n": 14
     }
@@ -674,7 +674,7 @@ SINA.lectures["history-physiology"] = {
    "why": "His work was repeated without expressed doubt until the 15th–16th centuries.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/16.jpg",
+     "src": "files/slides/history-physiology/16.webp",
      "lec": "History of physiology",
      "n": 16
     }
@@ -692,7 +692,7 @@ SINA.lectures["history-physiology"] = {
    "why": "A Spanish physician and cleric.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/17.jpg",
+     "src": "files/slides/history-physiology/17.webp",
      "lec": "History of physiology",
      "n": 17
     }
@@ -710,12 +710,12 @@ SINA.lectures["history-physiology"] = {
    "why": "The spirit of mechanism.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/07.jpg",
+     "src": "files/slides/history-physiology/07.webp",
      "lec": "History of physiology",
      "n": 7
     },
     {
-     "src": "files/slides/history-physiology/18.jpg",
+     "src": "files/slides/history-physiology/18.webp",
      "lec": "History of physiology",
      "n": 18
     }
@@ -733,7 +733,7 @@ SINA.lectures["history-physiology"] = {
    "why": "Despite Harvey's pump, he kept a heating model.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/21.jpg",
+     "src": "files/slides/history-physiology/21.webp",
      "lec": "History of physiology",
      "n": 21
     }
@@ -751,7 +751,7 @@ SINA.lectures["history-physiology"] = {
    "why": "Dualism could not account for these links.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/23.jpg",
+     "src": "files/slides/history-physiology/23.webp",
      "lec": "History of physiology",
      "n": 23
     }
@@ -769,7 +769,7 @@ SINA.lectures["history-physiology"] = {
    "why": "The body as a machine of bones, nerves, muscles, veins, blood and skin.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/22.jpg",
+     "src": "files/slides/history-physiology/22.webp",
      "lec": "History of physiology",
      "n": 22
     }
@@ -787,7 +787,7 @@ SINA.lectures["history-physiology"] = {
    "why": "Breathable and burnable air are identical.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/25.jpg",
+     "src": "files/slides/history-physiology/25.webp",
      "lec": "History of physiology",
      "n": 25
     }
@@ -805,7 +805,7 @@ SINA.lectures["history-physiology"] = {
    "why": "A 19th-century discovery from animal experimentation.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/28.jpg",
+     "src": "files/slides/history-physiology/28.webp",
      "lec": "History of physiology",
      "n": 28
     }
@@ -823,7 +823,7 @@ SINA.lectures["history-physiology"] = {
    "why": "Experiments were often cruel.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/28.jpg",
+     "src": "files/slides/history-physiology/28.webp",
      "lec": "History of physiology",
      "n": 28
     }
@@ -841,7 +841,7 @@ SINA.lectures["history-physiology"] = {
    "why": "Magendie's journal dates from 1821.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/29.jpg",
+     "src": "files/slides/history-physiology/29.webp",
      "lec": "History of physiology",
      "n": 29
     }
@@ -859,7 +859,7 @@ SINA.lectures["history-physiology"] = {
    "why": "'The little window of the stomach'.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/32.jpg",
+     "src": "files/slides/history-physiology/32.webp",
      "lec": "History of physiology",
      "n": 32
     }
@@ -877,7 +877,7 @@ SINA.lectures["history-physiology"] = {
    "why": "Beaumont knew research elsewhere and could exploit the accident.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/32.jpg",
+     "src": "files/slides/history-physiology/32.webp",
      "lec": "History of physiology",
      "n": 32
     }
@@ -895,7 +895,7 @@ SINA.lectures["history-physiology"] = {
    "why": "20th-century mechanism celebrated.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/33.jpg",
+     "src": "files/slides/history-physiology/33.webp",
      "lec": "History of physiology",
      "n": 33
     }
@@ -913,7 +913,7 @@ SINA.lectures["history-physiology"] = {
    "why": "Researchers and student volunteers were historical human subjects.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/36.jpg",
+     "src": "files/slides/history-physiology/36.webp",
      "lec": "History of physiology",
      "n": 36
     }
@@ -931,7 +931,7 @@ SINA.lectures["history-physiology"] = {
    "why": "PETA was founded in 1980.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/37.jpg",
+     "src": "files/slides/history-physiology/37.webp",
      "lec": "History of physiology",
      "n": 37
     }
@@ -949,7 +949,7 @@ SINA.lectures["history-physiology"] = {
    "why": "Physiology fragmented into subdisciplines.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/38.jpg",
+     "src": "files/slides/history-physiology/38.webp",
      "lec": "History of physiology",
      "n": 38
     }
@@ -967,7 +967,7 @@ SINA.lectures["history-physiology"] = {
    "why": "Also proper facilities and stopping if harm appears.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/36.jpg",
+     "src": "files/slides/history-physiology/36.webp",
      "lec": "History of physiology",
      "n": 36
     }
@@ -985,7 +985,7 @@ SINA.lectures["history-physiology"] = {
    "why": "Risk must not exceed the humanitarian importance of the problem.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/36.jpg",
+     "src": "files/slides/history-physiology/36.webp",
      "lec": "History of physiology",
      "n": 36
     }
@@ -1028,7 +1028,7 @@ SINA.lectures["history-physiology"] = {
    "why": "The arrow points to: William Harvey. Showed blood circulates and the heart is a pump: the start of experimental physiology.",
    "slides": [
     {
-     "src": "files/slides/history-physiology/18.jpg",
+     "src": "files/slides/history-physiology/18.webp",
      "lec": "History of physiology",
      "n": 18
     }
@@ -1605,12 +1605,12 @@ SINA.lectures["history-pathology"] = {
    "why": "The five are: explain, identify, predict, justify treatment, prove or refute an explanation.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/09.jpg",
+     "src": "files/slides/history-pathology/09.webp",
      "lec": "History of pathology",
      "n": 9
     },
     {
-     "src": "files/slides/history-pathology/10.jpg",
+     "src": "files/slides/history-pathology/10.webp",
      "lec": "History of pathology",
      "n": 10
     }
@@ -1628,7 +1628,7 @@ SINA.lectures["history-pathology"] = {
    "why": "Disease is the medical idea about illness, which changes with knowledge.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/11.jpg",
+     "src": "files/slides/history-pathology/11.webp",
      "lec": "History of pathology",
      "n": 11
     }
@@ -1646,7 +1646,7 @@ SINA.lectures["history-pathology"] = {
    "why": "Physiological theories look inside; ontological theories look to external causes.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/12.jpg",
+     "src": "files/slides/history-pathology/12.webp",
      "lec": "History of pathology",
      "n": 12
     }
@@ -1664,12 +1664,12 @@ SINA.lectures["history-pathology"] = {
    "why": "They rejected the supernatural and used the best science of the time — humoral imbalance.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/16.jpg",
+     "src": "files/slides/history-pathology/16.webp",
      "lec": "History of pathology",
      "n": 16
     },
     {
-     "src": "files/slides/history-pathology/17.jpg",
+     "src": "files/slides/history-pathology/17.webp",
      "lec": "History of pathology",
      "n": 17
     }
@@ -1687,7 +1687,7 @@ SINA.lectures["history-pathology"] = {
    "why": "An early step in nosology — distinguishing diseases by symptom patterns.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/19.jpg",
+     "src": "files/slides/history-pathology/19.webp",
      "lec": "History of pathology",
      "n": 19
     }
@@ -1705,7 +1705,7 @@ SINA.lectures["history-pathology"] = {
    "why": "Sydenham favoured observation over theory, treating diseases as entities.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/20.jpg",
+     "src": "files/slides/history-pathology/20.webp",
      "lec": "History of pathology",
      "n": 20
     }
@@ -1723,7 +1723,7 @@ SINA.lectures["history-pathology"] = {
    "why": "'The Seats and Causes of Diseases Investigated by Anatomy' correlated diseases with organic lesions.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/23.jpg",
+     "src": "files/slides/history-pathology/23.webp",
      "lec": "History of pathology",
      "n": 23
     }
@@ -1741,7 +1741,7 @@ SINA.lectures["history-pathology"] = {
    "why": "With the microscope (1830s), diseases were classified by tissue changes.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/25.jpg",
+     "src": "files/slides/history-pathology/25.webp",
      "lec": "History of pathology",
      "n": 25
     }
@@ -1759,7 +1759,7 @@ SINA.lectures["history-pathology"] = {
    "why": "The British surgeon applied germ theory to antisepsis.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/27.jpg",
+     "src": "files/slides/history-pathology/27.webp",
      "lec": "History of pathology",
      "n": 27
     }
@@ -1777,7 +1777,7 @@ SINA.lectures["history-pathology"] = {
    "why": "Koch, a German physician, identified the tuberculosis bacillus.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/27.jpg",
+     "src": "files/slides/history-pathology/27.webp",
      "lec": "History of pathology",
      "n": 27
     }
@@ -1795,7 +1795,7 @@ SINA.lectures["history-pathology"] = {
    "why": "Laboratory medicine and bacteriology followed, though infection also depends on the host.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/28.jpg",
+     "src": "files/slides/history-pathology/28.webp",
      "lec": "History of pathology",
      "n": 28
     }
@@ -1813,7 +1813,7 @@ SINA.lectures["history-pathology"] = {
    "why": "The slide credits Watson and Crick (Nobel 1962). Strictly, they described the double-helix structure of DNA (published 1953); DNA itself had been isolated by Miescher in 1869.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/31.jpg",
+     "src": "files/slides/history-pathology/31.webp",
      "lec": "History of pathology",
      "n": 31
     }
@@ -1837,7 +1837,7 @@ SINA.lectures["history-pathology"] = {
    "why": "They became widespread in medicine and law from the 19th century (forensic pathology).",
    "slides": [
     {
-     "src": "files/slides/history-pathology/10.jpg",
+     "src": "files/slides/history-pathology/10.webp",
      "lec": "History of pathology",
      "n": 10
     }
@@ -1855,12 +1855,12 @@ SINA.lectures["history-pathology"] = {
    "why": "It illustrates how each period's pathology is validated by its own science.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/04.jpg",
+     "src": "files/slides/history-pathology/04.webp",
      "lec": "History of pathology",
      "n": 4
     },
     {
-     "src": "files/slides/history-pathology/16.jpg",
+     "src": "files/slides/history-pathology/16.webp",
      "lec": "History of pathology",
      "n": 16
     }
@@ -1878,7 +1878,7 @@ SINA.lectures["history-pathology"] = {
    "why": "Material knowledge about disease.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/04.jpg",
+     "src": "files/slides/history-pathology/04.webp",
      "lec": "History of pathology",
      "n": 4
     }
@@ -1896,7 +1896,7 @@ SINA.lectures["history-pathology"] = {
    "why": "Even unnamed, it was validated by the science of each time.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/04.jpg",
+     "src": "files/slides/history-pathology/04.webp",
      "lec": "History of pathology",
      "n": 4
     }
@@ -1914,12 +1914,12 @@ SINA.lectures["history-pathology"] = {
    "why": "And old normalities can become pathological.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/07.jpg",
+     "src": "files/slides/history-pathology/07.webp",
      "lec": "History of pathology",
      "n": 7
     },
     {
-     "src": "files/slides/history-pathology/11.jpg",
+     "src": "files/slides/history-pathology/11.webp",
      "lec": "History of pathology",
      "n": 11
     }
@@ -1937,7 +1937,7 @@ SINA.lectures["history-pathology"] = {
    "why": "Once it resembled divination ('you'll die on the fifth day').",
    "slides": [
     {
-     "src": "files/slides/history-pathology/08.jpg",
+     "src": "files/slides/history-pathology/08.webp",
      "lec": "History of pathology",
      "n": 8
     }
@@ -1955,7 +1955,7 @@ SINA.lectures["history-pathology"] = {
    "why": "The remedy persists while the explanation changes.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/09.jpg",
+     "src": "files/slides/history-pathology/09.webp",
      "lec": "History of pathology",
      "n": 9
     }
@@ -1973,7 +1973,7 @@ SINA.lectures["history-pathology"] = {
    "why": "Autopsies became widespread in medicine and law in the 19th century.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/10.jpg",
+     "src": "files/slides/history-pathology/10.webp",
      "lec": "History of pathology",
      "n": 10
     }
@@ -1991,7 +1991,7 @@ SINA.lectures["history-pathology"] = {
    "why": "Ontological theories look at what the patient has.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/12.jpg",
+     "src": "files/slides/history-pathology/12.webp",
      "lec": "History of pathology",
      "n": 12
     }
@@ -2009,7 +2009,7 @@ SINA.lectures["history-pathology"] = {
    "why": "The patient's idea of cause mattered more than the illness features.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/14.jpg",
+     "src": "files/slides/history-pathology/14.webp",
      "lec": "History of pathology",
      "n": 14
     }
@@ -2027,7 +2027,7 @@ SINA.lectures["history-pathology"] = {
    "why": "Also outrage at being sick without sin, or health as superiority.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/15.jpg",
+     "src": "files/slides/history-pathology/15.webp",
      "lec": "History of pathology",
      "n": 15
     }
@@ -2045,7 +2045,7 @@ SINA.lectures["history-pathology"] = {
    "why": "Religion still comforts and stigmatises.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/15.jpg",
+     "src": "files/slides/history-pathology/15.webp",
      "lec": "History of pathology",
      "n": 15
     }
@@ -2063,7 +2063,7 @@ SINA.lectures["history-pathology"] = {
    "why": "In concert with the best science of the time.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/16.jpg",
+     "src": "files/slides/history-pathology/16.webp",
      "lec": "History of pathology",
      "n": 16
     }
@@ -2081,7 +2081,7 @@ SINA.lectures["history-pathology"] = {
    "why": "Epilepsy.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/17.jpg",
+     "src": "files/slides/history-pathology/17.webp",
      "lec": "History of pathology",
      "n": 17
     }
@@ -2099,7 +2099,7 @@ SINA.lectures["history-pathology"] = {
    "why": "Everything else was imbalance of humours.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/18.jpg",
+     "src": "files/slides/history-pathology/18.webp",
      "lec": "History of pathology",
      "n": 18
     }
@@ -2117,7 +2117,7 @@ SINA.lectures["history-pathology"] = {
    "why": "With the rise of sensualism, iatrophysics and iatrochemistry.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/19.jpg",
+     "src": "files/slides/history-pathology/19.webp",
      "lec": "History of pathology",
      "n": 19
     }
@@ -2135,7 +2135,7 @@ SINA.lectures["history-pathology"] = {
    "why": "More observation, less theorising.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/20.jpg",
+     "src": "files/slides/history-pathology/20.webp",
      "lec": "History of pathology",
      "n": 20
     }
@@ -2153,7 +2153,7 @@ SINA.lectures["history-pathology"] = {
    "why": "Three reasons given in the lecture.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/22.jpg",
+     "src": "files/slides/history-pathology/22.webp",
      "lec": "History of pathology",
      "n": 22
     }
@@ -2171,7 +2171,7 @@ SINA.lectures["history-pathology"] = {
    "why": "Correlating clinic and anatomy.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/23.jpg",
+     "src": "files/slides/history-pathology/23.webp",
      "lec": "History of pathology",
      "n": 23
     }
@@ -2189,7 +2189,7 @@ SINA.lectures["history-pathology"] = {
    "why": "Disease redefined by lesion rather than feeling.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/24.jpg",
+     "src": "files/slides/history-pathology/24.webp",
      "lec": "History of pathology",
      "n": 24
     }
@@ -2207,7 +2207,7 @@ SINA.lectures["history-pathology"] = {
    "why": "Virchow's cell theory followed.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/25.jpg",
+     "src": "files/slides/history-pathology/25.webp",
      "lec": "History of pathology",
      "n": 25
     }
@@ -2225,7 +2225,7 @@ SINA.lectures["history-pathology"] = {
    "why": "A key shift of the morgue era.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/25.jpg",
+     "src": "files/slides/history-pathology/25.webp",
      "lec": "History of pathology",
      "n": 25
     }
@@ -2243,7 +2243,7 @@ SINA.lectures["history-pathology"] = {
    "why": "Vaccination followed germ theory.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/28.jpg",
+     "src": "files/slides/history-pathology/28.webp",
      "lec": "History of pathology",
      "n": 28
     }
@@ -2261,7 +2261,7 @@ SINA.lectures["history-pathology"] = {
    "why": "Bacteriology was born as a discipline.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/28.jpg",
+     "src": "files/slides/history-pathology/28.webp",
      "lec": "History of pathology",
      "n": 28
     }
@@ -2279,7 +2279,7 @@ SINA.lectures["history-pathology"] = {
    "why": "A limit of pure ontology.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/30.jpg",
+     "src": "files/slides/history-pathology/30.webp",
      "lec": "History of pathology",
      "n": 30
     }
@@ -2297,7 +2297,7 @@ SINA.lectures["history-pathology"] = {
    "why": "An application of 'heredity strikes back'.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/33.jpg",
+     "src": "files/slides/history-pathology/33.webp",
      "lec": "History of pathology",
      "n": 33
     }
@@ -2315,7 +2315,7 @@ SINA.lectures["history-pathology"] = {
    "why": "The current model mixes physiological and ontological views.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/34.jpg",
+     "src": "files/slides/history-pathology/34.webp",
      "lec": "History of pathology",
      "n": 34
     }
@@ -2333,7 +2333,7 @@ SINA.lectures["history-pathology"] = {
    "why": "The subjective still has a place in the concept of disease.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/34.jpg",
+     "src": "files/slides/history-pathology/34.webp",
      "lec": "History of pathology",
      "n": 34
     }
@@ -2352,7 +2352,7 @@ SINA.lectures["history-pathology"] = {
    "why": "The arrow points to: Supernatural causes. Illness as punishment or test from higher powers; treatment by restoring faith.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/14.jpg",
+     "src": "files/slides/history-pathology/14.webp",
      "lec": "History of pathology",
      "n": 14
     }
@@ -2371,7 +2371,7 @@ SINA.lectures["history-pathology"] = {
    "why": "The arrow points to: Pathology at the bedside. Greco-Roman humoral imbalance, Hippocratic observation, nosology of symptoms.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/16.jpg",
+     "src": "files/slides/history-pathology/16.webp",
      "lec": "History of pathology",
      "n": 16
     }
@@ -2414,7 +2414,7 @@ SINA.lectures["history-pathology"] = {
    "why": "The arrow points to: Current model. Physiological and ontological causes blended by epigenetics.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/34.jpg",
+     "src": "files/slides/history-pathology/34.webp",
      "lec": "History of pathology",
      "n": 34
     }
@@ -2445,7 +2445,7 @@ SINA.lectures["history-pathology"] = {
    "why": "The arrow points to: Illness. The patient's individual suffering, constant in time and space.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/11.jpg",
+     "src": "files/slides/history-pathology/11.webp",
      "lec": "History of pathology",
      "n": 11
     }
@@ -2464,7 +2464,7 @@ SINA.lectures["history-pathology"] = {
    "why": "The arrow points to: Disease. The changing medical idea about illness, involving patient, observer and illness.",
    "slides": [
     {
-     "src": "files/slides/history-pathology/11.jpg",
+     "src": "files/slides/history-pathology/11.webp",
      "lec": "History of pathology",
      "n": 11
     }
@@ -2984,7 +2984,7 @@ SINA.lectures["history-pharmacology"] = {
    "why": "The ambiguity reflects that every drug can also harm.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/06.jpg",
+     "src": "files/slides/history-pharmacology/06.webp",
      "lec": "History of pharmacology",
      "n": 6
     }
@@ -3002,12 +3002,12 @@ SINA.lectures["history-pharmacology"] = {
    "why": "Like cures like; its opposite, contraria contrariis, underlies most conventional treatment.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/13.jpg",
+     "src": "files/slides/history-pharmacology/13.webp",
      "lec": "History of pharmacology",
      "n": 13
     },
     {
-     "src": "files/slides/history-pharmacology/17.jpg",
+     "src": "files/slides/history-pharmacology/17.webp",
      "lec": "History of pharmacology",
      "n": 17
     }
@@ -3025,12 +3025,12 @@ SINA.lectures["history-pharmacology"] = {
    "why": "Mithridate dates from the 1st century BC; both kept a mystical aura until the 19th century.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/19.jpg",
+     "src": "files/slides/history-pharmacology/19.webp",
      "lec": "History of pharmacology",
      "n": 19
     },
     {
-     "src": "files/slides/history-pharmacology/15.jpg",
+     "src": "files/slides/history-pharmacology/15.webp",
      "lec": "History of pharmacology",
      "n": 15
     }
@@ -3048,7 +3048,7 @@ SINA.lectures["history-pharmacology"] = {
    "why": "Mercury for syphilis; antimony was used 'for everything'.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/21.jpg",
+     "src": "files/slides/history-pharmacology/21.webp",
      "lec": "History of pharmacology",
      "n": 21
     }
@@ -3066,7 +3066,7 @@ SINA.lectures["history-pharmacology"] = {
    "why": "Mostly practised by women; botany stayed in the medical curriculum until the 20th century.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/25.jpg",
+     "src": "files/slides/history-pharmacology/25.webp",
      "lec": "History of pharmacology",
      "n": 25
     }
@@ -3084,7 +3084,7 @@ SINA.lectures["history-pharmacology"] = {
    "why": "Banting and Best, under Macleod, with Collip's purification; Nobel Prize 1923.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/31.jpg",
+     "src": "files/slides/history-pharmacology/31.webp",
      "lec": "History of pharmacology",
      "n": 31
     }
@@ -3102,7 +3102,7 @@ SINA.lectures["history-pharmacology"] = {
    "why": "Banting and Macleod received it; the patent was sold to the University of Toronto for one dollar.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/31.jpg",
+     "src": "files/slides/history-pharmacology/31.webp",
      "lec": "History of pharmacology",
      "n": 31
     }
@@ -3120,7 +3120,7 @@ SINA.lectures["history-pharmacology"] = {
    "why": "An early controlled clinical trial comparing treatments in sailors.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/34.jpg",
+     "src": "files/slides/history-pharmacology/34.webp",
      "lec": "History of pharmacology",
      "n": 34
     }
@@ -3138,7 +3138,7 @@ SINA.lectures["history-pharmacology"] = {
    "why": "Controls 1900s, committees 1930s, randomisation 1940s, blinding after 1940.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/34.jpg",
+     "src": "files/slides/history-pharmacology/34.webp",
      "lec": "History of pharmacology",
      "n": 34
     }
@@ -3156,7 +3156,7 @@ SINA.lectures["history-pharmacology"] = {
    "why": "It illustrates therapeutic innovation going awry.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/37.jpg",
+     "src": "files/slides/history-pharmacology/37.webp",
      "lec": "History of pharmacology",
      "n": 37
     }
@@ -3174,7 +3174,7 @@ SINA.lectures["history-pharmacology"] = {
    "why": "Her caution showed licensing procedures should not be blamed for slowing innovation.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/38.jpg",
+     "src": "files/slides/history-pharmacology/38.webp",
      "lec": "History of pharmacology",
      "n": 38
     }
@@ -3192,7 +3192,7 @@ SINA.lectures["history-pharmacology"] = {
    "why": "Diet, lifestyle, bloodletting, baths and about 300 medications.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/19.jpg",
+     "src": "files/slides/history-pharmacology/19.webp",
      "lec": "History of pharmacology",
      "n": 19
     }
@@ -3210,7 +3210,7 @@ SINA.lectures["history-pharmacology"] = {
    "why": "Alongside dangerous side effects and disillusionment with universal eradication.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/36.jpg",
+     "src": "files/slides/history-pharmacology/36.webp",
      "lec": "History of pharmacology",
      "n": 36
     }
@@ -3228,7 +3228,7 @@ SINA.lectures["history-pharmacology"] = {
    "why": "12th president, 1849–1850, a case of harmful treatment.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/04.jpg",
+     "src": "files/slides/history-pharmacology/04.webp",
      "lec": "History of pharmacology",
      "n": 4
     }
@@ -3246,12 +3246,12 @@ SINA.lectures["history-pharmacology"] = {
    "why": "First do no harm.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/02.jpg",
+     "src": "files/slides/history-pharmacology/02.webp",
      "lec": "History of pharmacology",
      "n": 2
     },
     {
-     "src": "files/slides/history-pharmacology/19.jpg",
+     "src": "files/slides/history-pharmacology/19.webp",
      "lec": "History of pharmacology",
      "n": 19
     }
@@ -3269,7 +3269,7 @@ SINA.lectures["history-pharmacology"] = {
    "why": "Empirical means, confounded by the placebo effect.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/06.jpg",
+     "src": "files/slides/history-pharmacology/06.webp",
      "lec": "History of pharmacology",
      "n": 6
     }
@@ -3287,12 +3287,12 @@ SINA.lectures["history-pharmacology"] = {
    "why": "Healing with side effects; the basis of most conventional treatment.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/16.jpg",
+     "src": "files/slides/history-pharmacology/16.webp",
      "lec": "History of pharmacology",
      "n": 16
     },
     {
-     "src": "files/slides/history-pharmacology/17.jpg",
+     "src": "files/slides/history-pharmacology/17.webp",
      "lec": "History of pharmacology",
      "n": 17
     }
@@ -3310,7 +3310,7 @@ SINA.lectures["history-pharmacology"] = {
    "why": "Mithridate was named after King Mithridates.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/15.jpg",
+     "src": "files/slides/history-pharmacology/15.webp",
      "lec": "History of pharmacology",
      "n": 15
     }
@@ -3328,7 +3328,7 @@ SINA.lectures["history-pharmacology"] = {
    "why": "Alongside drugs vanishing because of side effects.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/17.jpg",
+     "src": "files/slides/history-pharmacology/17.webp",
      "lec": "History of pharmacology",
      "n": 17
     }
@@ -3346,7 +3346,7 @@ SINA.lectures["history-pharmacology"] = {
    "why": "To re-establish the balance of humours.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/19.jpg",
+     "src": "files/slides/history-pharmacology/19.webp",
      "lec": "History of pharmacology",
      "n": 19
     }
@@ -3364,7 +3364,7 @@ SINA.lectures["history-pharmacology"] = {
    "why": "Botany was a standard subject until the 20th century.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/24.jpg",
+     "src": "files/slides/history-pharmacology/24.webp",
      "lec": "History of pharmacology",
      "n": 24
     }
@@ -3382,7 +3382,7 @@ SINA.lectures["history-pharmacology"] = {
    "why": "Physical properties are another scheme.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/26.jpg",
+     "src": "files/slides/history-pharmacology/26.webp",
      "lec": "History of pharmacology",
      "n": 26
     }
@@ -3400,7 +3400,7 @@ SINA.lectures["history-pharmacology"] = {
    "why": "Throw away everything old, find new ways to treat.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/26.jpg",
+     "src": "files/slides/history-pharmacology/26.webp",
      "lec": "History of pharmacology",
      "n": 26
     }
@@ -3418,7 +3418,7 @@ SINA.lectures["history-pharmacology"] = {
    "why": "Surgery competing with drug therapy.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/26.jpg",
+     "src": "files/slides/history-pharmacology/26.webp",
      "lec": "History of pharmacology",
      "n": 26
     }
@@ -3436,7 +3436,7 @@ SINA.lectures["history-pharmacology"] = {
    "why": "Vaccines and drugs to treat germs.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/27.jpg",
+     "src": "files/slides/history-pharmacology/27.webp",
      "lec": "History of pharmacology",
      "n": 27
     }
@@ -3454,7 +3454,7 @@ SINA.lectures["history-pharmacology"] = {
    "why": "The only known way to slow the disease.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/31.jpg",
+     "src": "files/slides/history-pharmacology/31.webp",
      "lec": "History of pharmacology",
      "n": 31
     }
@@ -3472,7 +3472,7 @@ SINA.lectures["history-pharmacology"] = {
    "why": "With Banting, Best and Macleod.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/31.jpg",
+     "src": "files/slides/history-pharmacology/31.webp",
      "lec": "History of pharmacology",
      "n": 31
     }
@@ -3490,7 +3490,7 @@ SINA.lectures["history-pharmacology"] = {
    "why": "Committees followed in the 1930s.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/34.jpg",
+     "src": "files/slides/history-pharmacology/34.webp",
      "lec": "History of pharmacology",
      "n": 34
     }
@@ -3508,7 +3508,7 @@ SINA.lectures["history-pharmacology"] = {
    "why": "Just after randomisation.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/34.jpg",
+     "src": "files/slides/history-pharmacology/34.webp",
      "lec": "History of pharmacology",
      "n": 34
     }
@@ -3526,7 +3526,7 @@ SINA.lectures["history-pharmacology"] = {
    "why": "Part of recent scepticism.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/36.jpg",
+     "src": "files/slides/history-pharmacology/36.webp",
      "lec": "History of pharmacology",
      "n": 36
     }
@@ -3544,7 +3544,7 @@ SINA.lectures["history-pharmacology"] = {
    "why": "Listed among the 'magic problems'.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/36.jpg",
+     "src": "files/slides/history-pharmacology/36.webp",
      "lec": "History of pharmacology",
      "n": 36
     }
@@ -3562,7 +3562,7 @@ SINA.lectures["history-pharmacology"] = {
    "why": "About 10,000 children affected.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/37.jpg",
+     "src": "files/slides/history-pharmacology/37.webp",
      "lec": "History of pharmacology",
      "n": 37
     }
@@ -3580,7 +3580,7 @@ SINA.lectures["history-pharmacology"] = {
    "why": "Her refusal to approve thalidomide protected the USA.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/38.jpg",
+     "src": "files/slides/history-pharmacology/38.webp",
      "lec": "History of pharmacology",
      "n": 38
     }
@@ -3611,7 +3611,7 @@ SINA.lectures["history-pharmacology"] = {
    "why": "The arrow points to: Galenical pharmacology. Balance of humours, about 300 medications, mithridate and theriac.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/19.jpg",
+     "src": "files/slides/history-pharmacology/19.webp",
      "lec": "History of pharmacology",
      "n": 19
     }
@@ -3666,7 +3666,7 @@ SINA.lectures["history-pharmacology"] = {
    "why": "The arrow points to: Insulin. Banting, Best, Macleod and Collip; children woke from coma; patent sold for one dollar.",
    "slides": [
     {
-     "src": "files/slides/history-pharmacology/31.jpg",
+     "src": "files/slides/history-pharmacology/31.webp",
      "lec": "History of pharmacology",
      "n": 31
     }
@@ -4235,7 +4235,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "It arrived from Asia by ship and killed about 30% of Europe's population.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/05.jpg",
+     "src": "files/slides/history-epidemics/05.webp",
      "lec": "Epidemics in history",
      "n": 5
     }
@@ -4253,7 +4253,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "Yersinia pestis lives in the black rat and is transmitted by its flea.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/08.jpg",
+     "src": "files/slides/history-epidemics/08.webp",
      "lec": "Epidemics in history",
      "n": 8
     }
@@ -4271,7 +4271,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "Along with home confinement, plague doctors and pesthouses.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/06.jpg",
+     "src": "files/slides/history-epidemics/06.webp",
      "lec": "Epidemics in history",
      "n": 6
     }
@@ -4289,7 +4289,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "After the 1490s outbreak in the French armies.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/09.jpg",
+     "src": "files/slides/history-epidemics/09.webp",
      "lec": "Epidemics in history",
      "n": 9
     }
@@ -4307,7 +4307,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "Extreme isolation and stigma for a mildly contagious disease; WHO strategy now anti-discrimination.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/11.jpg",
+     "src": "files/slides/history-epidemics/11.webp",
      "lec": "Epidemics in history",
      "n": 11
     }
@@ -4325,7 +4325,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "Vibrio cholerae itself was identified in 1884.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/12.jpg",
+     "src": "files/slides/history-epidemics/12.webp",
      "lec": "Epidemics in history",
      "n": 12
     }
@@ -4343,7 +4343,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "Vaccinia (cowpox) infection protected against variola (smallpox).",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/15.jpg",
+     "src": "files/slides/history-epidemics/15.webp",
      "lec": "Epidemics in history",
      "n": 15
     }
@@ -4361,7 +4361,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "The first human disease eradicated, about 200 years after Jenner.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/15.jpg",
+     "src": "files/slides/history-epidemics/15.webp",
      "lec": "Epidemics in history",
      "n": 15
     }
@@ -4379,7 +4379,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "Patients were treated in sanatoria.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/16.jpg",
+     "src": "files/slides/history-epidemics/16.webp",
      "lec": "Epidemics in history",
      "n": 16
     }
@@ -4397,7 +4397,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "The 'Spanish flu' did not start in Spain and led to new epidemic-control institutions.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/18.jpg",
+     "src": "files/slides/history-epidemics/18.webp",
      "lec": "Epidemics in history",
      "n": 18
     }
@@ -4415,7 +4415,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "'Gay-related immunodeficiency', after its 1981 emergence in the USA.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/19.jpg",
+     "src": "files/slides/history-epidemics/19.webp",
      "lec": "Epidemics in history",
      "n": 19
     }
@@ -4433,7 +4433,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "It struck whole families in Meknes, then the Rif and elsewhere.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/22.jpg",
+     "src": "files/slides/history-epidemics/22.webp",
      "lec": "Epidemics in history",
      "n": 22
     }
@@ -4451,7 +4451,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "Then panic and flight, explanations, control measures, and a new normal.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/04.jpg",
+     "src": "files/slides/history-epidemics/04.webp",
      "lec": "Epidemics in history",
      "n": 4
     }
@@ -4469,7 +4469,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "The lecture's opening question.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/03.jpg",
+     "src": "files/slides/history-epidemics/03.webp",
      "lec": "Epidemics in history",
      "n": 3
     }
@@ -4487,7 +4487,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "Alongside atmospheric and divine explanations.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/05.jpg",
+     "src": "files/slides/history-epidemics/05.webp",
      "lec": "Epidemics in history",
      "n": 5
     }
@@ -4505,7 +4505,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "While many fled the cities leaving the sick behind.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/05.jpg",
+     "src": "files/slides/history-epidemics/05.webp",
      "lec": "Epidemics in history",
      "n": 5
     }
@@ -4523,7 +4523,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "With quarantine and home confinement.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/06.jpg",
+     "src": "files/slides/history-epidemics/06.webp",
      "lec": "Epidemics in history",
      "n": 6
     }
@@ -4541,7 +4541,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "Yersinia pestis in the black rat, transmitted by fleas.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/08.jpg",
+     "src": "files/slides/history-epidemics/08.webp",
      "lec": "Epidemics in history",
      "n": 8
     }
@@ -4559,7 +4559,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "An ethical stain of the era.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/09.jpg",
+     "src": "files/slides/history-epidemics/09.webp",
      "lec": "Epidemics in history",
      "n": 9
     }
@@ -4577,7 +4577,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "Treponema pallidum remains sexually transmitted.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/10.jpg",
+     "src": "files/slides/history-epidemics/10.webp",
      "lec": "Epidemics in history",
      "n": 10
     }
@@ -4595,7 +4595,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "For a mildly contagious disease.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/11.jpg",
+     "src": "files/slides/history-epidemics/11.webp",
      "lec": "Epidemics in history",
      "n": 11
     }
@@ -4613,7 +4613,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "Mycobacterium leprae.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/11.jpg",
+     "src": "files/slides/history-epidemics/11.webp",
      "lec": "Epidemics in history",
      "n": 11
     }
@@ -4631,7 +4631,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "Reversing centuries of stigma.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/11.jpg",
+     "src": "files/slides/history-epidemics/11.webp",
      "lec": "Epidemics in history",
      "n": 11
     }
@@ -4649,7 +4649,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "Disease was personified in the poor and immigrants.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/12.jpg",
+     "src": "files/slides/history-epidemics/12.webp",
      "lec": "Epidemics in history",
      "n": 12
     }
@@ -4667,7 +4667,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "Vibrio cholerae identified in 1884.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/12.jpg",
+     "src": "files/slides/history-epidemics/12.webp",
      "lec": "Epidemics in history",
      "n": 12
     }
@@ -4685,7 +4685,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "A historical atrocity.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/14.jpg",
+     "src": "files/slides/history-epidemics/14.webp",
      "lec": "Epidemics in history",
      "n": 14
     }
@@ -4703,7 +4703,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "Leading to variolation and then vaccination.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/14.jpg",
+     "src": "files/slides/history-epidemics/14.webp",
      "lec": "Epidemics in history",
      "n": 14
     }
@@ -4721,7 +4721,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "Variola is smallpox.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/15.jpg",
+     "src": "files/slides/history-epidemics/15.webp",
      "lec": "Epidemics in history",
      "n": 15
     }
@@ -4739,7 +4739,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "After eradication in 1979.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/15.jpg",
+     "src": "files/slides/history-epidemics/15.webp",
      "lec": "Epidemics in history",
      "n": 15
     }
@@ -4757,7 +4757,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "Wasting, fever and cough leading to death.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/16.jpg",
+     "src": "files/slides/history-epidemics/16.webp",
      "lec": "Epidemics in history",
      "n": 16
     }
@@ -4775,7 +4775,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "A famous critique of medical self-congratulation.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/17.jpg",
+     "src": "files/slides/history-epidemics/17.webp",
      "lec": "Epidemics in history",
      "n": 17
     }
@@ -4793,7 +4793,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "The 'Black flu'.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/18.jpg",
+     "src": "files/slides/history-epidemics/18.webp",
      "lec": "Epidemics in history",
      "n": 18
     }
@@ -4811,7 +4811,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "Millions of deaths worldwide.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/19.jpg",
+     "src": "files/slides/history-epidemics/19.webp",
      "lec": "Epidemics in history",
      "n": 19
     }
@@ -4829,7 +4829,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "Alongside years of delay in credible investigation.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/19.jpg",
+     "src": "files/slides/history-epidemics/19.webp",
      "lec": "Epidemics in history",
      "n": 19
     }
@@ -4847,7 +4847,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "Swine flu 2009, mad cow 2001, bilharzia 1970s.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/21.jpg",
+     "src": "files/slides/history-epidemics/21.webp",
      "lec": "Epidemics in history",
      "n": 21
     }
@@ -4865,7 +4865,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "Acute paralysis of the four limbs.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/22.jpg",
+     "src": "files/slides/history-epidemics/22.webp",
      "lec": "Epidemics in history",
      "n": 22
     }
@@ -4896,7 +4896,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "The arrow points to: Syphilis. The 'French disease' of the 1490s; sexually transmitted; penicillin.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/09.jpg",
+     "src": "files/slides/history-epidemics/09.webp",
      "lec": "Epidemics in history",
      "n": 9
     }
@@ -4915,7 +4915,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "The arrow points to: Smallpox. Jenner's cowpox experiment 1798; eradicated 9 December 1979.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/15.jpg",
+     "src": "files/slides/history-epidemics/15.webp",
      "lec": "Epidemics in history",
      "n": 15
     }
@@ -4970,7 +4970,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "The arrow points to: AIDS. USA 1981, first called GRID; innocent/guilty victims; antiretrovirals.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/19.jpg",
+     "src": "files/slides/history-epidemics/19.webp",
      "lec": "Epidemics in history",
      "n": 19
     }
@@ -5001,7 +5001,7 @@ SINA.lectures["history-epidemics"] = {
    "why": "The arrow points to: Moroccan oil tragedy. 1959 epidemic of four-limb paralysis, Meknes then the Rif.",
    "slides": [
     {
-     "src": "files/slides/history-epidemics/22.jpg",
+     "src": "files/slides/history-epidemics/22.webp",
      "lec": "Epidemics in history",
      "n": 22
     }
@@ -5513,7 +5513,7 @@ SINA.lectures["history-technology"] = {
    "why": "He rolled a notebook into a cylinder and heard the heartbeat.",
    "slides": [
     {
-     "src": "files/slides/history-technology/04.jpg",
+     "src": "files/slides/history-technology/04.webp",
      "lec": "History of medical technology",
      "n": 4
     }
@@ -5531,7 +5531,7 @@ SINA.lectures["history-technology"] = {
    "why": "At 45, examined with his own invention.",
    "slides": [
     {
-     "src": "files/slides/history-technology/05.jpg",
+     "src": "files/slides/history-technology/05.webp",
      "lec": "History of medical technology",
      "n": 5
     }
@@ -5549,7 +5549,7 @@ SINA.lectures["history-technology"] = {
    "why": "Nobel Prize 1906.",
    "slides": [
     {
-     "src": "files/slides/history-technology/06.jpg",
+     "src": "files/slides/history-technology/06.webp",
      "lec": "History of medical technology",
      "n": 6
     }
@@ -5567,7 +5567,7 @@ SINA.lectures["history-technology"] = {
    "why": "Ernst Ruska, Nobel Prize 1986; it extended visualisation to molecules.",
    "slides": [
     {
-     "src": "files/slides/history-technology/07.jpg",
+     "src": "files/slides/history-technology/07.webp",
      "lec": "History of medical technology",
      "n": 7
     }
@@ -5585,7 +5585,7 @@ SINA.lectures["history-technology"] = {
    "why": "He received the first Nobel Prize in Physics in 1901.",
    "slides": [
     {
-     "src": "files/slides/history-technology/11.jpg",
+     "src": "files/slides/history-technology/11.webp",
      "lec": "History of medical technology",
      "n": 11
     }
@@ -5603,7 +5603,7 @@ SINA.lectures["history-technology"] = {
    "why": "Photography (1820s) also served the teaching of pathology.",
    "slides": [
     {
-     "src": "files/slides/history-technology/09.jpg",
+     "src": "files/slides/history-technology/09.webp",
      "lec": "History of medical technology",
      "n": 9
     }
@@ -5621,7 +5621,7 @@ SINA.lectures["history-technology"] = {
    "why": "140 biologists, physicians, lawyers and science writers.",
    "slides": [
     {
-     "src": "files/slides/history-technology/13.jpg",
+     "src": "files/slides/history-technology/13.webp",
      "lec": "History of medical technology",
      "n": 13
     }
@@ -5639,7 +5639,7 @@ SINA.lectures["history-technology"] = {
    "why": "Technology revolutionised the concept of disease and raises the question of normality.",
    "slides": [
     {
-     "src": "files/slides/history-technology/14.jpg",
+     "src": "files/slides/history-technology/14.webp",
      "lec": "History of medical technology",
      "n": 14
     }
@@ -5657,7 +5657,7 @@ SINA.lectures["history-technology"] = {
    "why": "He warned against relying too heavily on organic explanations.",
    "slides": [
     {
-     "src": "files/slides/history-technology/05.jpg",
+     "src": "files/slides/history-technology/05.webp",
      "lec": "History of medical technology",
      "n": 5
     }
@@ -5675,7 +5675,7 @@ SINA.lectures["history-technology"] = {
    "why": "It allowed detection of anatomical changes in the living.",
    "slides": [
     {
-     "src": "files/slides/history-technology/05.jpg",
+     "src": "files/slides/history-technology/05.webp",
      "lec": "History of medical technology",
      "n": 5
     }
@@ -5693,7 +5693,7 @@ SINA.lectures["history-technology"] = {
    "why": "The human side of technology.",
    "slides": [
     {
-     "src": "files/slides/history-technology/03.jpg",
+     "src": "files/slides/history-technology/03.webp",
      "lec": "History of medical technology",
      "n": 3
     }
@@ -5711,7 +5711,7 @@ SINA.lectures["history-technology"] = {
    "why": "For his obsession with the cylinder.",
    "slides": [
     {
-     "src": "files/slides/history-technology/05.jpg",
+     "src": "files/slides/history-technology/05.webp",
      "lec": "History of medical technology",
      "n": 5
     }
@@ -5729,7 +5729,7 @@ SINA.lectures["history-technology"] = {
    "why": "He then built many prototypes.",
    "slides": [
     {
-     "src": "files/slides/history-technology/04.jpg",
+     "src": "files/slides/history-technology/04.webp",
      "lec": "History of medical technology",
      "n": 4
     }
@@ -5747,7 +5747,7 @@ SINA.lectures["history-technology"] = {
    "why": "Detailed description of lung and heart sounds.",
    "slides": [
     {
-     "src": "files/slides/history-technology/05.jpg",
+     "src": "files/slides/history-technology/05.webp",
      "lec": "History of medical technology",
      "n": 5
     }
@@ -5765,7 +5765,7 @@ SINA.lectures["history-technology"] = {
    "why": "From tuberculosis, examined by his own invention.",
    "slides": [
     {
-     "src": "files/slides/history-technology/05.jpg",
+     "src": "files/slides/history-technology/05.webp",
      "lec": "History of medical technology",
      "n": 5
     }
@@ -5783,7 +5783,7 @@ SINA.lectures["history-technology"] = {
    "why": "1670, microscopic pathology.",
    "slides": [
     {
-     "src": "files/slides/history-technology/06.jpg",
+     "src": "files/slides/history-technology/06.webp",
      "lec": "History of medical technology",
      "n": 6
     }
@@ -5801,7 +5801,7 @@ SINA.lectures["history-technology"] = {
    "why": "For the neuron theory and synapses.",
    "slides": [
     {
-     "src": "files/slides/history-technology/06.jpg",
+     "src": "files/slides/history-technology/06.webp",
      "lec": "History of medical technology",
      "n": 6
     }
@@ -5819,7 +5819,7 @@ SINA.lectures["history-technology"] = {
    "why": "Rods and cones of the retina are shown as an example.",
    "slides": [
     {
-     "src": "files/slides/history-technology/08.jpg",
+     "src": "files/slides/history-technology/08.webp",
      "lec": "History of medical technology",
      "n": 8
     }
@@ -5837,7 +5837,7 @@ SINA.lectures["history-technology"] = {
    "why": "Chronophotography studied movement.",
    "slides": [
     {
-     "src": "files/slides/history-technology/09.jpg",
+     "src": "files/slides/history-technology/09.webp",
      "lec": "History of medical technology",
      "n": 9
     }
@@ -5855,7 +5855,7 @@ SINA.lectures["history-technology"] = {
    "why": "All descendants of Röntgen's discovery.",
    "slides": [
     {
-     "src": "files/slides/history-technology/12.jpg",
+     "src": "files/slides/history-technology/12.webp",
      "lec": "History of medical technology",
      "n": 12
     }
@@ -5873,7 +5873,7 @@ SINA.lectures["history-technology"] = {
    "why": "Discussed at Asilomar 1975.",
    "slides": [
     {
-     "src": "files/slides/history-technology/13.jpg",
+     "src": "files/slides/history-technology/13.webp",
      "lec": "History of medical technology",
      "n": 13
     }
@@ -5891,7 +5891,7 @@ SINA.lectures["history-technology"] = {
    "why": "Part of the biotechnology discussion.",
    "slides": [
     {
-     "src": "files/slides/history-technology/13.jpg",
+     "src": "files/slides/history-technology/13.webp",
      "lec": "History of medical technology",
      "n": 13
     }
@@ -5909,7 +5909,7 @@ SINA.lectures["history-technology"] = {
    "why": "With irrefutable benefits and paradoxes.",
    "slides": [
     {
-     "src": "files/slides/history-technology/14.jpg",
+     "src": "files/slides/history-technology/14.webp",
      "lec": "History of medical technology",
      "n": 14
     }
@@ -5927,7 +5927,7 @@ SINA.lectures["history-technology"] = {
    "why": "'What is normality?'",
    "slides": [
     {
-     "src": "files/slides/history-technology/14.jpg",
+     "src": "files/slides/history-technology/14.webp",
      "lec": "History of medical technology",
      "n": 14
     }
@@ -5946,7 +5946,7 @@ SINA.lectures["history-technology"] = {
    "why": "The arrow points to: The microscope. Van Leeuwenhoek 1670: microscopic pathology begins.",
    "slides": [
     {
-     "src": "files/slides/history-technology/06.jpg",
+     "src": "files/slides/history-technology/06.webp",
      "lec": "History of medical technology",
      "n": 6
     }
@@ -5977,7 +5977,7 @@ SINA.lectures["history-technology"] = {
    "why": "The arrow points to: Photography. 1820s: used in teaching pathology and studying movement.",
    "slides": [
     {
-     "src": "files/slides/history-technology/09.jpg",
+     "src": "files/slides/history-technology/09.webp",
      "lec": "History of medical technology",
      "n": 9
     }
@@ -6008,7 +6008,7 @@ SINA.lectures["history-technology"] = {
    "why": "The arrow points to: Neuron theory. Ramón y Cajal described synapses; Nobel 1906.",
    "slides": [
     {
-     "src": "files/slides/history-technology/06.jpg",
+     "src": "files/slides/history-technology/06.webp",
      "lec": "History of medical technology",
      "n": 6
     }
@@ -6542,7 +6542,7 @@ SINA.lectures["history-surgery"] = {
    "why": "Surgery is the work of the hand; medicine the work of the mind.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/04.jpg",
+     "src": "files/slides/history-surgery/04.webp",
      "lec": "History of surgery",
      "n": 4
     }
@@ -6560,7 +6560,7 @@ SINA.lectures["history-surgery"] = {
    "why": "An Egyptian surgical treatise interpreted in 1930.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/11.jpg",
+     "src": "files/slides/history-surgery/11.webp",
      "lec": "History of surgery",
      "n": 11
     }
@@ -6578,7 +6578,7 @@ SINA.lectures["history-surgery"] = {
    "why": "Harming a slave only required replacing the slave.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/10.jpg",
+     "src": "files/slides/history-surgery/10.webp",
      "lec": "History of surgery",
      "n": 10
     }
@@ -6596,7 +6596,7 @@ SINA.lectures["history-surgery"] = {
    "why": "Translated into Latin: bloodletting, cautery, operations and instruments.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/13.jpg",
+     "src": "files/slides/history-surgery/13.webp",
      "lec": "History of surgery",
      "n": 13
     }
@@ -6614,7 +6614,7 @@ SINA.lectures["history-surgery"] = {
    "why": "Paré (1510–1590) is the father of modern surgery.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/14.jpg",
+     "src": "files/slides/history-surgery/14.webp",
      "lec": "History of surgery",
      "n": 14
     }
@@ -6632,7 +6632,7 @@ SINA.lectures["history-surgery"] = {
    "why": "Physicians were university scientists; surgeons learned by doing.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/15.jpg",
+     "src": "files/slides/history-surgery/15.webp",
      "lec": "History of surgery",
      "n": 15
     }
@@ -6650,7 +6650,7 @@ SINA.lectures["history-surgery"] = {
    "why": "Chloroform followed in 1845; before that, alcohol, opium and bleeding induced fainting.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/20.jpg",
+     "src": "files/slides/history-surgery/20.webp",
      "lec": "History of surgery",
      "n": 20
     }
@@ -6668,7 +6668,7 @@ SINA.lectures["history-surgery"] = {
    "why": "Lister used carbolic acid in 1867; gloves were patented in 1878.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/22.jpg",
+     "src": "files/slides/history-surgery/22.webp",
      "lec": "History of surgery",
      "n": 22
     }
@@ -6686,7 +6686,7 @@ SINA.lectures["history-surgery"] = {
    "why": "The first gall-bladder operation was 1867.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/23.jpg",
+     "src": "files/slides/history-surgery/23.webp",
      "lec": "History of surgery",
      "n": 23
     }
@@ -6704,7 +6704,7 @@ SINA.lectures["history-surgery"] = {
    "why": "Murray won in 1990 for the first kidney transplant (1954).",
    "slides": [
     {
-     "src": "files/slides/history-surgery/23.jpg",
+     "src": "files/slides/history-surgery/23.webp",
      "lec": "History of surgery",
      "n": 23
     }
@@ -6722,7 +6722,7 @@ SINA.lectures["history-surgery"] = {
    "why": "In South Africa; Lillehei did the first open-heart operation in 1952 using hypothermia.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/23.jpg",
+     "src": "files/slides/history-surgery/23.webp",
      "lec": "History of surgery",
      "n": 23
     }
@@ -6740,7 +6740,7 @@ SINA.lectures["history-surgery"] = {
    "why": "Solved by anaesthesia and antisepsis/asepsis.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/17.jpg",
+     "src": "files/slides/history-surgery/17.webp",
      "lec": "History of surgery",
      "n": 17
     }
@@ -6758,7 +6758,7 @@ SINA.lectures["history-surgery"] = {
    "why": "'Any fool can take off a leg. It takes a surgeon to save one.'",
    "slides": [
     {
-     "src": "files/slides/history-surgery/03.jpg",
+     "src": "files/slides/history-surgery/03.webp",
      "lec": "History of surgery",
      "n": 3
     }
@@ -6776,7 +6776,7 @@ SINA.lectures["history-surgery"] = {
    "why": "Born from warfare and survival.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/05.jpg",
+     "src": "files/slides/history-surgery/05.webp",
      "lec": "History of surgery",
      "n": 5
     }
@@ -6794,7 +6794,7 @@ SINA.lectures["history-surgery"] = {
    "why": "Urgent surgery is necessity.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/05.jpg",
+     "src": "files/slides/history-surgery/05.webp",
      "lec": "History of surgery",
      "n": 5
     }
@@ -6812,7 +6812,7 @@ SINA.lectures["history-surgery"] = {
    "why": "About 12,000 BC.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/07.jpg",
+     "src": "files/slides/history-surgery/07.webp",
      "lec": "History of surgery",
      "n": 7
     }
@@ -6830,7 +6830,7 @@ SINA.lectures["history-surgery"] = {
    "why": "Their bites closed wounds.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/09.jpg",
+     "src": "files/slides/history-surgery/09.webp",
      "lec": "History of surgery",
      "n": 9
     }
@@ -6848,7 +6848,7 @@ SINA.lectures["history-surgery"] = {
    "why": "Ancient evidence of orthopaedic care.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/06.jpg",
+     "src": "files/slides/history-surgery/06.webp",
      "lec": "History of surgery",
      "n": 6
     }
@@ -6866,7 +6866,7 @@ SINA.lectures["history-surgery"] = {
    "why": "Interpreted in 1930.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/11.jpg",
+     "src": "files/slides/history-surgery/11.webp",
      "lec": "History of surgery",
      "n": 11
     }
@@ -6884,7 +6884,7 @@ SINA.lectures["history-surgery"] = {
    "why": "Mummification required extensive handling of bodies.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/12.jpg",
+     "src": "files/slides/history-surgery/12.webp",
      "lec": "History of surgery",
      "n": 12
     }
@@ -6902,7 +6902,7 @@ SINA.lectures["history-surgery"] = {
    "why": "Bloodletting, cautery, operations and instruments.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/13.jpg",
+     "src": "files/slides/history-surgery/13.webp",
      "lec": "History of surgery",
      "n": 13
     }
@@ -6920,7 +6920,7 @@ SINA.lectures["history-surgery"] = {
    "why": "Surgeons came from the barber class.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/15.jpg",
+     "src": "files/slides/history-surgery/15.webp",
      "lec": "History of surgery",
      "n": 15
     }
@@ -6938,7 +6938,7 @@ SINA.lectures["history-surgery"] = {
    "why": "The Royal College of Surgeons of England in 1843.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/16.jpg",
+     "src": "files/slides/history-surgery/16.webp",
      "lec": "History of surgery",
      "n": 16
     }
@@ -6956,7 +6956,7 @@ SINA.lectures["history-surgery"] = {
    "why": "War drives surgical progress.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/17.jpg",
+     "src": "files/slides/history-surgery/17.webp",
      "lec": "History of surgery",
      "n": 17
     }
@@ -6974,7 +6974,7 @@ SINA.lectures["history-surgery"] = {
    "why": "Pre-anaesthetic amputations were brutal.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/20.jpg",
+     "src": "files/slides/history-surgery/20.webp",
      "lec": "History of surgery",
      "n": 20
     }
@@ -6992,7 +6992,7 @@ SINA.lectures["history-surgery"] = {
    "why": "An icon of modern surgery.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/21.jpg",
+     "src": "files/slides/history-surgery/21.webp",
      "lec": "History of surgery",
      "n": 21
     }
@@ -7010,7 +7010,7 @@ SINA.lectures["history-surgery"] = {
    "why": "Asepsis preferred over antisepsis.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/22.jpg",
+     "src": "files/slides/history-surgery/22.webp",
      "lec": "History of surgery",
      "n": 22
     }
@@ -7028,7 +7028,7 @@ SINA.lectures["history-surgery"] = {
    "why": "Start of the surgical century.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/23.jpg",
+     "src": "files/slides/history-surgery/23.webp",
      "lec": "History of surgery",
      "n": 23
     }
@@ -7046,7 +7046,7 @@ SINA.lectures["history-surgery"] = {
    "why": "Cooling the patient bought time.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/23.jpg",
+     "src": "files/slides/history-surgery/23.webp",
      "lec": "History of surgery",
      "n": 23
     }
@@ -7064,7 +7064,7 @@ SINA.lectures["history-surgery"] = {
    "why": "For the first kidney transplant (1954).",
    "slides": [
     {
-     "src": "files/slides/history-surgery/23.jpg",
+     "src": "files/slides/history-surgery/23.webp",
      "lec": "History of surgery",
      "n": 23
     }
@@ -7082,7 +7082,7 @@ SINA.lectures["history-surgery"] = {
    "why": "Reconstructing the wounded.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/23.jpg",
+     "src": "files/slides/history-surgery/23.webp",
      "lec": "History of surgery",
      "n": 23
     }
@@ -7100,7 +7100,7 @@ SINA.lectures["history-surgery"] = {
    "why": "Late 20th-century developments.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/23.jpg",
+     "src": "files/slides/history-surgery/23.webp",
      "lec": "History of surgery",
      "n": 23
     }
@@ -7118,7 +7118,7 @@ SINA.lectures["history-surgery"] = {
    "why": "Current ethical debates.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/24.jpg",
+     "src": "files/slides/history-surgery/24.webp",
      "lec": "History of surgery",
      "n": 24
     }
@@ -7149,7 +7149,7 @@ SINA.lectures["history-surgery"] = {
    "why": "The arrow points to: Edwin Smith Papyrus. Egyptian surgical treatise, 48 case reports, interpreted 1930.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/11.jpg",
+     "src": "files/slides/history-surgery/11.webp",
      "lec": "History of surgery",
      "n": 11
     }
@@ -7168,7 +7168,7 @@ SINA.lectures["history-surgery"] = {
    "why": "The arrow points to: Babylonian code. Malpractice law: hands cut off for harming a free man.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/10.jpg",
+     "src": "files/slides/history-surgery/10.webp",
      "lec": "History of surgery",
      "n": 10
     }
@@ -7187,7 +7187,7 @@ SINA.lectures["history-surgery"] = {
    "why": "The arrow points to: Al-Zahrawi (Abulcasis). Dominated medieval surgery: bloodletting, cautery, instruments.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/13.jpg",
+     "src": "files/slides/history-surgery/13.webp",
      "lec": "History of surgery",
      "n": 13
     }
@@ -7206,7 +7206,7 @@ SINA.lectures["history-surgery"] = {
    "why": "The arrow points to: Ambroise Paré. 1510–1590, father of surgery: 'I bandage them but God heals them'.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/14.jpg",
+     "src": "files/slides/history-surgery/14.webp",
      "lec": "History of surgery",
      "n": 14
     }
@@ -7237,7 +7237,7 @@ SINA.lectures["history-surgery"] = {
    "why": "The arrow points to: Antisepsis and asepsis. Semmelweis 1847, Lister 1867, rubber gloves 1878.",
    "slides": [
     {
-     "src": "files/slides/history-surgery/22.jpg",
+     "src": "files/slides/history-surgery/22.webp",
      "lec": "History of surgery",
      "n": 22
     }
@@ -7744,7 +7744,7 @@ SINA.lectures["history-medical-art"] = {
    "why": "Contempt mixes anger and disgust with a sense of superiority.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/08.jpg",
+     "src": "files/slides/history-medical-art/08.webp",
      "lec": "The art of medicine: emotions,",
      "n": 8
     }
@@ -7762,7 +7762,7 @@ SINA.lectures["history-medical-art"] = {
    "why": "A strong aversion to odours, tastes, sights or actions.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/09.jpg",
+     "src": "files/slides/history-medical-art/09.webp",
      "lec": "The art of medicine: emotions,",
      "n": 9
     }
@@ -7780,7 +7780,7 @@ SINA.lectures["history-medical-art"] = {
    "why": "A sudden, unexpected reaction.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/10.jpg",
+     "src": "files/slides/history-medical-art/10.webp",
      "lec": "The art of medicine: emotions,",
      "n": 10
     }
@@ -7798,12 +7798,12 @@ SINA.lectures["history-medical-art"] = {
    "why": "The keys are self-awareness, self-regulation, motivation, empathy and social skills.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/31.jpg",
+     "src": "files/slides/history-medical-art/31.webp",
      "lec": "The art of medicine: emotions,",
      "n": 31
     },
     {
-     "src": "files/slides/history-medical-art/38.jpg",
+     "src": "files/slides/history-medical-art/38.webp",
      "lec": "The art of medicine: emotions,",
      "n": 38
     }
@@ -7821,7 +7821,7 @@ SINA.lectures["history-medical-art"] = {
    "why": "Pragmatic = performance-driven; humanistic = relationship-driven.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/21.jpg",
+     "src": "files/slides/history-medical-art/21.webp",
      "lec": "The art of medicine: emotions,",
      "n": 21
     }
@@ -7839,7 +7839,7 @@ SINA.lectures["history-medical-art"] = {
    "why": "Using short-term tools (breathing, grounding) and long-term ones (journaling, self-compassion).",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/38.jpg",
+     "src": "files/slides/history-medical-art/38.webp",
      "lec": "The art of medicine: emotions,",
      "n": 38
     }
@@ -7857,7 +7857,7 @@ SINA.lectures["history-medical-art"] = {
    "why": "Long-term: proactive thinking, journaling, emotional hygiene, visual imagery, cognitive empathy, self-compassion.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/38.jpg",
+     "src": "files/slides/history-medical-art/38.webp",
      "lec": "The art of medicine: emotions,",
      "n": 38
     }
@@ -7875,12 +7875,12 @@ SINA.lectures["history-medical-art"] = {
    "why": "Emotional = feeling what the other feels; behavioural = compassion, acting to help.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/38.jpg",
+     "src": "files/slides/history-medical-art/38.webp",
      "lec": "The art of medicine: emotions,",
      "n": 38
     },
     {
-     "src": "files/slides/history-medical-art/44.jpg",
+     "src": "files/slides/history-medical-art/44.webp",
      "lec": "The art of medicine: emotions,",
      "n": 44
     }
@@ -7898,7 +7898,7 @@ SINA.lectures["history-medical-art"] = {
    "why": "It names the feeling and offers presence rather than judgement.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/47.jpg",
+     "src": "files/slides/history-medical-art/47.webp",
      "lec": "The art of medicine: emotions,",
      "n": 47
     }
@@ -7916,7 +7916,7 @@ SINA.lectures["history-medical-art"] = {
    "why": "Disagree with grace and manner.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/55.jpg",
+     "src": "files/slides/history-medical-art/55.webp",
      "lec": "The art of medicine: emotions,",
      "n": 55
     }
@@ -7934,7 +7934,7 @@ SINA.lectures["history-medical-art"] = {
    "why": "It maps conflict-resolution styles on these two axes.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/59.jpg",
+     "src": "files/slides/history-medical-art/59.webp",
      "lec": "The art of medicine: emotions,",
      "n": 59
     }
@@ -7952,7 +7952,7 @@ SINA.lectures["history-medical-art"] = {
    "why": "State what you observed, how you felt, the need behind it, and a concrete request.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/64.jpg",
+     "src": "files/slides/history-medical-art/64.webp",
      "lec": "The art of medicine: emotions,",
      "n": 64
     }
@@ -7970,7 +7970,7 @@ SINA.lectures["history-medical-art"] = {
    "why": "The 'but' negates the empathy expressed.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/47.jpg",
+     "src": "files/slides/history-medical-art/47.webp",
      "lec": "The art of medicine: emotions,",
      "n": 47
     }
@@ -7988,7 +7988,7 @@ SINA.lectures["history-medical-art"] = {
    "why": "Uncertainty while trying to make sense of something.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/02.jpg",
+     "src": "files/slides/history-medical-art/02.webp",
      "lec": "The art of medicine: emotions,",
      "n": 2
     }
@@ -8006,7 +8006,7 @@ SINA.lectures["history-medical-art"] = {
    "why": "A natural response to perceived danger.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/03.jpg",
+     "src": "files/slides/history-medical-art/03.webp",
      "lec": "The art of medicine: emotions,",
      "n": 3
     }
@@ -8024,7 +8024,7 @@ SINA.lectures["history-medical-art"] = {
    "why": "Ease and readiness, no visible tension.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/05.jpg",
+     "src": "files/slides/history-medical-art/05.webp",
      "lec": "The art of medicine: emotions,",
      "n": 5
     }
@@ -8042,7 +8042,7 @@ SINA.lectures["history-medical-art"] = {
    "why": "Low energy, dejection, unfulfilled expectation.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/06.jpg",
+     "src": "files/slides/history-medical-art/06.webp",
      "lec": "The art of medicine: emotions,",
      "n": 6
     }
@@ -8060,7 +8060,7 @@ SINA.lectures["history-medical-art"] = {
    "why": "Sorrow and emotional pain.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/07.jpg",
+     "src": "files/slides/history-medical-art/07.webp",
      "lec": "The art of medicine: emotions,",
      "n": 7
     }
@@ -8078,7 +8078,7 @@ SINA.lectures["history-medical-art"] = {
    "why": "Empathy expands what the observer perceives.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/11.jpg",
+     "src": "files/slides/history-medical-art/11.webp",
      "lec": "The art of medicine: emotions,",
      "n": 11
     }
@@ -8096,7 +8096,7 @@ SINA.lectures["history-medical-art"] = {
    "why": "'When we slow down to see, we begin to understand.'",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/12.jpg",
+     "src": "files/slides/history-medical-art/12.webp",
      "lec": "The art of medicine: emotions,",
      "n": 12
     }
@@ -8114,7 +8114,7 @@ SINA.lectures["history-medical-art"] = {
    "why": "The humanistic style is relationship-driven.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/21.jpg",
+     "src": "files/slides/history-medical-art/21.webp",
      "lec": "The art of medicine: emotions,",
      "n": 21
     }
@@ -8132,7 +8132,7 @@ SINA.lectures["history-medical-art"] = {
    "why": "Alongside mindset.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/15.jpg",
+     "src": "files/slides/history-medical-art/15.webp",
      "lec": "The art of medicine: emotions,",
      "n": 15
     }
@@ -8150,7 +8150,7 @@ SINA.lectures["history-medical-art"] = {
    "why": "Emotional self-awareness.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/30.jpg",
+     "src": "files/slides/history-medical-art/30.webp",
      "lec": "The art of medicine: emotions,",
      "n": 30
     }
@@ -8168,7 +8168,7 @@ SINA.lectures["history-medical-art"] = {
    "why": "A component of self-awareness.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/33.jpg",
+     "src": "files/slides/history-medical-art/33.webp",
      "lec": "The art of medicine: emotions,",
      "n": 33
     }
@@ -8186,7 +8186,7 @@ SINA.lectures["history-medical-art"] = {
    "why": "With breathing, posture, cognitive break, positive self-talk.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/38.jpg",
+     "src": "files/slides/history-medical-art/38.webp",
      "lec": "The art of medicine: emotions,",
      "n": 38
     }
@@ -8204,7 +8204,7 @@ SINA.lectures["history-medical-art"] = {
    "why": "Rephrasing negative into proactive thinking.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/39.jpg",
+     "src": "files/slides/history-medical-art/39.webp",
      "lec": "The art of medicine: emotions,",
      "n": 39
     }
@@ -8222,7 +8222,7 @@ SINA.lectures["history-medical-art"] = {
    "why": "Cognitive, emotional, behavioural.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/44.jpg",
+     "src": "files/slides/history-medical-art/44.webp",
      "lec": "The art of medicine: emotions,",
      "n": 44
     }
@@ -8240,7 +8240,7 @@ SINA.lectures["history-medical-art"] = {
    "why": "Contrast with naming the embarrassment.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/46.jpg",
+     "src": "files/slides/history-medical-art/46.webp",
      "lec": "The art of medicine: emotions,",
      "n": 46
     }
@@ -8258,12 +8258,12 @@ SINA.lectures["history-medical-art"] = {
    "why": "Better: acknowledge, then offer to talk it through.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/08.jpg",
+     "src": "files/slides/history-medical-art/08.webp",
      "lec": "The art of medicine: emotions,",
      "n": 8
     },
     {
-     "src": "files/slides/history-medical-art/48.jpg",
+     "src": "files/slides/history-medical-art/48.webp",
      "lec": "The art of medicine: emotions,",
      "n": 48
     }
@@ -8281,7 +8281,7 @@ SINA.lectures["history-medical-art"] = {
    "why": "With active listening, disagreeing, conflict resolution, NVC.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/51.jpg",
+     "src": "files/slides/history-medical-art/51.webp",
      "lec": "The art of medicine: emotions,",
      "n": 51
     }
@@ -8299,7 +8299,7 @@ SINA.lectures["history-medical-art"] = {
    "why": "Defining conflict styles.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/59.jpg",
+     "src": "files/slides/history-medical-art/59.webp",
      "lec": "The art of medicine: emotions,",
      "n": 59
     }
@@ -8317,7 +8317,7 @@ SINA.lectures["history-medical-art"] = {
    "why": "Request follows: a concrete, willing action.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/64.jpg",
+     "src": "files/slides/history-medical-art/64.webp",
      "lec": "The art of medicine: emotions,",
      "n": 64
     }
@@ -8335,7 +8335,7 @@ SINA.lectures["history-medical-art"] = {
    "why": "E.g. put the phone aside for 10 minutes.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/64.jpg",
+     "src": "files/slides/history-medical-art/64.webp",
      "lec": "The art of medicine: emotions,",
      "n": 64
     }
@@ -8353,7 +8353,7 @@ SINA.lectures["history-medical-art"] = {
    "why": "Such statements negate the acknowledgement.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/49.jpg",
+     "src": "files/slides/history-medical-art/49.webp",
      "lec": "The art of medicine: emotions,",
      "n": 49
     }
@@ -8444,7 +8444,7 @@ SINA.lectures["history-medical-art"] = {
    "why": "The arrow points to: Non-violent communication. Observation → feeling → need → request.",
    "slides": [
     {
-     "src": "files/slides/history-medical-art/64.jpg",
+     "src": "files/slides/history-medical-art/64.webp",
      "lec": "The art of medicine: emotions, self-care and understanding others",
      "n": 64
     }
@@ -9045,7 +9045,7 @@ SINA.lectures["history-booklet"] = {
    "why": "Anatome means cutting up: dissection.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/07.jpg",
+     "src": "files/slides/history-booklet/07.webp",
      "lec": "History booklet",
      "n": 7,
      "unit": "page"
@@ -9064,7 +9064,7 @@ SINA.lectures["history-booklet"] = {
    "why": "It served religious and funerary purposes.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/08.jpg",
+     "src": "files/slides/history-booklet/08.webp",
      "lec": "History booklet",
      "n": 8,
      "unit": "page"
@@ -9089,7 +9089,7 @@ SINA.lectures["history-booklet"] = {
    "why": "In ancient Greece human dissection was generally forbidden or restricted, so internal anatomy came mostly from animals.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/08.jpg",
+     "src": "files/slides/history-booklet/08.webp",
      "lec": "History booklet",
      "n": 8,
      "unit": "page"
@@ -9108,7 +9108,7 @@ SINA.lectures["history-booklet"] = {
    "why": "He was physician to gladiators and worked mostly on animals.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/09.jpg",
+     "src": "files/slides/history-booklet/09.webp",
      "lec": "History booklet",
      "n": 9,
      "unit": "page"
@@ -9133,7 +9133,7 @@ SINA.lectures["history-booklet"] = {
    "why": "Explaining a structure by the purpose it serves is teleology: telos, purpose.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/09.jpg",
+     "src": "files/slides/history-booklet/09.webp",
      "lec": "History booklet",
      "n": 9,
      "unit": "page"
@@ -9152,7 +9152,7 @@ SINA.lectures["history-booklet"] = {
    "why": "Andreas Vesalius.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/10.jpg",
+     "src": "files/slides/history-booklet/10.webp",
      "lec": "History booklet",
      "n": 10,
      "unit": "page"
@@ -9171,7 +9171,7 @@ SINA.lectures["history-booklet"] = {
    "why": "Laennec popularised auscultation.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/11.jpg",
+     "src": "files/slides/history-booklet/11.webp",
      "lec": "History booklet",
      "n": 11,
      "unit": "page"
@@ -9190,7 +9190,7 @@ SINA.lectures["history-booklet"] = {
    "why": "The scandal contributed to the Anatomy Act of 1832.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/11.jpg",
+     "src": "files/slides/history-booklet/11.webp",
      "lec": "History booklet",
      "n": 11,
      "unit": "page"
@@ -9215,7 +9215,7 @@ SINA.lectures["history-booklet"] = {
    "why": "The 1832 Anatomy Act gave medical schools legal access to unclaimed bodies and regulated dissection, ending the trade of the resurrectionists.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/12.jpg",
+     "src": "files/slides/history-booklet/12.webp",
      "lec": "History booklet",
      "n": 12,
      "unit": "page"
@@ -9240,7 +9240,7 @@ SINA.lectures["history-booklet"] = {
    "why": "Gray's Anatomy (1858) was illustrated by Henry Vandyke Carter.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/12.jpg",
+     "src": "files/slides/history-booklet/12.webp",
      "lec": "History booklet",
      "n": 12,
      "unit": "page"
@@ -9265,7 +9265,7 @@ SINA.lectures["history-booklet"] = {
    "why": "Physis, nature, + logos, study: the study of nature.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/15.jpg",
+     "src": "files/slides/history-booklet/15.webp",
      "lec": "History booklet",
      "n": 15,
      "unit": "page"
@@ -9290,7 +9290,7 @@ SINA.lectures["history-booklet"] = {
    "why": "Vitalism: living beings have a life force beyond physics and chemistry.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/15.jpg",
+     "src": "files/slides/history-booklet/15.webp",
      "lec": "History booklet",
      "n": 15,
      "unit": "page"
@@ -9315,7 +9315,7 @@ SINA.lectures["history-booklet"] = {
    "why": "Four humours: yellow bile goes with fire, hot and dry; blood with air, phlegm with water, black bile with earth.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/16.jpg",
+     "src": "files/slides/history-booklet/16.webp",
      "lec": "History booklet",
      "n": 16,
      "unit": "page"
@@ -9334,7 +9334,7 @@ SINA.lectures["history-booklet"] = {
    "why": "Natural: liver. Animal: brain.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/17.jpg",
+     "src": "files/slides/history-booklet/17.webp",
      "lec": "History booklet",
      "n": 17,
      "unit": "page"
@@ -9359,7 +9359,7 @@ SINA.lectures["history-booklet"] = {
    "why": "Galen thought blood seeped from the right to the left ventricle through invisible pores in the septum; the pulmonary circulation came later.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/17.jpg",
+     "src": "files/slides/history-booklet/17.webp",
      "lec": "History booklet",
      "n": 17,
      "unit": "page"
@@ -9378,7 +9378,7 @@ SINA.lectures["history-booklet"] = {
    "why": "Servetus described it later, in 1553.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/18.jpg",
+     "src": "files/slides/history-booklet/18.webp",
      "lec": "History booklet",
      "n": 18,
      "unit": "page"
@@ -9397,7 +9397,7 @@ SINA.lectures["history-booklet"] = {
    "why": "A quantitative argument, plus ligature experiments.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/19.jpg",
+     "src": "files/slides/history-booklet/19.webp",
      "lec": "History booklet",
      "n": 19,
      "unit": "page"
@@ -9416,7 +9416,7 @@ SINA.lectures["history-booklet"] = {
    "why": "Mind-body dualism: res cogitans and res extensa.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/19.jpg",
+     "src": "files/slides/history-booklet/19.webp",
      "lec": "History booklet",
      "n": 19,
      "unit": "page"
@@ -9441,7 +9441,7 @@ SINA.lectures["history-booklet"] = {
    "why": "Galvani made frog muscles contract with electricity, founding bioelectricity.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/20.jpg",
+     "src": "files/slides/history-booklet/20.webp",
      "lec": "History booklet",
      "n": 20,
      "unit": "page"
@@ -9466,7 +9466,7 @@ SINA.lectures["history-booklet"] = {
    "why": "Comte's three stages: theological, metaphysical, then the positive stage, which seeks laws through observation.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/21.jpg",
+     "src": "files/slides/history-booklet/21.webp",
      "lec": "History booklet",
      "n": 21,
      "unit": "page"
@@ -9491,7 +9491,7 @@ SINA.lectures["history-booklet"] = {
    "why": "Bell and Magendie showed that the dorsal roots are sensory and the ventral roots motor.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/21.jpg",
+     "src": "files/slides/history-booklet/21.webp",
      "lec": "History booklet",
      "n": 21,
      "unit": "page"
@@ -9516,7 +9516,7 @@ SINA.lectures["history-booklet"] = {
    "why": "Claude Bernard introduced the milieu intérieur, the stable internal environment behind homeostasis.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/22.jpg",
+     "src": "files/slides/history-booklet/22.webp",
      "lec": "History booklet",
      "n": 22,
      "unit": "page"
@@ -9541,7 +9541,7 @@ SINA.lectures["history-booklet"] = {
    "why": "Through St Martin's gastric fistula, Beaumont showed that gastric juice digests food chemically.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/22.jpg",
+     "src": "files/slides/history-booklet/22.webp",
      "lec": "History booklet",
      "n": 22,
      "unit": "page"
@@ -9560,7 +9560,7 @@ SINA.lectures["history-booklet"] = {
    "why": "Helsinki (1964) developed the guidance further.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/23.jpg",
+     "src": "files/slides/history-booklet/23.webp",
      "lec": "History booklet",
      "n": 23,
      "unit": "page"
@@ -9585,7 +9585,7 @@ SINA.lectures["history-booklet"] = {
    "why": "Broca linked loss of speech production to a lesion of the left frontal lobe, Broca's area.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/23.jpg",
+     "src": "files/slides/history-booklet/23.webp",
      "lec": "History booklet",
      "n": 23,
      "unit": "page"
@@ -9605,7 +9605,7 @@ SINA.lectures["history-booklet"] = {
    "why": "The arrow points to: Ancient Egypt. Embalming gave practical knowledge of the organs, but for religious and funerary purposes, not anatomical science.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/08.jpg",
+     "src": "files/slides/history-booklet/08.webp",
      "lec": "History of medicine booklet: why study it, anatomy and physiology",
      "n": 8
     }
@@ -9624,7 +9624,7 @@ SINA.lectures["history-booklet"] = {
    "why": "The arrow points to: Ancient Greece. Surface anatomy in sculpture, little human dissection; the Hippocratic theory of the four humours.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/08.jpg",
+     "src": "files/slides/history-booklet/08.webp",
      "lec": "History of medicine booklet: why study it, anatomy and physiology",
      "n": 8
     }
@@ -9655,7 +9655,7 @@ SINA.lectures["history-booklet"] = {
    "why": "The arrow points to: Ibn al-Nafis. 13th-century Syrian physician who correctly described pulmonary circulation.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/18.jpg",
+     "src": "files/slides/history-booklet/18.webp",
      "lec": "History of medicine booklet: why study it, anatomy and physiology",
      "n": 18
     }
@@ -9674,7 +9674,7 @@ SINA.lectures["history-booklet"] = {
    "why": "The arrow points to: Andreas Vesalius. De humani corporis fabrica (1543) revolutionised anatomical teaching.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/10.jpg",
+     "src": "files/slides/history-booklet/10.webp",
      "lec": "History of medicine booklet: why study it, anatomy and physiology",
      "n": 10
     }
@@ -9693,7 +9693,7 @@ SINA.lectures["history-booklet"] = {
    "why": "The arrow points to: William Harvey. Showed by experiment and calculation that blood circulates; the heart is a pump.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/19.jpg",
+     "src": "files/slides/history-booklet/19.webp",
      "lec": "History of medicine booklet: why study it, anatomy and physiology",
      "n": 19
     }
@@ -9712,7 +9712,7 @@ SINA.lectures["history-booklet"] = {
    "why": "The arrow points to: René Descartes. Mechanism and mind-body dualism; the soul meets the body at the pineal gland.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/19.jpg",
+     "src": "files/slides/history-booklet/19.webp",
      "lec": "History of medicine booklet: why study it, anatomy and physiology",
      "n": 19
     }
@@ -9731,7 +9731,7 @@ SINA.lectures["history-booklet"] = {
    "why": "The arrow points to: Luigi Galvani. Electrical stimulation contracts frog muscle: the start of bioelectricity.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/20.jpg",
+     "src": "files/slides/history-booklet/20.webp",
      "lec": "History of medicine booklet: why study it, anatomy and physiology",
      "n": 20
     }
@@ -9750,7 +9750,7 @@ SINA.lectures["history-booklet"] = {
    "why": "The arrow points to: Bell-Magendie law. Sensory roots carry information to the cord; motor roots carry commands to muscles.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/21.jpg",
+     "src": "files/slides/history-booklet/21.webp",
      "lec": "History of medicine booklet: why study it, anatomy and physiology",
      "n": 21
     }
@@ -9769,7 +9769,7 @@ SINA.lectures["history-booklet"] = {
    "why": "The arrow points to: Claude Bernard. Founder of experimental physiology; the internal environment, basis of homeostasis.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/22.jpg",
+     "src": "files/slides/history-booklet/22.webp",
      "lec": "History of medicine booklet: why study it, anatomy and physiology",
      "n": 22
     }
@@ -9788,7 +9788,7 @@ SINA.lectures["history-booklet"] = {
    "why": "The arrow points to: Nuremberg Code. 1947: voluntary consent becomes essential in human experimentation.",
    "slides": [
     {
-     "src": "files/slides/history-booklet/23.jpg",
+     "src": "files/slides/history-booklet/23.webp",
      "lec": "History of medicine booklet: why study it, anatomy and physiology",
      "n": 23
     }
@@ -10128,7 +10128,7 @@ SINA.lectures["history-art-medicine"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/history-art-medicine/04.jpg",
+     "src": "files/slides/history-art-medicine/04.webp",
      "lec": "Art and medicine booklet",
      "n": 4
     }
@@ -10158,7 +10158,7 @@ SINA.lectures["history-art-medicine"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/history-art-medicine/04.jpg",
+     "src": "files/slides/history-art-medicine/04.webp",
      "lec": "Art and medicine booklet",
      "n": 4
     }
@@ -10188,7 +10188,7 @@ SINA.lectures["history-art-medicine"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/history-art-medicine/06.jpg",
+     "src": "files/slides/history-art-medicine/06.webp",
      "lec": "Art and medicine booklet",
      "n": 6
     }
@@ -10218,7 +10218,7 @@ SINA.lectures["history-art-medicine"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/history-art-medicine/06.jpg",
+     "src": "files/slides/history-art-medicine/06.webp",
      "lec": "Art and medicine booklet",
      "n": 6
     }
@@ -10248,7 +10248,7 @@ SINA.lectures["history-art-medicine"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/history-art-medicine/06.jpg",
+     "src": "files/slides/history-art-medicine/06.webp",
      "lec": "Art and medicine booklet",
      "n": 6
     }
@@ -10278,7 +10278,7 @@ SINA.lectures["history-art-medicine"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/history-art-medicine/07.jpg",
+     "src": "files/slides/history-art-medicine/07.webp",
      "lec": "Art and medicine booklet",
      "n": 7
     }
@@ -10308,7 +10308,7 @@ SINA.lectures["history-art-medicine"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/history-art-medicine/08.jpg",
+     "src": "files/slides/history-art-medicine/08.webp",
      "lec": "Art and medicine booklet",
      "n": 8
     }
@@ -10338,12 +10338,12 @@ SINA.lectures["history-art-medicine"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/history-art-medicine/08.jpg",
+     "src": "files/slides/history-art-medicine/08.webp",
      "lec": "Art and medicine booklet",
      "n": 8
     },
     {
-     "src": "files/slides/history-art-medicine/11.jpg",
+     "src": "files/slides/history-art-medicine/11.webp",
      "lec": "Art and medicine booklet",
      "n": 11
     }
@@ -10373,7 +10373,7 @@ SINA.lectures["history-art-medicine"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/history-art-medicine/12.jpg",
+     "src": "files/slides/history-art-medicine/12.webp",
      "lec": "Art and medicine booklet",
      "n": 12
     }
@@ -10403,7 +10403,7 @@ SINA.lectures["history-art-medicine"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/history-art-medicine/12.jpg",
+     "src": "files/slides/history-art-medicine/12.webp",
      "lec": "Art and medicine booklet",
      "n": 12
     }
@@ -10433,7 +10433,7 @@ SINA.lectures["history-art-medicine"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/history-art-medicine/13.jpg",
+     "src": "files/slides/history-art-medicine/13.webp",
      "lec": "Art and medicine booklet",
      "n": 13
     }
@@ -10463,7 +10463,7 @@ SINA.lectures["history-art-medicine"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/history-art-medicine/14.jpg",
+     "src": "files/slides/history-art-medicine/14.webp",
      "lec": "Art and medicine booklet",
      "n": 14
     }
@@ -10493,7 +10493,7 @@ SINA.lectures["history-art-medicine"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/history-art-medicine/14.jpg",
+     "src": "files/slides/history-art-medicine/14.webp",
      "lec": "Art and medicine booklet",
      "n": 14
     }
@@ -10531,7 +10531,7 @@ SINA.lectures["history-art-medicine"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/history-art-medicine/15.jpg",
+     "src": "files/slides/history-art-medicine/15.webp",
      "lec": "Art and medicine booklet",
      "n": 15
     }
@@ -10561,7 +10561,7 @@ SINA.lectures["history-art-medicine"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/history-art-medicine/16.jpg",
+     "src": "files/slides/history-art-medicine/16.webp",
      "lec": "Art and medicine booklet",
      "n": 16
     }
@@ -10591,7 +10591,7 @@ SINA.lectures["history-art-medicine"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/history-art-medicine/18.jpg",
+     "src": "files/slides/history-art-medicine/18.webp",
      "lec": "Art and medicine booklet",
      "n": 18
     }
@@ -10621,7 +10621,7 @@ SINA.lectures["history-art-medicine"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/history-art-medicine/18.jpg",
+     "src": "files/slides/history-art-medicine/18.webp",
      "lec": "Art and medicine booklet",
      "n": 18
     }
@@ -10651,7 +10651,7 @@ SINA.lectures["history-art-medicine"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/history-art-medicine/20.jpg",
+     "src": "files/slides/history-art-medicine/20.webp",
      "lec": "Art and medicine booklet",
      "n": 20
     }
@@ -10681,12 +10681,12 @@ SINA.lectures["history-art-medicine"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/history-art-medicine/22.jpg",
+     "src": "files/slides/history-art-medicine/22.webp",
      "lec": "Art and medicine booklet",
      "n": 22
     },
     {
-     "src": "files/slides/history-art-medicine/23.jpg",
+     "src": "files/slides/history-art-medicine/23.webp",
      "lec": "Art and medicine booklet",
      "n": 23
     }
@@ -10716,7 +10716,7 @@ SINA.lectures["history-art-medicine"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/history-art-medicine/22.jpg",
+     "src": "files/slides/history-art-medicine/22.webp",
      "lec": "Art and medicine booklet",
      "n": 22
     }
@@ -10746,7 +10746,7 @@ SINA.lectures["history-art-medicine"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/history-art-medicine/25.jpg",
+     "src": "files/slides/history-art-medicine/25.webp",
      "lec": "Art and medicine booklet",
      "n": 25
     }
@@ -10776,7 +10776,7 @@ SINA.lectures["history-art-medicine"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/history-art-medicine/26.jpg",
+     "src": "files/slides/history-art-medicine/26.webp",
      "lec": "Art and medicine booklet",
      "n": 26
     }
@@ -10806,7 +10806,7 @@ SINA.lectures["history-art-medicine"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/history-art-medicine/27.jpg",
+     "src": "files/slides/history-art-medicine/27.webp",
      "lec": "Art and medicine booklet",
      "n": 27
     }
@@ -10836,12 +10836,12 @@ SINA.lectures["history-art-medicine"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/history-art-medicine/29.jpg",
+     "src": "files/slides/history-art-medicine/29.webp",
      "lec": "Art and medicine booklet",
      "n": 29
     },
     {
-     "src": "files/slides/history-art-medicine/30.jpg",
+     "src": "files/slides/history-art-medicine/30.webp",
      "lec": "Art and medicine booklet",
      "n": 30
     }
@@ -10871,7 +10871,7 @@ SINA.lectures["history-art-medicine"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/history-art-medicine/31.jpg",
+     "src": "files/slides/history-art-medicine/31.webp",
      "lec": "Art and medicine booklet",
      "n": 31
     }
@@ -10901,7 +10901,7 @@ SINA.lectures["history-art-medicine"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/history-art-medicine/32.jpg",
+     "src": "files/slides/history-art-medicine/32.webp",
      "lec": "Art and medicine booklet",
      "n": 32
     }
@@ -10931,12 +10931,12 @@ SINA.lectures["history-art-medicine"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/history-art-medicine/33.jpg",
+     "src": "files/slides/history-art-medicine/33.webp",
      "lec": "Art and medicine booklet",
      "n": 33
     },
     {
-     "src": "files/slides/history-art-medicine/34.jpg",
+     "src": "files/slides/history-art-medicine/34.webp",
      "lec": "Art and medicine booklet",
      "n": 34
     }

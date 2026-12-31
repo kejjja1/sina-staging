@@ -240,7 +240,7 @@ SINA.lectures["genetics1-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-intro/08.jpg",
+     "src": "files/slides/genetics1-intro/08.webp",
      "lec": "Introduction to molecular genetics: nucleic acids",
      "n": 8
     }
@@ -283,7 +283,7 @@ SINA.lectures["genetics1-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-intro/13.jpg",
+     "src": "files/slides/genetics1-intro/13.webp",
      "lec": "Introduction to molecular genetics: nucleic acids",
      "n": 13
     }
@@ -327,7 +327,7 @@ SINA.lectures["genetics1-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-intro/13.jpg",
+     "src": "files/slides/genetics1-intro/13.webp",
      "lec": "Introduction to molecular genetics: nucleic acids",
      "n": 13
     }
@@ -363,7 +363,7 @@ SINA.lectures["genetics1-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-intro/20.jpg",
+     "src": "files/slides/genetics1-intro/20.webp",
      "lec": "Introduction to molecular genetics: nucleic acids",
      "n": 20
     }
@@ -407,7 +407,7 @@ SINA.lectures["genetics1-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-intro/17.jpg",
+     "src": "files/slides/genetics1-intro/17.webp",
      "lec": "Introduction to molecular genetics: nucleic acids",
      "n": 17
     }
@@ -451,7 +451,7 @@ SINA.lectures["genetics1-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-intro/17.jpg",
+     "src": "files/slides/genetics1-intro/17.webp",
      "lec": "Introduction to molecular genetics: nucleic acids",
      "n": 17
     }
@@ -487,7 +487,7 @@ SINA.lectures["genetics1-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-intro/17.jpg",
+     "src": "files/slides/genetics1-intro/17.webp",
      "lec": "Introduction to molecular genetics: nucleic acids",
      "n": 17
     }
@@ -552,7 +552,7 @@ SINA.lectures["genetics1-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-intro/19.jpg",
+     "src": "files/slides/genetics1-intro/19.webp",
      "lec": "Introduction to molecular genetics: nucleic acids",
      "n": 19
     }
@@ -595,7 +595,7 @@ SINA.lectures["genetics1-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-intro/20.jpg",
+     "src": "files/slides/genetics1-intro/20.webp",
      "lec": "Introduction to molecular genetics: nucleic acids",
      "n": 20
     }
@@ -667,7 +667,7 @@ SINA.lectures["genetics1-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-intro/22.jpg",
+     "src": "files/slides/genetics1-intro/22.webp",
      "lec": "Introduction to molecular genetics: nucleic acids",
      "n": 22
     }
@@ -703,7 +703,7 @@ SINA.lectures["genetics1-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-intro/23.jpg",
+     "src": "files/slides/genetics1-intro/23.webp",
      "lec": "Introduction to molecular genetics: nucleic acids",
      "n": 23
     }
@@ -747,12 +747,12 @@ SINA.lectures["genetics1-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-intro/23.jpg",
+     "src": "files/slides/genetics1-intro/23.webp",
      "lec": "Introduction to molecular genetics: nucleic acids",
      "n": 23
     },
     {
-     "src": "files/slides/genetics1-intro/24.jpg",
+     "src": "files/slides/genetics1-intro/24.webp",
      "lec": "Introduction to molecular genetics: nucleic acids",
      "n": 24
     }
@@ -788,7 +788,7 @@ SINA.lectures["genetics1-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-intro/23.jpg",
+     "src": "files/slides/genetics1-intro/23.webp",
      "lec": "Introduction to molecular genetics: nucleic acids",
      "n": 23
     }
@@ -825,7 +825,7 @@ SINA.lectures["genetics1-intro"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/07.jpg",
+     "src": "files/slides/genetics1-genome/07.webp",
      "lec": "The human genome",
      "n": 7
     }
@@ -926,7 +926,7 @@ SINA.lectures["genetics1-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-intro/08.jpg",
+     "src": "files/slides/genetics1-intro/08.webp",
      "lec": "Introduction to molecular genetics: nucleic acids",
      "n": 8
     }
@@ -970,7 +970,7 @@ SINA.lectures["genetics1-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-intro/15.jpg",
+     "src": "files/slides/genetics1-intro/15.webp",
      "lec": "Introduction to molecular genetics: nucleic acids",
      "n": 15
     }
@@ -1018,7 +1018,7 @@ SINA.lectures["genetics1-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-intro/17.jpg",
+     "src": "files/slides/genetics1-intro/17.webp",
      "lec": "Introduction to molecular genetics: nucleic acids",
      "n": 17
     }
@@ -1072,7 +1072,7 @@ SINA.lectures["genetics1-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-intro/13.jpg",
+     "src": "files/slides/genetics1-intro/13.webp",
      "lec": "Introduction to molecular genetics: nucleic acids",
      "n": 13
     }
@@ -1120,12 +1120,12 @@ SINA.lectures["genetics1-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-intro/20.jpg",
+     "src": "files/slides/genetics1-intro/20.webp",
      "lec": "Introduction to molecular genetics: nucleic acids",
      "n": 20
     },
     {
-     "src": "files/slides/genetics1-intro/24.jpg",
+     "src": "files/slides/genetics1-intro/24.webp",
      "lec": "Introduction to molecular genetics: nucleic acids",
      "n": 24
     }
@@ -1172,7 +1172,7 @@ SINA.lectures["genetics1-intro"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-intro/13.jpg",
+     "src": "files/slides/genetics1-intro/13.webp",
      "lec": "Introduction to molecular genetics: nucleic acids",
      "n": 13
     }
@@ -2016,7 +2016,7 @@ SINA.lectures["genetics1-genome"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/07.jpg",
+     "src": "files/slides/genetics1-genome/07.webp",
      "lec": "The human genome",
      "n": 7
     }
@@ -2052,7 +2052,7 @@ SINA.lectures["genetics1-genome"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/13.jpg",
+     "src": "files/slides/genetics1-genome/13.webp",
      "lec": "The human genome",
      "n": 13
     }
@@ -2096,7 +2096,7 @@ SINA.lectures["genetics1-genome"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/13.jpg",
+     "src": "files/slides/genetics1-genome/13.webp",
      "lec": "The human genome",
      "n": 13
     }
@@ -2140,7 +2140,7 @@ SINA.lectures["genetics1-genome"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/15.jpg",
+     "src": "files/slides/genetics1-genome/15.webp",
      "lec": "The human genome",
      "n": 15
     }
@@ -2176,7 +2176,7 @@ SINA.lectures["genetics1-genome"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/18.jpg",
+     "src": "files/slides/genetics1-genome/18.webp",
      "lec": "The human genome",
      "n": 18
     }
@@ -2212,7 +2212,7 @@ SINA.lectures["genetics1-genome"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/18.jpg",
+     "src": "files/slides/genetics1-genome/18.webp",
      "lec": "The human genome",
      "n": 18
     }
@@ -2256,7 +2256,7 @@ SINA.lectures["genetics1-genome"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/20.jpg",
+     "src": "files/slides/genetics1-genome/20.webp",
      "lec": "The human genome",
      "n": 20
     }
@@ -2300,12 +2300,12 @@ SINA.lectures["genetics1-genome"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/21.jpg",
+     "src": "files/slides/genetics1-genome/21.webp",
      "lec": "The human genome",
      "n": 21
     },
     {
-     "src": "files/slides/genetics1-genome/47.jpg",
+     "src": "files/slides/genetics1-genome/47.webp",
      "lec": "The human genome",
      "n": 47
     }
@@ -2342,7 +2342,7 @@ SINA.lectures["genetics1-genome"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/pg28.jpg",
+     "src": "files/slides/genetics1-genome/pg28.webp",
      "lec": "The human genome",
      "n": 28
     }
@@ -2385,12 +2385,12 @@ SINA.lectures["genetics1-genome"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/29.jpg",
+     "src": "files/slides/genetics1-genome/29.webp",
      "lec": "The human genome",
      "n": 29
     },
     {
-     "src": "files/slides/genetics1-genome/30.jpg",
+     "src": "files/slides/genetics1-genome/30.webp",
      "lec": "The human genome",
      "n": 30
     }
@@ -2434,7 +2434,7 @@ SINA.lectures["genetics1-genome"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/31.jpg",
+     "src": "files/slides/genetics1-genome/31.webp",
      "lec": "The human genome",
      "n": 31
     }
@@ -2471,7 +2471,7 @@ SINA.lectures["genetics1-genome"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/33.jpg",
+     "src": "files/slides/genetics1-genome/33.webp",
      "lec": "The human genome",
      "n": 33
     }
@@ -2507,7 +2507,7 @@ SINA.lectures["genetics1-genome"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/pg33.jpg",
+     "src": "files/slides/genetics1-genome/pg33.webp",
      "lec": "The human genome",
      "n": 33
     }
@@ -2550,7 +2550,7 @@ SINA.lectures["genetics1-genome"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/29.jpg",
+     "src": "files/slides/genetics1-genome/29.webp",
      "lec": "The human genome",
      "n": 29
     }
@@ -2595,7 +2595,7 @@ SINA.lectures["genetics1-genome"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/pg35.jpg",
+     "src": "files/slides/genetics1-genome/pg35.webp",
      "lec": "The human genome",
      "n": 35
     }
@@ -2631,7 +2631,7 @@ SINA.lectures["genetics1-genome"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/pg35.jpg",
+     "src": "files/slides/genetics1-genome/pg35.webp",
      "lec": "The human genome",
      "n": 35
     }
@@ -2675,7 +2675,7 @@ SINA.lectures["genetics1-genome"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/pg41.jpg",
+     "src": "files/slides/genetics1-genome/pg41.webp",
      "lec": "The human genome",
      "n": 41
     }
@@ -2719,7 +2719,7 @@ SINA.lectures["genetics1-genome"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/pg42.jpg",
+     "src": "files/slides/genetics1-genome/pg42.webp",
      "lec": "The human genome",
      "n": 42
     }
@@ -2755,7 +2755,7 @@ SINA.lectures["genetics1-genome"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/pg44.jpg",
+     "src": "files/slides/genetics1-genome/pg44.webp",
      "lec": "The human genome",
      "n": 44
     }
@@ -2799,7 +2799,7 @@ SINA.lectures["genetics1-genome"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/pg50.jpg",
+     "src": "files/slides/genetics1-genome/pg50.webp",
      "lec": "The human genome",
      "n": 50
     }
@@ -2835,7 +2835,7 @@ SINA.lectures["genetics1-genome"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/pg52.jpg",
+     "src": "files/slides/genetics1-genome/pg52.webp",
      "lec": "The human genome",
      "n": 52
     }
@@ -2871,7 +2871,7 @@ SINA.lectures["genetics1-genome"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/55.jpg",
+     "src": "files/slides/genetics1-genome/55.webp",
      "lec": "The human genome",
      "n": 55
     }
@@ -2915,7 +2915,7 @@ SINA.lectures["genetics1-genome"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/pg60.jpg",
+     "src": "files/slides/genetics1-genome/pg60.webp",
      "lec": "The human genome",
      "n": 60
     }
@@ -2995,7 +2995,7 @@ SINA.lectures["genetics1-genome"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/68.jpg",
+     "src": "files/slides/genetics1-genome/68.webp",
      "lec": "The human genome",
      "n": 68
     }
@@ -3031,7 +3031,7 @@ SINA.lectures["genetics1-genome"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/68.jpg",
+     "src": "files/slides/genetics1-genome/68.webp",
      "lec": "The human genome",
      "n": 68
     }
@@ -3096,7 +3096,7 @@ SINA.lectures["genetics1-genome"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/78.jpg",
+     "src": "files/slides/genetics1-genome/78.webp",
      "lec": "The human genome",
      "n": 78
     }
@@ -3140,12 +3140,12 @@ SINA.lectures["genetics1-genome"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/13.jpg",
+     "src": "files/slides/genetics1-genome/13.webp",
      "lec": "The human genome",
      "n": 13
     },
     {
-     "src": "files/slides/genetics1-genome/14.jpg",
+     "src": "files/slides/genetics1-genome/14.webp",
      "lec": "The human genome",
      "n": 14
     }
@@ -3234,7 +3234,7 @@ SINA.lectures["genetics1-genome"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/30.jpg",
+     "src": "files/slides/genetics1-genome/30.webp",
      "lec": "The human genome",
      "n": 30
     }
@@ -3282,17 +3282,17 @@ SINA.lectures["genetics1-genome"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/29.jpg",
+     "src": "files/slides/genetics1-genome/29.webp",
      "lec": "The human genome",
      "n": 29
     },
     {
-     "src": "files/slides/genetics1-genome/30.jpg",
+     "src": "files/slides/genetics1-genome/30.webp",
      "lec": "The human genome",
      "n": 30
     },
     {
-     "src": "files/slides/genetics1-genome/31.jpg",
+     "src": "files/slides/genetics1-genome/31.webp",
      "lec": "The human genome",
      "n": 31
     }
@@ -3342,7 +3342,7 @@ SINA.lectures["genetics1-genome"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/34.jpg",
+     "src": "files/slides/genetics1-genome/34.webp",
      "lec": "The human genome",
      "n": 34
     }
@@ -3391,7 +3391,7 @@ SINA.lectures["genetics1-genome"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/29.jpg",
+     "src": "files/slides/genetics1-genome/29.webp",
      "lec": "The human genome",
      "n": 29
     }
@@ -3638,7 +3638,7 @@ SINA.lectures["genetics1-genome"] = {
    },
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/60.jpg",
+     "src": "files/slides/genetics1-genome/60.webp",
      "lec": "The human genome",
      "n": 60
     }
@@ -4297,7 +4297,7 @@ SINA.lectures["genetics1-replication"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-replication/05.jpg",
+     "src": "files/slides/genetics1-replication/05.webp",
      "lec": "DNA replication",
      "n": 5
     }
@@ -4342,7 +4342,7 @@ SINA.lectures["genetics1-replication"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-replication/03.jpg",
+     "src": "files/slides/genetics1-replication/03.webp",
      "lec": "DNA replication",
      "n": 3
     }
@@ -4385,7 +4385,7 @@ SINA.lectures["genetics1-replication"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-replication/07.jpg",
+     "src": "files/slides/genetics1-replication/07.webp",
      "lec": "DNA replication",
      "n": 7
     }
@@ -4421,7 +4421,7 @@ SINA.lectures["genetics1-replication"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-replication/12.jpg",
+     "src": "files/slides/genetics1-replication/12.webp",
      "lec": "DNA replication",
      "n": 12
     }
@@ -4465,7 +4465,7 @@ SINA.lectures["genetics1-replication"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-replication/13.jpg",
+     "src": "files/slides/genetics1-replication/13.webp",
      "lec": "DNA replication",
      "n": 13
     }
@@ -4509,7 +4509,7 @@ SINA.lectures["genetics1-replication"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-replication/14.jpg",
+     "src": "files/slides/genetics1-replication/14.webp",
      "lec": "DNA replication",
      "n": 14
     }
@@ -4553,7 +4553,7 @@ SINA.lectures["genetics1-replication"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-replication/17.jpg",
+     "src": "files/slides/genetics1-replication/17.webp",
      "lec": "DNA replication",
      "n": 17
     }
@@ -4590,7 +4590,7 @@ SINA.lectures["genetics1-replication"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-replication/21.jpg",
+     "src": "files/slides/genetics1-replication/21.webp",
      "lec": "DNA replication",
      "n": 21
     }
@@ -4633,12 +4633,12 @@ SINA.lectures["genetics1-replication"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-replication/17.jpg",
+     "src": "files/slides/genetics1-replication/17.webp",
      "lec": "DNA replication",
      "n": 17
     },
     {
-     "src": "files/slides/genetics1-replication/18.jpg",
+     "src": "files/slides/genetics1-replication/18.webp",
      "lec": "DNA replication",
      "n": 18
     }
@@ -4682,17 +4682,17 @@ SINA.lectures["genetics1-replication"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-replication/20.jpg",
+     "src": "files/slides/genetics1-replication/20.webp",
      "lec": "DNA replication",
      "n": 20
     },
     {
-     "src": "files/slides/genetics1-replication/22.jpg",
+     "src": "files/slides/genetics1-replication/22.webp",
      "lec": "DNA replication",
      "n": 22
     },
     {
-     "src": "files/slides/genetics1-replication/26.jpg",
+     "src": "files/slides/genetics1-replication/26.webp",
      "lec": "DNA replication",
      "n": 26
     }
@@ -4728,12 +4728,12 @@ SINA.lectures["genetics1-replication"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-replication/20.jpg",
+     "src": "files/slides/genetics1-replication/20.webp",
      "lec": "DNA replication",
      "n": 20
     },
     {
-     "src": "files/slides/genetics1-replication/26.jpg",
+     "src": "files/slides/genetics1-replication/26.webp",
      "lec": "DNA replication",
      "n": 26
     }
@@ -4769,7 +4769,7 @@ SINA.lectures["genetics1-replication"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-replication/22.jpg",
+     "src": "files/slides/genetics1-replication/22.webp",
      "lec": "DNA replication",
      "n": 22
     }
@@ -4842,7 +4842,7 @@ SINA.lectures["genetics1-replication"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-replication/36.jpg",
+     "src": "files/slides/genetics1-replication/36.webp",
      "lec": "DNA replication",
      "n": 36
     }
@@ -4878,7 +4878,7 @@ SINA.lectures["genetics1-replication"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-replication/36.jpg",
+     "src": "files/slides/genetics1-replication/36.webp",
      "lec": "DNA replication",
      "n": 36
     }
@@ -4923,7 +4923,7 @@ SINA.lectures["genetics1-replication"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-replication/28.jpg",
+     "src": "files/slides/genetics1-replication/28.webp",
      "lec": "DNA replication",
      "n": 28
     }
@@ -4966,7 +4966,7 @@ SINA.lectures["genetics1-replication"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-replication/32.jpg",
+     "src": "files/slides/genetics1-replication/32.webp",
      "lec": "DNA replication",
      "n": 32
     }
@@ -5002,7 +5002,7 @@ SINA.lectures["genetics1-replication"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-replication/36.jpg",
+     "src": "files/slides/genetics1-replication/36.webp",
      "lec": "DNA replication",
      "n": 36
     }
@@ -5039,7 +5039,7 @@ SINA.lectures["genetics1-replication"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-replication/11.jpg",
+     "src": "files/slides/genetics1-replication/11.webp",
      "lec": "DNA replication",
      "n": 11
     }
@@ -5074,7 +5074,7 @@ SINA.lectures["genetics1-replication"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-replication/07.jpg",
+     "src": "files/slides/genetics1-replication/07.webp",
      "lec": "DNA replication",
      "n": 7
     }
@@ -5118,7 +5118,7 @@ SINA.lectures["genetics1-replication"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-replication/29.jpg",
+     "src": "files/slides/genetics1-replication/29.webp",
      "lec": "DNA replication",
      "n": 29
     }
@@ -5185,7 +5185,7 @@ SINA.lectures["genetics1-replication"] = {
    },
    "slides": [
     {
-     "src": "files/slides/genetics1-replication/03.jpg",
+     "src": "files/slides/genetics1-replication/03.webp",
      "lec": "DNA replication",
      "n": 3
     }
@@ -5223,12 +5223,12 @@ SINA.lectures["genetics1-replication"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-replication/12.jpg",
+     "src": "files/slides/genetics1-replication/12.webp",
      "lec": "DNA replication",
      "n": 12
     },
     {
-     "src": "files/slides/genetics1-replication/14.jpg",
+     "src": "files/slides/genetics1-replication/14.webp",
      "lec": "DNA replication",
      "n": 14
     }
@@ -5282,7 +5282,7 @@ SINA.lectures["genetics1-replication"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-replication/07.jpg",
+     "src": "files/slides/genetics1-replication/07.webp",
      "lec": "DNA replication",
      "n": 7
     }
@@ -5684,7 +5684,7 @@ SINA.lectures["genetics1-replication"] = {
    },
    "slides": [
     {
-     "src": "files/slides/genetics1-replication/17.jpg",
+     "src": "files/slides/genetics1-replication/17.webp",
      "lec": "DNA replication",
      "n": 17
     }
@@ -6222,7 +6222,7 @@ SINA.lectures["genetics1-transcription"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-transcription/10.jpg",
+     "src": "files/slides/genetics1-transcription/10.webp",
      "lec": "Transcription",
      "n": 10
     }
@@ -6258,7 +6258,7 @@ SINA.lectures["genetics1-transcription"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-transcription/10.jpg",
+     "src": "files/slides/genetics1-transcription/10.webp",
      "lec": "Transcription",
      "n": 10
     }
@@ -6294,12 +6294,12 @@ SINA.lectures["genetics1-transcription"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-transcription/09.jpg",
+     "src": "files/slides/genetics1-transcription/09.webp",
      "lec": "Transcription",
      "n": 9
     },
     {
-     "src": "files/slides/genetics1-transcription/10.jpg",
+     "src": "files/slides/genetics1-transcription/10.webp",
      "lec": "Transcription",
      "n": 10
     }
@@ -6335,12 +6335,12 @@ SINA.lectures["genetics1-transcription"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-transcription/11.jpg",
+     "src": "files/slides/genetics1-transcription/11.webp",
      "lec": "Transcription",
      "n": 11
     },
     {
-     "src": "files/slides/genetics1-transcription/13.jpg",
+     "src": "files/slides/genetics1-transcription/13.webp",
      "lec": "Transcription",
      "n": 13
     }
@@ -6383,7 +6383,7 @@ SINA.lectures["genetics1-transcription"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-transcription/11.jpg",
+     "src": "files/slides/genetics1-transcription/11.webp",
      "lec": "Transcription",
      "n": 11
     }
@@ -6427,7 +6427,7 @@ SINA.lectures["genetics1-transcription"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-transcription/13.jpg",
+     "src": "files/slides/genetics1-transcription/13.webp",
      "lec": "Transcription",
      "n": 13
     }
@@ -6464,7 +6464,7 @@ SINA.lectures["genetics1-transcription"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-transcription/14.jpg",
+     "src": "files/slides/genetics1-transcription/14.webp",
      "lec": "Transcription",
      "n": 14
     }
@@ -6508,7 +6508,7 @@ SINA.lectures["genetics1-transcription"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-transcription/17.jpg",
+     "src": "files/slides/genetics1-transcription/17.webp",
      "lec": "Transcription",
      "n": 17
     }
@@ -6544,7 +6544,7 @@ SINA.lectures["genetics1-transcription"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-transcription/20.jpg",
+     "src": "files/slides/genetics1-transcription/20.webp",
      "lec": "Transcription",
      "n": 20
     }
@@ -6587,7 +6587,7 @@ SINA.lectures["genetics1-transcription"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-transcription/23.jpg",
+     "src": "files/slides/genetics1-transcription/23.webp",
      "lec": "Transcription",
      "n": 23
     }
@@ -6623,7 +6623,7 @@ SINA.lectures["genetics1-transcription"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-transcription/26.jpg",
+     "src": "files/slides/genetics1-transcription/26.webp",
      "lec": "Transcription",
      "n": 26
     }
@@ -6659,12 +6659,12 @@ SINA.lectures["genetics1-transcription"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-transcription/26.jpg",
+     "src": "files/slides/genetics1-transcription/26.webp",
      "lec": "Transcription",
      "n": 26
     },
     {
-     "src": "files/slides/genetics1-transcription/34.jpg",
+     "src": "files/slides/genetics1-transcription/34.webp",
      "lec": "Transcription",
      "n": 34
     }
@@ -6708,7 +6708,7 @@ SINA.lectures["genetics1-transcription"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-transcription/24.jpg",
+     "src": "files/slides/genetics1-transcription/24.webp",
      "lec": "Transcription",
      "n": 24
     }
@@ -6752,7 +6752,7 @@ SINA.lectures["genetics1-transcription"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-transcription/32.jpg",
+     "src": "files/slides/genetics1-transcription/32.webp",
      "lec": "Transcription",
      "n": 32
     }
@@ -6788,7 +6788,7 @@ SINA.lectures["genetics1-transcription"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-transcription/32.jpg",
+     "src": "files/slides/genetics1-transcription/32.webp",
      "lec": "Transcription",
      "n": 32
     }
@@ -6824,7 +6824,7 @@ SINA.lectures["genetics1-transcription"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-transcription/32.jpg",
+     "src": "files/slides/genetics1-transcription/32.webp",
      "lec": "Transcription",
      "n": 32
     }
@@ -6868,12 +6868,12 @@ SINA.lectures["genetics1-transcription"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-transcription/30.jpg",
+     "src": "files/slides/genetics1-transcription/30.webp",
      "lec": "Transcription",
      "n": 30
     },
     {
-     "src": "files/slides/genetics1-transcription/32.jpg",
+     "src": "files/slides/genetics1-transcription/32.webp",
      "lec": "Transcription",
      "n": 32
     }
@@ -6917,7 +6917,7 @@ SINA.lectures["genetics1-transcription"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-transcription/34.jpg",
+     "src": "files/slides/genetics1-transcription/34.webp",
      "lec": "Transcription",
      "n": 34
     }
@@ -6961,7 +6961,7 @@ SINA.lectures["genetics1-transcription"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-transcription/35.jpg",
+     "src": "files/slides/genetics1-transcription/35.webp",
      "lec": "Transcription",
      "n": 35
     }
@@ -6997,7 +6997,7 @@ SINA.lectures["genetics1-transcription"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-transcription/35.jpg",
+     "src": "files/slides/genetics1-transcription/35.webp",
      "lec": "Transcription",
      "n": 35
     }
@@ -7033,7 +7033,7 @@ SINA.lectures["genetics1-transcription"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-transcription/41.jpg",
+     "src": "files/slides/genetics1-transcription/41.webp",
      "lec": "Transcription",
      "n": 41
     }
@@ -7069,7 +7069,7 @@ SINA.lectures["genetics1-transcription"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-transcription/35.jpg",
+     "src": "files/slides/genetics1-transcription/35.webp",
      "lec": "Transcription",
      "n": 35
     }
@@ -7113,7 +7113,7 @@ SINA.lectures["genetics1-transcription"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-transcription/36.jpg",
+     "src": "files/slides/genetics1-transcription/36.webp",
      "lec": "Transcription",
      "n": 36
     }
@@ -7157,7 +7157,7 @@ SINA.lectures["genetics1-transcription"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-transcription/37.jpg",
+     "src": "files/slides/genetics1-transcription/37.webp",
      "lec": "Transcription",
      "n": 37
     }
@@ -7201,7 +7201,7 @@ SINA.lectures["genetics1-transcription"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-transcription/43.jpg",
+     "src": "files/slides/genetics1-transcription/43.webp",
      "lec": "Transcription",
      "n": 43
     }
@@ -7237,7 +7237,7 @@ SINA.lectures["genetics1-transcription"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-transcription/45.jpg",
+     "src": "files/slides/genetics1-transcription/45.webp",
      "lec": "Transcription",
      "n": 45
     }
@@ -7282,7 +7282,7 @@ SINA.lectures["genetics1-transcription"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-transcription/35.jpg",
+     "src": "files/slides/genetics1-transcription/35.webp",
      "lec": "Transcription",
      "n": 35
     }
@@ -7330,7 +7330,7 @@ SINA.lectures["genetics1-transcription"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-genome/53.jpg",
+     "src": "files/slides/genetics1-genome/53.webp",
      "lec": "The human genome",
      "n": 53
     }
@@ -7418,7 +7418,7 @@ SINA.lectures["genetics1-transcription"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-transcription/37.jpg",
+     "src": "files/slides/genetics1-transcription/37.webp",
      "lec": "Transcription",
      "n": 37
     }
@@ -7725,7 +7725,7 @@ SINA.lectures["genetics1-transcription"] = {
    },
    "slides": [
     {
-     "src": "files/slides/genetics1-transcription/11.jpg",
+     "src": "files/slides/genetics1-transcription/11.webp",
      "lec": "Transcription",
      "n": 11
     }
@@ -7794,7 +7794,7 @@ SINA.lectures["genetics1-transcription"] = {
    },
    "slides": [
     {
-     "src": "files/slides/genetics1-transcription/26.jpg",
+     "src": "files/slides/genetics1-transcription/26.webp",
      "lec": "Transcription",
      "n": 26
     }
@@ -8197,7 +8197,7 @@ SINA.lectures["genetics1-rna-processing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-rna-processing/06.jpg",
+     "src": "files/slides/genetics1-rna-processing/06.webp",
      "lec": "Post-transcriptional RNA processing",
      "n": 6
     }
@@ -8233,7 +8233,7 @@ SINA.lectures["genetics1-rna-processing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-rna-processing/07.jpg",
+     "src": "files/slides/genetics1-rna-processing/07.webp",
      "lec": "Post-transcriptional RNA processing",
      "n": 7
     }
@@ -8277,7 +8277,7 @@ SINA.lectures["genetics1-rna-processing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-rna-processing/06.jpg",
+     "src": "files/slides/genetics1-rna-processing/06.webp",
      "lec": "Post-transcriptional RNA processing",
      "n": 6
     }
@@ -8321,12 +8321,12 @@ SINA.lectures["genetics1-rna-processing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-rna-processing/08.jpg",
+     "src": "files/slides/genetics1-rna-processing/08.webp",
      "lec": "Post-transcriptional RNA processing",
      "n": 8
     },
     {
-     "src": "files/slides/genetics1-rna-processing/09.jpg",
+     "src": "files/slides/genetics1-rna-processing/09.webp",
      "lec": "Post-transcriptional RNA processing",
      "n": 9
     }
@@ -8362,7 +8362,7 @@ SINA.lectures["genetics1-rna-processing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-rna-processing/08.jpg",
+     "src": "files/slides/genetics1-rna-processing/08.webp",
      "lec": "Post-transcriptional RNA processing",
      "n": 8
     }
@@ -8406,7 +8406,7 @@ SINA.lectures["genetics1-rna-processing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-rna-processing/08.jpg",
+     "src": "files/slides/genetics1-rna-processing/08.webp",
      "lec": "Post-transcriptional RNA processing",
      "n": 8
     }
@@ -8442,7 +8442,7 @@ SINA.lectures["genetics1-rna-processing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-rna-processing/10.jpg",
+     "src": "files/slides/genetics1-rna-processing/10.webp",
      "lec": "Post-transcriptional RNA processing",
      "n": 10
     }
@@ -8486,7 +8486,7 @@ SINA.lectures["genetics1-rna-processing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-rna-processing/11.jpg",
+     "src": "files/slides/genetics1-rna-processing/11.webp",
      "lec": "Post-transcriptional RNA processing",
      "n": 11
     }
@@ -8522,7 +8522,7 @@ SINA.lectures["genetics1-rna-processing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-rna-processing/12.jpg",
+     "src": "files/slides/genetics1-rna-processing/12.webp",
      "lec": "Post-transcriptional RNA processing",
      "n": 12
     }
@@ -8558,7 +8558,7 @@ SINA.lectures["genetics1-rna-processing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-rna-processing/12.jpg",
+     "src": "files/slides/genetics1-rna-processing/12.webp",
      "lec": "Post-transcriptional RNA processing",
      "n": 12
     }
@@ -8603,7 +8603,7 @@ SINA.lectures["genetics1-rna-processing"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-rna-processing/15.jpg",
+     "src": "files/slides/genetics1-rna-processing/15.webp",
      "lec": "Post-transcriptional RNA processing",
      "n": 15
     }
@@ -8638,7 +8638,7 @@ SINA.lectures["genetics1-rna-processing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-rna-processing/17.jpg",
+     "src": "files/slides/genetics1-rna-processing/17.webp",
      "lec": "Post-transcriptional RNA processing",
      "n": 17
     }
@@ -8682,7 +8682,7 @@ SINA.lectures["genetics1-rna-processing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-rna-processing/17.jpg",
+     "src": "files/slides/genetics1-rna-processing/17.webp",
      "lec": "Post-transcriptional RNA processing",
      "n": 17
     }
@@ -8726,7 +8726,7 @@ SINA.lectures["genetics1-rna-processing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-rna-processing/19.jpg",
+     "src": "files/slides/genetics1-rna-processing/19.webp",
      "lec": "Post-transcriptional RNA processing",
      "n": 19
     }
@@ -8762,7 +8762,7 @@ SINA.lectures["genetics1-rna-processing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-rna-processing/19.jpg",
+     "src": "files/slides/genetics1-rna-processing/19.webp",
      "lec": "Post-transcriptional RNA processing",
      "n": 19
     }
@@ -8807,7 +8807,7 @@ SINA.lectures["genetics1-rna-processing"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-rna-processing/21.jpg",
+     "src": "files/slides/genetics1-rna-processing/21.webp",
      "lec": "Post-transcriptional RNA processing",
      "n": 21
     }
@@ -8850,7 +8850,7 @@ SINA.lectures["genetics1-rna-processing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-rna-processing/22.jpg",
+     "src": "files/slides/genetics1-rna-processing/22.webp",
      "lec": "Post-transcriptional RNA processing",
      "n": 22
     }
@@ -8894,7 +8894,7 @@ SINA.lectures["genetics1-rna-processing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-rna-processing/25.jpg",
+     "src": "files/slides/genetics1-rna-processing/25.webp",
      "lec": "Post-transcriptional RNA processing",
      "n": 25
     }
@@ -8930,12 +8930,12 @@ SINA.lectures["genetics1-rna-processing"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-rna-processing/11.jpg",
+     "src": "files/slides/genetics1-rna-processing/11.webp",
      "lec": "Post-transcriptional RNA processing",
      "n": 11
     },
     {
-     "src": "files/slides/genetics1-rna-processing/08.jpg",
+     "src": "files/slides/genetics1-rna-processing/08.webp",
      "lec": "Post-transcriptional RNA processing",
      "n": 8
     }
@@ -9185,7 +9185,7 @@ SINA.lectures["genetics1-rna-processing"] = {
    },
    "slides": [
     {
-     "src": "files/slides/genetics1-rna-processing/09.jpg",
+     "src": "files/slides/genetics1-rna-processing/09.webp",
      "lec": "Post-transcriptional RNA processing",
      "n": 9
     }
@@ -9246,7 +9246,7 @@ SINA.lectures["genetics1-rna-processing"] = {
    },
    "slides": [
     {
-     "src": "files/slides/genetics1-rna-processing/12.jpg",
+     "src": "files/slides/genetics1-rna-processing/12.webp",
      "lec": "Post-transcriptional RNA processing",
      "n": 12
     }
@@ -9310,7 +9310,7 @@ SINA.lectures["genetics1-rna-processing"] = {
    },
    "slides": [
     {
-     "src": "files/slides/genetics1-rna-processing/17.jpg",
+     "src": "files/slides/genetics1-rna-processing/17.webp",
      "lec": "Post-transcriptional RNA processing",
      "n": 17
     }
@@ -9774,7 +9774,7 @@ SINA.lectures["genetics1-translation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-translation/05.jpg",
+     "src": "files/slides/genetics1-translation/05.webp",
      "lec": "Gene expression: translation",
      "n": 5
     }
@@ -9818,7 +9818,7 @@ SINA.lectures["genetics1-translation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-translation/06.jpg",
+     "src": "files/slides/genetics1-translation/06.webp",
      "lec": "Gene expression: translation",
      "n": 6
     }
@@ -9854,12 +9854,12 @@ SINA.lectures["genetics1-translation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-translation/06.jpg",
+     "src": "files/slides/genetics1-translation/06.webp",
      "lec": "Gene expression: translation",
      "n": 6
     },
     {
-     "src": "files/slides/genetics1-translation/19.jpg",
+     "src": "files/slides/genetics1-translation/19.webp",
      "lec": "Gene expression: translation",
      "n": 19
     }
@@ -9895,7 +9895,7 @@ SINA.lectures["genetics1-translation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-translation/07.jpg",
+     "src": "files/slides/genetics1-translation/07.webp",
      "lec": "Gene expression: translation",
      "n": 7
     }
@@ -9939,7 +9939,7 @@ SINA.lectures["genetics1-translation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-translation/07.jpg",
+     "src": "files/slides/genetics1-translation/07.webp",
      "lec": "Gene expression: translation",
      "n": 7
     }
@@ -9976,7 +9976,7 @@ SINA.lectures["genetics1-translation"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-translation/08.jpg",
+     "src": "files/slides/genetics1-translation/08.webp",
      "lec": "Gene expression: translation",
      "n": 8
     }
@@ -10011,7 +10011,7 @@ SINA.lectures["genetics1-translation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-translation/11.jpg",
+     "src": "files/slides/genetics1-translation/11.webp",
      "lec": "Gene expression: translation",
      "n": 11
     }
@@ -10056,7 +10056,7 @@ SINA.lectures["genetics1-translation"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-translation/10.jpg",
+     "src": "files/slides/genetics1-translation/10.webp",
      "lec": "Gene expression: translation",
      "n": 10
     }
@@ -10091,7 +10091,7 @@ SINA.lectures["genetics1-translation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-translation/12.jpg",
+     "src": "files/slides/genetics1-translation/12.webp",
      "lec": "Gene expression: translation",
      "n": 12
     }
@@ -10127,7 +10127,7 @@ SINA.lectures["genetics1-translation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-translation/14.jpg",
+     "src": "files/slides/genetics1-translation/14.webp",
      "lec": "Gene expression: translation",
      "n": 14
     }
@@ -10192,7 +10192,7 @@ SINA.lectures["genetics1-translation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-translation/16.jpg",
+     "src": "files/slides/genetics1-translation/16.webp",
      "lec": "Gene expression: translation",
      "n": 16
     }
@@ -10236,12 +10236,12 @@ SINA.lectures["genetics1-translation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-translation/16.jpg",
+     "src": "files/slides/genetics1-translation/16.webp",
      "lec": "Gene expression: translation",
      "n": 16
     },
     {
-     "src": "files/slides/genetics1-translation/17.jpg",
+     "src": "files/slides/genetics1-translation/17.webp",
      "lec": "Gene expression: translation",
      "n": 17
     }
@@ -10277,7 +10277,7 @@ SINA.lectures["genetics1-translation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-translation/19.jpg",
+     "src": "files/slides/genetics1-translation/19.webp",
      "lec": "Gene expression: translation",
      "n": 19
     }
@@ -10321,7 +10321,7 @@ SINA.lectures["genetics1-translation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-translation/20.jpg",
+     "src": "files/slides/genetics1-translation/20.webp",
      "lec": "Gene expression: translation",
      "n": 20
     }
@@ -10357,7 +10357,7 @@ SINA.lectures["genetics1-translation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-translation/20.jpg",
+     "src": "files/slides/genetics1-translation/20.webp",
      "lec": "Gene expression: translation",
      "n": 20
     }
@@ -10401,7 +10401,7 @@ SINA.lectures["genetics1-translation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-translation/21.jpg",
+     "src": "files/slides/genetics1-translation/21.webp",
      "lec": "Gene expression: translation",
      "n": 21
     }
@@ -10437,7 +10437,7 @@ SINA.lectures["genetics1-translation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-translation/21.jpg",
+     "src": "files/slides/genetics1-translation/21.webp",
      "lec": "Gene expression: translation",
      "n": 21
     }
@@ -10474,7 +10474,7 @@ SINA.lectures["genetics1-translation"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-translation/22.jpg",
+     "src": "files/slides/genetics1-translation/22.webp",
      "lec": "Gene expression: translation",
      "n": 22
     }
@@ -10517,12 +10517,12 @@ SINA.lectures["genetics1-translation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-translation/17.jpg",
+     "src": "files/slides/genetics1-translation/17.webp",
      "lec": "Gene expression: translation",
      "n": 17
     },
     {
-     "src": "files/slides/genetics1-translation/23.jpg",
+     "src": "files/slides/genetics1-translation/23.webp",
      "lec": "Gene expression: translation",
      "n": 23
     }
@@ -10566,7 +10566,7 @@ SINA.lectures["genetics1-translation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-translation/23.jpg",
+     "src": "files/slides/genetics1-translation/23.webp",
      "lec": "Gene expression: translation",
      "n": 23
     }
@@ -10602,7 +10602,7 @@ SINA.lectures["genetics1-translation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-translation/23.jpg",
+     "src": "files/slides/genetics1-translation/23.webp",
      "lec": "Gene expression: translation",
      "n": 23
     }
@@ -10638,7 +10638,7 @@ SINA.lectures["genetics1-translation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-translation/24.jpg",
+     "src": "files/slides/genetics1-translation/24.webp",
      "lec": "Gene expression: translation",
      "n": 24
     }
@@ -10682,7 +10682,7 @@ SINA.lectures["genetics1-translation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-translation/24.jpg",
+     "src": "files/slides/genetics1-translation/24.webp",
      "lec": "Gene expression: translation",
      "n": 24
     }
@@ -10754,7 +10754,7 @@ SINA.lectures["genetics1-translation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-translation/28.jpg",
+     "src": "files/slides/genetics1-translation/28.webp",
      "lec": "Gene expression: translation",
      "n": 28
     }
@@ -10790,7 +10790,7 @@ SINA.lectures["genetics1-translation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-translation/28.jpg",
+     "src": "files/slides/genetics1-translation/28.webp",
      "lec": "Gene expression: translation",
      "n": 28
     }
@@ -10835,7 +10835,7 @@ SINA.lectures["genetics1-translation"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-translation/30.jpg",
+     "src": "files/slides/genetics1-translation/30.webp",
      "lec": "Gene expression: translation",
      "n": 30
     }
@@ -10879,7 +10879,7 @@ SINA.lectures["genetics1-translation"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-translation/31.jpg",
+     "src": "files/slides/genetics1-translation/31.webp",
      "lec": "Gene expression: translation",
      "n": 31
     }
@@ -11120,7 +11120,7 @@ SINA.lectures["genetics1-translation"] = {
    },
    "slides": [
     {
-     "src": "files/slides/genetics1-translation/28.jpg",
+     "src": "files/slides/genetics1-translation/28.webp",
      "lec": "Gene expression: translation",
      "n": 28
     }
@@ -11184,7 +11184,7 @@ SINA.lectures["genetics1-translation"] = {
    },
    "slides": [
     {
-     "src": "files/slides/genetics1-translation/18.jpg",
+     "src": "files/slides/genetics1-translation/18.webp",
      "lec": "Gene expression: translation",
      "n": 18
     }
@@ -11245,7 +11245,7 @@ SINA.lectures["genetics1-translation"] = {
    },
    "slides": [
     {
-     "src": "files/slides/genetics1-translation/07.jpg",
+     "src": "files/slides/genetics1-translation/07.webp",
      "lec": "Gene expression: translation",
      "n": 7
     }
@@ -11695,7 +11695,7 @@ SINA.lectures["genetics1-mutation"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-mutation/18.jpg",
+     "src": "files/slides/genetics1-mutation/18.webp",
      "lec": "Gene mutations",
      "n": 18
     }
@@ -11730,7 +11730,7 @@ SINA.lectures["genetics1-mutation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-mutation/06.jpg",
+     "src": "files/slides/genetics1-mutation/06.webp",
      "lec": "Gene mutations",
      "n": 6
     }
@@ -11766,7 +11766,7 @@ SINA.lectures["genetics1-mutation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-mutation/06.jpg",
+     "src": "files/slides/genetics1-mutation/06.webp",
      "lec": "Gene mutations",
      "n": 6
     }
@@ -11806,7 +11806,7 @@ SINA.lectures["genetics1-mutation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-mutation/06.jpg",
+     "src": "files/slides/genetics1-mutation/06.webp",
      "lec": "Gene mutations",
      "n": 6
     }
@@ -11850,7 +11850,7 @@ SINA.lectures["genetics1-mutation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-mutation/07.jpg",
+     "src": "files/slides/genetics1-mutation/07.webp",
      "lec": "Gene mutations",
      "n": 7
     }
@@ -11886,7 +11886,7 @@ SINA.lectures["genetics1-mutation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-mutation/07.jpg",
+     "src": "files/slides/genetics1-mutation/07.webp",
      "lec": "Gene mutations",
      "n": 7
     }
@@ -11930,7 +11930,7 @@ SINA.lectures["genetics1-mutation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-mutation/08.jpg",
+     "src": "files/slides/genetics1-mutation/08.webp",
      "lec": "Gene mutations",
      "n": 8
     }
@@ -11967,7 +11967,7 @@ SINA.lectures["genetics1-mutation"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-mutation/49.jpg",
+     "src": "files/slides/genetics1-mutation/49.webp",
      "lec": "Gene mutations",
      "n": 49
     }
@@ -12002,7 +12002,7 @@ SINA.lectures["genetics1-mutation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-mutation/17.jpg",
+     "src": "files/slides/genetics1-mutation/17.webp",
      "lec": "Gene mutations",
      "n": 17
     }
@@ -12038,7 +12038,7 @@ SINA.lectures["genetics1-mutation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-mutation/17.jpg",
+     "src": "files/slides/genetics1-mutation/17.webp",
      "lec": "Gene mutations",
      "n": 17
     }
@@ -12082,7 +12082,7 @@ SINA.lectures["genetics1-mutation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-mutation/18.jpg",
+     "src": "files/slides/genetics1-mutation/18.webp",
      "lec": "Gene mutations",
      "n": 18
     }
@@ -12118,7 +12118,7 @@ SINA.lectures["genetics1-mutation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-mutation/18.jpg",
+     "src": "files/slides/genetics1-mutation/18.webp",
      "lec": "Gene mutations",
      "n": 18
     }
@@ -12162,7 +12162,7 @@ SINA.lectures["genetics1-mutation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-mutation/24.jpg",
+     "src": "files/slides/genetics1-mutation/24.webp",
      "lec": "Gene mutations",
      "n": 24
     }
@@ -12198,7 +12198,7 @@ SINA.lectures["genetics1-mutation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-mutation/26.jpg",
+     "src": "files/slides/genetics1-mutation/26.webp",
      "lec": "Gene mutations",
      "n": 26
     }
@@ -12234,7 +12234,7 @@ SINA.lectures["genetics1-mutation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-mutation/29.jpg",
+     "src": "files/slides/genetics1-mutation/29.webp",
      "lec": "Gene mutations",
      "n": 29
     }
@@ -12278,7 +12278,7 @@ SINA.lectures["genetics1-mutation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-mutation/26.jpg",
+     "src": "files/slides/genetics1-mutation/26.webp",
      "lec": "Gene mutations",
      "n": 26
     }
@@ -12322,7 +12322,7 @@ SINA.lectures["genetics1-mutation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-mutation/24.jpg",
+     "src": "files/slides/genetics1-mutation/24.webp",
      "lec": "Gene mutations",
      "n": 24
     }
@@ -12359,7 +12359,7 @@ SINA.lectures["genetics1-mutation"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-mutation/24.jpg",
+     "src": "files/slides/genetics1-mutation/24.webp",
      "lec": "Gene mutations",
      "n": 24
     }
@@ -12403,7 +12403,7 @@ SINA.lectures["genetics1-mutation"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-mutation/22.jpg",
+     "src": "files/slides/genetics1-mutation/22.webp",
      "lec": "Gene mutations",
      "n": 22
     }
@@ -12446,7 +12446,7 @@ SINA.lectures["genetics1-mutation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-mutation/21.jpg",
+     "src": "files/slides/genetics1-mutation/21.webp",
      "lec": "Gene mutations",
      "n": 21
     }
@@ -12511,12 +12511,12 @@ SINA.lectures["genetics1-mutation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-mutation/21.jpg",
+     "src": "files/slides/genetics1-mutation/21.webp",
      "lec": "Gene mutations",
      "n": 21
     },
     {
-     "src": "files/slides/genetics1-mutation/36.jpg",
+     "src": "files/slides/genetics1-mutation/36.webp",
      "lec": "Gene mutations",
      "n": 36
     }
@@ -12552,7 +12552,7 @@ SINA.lectures["genetics1-mutation"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-mutation/36.jpg",
+     "src": "files/slides/genetics1-mutation/36.webp",
      "lec": "Gene mutations",
      "n": 36
     }
@@ -12589,7 +12589,7 @@ SINA.lectures["genetics1-mutation"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-mutation/37.jpg",
+     "src": "files/slides/genetics1-mutation/37.webp",
      "lec": "Gene mutations",
      "n": 37
     }
@@ -12662,7 +12662,7 @@ SINA.lectures["genetics1-mutation"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-mutation/41.jpg",
+     "src": "files/slides/genetics1-mutation/41.webp",
      "lec": "Gene mutations",
      "n": 41
     }
@@ -12698,7 +12698,7 @@ SINA.lectures["genetics1-mutation"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-mutation/39.jpg",
+     "src": "files/slides/genetics1-mutation/39.webp",
      "lec": "Gene mutations",
      "n": 39
     }
@@ -12789,7 +12789,7 @@ SINA.lectures["genetics1-mutation"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-mutation/43.jpg",
+     "src": "files/slides/genetics1-mutation/43.webp",
      "lec": "Gene mutations",
      "n": 43
     }
@@ -12833,7 +12833,7 @@ SINA.lectures["genetics1-mutation"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-mutation/49.jpg",
+     "src": "files/slides/genetics1-mutation/49.webp",
      "lec": "Gene mutations",
      "n": 49
     }
@@ -12869,7 +12869,7 @@ SINA.lectures["genetics1-mutation"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-mutation/49.jpg",
+     "src": "files/slides/genetics1-mutation/49.webp",
      "lec": "Gene mutations",
      "n": 49
     }
@@ -12905,7 +12905,7 @@ SINA.lectures["genetics1-mutation"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-mutation/49.jpg",
+     "src": "files/slides/genetics1-mutation/49.webp",
      "lec": "Gene mutations",
      "n": 49
     }
@@ -13149,7 +13149,7 @@ SINA.lectures["genetics1-mutation"] = {
    },
    "slides": [
     {
-     "src": "files/slides/genetics1-mutation/24.jpg",
+     "src": "files/slides/genetics1-mutation/24.webp",
      "lec": "Gene mutations",
      "n": 24
     }
@@ -13213,7 +13213,7 @@ SINA.lectures["genetics1-mutation"] = {
    },
    "slides": [
     {
-     "src": "files/slides/genetics1-mutation/49.jpg",
+     "src": "files/slides/genetics1-mutation/49.webp",
      "lec": "Gene mutations",
      "n": 49
     }
@@ -13277,7 +13277,7 @@ SINA.lectures["genetics1-mutation"] = {
    },
    "slides": [
     {
-     "src": "files/slides/genetics1-mutation/49.jpg",
+     "src": "files/slides/genetics1-mutation/49.webp",
      "lec": "Gene mutations",
      "n": 49
     }
@@ -13710,7 +13710,7 @@ SINA.lectures["genetics1-chromosomal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-chromosomal/19.jpg",
+     "src": "files/slides/genetics1-chromosomal/19.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 19
     }
@@ -13765,7 +13765,7 @@ SINA.lectures["genetics1-chromosomal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-chromosomal/05.jpg",
+     "src": "files/slides/genetics1-chromosomal/05.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 5
     }
@@ -13801,7 +13801,7 @@ SINA.lectures["genetics1-chromosomal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-chromosomal/05.jpg",
+     "src": "files/slides/genetics1-chromosomal/05.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 5
     }
@@ -13837,7 +13837,7 @@ SINA.lectures["genetics1-chromosomal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-chromosomal/07.jpg",
+     "src": "files/slides/genetics1-chromosomal/07.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 7
     }
@@ -13873,7 +13873,7 @@ SINA.lectures["genetics1-chromosomal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-chromosomal/10.jpg",
+     "src": "files/slides/genetics1-chromosomal/10.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 10
     }
@@ -13917,7 +13917,7 @@ SINA.lectures["genetics1-chromosomal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-chromosomal/12.jpg",
+     "src": "files/slides/genetics1-chromosomal/12.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 12
     }
@@ -13953,7 +13953,7 @@ SINA.lectures["genetics1-chromosomal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-chromosomal/12.jpg",
+     "src": "files/slides/genetics1-chromosomal/12.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 12
     }
@@ -13989,7 +13989,7 @@ SINA.lectures["genetics1-chromosomal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-chromosomal/12.jpg",
+     "src": "files/slides/genetics1-chromosomal/12.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 12
     }
@@ -14025,7 +14025,7 @@ SINA.lectures["genetics1-chromosomal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-chromosomal/14.jpg",
+     "src": "files/slides/genetics1-chromosomal/14.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 14
     }
@@ -14061,7 +14061,7 @@ SINA.lectures["genetics1-chromosomal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-chromosomal/14.jpg",
+     "src": "files/slides/genetics1-chromosomal/14.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 14
     }
@@ -14105,7 +14105,7 @@ SINA.lectures["genetics1-chromosomal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-chromosomal/14.jpg",
+     "src": "files/slides/genetics1-chromosomal/14.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 14
     }
@@ -14141,7 +14141,7 @@ SINA.lectures["genetics1-chromosomal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-chromosomal/19.jpg",
+     "src": "files/slides/genetics1-chromosomal/19.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 19
     }
@@ -14177,7 +14177,7 @@ SINA.lectures["genetics1-chromosomal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-chromosomal/19.jpg",
+     "src": "files/slides/genetics1-chromosomal/19.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 19
     }
@@ -14221,12 +14221,12 @@ SINA.lectures["genetics1-chromosomal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-chromosomal/20.jpg",
+     "src": "files/slides/genetics1-chromosomal/20.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 20
     },
     {
-     "src": "files/slides/genetics1-chromosomal/21.jpg",
+     "src": "files/slides/genetics1-chromosomal/21.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 21
     }
@@ -14262,7 +14262,7 @@ SINA.lectures["genetics1-chromosomal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-chromosomal/21.jpg",
+     "src": "files/slides/genetics1-chromosomal/21.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 21
     }
@@ -14307,7 +14307,7 @@ SINA.lectures["genetics1-chromosomal"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-chromosomal/pg23.jpg",
+     "src": "files/slides/genetics1-chromosomal/pg23.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 23
     }
@@ -14342,7 +14342,7 @@ SINA.lectures["genetics1-chromosomal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-chromosomal/24.jpg",
+     "src": "files/slides/genetics1-chromosomal/24.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 24
     }
@@ -14379,7 +14379,7 @@ SINA.lectures["genetics1-chromosomal"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-chromosomal/pg26.jpg",
+     "src": "files/slides/genetics1-chromosomal/pg26.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 26
     }
@@ -14414,7 +14414,7 @@ SINA.lectures["genetics1-chromosomal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-chromosomal/24.jpg",
+     "src": "files/slides/genetics1-chromosomal/24.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 24
     }
@@ -14450,7 +14450,7 @@ SINA.lectures["genetics1-chromosomal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-chromosomal/24.jpg",
+     "src": "files/slides/genetics1-chromosomal/24.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 24
     }
@@ -14486,7 +14486,7 @@ SINA.lectures["genetics1-chromosomal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-chromosomal/27.jpg",
+     "src": "files/slides/genetics1-chromosomal/27.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 27
     }
@@ -14523,7 +14523,7 @@ SINA.lectures["genetics1-chromosomal"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-chromosomal/pg28.jpg",
+     "src": "files/slides/genetics1-chromosomal/pg28.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 28
     }
@@ -14595,7 +14595,7 @@ SINA.lectures["genetics1-chromosomal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-chromosomal/30.jpg",
+     "src": "files/slides/genetics1-chromosomal/30.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 30
     }
@@ -14631,7 +14631,7 @@ SINA.lectures["genetics1-chromosomal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-chromosomal/31.jpg",
+     "src": "files/slides/genetics1-chromosomal/31.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 31
     }
@@ -14667,7 +14667,7 @@ SINA.lectures["genetics1-chromosomal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-chromosomal/32.jpg",
+     "src": "files/slides/genetics1-chromosomal/32.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 32
     }
@@ -14711,7 +14711,7 @@ SINA.lectures["genetics1-chromosomal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-chromosomal/36.jpg",
+     "src": "files/slides/genetics1-chromosomal/36.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 36
     }
@@ -14784,7 +14784,7 @@ SINA.lectures["genetics1-chromosomal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-chromosomal/38.jpg",
+     "src": "files/slides/genetics1-chromosomal/38.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 38
     }
@@ -14820,7 +14820,7 @@ SINA.lectures["genetics1-chromosomal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-chromosomal/38.jpg",
+     "src": "files/slides/genetics1-chromosomal/38.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 38
     }
@@ -14856,7 +14856,7 @@ SINA.lectures["genetics1-chromosomal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-chromosomal/39.jpg",
+     "src": "files/slides/genetics1-chromosomal/39.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 39
     }
@@ -14892,7 +14892,7 @@ SINA.lectures["genetics1-chromosomal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-chromosomal/41.jpg",
+     "src": "files/slides/genetics1-chromosomal/41.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 41
     }
@@ -14936,7 +14936,7 @@ SINA.lectures["genetics1-chromosomal"] = {
    ],
    "slides": [
     {
-     "src": "files/slides/genetics1-chromosomal/41.jpg",
+     "src": "files/slides/genetics1-chromosomal/41.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 41
     }
@@ -15151,7 +15151,7 @@ SINA.lectures["genetics1-chromosomal"] = {
    },
    "slides": [
     {
-     "src": "files/slides/genetics1-chromosomal/30.jpg",
+     "src": "files/slides/genetics1-chromosomal/30.webp",
      "lec": "Chromosomal anomalies: detection and characterisation",
      "n": 30
     }
@@ -15555,12 +15555,12 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/03.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/03.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 3
     },
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/04.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/04.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 4
     }
@@ -15590,7 +15590,7 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
    "sec": "s0",
    "slides": [
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/03.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/03.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 3
     }
@@ -15627,12 +15627,12 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/06.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/06.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 6
     },
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/07.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/07.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 7
     }
@@ -15662,7 +15662,7 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/07.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/07.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 7
     }
@@ -15700,12 +15700,12 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
    "sec": "s1",
    "slides": [
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/05.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/05.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 5
     },
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/07.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/07.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 7
     }
@@ -15743,12 +15743,12 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/09.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/09.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 9
     },
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/14.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/14.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 14
     }
@@ -15778,7 +15778,7 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/11.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/11.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 11
     }
@@ -15808,7 +15808,7 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/11.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/11.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 11
     }
@@ -15838,7 +15838,7 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/11.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/11.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 11
     }
@@ -15868,7 +15868,7 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/12.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/12.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 12
     }
@@ -15898,7 +15898,7 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/12.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/12.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 12
     }
@@ -15936,12 +15936,12 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
    "sec": "s2",
    "slides": [
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/09.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/09.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 9
     },
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/12.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/12.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 12
     }
@@ -15978,12 +15978,12 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/15.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/15.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 15
     },
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/17.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/17.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 17
     }
@@ -16013,12 +16013,12 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/15.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/15.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 15
     },
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/17.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/17.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 17
     }
@@ -16048,7 +16048,7 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/16.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/16.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 16
     }
@@ -16078,7 +16078,7 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
    "sec": "s3",
    "slides": [
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/16.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/16.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 16
     }
@@ -16115,12 +16115,12 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/18.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/18.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 18
     },
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/20.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/20.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 20
     }
@@ -16150,7 +16150,7 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/18.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/18.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 18
     }
@@ -16180,12 +16180,12 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/18.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/18.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 18
     },
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/20.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/20.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 20
     }
@@ -16215,7 +16215,7 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
    "sec": "s4",
    "slides": [
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/18.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/18.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 18
     }
@@ -16252,12 +16252,12 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/21.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/21.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 21
     },
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/23.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/23.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 23
     }
@@ -16287,7 +16287,7 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/23.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/23.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 23
     }
@@ -16317,12 +16317,12 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
    "sec": "s5",
    "slides": [
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/21.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/21.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 21
     },
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/22.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/22.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 22
     }
@@ -16360,17 +16360,17 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/24.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/24.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 24
     },
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/25.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/25.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 25
     },
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/26.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/26.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 26
     }
@@ -16400,7 +16400,7 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/25.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/25.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 25
     }
@@ -16430,7 +16430,7 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
    "sec": "s6",
    "slides": [
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/24.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/24.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 24
     }
@@ -16466,22 +16466,22 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
    "sec": "s7",
    "slides": [
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/16.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/16.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 16
     },
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/20.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/20.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 20
     },
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/23.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/23.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 23
     },
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/26.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/26.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 26
     }
@@ -16511,12 +16511,12 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
    "sec": "s7",
    "slides": [
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/21.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/21.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 21
     },
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/22.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/22.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 22
     }
@@ -16552,17 +16552,17 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
    "sec": "s7",
    "slides": [
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/15.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/15.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 15
     },
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/17.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/17.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 17
     },
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/26.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/26.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 26
     }
@@ -16592,7 +16592,7 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
    "sec": "s7",
    "slides": [
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/25.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/25.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 25
     }
@@ -16622,7 +16622,7 @@ SINA.lectures["genetics1-diagnostic-techniques"] = {
    "sec": "s7",
    "slides": [
     {
-     "src": "files/slides/genetics1-diagnostic-techniques/26.jpg",
+     "src": "files/slides/genetics1-diagnostic-techniques/26.webp",
      "lec": "Genetic diagnostic techniques: cytogenetic and molecular approaches",
      "n": 26
     }
@@ -17086,7 +17086,7 @@ SINA.lectures["genetics1-heredity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-heredity/05.jpg",
+     "src": "files/slides/genetics1-heredity/05.webp",
      "lec": "Hereditary disease transmission",
      "n": 5
     }
@@ -17130,7 +17130,7 @@ SINA.lectures["genetics1-heredity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-heredity/08.jpg",
+     "src": "files/slides/genetics1-heredity/08.webp",
      "lec": "Hereditary disease transmission",
      "n": 8
     }
@@ -17174,7 +17174,7 @@ SINA.lectures["genetics1-heredity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-heredity/10.jpg",
+     "src": "files/slides/genetics1-heredity/10.webp",
      "lec": "Hereditary disease transmission",
      "n": 10
     }
@@ -17218,7 +17218,7 @@ SINA.lectures["genetics1-heredity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-heredity/11.jpg",
+     "src": "files/slides/genetics1-heredity/11.webp",
      "lec": "Hereditary disease transmission",
      "n": 11
     }
@@ -17283,7 +17283,7 @@ SINA.lectures["genetics1-heredity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-heredity/19.jpg",
+     "src": "files/slides/genetics1-heredity/19.webp",
      "lec": "Hereditary disease transmission",
      "n": 19
     }
@@ -17319,7 +17319,7 @@ SINA.lectures["genetics1-heredity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-heredity/19.jpg",
+     "src": "files/slides/genetics1-heredity/19.webp",
      "lec": "Hereditary disease transmission",
      "n": 19
     }
@@ -17421,7 +17421,7 @@ SINA.lectures["genetics1-heredity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-heredity/20.jpg",
+     "src": "files/slides/genetics1-heredity/20.webp",
      "lec": "Hereditary disease transmission",
      "n": 20
     }
@@ -17457,7 +17457,7 @@ SINA.lectures["genetics1-heredity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-heredity/20.jpg",
+     "src": "files/slides/genetics1-heredity/20.webp",
      "lec": "Hereditary disease transmission",
      "n": 20
     }
@@ -17567,7 +17567,7 @@ SINA.lectures["genetics1-heredity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-heredity/23.jpg",
+     "src": "files/slides/genetics1-heredity/23.webp",
      "lec": "Hereditary disease transmission",
      "n": 23
     }
@@ -17640,7 +17640,7 @@ SINA.lectures["genetics1-heredity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-heredity/24.jpg",
+     "src": "files/slides/genetics1-heredity/24.webp",
      "lec": "Hereditary disease transmission",
      "n": 24
     }
@@ -17676,7 +17676,7 @@ SINA.lectures["genetics1-heredity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-heredity/pg24.jpg",
+     "src": "files/slides/genetics1-heredity/pg24.webp",
      "lec": "Hereditary disease transmission",
      "n": 24
     }
@@ -17720,7 +17720,7 @@ SINA.lectures["genetics1-heredity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-heredity/pg26.jpg",
+     "src": "files/slides/genetics1-heredity/pg26.webp",
      "lec": "Hereditary disease transmission",
      "n": 26
     }
@@ -17764,7 +17764,7 @@ SINA.lectures["genetics1-heredity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-heredity/28.jpg",
+     "src": "files/slides/genetics1-heredity/28.webp",
      "lec": "Hereditary disease transmission",
      "n": 28
     }
@@ -17800,7 +17800,7 @@ SINA.lectures["genetics1-heredity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-heredity/29.jpg",
+     "src": "files/slides/genetics1-heredity/29.webp",
      "lec": "Hereditary disease transmission",
      "n": 29
     }
@@ -17865,7 +17865,7 @@ SINA.lectures["genetics1-heredity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-heredity/30.jpg",
+     "src": "files/slides/genetics1-heredity/30.webp",
      "lec": "Hereditary disease transmission",
      "n": 30
     }
@@ -17901,7 +17901,7 @@ SINA.lectures["genetics1-heredity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-heredity/33.jpg",
+     "src": "files/slides/genetics1-heredity/33.webp",
      "lec": "Hereditary disease transmission",
      "n": 33
     }
@@ -17937,7 +17937,7 @@ SINA.lectures["genetics1-heredity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-heredity/34.jpg",
+     "src": "files/slides/genetics1-heredity/34.webp",
      "lec": "Hereditary disease transmission",
      "n": 34
     }
@@ -17981,7 +17981,7 @@ SINA.lectures["genetics1-heredity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-heredity/pg37.jpg",
+     "src": "files/slides/genetics1-heredity/pg37.webp",
      "lec": "Hereditary disease transmission",
      "n": 37
     }
@@ -18025,7 +18025,7 @@ SINA.lectures["genetics1-heredity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-heredity/38.jpg",
+     "src": "files/slides/genetics1-heredity/38.webp",
      "lec": "Hereditary disease transmission",
      "n": 38
     }
@@ -18098,7 +18098,7 @@ SINA.lectures["genetics1-heredity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-heredity/pg40.jpg",
+     "src": "files/slides/genetics1-heredity/pg40.webp",
      "lec": "Hereditary disease transmission",
      "n": 40
     }
@@ -18142,7 +18142,7 @@ SINA.lectures["genetics1-heredity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-heredity/42.jpg",
+     "src": "files/slides/genetics1-heredity/42.webp",
      "lec": "Hereditary disease transmission",
      "n": 42
     }
@@ -18215,7 +18215,7 @@ SINA.lectures["genetics1-heredity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-heredity/pg45.jpg",
+     "src": "files/slides/genetics1-heredity/pg45.webp",
      "lec": "Hereditary disease transmission",
      "n": 45
     }
@@ -18309,7 +18309,7 @@ SINA.lectures["genetics1-heredity"] = {
    "followUps": {},
    "slides": [
     {
-     "src": "files/slides/genetics1-heredity/28.jpg",
+     "src": "files/slides/genetics1-heredity/28.webp",
      "lec": "Hereditary disease transmission",
      "n": 28
     }
@@ -18553,7 +18553,7 @@ SINA.lectures["genetics1-heredity"] = {
    },
    "slides": [
     {
-     "src": "files/slides/genetics1-heredity/23.jpg",
+     "src": "files/slides/genetics1-heredity/23.webp",
      "lec": "Hereditary disease transmission",
      "n": 23
     }
@@ -18617,7 +18617,7 @@ SINA.lectures["genetics1-heredity"] = {
    },
    "slides": [
     {
-     "src": "files/slides/genetics1-heredity/19.jpg",
+     "src": "files/slides/genetics1-heredity/19.webp",
      "lec": "Hereditary disease transmission",
      "n": 19
     }
@@ -18686,7 +18686,7 @@ SINA.lectures["genetics1-heredity"] = {
    },
    "slides": [
     {
-     "src": "files/slides/genetics1-heredity/29.jpg",
+     "src": "files/slides/genetics1-heredity/29.webp",
      "lec": "Hereditary disease transmission",
      "n": 29
     }

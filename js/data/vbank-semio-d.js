@@ -26,37 +26,37 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-adrenal/40.jpg",
+      "src": "files/slides/semio-endo-adrenal/40.webp",
       "lec": "Adrenal semiology",
       "n": 40
      },
      {
-      "src": "files/slides/semio-endo-adrenal/42.jpg",
+      "src": "files/slides/semio-endo-adrenal/42.webp",
       "lec": "Adrenal semiology",
       "n": 42
      },
      {
-      "src": "files/slides/semio-endo-adrenal/43.jpg",
+      "src": "files/slides/semio-endo-adrenal/43.webp",
       "lec": "Adrenal semiology",
       "n": 43
      },
      {
-      "src": "files/slides/semio-endo-adrenal/45.jpg",
+      "src": "files/slides/semio-endo-adrenal/45.webp",
       "lec": "Adrenal semiology",
       "n": 45
      },
      {
-      "src": "files/slides/semio-endo-adrenal/56.jpg",
+      "src": "files/slides/semio-endo-adrenal/56.webp",
       "lec": "Adrenal semiology",
       "n": 56
      },
      {
-      "src": "files/slides/semio-endo-adrenal/57.jpg",
+      "src": "files/slides/semio-endo-adrenal/57.webp",
       "lec": "Adrenal semiology",
       "n": 57
      },
      {
-      "src": "files/slides/semio-endo-adrenal/61.jpg",
+      "src": "files/slides/semio-endo-adrenal/61.webp",
       "lec": "Adrenal semiology",
       "n": 61
      }
@@ -98,32 +98,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-adrenal/42.jpg",
+      "src": "files/slides/semio-endo-adrenal/42.webp",
       "lec": "Adrenal semiology",
       "n": 42
      },
      {
-      "src": "files/slides/semio-endo-adrenal/48.jpg",
+      "src": "files/slides/semio-endo-adrenal/48.webp",
       "lec": "Adrenal semiology",
       "n": 48
      },
      {
-      "src": "files/slides/semio-endo-adrenal/49.jpg",
+      "src": "files/slides/semio-endo-adrenal/49.webp",
       "lec": "Adrenal semiology",
       "n": 49
      },
      {
-      "src": "files/slides/semio-endo-adrenal/51.jpg",
+      "src": "files/slides/semio-endo-adrenal/51.webp",
       "lec": "Adrenal semiology",
       "n": 51
      },
      {
-      "src": "files/slides/semio-endo-adrenal/56.jpg",
+      "src": "files/slides/semio-endo-adrenal/56.webp",
       "lec": "Adrenal semiology",
       "n": 56
      },
      {
-      "src": "files/slides/semio-endo-adrenal/61.jpg",
+      "src": "files/slides/semio-endo-adrenal/61.webp",
       "lec": "Adrenal semiology",
       "n": 61
      }
@@ -165,27 +165,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-adrenal/41.jpg",
+      "src": "files/slides/semio-endo-adrenal/41.webp",
       "lec": "Adrenal semiology",
       "n": 41
      },
      {
-      "src": "files/slides/semio-endo-adrenal/48.jpg",
+      "src": "files/slides/semio-endo-adrenal/48.webp",
       "lec": "Adrenal semiology",
       "n": 48
      },
      {
-      "src": "files/slides/semio-endo-adrenal/56.jpg",
+      "src": "files/slides/semio-endo-adrenal/56.webp",
       "lec": "Adrenal semiology",
       "n": 56
      },
      {
-      "src": "files/slides/semio-endo-adrenal/57.jpg",
+      "src": "files/slides/semio-endo-adrenal/57.webp",
       "lec": "Adrenal semiology",
       "n": 57
      },
      {
-      "src": "files/slides/semio-endo-adrenal/61.jpg",
+      "src": "files/slides/semio-endo-adrenal/61.webp",
       "lec": "Adrenal semiology",
       "n": 61
      }
@@ -221,32 +221,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-adrenal/11.jpg",
+      "src": "files/slides/semio-endo-adrenal/11.webp",
       "lec": "Adrenal semiology",
       "n": 11
      },
      {
-      "src": "files/slides/semio-endo-adrenal/19.jpg",
+      "src": "files/slides/semio-endo-adrenal/19.webp",
       "lec": "Adrenal semiology",
       "n": 19
      },
      {
-      "src": "files/slides/semio-endo-adrenal/24.jpg",
+      "src": "files/slides/semio-endo-adrenal/24.webp",
       "lec": "Adrenal semiology",
       "n": 24
      },
      {
-      "src": "files/slides/semio-endo-adrenal/26.jpg",
+      "src": "files/slides/semio-endo-adrenal/26.webp",
       "lec": "Adrenal semiology",
       "n": 26
      },
      {
-      "src": "files/slides/semio-endo-adrenal/30.jpg",
+      "src": "files/slides/semio-endo-adrenal/30.webp",
       "lec": "Adrenal semiology",
       "n": 30
      },
      {
-      "src": "files/slides/semio-endo-adrenal/31.jpg",
+      "src": "files/slides/semio-endo-adrenal/31.webp",
       "lec": "Adrenal semiology",
       "n": 31
      }
@@ -288,27 +288,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-adrenal/19.jpg",
+      "src": "files/slides/semio-endo-adrenal/19.webp",
       "lec": "Adrenal semiology",
       "n": 19
      },
      {
-      "src": "files/slides/semio-endo-adrenal/26.jpg",
+      "src": "files/slides/semio-endo-adrenal/26.webp",
       "lec": "Adrenal semiology",
       "n": 26
      },
      {
-      "src": "files/slides/semio-endo-adrenal/30.jpg",
+      "src": "files/slides/semio-endo-adrenal/30.webp",
       "lec": "Adrenal semiology",
       "n": 30
      },
      {
-      "src": "files/slides/semio-endo-adrenal/31.jpg",
+      "src": "files/slides/semio-endo-adrenal/31.webp",
       "lec": "Adrenal semiology",
       "n": 31
      },
      {
-      "src": "files/slides/semio-endo-adrenal/68.jpg",
+      "src": "files/slides/semio-endo-adrenal/68.webp",
       "lec": "Adrenal semiology",
       "n": 68
      }
@@ -350,32 +350,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-adrenal/08.jpg",
+      "src": "files/slides/semio-endo-adrenal/08.webp",
       "lec": "Adrenal semiology",
       "n": 8
      },
      {
-      "src": "files/slides/semio-endo-adrenal/09.jpg",
+      "src": "files/slides/semio-endo-adrenal/09.webp",
       "lec": "Adrenal semiology",
       "n": 9
      },
      {
-      "src": "files/slides/semio-endo-adrenal/66.jpg",
+      "src": "files/slides/semio-endo-adrenal/66.webp",
       "lec": "Adrenal semiology",
       "n": 66
      },
      {
-      "src": "files/slides/semio-endo-adrenal/67.jpg",
+      "src": "files/slides/semio-endo-adrenal/67.webp",
       "lec": "Adrenal semiology",
       "n": 67
      },
      {
-      "src": "files/slides/semio-endo-adrenal/68.jpg",
+      "src": "files/slides/semio-endo-adrenal/68.webp",
       "lec": "Adrenal semiology",
       "n": 68
      },
      {
-      "src": "files/slides/semio-endo-adrenal/61.jpg",
+      "src": "files/slides/semio-endo-adrenal/61.webp",
       "lec": "Adrenal semiology",
       "n": 61
      }
@@ -417,32 +417,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-adrenal/71.jpg",
+      "src": "files/slides/semio-endo-adrenal/71.webp",
       "lec": "Adrenal semiology",
       "n": 71
      },
      {
-      "src": "files/slides/semio-endo-adrenal/72.jpg",
+      "src": "files/slides/semio-endo-adrenal/72.webp",
       "lec": "Adrenal semiology",
       "n": 72
      },
      {
-      "src": "files/slides/semio-endo-adrenal/73.jpg",
+      "src": "files/slides/semio-endo-adrenal/73.webp",
       "lec": "Adrenal semiology",
       "n": 73
      },
      {
-      "src": "files/slides/semio-endo-adrenal/74.jpg",
+      "src": "files/slides/semio-endo-adrenal/74.webp",
       "lec": "Adrenal semiology",
       "n": 74
      },
      {
-      "src": "files/slides/semio-endo-adrenal/75.jpg",
+      "src": "files/slides/semio-endo-adrenal/75.webp",
       "lec": "Adrenal semiology",
       "n": 75
      },
      {
-      "src": "files/slides/semio-endo-adrenal/76.jpg",
+      "src": "files/slides/semio-endo-adrenal/76.webp",
       "lec": "Adrenal semiology",
       "n": 76
      }
@@ -484,27 +484,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-adrenal/71.jpg",
+      "src": "files/slides/semio-endo-adrenal/71.webp",
       "lec": "Adrenal semiology",
       "n": 71
      },
      {
-      "src": "files/slides/semio-endo-adrenal/73.jpg",
+      "src": "files/slides/semio-endo-adrenal/73.webp",
       "lec": "Adrenal semiology",
       "n": 73
      },
      {
-      "src": "files/slides/semio-endo-adrenal/74.jpg",
+      "src": "files/slides/semio-endo-adrenal/74.webp",
       "lec": "Adrenal semiology",
       "n": 74
      },
      {
-      "src": "files/slides/semio-endo-adrenal/76.jpg",
+      "src": "files/slides/semio-endo-adrenal/76.webp",
       "lec": "Adrenal semiology",
       "n": 76
      },
      {
-      "src": "files/slides/semio-endo-adrenal/68.jpg",
+      "src": "files/slides/semio-endo-adrenal/68.webp",
       "lec": "Adrenal semiology",
       "n": 68
      }
@@ -546,27 +546,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-diabetes/07.jpg",
+      "src": "files/slides/semio-endo-diabetes/07.webp",
       "lec": "Diabetes semiology",
       "n": 7
      },
      {
-      "src": "files/slides/semio-endo-diabetes/17.jpg",
+      "src": "files/slides/semio-endo-diabetes/17.webp",
       "lec": "Diabetes semiology",
       "n": 17
      },
      {
-      "src": "files/slides/semio-endo-diabetes/29.jpg",
+      "src": "files/slides/semio-endo-diabetes/29.webp",
       "lec": "Diabetes semiology",
       "n": 29
      },
      {
-      "src": "files/slides/semio-endo-diabetes/30.jpg",
+      "src": "files/slides/semio-endo-diabetes/30.webp",
       "lec": "Diabetes semiology",
       "n": 30
      },
      {
-      "src": "files/slides/semio-endo-diabetes/32.jpg",
+      "src": "files/slides/semio-endo-diabetes/32.webp",
       "lec": "Diabetes semiology",
       "n": 32
      }
@@ -608,32 +608,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-diabetes/48.jpg",
+      "src": "files/slides/semio-endo-diabetes/48.webp",
       "lec": "Diabetes semiology",
       "n": 48
      },
      {
-      "src": "files/slides/semio-endo-diabetes/51.jpg",
+      "src": "files/slides/semio-endo-diabetes/51.webp",
       "lec": "Diabetes semiology",
       "n": 51
      },
      {
-      "src": "files/slides/semio-endo-diabetes/52.jpg",
+      "src": "files/slides/semio-endo-diabetes/52.webp",
       "lec": "Diabetes semiology",
       "n": 52
      },
      {
-      "src": "files/slides/semio-endo-diabetes/57.jpg",
+      "src": "files/slides/semio-endo-diabetes/57.webp",
       "lec": "Diabetes semiology",
       "n": 57
      },
      {
-      "src": "files/slides/semio-endo-diabetes/58.jpg",
+      "src": "files/slides/semio-endo-diabetes/58.webp",
       "lec": "Diabetes semiology",
       "n": 58
      },
      {
-      "src": "files/slides/semio-endo-diabetes/68.jpg",
+      "src": "files/slides/semio-endo-diabetes/68.webp",
       "lec": "Diabetes semiology",
       "n": 68
      }
@@ -675,27 +675,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-diabetes/40.jpg",
+      "src": "files/slides/semio-endo-diabetes/40.webp",
       "lec": "Diabetes semiology",
       "n": 40
      },
      {
-      "src": "files/slides/semio-endo-diabetes/41.jpg",
+      "src": "files/slides/semio-endo-diabetes/41.webp",
       "lec": "Diabetes semiology",
       "n": 41
      },
      {
-      "src": "files/slides/semio-endo-diabetes/48.jpg",
+      "src": "files/slides/semio-endo-diabetes/48.webp",
       "lec": "Diabetes semiology",
       "n": 48
      },
      {
-      "src": "files/slides/semio-endo-diabetes/60.jpg",
+      "src": "files/slides/semio-endo-diabetes/60.webp",
       "lec": "Diabetes semiology",
       "n": 60
      },
      {
-      "src": "files/slides/semio-endo-diabetes/71.jpg",
+      "src": "files/slides/semio-endo-diabetes/71.webp",
       "lec": "Diabetes semiology",
       "n": 71
      }
@@ -737,22 +737,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-diabetes/35.jpg",
+      "src": "files/slides/semio-endo-diabetes/35.webp",
       "lec": "Diabetes semiology",
       "n": 35
      },
      {
-      "src": "files/slides/semio-endo-diabetes/36.jpg",
+      "src": "files/slides/semio-endo-diabetes/36.webp",
       "lec": "Diabetes semiology",
       "n": 36
      },
      {
-      "src": "files/slides/semio-endo-diabetes/37.jpg",
+      "src": "files/slides/semio-endo-diabetes/37.webp",
       "lec": "Diabetes semiology",
       "n": 37
      },
      {
-      "src": "files/slides/semio-endo-diabetes/38.jpg",
+      "src": "files/slides/semio-endo-diabetes/38.webp",
       "lec": "Diabetes semiology",
       "n": 38
      }
@@ -794,32 +794,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-diabetes/40.jpg",
+      "src": "files/slides/semio-endo-diabetes/40.webp",
       "lec": "Diabetes semiology",
       "n": 40
      },
      {
-      "src": "files/slides/semio-endo-diabetes/41.jpg",
+      "src": "files/slides/semio-endo-diabetes/41.webp",
       "lec": "Diabetes semiology",
       "n": 41
      },
      {
-      "src": "files/slides/semio-endo-diabetes/42.jpg",
+      "src": "files/slides/semio-endo-diabetes/42.webp",
       "lec": "Diabetes semiology",
       "n": 42
      },
      {
-      "src": "files/slides/semio-endo-diabetes/47.jpg",
+      "src": "files/slides/semio-endo-diabetes/47.webp",
       "lec": "Diabetes semiology",
       "n": 47
      },
      {
-      "src": "files/slides/semio-endo-diabetes/61.jpg",
+      "src": "files/slides/semio-endo-diabetes/61.webp",
       "lec": "Diabetes semiology",
       "n": 61
      },
      {
-      "src": "files/slides/semio-endo-diabetes/66.jpg",
+      "src": "files/slides/semio-endo-diabetes/66.webp",
       "lec": "Diabetes semiology",
       "n": 66
      }
@@ -861,22 +861,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-diabetes/12.jpg",
+      "src": "files/slides/semio-endo-diabetes/12.webp",
       "lec": "Diabetes semiology",
       "n": 12
      },
      {
-      "src": "files/slides/semio-endo-diabetes/17.jpg",
+      "src": "files/slides/semio-endo-diabetes/17.webp",
       "lec": "Diabetes semiology",
       "n": 17
      },
      {
-      "src": "files/slides/semio-endo-diabetes/22.jpg",
+      "src": "files/slides/semio-endo-diabetes/22.webp",
       "lec": "Diabetes semiology",
       "n": 22
      },
      {
-      "src": "files/slides/semio-endo-diabetes/23.jpg",
+      "src": "files/slides/semio-endo-diabetes/23.webp",
       "lec": "Diabetes semiology",
       "n": 23
      }
@@ -912,27 +912,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-diabetes/41.jpg",
+      "src": "files/slides/semio-endo-diabetes/41.webp",
       "lec": "Diabetes semiology",
       "n": 41
      },
      {
-      "src": "files/slides/semio-endo-diabetes/42.jpg",
+      "src": "files/slides/semio-endo-diabetes/42.webp",
       "lec": "Diabetes semiology",
       "n": 42
      },
      {
-      "src": "files/slides/semio-endo-diabetes/43.jpg",
+      "src": "files/slides/semio-endo-diabetes/43.webp",
       "lec": "Diabetes semiology",
       "n": 43
      },
      {
-      "src": "files/slides/semio-endo-diabetes/44.jpg",
+      "src": "files/slides/semio-endo-diabetes/44.webp",
       "lec": "Diabetes semiology",
       "n": 44
      },
      {
-      "src": "files/slides/semio-endo-diabetes/45.jpg",
+      "src": "files/slides/semio-endo-diabetes/45.webp",
       "lec": "Diabetes semiology",
       "n": 45
      }
@@ -968,32 +968,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-gonads/12.jpg",
+      "src": "files/slides/semio-endo-gonads/12.webp",
       "lec": "Gonadal dysfunction semiology",
       "n": 12
      },
      {
-      "src": "files/slides/semio-endo-gonads/13.jpg",
+      "src": "files/slides/semio-endo-gonads/13.webp",
       "lec": "Gonadal dysfunction semiology",
       "n": 13
      },
      {
-      "src": "files/slides/semio-endo-gonads/14.jpg",
+      "src": "files/slides/semio-endo-gonads/14.webp",
       "lec": "Gonadal dysfunction semiology",
       "n": 14
      },
      {
-      "src": "files/slides/semio-endo-gonads/16.jpg",
+      "src": "files/slides/semio-endo-gonads/16.webp",
       "lec": "Gonadal dysfunction semiology",
       "n": 16
      },
      {
-      "src": "files/slides/semio-endo-gonads/17.jpg",
+      "src": "files/slides/semio-endo-gonads/17.webp",
       "lec": "Gonadal dysfunction semiology",
       "n": 17
      },
      {
-      "src": "files/slides/semio-endo-gonads/19.jpg",
+      "src": "files/slides/semio-endo-gonads/19.webp",
       "lec": "Gonadal dysfunction semiology",
       "n": 19
      }
@@ -1035,22 +1035,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-gonads/10.jpg",
+      "src": "files/slides/semio-endo-gonads/10.webp",
       "lec": "Gonadal dysfunction semiology",
       "n": 10
      },
      {
-      "src": "files/slides/semio-endo-gonads/11.jpg",
+      "src": "files/slides/semio-endo-gonads/11.webp",
       "lec": "Gonadal dysfunction semiology",
       "n": 11
      },
      {
-      "src": "files/slides/semio-endo-gonads/12.jpg",
+      "src": "files/slides/semio-endo-gonads/12.webp",
       "lec": "Gonadal dysfunction semiology",
       "n": 12
      },
      {
-      "src": "files/slides/semio-endo-gonads/19.jpg",
+      "src": "files/slides/semio-endo-gonads/19.webp",
       "lec": "Gonadal dysfunction semiology",
       "n": 19
      }
@@ -1092,32 +1092,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-gonads/22.jpg",
+      "src": "files/slides/semio-endo-gonads/22.webp",
       "lec": "Gonadal dysfunction semiology",
       "n": 22
      },
      {
-      "src": "files/slides/semio-endo-gonads/23.jpg",
+      "src": "files/slides/semio-endo-gonads/23.webp",
       "lec": "Gonadal dysfunction semiology",
       "n": 23
      },
      {
-      "src": "files/slides/semio-endo-gonads/26.jpg",
+      "src": "files/slides/semio-endo-gonads/26.webp",
       "lec": "Gonadal dysfunction semiology",
       "n": 26
      },
      {
-      "src": "files/slides/semio-endo-gonads/12.jpg",
+      "src": "files/slides/semio-endo-gonads/12.webp",
       "lec": "Gonadal dysfunction semiology",
       "n": 12
      },
      {
-      "src": "files/slides/semio-endo-gonads/33.jpg",
+      "src": "files/slides/semio-endo-gonads/33.webp",
       "lec": "Gonadal dysfunction semiology",
       "n": 33
      },
      {
-      "src": "files/slides/semio-endo-gonads/37.jpg",
+      "src": "files/slides/semio-endo-gonads/37.webp",
       "lec": "Gonadal dysfunction semiology",
       "n": 37
      }
@@ -1159,32 +1159,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-gonads/37.jpg",
+      "src": "files/slides/semio-endo-gonads/37.webp",
       "lec": "Gonadal dysfunction semiology",
       "n": 37
      },
      {
-      "src": "files/slides/semio-endo-gonads/41.jpg",
+      "src": "files/slides/semio-endo-gonads/41.webp",
       "lec": "Gonadal dysfunction semiology",
       "n": 41
      },
      {
-      "src": "files/slides/semio-endo-gonads/33.jpg",
+      "src": "files/slides/semio-endo-gonads/33.webp",
       "lec": "Gonadal dysfunction semiology",
       "n": 33
      },
      {
-      "src": "files/slides/semio-endo-gonads/35.jpg",
+      "src": "files/slides/semio-endo-gonads/35.webp",
       "lec": "Gonadal dysfunction semiology",
       "n": 35
      },
      {
-      "src": "files/slides/semio-endo-gonads/25.jpg",
+      "src": "files/slides/semio-endo-gonads/25.webp",
       "lec": "Gonadal dysfunction semiology",
       "n": 25
      },
      {
-      "src": "files/slides/semio-endo-gonads/26.jpg",
+      "src": "files/slides/semio-endo-gonads/26.webp",
       "lec": "Gonadal dysfunction semiology",
       "n": 26
      }
@@ -1220,27 +1220,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-lipids/07.jpg",
+      "src": "files/slides/semio-endo-lipids/07.webp",
       "lec": "Dyslipidaemia and hyperuricaemia semiology",
       "n": 7
      },
      {
-      "src": "files/slides/semio-endo-lipids/10.jpg",
+      "src": "files/slides/semio-endo-lipids/10.webp",
       "lec": "Dyslipidaemia and hyperuricaemia semiology",
       "n": 10
      },
      {
-      "src": "files/slides/semio-endo-lipids/12.jpg",
+      "src": "files/slides/semio-endo-lipids/12.webp",
       "lec": "Dyslipidaemia and hyperuricaemia semiology",
       "n": 12
      },
      {
-      "src": "files/slides/semio-endo-lipids/21.jpg",
+      "src": "files/slides/semio-endo-lipids/21.webp",
       "lec": "Dyslipidaemia and hyperuricaemia semiology",
       "n": 21
      },
      {
-      "src": "files/slides/semio-endo-lipids/30.jpg",
+      "src": "files/slides/semio-endo-lipids/30.webp",
       "lec": "Dyslipidaemia and hyperuricaemia semiology",
       "n": 30
      }
@@ -1282,27 +1282,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-lipids/05.jpg",
+      "src": "files/slides/semio-endo-lipids/05.webp",
       "lec": "Dyslipidaemia and hyperuricaemia semiology",
       "n": 5
      },
      {
-      "src": "files/slides/semio-endo-lipids/07.jpg",
+      "src": "files/slides/semio-endo-lipids/07.webp",
       "lec": "Dyslipidaemia and hyperuricaemia semiology",
       "n": 7
      },
      {
-      "src": "files/slides/semio-endo-lipids/12.jpg",
+      "src": "files/slides/semio-endo-lipids/12.webp",
       "lec": "Dyslipidaemia and hyperuricaemia semiology",
       "n": 12
      },
      {
-      "src": "files/slides/semio-endo-lipids/16.jpg",
+      "src": "files/slides/semio-endo-lipids/16.webp",
       "lec": "Dyslipidaemia and hyperuricaemia semiology",
       "n": 16
      },
      {
-      "src": "files/slides/semio-endo-lipids/20.jpg",
+      "src": "files/slides/semio-endo-lipids/20.webp",
       "lec": "Dyslipidaemia and hyperuricaemia semiology",
       "n": 20
      }
@@ -1344,27 +1344,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-lipids/06.jpg",
+      "src": "files/slides/semio-endo-lipids/06.webp",
       "lec": "Dyslipidaemia and hyperuricaemia semiology",
       "n": 6
      },
      {
-      "src": "files/slides/semio-endo-lipids/26.jpg",
+      "src": "files/slides/semio-endo-lipids/26.webp",
       "lec": "Dyslipidaemia and hyperuricaemia semiology",
       "n": 26
      },
      {
-      "src": "files/slides/semio-endo-lipids/27.jpg",
+      "src": "files/slides/semio-endo-lipids/27.webp",
       "lec": "Dyslipidaemia and hyperuricaemia semiology",
       "n": 27
      },
      {
-      "src": "files/slides/semio-endo-lipids/28.jpg",
+      "src": "files/slides/semio-endo-lipids/28.webp",
       "lec": "Dyslipidaemia and hyperuricaemia semiology",
       "n": 28
      },
      {
-      "src": "files/slides/semio-endo-lipids/30.jpg",
+      "src": "files/slides/semio-endo-lipids/30.webp",
       "lec": "Dyslipidaemia and hyperuricaemia semiology",
       "n": 30
      }
@@ -1406,12 +1406,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/semio-endo-lipids/17.jpg",
+      "src": "files/slides/semio-endo-lipids/17.webp",
       "lec": "Dyslipidaemia and hyperuricaemia semiology",
       "n": 17
      },
      {
-      "src": "files/slides/semio-endo-lipids/16.jpg",
+      "src": "files/slides/semio-endo-lipids/16.webp",
       "lec": "Dyslipidaemia and hyperuricaemia semiology",
       "n": 16
      }

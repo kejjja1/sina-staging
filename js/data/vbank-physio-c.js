@@ -27,32 +27,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-muscle-1/27.jpg",
+      "src": "files/slides/physio-muscle-1/27.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 27
      },
      {
-      "src": "files/slides/physio-muscle-2/11.jpg",
+      "src": "files/slides/physio-muscle-2/11.webp",
       "lec": "Muscle physiology, part II",
       "n": 11
      },
      {
-      "src": "files/slides/physio-muscle-2/13.jpg",
+      "src": "files/slides/physio-muscle-2/13.webp",
       "lec": "Muscle physiology, part II",
       "n": 13
      },
      {
-      "src": "files/slides/physio-muscle-2/53.jpg",
+      "src": "files/slides/physio-muscle-2/53.webp",
       "lec": "Muscle physiology, part II",
       "n": 53
      },
      {
-      "src": "files/slides/physio-muscle-2/15.jpg",
+      "src": "files/slides/physio-muscle-2/15.webp",
       "lec": "Muscle physiology, part II",
       "n": 15
      },
      {
-      "src": "files/slides/physio-muscle-workshop/36.jpg",
+      "src": "files/slides/physio-muscle-workshop/36.webp",
       "lec": "Muscle physiology workshop",
       "n": 36
      }
@@ -95,27 +95,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-muscle-1/27.jpg",
+      "src": "files/slides/physio-muscle-1/27.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 27
      },
      {
-      "src": "files/slides/physio-muscle-2/11.jpg",
+      "src": "files/slides/physio-muscle-2/11.webp",
       "lec": "Muscle physiology, part II",
       "n": 11
      },
      {
-      "src": "files/slides/physio-muscle-workshop/49.jpg",
+      "src": "files/slides/physio-muscle-workshop/49.webp",
       "lec": "Muscle physiology workshop",
       "n": 49
      },
      {
-      "src": "files/slides/physio-muscle-2/22.jpg",
+      "src": "files/slides/physio-muscle-2/22.webp",
       "lec": "Muscle physiology, part II",
       "n": 22
      },
      {
-      "src": "files/slides/physio-muscle-2/74.jpg",
+      "src": "files/slides/physio-muscle-2/74.webp",
       "lec": "Muscle physiology, part II",
       "n": 74
      }
@@ -158,27 +158,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-muscle-1/33.jpg",
+      "src": "files/slides/physio-muscle-1/33.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 33
      },
      {
-      "src": "files/slides/physio-muscle-1/11.jpg",
+      "src": "files/slides/physio-muscle-1/11.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 11
      },
      {
-      "src": "files/slides/physio-muscle-1/32.jpg",
+      "src": "files/slides/physio-muscle-1/32.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 32
      },
      {
-      "src": "files/slides/physio-muscle-workshop/12.jpg",
+      "src": "files/slides/physio-muscle-workshop/12.webp",
       "lec": "Muscle physiology workshop",
       "n": 12
      },
      {
-      "src": "files/slides/physio-muscle-2/25.jpg",
+      "src": "files/slides/physio-muscle-2/25.webp",
       "lec": "Muscle physiology, part II",
       "n": 25
      }
@@ -220,42 +220,42 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-muscle-1/11.jpg",
+      "src": "files/slides/physio-muscle-1/11.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 11
      },
      {
-      "src": "files/slides/physio-muscle-1/32.jpg",
+      "src": "files/slides/physio-muscle-1/32.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 32
      },
      {
-      "src": "files/slides/physio-muscle-1/33.jpg",
+      "src": "files/slides/physio-muscle-1/33.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 33
      },
      {
-      "src": "files/slides/physio-muscle-1/04.jpg",
+      "src": "files/slides/physio-muscle-1/04.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 4
      },
      {
-      "src": "files/slides/physio-muscle-1/06.jpg",
+      "src": "files/slides/physio-muscle-1/06.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 6
      },
      {
-      "src": "files/slides/physio-muscle-1/27.jpg",
+      "src": "files/slides/physio-muscle-1/27.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 27
      },
      {
-      "src": "files/slides/physio-muscle-2/11.jpg",
+      "src": "files/slides/physio-muscle-2/11.webp",
       "lec": "Muscle physiology, part II",
       "n": 11
      },
      {
-      "src": "files/slides/physio-muscle-2/22.jpg",
+      "src": "files/slides/physio-muscle-2/22.webp",
       "lec": "Muscle physiology, part II",
       "n": 22
      }
@@ -298,27 +298,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-muscle-1/45.jpg",
+      "src": "files/slides/physio-muscle-1/45.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 45
      },
      {
-      "src": "files/slides/physio-muscle-1/46.jpg",
+      "src": "files/slides/physio-muscle-1/46.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 46
      },
      {
-      "src": "files/slides/physio-muscle-1/47.jpg",
+      "src": "files/slides/physio-muscle-1/47.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 47
      },
      {
-      "src": "files/slides/physio-muscle-2/53.jpg",
+      "src": "files/slides/physio-muscle-2/53.webp",
       "lec": "Muscle physiology, part II",
       "n": 53
      },
      {
-      "src": "files/slides/physio-muscle-2/59.jpg",
+      "src": "files/slides/physio-muscle-2/59.webp",
       "lec": "Muscle physiology, part II",
       "n": 59
      }
@@ -355,27 +355,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-muscle-1/33.jpg",
+      "src": "files/slides/physio-muscle-1/33.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 33
      },
      {
-      "src": "files/slides/physio-muscle-1/32.jpg",
+      "src": "files/slides/physio-muscle-1/32.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 32
      },
      {
-      "src": "files/slides/physio-muscle-1/45.jpg",
+      "src": "files/slides/physio-muscle-1/45.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 45
      },
      {
-      "src": "files/slides/physio-muscle-1/47.jpg",
+      "src": "files/slides/physio-muscle-1/47.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 47
      },
      {
-      "src": "files/slides/physio-muscle-2/53.jpg",
+      "src": "files/slides/physio-muscle-2/53.webp",
       "lec": "Muscle physiology, part II",
       "n": 53
      }
@@ -411,27 +411,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-muscle-2/68.jpg",
+      "src": "files/slides/physio-muscle-2/68.webp",
       "lec": "Muscle physiology, part II",
       "n": 68
      },
      {
-      "src": "files/slides/physio-muscle-2/08.jpg",
+      "src": "files/slides/physio-muscle-2/08.webp",
       "lec": "Muscle physiology, part II",
       "n": 8
      },
      {
-      "src": "files/slides/physio-muscle-2/06.jpg",
+      "src": "files/slides/physio-muscle-2/06.webp",
       "lec": "Muscle physiology, part II",
       "n": 6
      },
      {
-      "src": "files/slides/physio-muscle-2/10.jpg",
+      "src": "files/slides/physio-muscle-2/10.webp",
       "lec": "Muscle physiology, part II",
       "n": 10
      },
      {
-      "src": "files/slides/physio-muscle-workshop/36.jpg",
+      "src": "files/slides/physio-muscle-workshop/36.webp",
       "lec": "Muscle physiology workshop",
       "n": 36
      }
@@ -473,27 +473,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-muscle-2/64.jpg",
+      "src": "files/slides/physio-muscle-2/64.webp",
       "lec": "Muscle physiology, part II",
       "n": 64
      },
      {
-      "src": "files/slides/physio-muscle-2/66.jpg",
+      "src": "files/slides/physio-muscle-2/66.webp",
       "lec": "Muscle physiology, part II",
       "n": 66
      },
      {
-      "src": "files/slides/physio-muscle-2/63.jpg",
+      "src": "files/slides/physio-muscle-2/63.webp",
       "lec": "Muscle physiology, part II",
       "n": 63
      },
      {
-      "src": "files/slides/physio-muscle-workshop/68.jpg",
+      "src": "files/slides/physio-muscle-workshop/68.webp",
       "lec": "Muscle physiology workshop",
       "n": 68
      },
      {
-      "src": "files/slides/physio-muscle-workshop/69.jpg",
+      "src": "files/slides/physio-muscle-workshop/69.webp",
       "lec": "Muscle physiology workshop",
       "n": 69
      }
@@ -535,17 +535,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-muscle-2/65.jpg",
+      "src": "files/slides/physio-muscle-2/65.webp",
       "lec": "Muscle physiology, part II",
       "n": 65
      },
      {
-      "src": "files/slides/physio-muscle-2/63.jpg",
+      "src": "files/slides/physio-muscle-2/63.webp",
       "lec": "Muscle physiology, part II",
       "n": 63
      },
      {
-      "src": "files/slides/physio-muscle-2/66.jpg",
+      "src": "files/slides/physio-muscle-2/66.webp",
       "lec": "Muscle physiology, part II",
       "n": 66
      }
@@ -587,22 +587,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-muscle-2/74.jpg",
+      "src": "files/slides/physio-muscle-2/74.webp",
       "lec": "Muscle physiology, part II",
       "n": 74
      },
      {
-      "src": "files/slides/physio-muscle-2/71.jpg",
+      "src": "files/slides/physio-muscle-2/71.webp",
       "lec": "Muscle physiology, part II",
       "n": 71
      },
      {
-      "src": "files/slides/physio-muscle-2/72.jpg",
+      "src": "files/slides/physio-muscle-2/72.webp",
       "lec": "Muscle physiology, part II",
       "n": 72
      },
      {
-      "src": "files/slides/physio-muscle-2/08.jpg",
+      "src": "files/slides/physio-muscle-2/08.webp",
       "lec": "Muscle physiology, part II",
       "n": 8
      }
@@ -644,22 +644,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-muscle-2/15.jpg",
+      "src": "files/slides/physio-muscle-2/15.webp",
       "lec": "Muscle physiology, part II",
       "n": 15
      },
      {
-      "src": "files/slides/physio-muscle-2/07.jpg",
+      "src": "files/slides/physio-muscle-2/07.webp",
       "lec": "Muscle physiology, part II",
       "n": 7
      },
      {
-      "src": "files/slides/physio-muscle-2/08.jpg",
+      "src": "files/slides/physio-muscle-2/08.webp",
       "lec": "Muscle physiology, part II",
       "n": 8
      },
      {
-      "src": "files/slides/physio-muscle-2/11.jpg",
+      "src": "files/slides/physio-muscle-2/11.webp",
       "lec": "Muscle physiology, part II",
       "n": 11
      }
@@ -701,17 +701,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-muscle-2/32.jpg",
+      "src": "files/slides/physio-muscle-2/32.webp",
       "lec": "Muscle physiology, part II",
       "n": 32
      },
      {
-      "src": "files/slides/physio-muscle-2/30.jpg",
+      "src": "files/slides/physio-muscle-2/30.webp",
       "lec": "Muscle physiology, part II",
       "n": 30
      },
      {
-      "src": "files/slides/physio-muscle-2/67.jpg",
+      "src": "files/slides/physio-muscle-2/67.webp",
       "lec": "Muscle physiology, part II",
       "n": 67
      }
@@ -747,32 +747,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-muscle-2/04.jpg",
+      "src": "files/slides/physio-muscle-2/04.webp",
       "lec": "Muscle physiology, part II",
       "n": 4
      },
      {
-      "src": "files/slides/physio-muscle-2/25.jpg",
+      "src": "files/slides/physio-muscle-2/25.webp",
       "lec": "Muscle physiology, part II",
       "n": 25
      },
      {
-      "src": "files/slides/physio-muscle-2/26.jpg",
+      "src": "files/slides/physio-muscle-2/26.webp",
       "lec": "Muscle physiology, part II",
       "n": 26
      },
      {
-      "src": "files/slides/physio-muscle-2/69.jpg",
+      "src": "files/slides/physio-muscle-2/69.webp",
       "lec": "Muscle physiology, part II",
       "n": 69
      },
      {
-      "src": "files/slides/physio-muscle-1/04.jpg",
+      "src": "files/slides/physio-muscle-1/04.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 4
      },
      {
-      "src": "files/slides/physio-muscle-1/09.jpg",
+      "src": "files/slides/physio-muscle-1/09.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 9
      }
@@ -815,27 +815,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-muscle-workshop/36.jpg",
+      "src": "files/slides/physio-muscle-workshop/36.webp",
       "lec": "Muscle physiology workshop",
       "n": 36
      },
      {
-      "src": "files/slides/physio-muscle-workshop/34.jpg",
+      "src": "files/slides/physio-muscle-workshop/34.webp",
       "lec": "Muscle physiology workshop",
       "n": 34
      },
      {
-      "src": "files/slides/physio-muscle-2/07.jpg",
+      "src": "files/slides/physio-muscle-2/07.webp",
       "lec": "Muscle physiology, part II",
       "n": 7
      },
      {
-      "src": "files/slides/physio-muscle-2/68.jpg",
+      "src": "files/slides/physio-muscle-2/68.webp",
       "lec": "Muscle physiology, part II",
       "n": 68
      },
      {
-      "src": "files/slides/physio-muscle-2/11.jpg",
+      "src": "files/slides/physio-muscle-2/11.webp",
       "lec": "Muscle physiology, part II",
       "n": 11
      }
@@ -878,27 +878,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-muscle-workshop/36.jpg",
+      "src": "files/slides/physio-muscle-workshop/36.webp",
       "lec": "Muscle physiology workshop",
       "n": 36
      },
      {
-      "src": "files/slides/physio-muscle-2/08.jpg",
+      "src": "files/slides/physio-muscle-2/08.webp",
       "lec": "Muscle physiology, part II",
       "n": 8
      },
      {
-      "src": "files/slides/physio-muscle-2/07.jpg",
+      "src": "files/slides/physio-muscle-2/07.webp",
       "lec": "Muscle physiology, part II",
       "n": 7
      },
      {
-      "src": "files/slides/physio-muscle-1/27.jpg",
+      "src": "files/slides/physio-muscle-1/27.webp",
       "lec": "Muscle physiology, part I: skeletal muscle structure",
       "n": 27
      },
      {
-      "src": "files/slides/physio-muscle-2/11.jpg",
+      "src": "files/slides/physio-muscle-2/11.webp",
       "lec": "Muscle physiology, part II",
       "n": 11
      }
@@ -941,27 +941,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-muscle-workshop/36.jpg",
+      "src": "files/slides/physio-muscle-workshop/36.webp",
       "lec": "Muscle physiology workshop",
       "n": 36
      },
      {
-      "src": "files/slides/physio-muscle-workshop/34.jpg",
+      "src": "files/slides/physio-muscle-workshop/34.webp",
       "lec": "Muscle physiology workshop",
       "n": 34
      },
      {
-      "src": "files/slides/physio-muscle-2/07.jpg",
+      "src": "files/slides/physio-muscle-2/07.webp",
       "lec": "Muscle physiology, part II",
       "n": 7
      },
      {
-      "src": "files/slides/physio-muscle-2/08.jpg",
+      "src": "files/slides/physio-muscle-2/08.webp",
       "lec": "Muscle physiology, part II",
       "n": 8
      },
      {
-      "src": "files/slides/physio-muscle-2/68.jpg",
+      "src": "files/slides/physio-muscle-2/68.webp",
       "lec": "Muscle physiology, part II",
       "n": 68
      }
@@ -1003,17 +1003,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-muscle-workshop/06.jpg",
+      "src": "files/slides/physio-muscle-workshop/06.webp",
       "lec": "Muscle physiology workshop",
       "n": 6
      },
      {
-      "src": "files/slides/physio-muscle-workshop/08.jpg",
+      "src": "files/slides/physio-muscle-workshop/08.webp",
       "lec": "Muscle physiology workshop",
       "n": 8
      },
      {
-      "src": "files/slides/physio-muscle-workshop/10.jpg",
+      "src": "files/slides/physio-muscle-workshop/10.webp",
       "lec": "Muscle physiology workshop",
       "n": 10
      }
@@ -1056,32 +1056,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-muscle-workshop/73.jpg",
+      "src": "files/slides/physio-muscle-workshop/73.webp",
       "lec": "Muscle physiology workshop",
       "n": 73
      },
      {
-      "src": "files/slides/physio-muscle-workshop/74.jpg",
+      "src": "files/slides/physio-muscle-workshop/74.webp",
       "lec": "Muscle physiology workshop",
       "n": 74
      },
      {
-      "src": "files/slides/physio-muscle-workshop/70.jpg",
+      "src": "files/slides/physio-muscle-workshop/70.webp",
       "lec": "Muscle physiology workshop",
       "n": 70
      },
      {
-      "src": "files/slides/physio-muscle-workshop/68.jpg",
+      "src": "files/slides/physio-muscle-workshop/68.webp",
       "lec": "Muscle physiology workshop",
       "n": 68
      },
      {
-      "src": "files/slides/physio-muscle-workshop/69.jpg",
+      "src": "files/slides/physio-muscle-workshop/69.webp",
       "lec": "Muscle physiology workshop",
       "n": 69
      },
      {
-      "src": "files/slides/physio-muscle-workshop/76.jpg",
+      "src": "files/slides/physio-muscle-workshop/76.webp",
       "lec": "Muscle physiology workshop",
       "n": 76
      }

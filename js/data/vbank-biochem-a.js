@@ -26,22 +26,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/28.jpg",
+      "src": "files/slides/biochem-preanalytical/28.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 28
      },
      {
-      "src": "files/slides/biochem-preanalytical/48.jpg",
+      "src": "files/slides/biochem-preanalytical/48.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 48
      },
      {
-      "src": "files/slides/biochem-preanalytical/54.jpg",
+      "src": "files/slides/biochem-preanalytical/54.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 54
      },
      {
-      "src": "files/slides/biochem-preanalytical/56.jpg",
+      "src": "files/slides/biochem-preanalytical/56.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 56
      }
@@ -83,32 +83,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/45.jpg",
+      "src": "files/slides/biochem-preanalytical/45.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 45
      },
      {
-      "src": "files/slides/biochem-preanalytical/54.jpg",
+      "src": "files/slides/biochem-preanalytical/54.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 54
      },
      {
-      "src": "files/slides/biochem-preanalytical/44.jpg",
+      "src": "files/slides/biochem-preanalytical/44.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 44
      },
      {
-      "src": "files/slides/biochem-preanalytical/56.jpg",
+      "src": "files/slides/biochem-preanalytical/56.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 56
      },
      {
-      "src": "files/slides/biochem-preanalytical/59.jpg",
+      "src": "files/slides/biochem-preanalytical/59.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 59
      },
      {
-      "src": "files/slides/biochem-preanalytical/34.jpg",
+      "src": "files/slides/biochem-preanalytical/34.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 34
      }
@@ -150,27 +150,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/54.jpg",
+      "src": "files/slides/biochem-preanalytical/54.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 54
      },
      {
-      "src": "files/slides/biochem-preanalytical/55.jpg",
+      "src": "files/slides/biochem-preanalytical/55.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 55
      },
      {
-      "src": "files/slides/biochem-preanalytical/45.jpg",
+      "src": "files/slides/biochem-preanalytical/45.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 45
      },
      {
-      "src": "files/slides/biochem-preanalytical/42.jpg",
+      "src": "files/slides/biochem-preanalytical/42.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 42
      },
      {
-      "src": "files/slides/biochem-preanalytical/59.jpg",
+      "src": "files/slides/biochem-preanalytical/59.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 59
      }
@@ -206,27 +206,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-preanalytical/32.jpg",
+      "src": "files/slides/biochem-preanalytical/32.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 32
      },
      {
-      "src": "files/slides/biochem-preanalytical/33.jpg",
+      "src": "files/slides/biochem-preanalytical/33.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 33
      },
      {
-      "src": "files/slides/biochem-preanalytical/36.jpg",
+      "src": "files/slides/biochem-preanalytical/36.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 36
      },
      {
-      "src": "files/slides/biochem-preanalytical/35.jpg",
+      "src": "files/slides/biochem-preanalytical/35.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 35
      },
      {
-      "src": "files/slides/biochem-preanalytical/42.jpg",
+      "src": "files/slides/biochem-preanalytical/42.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 42
      }
@@ -263,32 +263,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/25.jpg",
+      "src": "files/slides/biochem-hepatic/25.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 25
      },
      {
-      "src": "files/slides/biochem-hepatic/27.jpg",
+      "src": "files/slides/biochem-hepatic/27.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 27
      },
      {
-      "src": "files/slides/biochem-hepatic/30.jpg",
+      "src": "files/slides/biochem-hepatic/30.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 30
      },
      {
-      "src": "files/slides/biochem-hepatic/33.jpg",
+      "src": "files/slides/biochem-hepatic/33.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 33
      },
      {
-      "src": "files/slides/biochem-hepatic/34.jpg",
+      "src": "files/slides/biochem-hepatic/34.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 34
      },
      {
-      "src": "files/slides/biochem-tutorial-6/13.jpg",
+      "src": "files/slides/biochem-tutorial-6/13.webp",
       "lec": "Tutorial 6: liver and kidney exploration",
       "n": 13
      }
@@ -331,32 +331,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/20.jpg",
+      "src": "files/slides/biochem-hepatic/20.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 20
      },
      {
-      "src": "files/slides/biochem-hepatic/22.jpg",
+      "src": "files/slides/biochem-hepatic/22.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 22
      },
      {
-      "src": "files/slides/biochem-hepatic/23.jpg",
+      "src": "files/slides/biochem-hepatic/23.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 23
      },
      {
-      "src": "files/slides/biochem-hepatic/24.jpg",
+      "src": "files/slides/biochem-hepatic/24.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 24
      },
      {
-      "src": "files/slides/biochem-hepatic/32.jpg",
+      "src": "files/slides/biochem-hepatic/32.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 32
      },
      {
-      "src": "files/slides/biochem-tutorial-6/17.jpg",
+      "src": "files/slides/biochem-tutorial-6/17.webp",
       "lec": "Tutorial 6: liver and kidney exploration",
       "n": 17
      }
@@ -398,22 +398,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/20.jpg",
+      "src": "files/slides/biochem-hepatic/20.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 20
      },
      {
-      "src": "files/slides/biochem-hepatic/21.jpg",
+      "src": "files/slides/biochem-hepatic/21.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 21
      },
      {
-      "src": "files/slides/biochem-hepatic/22.jpg",
+      "src": "files/slides/biochem-hepatic/22.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 22
      },
      {
-      "src": "files/slides/biochem-preanalytical/33.jpg",
+      "src": "files/slides/biochem-preanalytical/33.webp",
       "lec": "Preanalytical phase of biochemical analyses",
       "n": 33
      }
@@ -455,22 +455,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/26.jpg",
+      "src": "files/slides/biochem-hepatic/26.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 26
      },
      {
-      "src": "files/slides/biochem-hepatic/27.jpg",
+      "src": "files/slides/biochem-hepatic/27.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 27
      },
      {
-      "src": "files/slides/biochem-hepatic/38.jpg",
+      "src": "files/slides/biochem-hepatic/38.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 38
      },
      {
-      "src": "files/slides/biochem-hepatic/42.jpg",
+      "src": "files/slides/biochem-hepatic/42.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 42
      }
@@ -512,17 +512,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/46.jpg",
+      "src": "files/slides/biochem-hepatic/46.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 46
      },
      {
-      "src": "files/slides/biochem-hepatic/11.jpg",
+      "src": "files/slides/biochem-hepatic/11.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-spe/24.jpg",
+      "src": "files/slides/biochem-spe/24.webp",
       "lec": "Serum protein electrophoresis",
       "n": 24
      }
@@ -564,32 +564,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/40.jpg",
+      "src": "files/slides/biochem-hepatic/40.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 40
      },
      {
-      "src": "files/slides/biochem-hepatic/10.jpg",
+      "src": "files/slides/biochem-hepatic/10.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 10
      },
      {
-      "src": "files/slides/biochem-hepatic/41.jpg",
+      "src": "files/slides/biochem-hepatic/41.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 41
      },
      {
-      "src": "files/slides/biochem-hepatic/42.jpg",
+      "src": "files/slides/biochem-hepatic/42.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 42
      },
      {
-      "src": "files/slides/biochem-renal/05.jpg",
+      "src": "files/slides/biochem-renal/05.webp",
       "lec": "Renal biochemical exploration",
       "n": 5
      },
      {
-      "src": "files/slides/biochem-renal/24.jpg",
+      "src": "files/slides/biochem-renal/24.webp",
       "lec": "Renal biochemical exploration",
       "n": 24
      }
@@ -631,27 +631,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-hepatic/31.jpg",
+      "src": "files/slides/biochem-hepatic/31.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 31
      },
      {
-      "src": "files/slides/biochem-hepatic/30.jpg",
+      "src": "files/slides/biochem-hepatic/30.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 30
      },
      {
-      "src": "files/slides/biochem-hepatic/33.jpg",
+      "src": "files/slides/biochem-hepatic/33.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 33
      },
      {
-      "src": "files/slides/biochem-hepatic/34.jpg",
+      "src": "files/slides/biochem-hepatic/34.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 34
      },
      {
-      "src": "files/slides/biochem-hepatic/32.jpg",
+      "src": "files/slides/biochem-hepatic/32.webp",
       "lec": "Hepatic biochemical exploration",
       "n": 32
      }
@@ -687,17 +687,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-renal/04.jpg",
+      "src": "files/slides/biochem-renal/04.webp",
       "lec": "Renal biochemical exploration",
       "n": 4
      },
      {
-      "src": "files/slides/biochem-renal/11.jpg",
+      "src": "files/slides/biochem-renal/11.webp",
       "lec": "Renal biochemical exploration",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-renal/16.jpg",
+      "src": "files/slides/biochem-renal/16.webp",
       "lec": "Renal biochemical exploration",
       "n": 16
      }
@@ -739,12 +739,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-renal/18.jpg",
+      "src": "files/slides/biochem-renal/18.webp",
       "lec": "Renal biochemical exploration",
       "n": 18
      },
      {
-      "src": "files/slides/biochem-renal/21.jpg",
+      "src": "files/slides/biochem-renal/21.webp",
       "lec": "Renal biochemical exploration",
       "n": 21
      }
@@ -786,12 +786,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-renal/05.jpg",
+      "src": "files/slides/biochem-renal/05.webp",
       "lec": "Renal biochemical exploration",
       "n": 5
      },
      {
-      "src": "files/slides/biochem-renal/07.jpg",
+      "src": "files/slides/biochem-renal/07.webp",
       "lec": "Renal biochemical exploration",
       "n": 7
      }
@@ -833,17 +833,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-renal/09.jpg",
+      "src": "files/slides/biochem-renal/09.webp",
       "lec": "Renal biochemical exploration",
       "n": 9
      },
      {
-      "src": "files/slides/biochem-renal/10.jpg",
+      "src": "files/slides/biochem-renal/10.webp",
       "lec": "Renal biochemical exploration",
       "n": 10
      },
      {
-      "src": "files/slides/biochem-renal/04.jpg",
+      "src": "files/slides/biochem-renal/04.webp",
       "lec": "Renal biochemical exploration",
       "n": 4
      }
@@ -885,12 +885,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-renal/12.jpg",
+      "src": "files/slides/biochem-renal/12.webp",
       "lec": "Renal biochemical exploration",
       "n": 12
      },
      {
-      "src": "files/slides/biochem-renal/23.jpg",
+      "src": "files/slides/biochem-renal/23.webp",
       "lec": "Renal biochemical exploration",
       "n": 23
      }
@@ -932,12 +932,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-renal/13.jpg",
+      "src": "files/slides/biochem-renal/13.webp",
       "lec": "Renal biochemical exploration",
       "n": 13
      },
      {
-      "src": "files/slides/biochem-renal/14.jpg",
+      "src": "files/slides/biochem-renal/14.webp",
       "lec": "Renal biochemical exploration",
       "n": 14
      }
@@ -973,17 +973,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/07.jpg",
+      "src": "files/slides/biochem-cardiac/07.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 7
      },
      {
-      "src": "files/slides/biochem-cardiac/04.jpg",
+      "src": "files/slides/biochem-cardiac/04.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 4
      },
      {
-      "src": "files/slides/biochem-cardiac/11.jpg",
+      "src": "files/slides/biochem-cardiac/11.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 11
      }
@@ -1025,17 +1025,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/06.jpg",
+      "src": "files/slides/biochem-cardiac/06.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 6
      },
      {
-      "src": "files/slides/biochem-cardiac/08.jpg",
+      "src": "files/slides/biochem-cardiac/08.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 8
      },
      {
-      "src": "files/slides/biochem-cardiac/05.jpg",
+      "src": "files/slides/biochem-cardiac/05.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 5
      }
@@ -1077,12 +1077,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/09.jpg",
+      "src": "files/slides/biochem-cardiac/09.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 9
      },
      {
-      "src": "files/slides/biochem-cardiac/10.jpg",
+      "src": "files/slides/biochem-cardiac/10.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 10
      }
@@ -1124,17 +1124,17 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-cardiac/11.jpg",
+      "src": "files/slides/biochem-cardiac/11.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 11
      },
      {
-      "src": "files/slides/biochem-cardiac/12.jpg",
+      "src": "files/slides/biochem-cardiac/12.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 12
      },
      {
-      "src": "files/slides/biochem-cardiac/04.jpg",
+      "src": "files/slides/biochem-cardiac/04.webp",
       "lec": "Cardiac biochemical exploration",
       "n": 4
      }
@@ -1171,32 +1171,32 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-spe/27.jpg",
+      "src": "files/slides/biochem-spe/27.webp",
       "lec": "Serum protein electrophoresis",
       "n": 27
      },
      {
-      "src": "files/slides/biochem-spe/28.jpg",
+      "src": "files/slides/biochem-spe/28.webp",
       "lec": "Serum protein electrophoresis",
       "n": 28
      },
      {
-      "src": "files/slides/biochem-spe/29.jpg",
+      "src": "files/slides/biochem-spe/29.webp",
       "lec": "Serum protein electrophoresis",
       "n": 29
      },
      {
-      "src": "files/slides/biochem-spe/30.jpg",
+      "src": "files/slides/biochem-spe/30.webp",
       "lec": "Serum protein electrophoresis",
       "n": 30
      },
      {
-      "src": "files/slides/biochem-spe/18.jpg",
+      "src": "files/slides/biochem-spe/18.webp",
       "lec": "Serum protein electrophoresis",
       "n": 18
      },
      {
-      "src": "files/slides/biochem-spe/23.jpg",
+      "src": "files/slides/biochem-spe/23.webp",
       "lec": "Serum protein electrophoresis",
       "n": 23
      }
@@ -1238,22 +1238,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-spe/21.jpg",
+      "src": "files/slides/biochem-spe/21.webp",
       "lec": "Serum protein electrophoresis",
       "n": 21
      },
      {
-      "src": "files/slides/biochem-spe/22.jpg",
+      "src": "files/slides/biochem-spe/22.webp",
       "lec": "Serum protein electrophoresis",
       "n": 22
      },
      {
-      "src": "files/slides/biochem-spe/27.jpg",
+      "src": "files/slides/biochem-spe/27.webp",
       "lec": "Serum protein electrophoresis",
       "n": 27
      },
      {
-      "src": "files/slides/biochem-spe/19.jpg",
+      "src": "files/slides/biochem-spe/19.webp",
       "lec": "Serum protein electrophoresis",
       "n": 19
      }
@@ -1296,27 +1296,27 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-spe/26.jpg",
+      "src": "files/slides/biochem-spe/26.webp",
       "lec": "Serum protein electrophoresis",
       "n": 26
      },
      {
-      "src": "files/slides/biochem-spe/30.jpg",
+      "src": "files/slides/biochem-spe/30.webp",
       "lec": "Serum protein electrophoresis",
       "n": 30
      },
      {
-      "src": "files/slides/biochem-spe/03.jpg",
+      "src": "files/slides/biochem-spe/03.webp",
       "lec": "Serum protein electrophoresis",
       "n": 3
      },
      {
-      "src": "files/slides/biochem-spe/25.jpg",
+      "src": "files/slides/biochem-spe/25.webp",
       "lec": "Serum protein electrophoresis",
       "n": 25
      },
      {
-      "src": "files/slides/biochem-spe/16.jpg",
+      "src": "files/slides/biochem-spe/16.webp",
       "lec": "Serum protein electrophoresis",
       "n": 16
      }
@@ -1359,12 +1359,12 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-spe/23.jpg",
+      "src": "files/slides/biochem-spe/23.webp",
       "lec": "Serum protein electrophoresis",
       "n": 23
      },
      {
-      "src": "files/slides/biochem-tutorial-4/03.jpg",
+      "src": "files/slides/biochem-tutorial-4/03.webp",
       "lec": "Tutorial 4: serum proteins",
       "n": 3
      }
@@ -1406,22 +1406,22 @@ SINA.vbank = (SINA.vbank || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/biochem-spe/22.jpg",
+      "src": "files/slides/biochem-spe/22.webp",
       "lec": "Serum protein electrophoresis",
       "n": 22
      },
      {
-      "src": "files/slides/biochem-spe/24.jpg",
+      "src": "files/slides/biochem-spe/24.webp",
       "lec": "Serum protein electrophoresis",
       "n": 24
      },
      {
-      "src": "files/slides/biochem-spe/23.jpg",
+      "src": "files/slides/biochem-spe/23.webp",
       "lec": "Serum protein electrophoresis",
       "n": 23
      },
      {
-      "src": "files/slides/biochem-tutorial-4/03.jpg",
+      "src": "files/slides/biochem-tutorial-4/03.webp",
       "lec": "Tutorial 4: serum proteins",
       "n": 3
      }

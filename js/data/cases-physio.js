@@ -35,22 +35,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-muscle-2/68.jpg",
+      "src": "files/slides/physio-muscle-2/68.webp",
       "lec": "Muscle physiology, part II",
       "n": 107
      },
      {
-      "src": "files/slides/physio-muscle-workshop/36.jpg",
+      "src": "files/slides/physio-muscle-workshop/36.webp",
       "lec": "Muscle physiology workshop",
       "n": 36
      },
      {
-      "src": "files/slides/physio-chemical/13.jpg",
+      "src": "files/slides/physio-chemical/13.webp",
       "lec": "Synapses and chemical communication",
       "n": 13
      },
      {
-      "src": "files/slides/physio-muscle-2/09.jpg",
+      "src": "files/slides/physio-muscle-2/09.webp",
       "lec": "Muscle physiology, part II",
       "n": 56
      }
@@ -74,32 +74,32 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-chemical/13.jpg",
+      "src": "files/slides/physio-chemical/13.webp",
       "lec": "Synapses and chemical communication",
       "n": 13
      },
      {
-      "src": "files/slides/physio-chemical/18.jpg",
+      "src": "files/slides/physio-chemical/18.webp",
       "lec": "Synapses and chemical communication",
       "n": 18
      },
      {
-      "src": "files/slides/physio-muscle-workshop/36.jpg",
+      "src": "files/slides/physio-muscle-workshop/36.webp",
       "lec": "Muscle physiology workshop",
       "n": 36
      },
      {
-      "src": "files/slides/physio-muscle-2/10.jpg",
+      "src": "files/slides/physio-muscle-2/10.webp",
       "lec": "Muscle physiology, part II",
       "n": 57
      },
      {
-      "src": "files/slides/physio-muscle-2/08.jpg",
+      "src": "files/slides/physio-muscle-2/08.webp",
       "lec": "Muscle physiology, part II",
       "n": 55
      },
      {
-      "src": "files/slides/physio-neurons/89.jpg",
+      "src": "files/slides/physio-neurons/89.webp",
       "lec": "Neurons and electrical communication",
       "n": 89
      }
@@ -123,17 +123,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-muscle-2/10.jpg",
+      "src": "files/slides/physio-muscle-2/10.webp",
       "lec": "Muscle physiology, part II",
       "n": 57
      },
      {
-      "src": "files/slides/physio-muscle-2/09.jpg",
+      "src": "files/slides/physio-muscle-2/09.webp",
       "lec": "Muscle physiology, part II",
       "n": 56
      },
      {
-      "src": "files/slides/physio-muscle-2/68.jpg",
+      "src": "files/slides/physio-muscle-2/68.webp",
       "lec": "Muscle physiology, part II",
       "n": 107
      }
@@ -157,22 +157,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-chemical/28.jpg",
+      "src": "files/slides/physio-chemical/28.webp",
       "lec": "Synapses and chemical communication",
       "n": 28
      },
      {
-      "src": "files/slides/physio-chemical/18.jpg",
+      "src": "files/slides/physio-chemical/18.webp",
       "lec": "Synapses and chemical communication",
       "n": 18
      },
      {
-      "src": "files/slides/physio-muscle-2/22.jpg",
+      "src": "files/slides/physio-muscle-2/22.webp",
       "lec": "Muscle physiology, part II",
       "n": 69
      },
      {
-      "src": "files/slides/physio-muscle-2/68.jpg",
+      "src": "files/slides/physio-muscle-2/68.webp",
       "lec": "Muscle physiology, part II",
       "n": 107
      }
@@ -196,22 +196,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-muscle-2/08.jpg",
+      "src": "files/slides/physio-muscle-2/08.webp",
       "lec": "Muscle physiology, part II",
       "n": 55
      },
      {
-      "src": "files/slides/physio-chemical/34.jpg",
+      "src": "files/slides/physio-chemical/34.webp",
       "lec": "Synapses and chemical communication",
       "n": 34
      },
      {
-      "src": "files/slides/physio-muscle-workshop/36.jpg",
+      "src": "files/slides/physio-muscle-workshop/36.webp",
       "lec": "Muscle physiology workshop",
       "n": 36
      },
      {
-      "src": "files/slides/physio-muscle-2/10.jpg",
+      "src": "files/slides/physio-muscle-2/10.webp",
       "lec": "Muscle physiology, part II",
       "n": 57
      }
@@ -253,12 +253,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-muscle-2/64.jpg",
+      "src": "files/slides/physio-muscle-2/64.webp",
       "lec": "Muscle physiology, part II, 2025-2026 slides",
       "n": 64
      },
      {
-      "src": "files/slides/physio-muscle-2/65.jpg",
+      "src": "files/slides/physio-muscle-2/65.webp",
       "lec": "Muscle physiology, part II, 2025-2026 slides",
       "n": 65
      }
@@ -282,7 +282,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-muscle-2/64.jpg",
+      "src": "files/slides/physio-muscle-2/64.webp",
       "lec": "Muscle physiology, part II, 2025-2026 slides",
       "n": 64
      }
@@ -306,12 +306,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-muscle-2/64.jpg",
+      "src": "files/slides/physio-muscle-2/64.webp",
       "lec": "Muscle physiology, part II, 2025-2026 slides",
       "n": 64
      },
      {
-      "src": "files/slides/physio-muscle-2/63.jpg",
+      "src": "files/slides/physio-muscle-2/63.webp",
       "lec": "Muscle physiology, part II, 2025-2026 slides",
       "n": 63
      }
@@ -335,7 +335,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-muscle-2/66.jpg",
+      "src": "files/slides/physio-muscle-2/66.webp",
       "lec": "Muscle physiology, part II, 2025-2026 slides",
       "n": 66
      }
@@ -379,17 +379,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-chemical/34.jpg",
+      "src": "files/slides/physio-chemical/34.webp",
       "lec": "Synapses and chemical communication",
       "n": 34
      },
      {
-      "src": "files/slides/physio-chemical/36.jpg",
+      "src": "files/slides/physio-chemical/36.webp",
       "lec": "Synapses and chemical communication",
       "n": 36
      },
      {
-      "src": "files/slides/physio-muscle-workshop/36.jpg",
+      "src": "files/slides/physio-muscle-workshop/36.webp",
       "lec": "Muscle physiology workshop",
       "n": 36
      }
@@ -413,7 +413,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-chemical/30.jpg",
+      "src": "files/slides/physio-chemical/30.webp",
       "lec": "Synapses and chemical communication",
       "n": 30
      }
@@ -437,7 +437,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-chemical/36.jpg",
+      "src": "files/slides/physio-chemical/36.webp",
       "lec": "Synapses and chemical communication",
       "n": 36
      }
@@ -461,12 +461,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-muscle-2/08.jpg",
+      "src": "files/slides/physio-muscle-2/08.webp",
       "lec": "Muscle physiology, part II",
       "n": 55
      },
      {
-      "src": "files/slides/physio-chemical/36.jpg",
+      "src": "files/slides/physio-chemical/36.webp",
       "lec": "Synapses and chemical communication",
       "n": 36
      }
@@ -510,17 +510,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-chemical/38.jpg",
+      "src": "files/slides/physio-chemical/38.webp",
       "lec": "Synapses and chemical communication",
       "n": 38
      },
      {
-      "src": "files/slides/physio-chemical/30.jpg",
+      "src": "files/slides/physio-chemical/30.webp",
       "lec": "Synapses and chemical communication",
       "n": 30
      },
      {
-      "src": "files/slides/physio-muscle-workshop/36.jpg",
+      "src": "files/slides/physio-muscle-workshop/36.webp",
       "lec": "Muscle physiology workshop",
       "n": 36
      }
@@ -544,22 +544,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-chemical/20.jpg",
+      "src": "files/slides/physio-chemical/20.webp",
       "lec": "Synapses and chemical communication",
       "n": 20
      },
      {
-      "src": "files/slides/physio-chemical/26.jpg",
+      "src": "files/slides/physio-chemical/26.webp",
       "lec": "Synapses and chemical communication",
       "n": 26
      },
      {
-      "src": "files/slides/physio-chemical/18.jpg",
+      "src": "files/slides/physio-chemical/18.webp",
       "lec": "Synapses and chemical communication",
       "n": 18
      },
      {
-      "src": "files/slides/physio-neurons/89.jpg",
+      "src": "files/slides/physio-neurons/89.webp",
       "lec": "Neurons and electrical communication",
       "n": 89
      }
@@ -583,17 +583,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-myotatic/48.jpg",
+      "src": "files/slides/physio-myotatic/48.webp",
       "lec": "The myotatic reflexes",
       "n": 48
      },
      {
-      "src": "files/slides/physio-myotatic/09.jpg",
+      "src": "files/slides/physio-myotatic/09.webp",
       "lec": "The myotatic reflexes",
       "n": 9
      },
      {
-      "src": "files/slides/physio-muscle-2/53.jpg",
+      "src": "files/slides/physio-muscle-2/53.webp",
       "lec": "Muscle physiology, part II",
       "n": 98
      }
@@ -617,22 +617,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-chemical/26.jpg",
+      "src": "files/slides/physio-chemical/26.webp",
       "lec": "Synapses and chemical communication",
       "n": 26
      },
      {
-      "src": "files/slides/physio-neurons/89.jpg",
+      "src": "files/slides/physio-neurons/89.webp",
       "lec": "Neurons and electrical communication",
       "n": 89
      },
      {
-      "src": "files/slides/physio-neurons/77.jpg",
+      "src": "files/slides/physio-neurons/77.webp",
       "lec": "Neurons and electrical communication",
       "n": 77
      },
      {
-      "src": "files/slides/physio-chemical/38.jpg",
+      "src": "files/slides/physio-chemical/38.webp",
       "lec": "Synapses and chemical communication",
       "n": 38
      }
@@ -675,7 +675,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-vestibular/23.jpg",
+      "src": "files/slides/physio-vestibular/23.webp",
       "lec": "The vestibular system",
       "n": 23
      }
@@ -699,7 +699,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-vestibular/24.jpg",
+      "src": "files/slides/physio-vestibular/24.webp",
       "lec": "The vestibular system",
       "n": 24
      }
@@ -723,17 +723,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-vestibular/24.jpg",
+      "src": "files/slides/physio-vestibular/24.webp",
       "lec": "The vestibular system",
       "n": 24
      },
      {
-      "src": "files/slides/physio-neurons/26.jpg",
+      "src": "files/slides/physio-neurons/26.webp",
       "lec": "Neurons and electrical communication",
       "n": 26
      },
      {
-      "src": "files/slides/physio-muscle-2/68.jpg",
+      "src": "files/slides/physio-muscle-2/68.webp",
       "lec": "Muscle physiology, part II",
       "n": 107
      }
@@ -757,7 +757,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-vestibular/24.jpg",
+      "src": "files/slides/physio-vestibular/24.webp",
       "lec": "The vestibular system",
       "n": 24
      }
@@ -803,17 +803,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-revision/05.jpg",
+      "src": "files/slides/physio-bioen-revision/05.webp",
       "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
       "n": 5
      },
      {
-      "src": "files/slides/physio-bioen-revision/04.jpg",
+      "src": "files/slides/physio-bioen-revision/04.webp",
       "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
       "n": 4
      },
      {
-      "src": "files/slides/physio-bioen-revision/14.jpg",
+      "src": "files/slides/physio-bioen-revision/14.webp",
       "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
       "n": 14
      }
@@ -837,22 +837,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-revision/06.jpg",
+      "src": "files/slides/physio-bioen-revision/06.webp",
       "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
       "n": 6
      },
      {
-      "src": "files/slides/physio-bioen-revision/10.jpg",
+      "src": "files/slides/physio-bioen-revision/10.webp",
       "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
       "n": 10
      },
      {
-      "src": "files/slides/physio-bioen-revision/08.jpg",
+      "src": "files/slides/physio-bioen-revision/08.webp",
       "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
       "n": 8
      },
      {
-      "src": "files/slides/physio-bioen-revision/14.jpg",
+      "src": "files/slides/physio-bioen-revision/14.webp",
       "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
       "n": 14
      }
@@ -876,12 +876,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-revision/16.jpg",
+      "src": "files/slides/physio-bioen-revision/16.webp",
       "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
       "n": 16
      },
      {
-      "src": "files/slides/physio-bioen-revision/14.jpg",
+      "src": "files/slides/physio-bioen-revision/14.webp",
       "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
       "n": 14
      }
@@ -905,12 +905,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-bioen-revision/12.jpg",
+      "src": "files/slides/physio-bioen-revision/12.webp",
       "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
       "n": 12
      },
      {
-      "src": "files/slides/physio-bioen-revision/13.jpg",
+      "src": "files/slides/physio-bioen-revision/13.webp",
       "lec": "Bioenergetics 6: revision (obesity, leptin, insulin, cholesterol)",
       "n": 13
      }
@@ -954,22 +954,22 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-gfr-reg/07.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/07.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 7
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/04.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/04.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 4
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/03.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/03.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 3
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/25.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/25.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 25
      }
@@ -993,12 +993,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-gfr-reg/20.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/20.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 20
      },
      {
-      "src": "files/slides/physio-renal-gfr-reg/25.jpg",
+      "src": "files/slides/physio-renal-gfr-reg/25.webp",
       "lec": "Renal physiology 4: regulation of GFR",
       "n": 25
      }
@@ -1022,12 +1022,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-gfr/14.jpg",
+      "src": "files/slides/physio-renal-gfr/14.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 14
      },
      {
-      "src": "files/slides/physio-renal-gfr/16.jpg",
+      "src": "files/slides/physio-renal-gfr/16.webp",
       "lec": "Renal physiology 3: glomerular filtration",
       "n": 16
      }
@@ -1051,17 +1051,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-renal-acidbase/15.jpg",
+      "src": "files/slides/physio-renal-acidbase/15.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 15
      },
      {
-      "src": "files/slides/physio-renal-acidbase/20.jpg",
+      "src": "files/slides/physio-renal-acidbase/20.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 20
      },
      {
-      "src": "files/slides/physio-renal-acidbase/10.jpg",
+      "src": "files/slides/physio-renal-acidbase/10.webp",
       "lec": "Renal physiology 6: acid-base balance",
       "n": 10
      }
@@ -1103,12 +1103,12 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-pain/40.jpg",
+      "src": "files/slides/physio-pain/40.webp",
       "lec": "Physiology of pain",
       "n": 40
      },
      {
-      "src": "files/slides/physio-pain/39.jpg",
+      "src": "files/slides/physio-pain/39.webp",
       "lec": "Physiology of pain",
       "n": 39
      }
@@ -1132,17 +1132,17 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-pain/42.jpg",
+      "src": "files/slides/physio-pain/42.webp",
       "lec": "Physiology of pain",
       "n": 42
      },
      {
-      "src": "files/slides/physio-pain/08.jpg",
+      "src": "files/slides/physio-pain/08.webp",
       "lec": "Physiology of pain",
       "n": 8
      },
      {
-      "src": "files/slides/physio-pain/16.jpg",
+      "src": "files/slides/physio-pain/16.webp",
       "lec": "Physiology of pain",
       "n": 16
      }
@@ -1166,7 +1166,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-pain/42.jpg",
+      "src": "files/slides/physio-pain/42.webp",
       "lec": "Physiology of pain",
       "n": 42
      }
@@ -1190,7 +1190,7 @@ SINA.cases = (SINA.cases || []).concat([
     ],
     "slides": [
      {
-      "src": "files/slides/physio-pain/39.jpg",
+      "src": "files/slides/physio-pain/39.webp",
       "lec": "Physiology of pain",
       "n": 39
      }

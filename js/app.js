@@ -4664,9 +4664,10 @@
   var evSeen = {};
   window.addEventListener("hashchange", function () { evSeen = {}; });
   function ev(name, extra, once) {
-    var parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean), where = parts[0] === "subject" && parts[3] ? parts[3] : parts[0] === "lecture" || parts[0] === "subject" || parts[0] === "paper" || parts[0] === "practice" ? parts.slice(0, 2).join("-") : (parts[0] || "home");
-    var path = "/event/" + name + (extra ? "/" + extra : ""), key = path + "@" + where;
-    if (once && evSeen[key]) return; evSeen[key] = 1;
+    var parts = location.hash.replace(/^#\/?/, "").split("/").filter(Boolean), where = parts[0] === "subject" && parts[3] ? parts[3] : parts[0] === "lecture" && parts[1] ? parts[1] : parts[0] === "subject" || parts[0] === "paper" || parts[0] === "practice" ? parts.slice(0, 2).join("-") : (parts[0] || "home");
+    /* the page goes in the path itself (GoatCounter merges hits by path and keeps one title), so the usage sheet can split each action by lecture */
+    var path = "/event/" + name + (extra ? "/" + extra : "") + "@" + where;
+    if (once && evSeen[path]) return; evSeen[path] = 1;
     track(path, name.replace(/-/g, " ") + (extra ? ": " + extra : "") + " · " + where + " | " + progName(), true);
   }
   document.addEventListener("click", function (e) {
@@ -4684,6 +4685,7 @@
       else if (id === "rd-send") ev("report-sent");
       else if (el.hasAttribute("data-pdf")) ev("pdf-download");
       else if (el.tagName === "SUMMARY" && el.parentNode.classList.contains("slide-ref")) ev("slide-explain", "", true);
+      else if (el.classList.contains("qx-sl") && el.getAttribute("aria-expanded") !== "true") ev("slide-explain", "quiz");   /* the slides button under a quiz answer (it replaced the summary line on 29 Dec), counted each time it opens */
       else if (el.dataset && el.dataset.mode) ev("anking-mode", el.dataset.mode === "c" ? "flashcards" : "questions");
       else if (el.dataset && el.dataset.themeChoice) ev("theme", el.dataset.themeChoice);
       else if (el.classList.contains("qtile")) ev("home-tile", (el.getAttribute("href") || "").replace(/^#\/?/, "").split("/")[0] || "continue");

@@ -5314,6 +5314,13 @@
      Shown on the Weak spots page for subjects with reviewed topic tags; the lecture list below stays for the rest. */
   function lvMount(W) {
     var E = window.SinaEngine; if (!E || !W.lids) return;
+    /* the subjects' questions may still be on their way (first visit, or opened straight from a link): fetch them, then draw again */
+    var need = progSubjects().map(function (x) { return x.id; }).filter(function (id) { return E.has(id) && !(S.loadedSubjects || {})[id]; });
+    if (need.length && S.loadSubjects && !lvMount.wait) {
+      lvMount.wait = 1;
+      S.loadSubjects(need).then(function () { lvMount.wait = 0; QIDX = null; if (/^#\/weak/.test(location.hash || "")) weakView((location.hash.split("/")[2]) || ""); }).catch(function () { lvMount.wait = 0; });
+      return;
+    }
     var lids = W.lids.filter(function (lid) { return S.lectures[lid] && E.has(S.lectures[lid].subject); });
     if (!lids.length) return;
     var subs = lids.map(function (lid) { return S.lectures[lid].subject; }).filter(function (x, i, a) { return a.indexOf(x) === i; });

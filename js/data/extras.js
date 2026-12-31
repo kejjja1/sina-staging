@@ -1,7 +1,7 @@
 /* Channels and apps shown on every Resources tab. Keyed by lecture id or subject id. */
 window.SINA = window.SINA || { subjects: [], lectures: {} };
 /* Leaderboard and mistake reports: the Apps Script web app URL of the "Sina – Leaderboard" Sheet. Empty = off. */
-SINA.api = "https://script.google.com/macros/s/AKfycbxek7OqdfLJCTbgM3qpqrzZt5kYJBaVh2Ryw-pLVJ0Zt-sQDqfsOag6KMI0uYmdKZZdLg/exec";
+SINA.api = "https://script.google.com/macros/s/AKfycbypEhjvYXyc6posb667FwAEbRdTK6k1jWw7HcNLONvg8xELU1fpy8mtF_jGFXgVQ3sS/exec";
 SINA.vapid = "BDVJdAFNPUErbVHrCi9mN6ciOLVDYXXpKJCe_cUyVBqR3MdKjHLwacGv9nmSQ5E8KjGQMTN5GMG0xp7iifR93DE";
 
 SINA.apps = [

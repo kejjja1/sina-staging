@@ -2,7 +2,7 @@
    Subscriptions live in the "Push" tab of the Sina Sheet, read through the Apps Script web app. */
 import webpush from "web-push";
 
-const API = "https://script.google.com/macros/s/AKfycbxek7OqdfLJCTbgM3qpqrzZt5kYJBaVh2Ryw-pLVJ0Zt-sQDqfsOag6KMI0uYmdKZZdLg/exec";
+const API = "https://script.google.com/macros/s/AKfycbypEhjvYXyc6posb667FwAEbRdTK6k1jWw7HcNLONvg8xELU1fpy8mtF_jGFXgVQ3sS/exec";
 const PUBLIC = "BDVJdAFNPUErbVHrCi9mN6ciOLVDYXXpKJCe_cUyVBqR3MdKjHLwacGv9nmSQ5E8KjGQMTN5GMG0xp7iifR93DE";
 const { VAPID_PRIVATE_KEY: PRIV, SINA_KEY: KEY } = process.env;
 if (!PRIV || !KEY) { console.log("Reminders are not set up yet (missing repository secrets). Nothing sent."); process.exit(0); }

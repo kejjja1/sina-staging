@@ -12,7 +12,7 @@
    - Remove the <script src="js/stats.js"> line from index.html to switch the whole feature off. */
 (function () {
   "use strict";
-  var COLLECT = "https://script.google.com/macros/s/AKfycbw0doYk8YLCITfSVKlMJz5bHaHiRkxQCkJvK8ysFUNPcWa72EcZQDmo30vY4Z40ypzIxw/exec";
+  var COLLECT = "https://script.google.com/macros/s/AKfycbzFMN4nrsiMRy8oT8Y_Gdn-8FrNp1p9gQJQTlniiKsN40XrCSigz9JUtQpHTkVixj6U/exec";
   var PREF = "sinastats:pref", SEEN = "sinastats:seen", OUT = "sinastats:out", MAX_OUT = 500;
 
   function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }

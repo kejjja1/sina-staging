@@ -2162,5 +2162,530 @@ SINA.vbank = (SINA.vbank || []).concat([
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12343081/"
   },
   "dx": "Hereditary spherocytosis with haemolytic jaundice, haemolytic anaemia, massive splenomegaly and gallstones with chronic cholecystitis."
- }
+ },
+  {
+   "id": "semio-v-g-aortic-dysphagia",
+   "subject": "semio",
+   "lecs": [
+    "semio-gi-dysphagia"
+   ],
+   "title": "Six months of trouble with solids",
+   "stem": "An 86-year-old woman has had progressively harder swallowing of solids for 6 months, so she has been eating only semisolids and liquids. For the last 3 days liquids have also been hard to get down, with nausea and vomiting. She has lost about 5 kg and now weighs 37 kg. She has hypertension, congestive heart failure and a thoracic aortic aneurysm known for 6 years, never operated on because of her age.",
+   "qs": [
+    {
+     "q": "Which first test does her dysphagia call for, and why?",
+     "options": [
+      "Laryngoscopy, to look for a pharyngeal cause",
+      "Chest CT, to show the aneurysm compressing the oesophagus",
+      "Upper GI endoscopy, to rule out oesophageal cancer",
+      "Oesophageal manometry, to look for a motor disorder"
+     ],
+     "why": "Her dysphagia started with solids and progressed to liquids over months, the organic, mechanical pattern. The lecture's key message is that any adult with progressive dysphagia has oesophageal cancer until proven otherwise, and she adds red flags: age over 50 and weight loss. Upper GI endoscopy is the first-line test and the gold standard to exclude cancer, because it shows the mucosa and allows biopsies. In her case a barium swallow and chest CT then showed her enlarged, tortuous aorta compressing the distal oesophagus. Thoracic aortic aneurysm is one of the extrinsic compressions the lecture lists, but it is a diagnosis made once cancer is out of the way.",
+     "notes": [
+      "Laryngoscopy is for oropharyngeal dysphagia, with trouble starting the swallow, coughing at meals or nasal regurgitation. Nothing in her story points there.",
+      "CT is the lecture's test for extrinsic compression, but a known aneurysm does not rule out a cancer, which must be excluded first by endoscopy.",
+      "",
+      "Manometry is for motor disorders, where liquids are affected as much as solids from the onset, even more in paradoxical dysphagia. Hers began with solids and only later reached liquids, the organic pattern."
+     ],
+     "slides": [
+      {
+       "src": "files/slides/semio-gi-dysphagia/03.jpg",
+       "lec": "Dysphagia",
+       "n": 3
+      },
+      {
+       "src": "files/slides/semio-gi-dysphagia/13.jpg",
+       "lec": "Dysphagia",
+       "n": 13
+      },
+      {
+       "src": "files/slides/semio-gi-dysphagia/20.jpg",
+       "lec": "Dysphagia",
+       "n": 20
+      },
+      {
+       "src": "files/slides/semio-gi-dysphagia/18.jpg",
+       "lec": "Dysphagia",
+       "n": 18
+      }
+     ],
+     "answer": 2
+    }
+   ],
+   "source": {
+    "t": "A Patient With Dysphagia due to an Aortic Aneurysm",
+    "j": "Kim JH et al. Korean Circulation Journal, 2009",
+    "pub": "Korean Circulation Journal, 2009",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2771838/"
+   },
+   "dx": "Dysphagia aortica: an enlarged, tortuous aneurysmal aorta compressing the distal oesophagus, shown by barium swallow and chest CT. She declined aneurysm surgery and a feeding gastrostomy."
+  },
+  {
+   "id": "semio-v-g-murmur-black-stools",
+   "subject": "semio",
+   "lecs": [
+    "semio-gi-bleeding"
+   ],
+   "title": "Breathless, pale and a murmur",
+   "stem": "A 72-year-old woman has had exertional chest pain, breathlessness and marked fatigue for 6 months, and passed black stools two weeks ago. She is pale, with a heart rate of 93 and a systolic murmur loudest at the aortic focus radiating to the carotids. Her haemoglobin is 6.8 g/dL with an MCV of 74 fL and low iron stores. A faecal immunochemical test is positive. Gastroscopy and colonoscopy find no bleeding source.",
+   "qs": [
+    {
+     "q": "Where is the bleeding most likely coming from, and how should it be looked for?",
+     "options": [
+      "A peptic ulcer, by a repeat gastroscopy at the next bleed",
+      "A small bowel vascular malformation, by capsule endoscopy",
+      "Internal haemorrhoids, by anoscopy and rectoscopy",
+      "A Meckel's diverticulum, by capsule endoscopy"
+     ],
+     "why": "Black, tarry stools are melaena, digested blood. The lecture says melaena usually comes from the upper GI tract but may also come from the small intestine or right colon. With a normal gastroscopy and colonoscopy the small bowel is what is left, and the lecture's step when no source is found is enteroscopy or capsule endoscopy. Among the small bowel causes it lists vascular malformations and angiodysplasia, tumours, and Meckel's diverticulum in young patients, so at 72 a vascular lesion fits best. Her capsule endoscopy showed small bowel angiodysplasia. Beyond the slides, bleeding angiodysplasia with aortic stenosis, her murmur, is called Heyde syndrome.",
+     "notes": [
+      "Gastroscopy finds the source in over 90% of upper bleeds, and hers was normal. The lecture's next step when no source is found is to explore the small bowel, not to wait for another bleed.",
+      "",
+      "Haemorrhoids give fresh red blood per anus. Black stools are digested blood from higher up.",
+      "Meckel's diverticulum is a small bowel cause, but the lecture places it in young patients, not at 72."
+     ],
+     "slides": [
+      {
+       "src": "files/slides/semio-gi-bleeding/07.jpg",
+       "lec": "Gastrointestinal bleeding",
+       "n": 7
+      },
+      {
+       "src": "files/slides/semio-gi-bleeding/15.jpg",
+       "lec": "Gastrointestinal bleeding",
+       "n": 15
+      },
+      {
+       "src": "files/slides/semio-gi-bleeding/17.jpg",
+       "lec": "Gastrointestinal bleeding",
+       "n": 17
+      }
+     ],
+     "answer": 1
+    }
+   ],
+   "source": {
+    "t": "Transcatheter Aortic Valve Replacement Reverses Heyde Syndrome: A Case Report of Severe Aortic Stenosis and Gastrointestinal Bleeding",
+    "j": "Rășinar CF et al. Journal of Clinical Medicine, 2025",
+    "pub": "Journal of Clinical Medicine, 2025",
+    "u": "https://www.mdpi.com/2077-0383/14/8/2819"
+   },
+   "dx": "Heyde syndrome: severe calcific aortic stenosis with bleeding small bowel angiodysplasia and acquired von Willebrand syndrome. Transcatheter aortic valve replacement followed, and her stool test turned negative."
+  },
+  {
+   "id": "semio-v-g-pain-after-vomiting",
+   "subject": "semio",
+   "lecs": [
+    "semio-gi-vomiting"
+   ],
+   "title": "Chest pain after vomiting",
+   "stem": "A 46-year-old man with no past history comes in a few hours after a sudden bout of vomiting food, with no blood in it. Chest pain began after the vomiting and spreads to his neck and epigastrium. He is anxious, agitated, pale and sweating, and breathing fast, with a pulse of 80, blood pressure 120/70 and SpO2 98%. His lungs are clear, his heart sounds normal, and his abdomen too contracted to examine. The ECG shows sinus rhythm with no repolarisation changes, and high-sensitivity troponin is normal.",
+   "qs": [
+    {
+     "q": "Which diagnosis must be confirmed urgently?",
+     "options": [
+      "Aspiration of stomach contents into the lungs",
+      "Myocardial infarction presenting with vomiting",
+      "A mucosal tear at the gastro-oesophageal junction",
+      "Rupture of the oesophageal wall into the mediastinum"
+     ],
+     "why": "The order matters: the pain came after the vomiting, so it is a complication of vomiting, not its cause. The lecture's life-threatening mechanical complication is Boerhaave syndrome, where a sudden rise in intra-abdominal pressure from forceful vomiting tears the oesophagus and its contents leak into the mediastinum, giving chest pain. His CT showed air in the mediastinum and oral contrast leaking from the lower oesophagus. The lecture's slide calls it a mucosal tear, but the rupture runs through the whole wall, which is why contents reach the mediastinum.",
+     "notes": [
+      "Aspiration pneumonia gives fever and cough with signs in the lungs. His lungs are clear, and his pain started right after vomiting.",
+      "Myocardial infarction is a cardiovascular cause of vomiting, so the pain would come first. Here it followed the vomiting, and his ECG and troponin are normal.",
+      "A Mallory-Weiss tear is a mucosal tear that bleeds. He vomited no blood, and a superficial tear does not leak into the chest.",
+      ""
+     ],
+     "slides": [
+      {
+       "src": "files/slides/semio-gi-vomiting/30.jpg",
+       "lec": "Nausea and vomiting",
+       "n": 30
+      },
+      {
+       "src": "files/slides/semio-gi-vomiting/31.jpg",
+       "lec": "Nausea and vomiting",
+       "n": 31
+      },
+      {
+       "src": "files/slides/semio-gi-vomiting/25.jpg",
+       "lec": "Nausea and vomiting",
+       "n": 25
+      }
+     ],
+     "answer": 3
+    }
+   ],
+   "source": {
+    "t": "Early Presentation of Boerhaave Syndrome in the Emergency Department: A Case Report and Review of the Literature",
+    "j": "Eremia IA et al. Diagnostics, 2024",
+    "pub": "Diagnostics, 2024",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11311301/"
+   },
+   "dx": "Boerhaave syndrome with acute mediastinitis: CT showed pneumomediastinum and contrast leaking from the lower oesophagus. Emergency suturing and mediastinal drainage, home on day 12."
+  },
+  {
+   "id": "semio-v-g-night-watery-stools",
+   "subject": "semio",
+   "lecs": [
+    "semio-gi-diarrhoea"
+   ],
+   "title": "A year of watery stools at 92",
+   "stem": "A frail 92-year-old woman with dementia has had a year of watery, non-bloody diarrhoea, 3 to 5 times a day and also at night, with urgency and incontinence. She has no pain or fever and has lost 5 kg. Her potassium fell to 2.1 mmol/L. Stool microscopy, culture and C. difficile toxin are negative, and faecal elastase and transglutaminase antibodies are normal. Flexible sigmoidoscopy shows normal-looking mucosa, and random biopsies show microscopic colitis.",
+   "qs": [
+    {
+     "q": "Which mechanism does her diarrhoea follow, and how would it behave during a fast?",
+     "options": [
+      "Secretory, so it persists during fasting",
+      "Malabsorptive, so it lessens with fasting",
+      "Motor, so it improves with fasting",
+      "Osmotic, so it stops with fasting"
+     ],
+     "why": "The lecture lists microscopic colitis among the causes of secretory diarrhoea, with IBD, endocrine tumours, infections and drugs. Secretory diarrhoea is an active hypersecretion of water and electrolytes, so it goes on regardless of what is eaten and persists during fasting. Her stools at night, while she is not eating, fit that, and so does the heavy potassium loss. Her normal faecal elastase and transglutaminase antibodies also argue against the malabsorptive causes, pancreatic insufficiency and coeliac disease.",
+     "notes": [
+      "",
+      "Malabsorption gives greasy, pale, foul-smelling stools, and her normal faecal elastase and coeliac antibodies argue against pancreatic insufficiency and coeliac disease.",
+      "Motor diarrhoea is post-prandial and urgent, from causes such as hyperthyroidism, diabetes or gastrectomy. Nocturnal stools and a biopsy showing microscopic colitis point elsewhere.",
+      "Osmotic diarrhoea comes from osmotically active substances such as laxatives, mannitol or lactose in lactase deficiency, and stops with fasting. Nothing points to these, and her stools continue at night."
+     ],
+     "slides": [
+      {
+       "src": "files/slides/semio-gi-diarrhoea/19.jpg",
+       "lec": "Diarrhoea",
+       "n": 19
+      },
+      {
+       "src": "files/slides/semio-gi-diarrhoea/17.jpg",
+       "lec": "Diarrhoea",
+       "n": 17
+      },
+      {
+       "src": "files/slides/semio-gi-diarrhoea/18.jpg",
+       "lec": "Diarrhoea",
+       "n": 18
+      }
+     ],
+     "answer": 0
+    }
+   ],
+   "source": {
+    "t": "Microscopic colitis impacts quality of life in older people",
+    "j": "Ogundipe OA, Campbell A. BMJ Case Reports, 2019",
+    "pub": "BMJ Case Reports, 2019",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6557315/"
+   },
+   "dx": "Lymphocytic microscopic colitis, with ranitidine a possible drug trigger. Stopping it and starting budesonide gave formed stools within weeks."
+  },
+  {
+   "id": "semio-v-g-ascites-neck-veins",
+   "subject": "semio",
+   "lecs": [
+    "semio-gi-ascites"
+   ],
+   "title": "Two years of ascites and no liver cause",
+   "stem": "A 69-year-old woman with atrial fibrillation has had fatigue, exertional breathlessness and intermittent leg oedema for 7 years, and recurrent ascites for 2 years. She is referred with a working diagnosis of cryptogenic cirrhosis. Her jugular venous pressure is about 20 cm and the neck veins fill further on inspiration. She has severe pitting leg oedema and a distended abdomen. Her blood count, AST, ALT, albumin and clotting are normal, while ALP and GGT are raised. A chest X-ray shows bilateral pleural effusions.",
+   "qs": [
+    {
+     "q": "Which cause does her examination point to, and which test should confirm it?",
+     "options": [
+      "Nephrotic syndrome, confirmed by proteinuria over 3 g a day",
+      "Decompensated cirrhosis, confirmed by an ultrasound showing a dysmorphic liver",
+      "Heart failure, confirmed by echocardiography",
+      "Peritoneal tuberculosis, confirmed by peritoneal biopsy"
+     ],
+     "why": "Among the signs of the cause of ascites, the lecture gives jugular venous distension, hepatojugular reflux, leg oedema and pleural effusion as signs of heart failure, and echocardiography as the key test for heart failure ascites. She has distended neck veins, leg oedema and pleural effusions, while her normal albumin and clotting give no sign of liver failure. Her echocardiogram, CT and catheterisation showed constrictive pericarditis, a stiff pericardium that blocks the heart's filling. Beyond the slides, neck veins that fill further on inspiration are Kussmaul's sign, typical of constriction.",
+     "notes": [
+      "Nephrotic syndrome causes ascites through low albumin, and hers is normal. It does not raise the jugular venous pressure either.",
+      "Cirrhosis brings signs of liver failure and portal hypertension. Her albumin and clotting are normal, and distended neck veins are a cardiac sign.",
+      "",
+      "Peritoneal tuberculosis gives an exudate with fever, night sweats and weight loss, usually in a young patient. Her picture is one of venous congestion."
+     ],
+     "slides": [
+      {
+       "src": "files/slides/semio-gi-ascites/34.jpg",
+       "lec": "Ascites",
+       "n": 34
+      },
+      {
+       "src": "files/slides/semio-gi-ascites/33.jpg",
+       "lec": "Ascites",
+       "n": 33
+      },
+      {
+       "src": "files/slides/semio-gi-ascites/35.jpg",
+       "lec": "Ascites",
+       "n": 35
+      }
+     ],
+     "answer": 2
+    }
+   ],
+   "source": {
+    "t": "Constrictive Pericarditis as a Long-term Undetermined Etiology of Ascites and Edema",
+    "j": "Kamio T et al. Internal Medicine, 2018",
+    "pub": "Internal Medicine, 2018",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5995698/"
+   },
+   "dx": "Idiopathic constrictive pericarditis, confirmed by echocardiography, CT and cardiac catheterisation. After pericardiectomy her ascites cleared without diuretics."
+  },
+  {
+   "id": "semio-v-g-yellow-after-exams",
+   "subject": "semio",
+   "lecs": [
+    "semio-gi-jaundice"
+   ],
+   "title": "Yellow eyes after the exam week",
+   "stem": "A 21-year-old man has had about four episodes of jaundice a year for four years. The latest came a week after a stressful exam, and the two before it followed a cold and a bout of indigestion. He has no abdominal pain, vomiting or bleeding, and apart from the jaundice his examination is normal. Total bilirubin is about 75 µmol/L, of which only about 3 µmol/L is direct. Haemoglobin is 16.8 g/dL with a normal MCV, LDH is normal, and ALT, AST and ALP are normal. Hepatitis B and C serologies are negative.",
+   "qs": [
+    {
+     "q": "What is the most likely diagnosis?",
+     "options": [
+      "Dubin-Johnson syndrome",
+      "Haemolysis from G6PD deficiency",
+      "Acute viral hepatitis",
+      "Gilbert syndrome"
+     ],
+     "why": "Almost all his bilirubin is unconjugated, so this is a non-cholestatic jaundice. The lecture's next question is haemolysis, and his normal haemoglobin and LDH say no. On the differential chart, unconjugated bilirubin without haemolysis leads to family history, liver tests and genetics, and to Gilbert syndrome or Crigler-Najjar. Recurrent mild episodes in a well young man, triggered by stress and illness, with normal liver enzymes, fit Gilbert syndrome. Beyond the slides, fasting is another classic trigger, worth knowing during Ramadan.",
+     "notes": [
+      "Dubin-Johnson raises conjugated bilirubin with normal liver tests. His is almost all unconjugated.",
+      "G6PD deficiency is a haemolytic cause of unconjugated jaundice. His haemoglobin and LDH are normal, so there is no haemolysis.",
+      "Viral hepatitis raises the transaminases, ALT above AST. His are normal and his serologies negative.",
+      ""
+     ],
+     "slides": [
+      {
+       "src": "files/slides/semio-gi-jaundice/22.jpg",
+       "lec": "Jaundice",
+       "n": 22
+      },
+      {
+       "src": "files/slides/semio-gi-jaundice/23.jpg",
+       "lec": "Jaundice",
+       "n": 23
+      }
+     ],
+     "answer": 3
+    }
+   ],
+   "source": {
+    "t": "Gilbert Syndrome in a Young Ethiopian Man: First Case Report",
+    "j": "Sultan A, Kiflu K. Ethiopian Journal of Health Sciences, 2021",
+    "pub": "Ethiopian Journal of Health Sciences, 2021",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8188097/"
+   },
+   "dx": "Gilbert syndrome, diagnosed clinically. No treatment needed, he was advised to avoid stress and prolonged fasting."
+  },
+  {
+   "id": "semio-v-g-itch-lump-weight",
+   "subject": "semio",
+   "lecs": [
+    "semio-gi-jaundice"
+   ],
+   "title": "Itching, dark urine and a lump under the ribs",
+   "stem": "An 85-year-old woman has had 2 months of weakness, nausea, poor appetite and a 9 kg weight loss, with generalised itching for 2 weeks and darker urine. She has no abdominal pain. She is emaciated and mildly jaundiced, with a firm liver edge 3 cm below the right costal margin and a soft, non-tender, tennis-ball-sized mass in the right upper quadrant. Her blood count is normal. ALP 456 U/L, GGT 367 U/L, AST 103 U/L and ALT 65 U/L. Ultrasound shows dilated intrahepatic bile ducts and an enlarged gallbladder.",
+   "qs": [
+    {
+     "q": "What does this picture point to?",
+     "options": [
+      "Acute cholangitis from a bile duct stone",
+      "Extrahepatic obstruction from a tumour of the pancreatic head",
+      "Pre-hepatic jaundice from haemolysis",
+      "Intrahepatic cholestasis from chronic liver disease"
+     ],
+     "why": "Itching and dark urine with raised GGT and ALP are the cholestasis syndrome. The lecture's strategy then asks for an abdominal ultrasound, and dilated bile ducts mean an extrahepatic, obstructive cause, such as a stone or a pancreatic head tumour. A slow, painless course with weight loss points to a tumour rather than a stone. Beyond the slides, a large, painless, palpable gallbladder suggests a distal bile duct block such as a pancreatic head tumour, Courvoisier's sign. Her CT showed dilated bile and pancreatic ducts and an abnormal pancreatic head.",
+     "notes": [
+      "Cholangitis is pain, fever and jaundice. She has neither pain nor fever, and a slow painless course with weight loss points to a tumour.",
+      "",
+      "Haemolysis gives unconjugated jaundice with anaemia and normal liver enzymes. Her blood count is normal and her GGT and ALP are high.",
+      "Intrahepatic cholestasis comes with bile ducts that are not dilated. Hers are dilated, so the block lies outside the liver."
+     ],
+     "slides": [
+      {
+       "src": "files/slides/semio-gi-jaundice/14.jpg",
+       "lec": "Jaundice",
+       "n": 14
+      },
+      {
+       "src": "files/slides/semio-gi-jaundice/16.jpg",
+       "lec": "Jaundice",
+       "n": 16
+      },
+      {
+       "src": "files/slides/semio-gi-jaundice/22.jpg",
+       "lec": "Jaundice",
+       "n": 22
+      },
+      {
+       "src": "files/slides/semio-gi-jaundice/23.jpg",
+       "lec": "Jaundice",
+       "n": 23
+      }
+     ],
+     "answer": 1
+    }
+   ],
+   "source": {
+    "t": "Courvoisier's law",
+    "j": "Parmar MS. CMAJ, 2003",
+    "pub": "CMAJ, 2003",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC151998/"
+   },
+   "dx": "Probable carcinoma of the pancreatic head or periampullary region with lung metastases. ERCP was advised but she declined further work-up."
+  },
+  {
+   "id": "semio-v-g-fisherman-liver",
+   "subject": "semio",
+   "lecs": [
+    "semio-gi-hepatomegaly"
+   ],
+   "title": "A fisherman with fever and right-sided pain",
+   "stem": "A 63-year-old fisherman has had fever and right hypochondrial pain for one week. Two days before the pain began he had non-bloody diarrhoea. Examination finds an enlarged liver, with no jaundice and no signs of chronic liver disease.",
+   "qs": [
+    {
+     "q": "Which cause of hepatomegaly does this picture point to?",
+     "options": [
+      "A liver abscess",
+      "A congestive liver from heart failure",
+      "Cirrhosis",
+      "Liver metastases from a colorectal cancer"
+     ],
+     "why": "The lecture's orientation slide pairs hepatomegaly with right hypochondrial pain and fever with a liver abscess, the cause its table marks with intense pain. Abdominal ultrasound, the first-line work-up for any hepatomegaly, is the next step. His CT showed a 12.5 cm abscess in the right lobe, and the diarrhoea that came first fits an amoebic origin, Entamoeba histolytica, which the dysentery lecture also lists. Drainage gave anchovy-paste pus and amoebic serology was positive.",
+     "notes": [
+      "",
+      "A cardiac liver is painful too, but comes with hepatojugular reflux and signs of heart failure, not fever.",
+      "Cirrhosis gives a hard, nodular, painless liver, without fever.",
+      "The lecture pairs hepatomegaly from colorectal metastases with a poor performance status and lower GI bleeding. His diarrhoea was brief and non-bloody, and the fever points to infection."
+     ],
+     "slides": [
+      {
+       "src": "files/slides/semio-gi-hepatomegaly/27.jpg",
+       "lec": "Hepatomegaly",
+       "n": 27
+      },
+      {
+       "src": "files/slides/semio-gi-hepatomegaly/23.jpg",
+       "lec": "Hepatomegaly",
+       "n": 23
+      },
+      {
+       "src": "files/slides/semio-gi-hepatomegaly/28.jpg",
+       "lec": "Hepatomegaly",
+       "n": 28
+      }
+     ],
+     "answer": 0
+    }
+   ],
+   "source": {
+    "t": "Amoebic liver abscess",
+    "j": "Chang CY, Radhakrishnan AP. Revista da Sociedade Brasileira de Medicina Tropical, 2022",
+    "pub": "Revista da Sociedade Brasileira de Medicina Tropical, 2022",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8909445/"
+   },
+   "dx": "Amoebic liver abscess of the right lobe. Drainage, positive amoebic serology, and 10 days of metronidazole. The abscess had resolved on CT three months later."
+  },
+  {
+   "id": "semio-v-g-smooth-red-tongue",
+   "subject": "semio",
+   "lecs": [
+    "semio-gi-exam"
+   ],
+   "title": "Sent in for anaemia",
+   "stem": "A woman in her 80s is referred for anaemia. She eats a balanced diet, drinks no alcohol and takes no regular medication, and her vital signs are normal. On examination of the oral cavity her tongue is red, smooth and highly atrophic. There are no neurological findings. Her MCV is 110 fL.",
+   "qs": [
+    {
+     "q": "What does her tongue, together with her blood count, point to?",
+     "options": [
+      "Oral candidiasis",
+      "Inflammatory bowel disease",
+      "Iron deficiency",
+      "Vitamin B12 deficiency"
+     ],
+     "why": "A red, smooth, atrophic tongue is the atrophic glossitis the lecture links to vitamin B12 deficiency. Her MCV of 110 fL is a macrocytic anaemia, which is what B12 deficiency causes, as seen in haematology. Her B12 was below 50 pg/mL, and endoscopy found H. pylori atrophic gastritis as the cause.",
+     "notes": [
+      "Candidiasis is a white plaque on the tongue from a fungal infection, and it does not cause anaemia.",
+      "The lecture's oral sign of IBD is the aphthous ulcer, a small painful round sore. Her whole tongue is smooth and red.",
+      "Iron deficiency gives a microcytic anaemia, and the lecture links it to cracks at the corners of the mouth. Her MCV of 110 fL is macrocytic.",
+      ""
+     ],
+     "slides": [
+      {
+       "src": "files/slides/semio-gi-exam/06.jpg",
+       "lec": "Digestive physical examination",
+       "n": 6
+      },
+      {
+       "src": "files/slides/semio-gi-exam/07.jpg",
+       "lec": "Digestive physical examination",
+       "n": 7
+      }
+     ],
+     "answer": 3
+    }
+   ],
+   "source": {
+    "t": "Moeller-Hunter glossitis",
+    "j": "Ishizuka K et al. BMJ Case Reports, 2022",
+    "pub": "BMJ Case Reports, 2022",
+    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9438074/"
+   },
+   "dx": "Vitamin B12 deficiency with Moeller-Hunter glossitis, from H. pylori atrophic gastritis. Eradication and B12 replacement healed her tongue and anaemia within a month."
+  },
+  {
+   "id": "semio-v-g-mucus-during-radiotherapy",
+   "subject": "semio",
+   "lecs": [
+    "semio-gi-dysentery"
+   ],
+   "title": "Blood and mucus during treatment",
+   "stem": "A 60-year-old man with localised prostate cancer has had chemotherapy and is now having a course of 20 pelvic radiotherapy sessions. Early in the course he starts passing fresh blood per rectum, followed by copious mucoid stools.",
+   "qs": [
+    {
+     "q": "Besides blood tests, which evaluation does every patient with blood and mucus per rectum need, according to the lecture?",
+     "options": [
+      "A C. difficile toxin assay and a stool culture",
+      "Digital rectal exam, rectosigmoidoscopy and stool examination",
+      "An abdominal CT scan with contrast",
+      "HIV and immunodeficiency testing"
+     ],
+     "why": "Blood and mucus per rectum make a dysenteric syndrome, the rectum reacting to inflammation, infection or a tumour. The lecture concludes that every dysentery needs a digital rectal exam, a rectosigmoidoscopy and a stool examination. Radiation colitis is on its list of causes, but the timing alone does not exclude an infection or a tumour, and endoscopy confirms the lesion and allows biopsy. His colonoscopy showed an inflamed distal rectum with an ulcer over 3 cm, and biopsy showed acute proctitis.",
+     "notes": [
+      "The lecture keeps the C. difficile toxin assay for recent antibiotic use, and stool tests alone miss the rectal exam and the endoscopy that confirms the lesion.",
+      "",
+      "The lecture keeps CT for severe or atypical symptoms, suspected perforation or abscess, or a diagnosis still unclear after the first work-up.",
+      "HIV and immunodeficiency testing is for recurrent or persistent infections, which he does not have."
+     ],
+     "slides": [
+      {
+       "src": "files/slides/semio-gi-dysentery/20.jpg",
+       "lec": "Dysentery",
+       "n": 20
+      },
+      {
+       "src": "files/slides/semio-gi-dysentery/14.jpg",
+       "lec": "Dysentery",
+       "n": 14
+      },
+      {
+       "src": "files/slides/semio-gi-dysentery/16.jpg",
+       "lec": "Dysentery",
+       "n": 16
+      },
+      {
+       "src": "files/slides/semio-gi-dysentery/17.jpg",
+       "lec": "Dysentery",
+       "n": 17
+      }
+     ],
+     "answer": 1
+    }
+   ],
+   "source": {
+    "t": "Radiation proctitis as a differential of lower GIT bleeding in Nigeria: A case series",
+    "j": "Chukwudike ES et al. Nigerian Medical Journal, 2025",
+    "pub": "Nigerian Medical Journal, 2025",
+    "u": "https://www.ajol.info/index.php/nmj/article/view/292954/275728"
+   },
+   "dx": "Acute radiation proctitis, case 3 of the series. Prednisolone by mouth and as enemas settled his symptoms within about a week."
+  }
 ]);

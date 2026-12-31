@@ -20933,6 +20933,636 @@ SINA.papers = [
   ]
  },
  {
+  "id": "semio-mock-dec31-2026",
+  "subject": "semio",
+  "title": "Semiology I mock exam, December 31, 2026",
+  "year": "2026",
+  "keyBy": "sina",
+  "note": "The 28-question Semiology I mock taken on Evalbox on December 31, 2026: cardiology, respiratory, digestive and endocrine. The key was checked against the lecture slides.",
+  "links": [
+   {
+    "label": "Open the paper (PDF)",
+    "url": "https://drive.google.com/file/d/1zaH9mRmdkXmDOd2jYvzxKyqDPEoFwrWm/view?usp=drivesdk"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Which of the following clinical features should be assessed in a patient with suspected cardiovascular disease?",
+    "options": [
+     "Chronic cough",
+     "Jugular venous distension",
+     "Dyspnea",
+     "Xanthelasma"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Jugular venous distension and dyspnea are core cardiac signs, and xanthelasma is part of the general inspection because it points to hypercholesterolaemia, a cardiovascular risk factor.",
+    "notes": [
+     "Chronic cough sends you to the lungs first. It isn't one of the cardiovascular features listed.",
+     "JVD reflects raised right-sided pressure, so it's checked in every cardiac exam.",
+     "Dyspnea is the main symptom of left heart failure.",
+     "Xanthelasma points to hypercholesterolaemia, so it belongs in the cardiovascular inspection."
+    ]
+   },
+   {
+    "q": "Which of the following statements about Roth spots are correct?",
+    "options": [
+     "Frequently seen, especially in older adults with dark skin",
+     "Dermatologic signs",
+     "Retinal hemorrhages with a white or pale center",
+     "Classically associated with infective endocarditis"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Roth spots are retinal haemorrhages with a pale centre, seen with an ophthalmoscope. They're the classic eye sign of infective endocarditis, though found in only about 2% of patients.",
+    "notes": [
+     "They're rare, seen in only about 2% of endocarditis.",
+     "They're in the retina, not the skin.",
+     "A red ring around a white centre on the retina is exactly what a Roth spot is.",
+     "They're the classic eye sign of infective endocarditis."
+    ]
+   },
+   {
+    "q": "Which of the following cardiovascular findings are painful?",
+    "options": [
+     "Roth spots",
+     "Xanthelasmas",
+     "Osler nodes",
+     "Janeway lesions"
+    ],
+    "answers": [
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Osler nodes are raised, red and painful. Janeway lesions are flat and painless, and Roth spots and xanthelasmas don't hurt.",
+    "notes": [
+     "Roth spots are retinal and painless.",
+     "Xanthelasmas are painless yellow plaques.",
+     "Osler nodes are the painful ones, think O for ouch.",
+     "Janeway lesions are flat and painless."
+    ]
+   },
+   {
+    "q": "Which of the following are risk factors associated with primary hypertension?",
+    "options": [
+     "High sodium intake",
+     "Asthma",
+     "Obesity",
+     "Diabetes mellitus"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Salt, obesity and diabetes all go with essential hypertension and share the same metabolic risk profile. Asthma has nothing to do with it.",
+    "notes": [
+     "A salty diet raises blood pressure over time.",
+     "Asthma isn't a risk factor for hypertension.",
+     "Obesity is one of the strongest risk factors.",
+     "Diabetes sits in the same metabolic group as hypertension."
+    ]
+   },
+   {
+    "q": "Which of the following statements regarding heart murmurs caused by valvular disease are correct?",
+    "options": [
+     "Mitral regurgitation produces a diastolic murmur",
+     "Aortic stenosis produces a systolic murmur",
+     "Aortic regurgitation produces a systolic murmur",
+     "Mitral stenosis produces a diastolic murmur"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Aortic stenosis and mitral regurgitation are systolic. Aortic regurgitation and mitral stenosis are diastolic.",
+    "notes": [
+     "Mitral regurgitation leaks during systole, so its murmur is systolic.",
+     "Blood is pushed through the narrow aortic valve in systole.",
+     "Aortic regurgitation leaks back in diastole.",
+     "Blood crosses the narrow mitral valve as the ventricle fills in diastole."
+    ]
+   },
+   {
+    "q": "Which clinical sign may be found in a patient with isolated left-sided heart failure, without associated right heart failure?",
+    "options": [
+     "Pulmonary crackles",
+     "Dependent peripheral edema",
+     "Ascites",
+     "Hepatosplenomegaly"
+    ],
+    "answers": [
+     0
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Left heart failure backs blood up into the lungs, giving crackles. Oedema, ascites and an enlarged liver come from right-sided congestion.",
+    "notes": [
+     "Fluid in the alveoli gives crackles at the bases.",
+     "Leg oedema is a sign of right heart failure.",
+     "Ascites comes from right-sided congestion.",
+     "A congested liver and spleen point to right heart failure."
+    ]
+   },
+   {
+    "q": "Hemoptysis:",
+    "options": [
+     "Is due to oral lesions",
+     "Is the expectoration of blood from the subglottic airways or lower respiratory tract into the mouth during a coughing effort",
+     "Is not accompanied by food debris",
+     "Is emitted during a vomiting effort"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Hemoptysis is blood from below the glottis coughed up. It's bright red and frothy, with no food debris, unlike haematemesis.",
+    "notes": [
+     "Bleeding from the mouth or gums is gingivorrhagia, not hemoptysis.",
+     "That's the definition: subglottic blood coughed into the mouth.",
+     "Food debris points to haematemesis, so hemoptysis has none.",
+     "Blood brought up while vomiting is haematemesis."
+    ]
+   },
+   {
+    "q": "Productive chronic cough can be a sign of:",
+    "options": [
+     "Lung cancer",
+     "Pneumothorax",
+     "Bronchiectasis",
+     "Pleurisy"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The lecture lists chronic bronchitis, bronchiectasis, tuberculosis, bronchial cancer and asthma as causes of chronic productive cough. Pneumothorax and pleurisy give a dry cough.",
+    "notes": [
+     "Bronchial cancer is on the chronic productive cough list.",
+     "Pneumothorax gives an acute dry cough.",
+     "Bronchiectasis gives an abundant morning productive cough.",
+     "Pleurisy gives a dry cough."
+    ]
+   },
+   {
+    "q": "The etiologies of vomica are:",
+    "options": [
+     "Pneumothorax",
+     "Asthma",
+     "Bronchiectasis",
+     "Suppurative mediastinitis"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "A vomica can come from any purulent collection that opens into the airways: bronchiectasis or lung abscess, purulent pleurisy, mediastinitis, or a subphrenic or liver abscess.",
+    "notes": [
+     "A pneumothorax is air, not a pus collection.",
+     "Asthma doesn't make pus collections.",
+     "Bronchiectasis is a subglottic source of vomica.",
+     "Mediastinitis is the mediastinal source of vomica."
+    ]
+   },
+   {
+    "q": "The tussigenic zones of cough are:",
+    "options": [
+     "The bronchial spur",
+     "The eyes",
+     "The carena",
+     "The skin"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Cough receptors sit in the ear canal, pharynx, larynx, trachea, carina and large bronchi, the spurs above all.",
+    "notes": [
+     "The bronchial spurs are the most sensitive cough zone.",
+     "The eyes have no cough receptors.",
+     "The carina is a major cough zone.",
+     "The skin isn't a tussigenic zone."
+    ]
+   },
+   {
+    "q": "The mechanical triggers of cough are:",
+    "options": [
+     "Mucus",
+     "Gastric acid",
+     "Cold air",
+     "Aspirated particles of dust"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Mechanical triggers are particles like smoke and dust, and mucus. Gastric acid is a chemical trigger and cold air a thermal one.",
+    "notes": [
+     "Mucus is a mechanical trigger.",
+     "Gastric acid in GERD is a chemical trigger.",
+     "Cold air is a thermal trigger.",
+     "Dust particles are a mechanical trigger."
+    ]
+   },
+   {
+    "q": "In mediastinal syndrome:",
+    "options": [
+     "Hiccups is due to phrenic involvement",
+     "Bitonal voice is due to recurrent involvement",
+     "Whooping cough is secondary to esophageal compression",
+     "Dysphagia is secondary to pneumogastric involvement"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Phrenic nerve gives hiccups, recurrent nerve gives a bitonal voice, the vagus gives whooping cough and oesophageal compression gives dysphagia.",
+    "notes": [
+     "Phrenic involvement gives hiccups.",
+     "Recurrent nerve involvement gives dysphonia and a bitonal voice.",
+     "Whooping cough comes from vagus involvement, not the oesophagus.",
+     "Dysphagia comes from oesophageal compression, not the vagus."
+    ]
+   },
+   {
+    "q": "What are the clinical signs of Superior vena cava syndrome?",
+    "options": [
+     "Ascites",
+     "Edematous head and neck",
+     "Edema of lower limbs",
+     "Appearance of collateral chest wall veins"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Blocking the SVC swells the head, neck and upper chest, the cape oedema, and opens collateral veins on the chest wall.",
+    "notes": [
+     "Ascites isn't a sign of SVC syndrome.",
+     "Cape oedema of the face and neck is the typical sign.",
+     "Leg oedema points to the inferior vena cava.",
+     "Collateral veins open on the chest wall to bypass the block."
+    ]
+   },
+   {
+    "q": "A 44-year-old patient consults for the sudden evacuation through the mouth during a cough of an abundant purulent collection. What semiological sign is this?",
+    "options": [
+     "Gingivorrhagia",
+     "Vomica",
+     "Hemoptysis",
+     "Hematemesis"
+    ],
+    "answers": [
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "A sudden cough bringing up an abundant purulent collection is a vomica.",
+    "notes": [
+     "Gingivorrhagia is bleeding from the gums.",
+     "Sudden, abundant pus coughed up is a vomica.",
+     "Hemoptysis is blood, not pus.",
+     "Haematemesis is blood vomited from the gut."
+    ]
+   },
+   {
+    "q": "What are the causes of a dullness?",
+    "options": [
+     "Pleurisy",
+     "Pneumothorax",
+     "Pneumonia",
+     "Pulmonary emphysema"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Fluid or dense lung is dull: pleural effusion and pneumonia. Air gives hyperresonance.",
+    "notes": [
+     "Pleural fluid is dull to percussion.",
+     "A pneumothorax is air, so it's hyperresonant.",
+     "Consolidated lung is dull.",
+     "Emphysema traps air and sounds hyperresonant."
+    ]
+   },
+   {
+    "q": "On chest palpation, a decrease in vocal fremitus supports which diagnosis?",
+    "options": [
+     "Pneumonia",
+     "Consolidation syndrome",
+     "Pneumothorax",
+     "Pleurisy"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Air or fluid between lung and chest wall blocks vibrations, so fremitus drops in pneumothorax and pleural effusion. Consolidation carries vibrations better.",
+    "notes": [
+     "Pneumonia increases vocal fremitus.",
+     "Consolidation increases fremitus.",
+     "Air in the pleura dampens the vibrations.",
+     "Pleural fluid dampens the vibrations."
+    ]
+   },
+   {
+    "q": "Which of the following mechanisms of chronic diarrhea stop with fasting?",
+    "options": [
+     "Malabsorptive",
+     "Secretory",
+     "Osmotic",
+     "Motor"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "By the slides, osmotic diarrhoea stops with fasting and motor diarrhoea improves with it. Secretory persists, and the malabsorption slide doesn't say it stops.",
+    "notes": [
+     "The malabsorption slide never says it stops with fasting.",
+     "Secretory diarrhoea persists during fasting.",
+     "Osmotic diarrhoea stops with fasting, straight from the slide.",
+     "Motor diarrhoea is post-prandial and improves with fasting."
+    ]
+   },
+   {
+    "q": "Which of the following criteria define diarrhea?",
+    "options": [
+     "Frequency > 3 times/day",
+     "Water content > 70% of stool weight",
+     "Stool weight > 300 g/day",
+     "Presence of blood or mucus in every stool"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Diarrhoea means more than 3 stools a day, stool weight over 300 g a day, or water over 90% of stool weight.",
+    "notes": [
+     "More than 3 stools a day is one of the criteria.",
+     "The water threshold is 90%, not 70%.",
+     "Over 300 g of stool a day is one of the criteria.",
+     "Blood or mucus isn't part of the definition."
+    ]
+   },
+   {
+    "q": "Which of the following best defines vomiting?",
+    "options": [
+     "Difficulty swallowing solid or liquid food",
+     "An unpleasant subjective sensation originating from the gastrointestinal tract or central nervous system",
+     "The passive return of gastric contents into the esophagus",
+     "The forceful expulsion of gastric contents through the mouth"
+    ],
+    "answers": [
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Vomiting is the forceful expulsion of gastric contents through the mouth.",
+    "notes": [
+     "That's dysphagia.",
+     "That's nausea.",
+     "Passive return is reflux or regurgitation.",
+     "Forceful expulsion through the mouth is vomiting."
+    ]
+   },
+   {
+    "q": "Which clinical sign is characteristic of ascites on abdominal percussion?",
+    "options": [
+     "Generalized tympany",
+     "Shifting dullness",
+     "Epigastric tenderness",
+     "Increased bowel sounds"
+    ],
+    "answers": [
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Fluid sinks to the flanks, and the dull level moves when the patient turns. That's shifting dullness, usually over 500 mL.",
+    "notes": [
+     "Ascites gives dull flanks with tympany only around the umbilicus.",
+     "The dull area shifts when the patient rolls onto one side.",
+     "Tenderness isn't a percussion sign, and it isn't typical of ascites.",
+     "Bowel sounds are heard, not percussed."
+    ]
+   },
+   {
+    "q": "A 58-year-old man has a painful, smooth, regular-bordered enlarged liver. He also has a positive hepatojugular reflux. Which statements are correct?",
+    "options": [
+     "A palpable liver edge always means hepatomegaly",
+     "This clinical picture suggests a congestive cardiac cause",
+     "A liver span of 15 cm on the mid-clavicular line is normal",
+     "Abdominal ultrasound is the first-line work-up"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "A soft, smooth, painful liver with hepatojugular reflux is the cardiac liver. Ultrasound is the first-line test for hepatomegaly, and normal span is under 12 cm.",
+    "notes": [
+     "A low liver from a flat diaphragm can be felt without being enlarged.",
+     "Painful smooth liver plus hepatojugular reflux means heart failure.",
+     "Normal span is under 12 cm, so 15 cm is enlarged.",
+     "The lecture puts ultrasound first-line for hepatomegaly."
+    ]
+   },
+   {
+    "q": "A patient has jaundice with dark urine, acholic stools and pruritus. Laboratory tests show elevated conjugated bilirubin, GGT and ALP. Which statements are correct?",
+    "options": [
+     "ERCP should be performed first as the diagnostic test",
+     "Hemolysis tests like LDH, haptoglobin and Coombs should be the first work-up",
+     "Abdominal ultrasound is the next step to look for dilated bile ducts",
+     "This is a cholestatic jaundice with conjugated hyperbilirubinemia"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Dark urine, pale stools, itching and high conjugated bilirubin, GGT and ALP mean cholestasis. Ultrasound comes next to look for dilated ducts.",
+    "notes": [
+     "ERCP is invasive and comes after imaging.",
+     "Haemolysis raises unconjugated bilirubin, not this picture.",
+     "Ultrasound shows whether the bile ducts are dilated.",
+     "High conjugated bilirubin with GGT and ALP is cholestasis."
+    ]
+   },
+   {
+    "q": "Acromegaly:",
+    "options": [
+     "Is caused by a pituitary tumor secretion of Growth hormone",
+     "Is caused by an adrenal adenoma",
+     "Clinical features include acrofacial dysmorphism",
+     "Clinical features include \"moon face\""
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Acromegaly comes from a GH-secreting pituitary adenoma and changes the face and extremities.",
+    "notes": [
+     "A GH-secreting pituitary tumour causes it.",
+     "The adrenal isn't involved.",
+     "Big hands, feet and coarse facial features are the classic picture.",
+     "Moon face belongs to Cushing's."
+    ]
+   },
+   {
+    "q": "Acute complications of diabetes include:",
+    "options": [
+     "Ketoacidosis",
+     "Hypothyroidism",
+     "Paroxysmal hypertension",
+     "Hypoglycemia"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Ketoacidosis and hypoglycaemia are the acute complications of diabetes.",
+    "notes": [
+     "Ketoacidosis is the classic acute complication.",
+     "Hypothyroidism isn't a complication of diabetes.",
+     "Paroxysmal hypertension points to phaeochromocytoma.",
+     "Hypoglycaemia, often from treatment, is an acute complication."
+    ]
+   },
+   {
+    "q": "Hyperthyroidism semiology includes:",
+    "options": [
+     "Weight loss",
+     "Irritability",
+     "Weight gain",
+     "Purple striae"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Too much thyroid hormone speeds everything up: weight loss despite appetite, irritability, tremor, palpitations.",
+    "notes": [
+     "Weight loss despite a good appetite is typical.",
+     "Nervousness and irritability are typical.",
+     "Weight gain goes with hypothyroidism.",
+     "Purple striae belong to Cushing's."
+    ]
+   },
+   {
+    "q": "Pheochromocytoma is characterized by:",
+    "options": [
+     "Paroxysmal hypertension",
+     "Perspiration",
+     "Headaches",
+     "Exophthalmia"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Catecholamine surges give paroxysmal hypertension with the triad of headaches, sweating and palpitations.",
+    "notes": [
+     "Hypertension comes in surges.",
+     "Sweating is part of the classic triad.",
+     "Headaches are part of the classic triad.",
+     "Exophthalmia belongs to Graves' disease."
+    ]
+   },
+   {
+    "q": "About Basedow-Graves' disease the following are false:",
+    "options": [
+     "Investigations include: TSH, fT4, TRAb, Thyroid ultrasound",
+     "Clinical features include stretch marks, dry skin, alopecia",
+     "It is an autoimmune disease caused by anti-TSH receptor antibodies, TRAb",
+     "Clinical features include: exophthalmia, goiter, tachycardia and weight loss"
+    ],
+    "answers": [
+     1
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The question asks for the false statement. Stretch marks, dry skin and alopecia aren't Graves' features. The other three are true.",
+    "notes": [
+     "True, so not the answer here. TSH, fT4, TRAb and ultrasound are the work-up.",
+     "False for Graves', so this is the answer. Stretch marks point to Cushing's and dry skin to hypothyroidism.",
+     "True, so not the answer here. TRAb stimulate the TSH receptor.",
+     "True, so not the answer here. That's the classic Graves' picture."
+    ]
+   },
+   {
+    "q": "Clinical features in Cushing disease include:",
+    "options": [
+     "Purple striae",
+     "Weight loss",
+     "Muscle atrophy of the limbs",
+     "Moon face"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Excess cortisol gives purple striae, a moon face, central obesity and thin, weak limbs.",
+    "notes": [
+     "Wide purple striae are typical.",
+     "Cushing's causes weight gain, not loss.",
+     "Proximal muscle wasting thins the limbs.",
+     "Moon face is a classic sign."
+    ]
+   }
+  ]
+ },
+ {
   "id": "semio-mock-2026",
   "subject": "semio",
   "title": "Semiology mock exam",

@@ -2,6 +2,9 @@
    Style: short changelog lines, developer voice (Added / Fixed / Changed), no "you". */
 window.SINA = window.SINA || { subjects: [], lectures: {} };
 SINA.updates = [
+  { date: "31 December 2026", items: [
+    { t: "Added for 2nd year: the Semiology mock from December 31 as a quiz.", link: { text: "Semiology mock", href: "#/paper/semio-mock-dec31-2026" } }
+  ] },
   { date: "30 December 2026", items: [
     { t: "Added Customize: fonts, text size, line spacing, more contrast and less motion, plus a colour for light mode and one for dark mode.", link: { text: "Customize", href: "#/customize" } },
     { t: "Added the dark mode colours you voted for: Black and purple, Gold and black, Orange and black. Or pick any colour you want with the rainbow circle.", link: { text: "Colours", href: "#/customize" } },

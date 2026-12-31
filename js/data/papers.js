@@ -20938,7 +20938,7 @@ SINA.papers = [
   "title": "Semiology I mock exam, December 31, 2026",
   "year": "2026",
   "keyBy": "sina",
-  "note": "The 28-question Semiology I mock taken on Evalbox on December 31, 2026: cardiology, respiratory, digestive and endocrine. The key was checked against the lecture slides.",
+  "note": "The 28-question Semiology I mock taken on Evalbox on December 31, 2026: cardiology, respiratory, digestive and endocrine. The key is the one that scored 20/20.",
   "links": [
    {
     "label": "Open the paper (PDF)",

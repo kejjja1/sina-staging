@@ -3288,7 +3288,7 @@
       var sr = store.get("sina:fcsrs", {}), d = dayNo(), L = pool();
       queue = cram ? shuffle(L.slice()) : shuffle(L.filter(function (c) { var e = sr[LK + c.id]; return e && e[0] <= d; })).concat(L.filter(function (c) { return !sr[LK + c.id]; }));
     }
-    function reset() { var sr = store.get("sina:fcsrs", {}); Object.keys(sr).forEach(function (k) { if (k.indexOf(LK) === 0) delete sr[k]; }); store.set("sina:fcsrs", sr); cram = false; done = 0; shown = false; build(); render(); }
+    function reset() { if (!confirm("Reset your progress on these cards? Their review history will be erased and can't be brought back.")) return; var sr = store.get("sina:fcsrs", {}); Object.keys(sr).forEach(function (k) { if (k.indexOf(LK) === 0) delete sr[k]; }); store.set("sina:fcsrs", sr); cram = false; done = 0; shown = false; build(); render(); }
     function render() {
       var sr = store.get("sina:fcsrs", {}), d = dayNo(), L = pool(), nN = 0, nL = 0, nR = 0;
       queue.forEach(function (c) { var e = sr[LK + c.id]; if (!e) nN++; else if (!e[1]) nL++; else nR++; });
@@ -5556,7 +5556,7 @@
     /* set.secsPer: seconds per question (60 by default); 0 means untimed, the clock then counts up */
     var per = set.secsPer == null ? 60 : set.secsPer, untimed = !per, t0 = resume && resume.t0 || Date.now();
     var secs = n * (per || 60), end = resume ? resume.end : Date.now() + secs * 1000, timer = null, over = false, keys = qs.map(qKey).join("|");
-    function save() { try { localStorage.setItem(EXAM_KEY, JSON.stringify({ id: set.id, keys: keys, sel: sel, i: i, end: end, t0: t0, marks: marks })); } catch (e) {} }
+    function save() { try { localStorage.setItem(EXAM_KEY, JSON.stringify({ id: set.id, keys: keys, sel: sel, i: i, end: end, t0: t0, marks: marks, m: set.m || null })); } catch (e) {} }
     function leaving(e) { if (!over && document.body.contains(p)) { e.preventDefault(); e.returnValue = ""; } }
     window.addEventListener("beforeunload", leaving);
     function fmt(s) { s = Math.max(0, Math.round(s)); var m = Math.floor(s / 60); return m + ":" + ("0" + (s % 60)).slice(-2); }
@@ -5662,11 +5662,11 @@
       over = true; clearInterval(timer); window.removeEventListener("beforeunload", leaving); if (evb) leaveFull();
       try { localStorage.removeItem(EXAM_KEY); } catch (e) {}
       var score = 0, used = untimed ? (Date.now() - t0) / 1000 : secs - Math.max(0, (end - Date.now()) / 1000);
-      var res = qs.map(function (q, k) { var ans = q.answers || [q.answer], s = sel[k], ok = s.length === ans.length && s.every(function (x) { return ans.indexOf(x) > -1; }); score += qPoints(q, s); trackAnswer(q, set.id, ok); return ok; });
+      var res = qs.map(function (q, k) { var ans = q.answers || [q.answer], s = sel[k], ok = s.length === ans.length && s.every(function (x) { return ans.indexOf(x) > -1; }); score += qPoints(q, s); if (s.length) trackAnswer(q, set.id, ok); return ok; });   /* a question left blank was never answered: it is not saved as a mistake */
       score = Math.round(score * 100) / 100;
       var pct = Math.round(score / n * 100);
       p.innerHTML = '<div class="exam-result"><p class="meta">' + (auto ? "Time is up." : "Exam submitted.") + " Time used: " + fmt(used) + '</p>' + scoreRevealHTML(score, n) +
-        '<div class="row"><button class="btn primary" id="xr-wrong">Show wrong answers (' + res.filter(function (x) { return !x; }).length + ')</button><button class="btn" id="xr-all">Show all answers</button>' + (res.some(function (x) { return !x; }) ? '<button class="btn" id="xr-redo">Redo my mistakes as a quiz</button>' : "") + (back ? '<button class="btn" id="xr-back">Back</button>' : "") + '</div>' + (S.api && set.paper ? lbPostHTML() : "") + weakHTML(qs.filter(function (q, k) { return !res[k]; }).map(function (q) { return { q: q, lid: set.id }; })) + '</div><div id="xrev"></div>';
+        '<div class="row"><button class="btn primary" id="xr-wrong">Show wrong answers (' + res.filter(function (x) { return !x; }).length + ')</button><button class="btn" id="xr-all">Show all answers</button>' + (res.some(function (x, k) { return !x && sel[k].length; }) ? '<button class="btn" id="xr-redo">Redo my mistakes as a quiz</button>' : "") + (back ? '<button class="btn" id="xr-back">Back</button>' : "") + '</div>' + (S.api && set.paper ? lbPostHTML() : "") + weakHTML(qs.filter(function (q, k) { return !res[k]; }).map(function (q) { return { q: q, lid: set.id }; })) + '</div><div id="xrev"></div>';
       if (S.api && set.paper) lbPostWire(p, set.id, score, n, Math.round(used));
       try { document.dispatchEvent(new CustomEvent("sina:examend", { detail: { lec: set.id, qs: qs, oks: res, sel: sel, paper: !!set.paper || set.id === "pastmix", panel: p } })); } catch (e) {}
       scoreReveal(p, score, n);
@@ -5685,8 +5685,8 @@
       /* the wrong and blank questions again, as a normal quiz: answer, then the explanation after each one */
       var rd = p.querySelector("#xr-redo");
       if (rd) rd.onclick = function () {
-        var miss = qs.filter(function (q, k) { return !res[k]; }).map(function (q) { var c = {}; for (var f in q) c[f] = q[f]; return c; });
-        p.innerHTML = '<div class="xredo"><h2>Redo your mistakes</h2><p class="meta">' + miss.length + " question" + (miss.length > 1 ? "s" : "") + " you got wrong or left blank. Each one shows the answer and the explanation once you check it.</p><div id=\"xredo\"></div></div>";
+        var miss = qs.filter(function (q, k) { return !res[k] && sel[k].length; }).map(function (q) { var c = {}; for (var f in q) c[f] = q[f]; return c; });
+        p.innerHTML = '<div class="xredo"><h2>Redo your mistakes</h2><p class="meta">' + miss.length + " question" + (miss.length > 1 ? "s" : "") + " you got wrong. Each one shows the answer and the explanation once you check it.</p><div id=\"xredo\"></div></div>";
         questionsPanel(p.querySelector("#xredo"), { id: set.id + ":redo", mcqs: miss, _title: "Mistakes from your " + (set.title || "exam").toLowerCase() });
         window.scrollTo(0, p.getBoundingClientRect().top + window.scrollY - 90);
       };
@@ -5826,8 +5826,28 @@
     setView('<div class="wrap"><p class="crumbs"><a href="#/">Home</a> / <a href="#/mocks">Mock exams</a> / ' + esc(title) + '</p><div class="quiz-top"><a class="btn small-btn" href="#/mocks">&larr; Mock exams</a><span class="meta">' + esc(sb.name || sb.id) + " · " + m.qs.length + " questions" +
       (mode === "likely" ? " · " + m.info.rep + " came up in 2+ exams" : "") + '</span></div><div id="quiz"></div></div>', title);
     try { localStorage.removeItem(EXAM_KEY); } catch (e) {}
+    /* the questions exactly as shown (options already shuffled), so an unfinished mock can be resumed later */
+    try { localStorage.setItem(MOCK_QS, JSON.stringify({ id: "mock:" + sb.id + ":" + mode, qs: m.qs })); } catch (e) {}
     mockLast = { sid: sb.id, mode: mode, names: m.blocks.map(function (b) { return b.name; }) };
-    examPanel(document.getElementById("quiz"), { id: "mock:" + sb.id + ":" + mode, mcqs: m.qs, secsPer: cfg && cfg.untimed ? 0 : 60, single: mode === "clinical", layout: mockLayout(), title: title }, function () { location.hash = "#/mocks"; });
+    examPanel(document.getElementById("quiz"), { id: "mock:" + sb.id + ":" + mode, mcqs: m.qs, secsPer: cfg && cfg.untimed ? 0 : 60, single: mode === "clinical", layout: mockLayout(), title: title,
+      m: { sid: sb.id, mode: mode, names: mockLast.names, secsPer: cfg && cfg.untimed ? 0 : 60, single: mode === "clinical", layout: mockLayout(), title: title } }, function () { location.hash = "#/mocks"; });
+  }
+  /* an unfinished mock (the student went to another page): rebuilt from the saved question keys, answers and timer kept */
+  var MOCK_QS = "sinaui:mockqs";
+  function mockSaved() {
+    var sv = null, mq = null; try { sv = JSON.parse(localStorage.getItem(EXAM_KEY) || "null"); mq = JSON.parse(localStorage.getItem(MOCK_QS) || "null"); } catch (e) {}
+    if (!sv || !/^mock:/.test(sv.id || "") || !sv.m || !sv.sel || !mq || mq.id !== sv.id || !mq.qs || mq.qs.length !== sv.sel.length) return null;
+    if (mq.qs.map(qKey).join("|") !== sv.keys) return null;   /* the saved answers belong to exactly these questions */
+    var sb = (examSubjects() || []).filter(function (x) { return x.id === sv.m.sid; })[0]; if (!sb) return null;
+    return { sv: sv, sb: sb, qs: mq.qs };
+  }
+  function mockResume(r) {
+    var m = r.sv.m;
+    try { history.pushState(null, "", "#/mocks/run"); } catch (e) {}
+    setView('<div class="wrap"><p class="crumbs"><a href="#/">Home</a> / <a href="#/mocks">Mock exams</a> / ' + esc(m.title) + '</p><div class="quiz-top"><a class="btn small-btn" href="#/mocks">&larr; Mock exams</a><span class="meta">' + esc(r.sb.name || r.sb.id) + '</span></div><div id="quiz"></div></div>', m.title);
+    if (m.layout === "evalbox") goFull();
+    mockLast = { sid: m.sid, mode: m.mode, names: m.names || [] };
+    examPanel(document.getElementById("quiz"), { id: r.sv.id, mcqs: r.qs, secsPer: m.secsPer, single: m.single, layout: m.layout, title: m.title, m: m }, function () { location.hash = "#/mocks"; }, r.sv);
   }
   /* after a mock: the score by exam block, and where the most points were lost */
   document.addEventListener("sina:examend", function (e) {
@@ -5880,6 +5900,16 @@
       '<p class="src">Every mock is new and puts the questions you have not seen first. Answers and your score per block come at the end.</p></div>';
     setView(html, "Mock exams");
     var root = document.querySelector(".mk");
+    var unf = mockSaved();
+    if (unf) {
+      var sv = unf.sv, done = sv.sel.filter(function (x) { return x && x.length; }).length, left = sv.m.secsPer ? Math.round((sv.end - Date.now()) / 1000) : null;
+      var bar = document.createElement("section"); bar.className = "mk-unf"; bar.setAttribute("role", "status");
+      bar.innerHTML = "<div><b>You have an unfinished mock.</b> " + esc(sv.m.title) + " · " + esc(unf.sb.name || unf.sb.id) + " · " + done + " of " + sv.sel.length + " answered" +
+        (left === null ? "" : left > 0 ? " · " + Math.floor(left / 60) + " min left" : " · time is up") + '</div><div class="row"><button type="button" class="btn primary" id="mk-res">' + (left !== null && left <= 0 ? "See my result" : "Resume") + '</button><button type="button" class="btn" id="mk-drop">Discard</button></div>';
+      var h1 = root.querySelector("h1"); h1.parentNode.insertBefore(bar, h1.nextSibling);
+      bar.querySelector("#mk-res").onclick = function () { mockResume(unf); };
+      bar.querySelector("#mk-drop").onclick = function () { if (!confirm("Discard this mock? Your answers in it will be lost.")) return; try { localStorage.removeItem(EXAM_KEY); } catch (e) {} bar.remove(); };
+    }
     function save() { store.set("sina:mockcfg", cfg); }
     root.querySelector("#mk-sub").onchange = function () { store.set("sina:mocksub", this.value); mocksView(); };
     root.querySelectorAll(".mk-lay .pq-seg button").forEach(function (b) { b.onclick = function () { store.set("sina:mocklayout", b.dataset.v); mocksView(); }; });

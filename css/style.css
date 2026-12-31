@@ -3362,3 +3362,7 @@ html[data-spacing="roomy"] p, html[data-spacing="roomy"] li, html[data-spacing="
 .ac-foot { margin: 1.4rem 0 0; font-size: 0.82rem; color: var(--muted); text-align: center; }
 .acct-form .meta:empty { display: none; }
 .ac-err { color: var(--bad) !important; font-weight: 600; }
+
+/* unfinished mock, on the mock exams page */
+.mk-unf { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .6rem 1rem; padding: .8rem 1rem; margin: .2rem 0 1.1rem; border: 1px solid var(--accent); border-radius: 12px; background: color-mix(in srgb, var(--accent) 8%, transparent); }
+.mk-unf .row { margin: 0; }

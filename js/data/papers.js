@@ -21724,7 +21724,7 @@ SINA.papers = [
   "title": "Clinical biochemistry mock exam, January 1, 2027",
   "year": "2027",
   "keyBy": "sina",
-  "note": "The 25-question Clinical Biochemistry mock taken on Evalbox on January 1, 2027. The key is the one that scored 20/20.",
+  "note": "The 25-question Clinical Biochemistry mock taken on Evalbox on January 1, 2027. This key scored 19.2/20, so one answer may still be off. If you spot it, use Report a mistake under the question.",
   "links": [
    {
     "label": "Open the paper (PDF)",

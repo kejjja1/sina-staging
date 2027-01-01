@@ -21828,13 +21828,14 @@ SINA.papers = [
      "Hashimoto's thyroiditis."
     ],
     "answers": [
+     0,
      1
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "In the lecture, anti-TSH receptor antibodies are the cause of Graves' disease: they copy TSH and stimulate the receptor nonstop.",
+    "why": "Anti-TSH receptor antibodies copy TSH and stimulate the thyroid nonstop, causing Graves' disease with a diffuse goiter.",
     "notes": [
-     "Graves' disease often comes with a goiter, but the lecture ties the antibodies to Graves' disease itself, not to goiter as such.",
+     "The constant stimulation makes the whole thyroid grow, so Graves' disease comes with a goiter.",
      "The antibodies look like TSH and keep the receptor switched on, causing hyperthyroidism.",
      "Idiopathic myxedema isn't linked to these antibodies in the lecture.",
      "Hashimoto's comes from anti-thyroglobulin, anti-microsomal and anti-peroxidase antibodies."

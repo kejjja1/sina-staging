@@ -21724,11 +21724,11 @@ SINA.papers = [
   "title": "Clinical biochemistry mock exam, January 1, 2027",
   "year": "2027",
   "keyBy": "sina",
-  "note": "The 25-question Clinical Biochemistry mock taken on Evalbox on January 1, 2027. This key scored 19.2/20, so one answer may still be off. If you spot it, use Report a mistake under the question.",
+  "note": "The 25-question Clinical Biochemistry mock taken on Evalbox on January 1, 2027. The key was checked against Pr Kamal's lectures, question by question.",
   "links": [
    {
     "label": "Open the paper (PDF)",
-    "url": "https://drive.google.com/file/d/1KaIvDU1zIbf4M7j0l_R4qr6k7l-Wf85m/view?usp=drivesdk"
+    "url": "https://drive.google.com/file/d/1bnLO-FV_XCfCkADeAZNBKxbwsPeHGTMy/view?usp=drivesdk"
    }
   ],
   "questions": [
@@ -21959,14 +21959,15 @@ SINA.papers = [
      "Glucose entry via saturable transporters."
     ],
     "answers": [
+     0,
      2,
      3
     ],
     "multi": true,
     "hint": "1 or more correct answers",
-    "why": "Glucose enters the beta cell through GLUT2, ATP rises, K+ channels close, calcium flows in and insulin is released.",
+    "why": "Glucose enters the beta cell through GLUT2, calcium flows in and insulin is released. The lecture adds that the released insulin binds its own receptor by an autocrine effect, switching on its own gene.",
     "notes": [
-     "The key effect of glucose on the beta cell is insulin secretion, not insulin acting back on it.",
+     "The lecture says the released insulin binds its own receptor on the beta cell by an autocrine effect.",
      "Calcium flows into the cell, and that triggers insulin release.",
      "Rising glucose is the main trigger for insulin secretion.",
      "GLUT2 is a carrier, so glucose entry through it is saturable."

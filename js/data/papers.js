@@ -49388,7 +49388,7 @@ SINA.papers = SINA.papers.concat([
   "links": [
    {
     "label": "Open the English version (PDF)",
-    "url": "https://drive.google.com/file/d/1SwfNXDutgoysCYmqDnC04m9gZ4B9NuK1/view?usp=drivesdk"
+    "url": "https://drive.google.com/file/d/1mmaqg_DYsNGOrxhBtQh9mz7oc9Uxc7tj/view?usp=drivesdk"
    },
    {
     "label": "Open the French original (PDF)",
@@ -50051,7 +50051,7 @@ SINA.papers = SINA.papers.concat([
   "links": [
    {
     "label": "Open the English version (PDF)",
-    "url": "https://drive.google.com/file/d/1SwfNXDutgoysCYmqDnC04m9gZ4B9NuK1/view?usp=drivesdk"
+    "url": "https://drive.google.com/file/d/1mmaqg_DYsNGOrxhBtQh9mz7oc9Uxc7tj/view?usp=drivesdk"
    },
    {
     "label": "Open the French original (PDF)",
@@ -51035,7 +51035,7 @@ SINA.papers = SINA.papers.concat([
   "links": [
    {
     "label": "Open the English version (PDF)",
-    "url": "https://drive.google.com/file/d/1SwfNXDutgoysCYmqDnC04m9gZ4B9NuK1/view?usp=drivesdk"
+    "url": "https://drive.google.com/file/d/1mmaqg_DYsNGOrxhBtQh9mz7oc9Uxc7tj/view?usp=drivesdk"
    },
    {
     "label": "Open the French original (PDF)",
@@ -51990,7 +51990,7 @@ SINA.papers = SINA.papers.concat([
   "links": [
    {
     "label": "Open the English version (PDF)",
-    "url": "https://drive.google.com/file/d/1SwfNXDutgoysCYmqDnC04m9gZ4B9NuK1/view?usp=drivesdk"
+    "url": "https://drive.google.com/file/d/1mmaqg_DYsNGOrxhBtQh9mz7oc9Uxc7tj/view?usp=drivesdk"
    },
    {
     "label": "Open the French original (PDF)",
@@ -53114,7 +53114,7 @@ SINA.papers = SINA.papers.concat([
   "links": [
    {
     "label": "Open the English version (PDF)",
-    "url": "https://drive.google.com/file/d/1SwfNXDutgoysCYmqDnC04m9gZ4B9NuK1/view?usp=drivesdk"
+    "url": "https://drive.google.com/file/d/1mmaqg_DYsNGOrxhBtQh9mz7oc9Uxc7tj/view?usp=drivesdk"
    },
    {
     "label": "Open the French original (PDF)",
@@ -54350,6 +54350,2410 @@ SINA.papers = SINA.papers.concat([
      }
     ],
     "seen": "Resit 2015-2016"
+   }
+  ]
+ },
+ {
+  "id": "biochem-bank-acidbase",
+  "subject": "biochem",
+  "title": "Past exams 2016 to 2023: Acid-base balance",
+  "year": "2016-2023",
+  "note": "Acid-base balance was dropped from the January final. From a French bank of past exam questions, translated. The session is shown on each question. Official keys exist for June 2023, June 2021, 2019 and May 2016.",
+  "keyBy": "part",
+  "links": [
+   {
+    "label": "Open the English version (PDF)",
+    "url": "https://drive.google.com/file/d/1mmaqg_DYsNGOrxhBtQh9mz7oc9Uxc7tj/view?usp=drivesdk"
+   },
+   {
+    "label": "Open the French original (PDF)",
+    "url": "https://drive.google.com/file/d/1nkwK0HxQWNWwnVGllz7faBixa6DzSsQW/view?usp=drivesdk"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Mr M.S., 56 years old, 70 kg, with fatigue, thirst and abundant urine. Blood: pH 7.30, PCO2 31 mmHg, bicarbonate 20 mmol/L, PaO2 103 mmHg, glucose 16.7 mmol/L, Na 131, Cl 104, K 4.3 mmol/L. What is his acid-base status?",
+    "options": [
+     "Metabolic acidosis",
+     "Metabolic alkalosis",
+     "Respiratory acidosis",
+     "Respiratory alkalosis",
+     "Mixed alkalosis"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "pH is low.",
+     "PCO2 is low, not high.",
+     "pH is low.",
+     "pH is low."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Low pH with low bicarbonate is metabolic acidosis, and the low PCO2 is the breathing compensation.",
+    "seen": "June 2022",
+    "slides": [
+     {
+      "src": "files/slides/biochem-acid-base/25.webp",
+      "lec": "Acid-base balance",
+      "n": 25
+     }
+    ]
+   },
+   {
+    "q": "Same patient. Comment on his PaO2:",
+    "options": [
+     "Normal",
+     "Normal for his age",
+     "Raised",
+     "Low",
+     "Normal given his kidney disease"
+    ],
+    "answers": [
+     2
+    ],
+    "notes": [
+     "103 mmHg is above the reference range.",
+     "The reference range does not change with age here.",
+     "",
+     "103 mmHg is above the range, not below.",
+     "Kidney disease does not explain a raised PaO2."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "PaO2 103 mmHg is above the reference of 75 to 100 mmHg.",
+    "seen": "June 2022"
+   },
+   {
+    "q": "Same patient. What is the mechanism of the acid-base disorder?",
+    "options": [
+     "Intestinal loss of base",
+     "Excess acid intake",
+     "Urinary loss of base",
+     "Less urinary excretion of acid",
+     "None of these"
+    ],
+    "answers": [
+     2
+    ],
+    "notes": [
+     "He has no diarrhoea.",
+     "An added acid would raise the anion gap, and his is normal.",
+     "",
+     "Less acid excretion in kidney failure usually raises the gap.",
+     "A mechanism is listed."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The anion gap is normal, about 11, so the acidosis comes from a loss of base rather than an added acid. This follows the student copy, which marks its key as uncertain.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-acid-base/25.webp",
+      "lec": "Acid-base balance",
+      "n": 25
+     }
+    ],
+    "seen": "June 2022"
+   },
+   {
+    "q": "Same patient. Comment on his anion gap:",
+    "options": [
+     "Normal",
+     "Raised",
+     "Low",
+     "Halved",
+     "It is 10 mmol/L"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "It is about 11.",
+     "It is within 12 plus or minus 2.",
+     "The gap is about 11, within the normal range.",
+     "The calculation gives about 11."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "(131 plus 4.3) minus (104 plus 20) gives 11.3, within the lecture's 12 plus or minus 2.",
+    "seen": "June 2022"
+   },
+   {
+    "q": "Mr B., 70 years old, 85 kg, with diarrhoea and vomiting for 3 days, deep breathing and altered consciousness. pH 6.85, PaCO2 25 mmHg, bicarbonate 6 mmol/L, lactate 12 mmol/L, Na 145, K 5, Cl 103 mmol/L, glucose 14 mmol/L, creatinine 200 µmol/L. He takes metformin for type 2 diabetes. Acid-base balance is assessed on arterial blood under certain conditions to avoid misreading. Which conditions?",
+    "options": [
+     "No air let into the syringe",
+     "No cardiovascular shock",
+     "A suitable syringe containing heparin",
+     "Blood taken with a tourniquet",
+     "Fasting is essential"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "Arterial blood is taken without a tourniquet.",
+     "Fasting is not required."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This is the official key. Blood gases need a heparinised syringe kept strictly airtight.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-acid-base/21.webp",
+      "lec": "Acid-base balance",
+      "n": 21
+     }
+    ],
+    "seen": "June 2021, official key"
+   },
+   {
+    "q": "Same patient. Define the acid-base disorder:",
+    "options": [
+     "Metabolic acidosis",
+     "Metabolic alkalosis",
+     "Respiratory alkalosis",
+     "Respiratory acidosis",
+     "Mixed acidosis"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "pH is low, so it is an acidosis.",
+     "pH is low, so it is an acidosis.",
+     "PaCO2 is low, not high.",
+     "Only one process is at work, with normal compensation."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This is the official key. Very low pH and bicarbonate, with PaCO2 lowered by compensation.",
+    "seen": "June 2021, official key",
+    "slides": [
+     {
+      "src": "files/slides/biochem-acid-base/25.webp",
+      "lec": "Acid-base balance",
+      "n": 25
+     }
+    ]
+   },
+   {
+    "q": "Same patient. Which statements are correct?",
+    "options": [
+     "PaO2 is raised",
+     "PaCO2 is low",
+     "The anion gap is raised",
+     "High blood glucose",
+     "Potassium is raised"
+    ],
+    "answers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "PaO2 100 mmHg is at the top of normal.",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This is the official key. (145 plus 5) minus (103 plus 6) gives an anion gap of 41.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-acid-base/24.webp",
+      "lec": "Acid-base balance",
+      "n": 24
+     }
+    ],
+    "seen": "June 2021, official key"
+   },
+   {
+    "q": "Same patient. Lactic acidosis caused by metformin is suspected. Tick the arguments in favour:",
+    "options": [
+     "Diarrhoea and vomiting caused dehydration and then functional kidney failure, so metformin built up",
+     "Muscle pain from the lactate build-up",
+     "Metabolic acidosis with a raised anion gap",
+     "Haemoconcentration",
+     "Organic kidney failure"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "The kidney failure is functional, from dehydration."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This is the official key.",
+    "seen": "June 2021, official key"
+   },
+   {
+    "q": "A 25-year-old with chronic glomerular kidney disease. Arterial blood: pH 7.31, PaCO2 31 mmHg, PaO2 103 mmHg, Na 138, K 4.2, bicarbonate 16 mmol/L, Cl 90 mmol/L, creatinine 600 µmol/L. His PaO2 is:",
+    "options": [
+     "Normal",
+     "Raised",
+     "Raised by a third",
+     "Low",
+     "Low by a third"
+    ],
+    "answers": [
+     1
+    ],
+    "notes": [
+     "103 mmHg is above 75 to 100.",
+     "",
+     "It is only a little above the range.",
+     "103 mmHg is above the range.",
+     "103 mmHg is above the range."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "PaO2 103 mmHg is above the reference range.",
+    "seen": "July 2021"
+   },
+   {
+    "q": "Same patient. His bicarbonate is:",
+    "options": [
+     "Normal",
+     "Raised",
+     "Low",
+     "Raised by 5%",
+     "Low by 5%"
+    ],
+    "answers": [
+     2
+    ],
+    "notes": [
+     "16 mmol/L is below 22 to 26.",
+     "16 mmol/L is below the normal 22 to 26.",
+     "",
+     "16 mmol/L is below the normal range.",
+     "It is lowered by about a third."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Bicarbonate 16 mmol/L is below the reference of 22 to 26.",
+    "seen": "July 2021"
+   },
+   {
+    "q": "Same patient. His arterial pH is:",
+    "options": [
+     "Normal",
+     "Low",
+     "Low by 10%",
+     "Raised",
+     "Raised by 5%"
+    ],
+    "answers": [
+     1
+    ],
+    "notes": [
+     "7.31 is below 7.37 to 7.43.",
+     "",
+     "The fall is about 1%.",
+     "7.31 is below 7.38.",
+     "7.31 is below 7.38."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "pH 7.31 is below the reference range.",
+    "seen": "July 2021"
+   },
+   {
+    "q": "Same patient. What is his acid-base status?",
+    "options": [
+     "Metabolic acidosis",
+     "Metabolic alkalosis",
+     "Respiratory acidosis",
+     "Respiratory alkalosis",
+     "Mixed alkalosis"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "Low pH with low bicarbonate is an acidosis.",
+     "PCO2 is low.",
+     "pH is low.",
+     "pH is low."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Low pH and low bicarbonate, with a compensating fall in PCO2.",
+    "seen": "July 2021",
+    "slides": [
+     {
+      "src": "files/slides/biochem-acid-base/25.webp",
+      "lec": "Acid-base balance",
+      "n": 25
+     }
+    ]
+   },
+   {
+    "q": "Same patient. His anion gap is:",
+    "options": [
+     "Normal",
+     "36.2 mmol/L",
+     "16.8 mmol/L",
+     "Raised",
+     "Low"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "36.2 is far above 12 plus or minus 2.",
+     "",
+     "Check the sum, it gives 36.2.",
+     "",
+     "It is raised."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "(138 plus 4.2) minus (90 plus 16) gives 36.2, well above 12 plus or minus 2.",
+    "seen": "July 2021"
+   },
+   {
+    "q": "Same patient. The mechanism of the acid-base disorder is:",
+    "options": [
+     "Intestinal loss of base",
+     "Excess acid intake",
+     "Urinary loss of base",
+     "Less net urinary excretion of acid",
+     "Excess base intake"
+    ],
+    "answers": [
+     3
+    ],
+    "notes": [
+     "There is no diarrhoea here.",
+     "Nothing points to an acid intake.",
+     "A loss of base would keep the gap normal, and his gap is raised.",
+     "",
+     "An intake of base would cause alkalosis."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In chronic kidney failure the tubules can no longer excrete the acid load.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-acid-base/25.webp",
+      "lec": "Acid-base balance",
+      "n": 25
+     }
+    ],
+    "seen": "July 2021"
+   },
+   {
+    "q": "A 32-year-old man has sudden feverish diarrhoea after returning from an area where parasites are endemic. Arterial blood: pH 7.34, PaCO2 30 mmHg, PaO2 105 mmHg, Na 140, K 2.8, bicarbonate 16 mmol/L, Cl 110 mmol/L. Conditions for taking arterial blood to avoid misreading:",
+    "options": [
+     "No air let into the syringe",
+     "No cardiovascular shock",
+     "No heart failure",
+     "A suitable syringe containing heparin",
+     "Blood taken with a tourniquet"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "Not among the required conditions.",
+     "",
+     "Arterial blood is taken without a tourniquet."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This matches the official 2021 key for the same question.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-acid-base/21.webp",
+      "lec": "Acid-base balance",
+      "n": 21
+     }
+    ],
+    "seen": "July 2020"
+   },
+   {
+    "q": "Same patient. What is his acid-base status?",
+    "options": [
+     "Metabolic acidosis",
+     "Metabolic alkalosis",
+     "Respiratory acidosis",
+     "Respiratory alkalosis",
+     "Respiratory acidosis with metabolic alkalosis"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "pH is low, so it is an acidosis.",
+     "PaCO2 is low, so breathing is not the cause.",
+     "pH is low, so it is an acidosis.",
+     "pH is low and bicarbonate is low."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "pH 7.34 and bicarbonate 16 mmol/L with a compensating PaCO2 of 30 mmHg.",
+    "seen": "July 2020",
+    "slides": [
+     {
+      "src": "files/slides/biochem-acid-base/25.webp",
+      "lec": "Acid-base balance",
+      "n": 25
+     }
+    ]
+   },
+   {
+    "q": "Same patient. What is the mechanism of the acid-base disorder?",
+    "options": [
+     "Intestinal loss of base",
+     "Excess acid intake",
+     "Urinary loss of base",
+     "Less urinary excretion of acid",
+     "None of these"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "Nothing points to an acid intake.",
+     "The base is lost through the gut, with diarrhoea.",
+     "The kidneys are not the cause here.",
+     "A mechanism is listed."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Diarrhoea loses bicarbonate.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-acid-base/25.webp",
+      "lec": "Acid-base balance",
+      "n": 25
+     }
+    ],
+    "seen": "July 2020"
+   },
+   {
+    "q": "Same patient. His results show:",
+    "options": [
+     "High chloride",
+     "Normal chloride",
+     "A normal anion gap",
+     "A low anion gap",
+     "A raised anion gap"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "",
+     "Chloride 110 mmol/L is high.",
+     "",
+     "(140 plus 2.8) minus (110 plus 16) gives about 17, not low.",
+     "The gap is close to normal, with high chloride taking the place of bicarbonate."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Diarrhoea gives an acidosis with high chloride and a normal anion gap. With the lecture's formula the gap is (140 plus 2.8) minus (110 plus 16), 16.8, just above 12 plus or minus 2, so the student copy marks this key as uncertain.",
+    "seen": "July 2020"
+   },
+   {
+    "q": "A blood gas sample:",
+    "options": [
+     "Is taken from venous blood",
+     "Needs a single-use heparinised syringe",
+     "Must stay in contact with the air",
+     "Must take the patient's temperature into account",
+     "Must be sent to the laboratory on ice"
+    ],
+    "answers": [
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "It is arterial.",
+     "",
+     "It must be strictly airtight.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This is the official key.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-acid-base/21.webp",
+      "lec": "Acid-base balance",
+      "n": 21
+     },
+     {
+      "src": "files/slides/biochem-acid-base/23.webp",
+      "lec": "Acid-base balance",
+      "n": 23
+     }
+    ],
+    "seen": "May-June 2019, official key"
+   },
+   {
+    "q": "A 50-year-old: fasting glucose 3.4 g/L, Na 144, K 6, Cl 102, HCO3 12 mEq/L, creatinine 25 mg/L, urea 1.2 g/L. The anion gap is:",
+    "options": [
+     "36 mmol/L",
+     "30 mg/L",
+     "228 mmol/L",
+     "1.225 g/L",
+     "264 mmol/L"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "The anion gap is given in mmol/L, not mg/L.",
+     "That adds every ion together.",
+     "The gap is not given in g/L.",
+     "That adds every ion together."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "(144 plus 6) minus (102 plus 12) gives 36.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-acid-base/24.webp",
+      "lec": "Acid-base balance",
+      "n": 24
+     }
+    ],
+    "seen": "June 2019, 2nd session"
+   },
+   {
+    "q": "About acid-base balance:",
+    "options": [
+     "Its role is to keep plasma H+ within a set range",
+     "Its role is to keep plasma pH within a set range",
+     "A deviation can threaten life",
+     "It is regulated only by buffer systems",
+     "It is regulated by the liver and the kidney"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "The lungs and kidneys regulate it too.",
+     "It is regulated by the lungs and the kidneys."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Buffers act first, then the lungs, then the kidneys.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-acid-base/03.webp",
+      "lec": "Acid-base balance",
+      "n": 3
+     }
+    ],
+    "seen": "June 2018"
+   },
+   {
+    "q": "The bicarbonate and carbonic acid buffer system:",
+    "options": [
+     "Is the main buffer of the plasma",
+     "Is the most efficient buffer system",
+     "Acts immediately on changes in blood pH",
+     "Its efficiency lasts the longest",
+     "Its action allows ventilation to regulate it"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "It is limited over time, as its salt is used up. The kidneys give the most lasting correction.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "It is strong because of its high concentration, its pKa near body pH and its control by breathing. This follows the student copy.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-acid-base/09.webp",
+      "lec": "Acid-base balance",
+      "n": 9
+     }
+    ],
+    "seen": "June 2018"
+   },
+   {
+    "q": "A proton:",
+    "options": [
+     "Is the H+ ion",
+     "Is a hydrogen atom that has gained an electron",
+     "Is released by a base",
+     "Is accepted by an acid",
+     "Its concentration reflects acid-base balance"
+    ],
+    "answers": [
+     0,
+     4
+    ],
+    "notes": [
+     "",
+     "It is a hydrogen atom without its electron.",
+     "An acid releases it.",
+     "A base accepts it.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "An acid donates protons and a base accepts them.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-acid-base/04.webp",
+      "lec": "Acid-base balance",
+      "n": 4
+     }
+    ],
+    "seen": "Resit 2017-2018"
+   },
+   {
+    "q": "Buffer systems:",
+    "options": [
+     "Can be intracellular or extracellular",
+     "Make up for a lack of H+ or neutralise an excess",
+     "Keep plasma pH between 6.5 and 7.5",
+     "Are made of a strong acid and its salt",
+     "Their buffering power is stronger the further their pKa is from the pH"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "",
+     "",
+     "Plasma pH is kept at 7.37 to 7.43.",
+     "They are made of a weak acid and its salt.",
+     "It is stronger when the pKa is close to the pH."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "A buffer is an acid and base pair that absorbs excess H+ or offsets a deficit.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-acid-base/08.webp",
+      "lec": "Acid-base balance",
+      "n": 8
+     }
+    ],
+    "seen": "Resit 2017-2018"
+   },
+   {
+    "q": "The anion gap widens in:",
+    "options": [
+     "Diabetic ketoacidosis",
+     "Viral hepatitis",
+     "Aspirin poisoning",
+     "Prostate adenoma",
+     "Lactic acidosis"
+    ],
+    "answers": [
+     0,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "Hepatitis does not add unmeasured acids.",
+     "",
+     "Not a cause of acidosis.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This is the official key. Ketone bodies, salicylate and lactate are unmeasured anions.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-acid-base/24.webp",
+      "lec": "Acid-base balance",
+      "n": 24
+     }
+    ],
+    "seen": "May 2016, official key"
+   },
+   {
+    "q": "A 45-year-old woman: fasting glucose 3.6 g/L, urea 0.60 g/L, Na 145, K 6, HCO3 10, Cl 100 mEq/L, creatinine 30 mg/L. Her anion gap is:",
+    "options": [
+     "11 mmol/L",
+     "31 mmol/L",
+     "41 mmol/L",
+     "21 mmol/L",
+     "51 mmol/L"
+    ],
+    "answers": [
+     2
+    ],
+    "notes": [
+     "Check the sum, it gives 41.",
+     "Check the sum, it gives 41.",
+     "",
+     "Check the sum, it gives 41.",
+     "Check the sum, it gives 41."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "(145 plus 6) minus (100 plus 10) gives 41.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-acid-base/24.webp",
+      "lec": "Acid-base balance",
+      "n": 24
+     }
+    ],
+    "seen": "Resit 2015-2016"
+   },
+   {
+    "q": "Same patient. This anion gap points to:",
+    "options": [
+     "Aspirin poisoning",
+     "Lactic acidosis",
+     "Metabolic acidosis",
+     "Diabetic ketoacidosis",
+     "Metabolic alkalosis"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "notes": [
+     "Nothing in the history points to aspirin.",
+     "Lactate is not given, and the glucose points elsewhere.",
+     "",
+     "",
+     "Bicarbonate is low."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "A very high glucose with a large anion gap points to diabetic ketoacidosis.",
+    "seen": "Resit 2015-2016"
+   }
+  ]
+ },
+ {
+  "id": "biochem-bank-hormones",
+  "subject": "biochem",
+  "title": "Past exams 2016 to 2023: General hormone biology",
+  "year": "2016-2023",
+  "note": "None of this chapter is in this year's lectures, so treat it as extra practice. From a French bank of past exam questions, translated. Official keys exist for June 2023, June 2021, 2019 and May 2016.",
+  "keyBy": "part",
+  "links": [
+   {
+    "label": "Open the English version (PDF)",
+    "url": "https://drive.google.com/file/d/1mmaqg_DYsNGOrxhBtQh9mz7oc9Uxc7tj/view?usp=drivesdk"
+   },
+   {
+    "label": "Open the French original (PDF)",
+    "url": "https://drive.google.com/file/d/1nkwK0HxQWNWwnVGllz7faBixa6DzSsQW/view?usp=drivesdk"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Among the particular features of hormones:",
+    "options": [
+     "They are available in stock before they are secreted",
+     "Their secretion can follow a circadian rhythm",
+     "Their reserves are large",
+     "Their blood levels are in the nanomole or picomole range",
+     "They have a long lifespan"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "Their reserves are small.",
+     "",
+     "Their lifespan is short."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This is the official key.",
+    "seen": "May-June 2019, official key",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Signal transduction of a hormone by a cell:",
+    "options": [
+     "Means integrating a message that comes from outside the cell",
+     "Means amplifying a signal inside the cell",
+     "Happens after the hormone binds the extracellular part of its receptor",
+     "Needs a transmembrane receptor",
+     "Needs an intracellular receptor"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "",
+     "Amplification is a later step, not the definition.",
+     "",
+     "Some hormones use intracellular receptors.",
+     "Many hormones use membrane receptors."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This follows the student copy.",
+    "seen": "June 2019, 2nd session",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "The second messengers released after a hormone binds its receptor are:",
+    "options": [
+     "cAMP",
+     "IP3",
+     "DAG",
+     "Protein kinase",
+     "G protein"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "An effector activated by second messengers, not a messenger itself.",
+     "A transducer at the membrane, not a second messenger."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "cAMP, IP3 and DAG are the classic second messengers. The student copy circled cAMP and protein kinase.",
+    "seen": "June 2019, 2nd session",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Intracellular receptors:",
+    "options": [
+     "Can use second messengers",
+     "Act by turning ATP into cAMP",
+     "Need a G protein",
+     "Can change the synthetic activity of cells",
+     "Can control the expression of nuclear genes"
+    ],
+    "answers": [
+     3,
+     4
+    ],
+    "notes": [
+     "Second messengers belong to membrane receptors.",
+     "That is adenylate cyclase, linked to membrane receptors.",
+     "G proteins belong to membrane receptors.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Intracellular receptors act on genes. The student copy also ticked second messengers and G proteins, which belong to membrane receptors.",
+    "seen": "June 2019, 2nd session",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "The biological activity of a hormone depends on:",
+    "options": [
+     "Its biosynthesis and secretion",
+     "Its transport in the blood",
+     "How receptive the target tissue is",
+     "Its metabolism",
+     "An enzyme that must be present at the receptor"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "Not required for every hormone."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This follows the student copy. The highlighted grid marked only the first three, but metabolism also affects activity.",
+    "seen": "June 2018",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "The static test:",
+    "options": [
+     "Must take hormone kinetics into account",
+     "Needs a single sample for the hormone assay",
+     "Must be done under medical supervision",
+     "Is based on stimulating or suppressing a gland",
+     "Shows a gland that works moderately too much or too little"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "",
+     "",
+     "That applies to dynamic tests.",
+     "That is the principle of dynamic tests.",
+     "Dynamic tests show moderate excess or deficit."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This is the official key. A static test is a single measurement read against the hormone's rhythm.",
+    "seen": "June 2018",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Signal transduction by a cell:",
+    "options": [
+     "Is the integration of a message that comes from outside the cell",
+     "Is the birth of a message inside the cell",
+     "Needs a transmembrane receptor",
+     "Needs an intracellular receptor",
+     "Needs a hormone to bind the extracellular part of the receptor"
+    ],
+    "answers": [
+     0,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "Transduction handles a message coming from outside.",
+     "",
+     "Many hormones use membrane receptors instead.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This follows the student copy.",
+    "seen": "June 2018",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "The G protein, guanine nucleotide binding protein:",
+    "options": [
+     "Is an intracellular protein",
+     "Is made of two subunits",
+     "Is responsible for exchanging GDP for GTP",
+     "Is responsible for signal transduction",
+     "Activates cytoplasmic effectors"
+    ],
+    "answers": [
+     0,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "It has three subunits, alpha, beta and gamma.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This matches the official 2016 key for the same question.",
+    "seen": "Resit 2017-2018",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "The hormones secreted by the hypothalamus are:",
+    "options": [
+     "Corticotrophin, ACTH",
+     "Corticoliberin, CRH",
+     "Thyroliberin, TRH",
+     "Thyrotrophin, TSH",
+     "Follicle-stimulating hormone, FSH"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "A pituitary hormone.",
+     "",
+     "",
+     "A pituitary hormone.",
+     "A pituitary hormone."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The hypothalamus makes the liberins. The pituitary makes the stimulins.",
+    "seen": "Resit 2017-2018",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Plasma transport of hormones bound to a protein:",
+    "options": [
+     "Is their most frequent form of transport",
+     "Is done specifically by albumin",
+     "Is a reserve form",
+     "Is an active form",
+     "Can be affected by poor protein synthesis"
+    ],
+    "answers": [
+     0,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "Specific carriers exist, and albumin binds without specificity.",
+     "",
+     "Only the free form is active.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The bound form is the inactive reserve, and the free form acts.",
+    "seen": "Resit 2017-2018",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Plasma transport of hormones bound to a protein:",
+    "options": [
+     "Is their most frequent form of transport",
+     "Is done by albumin, without specificity",
+     "Is an active form",
+     "Is a reserve form",
+     "Can be affected by poor protein synthesis"
+    ],
+    "answers": [
+     0,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "Albumin is only one carrier among others, so this is debatable.",
+     "Only the free form is active.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The student copy left out the reserve form here but kept it in the same question in 2018, so the key here keeps it.",
+    "seen": "May 2017",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "The stimulins secreted by the pituitary are:",
+    "options": [
+     "Corticotrophin, ACTH",
+     "Thyroliberin, TRH",
+     "Gonadoliberin, GnRH",
+     "Luteinising hormone, LH",
+     "Follicle-stimulating hormone, FSH"
+    ],
+    "answers": [
+     0,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "A hypothalamic hormone.",
+     "A hypothalamic hormone.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "ACTH, TSH, LH and FSH are pituitary stimulins.",
+    "seen": "May 2017",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Dynamic hormone testing:",
+    "options": [
+     "Is indicated when static tests are abnormal and there are no clinical signs",
+     "Is often essential to find the level of the dysfunction",
+     "Shows a gland that works moderately too much or too little",
+     "Follows a strict protocol under medical supervision",
+     "Uses stimulation or suppression tests"
+    ],
+    "answers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "It is indicated when static results are borderline or clinical signs point to a problem.",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This follows the student copy.",
+    "seen": "May 2017",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Enzyme receptors:",
+    "options": [
+     "Have an enzymatic activity on the cytoplasmic side",
+     "Are mostly receptors with tyrosine kinase activity",
+     "When stimulated, they phosphorylate their own tyrosine residues",
+     "Their phosphorylation prevents signalling proteins from binding",
+     "The insulin receptor is an enzyme receptor"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "Phosphorylation creates docking sites for signalling proteins.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The insulin receptor is a tyrosine kinase receptor.",
+    "seen": "May 2017",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "About hormones:",
+    "options": [
+     "Their reserve form is large",
+     "Their blood level is generally in the nanomole or picomole range",
+     "They generally last several hours",
+     "They are carried mainly bound to a protein",
+     "Their receptors can sit at different levels of the cell"
+    ],
+    "answers": [
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "Their reserves are small.",
+     "",
+     "Their lifespan is generally short.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This is the official key.",
+    "seen": "May 2016, official key",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "The stimulins secreted by the pituitary are:",
+    "options": [
+     "TRH",
+     "ACTH",
+     "LH",
+     "TSH",
+     "FSH"
+    ],
+    "answers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "A hypothalamic hormone.",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This is the official key.",
+    "seen": "May 2016, official key",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "A hormone is:",
+    "options": [
+     "A chemical substance",
+     "Secreted by an endocrine gland",
+     "Secreted by an exocrine gland",
+     "Released into the blood",
+     "Released in response to a stimulus"
+    ],
+    "answers": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "Exocrine glands release into ducts, not the blood.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This follows the student copy.",
+    "seen": "Resit 2015-2016",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Hormones circulating bound to proteins:",
+    "options": [
+     "Are active",
+     "Are a reserve form",
+     "Are the most frequent",
+     "Are carried specifically by albumin",
+     "Their transport can be affected by poor protein synthesis"
+    ],
+    "answers": [
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "Only the free form is active.",
+     "",
+     "",
+     "Specific carriers exist as well.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The student copy left out the reserve form, which it kept in the same question in 2018.",
+    "seen": "Resit 2015-2016",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "The dynamic test:",
+    "options": [
+     "Must take hormone kinetics into account",
+     "Must be done under medical supervision",
+     "Its principle is stimulating or suppressing a gland",
+     "Shows a gland that works moderately too much or too little",
+     "Needs a single sample"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "That applies to static tests.",
+     "",
+     "",
+     "",
+     "It needs several samples over time."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This follows the student copy.",
+    "seen": "Resit 2015-2016",
+    "extra": "Not in this year's lectures"
+   }
+  ]
+ },
+ {
+  "id": "biochem-bank-enzymes",
+  "subject": "biochem",
+  "title": "Past exams 2016 to 2023: Clinical enzymology",
+  "year": "2016-2023",
+  "note": "This chapter is not a lecture this year, though some of it comes up in the hepatic and cardiac lectures. From a French bank of past exam questions, translated. Official keys exist for June 2023, June 2021, 2019 and May 2016.",
+  "keyBy": "part",
+  "links": [
+   {
+    "label": "Open the English version (PDF)",
+    "url": "https://drive.google.com/file/d/1mmaqg_DYsNGOrxhBtQh9mz7oc9Uxc7tj/view?usp=drivesdk"
+   },
+   {
+    "label": "Open the French original (PDF)",
+    "url": "https://drive.google.com/file/d/1nkwK0HxQWNWwnVGllz7faBixa6DzSsQW/view?usp=drivesdk"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Cell enzymes pass into the extracellular fluid through:",
+    "options": [
+     "Ion channels",
+     "Cell suffering",
+     "Membrane depolarisation",
+     "Ion pumps",
+     "Cell lysis"
+    ],
+    "answers": [
+     1,
+     4
+    ],
+    "notes": [
+     "Channels carry ions, not enzymes.",
+     "",
+     "Not a route for enzymes.",
+     "Pumps carry ions, not enzymes.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Enzymes leak out when membrane permeability rises or when the cell dies, as the hepatic lecture says for transaminases and LDH.",
+    "seen": "May 2017",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Enzymes that have isoenzymes:",
+    "options": [
+     "Creatine kinase",
+     "Gamma-glutamyl transferase, GGT",
+     "Alkaline phosphatases",
+     "Transaminases",
+     "Lactate dehydrogenase, LDH"
+    ],
+    "answers": [
+     0,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "GGT is not taught with isoenzymes.",
+     "",
+     "Transaminases are not taught with isoenzymes here.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "CK has the MB form of the heart, ALP has liver and bone forms, and LDH has 5 isoenzymes. This follows the student copy.",
+    "seen": "May 2017",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Tissue locations of alkaline phosphatases:",
+    "options": [
+     "Liver",
+     "Heart",
+     "Bone",
+     "Lung",
+     "Brain"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "",
+     "Not a main source of ALP.",
+     "",
+     "Not a main source of ALP.",
+     "Not a main source of ALP."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "ALP comes mainly from liver and bone, as the hepatic lecture says.",
+    "seen": "May 2017",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Diseases with a rise in LDH:",
+    "options": [
+     "Haemolytic anaemia",
+     "Brain damage",
+     "Myocardial infarction",
+     "Acute hepatitis",
+     "Nodular goitre"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "The expected causes are red cells, heart and liver.",
+     "",
+     "",
+     "Not a cause of LDH rise."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "LDH is in red cells, heart, kidneys, muscle and liver, so it is not specific.",
+    "seen": "May 2017",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Cellular locations of AST:",
+    "options": [
+     "Membrane",
+     "Microsomes",
+     "Lysosomes",
+     "Mitochondria",
+     "Cytoplasm"
+    ],
+    "answers": [
+     3,
+     4
+    ],
+    "notes": [
+     "AST is not a membrane enzyme.",
+     "AST is not in the microsomes.",
+     "AST is not in the lysosomes.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "AST has a cytoplasmic and a mitochondrial form.",
+    "seen": "Resit June 2017",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Enzymes with isoenzymes:",
+    "options": [
+     "Transaminases",
+     "Alkaline phosphatases",
+     "LDH",
+     "Creatine kinase",
+     "Gamma-GT"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "Transaminases are not taught with isoenzymes here.",
+     "",
+     "",
+     "",
+     "GGT is not taught with isoenzymes."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This follows the student copy, consistent with the same question in May 2017.",
+    "seen": "Resit June 2017",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Rise in ALP. Pick the TWO FALSE answers:",
+    "options": [
+     "Myocardial infarction",
+     "Osteomalacia",
+     "Rickets",
+     "Obstructive jaundice",
+     "Prostatitis"
+    ],
+    "answers": [
+     0,
+     4
+    ],
+    "notes": [
+     "",
+     "A real cause, bone disease.",
+     "A real cause, bone disease.",
+     "A real cause, cholestasis.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "ALP rises in cholestasis and in bone disease.",
+    "seen": "Resit June 2017",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Tissue locations of GGT. Pick the TWO correct answers:",
+    "options": [
+     "Bone",
+     "Liver",
+     "Pancreas",
+     "Bile ducts",
+     "Heart"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "Bone is a source of ALP, not GGT.",
+     "",
+     "The pancreas also has GGT, but the expected answer is liver and bile ducts.",
+     "",
+     "Not a source of GGT."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The circulating GGT comes from the liver, and it is 100 times more concentrated in bile than in serum.",
+    "seen": "Resit June 2017",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Rise in transaminases. Pick the FALSE answer:",
+    "options": [
+     "Prostate adenoma",
+     "Muscle damage",
+     "Obstructive jaundice",
+     "Viral hepatitis",
+     "Myocardial infarction"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "A real cause, AST rises.",
+     "A real cause, a moderate rise.",
+     "A real cause, a large rise.",
+     "A real cause, AST rises."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Transaminases rise in liver disease and, for AST, in heart and muscle damage.",
+    "seen": "Resit June 2017",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Tissue locations of alkaline phosphatases:",
+    "options": [
+     "Heart",
+     "Liver",
+     "Bone",
+     "Prostate",
+     "Lung"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "Not a main source of ALP.",
+     "",
+     "",
+     "The prostate makes acid phosphatase, not ALP.",
+     "Not a main source of ALP."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This is the official key.",
+    "seen": "May 2016, official key",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Diseases with a rise in creatine kinase:",
+    "options": [
+     "Acute hepatitis",
+     "Alcoholic cirrhosis",
+     "Bone metastasis",
+     "Myocardial infarction",
+     "Muscle damage"
+    ],
+    "answers": [
+     3,
+     4
+    ],
+    "notes": [
+     "A liver disease, CK is a muscle enzyme.",
+     "A liver disease, CK is a muscle enzyme.",
+     "Bone disease raises ALP, not CK.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This is the official key. CK is a muscle and heart enzyme.",
+    "seen": "May 2016, official key",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Methods for measuring enzymes:",
+    "options": [
+     "Colorimetry",
+     "Gas chromatography",
+     "Electrophoresis",
+     "A method using nucleotides",
+     "Liquid chromatography"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "notes": [
+     "",
+     "Not used to measure enzyme activity.",
+     "Used to separate isoenzymes, not to measure activity.",
+     "",
+     "Not used to measure enzyme activity."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This is the official key.",
+    "seen": "May 2016, official key",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Tissue locations of LDH:",
+    "options": [
+     "Heart",
+     "Liver",
+     "Bone",
+     "Muscle",
+     "Lung"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "Not one of the listed sources of LDH.",
+     "",
+     "LDH is found almost everywhere, so this is debatable."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The hepatic lecture lists myocardium, red cells, kidneys, muscle and liver. This follows the student copy.",
+    "seen": "Resit 2015-2016",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Diseases with a rise in transaminases:",
+    "options": [
+     "Obstructive jaundice",
+     "Duchenne muscular dystrophy",
+     "Viral hepatitis",
+     "Myocardial infarction",
+     "Prostate adenoma"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "Not a cause."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Transaminases rise in liver disease, and AST also rises in muscle and heart damage.",
+    "seen": "Resit 2015-2016",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Enzymes that explore cytolysis:",
+    "options": [
+     "LDH",
+     "Transaminases",
+     "Alkaline phosphatases",
+     "Creatine kinase",
+     "GGT"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "",
+     "",
+     "A marker of cholestasis.",
+     "A muscle and heart enzyme, not in the liver cytolysis tests.",
+     "A marker of cholestasis."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The hepatic lecture explores cytolysis with AST, ALT and LDH.",
+    "seen": "Resit 2015-2016",
+    "extra": "Not in this year's lectures"
+   }
+  ]
+ },
+ {
+  "id": "biochem-bank-markers",
+  "subject": "biochem",
+  "title": "Past exams 2016 to 2023: Tumour markers",
+  "year": "2016-2023",
+  "note": "None of this chapter is in this year's lectures, so treat it as extra practice. From a French bank of past exam questions, translated. Official keys exist for June 2023, June 2021, 2019 and May 2016.",
+  "keyBy": "part",
+  "links": [
+   {
+    "label": "Open the English version (PDF)",
+    "url": "https://drive.google.com/file/d/1mmaqg_DYsNGOrxhBtQh9mz7oc9Uxc7tj/view?usp=drivesdk"
+   },
+   {
+    "label": "Open the French original (PDF)",
+    "url": "https://drive.google.com/file/d/1nkwK0HxQWNWwnVGllz7faBixa6DzSsQW/view?usp=drivesdk"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Tumour markers:",
+    "options": [
+     "Are measured before surgery only",
+     "Are measured before and after surgery",
+     "Are essential for the diagnosis",
+     "Are useful for the prognosis",
+     "None of these"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "They are also measured afterwards, to follow the patient.",
+     "",
+     "They are not essential, the diagnosis rests on tissue examination.",
+     "",
+     "Two of the statements are correct."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The student copy also ticked the third option, which is wrong.",
+    "seen": "June 2022",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "About pancreatic cancer:",
+    "options": [
+     "Measuring Cyfra 21 is useful for the diagnosis",
+     "A large rise in CA 19-9 can point to pancreatic adenocarcinoma",
+     "Measuring PSA is essential for the diagnosis",
+     "It can cause diabetes to appear",
+     "Measuring NSE is essential for the diagnosis"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "Cyfra 21 is a lung cancer marker.",
+     "",
+     "PSA is a prostate marker.",
+     "",
+     "NSE is a marker of neuroendocrine tumours and neuroblastoma."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This follows the student copy.",
+    "seen": "June 2022",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Which tests are routine in the work-up of a testicular cancer?",
+    "options": [
+     "hCG",
+     "Alpha-fetoprotein, AFP",
+     "CA 19-9",
+     "LDH",
+     "TSH"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "A pancreatic marker.",
+     "",
+     "A thyroid test."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "hCG, AFP and LDH are the markers of germ cell tumours of the testis.",
+    "seen": "June 2022",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "A tumour marker is measured before any treatment because this first level:",
+    "options": [
+     "Is a reference value",
+     "Is essential to follow what happens next",
+     "Is not needed, since tumour markers are not measured in clinical biology",
+     "Is unreliable, since tumour markers are not specific",
+     "None of these"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "",
+     "",
+     "They are measured routinely.",
+     "Lack of specificity does not stop them being used to follow a patient.",
+     "Two of the statements are correct."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This is the official key.",
+    "seen": "June 2021, official key",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Measuring several tumour markers together is:",
+    "options": [
+     "Required in every type of cancer",
+     "Important at diagnosis to choose the most sensitive marker",
+     "Reliable for studying a metastasis of unknown origin",
+     "Needed to calculate the nadir",
+     "Essential to study the kinetic curve of the markers"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "Not required in every cancer. The official 2021 grid did tick it, but most keys leave it out.",
+     "",
+     "",
+     "The nadir is read on one marker followed over time.",
+     "The curve is drawn for one marker."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The official 2021 grid also ticked the first option, which is usually taught as false. The student copy for 2020 kept only the second and third.",
+    "seen": "June 2021, official key",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "A tumour marker is measured before any treatment because this first level:",
+    "options": [
+     "Is a reference value",
+     "Is essential to follow what happens next",
+     "Is not needed, since markers are not measured in clinical biology",
+     "Is unreliable, since markers are not specific",
+     "Allows a graph and the calculation of the half-life"
+    ],
+    "answers": [
+     0,
+     1,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "They are measured routinely.",
+     "Lack of specificity does not stop them being used to follow a patient.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The first level is the starting point for the curve and for the half-life after treatment.",
+    "seen": "July 2021",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Measuring a tumour marker for one patient in different laboratories is:",
+    "options": [
+     "A real problem, the patient should always be followed by the same laboratory",
+     "The same in every laboratory",
+     "Possible today thanks to standardisation",
+     "Required",
+     "None of these"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "Methods differ between laboratories.",
+     "The assays are not standardised.",
+     "It is not required.",
+     "The first statement is correct."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "As for troponins, results from different labs cannot be compared.",
+    "seen": "July 2020",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Decision threshold in cancer diagnosis. Pick the correct definitions:",
+    "options": [
+     "Specificity = true negatives divided by all the sick",
+     "Sensitivity = true positives divided by all the sick",
+     "Positive predictive value = true positives divided by all the positives",
+     "The threshold does not change with physiological factors such as age",
+     "The threshold changes with the clinical situation, diagnosis or prognosis"
+    ],
+    "answers": [
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "Specificity is calculated on the healthy subjects.",
+     "",
+     "",
+     "It does change with age and other physiological factors.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This is the official key.",
+    "seen": "May-June 2019, official key",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "The tumour marker CA 15-3 in breast cancer:",
+    "options": [
+     "Is not used for the diagnosis",
+     "Is indicated to detect recurrences",
+     "Its rise is specific to breast cancer",
+     "Is indicated to monitor treatment",
+     "Can rise in benign conditions"
+    ],
+    "answers": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "It is not specific.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This is the official key.",
+    "seen": "May-June 2019, official key",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "About the tumour marker CA 19-9:",
+    "options": [
+     "It is used to screen for pancreatic cancer",
+     "It is used to diagnose pancreatic cancer",
+     "It is used in the treatment of pancreatic cancer",
+     "Its specificity and sensitivity are high",
+     "It is used to follow pancreatic cancer"
+    ],
+    "answers": [
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "It is not a screening test.",
+     "",
+     "",
+     "They are not high.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The student copies disagree between years. This key follows the official key for CEA, which counts treatment and follow-up, plus diagnosis, which every copy ticked for CA 19-9.",
+    "seen": "June 2019, 2nd session",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "About the tumour marker CEA:",
+    "options": [
+     "It is used to screen for colon cancer",
+     "It is used to diagnose colon cancer",
+     "It is used in the treatment of colon cancer",
+     "It is used to follow colon cancer",
+     "Its specificity and sensitivity are high"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "notes": [
+     "It is not a screening test.",
+     "It is not used to make the diagnosis.",
+     "",
+     "",
+     "They are not high."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This matches the official 2016 key.",
+    "seen": "June 2019, 2nd session",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "About PSA:",
+    "options": [
+     "It is not secreted only by the epithelial cells of the prostate acini",
+     "It does not pass into the blood when its production rises",
+     "It is used to screen for prostate cancer",
+     "It is used to diagnose prostate cancer",
+     "In the blood of a healthy man, it is bound to proteins"
+    ],
+    "answers": [
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "The student copy counts it as made only by the prostate.",
+     "It does pass into the blood, which is why it is measured.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This follows the student copy.",
+    "seen": "June 2018",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Decision threshold. Pick the correct definitions:",
+    "options": [
+     "Specificity = true negatives divided by all the sick",
+     "Sensitivity = true positives divided by all the healthy",
+     "PPV = true positives divided by all the positives",
+     "NPV = true negatives divided by all the negatives",
+     "Sensitivity = true positives divided by all the sick"
+    ],
+    "answers": [
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "Specificity uses the healthy subjects.",
+     "Sensitivity uses the sick subjects.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This matches the official 2016 key.",
+    "seen": "June 2018",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Uses of a tumour marker:",
+    "options": [
+     "A very high level can be part of the first diagnosis of a cancer",
+     "It can show whether treatment is working",
+     "Beta-hCG is useful as a tumour marker",
+     "A very high CEA can be seen in adults without any malignant tumour",
+     "A normal level rules out cancer"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "A normal level never rules out cancer."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This matches the official 2016 key.",
+    "seen": "June 2018",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Correct uses of CA 15-3:",
+    "options": [
+     "Diagnosis of breast cancer",
+     "It is not used to screen for breast cancer",
+     "Its rise is specific to breast and ovarian cancer",
+     "Detecting recurrences and monitoring treatment of breast cancer",
+     "The most specific serum marker of breast cancer"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "It is not used for the diagnosis.",
+     "",
+     "It is not specific.",
+     "",
+     "It is not specific."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This follows the student copy.",
+    "seen": "Resit 2017-2018",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Decision threshold. Pick the correct definitions:",
+    "options": [
+     "Specificity = true negatives divided by all the sick",
+     "Sensitivity = true positives divided by all the sick",
+     "PPV = true positives divided by all the positives",
+     "The threshold changes with physiological factors such as age",
+     "The threshold does not change with the clinical situation"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "Specificity uses the healthy subjects.",
+     "",
+     "",
+     "",
+     "It does change with the clinical situation."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This follows the student copy.",
+    "seen": "Resit 2017-2018",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Tumour marker. Correct statements:",
+    "options": [
+     "A very high level can be part of the first diagnosis",
+     "A normal level rules out cancer",
+     "It can show whether treatment is working",
+     "Beta-hCG is not useful",
+     "A very high CEA can be seen without any malignant tumour"
+    ],
+    "answers": [
+     0,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "A normal level never rules out cancer.",
+     "",
+     "Beta-hCG is a useful tumour marker.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This follows the student copy, consistent with the official 2016 key.",
+    "seen": "May 2017",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Correct uses of CA 15-3:",
+    "options": [
+     "It is not used to diagnose breast cancer",
+     "It is used to screen for breast cancer",
+     "Its rise is specific to breast and ovary",
+     "Detecting recurrences and monitoring treatment",
+     "The most specific marker of breast cancer"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "notes": [
+     "",
+     "It is not a screening test.",
+     "It is not specific.",
+     "",
+     "It is not specific."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This follows the student copy.",
+    "seen": "Resit June 2017",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Decision threshold. Pick the correct definitions:",
+    "options": [
+     "Sensitivity = true positives divided by all the sick",
+     "Specificity = true negatives divided by all the sick",
+     "PPV = true positives divided by all the positives",
+     "The threshold does not change with physiological factors such as age",
+     "The threshold changes with the clinical situation"
+    ],
+    "answers": [
+     0,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "Specificity uses the healthy subjects.",
+     "",
+     "It does change with age.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This follows the student copy, consistent with the official 2019 key.",
+    "seen": "Resit June 2017",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Uses of CA 15-3:",
+    "options": [
+     "It is not used to diagnose breast cancer",
+     "It is used to screen for breast cancer",
+     "Its rise is specific neither to breast nor to ovary",
+     "Detecting recurrences and monitoring treatment",
+     "It is not the most specific marker of breast cancer"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "It is not a screening test.",
+     "",
+     "",
+     "Also arguably true as worded, but the official grid left it out."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This is the official key.",
+    "seen": "May 2016, official key",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Uses of a tumour marker:",
+    "options": [
+     "Part of the first diagnosis when it is high",
+     "It cannot show whether treatment is working",
+     "It would help locate the tumour and predict its spread",
+     "It cannot assess how well treatment works",
+     "A normal level rules out cancer"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "",
+     "It can.",
+     "",
+     "It can.",
+     "A normal level never rules out cancer."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This follows the student copy.",
+    "seen": "Resit 2015-2016",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "Decision threshold. Pick the correct definitions:",
+    "options": [
+     "Specificity = true negatives divided by all the sick",
+     "Sensitivity = true positives divided by all the healthy",
+     "The threshold does not change with the assay technique",
+     "The threshold changes with physiological factors such as age",
+     "The threshold does not change with the clinical situation"
+    ],
+    "answers": [
+     3
+    ],
+    "notes": [
+     "Specificity uses the healthy subjects.",
+     "Sensitivity uses the sick subjects.",
+     "It does change with the technique.",
+     "",
+     "It does change with the clinical situation."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This follows the student copy.",
+    "seen": "Resit 2015-2016",
+    "extra": "Not in this year's lectures"
+   },
+   {
+    "q": "CA 19-9 is used in:",
+    "options": [
+     "Screening for pancreatic cancer",
+     "Diagnosis of pancreatic cancer",
+     "Treatment of pancreatic cancer",
+     "Follow-up of pancreatic cancer",
+     "Its specificity and sensitivity are high"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "It is not a screening test.",
+     "",
+     "",
+     "",
+     "They are not high."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The student copy kept diagnosis and follow-up only. This key adds treatment, to match the official key for CEA.",
+    "seen": "Resit 2015-2016",
+    "extra": "Not in this year's lectures"
    }
   ]
  },

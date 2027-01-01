@@ -43999,6 +43999,55 @@ SINA.papers = SINA.papers.concat([
      }
     ],
     "seen": "May 2016"
+   },
+   {
+    "q": "Collecting 24-hour urine:",
+    "options": [
+     "Is an easy sample to take",
+     "Takes day and night variations into account",
+     "Means emptying the bladder at a set time and discarding that urine, then collecting every void until the same time the next day",
+     "Means collecting the urine at a set time, then every void until the same time the next day",
+     "Is a sample that needs a hospital stay"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "It is a demanding collection, and incomplete collections are the main source of error.",
+     "",
+     "",
+     "The first void belongs to the day before, so it is discarded.",
+     "It is usually done at home."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The student copy circled the third and fifth options. The collection is usually done at home, and it does cover day and night variations, so the key here keeps the second and third options.",
+    "seen": "June 2022"
+   },
+   {
+    "q": "A 70-year-old man with hypertension has been on diuretics for 6 months. Potassium is ordered. The nurse takes the sample at his home at the end of the day and drops it at the laboratory the next day. Na 130 mmol/L, normal 135 to 145. K 6.7 mmol/L, normal 3.5 to 5.5. Urea 11.8 mmol/L, normal 3 to 7.5. On the basis of these results, his doctor should:",
+    "options": [
+     "Admit him as an emergency",
+     "Treat his electrolyte disorder",
+     "Treat his acute dehydration",
+     "Prescribe a new sample",
+     "Treat his Addison's disease"
+    ],
+    "answers": [
+     3
+    ],
+    "notes": [
+     "The result is probably false, so nothing urgent is justified yet.",
+     "The result must be confirmed first.",
+     "Nothing points to acute dehydration.",
+     "",
+     "Nothing points to Addison's disease, and the result is not reliable."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "A sample left until the next day lets potassium leak out of the red cells, giving a false hyperkalaemia. The test must be repeated with a sample sent quickly to the laboratory.",
+    "seen": "June 2019, 2nd session"
    }
   ]
  },
@@ -45343,6 +45392,73 @@ SINA.papers = SINA.papers.concat([
      }
     ],
     "seen": "May 2017"
+   },
+   {
+    "q": "A 25-year-old woman comes for fatigue that began 4 months after giving birth. Her mother is followed for Hashimoto's thyroiditis. The examination is normal apart from slight weight loss. Ultrasensitive TSH below 0.02 mU/L, normal 0.4 to 4. Free T4 22 pg/mL, normal 6.5 to 20. What are your diagnostic hypotheses?",
+    "options": [
+     "Graves' disease",
+     "Postpartum thyroiditis",
+     "Lab changes from postpartum depression",
+     "De Quervain's subacute thyroiditis",
+     "Hashimoto's thyroiditis"
+    ],
+    "answers": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "Suppressed TSH with high free T4 is true hyperthyroidism, not a side effect of depression.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Low TSH with high free T4 is peripheral hyperthyroidism. After a birth, with a family history of autoimmunity, Graves' disease and the thyroiditis forms, which can start with a toxic phase, all fit. This follows the student copy.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/36.webp",
+      "lec": "Thyroid hormones",
+      "n": 36
+     }
+    ],
+    "seen": "June 2019, 2nd session"
+   },
+   {
+    "q": "Same patient. Which tests can help tell these causes apart?",
+    "options": [
+     "Scintigraphy",
+     "Anti-thyroperoxidase antibodies",
+     "Anti-TSH receptor antibodies",
+     "Anti-thyroglobulin antibodies",
+     "24-hour urine iodine"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "Less useful to separate these causes.",
+     "Not used to separate these causes."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Anti-TSH receptor antibodies point to Graves' disease and anti-TPO antibodies to Hashimoto's or postpartum thyroiditis. Scintigraphy shows high uptake in Graves' disease and low uptake in thyroiditis. This follows the student copy.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-thyroid/36.webp",
+      "lec": "Thyroid hormones",
+      "n": 36
+     }
+    ],
+    "seen": "June 2019, 2nd session"
    }
   ]
  },
@@ -47727,6 +47843,38 @@ SINA.papers = SINA.papers.concat([
      }
     ],
     "seen": "May 2016"
+   },
+   {
+    "q": "Catecholamine breakdown:",
+    "options": [
+     "Is done mainly by MAO",
+     "Is done in a minority of cases by COMT",
+     "COMT acts mainly on circulating adrenaline and noradrenaline",
+     "Produces mainly VMA in 24-hour urine",
+     "Produces mainly MHPG in 24-hour urine"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "notes": [
+     "MAO acts in 20% of cases.",
+     "COMT acts in 70% of cases.",
+     "",
+     "",
+     "MHPG is a very small share."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "COMT methylates circulating catecholamines into metanephrines, and MAO breaks down noradrenaline in nerve endings. VMA makes up 80% of the urinary products. The student copy ticked the fourth and fifth options, but the lecture gives very little MHPG.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-adrenal-medulla/15.webp",
+      "lec": "Adrenal medulla hormones",
+      "n": 15
+     }
+    ],
+    "seen": "June 2019, 2nd session"
    }
   ]
  },
@@ -49226,6 +49374,4981 @@ SINA.papers = SINA.papers.concat([
     "hint": "1 or more correct answers",
     "why": "Type 1 is autoimmune destruction of beta cells, mostly in children, treated with insulin. Diabetes types are not in this year's lecture.",
     "extra": "Not in this year's lectures",
+    "seen": "Resit 2015-2016"
+   }
+  ]
+ },
+ {
+  "id": "biochem-bank-cardiac",
+  "subject": "biochem",
+  "title": "Past exams 2016 to 2023: Cardiac exploration",
+  "year": "2016-2023",
+  "note": "From a French bank of past exam questions, translated. The session is shown on each question. Official keys exist for June 2023, June 2021, 2019 and May 2016. The other answers were checked against this year's slides, and the explanation says when a key is uncertain.",
+  "keyBy": "part",
+  "links": [
+   {
+    "label": "Open the English version (PDF)",
+    "url": "https://drive.google.com/file/d/1SwfNXDutgoysCYmqDnC04m9gZ4B9NuK1/view?usp=drivesdk"
+   },
+   {
+    "label": "Open the French original (PDF)",
+    "url": "https://drive.google.com/file/d/1nkwK0HxQWNWwnVGllz7faBixa6DzSsQW/view?usp=drivesdk"
+   }
+  ],
+  "questions": [
+   {
+    "q": "The most sensitive and specific marker for the biological diagnosis of myocardial infarction is:",
+    "options": [
+     "Aspartate aminotransferase, ASAT",
+     "Troponin",
+     "B-type natriuretic peptide, BNP",
+     "N-terminal pro-B-type natriuretic peptide, NT-proBNP",
+     "Ultrasensitive C-reactive protein, CRPus"
+    ],
+    "answers": [
+     1
+    ],
+    "notes": [
+     "An old marker, not specific to the heart.",
+     "",
+     "A marker of chronic heart failure.",
+     "A marker of chronic heart failure.",
+     "A marker of cardiovascular risk, not of infarction."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Troponins are now required for the diagnosis of myocardial infarction because they are far more specific than the old markers.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/04.webp",
+      "lec": "Cardiac exploration",
+      "n": 4
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "The markers of chronic heart failure are:",
+    "options": [
+     "Troponin",
+     "Myoglobin",
+     "Creatine kinase MB, CK-MB",
+     "B-type natriuretic peptide, BNP",
+     "N-terminal fragment of BNP, NT-proBNP"
+    ],
+    "answers": [
+     3,
+     4
+    ],
+    "notes": [
+     "The marker of acute coronary syndrome.",
+     "An old, non-specific marker of infarction.",
+     "An old, non-specific marker of infarction.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "BNP and NT-proBNP diagnose chronic heart failure and have the same diagnostic value.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/09.webp",
+      "lec": "Cardiac exploration",
+      "n": 9
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "Regarding natriuretic peptides:",
+    "options": [
+     "They are mainly secreted by the kidney",
+     "They rise in heart failure",
+     "NT-proBNP measurement is affected in patients with renal failure",
+     "BNP measurement has more constraints than NT-proBNP measurement",
+     "BNP results are comparable between laboratories"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "They are mainly secreted by cardiomyocytes.",
+     "",
+     "",
+     "",
+     "Follow-up must stay with the same peptide in the same laboratory."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "NT-proBNP is more stable, so it is more practical, but renal failure distorts it, and then BNP is measured instead.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/10.webp",
+      "lec": "Cardiac exploration",
+      "n": 10
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "The risk factor for coronary disease can be assessed by measuring:",
+    "options": [
+     "Ultrasensitive C-reactive protein, CRPus",
+     "C-reactive protein, CRP",
+     "Troponins",
+     "Creatine kinase MB, CK-MB",
+     "B-type natriuretic peptide, BNP"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "A standard CRP test cannot measure the low concentrations that matter here.",
+     "Markers of acute coronary syndrome.",
+     "An old marker of infarction.",
+     "A marker of heart failure."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Only the ultrasensitive test measures the low, persistent CRP levels that signal cardiovascular risk.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/12.webp",
+      "lec": "Cardiac exploration",
+      "n": 12
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "The markers secreted by heart cells in hypervolaemia are:",
+    "options": [
+     "BNP",
+     "NT-proBNP",
+     "Aspartate aminotransferase, ASAT",
+     "Ultrasensitive CRP",
+     "Ultrasensitive troponin"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "",
+     "",
+     "Released by damaged cells, not in response to fluid overload.",
+     "Made by the liver in inflammation.",
+     "Released when myocytes are damaged."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Cardiomyocytes release BNP and NT-proBNP when they are stretched by fluid overload.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/09.webp",
+      "lec": "Cardiac exploration",
+      "n": 9
+     }
+    ],
+    "seen": "June 2022"
+   },
+   {
+    "q": "The marker that predicts the risk of coronary disease is:",
+    "options": [
+     "BNP",
+     "NT-proBNP",
+     "Aspartate aminotransferase, ASAT",
+     "Ultrasensitive CRP",
+     "Ultrasensitive troponin"
+    ],
+    "answers": [
+     3
+    ],
+    "notes": [
+     "A marker of heart failure.",
+     "A marker of heart failure.",
+     "An old marker of infarction.",
+     "",
+     "A marker of acute coronary syndrome."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "A low CRP that persists after inflammation has settled signals cardiovascular risk, and only the ultrasensitive test measures it.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/12.webp",
+      "lec": "Cardiac exploration",
+      "n": 12
+     }
+    ],
+    "seen": "June 2022"
+   },
+   {
+    "q": "The marker whose measurement can be distorted in renal failure is:",
+    "options": [
+     "BNP",
+     "NT-proBNP",
+     "Aspartate aminotransferase, ASAT",
+     "Ultrasensitive CRP",
+     "Ultrasensitive troponin"
+    ],
+    "answers": [
+     1
+    ],
+    "notes": [
+     "BNP is the one to measure when the patient has renal failure.",
+     "",
+     "Not distorted by renal failure in the lecture.",
+     "Not distorted by renal failure in the lecture.",
+     "Not distorted by renal failure in the lecture."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The NT-proBNP assay has analytical interferences in renal failure, so BNP is measured in these patients.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/10.webp",
+      "lec": "Cardiac exploration",
+      "n": 10
+     }
+    ],
+    "seen": "June 2022"
+   },
+   {
+    "q": "The markers whose concentration becomes abnormal in acute coronary syndrome with myocardial necrosis are:",
+    "options": [
+     "Calcitonin",
+     "Troponin",
+     "Aspartate aminotransferase, ASAT",
+     "Myoglobin",
+     "CK-MB"
+    ],
+    "answers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "A thyroid hormone, unrelated to the heart.",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Troponin rises, and so do the old markers: myoglobin, CPK, CK-MB, ASAT and LDH. The old ones are not specific, so troponin is the one used for the diagnosis.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/05.webp",
+      "lec": "Cardiac exploration",
+      "n": 5
+     }
+    ],
+    "seen": "June 2022"
+   },
+   {
+    "q": "B-type natriuretic peptides:",
+    "options": [
+     "Are cleavage products of a precursor called NT-proBNP",
+     "Come in two types, proBNP and BNP",
+     "Are mainly secreted by cardiomyocytes",
+     "Are secreted in fluid overload",
+     "Rise in heart failure"
+    ],
+    "answers": [
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "The precursor is proBNP. NT-proBNP is one of its two cleavage products.",
+     "The two measured peptides are BNP and NT-proBNP.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "ProBNP is cleaved into BNP and NT-proBNP, mainly in cardiomyocytes, when the heart is under fluid overload.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/09.webp",
+      "lec": "Cardiac exploration",
+      "n": 9
+     }
+    ],
+    "seen": "June 2021, official key"
+   },
+   {
+    "q": "The most sensitive biological marker for the diagnosis of myocardial infarction is:",
+    "options": [
+     "Aspartate aminotransferase, ASAT",
+     "Troponin",
+     "BNP",
+     "NT-proBNP",
+     "Ultrasensitive CRP"
+    ],
+    "answers": [
+     1
+    ],
+    "notes": [
+     "An old, non-specific marker.",
+     "",
+     "A marker of heart failure.",
+     "A marker of heart failure.",
+     "A marker of cardiovascular risk."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Troponin is the marker required for the diagnosis of myocardial infarction.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/04.webp",
+      "lec": "Cardiac exploration",
+      "n": 4
+     }
+    ],
+    "seen": "June 2021, official key"
+   },
+   {
+    "q": "Troponins:",
+    "options": [
+     "Are structural proteins that regulate muscle activity",
+     "Rise in the blood in acute coronary syndrome",
+     "Fall in some heart diseases",
+     "Fall during chemotherapy",
+     "Changing the assay technique during a patient's follow-up is not advised"
+    ],
+    "answers": [
+     0,
+     1,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "Other heart diseases such as pericarditis make troponin rise, not fall.",
+     "Chemotherapy toxicity makes troponin rise.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Troponin assays are not standardised, so a patient is followed in the same laboratory with the same test.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/07.webp",
+      "lec": "Cardiac exploration",
+      "n": 7
+     }
+    ],
+    "seen": "July 2021"
+   },
+   {
+    "q": "The markers of chronic heart failure are:",
+    "options": [
+     "Troponin",
+     "Myoglobin",
+     "CK-MB",
+     "BNP",
+     "NT-proBNP"
+    ],
+    "answers": [
+     3,
+     4
+    ],
+    "notes": [
+     "The marker of acute coronary syndrome.",
+     "An old marker of infarction.",
+     "An old marker of infarction.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "BNP and NT-proBNP are the markers of chronic heart failure.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/09.webp",
+      "lec": "Cardiac exploration",
+      "n": 9
+     }
+    ],
+    "seen": "July 2021"
+   },
+   {
+    "q": "The most sensitive marker in the diagnosis of acute coronary syndrome is:",
+    "options": [
+     "Aspartate aminotransferase, ASAT",
+     "Troponin",
+     "BNP",
+     "NT-proBNP",
+     "Ultrasensitive CRP"
+    ],
+    "answers": [
+     1
+    ],
+    "notes": [
+     "An old, non-specific marker.",
+     "",
+     "A marker of heart failure.",
+     "A marker of heart failure.",
+     "A marker of cardiovascular risk."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Troponin is the marker of acute coronary syndrome, and the hypersensitive test detects it early.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/04.webp",
+      "lec": "Cardiac exploration",
+      "n": 4
+     }
+    ],
+    "seen": "July 2020"
+   },
+   {
+    "q": "B-type natriuretic peptides:",
+    "options": [
+     "Are cleavage products of a precursor called NT-proBNP",
+     "Come in two types, proBNP and BNP",
+     "Are mainly secreted by cardiomyocytes",
+     "Are secreted in fluid overload",
+     "Rise only in heart failure"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "notes": [
+     "The precursor is proBNP.",
+     "The two measured peptides are BNP and NT-proBNP.",
+     "",
+     "",
+     "They also rise in pulmonary or renal failure, cirrhosis and endocrine diseases."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Watch the word only: natriuretic peptides also rise in diseases of other organs.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/09.webp",
+      "lec": "Cardiac exploration",
+      "n": 9
+     }
+    ],
+    "seen": "July 2020"
+   },
+   {
+    "q": "C-reactive protein, CRP:",
+    "options": [
+     "Is an acute-phase protein of inflammation",
+     "Is produced mainly by the heart",
+     "Rises from the 6th hour after an injury",
+     "Its ultrasensitive measurement is a prognostic marker of coronary disease",
+     "An ultrasensitive CRP that stays high after inflammation has settled means a low cardiovascular risk"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "It is produced mainly by the liver, in response to interleukin-6.",
+     "",
+     "",
+     "A persistent low-grade rise means a cardiovascular risk."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "CRP rises 6 to 7 hours after the start of inflammation, peaks at 48 to 72 hours and is back to normal after a week.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/11.webp",
+      "lec": "Cardiac exploration",
+      "n": 11
+     }
+    ],
+    "seen": "July 2020"
+   },
+   {
+    "q": "C-reactive protein, CRP:",
+    "options": [
+     "Is an acute-phase protein of inflammation",
+     "Is produced mainly by the heart in response to cytokines",
+     "Rises from the 6th hour after an injury",
+     "Its ultrasensitive measurement is a prognostic marker of coronary disease",
+     "Its result is read as a high cardiovascular risk during an inflammatory reaction"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "It is produced by the liver.",
+     "",
+     "",
+     "It is read as a cardiovascular risk only once the inflammatory reaction has settled."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "During inflammation CRP rises for that reason. Only a low concentration that persists afterwards signals cardiovascular risk. The student copy also ticked the last option, which the lecture does not support.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/11.webp",
+      "lec": "Cardiac exploration",
+      "n": 11
+     }
+    ],
+    "seen": "June 2019, 2nd session"
+   },
+   {
+    "q": "The most sensitive markers of chronic heart failure are:",
+    "options": [
+     "BNP",
+     "NT-proBNP",
+     "Troponin",
+     "CK-MB",
+     "Aspartate aminotransferase, ASAT"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "",
+     "",
+     "The marker of acute coronary syndrome.",
+     "An old marker of infarction.",
+     "An old marker of infarction."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "BNP and NT-proBNP are the markers of chronic heart failure.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/09.webp",
+      "lec": "Cardiac exploration",
+      "n": 9
+     }
+    ],
+    "seen": "June 2018"
+   },
+   {
+    "q": "Troponin:",
+    "options": [
+     "Is a structural protein of the contractile system of myocytes",
+     "Is made of three subunits, T, C and I",
+     "Its rise can be seen from the first hour after chest pain",
+     "Can rise in myocarditis",
+     "Following it in the same laboratory is advised"
+    ],
+    "answers": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "The lecture gives 2 hours with the hypersensitive test and 4 hours with the standard one.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Troponin rises in acute coronary syndrome and in non-ischaemic damage such as myocarditis, drug toxicity or chemotherapy. Beyond the course: the newest high-sensitivity tests can often show a rise within the first hour.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/07.webp",
+      "lec": "Cardiac exploration",
+      "n": 7
+     }
+    ],
+    "seen": "June 2018"
+   },
+   {
+    "q": "The molecule whose measurement is indicated in the primary prevention of cardiovascular disease is:",
+    "options": [
+     "Ultrasensitive CRP",
+     "BNP",
+     "Aspartate aminotransferase, ASAT",
+     "Myoglobin",
+     "Total CPK"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "A marker of heart failure.",
+     "An old marker of infarction.",
+     "An old marker of infarction.",
+     "An old marker of infarction."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Ultrasensitive CRP is useful in the primary prevention of cardiovascular disease.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/12.webp",
+      "lec": "Cardiac exploration",
+      "n": 12
+     }
+    ],
+    "seen": "Resit 2017-2018"
+   },
+   {
+    "q": "Natriuretic peptides, BNP and NT-proBNP:",
+    "options": [
+     "Rise in acute coronary syndrome",
+     "Are cleavage products of the precursor proBNP",
+     "Act against the renin-angiotensin-aldosterone system",
+     "Are proportional to body mass index",
+     "Following the same peptide in a given patient is advised"
+    ],
+    "answers": [
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "They are markers of heart failure. Troponin is the marker of acute coronary syndrome.",
+     "",
+     "",
+     "They are inversely proportional to body mass index and lower in overweight people.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "They are diuretic, natriuretic and vasodilator, which opposes the renin-angiotensin-aldosterone system. Beyond the course: strictly, only BNP is active, NT-proBNP has no action of its own.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-cardiac/09.webp",
+      "lec": "Cardiac exploration",
+      "n": 9
+     }
+    ],
+    "seen": "Resit 2017-2018"
+   }
+  ]
+ },
+ {
+  "id": "biochem-bank-hepatic",
+  "subject": "biochem",
+  "title": "Past exams 2016 to 2023: Hepatic exploration",
+  "year": "2016-2023",
+  "note": "From a French bank of past exam questions, translated. The session is shown on each question. Official keys exist for June 2023, June 2021, 2019 and May 2016. The other answers were checked against this year's slides, and the explanation says when a key is uncertain.",
+  "keyBy": "part",
+  "links": [
+   {
+    "label": "Open the English version (PDF)",
+    "url": "https://drive.google.com/file/d/1SwfNXDutgoysCYmqDnC04m9gZ4B9NuK1/view?usp=drivesdk"
+   },
+   {
+    "label": "Open the French original (PDF)",
+    "url": "https://drive.google.com/file/d/1nkwK0HxQWNWwnVGllz7faBixa6DzSsQW/view?usp=drivesdk"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Ammonium, NH4+, circulating in the blood:",
+    "options": [
+     "Is produced by most cells",
+     "Comes from carbohydrate metabolism",
+     "Can be toxic to the body",
+     "Is metabolised and eliminated only by the liver",
+     "Falls in the blood in liver failure"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "It comes from protein breakdown, and partly from gut bacteria acting on dietary protein.",
+     "",
+     "",
+     "It rises, because failing liver cells can no longer turn it into urea."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Ammonium comes from protein catabolism in most cells. It is toxic to the brain and is eliminated only by the liver, as urea, through the urea cycle.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/40.webp",
+      "lec": "Hepatic exploration",
+      "n": 40
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "Cholestasis syndrome is characterised by a rise in serum:",
+    "options": [
+     "Glucose",
+     "Total proteins",
+     "Alkaline phosphatases, ALP",
+     "Calcium",
+     "Gamma-glutamyl transferases, GGT"
+    ],
+    "answers": [
+     2,
+     4
+    ],
+    "notes": [
+     "Not a marker of cholestasis.",
+     "Not a marker of cholestasis.",
+     "",
+     "Not a marker of cholestasis.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Cholestasis is explored with ALP, GGT and bilirubin.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/29.webp",
+      "lec": "Hepatic exploration",
+      "n": 29
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "Alanine aminotransferase, ALT:",
+    "options": [
+     "Is a routine indicator of kidney damage",
+     "Is more liver-specific than aspartate aminotransferase, AST",
+     "Its blood level can rise with some medicines",
+     "Its blood level is proportional to the degree of cell lysis",
+     "Its blood level rises more in chronic than in acute hepatitis"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "It is an indicator of liver damage.",
+     "",
+     "",
+     "",
+     "Rises are large in acute hepatitis and moderate in chronic hepatitis."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Transaminases reach the blood when hepatocytes lyse, so their level reflects the degree of cytolysis. Alcohol and some drugs raise them too.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/20.webp",
+      "lec": "Hepatic exploration",
+      "n": 20
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "Among the functions of the liver:",
+    "options": [
+     "Metabolism of energy molecules",
+     "Protein synthesis",
+     "Clearing molecules that are toxic to the body",
+     "Bile secretion",
+     "Insulin synthesis"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "Insulin is made by the beta cells of the pancreas."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The liver handles intermediate metabolism, synthesises molecules, purifies and detoxifies the body, and synthesises and excretes bile.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/09.webp",
+      "lec": "Hepatic exploration",
+      "n": 9
+     },
+     {
+      "src": "files/slides/biochem-hepatic/10.webp",
+      "lec": "Hepatic exploration",
+      "n": 10
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "Among the functions of the liver:",
+    "options": [
+     "Metabolism of energy molecules",
+     "Synthesis of various proteins",
+     "Synthesis of bile",
+     "Detoxification",
+     "Insulin secretion"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "Insulin is made by the pancreas."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The liver synthesises albumin, transport proteins and clotting factors, among its other functions. The student copy left out protein synthesis, which the lecture lists.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/11.webp",
+      "lec": "Hepatic exploration",
+      "n": 11
+     },
+     {
+      "src": "files/slides/biochem-hepatic/09.webp",
+      "lec": "Hepatic exploration",
+      "n": 9
+     }
+    ],
+    "seen": "June 2022"
+   },
+   {
+    "q": "The enzymes released into the blood when liver cells lyse are:",
+    "options": [
+     "Aspartate aminotransferase, AST",
+     "Alanine aminotransferase, ALT",
+     "Bilirubin",
+     "Alkaline phosphatases, ALP",
+     "Gamma-glutamyl transferase, GGT"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "",
+     "",
+     "Bilirubin is a pigment, not an enzyme.",
+     "A marker of cholestasis.",
+     "A marker of cholestasis."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Cytolysis is explored with AST, ALT and LDH.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/20.webp",
+      "lec": "Hepatic exploration",
+      "n": 20
+     }
+    ],
+    "seen": "June 2022"
+   },
+   {
+    "q": "Among the functions of the liver:",
+    "options": [
+     "Basic metabolism",
+     "Protein synthesis",
+     "Clearing toxic molecules",
+     "Bile secretion",
+     "Insulin synthesis"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "Insulin is made by the pancreas."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Metabolism, synthesis, detoxification and bile are the four main functions of the liver.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/09.webp",
+      "lec": "Hepatic exploration",
+      "n": 9
+     }
+    ],
+    "seen": "June 2021, official key"
+   },
+   {
+    "q": "Alanine aminotransferase, ALT:",
+    "options": [
+     "Is a routine indicator of kidney damage",
+     "Is more liver-specific than AST",
+     "Has two locations in the cell, cytoplasmic and mitochondrial",
+     "Its blood level is used to assess the degree of liver cell lysis",
+     "Its blood level can be falsely low after haemolysis"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "It indicates liver damage.",
+     "",
+     "The cytoplasmic and mitochondrial locations belong to AST. ALT is cytoplasmic.",
+     "",
+     "Haemolysis gives falsely high results, because red cells hold about 20 times the plasma AST."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "ALT is the more liver-specific transaminase, and its level reflects how many hepatocytes have lysed.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/20.webp",
+      "lec": "Hepatic exploration",
+      "n": 20
+     }
+    ],
+    "seen": "June 2021, official key"
+   },
+   {
+    "q": "Cholestasis syndrome is characterised by a rise in serum:",
+    "options": [
+     "Fat-soluble vitamins A, D, E and K",
+     "Free bilirubin",
+     "Cholesterol",
+     "Triglycerides",
+     "Alkaline phosphatases"
+    ],
+    "answers": [
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "They fall, because they are malabsorbed without bile.",
+     "It is conjugated bilirubin that rises.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "When bile cannot flow, its constituents flow back into the blood, and fat absorption in the gut fails.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/27.webp",
+      "lec": "Hepatic exploration",
+      "n": 27
+     }
+    ],
+    "seen": "June 2021, official key, and July 2020"
+   },
+   {
+    "q": "Cholestasis syndrome is characterised by a rise in serum:",
+    "options": [
+     "Alkaline phosphatases, ALP",
+     "Gamma-glutamyl transferase, GGT",
+     "Conjugated bilirubin",
+     "Cholesterol",
+     "Fat-soluble vitamins A, D, E and K"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "They fall, because they are malabsorbed without bile."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "ALP, GGT and conjugated bilirubin rise, and cholesterol flows back into the blood. Vitamins A, D, E and K are malabsorbed.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/29.webp",
+      "lec": "Hepatic exploration",
+      "n": 29
+     }
+    ],
+    "seen": "July 2021"
+   },
+   {
+    "q": "Among the functions of the liver, its action on:",
+    "options": [
+     "Energy metabolism",
+     "Vitamin metabolism",
+     "Metabolism of iron and trace elements",
+     "Acid-base balance",
+     "Water and electrolyte balance"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "Not among the liver functions in the lecture.",
+     "Not among the liver functions in the lecture."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The lecture lists energy metabolism, vitamin metabolism, and iron and trace element metabolism, with iron stored as ferritin.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/10.webp",
+      "lec": "Hepatic exploration",
+      "n": 10
+     }
+    ],
+    "seen": "July 2021"
+   },
+   {
+    "q": "The enzymes that indicate hepatocellular necrosis are:",
+    "options": [
+     "AST",
+     "ALT",
+     "Lactate dehydrogenase, LDH",
+     "Alkaline phosphatases, ALP",
+     "Gamma-glutamyl transferase, GGT"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "A marker of cholestasis.",
+     "A marker of cholestasis."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Cytolysis is explored with AST, ALT and LDH. LDH is not liver-specific.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/18.webp",
+      "lec": "Hepatic exploration",
+      "n": 18
+     }
+    ],
+    "seen": "July 2021"
+   },
+   {
+    "q": "Bile contains:",
+    "options": [
+     "An acid pH",
+     "Bilirubin and bile salts",
+     "Cholesterol and phospholipids",
+     "Glycoproteins",
+     "Water and electrolytes"
+    ],
+    "answers": [
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "Bile is basic, pH 7.6 to 8.6.",
+     "",
+     "",
+     "Not among the constituents of bile in the lecture.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Bile is made of bile acids, bilirubin, cholesterol and phospholipids, water and electrolytes.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/15.webp",
+      "lec": "Hepatic exploration",
+      "n": 15
+     }
+    ],
+    "seen": "July 2020"
+   },
+   {
+    "q": "A large rise in ALT with an ALT to AST ratio above 1 is seen in:",
+    "options": [
+     "Acute hepatitis",
+     "Chronic hepatitis",
+     "Liver failure",
+     "Skeletal muscle damage",
+     "Cholestasis"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "The rise is moderate in chronic hepatitis.",
+     "Liver failure is explored with ammonium, albumin and clotting factors.",
+     "AST rises alone in muscle damage.",
+     "The rise is moderate in cholestasis."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Transaminases rise sharply in acute hepatitis, whether viral, toxic, drug-induced or ischaemic.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/22.webp",
+      "lec": "Hepatic exploration",
+      "n": 22
+     }
+    ],
+    "seen": "July 2020"
+   },
+   {
+    "q": "The disturbances seen in hepatocellular insufficiency are:",
+    "options": [
+     "Low albumin",
+     "Low ammonia",
+     "Fewer clotting factors",
+     "Normal drug metabolism",
+     "Normal bile synthesis"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "",
+     "Ammonia rises, because the liver can no longer turn it into urea.",
+     "",
+     "Drug metabolism slows down.",
+     "Bile synthesis is impaired."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "When hepatocytes fail, the synthesis of albumin and clotting factors falls, drug metabolism slows, bile synthesis is impaired and ammonia rises.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/17.webp",
+      "lec": "Hepatic exploration",
+      "n": 17
+     }
+    ],
+    "seen": "July 2020"
+   },
+   {
+    "q": "A 55-year-old man has vomited blood and has fatigue and confusion. He drinks alcohol heavily and has right upper quadrant pain, jaundice and moderate ascites. Albumin 20 g/L, normal 34 to 54. Total bilirubin 150 mg/L, normal 2 to 13. AST 211 U/L, normal 8 to 30. ALT 54 U/L, normal 8 to 35. ALP 262, normal 25 to 80. GGT 474, normal 15 to 55. Factor V is low. Which diagnosis comes first?",
+    "options": [
+     "Obstructive jaundice",
+     "Cirrhosis of the liver",
+     "Acute viral hepatitis",
+     "Chronic viral hepatitis",
+     "Liver cancer"
+    ],
+    "answers": [
+     1
+    ],
+    "notes": [
+     "Obstruction does not explain the low albumin and low factor V.",
+     "",
+     "Viral hepatitis gives a large ALT rise, above AST.",
+     "Chronic hepatitis gives a moderate ALT rise and does not explain the ascite and the failing synthesis.",
+     "Nothing here points to a tumour."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Heavy drinking, ascites, AST well above ALT, high GGT, and low albumin and factor V, a sign the liver no longer synthesises proteins, point to alcoholic cirrhosis.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/17.webp",
+      "lec": "Hepatic exploration",
+      "n": 17
+     }
+    ],
+    "seen": "July 2020"
+   },
+   {
+    "q": "A 52-year-old comes for right upper quadrant pain, intense fatigue and bowel upset, with no fever. Glucose 0.9 g/L, urea 0.4 g/L, total bilirubin 40 mg/L, AST 250 IU/L, ALT 420 IU/L. Which diagnoses should be considered?",
+    "options": [
+     "Obstructive jaundice",
+     "Cirrhosis of the liver",
+     "Acute viral hepatitis",
+     "Chronic viral hepatitis",
+     "Liver cancer"
+    ],
+    "answers": [
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "Not part of the official key.",
+     "",
+     "",
+     "Not part of the official key.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This is the official key. Cytolysis with jaundice fits acute hepatitis, cirrhosis or liver cancer.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/17.webp",
+      "lec": "Hepatic exploration",
+      "n": 17
+     }
+    ],
+    "seen": "May-June 2019, official key"
+   },
+   {
+    "q": "Same patient. Protein electrophoresis shows low albumin and a beta-gamma block. Which diagnosis comes first?",
+    "options": [
+     "Obstructive jaundice",
+     "Cirrhosis of the liver",
+     "Acute viral hepatitis",
+     "Chronic viral hepatitis",
+     "Liver cancer"
+    ],
+    "answers": [
+     1
+    ],
+    "notes": [
+     "Obstruction does not give a beta-gamma block.",
+     "",
+     "Not the electrophoresis pattern of acute hepatitis.",
+     "Not the first diagnosis with a beta-gamma block.",
+     "Not the first diagnosis with a beta-gamma block."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "A beta-gamma block with low albumin is the electrophoresis pattern of cirrhosis.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/17.webp",
+      "lec": "Hepatic exploration",
+      "n": 17
+     }
+    ],
+    "seen": "May-June 2019, official key"
+   },
+   {
+    "q": "Alanine aminotransferase, ALT:",
+    "options": [
+     "Is more liver-specific than AST",
+     "Has two locations in the cell, cytoplasmic and mitochondrial",
+     "Its blood level is used to assess the lysis of liver cells",
+     "Its blood level can be falsely low after haemolysis",
+     "Is the most frequently used indicator of liver damage"
+    ],
+    "answers": [
+     0,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "That is AST. ALT is cytoplasmic.",
+     "",
+     "Haemolysis gives falsely high results.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Transaminases are the parameters most used in liver exploration, and ALT is the more liver-specific one.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/20.webp",
+      "lec": "Hepatic exploration",
+      "n": 20
+     }
+    ],
+    "seen": "June 2019, 2nd session"
+   },
+   {
+    "q": "Alkaline phosphatases, ALP:",
+    "options": [
+     "Are found mainly in the liver",
+     "Their rise is characteristic of cytolysis",
+     "Can rise in bone disease",
+     "Can rise with some metastases",
+     "Their blood level varies with age and sex"
+    ],
+    "answers": [
+     0,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "Their rise is characteristic of cholestasis.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "ALP comes mainly from liver and bone. It rises in cholestasis, bone disease and some cancers, and it is higher in children and in men. The student copy circled only the first and last options.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/31.webp",
+      "lec": "Hepatic exploration",
+      "n": 31
+     }
+    ],
+    "seen": "June 2019, 2nd session"
+   },
+   {
+    "q": "Neonatal jaundice is often:",
+    "options": [
+     "Of the conjugated type",
+     "Physiological",
+     "Haemolytic",
+     "Benign",
+     "Due to a blocked bile duct"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "Conjugated or mixed jaundice is under 1% of neonatal jaundice.",
+     "",
+     "The usual form is physiological, with free bilirubin.",
+     "",
+     "Bile duct atresia is a rare, severe cause."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Jaundice is the most frequent symptom in newborns. The common form, with free bilirubin, is physiological and benign.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/38.webp",
+      "lec": "Hepatic exploration",
+      "n": 38
+     }
+    ],
+    "seen": "June 2019, 2nd session"
+   },
+   {
+    "q": "The main functions of the liver are:",
+    "options": [
+     "Intermediate metabolism",
+     "Purification and detoxification",
+     "Secretion and excretion of bile",
+     "Synthesis of clotting factors",
+     "Fat storage"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "Not among the main functions in the lecture."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Metabolism, synthesis, detoxification and bile are the main functions of the liver.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/09.webp",
+      "lec": "Hepatic exploration",
+      "n": 9
+     }
+    ],
+    "seen": "June 2018"
+   },
+   {
+    "q": "ALT:",
+    "options": [
+     "Is a liver-specific enzyme",
+     "Rises sharply in heart damage",
+     "Its level is used to assess the degree of hepatocyte lysis",
+     "It has two locations in the cell, cytoplasmic and mitochondrial",
+     "It is read together with AST"
+    ],
+    "answers": [
+     0,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "It is AST that rises alone in myocardial infarction.",
+     "",
+     "That is AST. ALT is cytoplasmic.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The lecture calls ALT the more liver-specific transaminase, and the two transaminases are always read together.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/20.webp",
+      "lec": "Hepatic exploration",
+      "n": 20
+     }
+    ],
+    "seen": "June 2018"
+   },
+   {
+    "q": "Liver function tests:",
+    "options": [
+     "Give a sensitive screen, but one that lacks specificity for the liver",
+     "Explore the liver without an invasive procedure",
+     "Cannot tell damage to the liver tissue from cholestasis",
+     "Cannot assess the severity of the damage",
+     "Need several parameters to be analysed together"
+    ],
+    "answers": [
+     0,
+     1,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "They separate cytolysis from extracellular damage such as bile duct obstruction.",
+     "The degree of change shows how severe the damage is.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Blood tests explore the liver without a biopsy. They are sensitive but not specific, and they are read together.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/03.webp",
+      "lec": "Hepatic exploration",
+      "n": 3
+     },
+     {
+      "src": "files/slides/biochem-hepatic/04.webp",
+      "lec": "Hepatic exploration",
+      "n": 4
+     }
+    ],
+    "seen": "Resit 2017-2018"
+   },
+   {
+    "q": "Among the functions of the liver:",
+    "options": [
+     "Keeping blood bilirubin high",
+     "Synthesis of albumin",
+     "Synthesis of specific transport proteins",
+     "A part in blood clotting",
+     "Elimination of alcohol"
+    ],
+    "answers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "The liver clears free bilirubin from the blood.",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The liver synthesises albumin, transport proteins such as transferrin and clotting factors, and eliminates drugs and alcohol.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/11.webp",
+      "lec": "Hepatic exploration",
+      "n": 11
+     }
+    ],
+    "seen": "Resit 2017-2018"
+   },
+   {
+    "q": "A 50-year-old woman has fasting glucose 2.4 g/L, urea 0.3 g/L, total bilirubin 40 mg/L, normal 2 to 12, free bilirubin 10 mg/L, normal 2 to 10, AST 22, ALT 32 IU/L, normal under 40, and ALP 450 IU/L, normal 70 to 200. This picture fits:",
+    "options": [
+     "Jaundice with conjugated bilirubin",
+     "Jaundice with free bilirubin",
+     "Mixed jaundice",
+     "Haemolytic anaemia",
+     "G6PD deficiency"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "Free bilirubin is normal.",
+     "Free bilirubin is normal, so only the conjugated fraction is up.",
+     "Haemolysis raises free bilirubin.",
+     "It causes haemolysis, which raises free bilirubin."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Total minus free bilirubin leaves 30 mg/L of conjugated bilirubin, with a high ALP and normal transaminases.",
+    "seen": "May 2017"
+   },
+   {
+    "q": "Same patient. She has a syndrome of:",
+    "options": [
+     "Cytolysis",
+     "Cellular insufficiency",
+     "Cholestasis",
+     "Portal hypertension",
+     "Inflammation"
+    ],
+    "answers": [
+     2
+    ],
+    "notes": [
+     "Transaminases are normal.",
+     "Nothing points to failing synthesis.",
+     "",
+     "Nothing here points to portal hypertension.",
+     "Nothing points to inflammation."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "High ALP with conjugated jaundice and normal transaminases is cholestasis.",
+    "seen": "May 2017"
+   },
+   {
+    "q": "Same patient. The follow-up parameter with a prognostic role is:",
+    "options": [
+     "ALT",
+     "AST",
+     "LDH",
+     "Alkaline phosphatase, ALP",
+     "CK"
+    ],
+    "answers": [
+     3
+    ],
+    "notes": [
+     "A marker of cytolysis, and transaminases are normal here.",
+     "A marker of cytolysis, and transaminases are normal here.",
+     "A marker of cytolysis, not liver-specific.",
+     "",
+     "A muscle enzyme."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This follows the student copy, with no official key. The lecture says ALP is used to diagnose cholestasis and to follow it.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-hepatic/29.webp",
+      "lec": "Hepatic exploration",
+      "n": 29
+     }
+    ],
+    "seen": "May 2017"
+   },
+   {
+    "q": "Functions of the liver. Pick the FALSE answer:",
+    "options": [
+     "Metabolic",
+     "Detoxification",
+     "Haematological",
+     "Elimination",
+     "Excretion"
+    ],
+    "answers": [
+     2
+    ],
+    "notes": [
+     "A real function of the liver.",
+     "A real function of the liver.",
+     "",
+     "A real function of the liver, for drugs and alcohol.",
+     "A real function of the liver, for bile."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This follows the student copy, with no official key. The lecture lists metabolism, synthesis, detoxification and elimination, and bile excretion, with no haematological function.",
+    "seen": "Resit June 2017"
+   },
+   {
+    "q": "A 50-year-old woman has fasting glucose 2.0 g/L, urea 0.3 g/L, total bilirubin 50 mg/L, normal 2 to 12, free bilirubin 8 mg/L, normal 2 to 10, AST 25, ALT 30 IU/L, normal under 40, and ALP 300 IU/L, normal 70 to 200. This picture fits:",
+    "options": [
+     "Jaundice with conjugated bilirubin",
+     "Cytolysis",
+     "Mixed jaundice",
+     "Haemolytic anaemia",
+     "Cholestasis"
+    ],
+    "answers": [
+     0,
+     4
+    ],
+    "notes": [
+     "",
+     "Transaminases are normal.",
+     "Free bilirubin is normal.",
+     "Haemolysis raises free bilirubin.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Conjugated bilirubin is high, at 42 mg/L, with a high ALP and normal transaminases. That is cholestasis.",
+    "seen": "May 2016, official key"
+   }
+  ]
+ },
+ {
+  "id": "biochem-bank-renal",
+  "subject": "biochem",
+  "title": "Past exams 2016 to 2023: Renal exploration",
+  "year": "2016-2023",
+  "note": "From a French bank of past exam questions, translated. The session is shown on each question. Official keys exist for June 2023, June 2021, 2019 and May 2016. The other answers were checked against this year's slides, and the explanation says when a key is uncertain.",
+  "keyBy": "part",
+  "links": [
+   {
+    "label": "Open the English version (PDF)",
+    "url": "https://drive.google.com/file/d/1SwfNXDutgoysCYmqDnC04m9gZ4B9NuK1/view?usp=drivesdk"
+   },
+   {
+    "label": "Open the French original (PDF)",
+    "url": "https://drive.google.com/file/d/1nkwK0HxQWNWwnVGllz7faBixa6DzSsQW/view?usp=drivesdk"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Among the roles of the nephron:",
+    "options": [
+     "Water and electrolyte balance of the body",
+     "Acid-base balance of the body",
+     "Calcium and phosphate balance",
+     "Elimination of toxins",
+     "Regulation of heart rate"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "Not a role of the nephron."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The nephron regulates water, electrolytes and pH, eliminates toxins, and makes renin, erythropoietin and active vitamin D, which controls calcium and phosphate balance.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/04.webp",
+      "lec": "Renal exploration",
+      "n": 4
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "Urea:",
+    "options": [
+     "Is a metabolite synthesised by the liver",
+     "Is a metabolite of ammonia, NH3",
+     "Its blood level varies with dietary protein intake",
+     "Is synthesised by the juxtaglomerular apparatus of the kidney",
+     "Its blood level depends on fluid intake"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "It is made by the liver. The juxtaglomerular apparatus makes renin.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Urea is a nitrogenous, non-protein waste made by the liver from ammonia. It rises with low fluid intake and with protein intake.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/06.webp",
+      "lec": "Renal exploration",
+      "n": 6
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "Cystatin C:",
+    "options": [
+     "Is a more accurate marker of kidney function than creatinine",
+     "Is an early marker of kidney damage",
+     "Is useful in people with a large muscle mass",
+     "Varies more with age than creatinine",
+     "Varies more with sex than creatinine"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "",
+     "",
+     "It is useful when muscle mass is low: children, cirrhotic, elderly or malnourished people.",
+     "It is less influenced by age.",
+     "It is less influenced by sex."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Cystatin C is made by all cells and is less influenced by age, sex and muscle mass than creatinine.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/07.webp",
+      "lec": "Renal exploration",
+      "n": 7
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "In chronic kidney failure, the disorders that can appear are:",
+    "options": [
+     "Drug toxicity",
+     "Acid-base disorder",
+     "Calcium and phosphate disorder",
+     "Water and electrolyte disorder",
+     "No effect on the level of biological parameters"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "Many parameters change: urea, creatinine, potassium, bicarbonate, calcium, phosphate."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "As nephrons are lost, all their roles fail: elimination, water, electrolytes, pH and the calcium and phosphate balance.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/04.webp",
+      "lec": "Renal exploration",
+      "n": 4
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "Mr M.S., 56 years old, 70 kg. Proteinuria found at a work check-up, no history of kidney problems. Fatigue, thirst and frequent, abundant urine. Normal examination. Blood: pH 7.30, PCO2 31 mmHg, bicarbonate 20 mmol/L, haematocrit 0.55, proteins 95 g/L, glucose 3 g/L or 16.7 mmol/L, HbA1c 9%, Na 131, Cl 104, K 4.3 mmol/L, creatinine 13 mg/L or 115 µmol/L, urea 0.5 g/L. Urine: 2.7 L per 24 hours, creatinine 503 mg/L, proteinuria 3.7 g/L. Calculate the glomerular filtration rate and comment on it:",
+    "options": [
+     "Normal",
+     "It is 62.8 mL/min",
+     "It is 98.5 mL/min",
+     "Reduced to one eighth of the normal value",
+     "Reduced to half the normal value"
+    ],
+    "answers": [
+     1,
+     4
+    ],
+    "notes": [
+     "It is about half the normal value.",
+     "",
+     "The calculation gives about 63 mL/min.",
+     "It is reduced by about half.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Cockcroft and Gault: 1.23 times (140 minus 56) times 70, divided by 115 µmol/L, gives about 63 mL/min, about half of normal.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/17.webp",
+      "lec": "Renal exploration",
+      "n": 17
+     },
+     {
+      "src": "files/slides/biochem-renal/19.webp",
+      "lec": "Renal exploration",
+      "n": 19
+     }
+    ],
+    "seen": "June 2022"
+   },
+   {
+    "q": "Which techniques can be used to measure proteinuria?",
+    "options": [
+     "Reagent strips",
+     "Immunological methods",
+     "Colorimetric methods",
+     "Turbidimetric methods",
+     "The hexokinase enzymatic method"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "Immunoassays measure a specific protein such as albumin, not total proteinuria.",
+     "",
+     "",
+     "The hexokinase method measures glucose."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Strips screen for proteinuria and give a yes or no answer, then a quantitative assay on 24-hour urine confirms it. This follows the student copy, which marks the key as uncertain.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/13.webp",
+      "lec": "Renal exploration",
+      "n": 13
+     }
+    ],
+    "seen": "June 2022"
+   },
+   {
+    "q": "Nephrotic syndrome is defined by:",
+    "options": [
+     "Proteinuria above 3 g/L",
+     "Total blood protein below 60 g/L",
+     "Oedema",
+     "Albumin below 30 g/L",
+     "Proteinuria below 2 g/L"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "Oedema is a frequent clinical sign, but the definition is biological.",
+     "",
+     "Nephrotic proteinuria is heavy."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Beyond the course: the lecture does not define it. Nephrotic syndrome is heavy proteinuria with low blood protein and low albumin.",
+    "seen": "June 2022"
+   },
+   {
+    "q": "Chronic kidney disease is defined by one or more markers of kidney damage present for more than 3 months:",
+    "options": [
+     "Albuminuria, haematuria, leucocyturia",
+     "Structural abnormalities",
+     "Kidney transplantation",
+     "GFR below 60 mL/min per 1.73 m²",
+     "Bacteria in the urine"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "Not in the student copy's key. Beyond the course: KDIGO does count a history of transplantation.",
+     "",
+     "An infection, not a marker of chronic kidney damage."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This follows the student copy. Beyond the course: the international KDIGO definition also counts a history of kidney transplantation as a marker of damage.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/13.webp",
+      "lec": "Renal exploration",
+      "n": 13
+     }
+    ],
+    "seen": "June 2022"
+   },
+   {
+    "q": "Mr B., 70 years old, 85 kg, admitted for muscle and abdominal pain with altered consciousness. Deep, rapid breathing, tachycardia, skin fold, whitish ring around the iris. Gastroenteritis with diarrhoea and vomiting for 3 days. History of type 2 diabetes, hypertension, high cholesterol. pH 6.85, PaCO2 25 mmHg, bicarbonate 6 mmol/L, lactate 12 mmol/L, Na 145, K 5, Cl 103 mmol/L, proteins 90 g/L, haematocrit 0.61, glucose 14 mmol/L, urea 22 mmol/L, creatinine 23 mg/L or 200 µmol/L. Which statements are correct?",
+    "options": [
+     "Urea is raised",
+     "Creatinine is raised",
+     "Urea is low",
+     "Creatinine is low",
+     "The urea to creatinine ratio is above 100"
+    ],
+    "answers": [
+     0,
+     1,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "Urea is 22 mmol/L, well above normal.",
+     "Creatinine is 200 µmol/L, well above normal.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Urea 22 mmol/L and creatinine 200 µmol/L are both high. 22,000 divided by 200 gives a ratio of 110, in favour of a functional cause such as dehydration.",
+    "seen": "June 2021, official key"
+   },
+   {
+    "q": "Same patient. About the GFR calculated with the Cockcroft and Gault formula:",
+    "options": [
+     "Calculated GFR is normal",
+     "Calculated GFR is low",
+     "Calculated GFR is 36.6 mL/min",
+     "Calculated GFR is 97 mL/min",
+     "Calculated GFR is reduced by half"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "It is 36.6 mL/min, well below normal.",
+     "",
+     "",
+     "The calculation gives 36.6 mL/min.",
+     "It is reduced by about two thirds."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "1.23 times (140 minus 70) times 85, divided by 200 µmol/L, gives 36.6 mL/min.",
+    "seen": "June 2021, official key"
+   },
+   {
+    "q": "Among the roles of the nephron:",
+    "options": [
+     "Regulating water and electrolyte balance",
+     "Regulating acid-base balance",
+     "Regulating calcium and phosphate balance",
+     "Regulating body heat",
+     "Eliminating toxins"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "Not a role of the nephron.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The nephron regulates water, electrolytes and pH, eliminates toxins, and activates vitamin D for the calcium and phosphate balance.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/04.webp",
+      "lec": "Renal exploration",
+      "n": 4
+     }
+    ],
+    "seen": "June 2021, official key"
+   },
+   {
+    "q": "Uric acid:",
+    "options": [
+     "Is the final breakdown product of purine bases",
+     "Varies with diet",
+     "Varies with age",
+     "Its serum level rises in kidney failure",
+     "Its serum level is proportional to creatinine"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "It is often not proportional to urea and creatinine."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Uric acid is the end product of purines. It varies with diet, age and time of day, and it rises in kidney failure.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/08.webp",
+      "lec": "Renal exploration",
+      "n": 8
+     }
+    ],
+    "seen": "June 2021, official key"
+   },
+   {
+    "q": "A 25-year-old, 1.70 m, 65 kg, is followed for chronic glomerular kidney disease. Arterial blood: pH 7.31, PaCO2 31 mmHg, Na 138, K 4.2, bicarbonate 16 mmol/L, glucose 6 mmol/L, Cl 90 mmol/L, haematocrit 0.23, proteins 65 g/L, creatinine 66 mg/L or 600 µmol/L, urea 21.3 mmol/L, phosphate 2.1 mmol/L, calcium 2.1 mmol/L. Urine: 2.5 L per 24 hours, pH 5.0. The GFR calculated with Cockcroft and Gault is:",
+    "options": [
+     "Normal",
+     "Low",
+     "15.3 mL/min",
+     "97 mL/min",
+     "High"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "It is 15.3 mL/min.",
+     "",
+     "",
+     "The calculation gives 15.3 mL/min.",
+     "It is severely reduced."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "1.23 times (140 minus 25) times 65, divided by 600 µmol/L, gives 15.3 mL/min, a severe fall.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/17.webp",
+      "lec": "Renal exploration",
+      "n": 17
+     }
+    ],
+    "seen": "July 2021"
+   },
+   {
+    "q": "Urea:",
+    "options": [
+     "Is synthesised by the kidney",
+     "Is synthesised from ammonium",
+     "Is most often measured together with creatinine",
+     "Its blood level varies with water intake",
+     "Its blood level varies with protein intake"
+    ],
+    "answers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "It is synthesised by the liver.",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Urea is made in the liver from ammonia. Besides filtration, it depends on fluid intake and protein intake, which is why creatinine is measured with it.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/06.webp",
+      "lec": "Renal exploration",
+      "n": 6
+     }
+    ],
+    "seen": "July 2021"
+   },
+   {
+    "q": "Cystatin C:",
+    "options": [
+     "Is a more accurate marker of kidney function than creatinine",
+     "Is an early marker of acute kidney failure",
+     "Is useful in people with a large muscle mass",
+     "Is little influenced by age",
+     "Is influenced by sex"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "It is useful when muscle mass is low.",
+     "",
+     "It is less influenced by sex than creatinine."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Cystatin C is less influenced by age, sex and muscle mass. The student copy also ticked large muscle mass, but the lecture says low muscle mass.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/07.webp",
+      "lec": "Renal exploration",
+      "n": 7
+     }
+    ],
+    "seen": "July 2021"
+   },
+   {
+    "q": "A 32-year-old man with no history, usual weight 68 kg, has sudden feverish diarrhoea after returning from an area where parasites are endemic. Arterial blood: pH 7.34, PaCO2 30 mmHg, Na 140, K 2.8, bicarbonate 16 mmol/L, Cl 110 mmol/L, haematocrit 0.55, proteins 81 g/L, creatinine 15 mg/L or 135 µmol/L, urea 0.96 g/L. This patient has:",
+    "options": [
+     "Normal kidney function",
+     "Chronic kidney failure",
+     "Functional kidney failure",
+     "Kidney failure with extracellular dehydration",
+     "None of these"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "notes": [
+     "Creatinine and urea are raised.",
+     "Nothing points to a chronic disease in a young man with no history.",
+     "",
+     "",
+     "Functional kidney failure with extracellular dehydration fits."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "High haematocrit and proteins show extracellular dehydration from the diarrhoea. Urea rises much more than creatinine, the pattern of a functional kidney failure.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/09.webp",
+      "lec": "Renal exploration",
+      "n": 9
+     }
+    ],
+    "seen": "July 2020"
+   },
+   {
+    "q": "About creatinine:",
+    "options": [
+     "Its physiological clearance is about 120 mL/min",
+     "Its plasma level does not depend on muscle mass",
+     "Its plasma level depends on liver function",
+     "Its clearance is used to study glomerular filtration",
+     "It comes from muscle breakdown"
+    ],
+    "answers": [
+     0,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "It reflects muscle mass.",
+     "It depends on muscle mass and filtration.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Creatinine comes from muscle creatine and reflects the glomerular filtration rate. The lecture gives 100 mL/min as the normal clearance, and most references give about 120.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/05.webp",
+      "lec": "Renal exploration",
+      "n": 5
+     },
+     {
+      "src": "files/slides/biochem-renal/18.webp",
+      "lec": "Renal exploration",
+      "n": 18
+     }
+    ],
+    "seen": "July 2020"
+   },
+   {
+    "q": "Same 32-year-old patient. The GFR calculated with Cockcroft and Gault is:",
+    "options": [
+     "High",
+     "Low",
+     "26 mL/min",
+     "66.9 mL/min",
+     "Normal"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "It is 66.9 mL/min, below normal.",
+     "",
+     "The calculation gives 66.9 mL/min.",
+     "",
+     "It is below normal."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "1.23 times (140 minus 32) times 68, divided by 135 µmol/L, gives 66.9 mL/min.",
+    "seen": "July 2020"
+   },
+   {
+    "q": "Urea:",
+    "options": [
+     "Is a non-protein nitrogenous compound synthesised by the liver",
+     "Comes from protein breakdown",
+     "Is most often measured together with creatinine",
+     "Its level does not depend on dietary protein intake",
+     "Its output in urine falls when fluid intake is low"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "It depends on dietary protein intake.",
+     "Hard to read on the scan and not kept by the student copy."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Urea is made by the liver from the ammonia of protein breakdown. This follows the student copy, and the last option was hard to read on the scan.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/06.webp",
+      "lec": "Renal exploration",
+      "n": 6
+     }
+    ],
+    "seen": "June 2019, 2nd session"
+   },
+   {
+    "q": "Measuring calcium and phosphate in chronic kidney failure:",
+    "options": [
+     "Is often abnormal",
+     "Is done routinely to assess the bones",
+     "Is done to assess thyroid activity",
+     "Usually finds high calcium",
+     "Usually finds low phosphate"
+    ],
+    "answers": [
+     0,
+     1
+    ],
+    "notes": [
+     "",
+     "",
+     "It assesses parathyroid activity, not thyroid activity.",
+     "Calcium is usually low, because the kidney no longer activates vitamin D.",
+     "Phosphate is usually high."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "In chronic kidney failure, calcium and phosphate are measured routinely to assess the bones and the parathyroid glands.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/11.webp",
+      "lec": "Renal exploration",
+      "n": 11
+     }
+    ],
+    "seen": "June 2019, 2nd session"
+   },
+   {
+    "q": "Creatinine clearance:",
+    "options": [
+     "Measures glomerular filtration directly",
+     "Is the volume of blood cleared of creatinine by the liver per unit of time",
+     "Measuring it on 24-hour urine can give errors",
+     "Measuring it must take height and weight into account",
+     "Measuring it is useful to grade acute kidney failure"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "Clearance is done by the kidney.",
+     "",
+     "",
+     "The lecture says it grades chronic kidney failure."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The lecture says creatinine clearance directly measures glomerular filtration. Incomplete 24-hour collections give errors, which is why newer formulas take muscle mass into account.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/19.webp",
+      "lec": "Renal exploration",
+      "n": 19
+     }
+    ],
+    "seen": "June 2019, 2nd session"
+   },
+   {
+    "q": "Creatinine:",
+    "options": [
+     "Is a protein metabolic waste",
+     "Its measurement does not depend on height and weight",
+     "Its measurement does not depend on age and sex",
+     "Its level depends on dietary protein intake",
+     "Its level reflects the glomerular filtration rate"
+    ],
+    "answers": [
+     4
+    ],
+    "notes": [
+     "The lecture calls it a metabolic, non-protein waste.",
+     "Its reference values depend on height and weight.",
+     "Its reference values depend on age and sex.",
+     "It does not depend on diet or hydration, unlike urea.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Creatinine comes from muscle creatine and reflects the glomerular filtration rate.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/05.webp",
+      "lec": "Renal exploration",
+      "n": 5
+     }
+    ],
+    "seen": "June 2018"
+   },
+   {
+    "q": "Cystatin C:",
+    "options": [
+     "Is a more accurate marker of kidney function than creatinine",
+     "Costs less than creatinine",
+     "Is influenced by muscle mass",
+     "Is useful in people with low muscle mass",
+     "Is a marker of chronic kidney failure"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "notes": [
+     "",
+     "It costs more, so it is a second-line test.",
+     "It is less influenced by muscle mass.",
+     "",
+     "The lecture lists low muscle mass, early acute kidney failure and tubular diseases."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Cystatin C is useful in children, cirrhotic, elderly or malnourished people.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/07.webp",
+      "lec": "Renal exploration",
+      "n": 7
+     }
+    ],
+    "seen": "June 2018"
+   },
+   {
+    "q": "The nephron:",
+    "options": [
+     "Plays no part in water and electrolyte balance",
+     "Plays no part in acid-base balance",
+     "Takes part in regulating calcium and phosphate balance",
+     "Takes part in regulating blood pressure",
+     "Takes part in regulating red blood cell production"
+    ],
+    "answers": [
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "It regulates water and electrolyte balance.",
+     "It regulates acid-base balance.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The nephron makes renin for blood pressure, erythropoietin for red cells and active vitamin D for calcium and phosphate.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/04.webp",
+      "lec": "Renal exploration",
+      "n": 4
+     }
+    ],
+    "seen": "Resit 2017-2018"
+   },
+   {
+    "q": "In kidney failure, the following are generally raised:",
+    "options": [
+     "Potassium, K+",
+     "Bicarbonate",
+     "Ammonium, NH4+",
+     "Glucose",
+     "Parathyroid hormone, PTH"
+    ],
+    "answers": [
+     0,
+     4
+    ],
+    "notes": [
+     "",
+     "Bicarbonate falls, with acidosis.",
+     "The student copy ticked it, but the lecture speaks of the tubules failing to secrete NH4+, not of a rise in blood.",
+     "Not a consequence of kidney failure.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The kidney can no longer excrete potassium, and secondary hyperparathyroidism raises PTH. The student copy marks its key as uncertain.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/11.webp",
+      "lec": "Renal exploration",
+      "n": 11
+     }
+    ],
+    "seen": "Resit 2017-2018"
+   },
+   {
+    "q": "Indications for measuring blood urea:",
+    "options": [
+     "Standard check-up",
+     "Lung infection",
+     "Prescribing a drug that can damage the liver or the kidney",
+     "Graves' disease",
+     "Pre-operative check-up"
+    ],
+    "answers": [
+     0,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "Not an indication in the student copy's key.",
+     "",
+     "Not an indication in the student copy's key.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This follows the student copy, with no official key.",
+    "seen": "May 2017"
+   },
+   {
+    "q": "Non-protein nitrogenous substances. Pick the TWO FALSE answers:",
+    "options": [
+     "Albumin",
+     "Urea",
+     "Creatinine",
+     "Haemoglobin",
+     "Bilirubin"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "notes": [
+     "",
+     "A true non-protein nitrogenous waste.",
+     "A true non-protein nitrogenous waste.",
+     "",
+     "A non-protein nitrogenous compound."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Albumin and haemoglobin are proteins. Urea and creatinine are non-protein nitrogenous wastes.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-renal/06.webp",
+      "lec": "Renal exploration",
+      "n": 6
+     }
+    ],
+    "seen": "Resit June 2017"
+   },
+   {
+    "q": "Indications for measuring blood urea. Pick the TWO FALSE answers:",
+    "options": [
+     "Standard check-up",
+     "Diabetes",
+     "Before surgery",
+     "Before a drug that could damage the liver",
+     "Bone disease"
+    ],
+    "answers": [
+     3,
+     4
+    ],
+    "notes": [
+     "A real indication.",
+     "A real indication, to watch for kidney damage.",
+     "A real indication.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This follows the student copy, which marks its key as uncertain.",
+    "seen": "Resit June 2017"
+   },
+   {
+    "q": "Measuring blood uric acid is indicated in:",
+    "options": [
+     "Clinical signs suggesting gout",
+     "Viral hepatitis",
+     "Prostate adenoma",
+     "Kidney stones with renal colic",
+     "Pregnancy with hypertension"
+    ],
+    "answers": [
+     0,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "Not an indication.",
+     "Not an indication.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This is the official key.",
+    "seen": "May 2016, official key"
+   },
+   {
+    "q": "A 45-year-old woman: fasting glucose 3.6 g/L, urea 0.60 g/L, Na 145, K 6, HCO3 10, Cl 100 mEq/L, blood creatinine 30 mg/L, urine creatinine 900 mg/L, urine output 1440 mL in 24 hours. Her creatinine clearance is:",
+    "options": [
+     "60 mL/min",
+     "30 mL/min",
+     "90 mL/min",
+     "15 mL/min",
+     "120 mL/min"
+    ],
+    "answers": [
+     1
+    ],
+    "notes": [
+     "Twice the real value.",
+     "",
+     "Three times the real value.",
+     "Half the real value.",
+     "The normal value, not hers."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Clearance is U times V divided by P. 1440 mL in 24 hours is 1 mL per minute, so 900 times 1 divided by 30 gives 30 mL/min.",
+    "seen": "Resit 2015-2016"
+   }
+  ]
+ },
+ {
+  "id": "biochem-bank-calcium",
+  "subject": "biochem",
+  "title": "Past exams 2016 to 2023: Calcium and phosphate balance",
+  "year": "2016-2023",
+  "note": "From a French bank of past exam questions, translated. The session is shown on each question. Official keys exist for June 2023, June 2021, 2019 and May 2016. The other answers were checked against this year's slides, and the explanation says when a key is uncertain.",
+  "keyBy": "part",
+  "links": [
+   {
+    "label": "Open the English version (PDF)",
+    "url": "https://drive.google.com/file/d/1SwfNXDutgoysCYmqDnC04m9gZ4B9NuK1/view?usp=drivesdk"
+   },
+   {
+    "label": "Open the French original (PDF)",
+    "url": "https://drive.google.com/file/d/1nkwK0HxQWNWwnVGllz7faBixa6DzSsQW/view?usp=drivesdk"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Parathyroid hormone:",
+    "options": [
+     "Is synthesised by the parafollicular cells of the thyroid",
+     "Acts on the digestive tract",
+     "Acts on bone",
+     "Is a hypercalcaemic hormone",
+     "Is a hyperphosphataemic hormone"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "It is made by the parathyroid cells. Calcitonin comes from the parafollicular cells.",
+     "",
+     "",
+     "",
+     "It is hypophosphataemic."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "PTH acts on bone, gut and kidney. It raises calcium and lowers phosphate.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/16.webp",
+      "lec": "Calcium and phosphate balance",
+      "n": 16
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "Calcitriol, 1,25-dihydroxycholecalciferol:",
+    "options": [
+     "Is the most active metabolite of vitamin D",
+     "Is synthesised by the parathyroid cells",
+     "Increases intestinal absorption of calcium and phosphorus",
+     "Is a hypercalcaemic hormone",
+     "Is a hypophosphataemic hormone"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "Its final hydroxylation, on carbon 1, takes place in the kidney.",
+     "",
+     "",
+     "It is hyperphosphataemic."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Vitamin D3 is hydroxylated in the liver on carbon 25, then in the kidney on carbon 1, giving calcitriol, which raises both calcium and phosphate.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/18.webp",
+      "lec": "Calcium and phosphate balance",
+      "n": 18
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "Among the roles of calcium:",
+    "options": [
+     "The mineral load of the skeleton",
+     "The working of enzymes",
+     "Membrane transport of molecules",
+     "Blood clotting",
+     "Energy storage as ATP"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "Energy storage as ATP is a role of phosphorus."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Calcium builds the skeleton and is needed for neuromuscular excitability, enzymes, membrane transport, hormone action and clotting.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/03.webp",
+      "lec": "Calcium and phosphate balance",
+      "n": 3
+     }
+    ],
+    "seen": "June 2023, official key, and June 2021, official key"
+   },
+   {
+    "q": "The organs on which the hormones regulating calcium and phosphate balance act are:",
+    "options": [
+     "The liver",
+     "The kidney",
+     "The digestive tract",
+     "Bone",
+     "The thyroid"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "The liver hydroxylates vitamin D, but the regulating hormones do not act on it.",
+     "",
+     "",
+     "",
+     "The thyroid makes calcitonin, it is not a target."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "PTH, calcitonin and calcitriol act on three organs: the intestine, the skeleton and the kidney.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/13.webp",
+      "lec": "Calcium and phosphate balance",
+      "n": 13
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "Measuring blood calcium:",
+    "options": [
+     "Must be done in the morning, fasting",
+     "Can be disturbed by stasis from the tourniquet",
+     "Is clinically useful together with phosphorus",
+     "Needs an anticoagulant that binds calcium in the tube",
+     "Must be corrected when albumin is low"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "EDTA, citrate and oxalate are forbidden, because they bind calcium.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "A tight or long tourniquet concentrates proteins and so calcium. Half of blood calcium is bound to proteins, so low albumin gives a falsely low calcium.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/20.webp",
+      "lec": "Calcium and phosphate balance",
+      "n": 20
+     }
+    ],
+    "seen": "June 2021, official key"
+   },
+   {
+    "q": "Among the actions of parathyroid hormone:",
+    "options": [
+     "A rise in blood calcium",
+     "Less renal reabsorption of calcium",
+     "More bone resorption, or demineralisation",
+     "A fall in blood phosphate",
+     "More intestinal absorption of phosphorus"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "It increases renal reabsorption of calcium.",
+     "",
+     "",
+     "The lecture says its action on phosphorus is the reverse of its action on calcium in all three tissues."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "PTH activates bone decalcification, intestinal absorption and renal reabsorption of calcium. It is hypercalcaemic and hypophosphataemic.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/16.webp",
+      "lec": "Calcium and phosphate balance",
+      "n": 16
+     }
+    ],
+    "seen": "June 2021, official key"
+   },
+   {
+    "q": "About calcium:",
+    "options": [
+     "An adult needs 1000 mg a day",
+     "Needs are higher in pregnancy",
+     "It is concentrated in some mineral waters",
+     "It is absorbed mainly in the jejunum",
+     "Most of it is in bone"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "It is absorbed mainly in the duodenum, where the acid medium dissolves calcium salts.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "An adult needs 800 to 1000 mg a day, rising to 1.2 g in growth, pregnancy, breastfeeding and menopause. 99% of body calcium is in bone.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/05.webp",
+      "lec": "Calcium and phosphate balance",
+      "n": 5
+     }
+    ],
+    "seen": "July 2021"
+   },
+   {
+    "q": "Calcitonin:",
+    "options": [
+     "Is synthesised by the parafollicular cells of the thyroid",
+     "Lowers blood calcium",
+     "Lowers blood phosphorus",
+     "Acts mainly on the digestive tract",
+     "Reduces renal reabsorption of calcium"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "It has no direct action on intestinal absorption.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Calcitonin fixes calcium and phosphorus on bone and lowers their renal reabsorption. It is hypocalcaemic and hypophosphataemic.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/17.webp",
+      "lec": "Calcium and phosphate balance",
+      "n": 17
+     }
+    ],
+    "seen": "July 2021"
+   },
+   {
+    "q": "Calcitriol:",
+    "options": [
+     "Is the most active metabolite of vitamin D",
+     "Raises blood calcium",
+     "Lowers blood phosphorus",
+     "Acts on bone",
+     "Has no action on the digestive tract"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "It raises blood phosphorus.",
+     "",
+     "It increases intestinal absorption of calcium and phosphorus."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Calcitriol acts on bone, gut and kidney and is hypercalcaemic and hyperphosphataemic.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/18.webp",
+      "lec": "Calcium and phosphate balance",
+      "n": 18
+     }
+    ],
+    "seen": "July 2021"
+   },
+   {
+    "q": "Phosphorus is involved in:",
+    "options": [
+     "Neuromuscular excitability",
+     "Activating some molecules, such as sugars",
+     "Regulating enzymes",
+     "Making essential organic substances, such as phospholipids",
+     "Acid-base balance through the buffer system"
+    ],
+    "answers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "The lecture lists neuromuscular excitability as a role of calcium.",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Phosphorus activates molecules as sugar phosphates, stores energy as ATP, regulates enzymes, builds phospholipids and nucleic acids, and buffers pH. The student copy ticked all five options.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/03.webp",
+      "lec": "Calcium and phosphate balance",
+      "n": 3
+     }
+    ],
+    "seen": "July 2020"
+   },
+   {
+    "q": "Vitamin D:",
+    "options": [
+     "Is a hypercalcaemic hormone",
+     "Is a hypophosphataemic hormone",
+     "1,25-dihydroxycholecalciferol is its most active metabolite",
+     "Takes part in bone mineralisation",
+     "Increases intestinal absorption of phosphorus"
+    ],
+    "answers": [
+     0,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "It is hyperphosphataemic.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Calcitriol raises calcium and phosphate by acting on gut, bone and kidney.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/18.webp",
+      "lec": "Calcium and phosphate balance",
+      "n": 18
+     }
+    ],
+    "seen": "July 2020"
+   },
+   {
+    "q": "The hormones that regulate calcium and phosphate balance are:",
+    "options": [
+     "Calcitriol",
+     "Aldosterone",
+     "Parathyroid hormone",
+     "Calcitonin",
+     "Cortisol"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "It regulates sodium and potassium.",
+     "",
+     "",
+     "Not among the three regulating hormones."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Three hormones regulate the balance: PTH, calcitonin and calcitriol.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/13.webp",
+      "lec": "Calcium and phosphate balance",
+      "n": 13
+     }
+    ],
+    "seen": "July 2020"
+   },
+   {
+    "q": "Measuring blood calcium:",
+    "options": [
+     "Must be done in the morning, fasting",
+     "Can be disturbed by stasis from the tourniquet",
+     "Is influenced by the protein level in the blood",
+     "Needs an anticoagulant that binds calcium in the tube",
+     "Must be corrected when albumin is low"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "EDTA, citrate and oxalate are forbidden.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Half of blood calcium is bound to proteins, so any change in proteins changes total calcium.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/20.webp",
+      "lec": "Calcium and phosphate balance",
+      "n": 20
+     }
+    ],
+    "seen": "July 2020"
+   },
+   {
+    "q": "The hormones regulating calcium and phosphate balance are:",
+    "options": [
+     "Parathyroid hormone",
+     "Phosphatases",
+     "Creatine kinase",
+     "Vitamin D",
+     "Cortisol"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "notes": [
+     "",
+     "Enzymes, not hormones.",
+     "An enzyme, not a hormone.",
+     "",
+     "Not a regulating hormone."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "PTH, calcitriol and calcitonin regulate the balance.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/13.webp",
+      "lec": "Calcium and phosphate balance",
+      "n": 13
+     }
+    ],
+    "seen": "May-June 2019, official key"
+   },
+   {
+    "q": "Calcitonin:",
+    "options": [
+     "Is synthesised by the parafollicular cells of the thyroid",
+     "Raises blood calcium",
+     "Lowers blood phosphate",
+     "Increases intestinal absorption of calcium",
+     "Reduces renal reabsorption of phosphates"
+    ],
+    "answers": [
+     0,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "It lowers blood calcium.",
+     "",
+     "It has no direct action on the gut.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Calcitonin is hypocalcaemic and hypophosphataemic.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/17.webp",
+      "lec": "Calcium and phosphate balance",
+      "n": 17
+     }
+    ],
+    "seen": "May-June 2019, official key"
+   },
+   {
+    "q": "The following diseases show low blood calcium:",
+    "options": [
+     "Primary hyperparathyroidism",
+     "Malnutrition",
+     "Pseudohypoparathyroidism",
+     "Vitamin D poisoning",
+     "Chronic kidney failure"
+    ],
+    "answers": [
+     1,
+     2,
+     4
+    ],
+    "notes": [
+     "It raises calcium.",
+     "",
+     "",
+     "It raises calcium.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This is the official key. In chronic kidney failure the kidney no longer activates vitamin D, so calcium falls.",
+    "seen": "May-June 2019, official key"
+   },
+   {
+    "q": "Calcium plays a part in:",
+    "options": [
+     "Acid-base balance",
+     "The buffer system",
+     "Neuromuscular excitability",
+     "Enzyme systems",
+     "Membrane transport"
+    ],
+    "answers": [
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "The lecture gives acid-base buffering as a role of phosphorus.",
+     "The buffer system is a role of phosphorus.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Calcium is needed for neuromuscular excitability, enzymes, membrane transport, hormone action and clotting. The student copy circled only the first and third options.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/03.webp",
+      "lec": "Calcium and phosphate balance",
+      "n": 3
+     }
+    ],
+    "seen": "June 2019, 2nd session"
+   },
+   {
+    "q": "About calcium in the blood:",
+    "options": [
+     "50% can diffuse, mostly ionised",
+     "50% can diffuse, mostly bound to salts",
+     "50% cannot diffuse",
+     "Calcium that cannot diffuse is bound mainly to globulins",
+     "Calcium that cannot diffuse is bound to salts"
+    ],
+    "answers": [
+     0,
+     2
+    ],
+    "notes": [
+     "",
+     "Of the 50% that diffuses, 45% is ionised and only 5% is bound to salts.",
+     "",
+     "It is bound mainly to albumin, about 80%.",
+     "It is bound to proteins."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Half of blood calcium is filtered by the kidney, mostly as ionised calcium. The other half is bound to proteins, mainly albumin.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/06.webp",
+      "lec": "Calcium and phosphate balance",
+      "n": 6
+     }
+    ],
+    "seen": "June 2019, 2nd session"
+   },
+   {
+    "q": "About the distribution of phosphorus in the body:",
+    "options": [
+     "85% is in bone",
+     "15% is in the plasma",
+     "Plasma inorganic phosphorus is 90% ultrafilterable",
+     "Plasma inorganic phosphorus takes part in forming ATP and phospholipids",
+     "Phosphates have a buffering role in urine"
+    ],
+    "answers": [
+     0,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "About 14% is intracellular and only 1% extracellular.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The lecture gives 85% in bone, 14% in cells and 1% in the extracellular fluid, with inorganic phosphorus 90% ultrafilterable. The student copy left out the 90% option and was unsure.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/11.webp",
+      "lec": "Calcium and phosphate balance",
+      "n": 11
+     }
+    ],
+    "seen": "June 2019, 2nd session"
+   },
+   {
+    "q": "Calcium, Ca2+, is involved in:",
+    "options": [
+     "Energy storage as ATP",
+     "Neuromuscular excitability",
+     "Enzyme systems",
+     "Membrane transport",
+     "The action of some hormones"
+    ],
+    "answers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "Energy storage as ATP is a role of phosphorus.",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "These are the roles of calcium in the lecture, along with clotting.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/03.webp",
+      "lec": "Calcium and phosphate balance",
+      "n": 3
+     }
+    ],
+    "seen": "June 2018"
+   },
+   {
+    "q": "Measuring total calcium in the blood:",
+    "options": [
+     "Means measuring ionised calcium",
+     "Must be done fasting",
+     "Is influenced by leaving the tourniquet on too long",
+     "Must be corrected when the protein level changes",
+     "Must be corrected for weight and height"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "Total calcium includes the protein-bound and salt-bound fractions.",
+     "",
+     "",
+     "",
+     "Corrections use albumin or total proteins, not weight and height."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Total calcium is measured in the morning, fasting, and corrected with the albumin or protein formula.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/20.webp",
+      "lec": "Calcium and phosphate balance",
+      "n": 20
+     }
+    ],
+    "seen": "June 2018"
+   },
+   {
+    "q": "Phosphorus is involved in:",
+    "options": [
+     "Activating glucose",
+     "Regulating enzymes",
+     "Blood clotting",
+     "Building the plasma membrane",
+     "Water and electrolyte balance"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "Clotting is a role of calcium.",
+     "",
+     "The lecture gives acid-base buffering, not water and electrolyte balance."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Phosphorus activates sugars as sugar phosphates, regulates enzymes and builds phospholipids. The student copy also ticked the last option and was unsure.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/03.webp",
+      "lec": "Calcium and phosphate balance",
+      "n": 3
+     }
+    ],
+    "seen": "Resit 2017-2018"
+   },
+   {
+    "q": "The organs involved in calcium metabolism are:",
+    "options": [
+     "The liver",
+     "The kidney",
+     "The heart",
+     "The digestive tract",
+     "The skeleton"
+    ],
+    "answers": [
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "The liver hydroxylates vitamin D, and the lecture's conclusion lists it among the organs involved, so this option is debatable.",
+     "",
+     "Not involved.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The three organs that regulate calcium are bone, intestine and kidney. This follows the student copy.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/04.webp",
+      "lec": "Calcium and phosphate balance",
+      "n": 4
+     },
+     {
+      "src": "files/slides/biochem-calcium/23.webp",
+      "lec": "Calcium and phosphate balance",
+      "n": 23
+     }
+    ],
+    "seen": "Resit 2017-2018"
+   },
+   {
+    "q": "Sites where calcium and phosphate balance is regulated:",
+    "options": [
+     "Liver",
+     "Kidney",
+     "Brain",
+     "Bone",
+     "Intestine"
+    ],
+    "answers": [
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "It is not a site of action of the regulating hormones.",
+     "",
+     "Not involved.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The three regulating hormones act on bone, intestine and kidney.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/13.webp",
+      "lec": "Calcium and phosphate balance",
+      "n": 13
+     }
+    ],
+    "seen": "May 2017"
+   },
+   {
+    "q": "Actions of calcitonin:",
+    "options": [
+     "Hypercalcaemic",
+     "Hyperphosphataemic",
+     "Reduces calcium reabsorption",
+     "Reduces phosphorus reabsorption",
+     "Stimulates bone accretion"
+    ],
+    "answers": [
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "It is hypocalcaemic.",
+     "It is hypophosphataemic.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Calcitonin fixes calcium and phosphorus on bone and lowers their renal reabsorption.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/17.webp",
+      "lec": "Calcium and phosphate balance",
+      "n": 17
+     }
+    ],
+    "seen": "May 2017"
+   },
+   {
+    "q": "Actions of vitamin D:",
+    "options": [
+     "Increases intestinal absorption of calcium",
+     "Inhibits intestinal absorption of phosphorus",
+     "Stimulates bone mineralisation",
+     "Hypercalcaemic hormone",
+     "Hypophosphataemic hormone"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "It increases intestinal absorption of phosphorus.",
+     "",
+     "",
+     "It is hyperphosphataemic."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Calcitriol raises both calcium and phosphate.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/18.webp",
+      "lec": "Calcium and phosphate balance",
+      "n": 18
+     }
+    ],
+    "seen": "May 2017"
+   },
+   {
+    "q": "Actions of parathyroid hormone:",
+    "options": [
+     "Hypercalcaemic",
+     "Reduces calcium reabsorption",
+     "Increases osteoclastic resorption",
+     "Hypophosphataemic",
+     "Stimulates intestinal absorption of phosphorus"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "It increases renal reabsorption of calcium.",
+     "",
+     "",
+     "The lecture says its action on phosphorus is the reverse of its action on calcium."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "PTH decalcifies bone and raises renal and intestinal uptake of calcium, while it lowers blood phosphate.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/16.webp",
+      "lec": "Calcium and phosphate balance",
+      "n": 16
+     }
+    ],
+    "seen": "Resit June 2017"
+   },
+   {
+    "q": "Role of calcium in the body:",
+    "options": [
+     "Bone resorption",
+     "Signal transduction",
+     "Maintaining acid-base balance",
+     "Bone mineralisation",
+     "Nerve conduction"
+    ],
+    "answers": [
+     3,
+     4
+    ],
+    "notes": [
+     "Resorption releases calcium, it is not a role of calcium.",
+     "Beyond the official key: calcium does act as a messenger in signal transduction, and the lecture lists hormone action among its roles.",
+     "Acid-base buffering is a role of phosphorus.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This is the official key, which keeps bone mineralisation and nerve conduction.",
+    "seen": "May 2016, official key"
+   },
+   {
+    "q": "Action of parathyroid hormone on calcium and phosphate metabolism:",
+    "options": [
+     "Hyperphosphataemic",
+     "Inhibits bone resorption",
+     "Reduces renal reabsorption of calcium",
+     "Increases urinary loss of phosphorus",
+     "Hypercalcaemic"
+    ],
+    "answers": [
+     3,
+     4
+    ],
+    "notes": [
+     "It is hypophosphataemic.",
+     "It stimulates bone resorption.",
+     "It increases renal reabsorption of calcium.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "PTH makes the kidney keep calcium and lose phosphate.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/16.webp",
+      "lec": "Calcium and phosphate balance",
+      "n": 16
+     }
+    ],
+    "seen": "May 2016, official key"
+   },
+   {
+    "q": "About calcitonin:",
+    "options": [
+     "Thyroid origin",
+     "Hypercalcaemic hormone",
+     "Reduces renal reabsorption of calcium",
+     "Reduces renal reabsorption of phosphorus",
+     "Hypophosphataemic action"
+    ],
+    "answers": [
+     0,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "It is hypocalcaemic.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The official 2016 grid kept only the last three options, but calcitonin is made by the parafollicular cells of the thyroid, as the lecture says, so the first option is counted right here.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/17.webp",
+      "lec": "Calcium and phosphate balance",
+      "n": 17
+     }
+    ],
+    "seen": "May 2016, official key"
+   },
+   {
+    "q": "Exploring calcium and phosphate metabolism:",
+    "options": [
+     "Blood calcium",
+     "Blood cholesterol",
+     "Serum alkaline phosphatase",
+     "Blood glucose",
+     "Vitamin D"
+    ],
+    "answers": [
+     0,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "Not part of this exploration.",
+     "",
+     "Not part of this exploration.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This is the official key. The lecture explores calcium, phosphate, PTH and vitamin D.",
+    "seen": "May 2016, official key"
+   },
+   {
+    "q": "Hormones regulating calcium and phosphate balance:",
+    "options": [
+     "Parathyroid hormone",
+     "Carboxypeptidase",
+     "Creatine kinase",
+     "Vitamin D",
+     "Calcitonin"
+    ],
+    "answers": [
+     0,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "An enzyme, not a hormone.",
+     "An enzyme, not a hormone.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "PTH, calcitriol and calcitonin regulate the balance.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/13.webp",
+      "lec": "Calcium and phosphate balance",
+      "n": 13
+     }
+    ],
+    "seen": "Resit 2015-2016"
+   },
+   {
+    "q": "Action of vitamin D on calcium and phosphate metabolism:",
+    "options": [
+     "More intestinal absorption of calcium",
+     "Less intestinal absorption of phosphates",
+     "Less osteoclastic resorption",
+     "More bone mineralisation",
+     "More renal reabsorption of calcium"
+    ],
+    "answers": [
+     0,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "It increases phosphate absorption.",
+     "It increases the resorption of old bone.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Calcitriol increases gut absorption and renal reabsorption of calcium and phosphorus, and acts on bone in both directions.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-calcium/18.webp",
+      "lec": "Calcium and phosphate balance",
+      "n": 18
+     }
+    ],
+    "seen": "Resit 2015-2016"
+   },
+   {
+    "q": "Diseases with high blood calcium:",
+    "options": [
+     "Primary hyperparathyroidism",
+     "Malnutrition",
+     "Pseudohypoparathyroidism",
+     "Vitamin D poisoning",
+     "Chronic kidney failure"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "notes": [
+     "",
+     "It lowers calcium.",
+     "It lowers calcium.",
+     "",
+     "It lowers calcium."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Too much PTH or too much vitamin D raises calcium.",
+    "seen": "Resit 2015-2016"
+   }
+  ]
+ },
+ {
+  "id": "biochem-bank-water",
+  "subject": "biochem",
+  "title": "Past exams 2016 to 2023: Water and electrolyte balance",
+  "year": "2016-2023",
+  "note": "From a French bank of past exam questions, translated. The session is shown on each question. Official keys exist for June 2023, June 2021, 2019 and May 2016. The other answers were checked against this year's slides, and the explanation says when a key is uncertain.",
+  "keyBy": "part",
+  "links": [
+   {
+    "label": "Open the English version (PDF)",
+    "url": "https://drive.google.com/file/d/1SwfNXDutgoysCYmqDnC04m9gZ4B9NuK1/view?usp=drivesdk"
+   },
+   {
+    "label": "Open the French original (PDF)",
+    "url": "https://drive.google.com/file/d/1nkwK0HxQWNWwnVGllz7faBixa6DzSsQW/view?usp=drivesdk"
+   }
+  ],
+  "questions": [
+   {
+    "q": "Potassium in the body:",
+    "options": [
+     "Is the most abundant cation in plasma",
+     "Is the most abundant intracellular anion",
+     "Has an intracellular osmotic role",
+     "Has a role in cell excitability",
+     "A blood potassium of 7 mmol/L carries a poor prognosis"
+    ],
+    "answers": [
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "Sodium is the main plasma cation. Potassium is low in plasma.",
+     "Potassium is a cation, the main intracellular one.",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Potassium is the main intracellular cation. Above 6.5 mmol/L, hyperkalaemia threatens life through cardiac conduction disorders.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/22.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 22
+     },
+     {
+      "src": "files/slides/biochem-water/24.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 24
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "Water in the body:",
+    "options": [
+     "Makes up about 60% of body weight in adults",
+     "Its share of body weight is higher in infants",
+     "Its share of body weight is higher in the elderly",
+     "Its share varies between tissues",
+     "Dehydration can change body weight"
+    ],
+    "answers": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "It falls below 60% in the elderly.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Water is about 60% of weight, 75% in infants, 50% in women and less in the elderly. Muscle is 75% water, bone 22% and fat 10%.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/04.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 4
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "Plasma osmolarity:",
+    "options": [
+     "Is the number of osmotically active particles per unit volume of plasma",
+     "Its SI unit is g/L",
+     "Blood sodium is a good reflection of osmolarity",
+     "Blood glucose is needed to calculate osmolarity",
+     "A hypertonic solution is less concentrated than plasma"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "It is expressed in mOsm per litre.",
+     "",
+     "",
+     "A hypertonic solution is more concentrated than plasma."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Calculated osmolality is (sodium plus potassium) times 2, plus urea, plus glucose, normally 280 to 300.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/28.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 28
+     }
+    ],
+    "seen": "June 2023, official key, and June 2019, 2nd session"
+   },
+   {
+    "q": "About exchanges between intracellular and extracellular fluids:",
+    "options": [
+     "Plasma membranes are semi-permeable",
+     "Water movement depends on the osmotic pressure gradient",
+     "Water moves from the more concentrated to the less concentrated side",
+     "Osmolarity is proportional to the number of particles in solution",
+     "Sodium is carried between the two fluids by active transport"
+    ],
+    "answers": [
+     0,
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "Water moves from the less concentrated, hypotonic side to the more concentrated, hypertonic side.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The Na+/K+ ATPase pump pushes sodium out of cells against its gradient, and water follows osmotic gradients.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/13.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 13
+     },
+     {
+      "src": "files/slides/biochem-water/14.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 14
+     }
+    ],
+    "seen": "June 2023, official key"
+   },
+   {
+    "q": "Mr M.S., 56 years old, 70 kg, with fatigue, thirst and abundant urine. Blood: haematocrit 0.55, proteins 95 g/L, glucose 3 g/L or 16.7 mmol/L, Na 131, Cl 104, K 4.3 mmol/L, urea 8.3 mmol/L. Tick the correct statements. The patient has:",
+    "options": [
+     "A calculated osmolarity of 293.6 mOsm/kg",
+     "A calculated osmolarity of 314 mOsm/kg",
+     "Low potassium",
+     "A corrected sodium of 134.2 mmol/L",
+     "A calculated osmolarity of 200 mOsm/kg"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "notes": [
+     "",
+     "The calculation gives about 293.",
+     "Potassium is normal, at 4.3 mmol/L.",
+     "",
+     "Far below the real value."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Sodium is corrected for the high glucose by adding 1.6 mmol/L per g/L above 1: 131 plus 3.2 gives 134.2. Twice 134.2 plus glucose 16.7 plus urea 8.3 gives about 293. Beyond the course: the lecture does not teach corrected sodium.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/27.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 27
+     },
+     {
+      "src": "files/slides/biochem-water/28.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 28
+     }
+    ],
+    "seen": "June 2022"
+   },
+   {
+    "q": "Same patient. What type of disorder does he have?",
+    "options": [
+     "Extracellular dehydration",
+     "Intracellular dehydration",
+     "Extracellular hyperhydration",
+     "Intracellular hyperhydration",
+     "None of these"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "Osmolality is normal.",
+     "Haematocrit and proteins are high, not low.",
+     "Osmolality is normal.",
+     "Extracellular dehydration fits."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "High haematocrit and high proteins are signs of haemoconcentration, from the water and salt lost in his abundant urine.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/29.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 29
+     }
+    ],
+    "seen": "June 2022"
+   },
+   {
+    "q": "Mr B., 70 years old, 85 kg, with gastroenteritis, diarrhoea and vomiting for 3 days, deep breathing, tachycardia and a skin fold. Na 145, K 5, Cl 103 mmol/L, proteins 90 g/L, haematocrit 0.61, glucose 14 mmol/L, urea 22 mmol/L. Which statements are correct?",
+    "options": [
+     "Calculated osmolarity is normal",
+     "Calculated plasma osmolarity is 326 mOsm/L",
+     "Calculated plasma osmolarity is raised",
+     "Calculated plasma osmolarity is 400 mOsm/L",
+     "Calculated plasma osmolarity is low"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "It is raised, at 326.",
+     "",
+     "",
+     "The calculation gives 326.",
+     "It is raised."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This is the official key. Twice sodium, 290, plus glucose 14 plus urea 22 gives 326. The lecture's formula also counts potassium, which gives 336, raised either way.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/27.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 27
+     },
+     {
+      "src": "files/slides/biochem-water/28.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 28
+     }
+    ],
+    "seen": "June 2021, official key"
+   },
+   {
+    "q": "Same patient. Which statements are correct?",
+    "options": [
+     "Extracellular dehydration",
+     "Global dehydration",
+     "Intracellular hyperhydration",
+     "Extracellular hyperhydration",
+     "Mixed dehydration"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "Sodium is not high, so cells are not dehydrated.",
+     "Osmolality is high, not low.",
+     "He is dehydrated, not overloaded.",
+     "Only the extracellular sector is dehydrated."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Diarrhoea and vomiting lose isotonic fluid, which is extracellular dehydration. The skin fold and high haematocrit and proteins confirm it.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/29.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 29
+     }
+    ],
+    "seen": "June 2021, official key"
+   },
+   {
+    "q": "Same patient. Overall, Mr B. has:",
+    "options": [
+     "High blood glucose",
+     "Extracellular dehydration caused by the diarrhoea and vomiting",
+     "Functional acute kidney failure from poor kidney perfusion",
+     "Metabolic acidosis",
+     "High blood sodium"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "Sodium 145 is at the upper limit of normal."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This is the official key.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/29.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 29
+     }
+    ],
+    "seen": "June 2021, official key"
+   },
+   {
+    "q": "A 25-year-old followed for chronic glomerular kidney disease: Na 138, K 4.2, glucose 6 mmol/L, urea 21.3 mmol/L. His calculated plasma osmolarity is:",
+    "options": [
+     "Raised",
+     "Low",
+     "Normal",
+     "400 mOsm/L",
+     "200 mOsm/L"
+    ],
+    "answers": [
+     0
+    ],
+    "notes": [
+     "",
+     "It is about 312.",
+     "It is above the normal 280 to 300.",
+     "The calculation gives about 312.",
+     "The calculation gives about 312."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "(138 plus 4.2) times 2, plus 6, plus 21.3 gives about 312, above the normal 280 to 300.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/27.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 27
+     },
+     {
+      "src": "files/slides/biochem-water/28.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 28
+     }
+    ],
+    "seen": "July 2021"
+   },
+   {
+    "q": "Intracellular dehydration is characterised by:",
+    "options": [
+     "High plasma osmolality",
+     "Weight loss",
+     "A dry mouth",
+     "A high haematocrit",
+     "Weight gain"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "Haemoconcentration is a sign of extracellular dehydration.",
+     "Dehydration causes weight loss."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Losing water without sodium raises plasma osmolality and draws water out of cells, giving thirst and a dry mouth.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/27.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 27
+     },
+     {
+      "src": "files/slides/biochem-water/29.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 29
+     }
+    ],
+    "seen": "July 2021"
+   },
+   {
+    "q": "The correct statements are:",
+    "options": [
+     "Extracellular dehydration causes haemoconcentration",
+     "Intracellular dehydration causes high blood sodium",
+     "Extracellular dehydration can cause acute kidney failure",
+     "All hyperhydrations cause low blood sodium",
+     "Extracellular dehydration causes haemodilution"
+    ],
+    "answers": [
+     0,
+     1,
+     2
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "Extracellular hyperhydration comes from extra sodium, so sodium is not always low.",
+     "It causes haemoconcentration."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Losing isotonic fluid concentrates the blood and can reduce kidney perfusion.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/29.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 29
+     }
+    ],
+    "seen": "July 2021"
+   },
+   {
+    "q": "A 32-year-old man, usual weight 68 kg, has sudden feverish diarrhoea after returning from an area where parasites are endemic. pH 7.34, Na 140, K 2.8, bicarbonate 16 mmol/L, Cl 110 mmol/L, haematocrit 0.55, proteins 81 g/L, creatinine 135 µmol/L, urea 0.96 g/L. Which water and electrolyte disorder is present?",
+    "options": [
+     "Global dehydration",
+     "Extracellular dehydration",
+     "Isolated cellular dehydration",
+     "Extracellular dehydration with cellular hyperhydration",
+     "None of these"
+    ],
+    "answers": [
+     1
+    ],
+    "notes": [
+     "Sodium is normal, so cells are not dehydrated.",
+     "",
+     "Sodium is normal.",
+     "Sodium is normal, so cells are not overhydrated.",
+     "Extracellular dehydration fits."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Diarrhoea loses isotonic fluid. High haematocrit and proteins with normal sodium mean extracellular dehydration.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/29.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 29
+     },
+     {
+      "src": "files/slides/biochem-water/18.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 18
+     }
+    ],
+    "seen": "July 2020"
+   },
+   {
+    "q": "Same patient. His low potassium is:",
+    "options": [
+     "Due to potassium moving from plasma into cells",
+     "Due to urinary loss of potassium",
+     "Due to digestive loss of potassium",
+     "Partly masked by another disorder",
+     "Made worse by another disorder"
+    ],
+    "answers": [
+     2,
+     3
+    ],
+    "notes": [
+     "Acidosis does the opposite, it pushes potassium out of cells.",
+     "The diarrhoea explains the loss.",
+     "",
+     "",
+     "Acidosis raises blood potassium, so it hides part of the loss."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Diarrhoea loses potassium, and the metabolic acidosis moves potassium out of cells, so the true deficit is larger than the blood value shows.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/23.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 23
+     }
+    ],
+    "seen": "July 2020"
+   },
+   {
+    "q": "Sodium:",
+    "options": [
+     "Is the main intracellular cation",
+     "Helps maintain osmotic pressure",
+     "Plays a part in water balance",
+     "Its blood level is regulated by the kidney",
+     "Its blood level depends on hydration"
+    ],
+    "answers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "It is the main extracellular cation.",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Sodium maintains the osmotic pressure of the extracellular fluid and water balance, and the kidney regulates its output through aldosterone and ANF.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/20.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 20
+     }
+    ],
+    "seen": "June 2019, 2nd session"
+   },
+   {
+    "q": "Potassium:",
+    "options": [
+     "Is the main extracellular cation",
+     "Plays a part in the excitability of heart muscle",
+     "Plays a part in acid-base balance",
+     "High potassium can threaten life",
+     "High potassium can occur with extensive burns"
+    ],
+    "answers": [
+     1,
+     2,
+     3,
+     4
+    ],
+    "notes": [
+     "It is the main intracellular cation.",
+     "",
+     "",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Burns lyse cells and release their potassium. Beyond the course: potassium takes part in acid-base balance because it moves in and out of cells against hydrogen ions.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/22.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 22
+     },
+     {
+      "src": "files/slides/biochem-water/24.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 24
+     }
+    ],
+    "seen": "June 2019, 2nd session"
+   },
+   {
+    "q": "Body water:",
+    "options": [
+     "Makes up 60% of body weight overall",
+     "Makes up 20% of body weight in the intracellular compartment",
+     "Makes up 40% of body weight in the extracellular compartment",
+     "Makes up 5% of body weight in the vascular compartment",
+     "Any rapid change in weight should suggest water retention or loss"
+    ],
+    "answers": [
+     0,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "The intracellular compartment is 40 to 50% of body weight.",
+     "The extracellular compartment is 20% of body weight.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The extracellular 20% splits into 15% interstitial fluid and 5% plasma.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/05.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 5
+     }
+    ],
+    "seen": "June 2018"
+   },
+   {
+    "q": "The composition of the intracellular fluid:",
+    "options": [
+     "Is the same whatever the tissue",
+     "Is poor in Na+",
+     "Is rich in Cl−",
+     "K+ is the most abundant cation",
+     "Phosphates and proteins are the most abundant anions"
+    ],
+    "answers": [
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "It varies from one tissue to another, for example red cells have haemoglobin.",
+     "",
+     "It is poor in chloride.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Inside cells, potassium is the main cation and phosphates then proteins are the main anions.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/10.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 10
+     }
+    ],
+    "seen": "June 2018"
+   },
+   {
+    "q": "Composition of the plasma compartment:",
+    "options": [
+     "Sodium, Na+, is the most abundant cation",
+     "Potassium, K+, is the most abundant cation",
+     "Chloride, Cl−, is the most abundant anion",
+     "Bicarbonate is the most abundant anion",
+     "Proteins are more abundant than in the interstitial fluid"
+    ],
+    "answers": [
+     0,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "Potassium is low in plasma.",
+     "",
+     "Bicarbonate comes after chloride.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Interstitial fluid is an ultrafiltrate of plasma, so it is poor in proteins.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/10.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 10
+     }
+    ],
+    "seen": "Resit 2017-2018"
+   },
+   {
+    "q": "Potassium:",
+    "options": [
+     "Is the main intracellular cation",
+     "Has an extracellular osmotic role",
+     "Has a role in cell excitability",
+     "Can be high in kidney failure",
+     "Above 5.5 mmol/L, life is threatened"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "Its osmotic role is intracellular.",
+     "",
+     "",
+     "Hyperkalaemia starts above 5.5 mmol/L, but the lecture puts the threat to life above 6.5 mmol/L."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The student copy also ticked the last option, but the lecture sets the vital threshold at 6.5 mmol/L.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/22.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 22
+     },
+     {
+      "src": "files/slides/biochem-water/24.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 24
+     }
+    ],
+    "seen": "Resit 2017-2018"
+   },
+   {
+    "q": "Causes of high potassium:",
+    "options": [
+     "Hyperaldosteronism",
+     "Extensive burns",
+     "Ketoacidosis",
+     "Acute kidney failure",
+     "Vomiting"
+    ],
+    "answers": [
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "It causes renal potassium loss.",
+     "",
+     "",
+     "",
+     "It causes digestive potassium loss."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Potassium rises with cell lysis, acidosis that pushes it out of cells, and kidney failure that stops its excretion.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/24.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 24
+     }
+    ],
+    "seen": "May 2017"
+   },
+   {
+    "q": "Causes of low sodium:",
+    "options": [
+     "Too much salt intake",
+     "Heart disease",
+     "Too little water intake",
+     "Constipation",
+     "Vomiting"
+    ],
+    "answers": [
+     1,
+     4
+    ],
+    "notes": [
+     "It raises sodium.",
+     "",
+     "It raises sodium.",
+     "Not a cause of low sodium.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Vomiting loses sodium, and heart failure dilutes it.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/21.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 21
+     }
+    ],
+    "seen": "May 2017"
+   },
+   {
+    "q": "Role of potassium:",
+    "options": [
+     "Acid-base balance",
+     "Neuromuscular excitability",
+     "Ion channels",
+     "Cell lysis",
+     "Heart contractility"
+    ],
+    "answers": [
+     0,
+     1,
+     4
+    ],
+    "notes": [
+     "",
+     "",
+     "Not kept by the student copy.",
+     "Cell lysis releases potassium, it is not a role of potassium.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This follows the student copy. The lecture lists intracellular osmotic pressure and cell excitability.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/22.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 22
+     }
+    ],
+    "seen": "May 2017"
+   },
+   {
+    "q": "Mechanical role of water. Pick the TWO FALSE answers:",
+    "options": [
+     "Carrying heat and substances",
+     "Taking part in biological reactions",
+     "Protection, as amniotic fluid",
+     "Taking part in acid-base balance",
+     "Lubrication"
+    ],
+    "answers": [
+     1,
+     3
+    ],
+    "notes": [
+     "A real mechanical role.",
+     "",
+     "A real mechanical role.",
+     "",
+     "A real mechanical role."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Beyond the course: the roles of water are not in this year's lecture. This follows the student copy.",
+    "seen": "Resit June 2017"
+   },
+   {
+    "q": "Role of potassium. Pick the FALSE answer:",
+    "options": [
+     "Neuromuscular excitability",
+     "Heart contractility",
+     "Calcium and phosphate balance",
+     "Water and electrolyte balance",
+     "Acid-base balance"
+    ],
+    "answers": [
+     2
+    ],
+    "notes": [
+     "A real role of potassium.",
+     "A real role of potassium.",
+     "",
+     "A real role of potassium.",
+     "A real role of potassium."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Potassium has no role in calcium and phosphate balance.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/22.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 22
+     }
+    ],
+    "seen": "Resit June 2017"
+   },
+   {
+    "q": "Clinical signs of high potassium:",
+    "options": [
+     "Muscle weakness",
+     "Diarrhoea",
+     "Muscle cramps",
+     "Muscle pain",
+     "Arrhythmias"
+    ],
+    "answers": [
+     0,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "Not a sign kept by the student copy.",
+     "The lecture lists cramps among the signs of low potassium.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Above 6.5 mmol/L, hyperkalaemia causes cardiac conduction and neuromuscular disorders. This follows the student copy, which marks its key as uncertain.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/24.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 24
+     }
+    ],
+    "seen": "Resit June 2017"
+   },
+   {
+    "q": "Causes of low potassium. Pick the FALSE answer:",
+    "options": [
+     "Diarrhoea",
+     "Giving insulin",
+     "Primary hyperaldosteronism",
+     "Renal acidosis",
+     "Addison's disease"
+    ],
+    "answers": [
+     4
+    ],
+    "notes": [
+     "A real cause, through digestive loss.",
+     "A real cause, insulin moves potassium into cells.",
+     "A real cause, through renal loss.",
+     "A real cause, through renal loss.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Addison's disease lacks aldosterone, so the kidney keeps potassium and it rises.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/23.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 23
+     }
+    ],
+    "seen": "Resit June 2017"
+   },
+   {
+    "q": "Causes of high sodium. Pick the TWO FALSE answers:",
+    "options": [
+     "Cushing's syndrome",
+     "Nephritic syndrome",
+     "Liver cirrhosis",
+     "Taking diuretics",
+     "Burns"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "A real cause.",
+     "",
+     "",
+     "A real cause, through renal water loss.",
+     "A real cause, through water loss."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Cirrhosis causes oedema and dilutes sodium. This follows the student copy, which marks its key as uncertain.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/21.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 21
+     }
+    ],
+    "seen": "Resit June 2017"
+   },
+   {
+    "q": "About sodium:",
+    "options": [
+     "Is the most abundant intracellular cation",
+     "The human body contains 100 g",
+     "Blood sodium is the amount of sodium in a litre of plasma",
+     "Dietary intake is mainly as bicarbonate",
+     "Intestinal absorption is very low"
+    ],
+    "answers": [
+     1,
+     2
+    ],
+    "notes": [
+     "It is the main extracellular cation.",
+     "",
+     "",
+     "It comes mainly as cooking salt, sodium chloride.",
+     "It is absorbed almost completely."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This is the official key.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/20.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 20
+     }
+    ],
+    "seen": "May 2016, official key"
+   },
+   {
+    "q": "High blood sodium can be seen in:",
+    "options": [
+     "Conn's syndrome",
+     "Loop diuretics",
+     "Extensive burns",
+     "Acute kidney failure",
+     "Osmotic diuresis"
+    ],
+    "answers": [
+     0,
+     3
+    ],
+    "notes": [
+     "",
+     "Not in the official grid.",
+     "Not in the official grid.",
+     "",
+     "Not in the official grid."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This is the official 2016 grid. The lecture also lists water loss through the kidney, with diuretics and high glucose, as a cause of high sodium, so the other options are debatable.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/21.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 21
+     }
+    ],
+    "seen": "May 2016, official key"
+   },
+   {
+    "q": "Low blood potassium can be seen in:",
+    "options": [
+     "Blood transfusion",
+     "Cushing's syndrome",
+     "Lack of insulin",
+     "Heavy vomiting",
+     "Diarrhoea"
+    ],
+    "answers": [
+     1,
+     3,
+     4
+    ],
+    "notes": [
+     "Stored blood releases potassium.",
+     "",
+     "Without insulin, potassium leaves the cells and rises in blood.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This is the official key. Cortisol excess acts like aldosterone on the kidney.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/23.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 23
+     }
+    ],
+    "seen": "May 2016, official key"
+   },
+   {
+    "q": "Intracellular dehydration:",
+    "options": [
+     "Thirst",
+     "Low blood pressure",
+     "Haemoconcentration",
+     "Dry tongue",
+     "Neuropsychological disorders"
+    ],
+    "answers": [
+     0,
+     3,
+     4
+    ],
+    "notes": [
+     "",
+     "Low blood pressure is a sign of extracellular dehydration.",
+     "Haemoconcentration is a sign of extracellular dehydration.",
+     "",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This is the official key.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/29.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 29
+     }
+    ],
+    "seen": "May 2016, official key"
+   },
+   {
+    "q": "Mechanical role of water:",
+    "options": [
+     "Lubrication",
+     "Oxidation-reduction reactions",
+     "Protection, as cerebrospinal fluid",
+     "Carrying heat and substances",
+     "Keeping acid-base balance"
+    ],
+    "answers": [
+     0,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "A chemical role, not a mechanical one.",
+     "",
+     "",
+     "A chemical role, not a mechanical one."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Beyond the course: this follows the student copy.",
+    "seen": "Resit 2015-2016"
+   },
+   {
+    "q": "Low blood sodium can be seen in:",
+    "options": [
+     "Kidney failure",
+     "Vomiting",
+     "Diuretic treatment",
+     "Burns",
+     "Haemolysis"
+    ],
+    "answers": [
+     0,
+     1,
+     2,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "",
+     "",
+     "Haemolysis releases potassium, it does not lower sodium."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "The lecture gives renal and digestive sodium losses as causes. This follows the student copy, which marks its key as uncertain.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/21.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 21
+     }
+    ],
+    "seen": "Resit 2015-2016"
+   },
+   {
+    "q": "Low blood sodium can show as:",
+    "options": [
+     "Weight loss",
+     "High blood pressure",
+     "Tachycardia",
+     "Polyuria",
+     "Fainting"
+    ],
+    "answers": [
+     0,
+     2,
+     4
+    ],
+    "notes": [
+     "",
+     "Not kept by the student copy.",
+     "",
+     "Not kept by the student copy.",
+     ""
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Beyond the course: this follows the student copy, which marks its key as uncertain.",
+    "seen": "Resit 2015-2016"
+   },
+   {
+    "q": "Role of potassium:",
+    "options": [
+     "Heart contractility",
+     "Acid-base balance",
+     "Signal transduction",
+     "Neuromuscular excitability",
+     "Bone mineralisation"
+    ],
+    "answers": [
+     0,
+     1,
+     3
+    ],
+    "notes": [
+     "",
+     "",
+     "Not kept by the student copy.",
+     "",
+     "Not a role of potassium."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "This follows the student copy.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/22.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 22
+     }
+    ],
+    "seen": "Resit 2015-2016"
+   },
+   {
+    "q": "A 45-year-old woman: fasting glucose 3.6 g/L, urea 0.60 g/L, Na 145, K 6 mEq/L. Molar masses: glucose 180, urea 60 g/mol. Her plasma osmolarity is:",
+    "options": [
+     "312 mOsm/L",
+     "332 mOsm/L",
+     "322 mOsm/L",
+     "302 mOsm/L",
+     "342 mOsm/L"
+    ],
+    "answers": [
+     1
+    ],
+    "notes": [
+     "Leaves out part of the calculation.",
+     "",
+     "Leaves out potassium.",
+     "Leaves out glucose and urea.",
+     "Too high."
+    ],
+    "multi": true,
+    "hint": "1 or more correct answers",
+    "why": "Glucose 3.6 divided by 180 is 20 mmol/L and urea 0.6 divided by 60 is 10 mmol/L. (145 plus 6) times 2 gives 302, plus 30 gives 332.",
+    "slides": [
+     {
+      "src": "files/slides/biochem-water/28.webp",
+      "lec": "Water and electrolyte balance",
+      "n": 28
+     }
+    ],
     "seen": "Resit 2015-2016"
    }
   ]

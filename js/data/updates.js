@@ -3,6 +3,7 @@
 window.SINA = window.SINA || { subjects: [], lectures: {} };
 SINA.updates = [
   { date: "1 January 2027", items: [
+    { t: "Added for 2nd year: the Clinical Biochemistry mock from January 1 as a quiz.", link: { text: "Biochemistry mock", href: "#/paper/biochem-mock-jan1-2027" } },
     { t: "Changed for 2nd year: Immune function is on the Vital functions final after all. Its questions and cases are back in practice and the mock exams.", link: { text: "Immune function", href: "#/lecture/fa-immune" } }
   ] },
   { date: "31 December 2026", items: [
